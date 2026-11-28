@@ -2,6 +2,42 @@
  "updated": "2026-11-28",
  "articles": [
   {
+   "id": "2026-12-02-wodoroweglan-sodu-ostra-kwasica",
+   "date": "2026-12-02",
+   "kind": "podstawy",
+   "domain": "ratunkowa",
+   "minutes": 18,
+   "long": false,
+   "lek": true,
+   "title": "Wodorowęglan sodu u ciężko chorych – kiedy pomaga, a kiedy szkodzi",
+   "titleOrig": "Complexities, Benefits, Risks, and Clinical Implications of Sodium Bicarbonate Administration in Critically Ill Patients: A State-of-the-Art Review",
+   "why": "„Podajmy dwuwęglany” to jedno z najczęstszych zdań na dyżurze przy złej gazometrii – a dowody są skromne. Przegląd porządkuje, **kiedy NaHCO₃ ma sens** (ciężka kwasica z ostrym uszkodzeniem nerek, utrata wodorowęglanów, wybrane sytuacje w zatrzymaniu krążenia i hiperkaliemii), a **kiedy szkodzi** (paradoksalna kwasica oddechowa i śródkomórkowa, hipernatremia, hipokalcemia). Świetna powtórka gospodarki kwasowo-zasadowej przed LEK-iem."
+  },
+  {
+   "id": "2026-12-01-glp1-przed-zabiegiem",
+   "date": "2026-12-01",
+   "kind": "nowosci",
+   "domain": "chirurgia",
+   "minutes": 12,
+   "long": false,
+   "lek": false,
+   "title": "Agoniści GLP-1 i GLP-1/GIP przed zabiegiem i znieczuleniem – zalecenia 2025",
+   "titleOrig": "2025 ADS/ANZCA/GESA/NACOS clinical practice recommendations on the peri-procedural use of GLP-1/GIP receptor agonists",
+   "why": "Coraz więcej pacjentów przyjmuje semaglutyd lub tirzepatyd – na cukrzycę albo na odchudzanie, często nawet o tym nie mówiąc. Leki te mocno zwalniają opróżnianie żołądka, co grozi **aspiracją treści pokarmowej** przy znieczuleniu i endoskopii. Krótkie, praktyczne zalecenia: **nie odstawiać leku, za to 24 h diety płynnej przed zabiegiem** – i co zrobić, gdy pacjent jej nie zastosował."
+  },
+  {
+   "id": "2026-11-30-niedokrwistosc-z-niedoboru-zelaza-bsg",
+   "date": "2026-11-30",
+   "kind": "podstawy",
+   "domain": "poz",
+   "minutes": 22,
+   "long": false,
+   "lek": true,
+   "title": "Niedokrwistość z niedoboru żelaza u dorosłych – wytyczne Brytyjskiego Towarzystwa Gastroenterologicznego (BSG)",
+   "titleOrig": "British Society of Gastroenterology guidelines for the management of iron deficiency anaemia in adults",
+   "why": "Niedokrwistość z niedoboru żelaza to chleb powszedni POZ, interny i chirurgii – a za nią może się kryć **rak jelita grubego**, celiakia czy krwawienie z przewodu pokarmowego. Wytyczne BSG jasno mówią: **jak potwierdzić niedobór** (ferrytyna – i kiedy jej nie wierzyć), **kogo kierować na gastro- i kolonoskopię**, a kogo nie, oraz **jak dawkować żelazo** (1 tabletka dziennie, nie 3)."
+  },
+  {
    "id": "2026-11-28-niedoczynnosc-kory-nadnerczy",
    "date": "2026-11-28",
    "kind": "podstawy",
