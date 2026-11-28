@@ -3,10 +3,10 @@
    downloads the WHOLE set first (one failed file = the install fails and the old version stays), then takes over.
    CACHE must go up with every change of a SHELL file (the robot checks it – tests/cache.mjs).
    Articles (articles/*.json): network first, the last copy from the cache without internet (read on the tram).
-   Fonts: cache first. */
-const CACHE = 'dawka-v3';
+   Fonts and the Firebase SDK (versioned URLs): cache first. Firestore/Auth traffic is never touched. */
+const CACHE = 'dawka-v4';
 const SHELL = ['./', './index.html', './style.css', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png',
-  './apple-touch-icon.png', './js/app.js', './js/util.js', './js/domains.js', './js/store.js', './js/articles.js', './js/quiz.js'];
+  './apple-touch-icon.png', './js/app.js', './js/util.js', './js/domains.js', './js/store.js', './js/articles.js', './js/quiz.js', './js/cloud.js'];
 const SHELL_URLS = new Set(SHELL.map(u => new URL(u, self.location.href).pathname));
 const DATA = 'dawka-articles';
 
@@ -64,7 +64,7 @@ self.addEventListener('fetch', e => {
     e.respondWith(networkFirst(req, DATA));
   } else if (url.origin === location.origin) {
     e.respondWith(SHELL_URLS.has(url.pathname) ? shellFirst(req, req) : networkFirst(req, CACHE));
-  } else if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com') {
+  } else if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com' || url.href.startsWith('https://www.gstatic.com/firebasejs/10.14.1/')) {
     e.respondWith(cacheFirst(req));
   }
 });

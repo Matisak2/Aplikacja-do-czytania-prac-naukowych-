@@ -6,7 +6,9 @@ import {list, article, plan, warm, weekMarks} from './articles.js';
 import {quizCard} from './quiz.js';
 
 const app = $('#app');
-const VERSION = 'etap 2 · v3';
+let cloud = null; /* js/cloud.js once loaded (Firebase); null = this phone only */
+let view = 'home';
+const VERSION = 'etap 2 · v4 (chmura)';
 
 /* ---------- look (theme, text size, font) ---------- */
 function applyLook() {
@@ -76,8 +78,10 @@ async function viewHome() {
     + wk.map(x => `<div>${DAYS_SHORT[new Date(x.d + 'T12:00:00Z').getUTCDay()]}<i class="${x.on ? 'on' : ''}${x.d === day ? ' now' : ''}">${x.on ? '✓' : ''}</i></div>`).join('')
     + `</div><p class="mini" style="margin:10px 0 0;text-align:center">${readWeek ? `W tym tygodniu: ${readWeek} ${plural(readWeek, 'dzień', 'dni', 'dni')} z lekturą. Tak trzymaj!`
       : 'Zacznij tydzień od jednego artykułu – reszta pójdzie łatwiej.'}</p></section>`;
+  const login = cloud?.isReady() && !cloud.currentUser()
+    ? '<a class="card cloudtip" href="#/ustawienia">☁️ <span><b>Zaloguj się</b>, żeby postępy, notatki i quizy były bezpieczne w chmurze.</span> ›</a>' : '';
   app.innerHTML = `<section class="hello"><h1>${greeting()}</h1><p>Twoja dawka wiedzy na dziś 💊</p>`
-    + (readWeek ? `<span class="pill">✓ ${readWeek}/7 w tym tygodniu</span>` : '') + `</section>${main}${back}${week}`;
+    + (readWeek ? `<span class="pill">✓ ${readWeek}/7 w tym tygodniu</span>` : '') + `</section>${login}${main}${back}${week}`;
 }
 
 /* ---------- Artykuł ---------- */
@@ -235,8 +239,7 @@ function viewSettings() {
   const s = store.settings();
   const W = [[0, 'Mniej'], [1, 'Normalnie'], [2, 'Więcej']];
   const order = [1, 2, 3, 4, 5, 6, 0];
-  app.innerHTML = `<section class="card note info" style="border-radius:20px">Ustawienia zapisują się na tym telefonie. Po podłączeniu Firebase `
-    + `będą też w chmurze, a godziny powiadomień zaczną działać w etapie 4.</section>`
+  app.innerHTML = accountCard()
     + `<section class="card set"><h2>📖 Czytanie</h2>`
     + `<div class="it"><span>Rozmiar tekstu</span><div class="opts">${opt('size', 1, 'A−')}${opt('size', 2, 'A')}${opt('size', 3, 'A+')}${opt('size', 4, 'A++')}</div></div>`
     + `<div class="it"><span>Motyw</span><div class="opts">${opt('theme', 'light', 'Jasny')}${opt('theme', 'sepia', 'Sepia')}${opt('theme', 'dark', 'Ciemny')}</div></div>`
@@ -264,6 +267,7 @@ function viewSettings() {
     + `<section class="card set"><h2>🙂 O Tobie</h2><div class="it"><span>Jak się do Ciebie zwracać</span>`
     + `<input type="text" id="name" maxlength="24" placeholder="np. Mati" value="${esc(s.name)}"></div></section>`
     + `<p class="mini" style="text-align:center">Dawka Wiedzy · ${VERSION}<br>Artykuły z licencjami Creative Commons, przetłumaczone przez AI.</p>`;
+  wireAccount();
   $$('[data-k]', app).forEach(b => b.addEventListener('click', () => {
     store.setSetting(b.dataset.k, JSON.parse(b.dataset.v)); applyLook(); viewSettings();
   }));
@@ -282,6 +286,38 @@ function viewSettings() {
   r.addEventListener('input', () => { $('.split', app).innerHTML = `<span>🧱 Podstawy ${r.value}%</span><span>✨ Nowości ${100 - r.value}%</span>`; });
   r.addEventListener('change', () => store.setSetting('basics', +r.value));
   $('#name').addEventListener('change', e => store.setSetting('name', e.target.value.trim()));
+}
+
+/* ---------- konto (Firebase) ---------- */
+function accountCard() {
+  const u = cloud?.currentUser();
+  if (!cloud || !cloud.isReady()) return `<section class="card set acct"><h2>☁️ Konto</h2><p class="mini">${cloud ? 'Łączenie…'
+    : 'Chmura jest teraz niedostępna (brak internetu?). Wszystko zapisuje się na tym telefonie.'}</p></section>`;
+  if (u) return `<section class="card set acct"><h2>☁️ Konto</h2><p style="margin:2px 0 8px">Zalogowano: <b>${esc(u.email)}</b><br>`
+    + `<span class="mini">✓ Postępy, notatki, quizy i ustawienia zapisują się w chmurze – na każdym telefonie te same.</span></p>`
+    + `<button class="btn soft" id="logout">Wyloguj</button></section>`;
+  return `<section class="card set acct"><h2>☁️ Zaloguj się</h2><p class="mini" style="margin:0 0 8px">Konto z Firebase (Authentication → Users). `
+    + `Po zalogowaniu wszystko z tego telefonu trafi do chmury – nic nie zginie.</p>`
+    + `<form id="loginF" class="loginf"><input type="email" id="em" autocomplete="username" placeholder="e-mail" required>`
+    + `<input type="password" id="pw" autocomplete="current-password" placeholder="hasło" required>`
+    + `<button class="btn" type="submit">Zaloguj</button><button type="button" class="linkb" id="reset">Nie pamiętam hasła</button>`
+    + `<p class="mini err" id="lerr" hidden></p></form></section>`;
+}
+function wireAccount() {
+  $('#logout')?.addEventListener('click', async () => { await cloud.logout(); toast('Wylogowano – dane zostają na tym telefonie'); });
+  $('#loginF')?.addEventListener('submit', async e => {
+    e.preventDefault();
+    const er = $('#lerr'), btn = e.target.querySelector('button[type=submit]');
+    btn.disabled = true; btn.textContent = 'Logowanie…'; er.hidden = true;
+    try { await cloud.login($('#em').value, $('#pw').value); toast('Zalogowano ✓ Dane są w chmurze'); }
+    catch (x) { er.textContent = cloud.errText(x); er.hidden = false; btn.disabled = false; btn.textContent = 'Zaloguj'; }
+  });
+  $('#reset')?.addEventListener('click', async () => {
+    const em = $('#em').value.trim(), er = $('#lerr');
+    if (!em) { er.textContent = 'Wpisz najpierw swój e-mail.'; er.hidden = false; return; }
+    try { await cloud.resetPassword(em); toast('Wysłano e-mail do zmiany hasła 📬'); }
+    catch (x) { er.textContent = cloud.errText(x); er.hidden = false; }
+  });
 }
 
 /* ---------- Aa sheet (text look while reading) ---------- */
@@ -307,6 +343,7 @@ async function route() {
   $('#sheet').hidden = true; $('#toast').hidden = true;
   const h = decodeURIComponent(location.hash.slice(1) || '/');
   try {
+    view = h.startsWith('/a/') ? 'article' : h;
     if (h.startsWith('/a/')) await viewArticle(h.slice(3));
     else { scrollTo(0, 0);
       if (h === '/archiwum') await viewArchive();
@@ -325,6 +362,18 @@ $('#aa').addEventListener('click', openLook);
 addEventListener('hashchange', () => { moves++; route(); });
 applyLook();
 route();
+
+/* the cloud: loaded after the first screen; when the login or the data from the cloud changes, redraw (never while reading or typing) */
+const redraw = () => {
+  applyLook();
+  const typing = document.activeElement && /INPUT|TEXTAREA/.test(document.activeElement.tagName);
+  if (view !== 'article' && !typing) route();
+};
+import('./cloud.js').then(m => {
+  cloud = m;
+  m.onUser(redraw);
+  store.onChange((S, origin) => { if (origin === 'cloud') redraw(); });
+}).catch(e => console.warn('Chmura niedostępna', e));
 
 /* offline + updates: the service worker keeps one complete version; a new one reloads the page when nothing is being read */
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {

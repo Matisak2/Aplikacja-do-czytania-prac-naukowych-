@@ -18,7 +18,7 @@ Kolejny etap zaczynamy dopiero na wyraźną komendę Matiego. Po każdym etapie:
 - [x] 3 przykładowe artykuły przetłumaczone w całości/skrócie: nadnercza (podstawy), wyrostek (chirurgia), nadciśnienie ESC 2024 (nowości, skrót).
 - [x] Robot testów (artykuły, ekrany, wersja CACHE).
 - [x] Wysłane na gałąź roboczą. [ ] Publikacja na GitHub Pages (zgoda na `main` albo ustawienie Pages).
-- [ ] Firebase: Mati zakłada projekt → logowanie e-mail/hasło + Firestore (ustawienia i postępy w chmurze).
+- [x] Firebase: logowanie e-mail/hasło + Firestore (ustawienia, postępy, notatki, quizy w chmurze, łączenie z danymi z telefonu).
 
 ## Etap 2 – czytnik, quiz, notatki, archiwum ✅
 - [x] Quiz po artykule: pytanie po pytaniu, od razu dobrze/źle + wyjaśnienie, wynik i najlepszy wynik zapisane; po quizie artykuł zaliczony.

@@ -15,7 +15,11 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
 - Bez build stepu i frameworków. `index.html`, `style.css`, moduły ES w `js/`:
   `app.js` (ekrany i nawigacja `#/`, `#/a/<id>`, `#/archiwum`, `#/postepy`, `#/ustawienia`), `articles.js` (wczytywanie artykułów, plan dnia),
   `store.js` (ustawienia i postępy – na razie `localStorage` `dw_v1`; później Firestore `users/<uid>`), `domains.js` (dziedziny i rodzaje),
-  `util.js` (daty w Polsce, odmiana, escapowanie).
+  `util.js` (daty w Polsce, odmiana, escapowanie), `quiz.js` (quiz po artykule),
+  `cloud.js` (Firebase, ładowany leniwie: logowanie e-mail/hasło, Firestore `users/<uid>` = ten sam obiekt co w `store.js`;
+  po zalogowaniu kopia z telefonu i z chmury są **łączone** – nic przeczytanego, rozwiązanego ani zanotowanego nie ginie).
+- **Firebase**: projekt `aplikacja-do-czytania-prac` (osobny od Budżetu i Kalendarza), SDK z gstatic, wersja zamrożona 10.14.1.
+  Reguły Firestore: `firebase/firestore.rules` (wklejone w konsoli) – każdy czyta i zapisuje tylko swój dokument.
 - `sw.js`: offline. Pliki aplikacji (`SHELL`) zawsze komplet jednej wersji. **Przy każdej zmianie pliku z `SHELL` podbij `CACHE`** (`dawka-vN`) –
   robot `tests/cache.mjs` to sprawdza. Artykuły (`articles/*.json`): najpierw sieć, bez internetu ostatnia kopia.
 - Artykuły to pliki w repozytorium: `articles/<data>-<slug>.json` + `articles/index.json` (budowany: `node tools/build-index.mjs`).

@@ -33,14 +33,19 @@ const subs = new Set();
 function load() {
   let x = null;
   try { x = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { x = null; }
+  return normalize(x);
+}
+/* any saved object (phone or cloud) → the full shape with defaults filled in */
+export function normalize(x) {
   const d = structuredClone(DEFAULTS);
   if (!x || typeof x !== 'object') return d;
   return {...d, ...x, settings: {...d.settings, ...(x.settings || {}), weights: {...d.settings.weights, ...(x.settings?.weights || {})}}};
 }
-function save() {
-  try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* private mode – the app still works for this visit */ }
-  subs.forEach(f => f(S));
-}
+function keep() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* private mode – the app still works for this visit */ } }
+/* origin: 'local' (a change on this phone – the cloud gets it) or 'cloud' (it came from the cloud – nothing to send back) */
+function save(origin = 'local') { keep(); subs.forEach(f => f(S, origin)); }
+/* the cloud sent a newer copy (cloud.js) */
+export function replaceData(x) { S = normalize(x); save('cloud'); }
 let t = 0;
 const saveSoon = () => { clearTimeout(t); t = setTimeout(save, 400); };
 
