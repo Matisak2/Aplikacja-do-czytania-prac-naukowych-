@@ -324,3 +324,49 @@ textarea:focus{outline:2px solid var(--acc-line);outline-offset:0}
   background:linear-gradient(150deg,#e0f2fe,var(--surface) 70%)}
 body[data-theme=dark] .cloudtip{background:linear-gradient(150deg,#0c2d40,var(--surface) 70%)}
 .cloudtip span{flex:1}
+
+/* ===== stage 3: streak, goals, badges, reviews, Sunday quiz ===== */
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.pills .pill{margin:0}
+.pill.fire{background:linear-gradient(120deg,#ffedd5,#fef3c7);color:#9a3412}
+body[data-theme=dark] .pill.fire{background:#3a2414;color:#fed7aa}
+.pill.off{filter:grayscale(1);opacity:.75}
+.center{text-align:center}
+.ch{margin:0 0 8px;font-size:16px;font-weight:900;display:flex;justify-content:space-between;align-items:baseline}
+.revcard{display:flex;align-items:center;gap:12px;background:linear-gradient(150deg,var(--base),var(--surface) 70%)}
+.revcard div{flex:1;min-width:0}
+.revcard b{display:block;font-size:16px}
+.revcard small{color:var(--muted);font-weight:700}
+.revcard .btn{width:auto;margin:0;padding:0 20px;min-height:44px}
+.sunq{background:linear-gradient(155deg,#fef3c7,var(--surface) 65%);border:1px solid #fde68a}
+body[data-theme=dark] .sunq{background:linear-gradient(155deg,#3a2f14,var(--surface) 65%);border-color:#5a4a1e}
+.streak{display:flex;gap:14px;align-items:center;background:linear-gradient(150deg,#ffedd5,var(--surface) 70%)}
+body[data-theme=dark] .streak{background:linear-gradient(150deg,#3a2414,var(--surface) 70%)}
+.streak .flame{font-size:44px;line-height:1;filter:drop-shadow(0 4px 8px rgb(249 115 22 / .35))}
+.streak b{font-size:34px;font-weight:900;color:#c2410c}
+body[data-theme=dark] .streak b{color:#fdba74}
+.streak small{display:block;color:var(--muted);font-size:13px;margin-top:2px;line-height:1.45}
+.goal{display:grid;grid-template-columns:95px 1fr 48px;gap:10px;align-items:center;margin:8px 0;font-size:14px}
+.goal b{text-align:right}
+.gbar{display:block;height:12px;border-radius:99px;background:var(--surface-2);border:1px solid var(--line);overflow:hidden}
+.gbar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--acc-line),var(--acc));transition:width .4s}
+.badges{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.badge{text-align:center;padding:10px 6px;border-radius:16px;background:var(--surface-2);border:1px solid var(--line);opacity:.5;filter:grayscale(1)}
+.badge.on{opacity:1;filter:none;background:linear-gradient(160deg,#fef9c3,var(--surface));border-color:#fde68a}
+body[data-theme=dark] .badge.on{background:linear-gradient(160deg,#3a2f14,var(--surface));border-color:#5a4a1e}
+.badge span{font-size:26px;display:block}
+.badge b{display:block;font-size:12px;line-height:1.25;margin-top:3px}
+.badge small{display:block;font-size:10.5px;color:var(--muted);line-height:1.25;margin-top:2px}
+.revtop{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:center;font-weight:900;color:var(--muted);font-size:13px}
+.flash{min-height:300px;display:flex;flex-direction:column;border-top:5px solid hsl(var(--h) 65% 80%)}
+.flash .chip{align-self:flex-start}
+.flash .front{font-family:var(--read);font-size:calc(var(--rs) * 1.15);font-weight:700;line-height:1.45;margin:14px 0}
+.flash hr{border:0;border-top:1px dashed var(--line);margin:4px 0 10px}
+.flash .backt{font-family:var(--read);font-size:var(--rs);line-height:1.6;margin:0 0 8px}
+.flash > .btn{margin-top:auto}
+.grade{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto}
+.grade .btn{flex-direction:column;gap:0;margin-top:12px;min-height:62px;box-shadow:none}
+.grade .btn small{font-size:11.5px;font-weight:700;opacity:.8}
+.btn.no{background:#ffe4e6;color:#9f1239} .btn.yes{background:var(--ok);color:var(--ok-ink)}
+body[data-theme=dark] .btn.no{background:#3b1820;color:#fecdd3}
+.qfrom{margin:8px 0 -4px}

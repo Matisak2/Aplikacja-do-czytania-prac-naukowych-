@@ -5,12 +5,13 @@ import * as store from './store.js';
 const L = ['A', 'B', 'C', 'D'];
 const praise = (s, n) => s === n ? 'Perfekcyjnie! 🏆' : s >= n - 1 ? 'Świetnie! 🎉' : s >= n / 2 ? 'Dobra robota 👍' : 'Warto wrócić do tekstu 📖';
 
-/* box: an element to draw in; a: the article; onDone(score) – optional */
-export function quizCard(box, a, onDone) {
+/* box: an element to draw in; a: the article (or {quiz:[…]} for the weekly quiz); onDone(score) – optional;
+   opt.save(score, total) / opt.prev / opt.title – the weekly quiz keeps its own results */
+export function quizCard(box, a, onDone, opt = {}) {
   const Q = a.quiz || [];
-  const prev = store.quizOf(a.id);
+  const prev = opt.prev !== undefined ? opt.prev : store.quizOf(a.id);
   const start = () => {
-    box.innerHTML = `<h2>🧩 Sprawdź się</h2><p class="mini">${Q.length} ${plural(Q.length, 'pytanie', 'pytania', 'pytań')} w stylu LEK-u`
+    box.innerHTML = `<h2>${opt.title || '🧩 Sprawdź się'}</h2><p class="mini">${Q.length} ${plural(Q.length, 'pytanie', 'pytania', 'pytań')} w stylu LEK-u`
       + `${prev ? ` · Twój najlepszy wynik: <b>${prev.best}/${prev.total}</b>` : ''}</p>`
       + `<button class="btn soft" data-go>${prev ? '↻ Rozwiąż ponownie' : 'Zaczynamy'}</button>`;
     box.querySelector('[data-go]').addEventListener('click', () => ask(0, 0));
@@ -20,7 +21,7 @@ export function quizCard(box, a, onDone) {
     const q = Q[i];
     box.innerHTML = `<div class="qhead"><span>Pytanie ${i + 1} z ${Q.length}</span><span class="qdots">`
       + Q.map((_, k) => `<i class="${k < i ? 'done' : k === i ? 'now' : ''}"></i>`).join('') + `</span></div>`
-      + `<p class="qq">${rich(q.q)}</p><div class="qopts">`
+      + (q.from ? `<p class="mini qfrom">z artykułu: ${rich(q.from)}</p>` : '') + `<p class="qq">${rich(q.q)}</p><div class="qopts">`
       + q.options.map((o, k) => `<button class="qo" data-k="${k}"><b>${L[k]}</b><span>${rich(o)}</span></button>`).join('') + '</div>';
     $$('.qo', box).forEach(b => b.addEventListener('click', () => {
       const k = +b.dataset.k, ok = k === q.correct;
@@ -32,7 +33,7 @@ export function quizCard(box, a, onDone) {
     }));
   };
   const finish = score => {
-    store.saveQuiz(a.id, score, Q.length);
+    (opt.save || ((s, t) => store.saveQuiz(a.id, s, t)))(score, Q.length);
     box.innerHTML = `<div class="qres"><div class="big">${score}/${Q.length}</div><p><b>${praise(score, Q.length)}</b></p>`
       + `<p class="mini">${score < Q.length ? 'Wyjaśnienia możesz przejrzeć, rozwiązując quiz jeszcze raz.' : 'Fiszki z tego artykułu wrócą w powtórkach.'}</p></div>`
       + `<button class="btn soft" data-go>↻ Jeszcze raz</button>`;

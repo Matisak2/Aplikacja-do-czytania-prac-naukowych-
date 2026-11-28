@@ -1,0 +1,52 @@
+/* 🤖 Robot: motivation and review rules on examples worked out by hand (days in a row, protective day, goals, flash-card intervals,
+   the plan of the day). node tests/logic.mjs */
+import {streak, goals, counters, earned} from '../js/progress.js';
+import {addArticle, grade, dueKeys, key} from '../js/review.js';
+import {plan} from '../js/articles.js';
+
+let bad = 0;
+const eq = (name, got, want) => {
+  const g = JSON.stringify(got), w = JSON.stringify(want);
+  if (g !== w) { bad++; console.log(`❌ ${name}: jest ${g}, powinno być ${w}`); }
+};
+const S = (days, extra = {}) => ({settings: {days: [0, 1, 2, 3, 4, 5, 6], sundayQuiz: true, goalWeek: 5, goalMonth: 20},
+  read: Object.fromEntries(days.map((d, i) => ['a' + i, {at: d}])), ...extra});
+
+/* 2026-11-23 Mon … 2026-11-29 Sun; 2026-11-30 Mon */
+eq('nic przeczytanego', streak(S([]), '2026-11-28').n, 0);
+eq('3 dni z rzędu, dziś zaliczone', streak(S(['2026-11-26', '2026-11-27', '2026-11-28']), '2026-11-28'), {n: 3, shieldUsed: false, todayDone: true});
+eq('dziś jeszcze nie – seria od wczoraj', streak(S(['2026-11-26', '2026-11-27']), '2026-11-28').n, 2);
+eq('jeden opuszczony dzień = dzień ochronny', streak(S(['2026-11-24', '2026-11-26', '2026-11-27']), '2026-11-27'),
+  {n: 3, shieldUsed: true, todayDone: true});
+eq('dwa opuszczone w tym samym tygodniu przerywają', streak(S(['2026-11-23', '2026-11-26', '2026-11-27']), '2026-11-27').n, 2);
+eq('niedziela z quizem nie przerywa', streak(S(['2026-11-28', '2026-11-30']), '2026-11-30').n, 2);
+eq('dni bez artykułu (ustawienie) nie przerywają',
+  streak({...S(['2026-11-25', '2026-11-27']), settings: {days: [1, 3, 5], sundayQuiz: true}}, '2026-11-27').n, 2);
+eq('powtórki fiszek też liczą się jako dzień', streak(S(['2026-11-26'], {revLog: {'2026-11-27': 4}}), '2026-11-27').n, 2);
+
+eq('cele', goals(S(['2026-11-23', '2026-11-25', '2026-11-28', '2026-10-30']), '2026-11-28'),
+  {week: {done: 3, goal: 5}, month: {done: 3, goal: 20}});
+
+const list = [{id: 'a0', domain: 'chirurgia'}, {id: 'a1', domain: 'poz'}, {id: 'a2', domain: 'kardiologia'}];
+const c = counters(S(['2026-11-26', '2026-11-27', '2026-11-28'], {quiz: {a0: {best: 5, total: 5}}, notes: {a1: 'x'}}), list, '2026-11-28');
+eq('liczniki', [c.read, c.best, c.perfect, c.notes, c.fields], [3, 3, 1, 1, 3]);
+eq('odznaki', earned(c), ['first', 's3', 'q1', 'note']);
+
+/* flash cards: 1, 3, 7, 14, 30, 60 days */
+const cards = addArticle({}, 'x', 2, '2026-11-28');
+eq('fiszki wchodzą jutro', cards[key('x', 0)], {box: 0, due: '2026-11-29'});
+eq('nic na dziś', dueKeys(cards, '2026-11-28'), []);
+eq('jutro obie', dueKeys(cards, '2026-11-29'), ['x#0', 'x#1']);
+let k = {box: 0, due: '2026-11-29'};
+k = grade(k, true, '2026-11-29'); eq('pamiętam → 3 dni', k, {box: 1, due: '2026-12-02', last: '2026-11-29'});
+k = grade(k, true, '2026-12-02'); eq('pamiętam → 7 dni', k.due, '2026-12-09');
+k = grade(k, false, '2026-12-09'); eq('nie pamiętam → jutro, od nowa', k, {box: 0, due: '2026-12-10', last: '2026-12-09'});
+eq('nie dubluje fiszek', Object.keys(addArticle({...cards}, 'x', 2)).length, 2);
+
+/* plan of the day */
+const all = [{id: 'c', date: '2026-11-28'}, {id: 'b', date: '2026-11-27'}, {id: 'a', date: '2026-11-26'}, {id: 'n', date: '2026-11-29'}];
+const p = plan(all, {b: {at: '2026-11-27'}}, '2026-11-28');
+eq('plan dnia', [p.main.id, p.dated, p.backlog.map(x => x.id), p.next.id], ['c', true, ['a'], 'n']);
+
+if (bad) { console.log(`❌ ${bad} błędów w logice`); process.exit(1); }
+console.log('✅ Logika: seria dni, dzień ochronny, cele, odznaki, fiszki, plan dnia.');

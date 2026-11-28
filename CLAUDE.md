@@ -15,7 +15,8 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
 - Bez build stepu i frameworków. `index.html`, `style.css`, moduły ES w `js/`:
   `app.js` (ekrany i nawigacja `#/`, `#/a/<id>`, `#/archiwum`, `#/postepy`, `#/ustawienia`), `articles.js` (wczytywanie artykułów, plan dnia),
   `store.js` (ustawienia i postępy – na razie `localStorage` `dw_v1`; później Firestore `users/<uid>`), `domains.js` (dziedziny i rodzaje),
-  `util.js` (daty w Polsce, odmiana, escapowanie), `quiz.js` (quiz po artykule),
+  `util.js` (daty w Polsce, odmiana, escapowanie), `quiz.js` (quiz po artykule i quiz tygodnia), `progress.js` (seria dni, dzień ochronny, cele, odznaki),
+  `review.js` (fiszki: 1, 3, 7, 14, 30, 60 dni),
   `cloud.js` (Firebase, ładowany leniwie: logowanie e-mail/hasło, Firestore `users/<uid>` = ten sam obiekt co w `store.js`;
   po zalogowaniu kopia z telefonu i z chmury są **łączone** – nic przeczytanego, rozwiązanego ani zanotowanego nie ginie).
 - **Firebase**: projekt `aplikacja-do-czytania-prac` (osobny od Budżetu i Kalendarza), SDK z gstatic, wersja zamrożona 10.14.1.
@@ -57,6 +58,7 @@ Raz w tygodniu (noc sob→nd) zaplanowane zadanie Claude przygotowuje artykuły 
 8. Po dodaniu: `node tools/build-index.mjs`, `node tests/articles.mjs`, commit i push.
 
 ## Testowanie
+- `node tests/logic.mjs` – seria dni, dzień ochronny, cele, odznaki, fiszki, plan dnia (przykłady policzone ręcznie).
 - `node tests/articles.mjs` – format, licencje, czas czytania, zgodność indeksu, maks. 2 długie artykuły w tygodniu.
 - `node tests/screens.mjs` – wszystkie ekrany w niewidocznej przeglądarce jak na telefonie (jasny i ciemny motyw): błędy JS, nic poza ekranem,
   przycisk EN, „przeczytane”, zapis ustawień. Zrzuty: `SHOTS=<katalog> node tests/screens.mjs`.

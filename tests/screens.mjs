@@ -89,6 +89,32 @@ for (const theme of ['light', 'dark']) {
   if (await page.locator('main .row').count() !== 1) problems.push(`[${theme}] wyszukiwanie bez polskich znaków nie działa`);
   await check(page, 'szukaj', theme);
   await page.fill('#q', ''); await page.waitForTimeout(400);
+  /* flash cards: pretend tomorrow came (cards due today), review them all */
+  await page.evaluate(() => { const S = JSON.parse(localStorage.getItem('dw_v1'));
+    for (const c of Object.values(S.cards)) c.due = '2000-01-01'; localStorage.setItem('dw_v1', JSON.stringify(S)); });
+  await page.goto(url + '#/'); await page.reload(); await page.waitForSelector('.revcard');
+  await check(page, 'dzis-powtorki', theme);
+  await page.click('.revcard .btn'); await page.waitForSelector('#reveal');
+  await page.click('#reveal');
+  if (!await page.locator('#ans').isVisible()) problems.push(`[${theme}] fiszka: odpowiedź się nie pokazuje`);
+  await check(page, 'fiszka', theme);
+  for (let i = 0; i < 20 && await page.locator('#grade').count(); i++) {
+    if (await page.locator('#reveal').isVisible()) await page.click('#reveal');
+    await page.locator(`#grade button[data-ok="${i % 2}"]`).click();
+  }
+  await page.waitForSelector('.empty .big');
+  if (!Object.values((await saved()).revLog || {}).some(n => n > 0)) problems.push(`[${theme}] powtórki fiszek się nie zapisały`);
+  /* weekly quiz (any day from Postępy) */
+  await page.goto(url + '#/quiz-tygodnia'); await page.waitForSelector('#wq [data-go]');
+  await page.click('#wq [data-go]');
+  for (let i = 0; i < 15 && await page.locator('#wq .qo').count(); i++) {
+    await page.locator('#wq .qo').nth(1).click();
+    if (i === 0) await check(page, 'quiz-tygodnia', theme);
+    await page.click('#wq [data-next]');
+  }
+  await page.waitForSelector('#wq .qres');
+  if (!Object.keys((await saved()).weekQuiz || {}).length) problems.push(`[${theme}] wynik quizu tygodnia się nie zapisał`);
+  if (!Object.keys((await saved()).badges || {}).includes('first')) problems.push(`[${theme}] brak odznaki „Pierwszy krok”`);
   await page.goto(url + '#/');
   await page.waitForSelector('.today, .empty');
   await check(page, 'dzis-po', theme);

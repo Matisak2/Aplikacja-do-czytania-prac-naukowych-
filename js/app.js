@@ -1,14 +1,16 @@
 // Dawka Wiedzy – screens and navigation (hash router): #/ Dziś, #/a/<id> article, #/archiwum, #/postepy, #/ustawienia.
-import {$, $$, esc, rich, today, hourNow, plDate, monday, DAYS_SHORT, plural, minutes} from './util.js';
+import {$, $$, esc, rich, today, hourNow, plDate, monday, weekday, DAYS_SHORT, plural} from './util.js';
 import {DOMAINS, domain, kind} from './domains.js';
 import * as store from './store.js';
 import {list, article, plan, warm, weekMarks} from './articles.js';
 import {quizCard} from './quiz.js';
+import {streak, goals, counters, BADGES, earned} from './progress.js';
+import {dueKeys, parse, STEPS} from './review.js';
 
 const app = $('#app');
 let cloud = null; /* js/cloud.js once loaded (Firebase); null = this phone only */
 let view = 'home';
-const VERSION = 'etap 2 · v4 (chmura)';
+const VERSION = 'etap 3 · v5';
 
 /* ---------- look (theme, text size, font) ---------- */
 function applyLook() {
@@ -45,6 +47,19 @@ const rowOf = a => {
     + `<span class="st${r ? ' ok' : ''}">${store.isFav(a.id) ? '⭐ ' : ''}${store.noteOf(a.id) ? '📝 ' : ''}${r ? '✓' : '›'}</span></a>`;
 };
 
+/* 🏅 new badges → a toast (after reading, a quiz, reviews) */
+async function checkBadges() {
+  try {
+    const nw = store.addBadges(earned(counters(store.data(), await list())));
+    if (nw.length) { const b = BADGES.find(x => x.id === nw[nw.length - 1]);
+      setTimeout(() => toast(`🏅 Nowa odznaka: ${b.icon} ${b.name}!`), 900); }
+  } catch (e) { /* the list could not load – next time */ }
+}
+const weekQs = (all, d, day) => {
+  const mon = monday(day), ids = Object.entries(d.read).filter(([, r]) => r.at >= mon && r.at <= day).map(([id]) => id);
+  return {mon, arts: all.filter(a => ids.includes(a.id))};
+};
+
 function greeting() {
   const h = hourNow(), n = store.settings().name.trim();
   const g = h < 5 ? 'Dobrej nocy' : h < 11 ? 'Dzień dobry' : h < 18 ? 'Cześć' : 'Dobry wieczór';
@@ -69,7 +84,8 @@ async function viewHome() {
       + `<div class="why"><b class="lbl">Dlaczego warto</b>${rich(a.why || '')}</div>`
       + `<a class="btn${done ? ' done' : ''}" href="#/a/${encodeURIComponent(a.id)}">${lbl}</a></section>`;
   } else {
-    main = `<section class="card empty"><div class="big">🌿</div><p><b>Na dziś wszystko przeczytane.</b></p>`
+    if (weekday(day) === 0 && d.settings.sundayQuiz) main = '';
+    else main = `<section class="card empty"><div class="big">🌿</div><p><b>Na dziś wszystko przeczytane.</b></p>`
       + `<p>${p.next ? `Kolejny artykuł: ${esc(plDate(p.next.date))}.` : 'Nowe artykuły przygotuje cotygodniowy automat (etap 4).'}</p></section>`;
   }
   const back = p.backlog.length ? `<div class="h2">Zaległe</div><section class="card">${p.backlog.map(rowOf).join('')}`
@@ -78,10 +94,25 @@ async function viewHome() {
     + wk.map(x => `<div>${DAYS_SHORT[new Date(x.d + 'T12:00:00Z').getUTCDay()]}<i class="${x.on ? 'on' : ''}${x.d === day ? ' now' : ''}">${x.on ? '✓' : ''}</i></div>`).join('')
     + `</div><p class="mini" style="margin:10px 0 0;text-align:center">${readWeek ? `W tym tygodniu: ${readWeek} ${plural(readWeek, 'dzień', 'dni', 'dni')} z lekturą. Tak trzymaj!`
       : 'Zacznij tydzień od jednego artykułu – reszta pójdzie łatwiej.'}</p></section>`;
+  const st = streak(d, day), gl = goals(d, day);
+  const due = dueKeys(d.cards, day).length, anyCards = Object.keys(d.cards).length;
+  const rev = due ? `<section class="card revcard"><div><b>🔁 Powtórki na dziś</b><small>${due} ${plural(due, 'fiszka', 'fiszki', 'fiszek')} · ok. `
+    + `${Math.max(1, Math.round(due / 2))} min</small></div><a class="btn" href="#/powtorki">Powtórz</a></section>`
+    : anyCards ? '<p class="mini center">🔁 Powtórki na dziś zrobione ✓</p>' : '';
+  let sunday = '';
+  if (weekday(day) === 0 && d.settings.sundayQuiz) {
+    const w = weekQs(all, d, day), wq = d.weekQuiz[w.mon];
+    sunday = `<section class="card sunq"><div class="eyebrow">📆 Niedziela</div><h2 class="atitle">Quiz z tygodnia</h2>`
+      + (w.arts.length ? `<p>Pytania z ${w.arts.length} ${plural(w.arts.length, 'artykułu', 'artykułów', 'artykułów')} przeczytanych w tym tygodniu.`
+        + `${wq ? ` Twój wynik: <b>${wq.best}/${wq.total}</b>.` : ''}</p><a class="btn" href="#/quiz-tygodnia">${wq ? '↻ Jeszcze raz' : 'Rozwiąż quiz'}</a>`
+        : '<p>W tym tygodniu nie było jeszcze przeczytanych artykułów – nadrób zaległy, a w przyszłą niedzielę będzie quiz 🙂</p>') + '</section>';
+  }
   const login = cloud?.isReady() && !cloud.currentUser()
     ? '<a class="card cloudtip" href="#/ustawienia">☁️ <span><b>Zaloguj się</b>, żeby postępy, notatki i quizy były bezpieczne w chmurze.</span> ›</a>' : '';
   app.innerHTML = `<section class="hello"><h1>${greeting()}</h1><p>Twoja dawka wiedzy na dziś 💊</p>`
-    + (readWeek ? `<span class="pill">✓ ${readWeek}/7 w tym tygodniu</span>` : '') + `</section>${login}${main}${back}${week}`;
+    + `<div class="pills"><span class="pill fire${st.n ? '' : ' off'}">🔥 ${st.n} ${plural(st.n, 'dzień', 'dni', 'dni')} z rzędu</span>`
+    + `<span class="pill">🎯 ${gl.week.done}/${gl.week.goal} w tygodniu</span></div></section>`
+    + `${login}${sunday}${main}${rev}${back}${week}`;
 }
 
 /* ---------- Artykuł ---------- */
@@ -152,7 +183,8 @@ async function viewArticle(id) {
   }));
   $('#readBtn').addEventListener('click', () => {
     const was = store.isRead(a.id), btn = $('#readBtn');
-    store.markRead(a.id, !was);
+    store.markRead(a.id, !was, (a.cards || []).length);
+    if (!was) checkBadges();
     btn.classList.toggle('done', !was);
     btn.textContent = !was ? '✓ Przeczytane – cofnij oznaczenie' : '✓ Oznacz jako przeczytane';
     if (!was) {
@@ -160,7 +192,7 @@ async function viewArticle(id) {
       if ($('#quiz')) setTimeout(() => $('#quiz').scrollIntoView({behavior: 'smooth', block: 'start'}), 500);
     }
   });
-  if ($('#quiz')) quizCard($('#quiz'), a, () => { if (!store.isRead(a.id)) $('#readBtn').click(); });
+  if ($('#quiz')) quizCard($('#quiz'), a, () => { if (!store.isRead(a.id)) $('#readBtn').click(); else checkBadges(); });
   $('#favBtn').addEventListener('click', e => {
     const b = e.currentTarget, on = store.toggleFav(a.id);
     b.textContent = on ? '★' : '☆'; b.setAttribute('aria-pressed', String(on));
@@ -208,26 +240,96 @@ async function viewArchive() {
 }
 
 /* ---------- Postępy ---------- */
+const bar = (done, goal) => `<span class="gbar"><i style="width:${Math.min(100, done / goal * 100)}%"></i></span>`;
 async function viewProgress() {
   header({title: 'Postępy'}); tab('progress');
-  const all = await list(), d = store.data();
+  const all = await list(), d = store.data(), day = today();
   const read = all.filter(a => d.read[a.id]);
-  const mins = read.reduce((s, a) => s + (a.minutes || 0), 0);
-  const wk = weekMarks(d.read, monday(today())).filter(x => x.on).length;
+  const mins = read.reduce((x, a) => x + (a.minutes || 0), 0);
+  const st = streak(d, day), gl = goals(d, day), c = counters(d, all, day);
   const per = DOMAINS.map(x => ({...x, n: read.filter(a => a.domain === x.id).length})).filter(x => x.n).sort((a, b) => b.n - a.n);
   const mx = Math.max(1, ...per.map(x => x.n));
   const base = read.filter(a => a.kind === 'podstawy').length;
   const qz = Object.values(d.quiz || {}), qs = qz.reduce((x, r) => x + r.best, 0), qt = qz.reduce((x, r) => x + r.total, 0);
-  app.innerHTML = `<div class="stats"><div class="stat"><b>${read.length}</b><small>${plural(read.length, 'artykuł', 'artykuły', 'artykułów')}</small></div>`
-    + `<div class="stat"><b>${mins}</b><small>minut lektury</small></div><div class="stat"><b>${wk}/7</b><small>dni w tym tygodniu</small></div></div>`
-    + `<section class="card"><h2 style="margin:0 0 4px;font-size:16px">Dziedziny</h2>`
+  const cards = Object.values(d.cards), learned = cards.filter(k => k.box >= 3).length;
+  const got = new Set(Object.keys(d.badges));
+  app.innerHTML = `<section class="card streak"><div class="flame">🔥</div><div><b>${st.n}</b> ${plural(st.n, 'dzień', 'dni', 'dni')} z rzędu`
+    + `<small>${st.todayDone ? 'Dzisiaj zaliczone ✓' : st.n ? 'Przeczytaj dziś, żeby nie przerwać serii' : 'Zacznij serię od artykułu dnia'}`
+    + ` · najdłuższa: ${c.best}<br>🛡️ Dzień ochronny w tym tygodniu: ${st.shieldUsed ? 'wykorzystany' : 'dostępny'}</small></div></section>`
+    + `<section class="card"><h2 class="ch">🎯 Cele</h2><div class="goal"><span>Ten tydzień</span>${bar(gl.week.done, gl.week.goal)}`
+    + `<b>${gl.week.done}/${gl.week.goal}</b></div><div class="goal"><span>Ten miesiąc</span>${bar(gl.month.done, gl.month.goal)}<b>${gl.month.done}/${gl.month.goal}</b></div>`
+    + `<p class="mini" style="margin:6px 0 0">${gl.week.done >= gl.week.goal ? 'Cel tygodnia osiągnięty – brawo! 🎉'
+      : `Do celu tygodnia: ${gl.week.goal - gl.week.done} ${plural(gl.week.goal - gl.week.done, 'artykuł', 'artykuły', 'artykułów')}.`} Cele zmienisz w Ustawieniach.</p></section>`
+    + `<div class="stats"><div class="stat"><b>${read.length}</b><small>${plural(read.length, 'artykuł', 'artykuły', 'artykułów')}</small></div>`
+    + `<div class="stat"><b>${mins}</b><small>minut lektury</small></div><div class="stat"><b>${c.reviews}</b><small>powtórzonych fiszek</small></div></div>`
+    + `<section class="card"><h2 class="ch">🏅 Odznaki <span class="mini">${got.size}/${BADGES.length}</span></h2><div class="badges">`
+    + BADGES.map(b => `<div class="badge${got.has(b.id) ? ' on' : ''}" title="${esc(b.desc)}"><span>${b.icon}</span><b>${esc(b.name)}</b><small>${esc(b.desc)}</small></div>`).join('')
+    + `</div></section>`
+    + `<section class="card"><h2 class="ch">Dziedziny</h2>`
     + (per.length ? `<div class="bars">${per.map(x => `<div class="r"><span>${x.icon} ${esc(x.name)}</span><span class="t"><i style="width:${x.n / mx * 100}%"></i></span>`
       + `<span class="n">${x.n}</span></div>`).join('')}</div><p class="mini">Podstawy: ${base} · Nowości: ${read.length - base}</p>`
       : '<p class="mini">Tu zobaczysz, z czego czytasz najwięcej. Zacznij od artykułu dnia!</p>')
-    + `</section><section class="card"><h2 style="margin:0 0 4px;font-size:16px">🧩 Quizy</h2>`
-    + (qz.length ? `<p style="margin:0">Rozwiązane: <b>${qz.length}</b> · najlepsze wyniki łącznie: <b>${qs}/${qt}</b> (${Math.round(qs / qt * 100)}%)</p>`
-      : '<p class="mini" style="margin:0">Po każdym artykule czeka 5 pytań – tu zobaczysz swoje wyniki.</p>')
-    + `</section><section class="card"><p style="margin:0">🔥 <b>Licznik dni z rzędu, cele tygodniowe i miesięczne oraz odznaki</b> dojdą w etapie 3.</p></section>`;
+    + `</section><section class="card"><h2 class="ch">🧩 Quizy i 🔁 fiszki</h2>`
+    + (qz.length ? `<p style="margin:0 0 4px">Quizy: <b>${qz.length}</b> · najlepsze wyniki łącznie: <b>${qs}/${qt}</b> (${Math.round(qs / qt * 100)}%)</p>`
+      : '<p class="mini" style="margin:0 0 4px">Po każdym artykule czeka 5 pytań – tu zobaczysz wyniki.</p>')
+    + `<p style="margin:0">Fiszki: <b>${cards.length}</b> · dobrze utrwalone (≥ 2 tygodnie): <b>${learned}</b></p>`
+    + `<a class="btn soft" href="#/quiz-tygodnia">📆 Quiz z bieżącego tygodnia</a></section>`;
+}
+
+/* ---------- Powtórki (fiszki) ---------- */
+async function viewReview() {
+  header({title: '🔁 Powtórki', back: true}); tab('');
+  const keys = dueKeys(store.data().cards).slice(0, 30);
+  if (!keys.length) {
+    app.innerHTML = `<section class="card empty"><div class="big">✅</div><p><b>Na dziś wszystko powtórzone.</b></p>`
+      + `<p>Fiszki z przeczytanych artykułów wracają po 1, 3, 7, 14, 30 i 60 dniach.</p><a class="btn soft" href="#/">Wróć do Dziś</a></section>`;
+    return;
+  }
+  const arts = {};
+  for (const k of keys) { const {id} = parse(k); if (!arts[id]) arts[id] = await article(id).catch(() => null); }
+  const cards = keys.map(k => ({k, ...parse(k)})).filter(x => arts[x.id]?.cards?.[x.i]);
+  let n = 0, ok = 0;
+  const show = () => {
+    if (n >= cards.length) {
+      app.innerHTML = `<section class="card empty"><div class="big">🎉</div><p><b>Gotowe! ${cards.length} ${plural(cards.length, 'fiszka', 'fiszki', 'fiszek')}.</b></p>`
+        + `<p>Pamiętałeś ${ok} z ${cards.length}. Te, których nie pamiętałeś, wrócą jutro.</p><a class="btn" href="#/">Wróć do Dziś</a></section>`;
+      checkBadges(); return;
+    }
+    const x = cards[n], a = arts[x.id], c = a.cards[x.i], dm = domain(a.domain), box = store.data().cards[x.k]?.box || 0;
+    app.innerHTML = `<div class="revtop"><span>${n + 1} / ${cards.length}</span><span class="gbar"><i style="width:${n / cards.length * 100}%"></i></span></div>`
+      + `<section class="card flash" style="--h:${dm.hue}"><span class="chip dom" style="--h:${dm.hue}">${dm.icon} ${esc(dm.name)}</span>`
+      + `<p class="front">${rich(c.front)}</p><div id="ans" hidden><hr><p class="backt">${rich(c.back)}</p>`
+      + `<p class="mini">z artykułu: <a href="#/a/${encodeURIComponent(a.id)}">${esc(a.title)}</a></p></div>`
+      + `<button class="btn soft" id="reveal">Pokaż odpowiedź</button><div class="grade" id="grade" hidden>`
+      + `<button class="btn no" data-ok="0">😕 Nie pamiętam<small>wróci jutro</small></button>`
+      + `<button class="btn yes" data-ok="1">🙂 Pamiętam<small>za ${STEPS[Math.min(box + 1, STEPS.length - 1)]} dni</small></button></div></section>`;
+    $('#reveal').addEventListener('click', () => { $('#ans').hidden = false; $('#reveal').hidden = true; $('#grade').hidden = false; });
+    $$('#grade button').forEach(b => b.addEventListener('click', () => {
+      const yes = b.dataset.ok === '1'; store.reviewCard(x.k, yes); if (yes) ok++; n++; show();
+    }));
+  };
+  show();
+}
+
+/* ---------- Quiz z tygodnia (niedziela) ---------- */
+async function viewWeekQuiz() {
+  header({title: '📆 Quiz z tygodnia', back: true}); tab('');
+  const all = await list(), d = store.data(), day = today(), w = weekQs(all, d, day);
+  if (!w.arts.length) {
+    app.innerHTML = `<section class="card empty"><div class="big">📆</div><p>W tym tygodniu nie ma jeszcze przeczytanych artykułów.</p>`
+      + `<a class="btn soft" href="#/">Wróć do Dziś</a></section>`;
+    return;
+  }
+  const Q = [];
+  for (const meta of w.arts) {
+    const a = await article(meta.id).catch(() => null);
+    const qs = (a?.quiz || []).map(q => ({...q, from: a.title})).sort(() => Math.random() - .5);
+    Q.push(...qs.slice(0, w.arts.length > 4 ? 2 : 3));
+  }
+  Q.sort(() => Math.random() - .5);
+  app.innerHTML = '<section class="card quiz" id="wq"></section>';
+  quizCard($('#wq'), {id: 'week-' + w.mon, quiz: Q.slice(0, 12)}, () => checkBadges(),
+    {title: '📆 Quiz z tygodnia', prev: d.weekQuiz[w.mon] || null, save: (sc, t) => store.saveWeekQuiz(w.mon, sc, t)});
 }
 
 /* ---------- Ustawienia ---------- */
@@ -257,6 +359,10 @@ function viewSettings() {
     + `${opt('longPerWeek', 0, 'Nie')}${opt('longPerWeek', 1, '1× / tydz.')}${opt('longPerWeek', 2, '2× / tydz.')}</div></div>`
     + `<div class="it"${s.longPerWeek ? '' : ' hidden'}><span>Najchętniej w dzień</span><div class="days">`
     + `${order.map(d => opt('longDay', d, DAYS_SHORT[d])).join('')}</div></div></section>`
+    + `<section class="card set"><h2>🎯 Cele</h2><div class="it"><span>Artykułów w tygodniu</span><div class="opts">`
+    + [3, 4, 5, 6, 7].map(n => opt('goalWeek', n, String(n))).join('') + `</div></div><div class="it"><span>Artykułów w miesiącu</span><div class="opts">`
+    + [10, 15, 20, 25].map(n => opt('goalMonth', n, String(n))).join('') + `</div></div>`
+    + `<p class="mini" style="margin:4px 0 0">🛡️ Raz w tygodniu jeden opuszczony dzień nie przerywa serii (dzień ochronny).</p></section>`
     + `<section class="card set"><h2>🧭 Treści</h2><div class="split"><span>🧱 Podstawy ${s.basics}%</span><span>✨ Nowości ${100 - s.basics}%</span></div>`
     + `<input type="range" min="20" max="80" step="10" value="${s.basics}" id="basics" aria-label="Proporcja podstaw i nowości">`
     + `<p class="mini" style="margin:2px 0 8px">Podstawy: patofizjologia, farmakologia, diagnostyka i leczenie najczęstszych stanów. `
@@ -348,6 +454,8 @@ async function route() {
     else { scrollTo(0, 0);
       if (h === '/archiwum') await viewArchive();
       else if (h === '/postepy') await viewProgress();
+      else if (h === '/powtorki') await viewReview();
+      else if (h === '/quiz-tygodnia') await viewWeekQuiz();
       else if (h === '/ustawienia') viewSettings();
       else await viewHome(); }
   } catch (e) {
@@ -369,6 +477,7 @@ const redraw = () => {
   const typing = document.activeElement && /INPUT|TEXTAREA/.test(document.activeElement.tagName);
   if (view !== 'article' && !typing) route();
 };
+checkBadges();
 import('./cloud.js').then(m => {
   cloud = m;
   m.onUser(redraw);

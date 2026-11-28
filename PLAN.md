@@ -26,12 +26,14 @@ Kolejny etap zaczynamy dopiero na wyraźną komendę Matiego. Po każdym etapie:
 - [x] Archiwum: wyszukiwarka (tytuł, temat, notatki; bez polskich znaków też działa), filtry Ulubione i Z notatkami.
 - [x] Postępy: wyniki quizów.
 
-## Etap 3 – motywacja
-- Licznik dni z rzędu + dzień ochronny, cele tygodniowe i miesięczne, odznaki, statystyki; powtórki fiszek (1, 3, 7, 14, 30 dni).
+## Etap 3 – motywacja ✅
+- [x] Seria dni z rzędu (liczy się artykuł, quiz tygodnia lub powtórki) + 🛡️ dzień ochronny raz w tygodniu; dni bez artykułu nie przerywają.
+- [x] Cele tygodniowe i miesięczne (Ustawienia), 23 odznaki z powiadomieniem o nowej.
+- [x] Powtórki fiszek: 1, 3, 7, 14, 30, 60 dni („Pamiętam” / „Nie pamiętam”), karta „Powtórki na dziś”.
+- [x] Niedzielny quiz z tygodnia (pytania z przeczytanych artykułów), dostępny też z Postępów.
 
 ## Etap 4 – automaty
 - Cotygodniowe zaplanowane zadanie Claude (noc sob→nd): 7 artykułów naprzód wg zasad z `CLAUDE.md` i ustawień z Firebase.
 - Powiadomienia push (GitHub Actions + Web Push, jak w Budżecie): rano artykuł, wieczorem przypomnienie, tylko gdy nieprzeczytany.
-- Niedzielny quiz z tygodnia.
 
 ## Etap 5 – testy i dopracowanie

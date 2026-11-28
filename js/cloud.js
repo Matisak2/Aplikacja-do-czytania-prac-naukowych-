@@ -39,6 +39,14 @@ export function merge(a, b) {
   m.quiz = {...A.quiz};
   for (const [k, v] of Object.entries(B.quiz)) { const o = m.quiz[k];
     m.quiz[k] = !o ? v : {...(v.at >= o.at ? v : o), best: Math.max(v.best, o.best), tries: Math.max(v.tries || 0, o.tries || 0)}; }
+  m.fav = {...A.fav, ...B.fav};
+  m.badges = {...B.badges, ...A.badges};
+  m.cards = {...A.cards};
+  for (const [k, v] of Object.entries(B.cards)) { const o = m.cards[k]; if (!o || (v.last || '') > (o.last || '')) m.cards[k] = v; }
+  m.revLog = {...A.revLog};
+  for (const [k, v] of Object.entries(B.revLog)) m.revLog[k] = Math.max(v, m.revLog[k] || 0);
+  m.weekQuiz = {...A.weekQuiz};
+  for (const [k, v] of Object.entries(B.weekQuiz)) { const o = m.weekQuiz[k]; m.weekQuiz[k] = !o ? v : {...v, best: Math.max(v.best, o.best)}; }
   return m;
 }
 

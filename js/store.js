@@ -1,6 +1,7 @@
 // The owner's data: settings, what was read, where reading stopped, notes.
 // Stage 1: kept on this phone (localStorage). Later (Firebase) the same object is synced to Firestore users/<uid> – keep it plain JSON.
 import {today} from './util.js';
+import {addArticle, grade} from './review.js';
 import {DOMAINS} from './domains.js';
 
 const KEY = 'dw_v1';
@@ -18,6 +19,8 @@ export const DEFAULTS = {
     basics: 60,           /* % of fundamentals vs. what changed */
     weights: Object.fromEntries(DOMAINS.map(d => [d.id, d.weight ?? 1])),
     quiz: true,
+    goalWeek: 5,          /* articles a week */
+    goalMonth: 20,        /* articles a month */
     theme: 'light', font: 'serif', size: 2, showEn: true,
   },
   read: {},   /* id → {at: 'YYYY-MM-DD', ts} */
@@ -25,6 +28,10 @@ export const DEFAULTS = {
   notes: {},  /* id → text */
   quiz: {},   /* id → {best, last, total, at, tries} */
   fav: {},    /* id → true */
+  cards: {},  /* '<id>#<i>' → {box, due, last} – flash-card reviews */
+  revLog: {}, /* day → cards reviewed */
+  weekQuiz: {}, /* Monday of the week → {best, last, total, at} */
+  badges: {}, /* badge id → day earned */
 };
 
 let S = load();
@@ -54,8 +61,8 @@ export const settings = () => S.settings;
 export const onChange = f => { subs.add(f); return () => subs.delete(f); };
 export function setSetting(k, v) { S.settings[k] = v; save(); }
 export function setWeight(id, w) { S.settings.weights = {...S.settings.weights, [id]: w}; save(); }
-export function markRead(id, on = true) {
-  if (on) S.read[id] = {at: today(), ts: Date.now()}; else delete S.read[id];
+export function markRead(id, on = true, nCards = 0) {
+  if (on) { S.read[id] = {at: today(), ts: Date.now()}; addArticle(S.cards, id, nCards); } else delete S.read[id];
   save();
 }
 export const isRead = id => !!S.read[id];
@@ -70,4 +77,21 @@ export function saveQuiz(id, score, total) {
   const q = S.quiz[id] || {best: 0, tries: 0};
   S.quiz[id] = {best: Math.max(q.best, score), last: score, total, at: today(), tries: q.tries + 1};
   save();
+}
+export function reviewCard(k, ok) {
+  if (!S.cards[k]) return;
+  S.cards[k] = grade(S.cards[k], ok);
+  const d = today(); S.revLog[d] = (S.revLog[d] || 0) + 1;
+  save();
+}
+export function saveWeekQuiz(mon, score, total) {
+  const q = S.weekQuiz[mon] || {best: 0};
+  S.weekQuiz[mon] = {best: Math.max(q.best, score), last: score, total, at: today()};
+  save();
+}
+/* returns the ids that are new */
+export function addBadges(ids) {
+  const nw = ids.filter(id => !S.badges[id]);
+  if (nw.length) { nw.forEach(id => { S.badges[id] = today(); }); save(); }
+  return nw;
 }

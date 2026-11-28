@@ -26,6 +26,8 @@ jobs:
         run: for f in js/*.js sw.js tests/*.mjs tools/*.mjs; do node --check "$f" || exit 1; done
       - name: Artykuły (format, licencje, indeks)
         run: node tests/articles.mjs
+      - name: Logika (seria dni, fiszki, plan dnia)
+        run: node tests/logic.mjs
       - name: Nowy numer wersji przy zmianie plików (sw.js CACHE)
         run: node tests/cache.mjs "${{ github.event.before || github.event.pull_request.base.sha }}"
       - name: Wszystkie ekrany jak na telefonie
