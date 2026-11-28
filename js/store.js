@@ -22,7 +22,9 @@ export const DEFAULTS = {
   },
   read: {},   /* id → {at: 'YYYY-MM-DD', ts} */
   pos: {},    /* id → scroll position 0..1 */
-  notes: {},  /* id → text (stage 2) */
+  notes: {},  /* id → text */
+  quiz: {},   /* id → {best, last, total, at, tries} */
+  fav: {},    /* id → true */
 };
 
 let S = load();
@@ -54,3 +56,13 @@ export function markRead(id, on = true) {
 export const isRead = id => !!S.read[id];
 export function setPos(id, f) { S.pos[id] = Math.round(f * 1000) / 1000; saveSoon(); }
 export const posOf = id => S.pos[id] || 0;
+export const noteOf = id => S.notes[id] || '';
+export function setNote(id, txt) { if (txt.trim()) S.notes[id] = txt; else delete S.notes[id]; saveSoon(); }
+export const isFav = id => !!S.fav[id];
+export function toggleFav(id) { if (S.fav[id]) delete S.fav[id]; else S.fav[id] = true; save(); return !!S.fav[id]; }
+export const quizOf = id => S.quiz[id] || null;
+export function saveQuiz(id, score, total) {
+  const q = S.quiz[id] || {best: 0, tries: 0};
+  S.quiz[id] = {best: Math.max(q.best, score), last: score, total, at: today(), tries: q.tries + 1};
+  save();
+}

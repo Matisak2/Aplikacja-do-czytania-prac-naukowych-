@@ -3,9 +3,10 @@ import {$, $$, esc, rich, today, hourNow, plDate, monday, DAYS_SHORT, plural, mi
 import {DOMAINS, domain, kind} from './domains.js';
 import * as store from './store.js';
 import {list, article, plan, warm, weekMarks} from './articles.js';
+import {quizCard} from './quiz.js';
 
 const app = $('#app');
-const VERSION = 'etap 1 · v1';
+const VERSION = 'etap 2 · v3';
 
 /* ---------- look (theme, text size, font) ---------- */
 function applyLook() {
@@ -39,7 +40,7 @@ const rowOf = a => {
   const r = store.isRead(a.id), d = domain(a.domain);
   return `<a class="row" href="#/a/${encodeURIComponent(a.id)}"><span class="ic" style="--h:${d.hue}">${d.icon}</span><span class="tx"><b>${esc(a.title)}</b>`
     + `<small>${esc(kind(a.kind).name)} · ${esc(d.name)} · ${a.minutes} min · ${esc(plDate(a.date, {day: 'numeric', month: 'short'}))}</small></span>`
-    + `<span class="st${r ? ' ok' : ''}">${r ? '✓' : '›'}</span></a>`;
+    + `<span class="st${r ? ' ok' : ''}">${store.isFav(a.id) ? '⭐ ' : ''}${store.noteOf(a.id) ? '📝 ' : ''}${r ? '✓' : '›'}</span></a>`;
 };
 
 function greeting() {
@@ -124,7 +125,9 @@ async function viewArticle(id) {
   const notes = (a.readerNotes || []).length
     ? `<section class="note warn"><b class="h">🧐 Czytaj krytycznie</b><ul>${a.readerNotes.map(x => `<li>${rich(x)}</li>`).join('')}</ul></section>` : '';
   const scope = a.scope && !a.scope.full ? `<section class="note info"><b class="h">✂️ Skrót artykułu</b>${rich(a.scope.text)}</section>` : '';
-  app.innerHTML = `<section class="card art-head" style="--h:${d.hue}">${chips(a)}<h1 class="atitle">${esc(a.title)}</h1><p class="otitle">${esc(a.titleOrig)}</p>`
+  const fav = store.isFav(a.id);
+  app.innerHTML = `<section class="card art-head" style="--h:${d.hue}">`
+    + `<button class="favb" id="favBtn" aria-pressed="${fav}" aria-label="Ulubione">${fav ? '★' : '☆'}</button>${chips(a)}<h1 class="atitle">${esc(a.title)}</h1><p class="otitle">${esc(a.titleOrig)}</p>`
     + `<div class="why"><b class="lbl">Dlaczego warto</b>${rich(a.why)}</div>`
     + `<div class="meta">${esc(src.authors || '')}<br><i>${esc(src.journal || '')}</i> ${esc(String(src.year || ''))}<br>${links}</div></section>`
     + scope + notes
@@ -132,7 +135,10 @@ async function viewArticle(id) {
     + `<section class="card sum"><h2>📌 Podsumowanie</h2>${listBox('🎯 Najważniejsze wnioski', a.keyPoints)}`
     + listBox('🩺 Co to zmienia w praktyce', a.practice) + listBox('⚠️ Bezpieczeństwo', a.safety) + '</section>'
     + `<button class="btn${done ? ' done' : ''}" id="readBtn">${done ? '✓ Przeczytane – cofnij oznaczenie' : '✓ Oznacz jako przeczytane'}</button>`
-    + `<p class="soon">🧩 Quiz (${(a.quiz || []).length} pytania) i fiszki do powtórek pojawią się w etapie 2.</p>`
+    + (store.settings().quiz ? '<section class="card quiz" id="quiz"></section>' : '')
+    + `<section class="card notes"><h2>📝 Moje notatki</h2><textarea id="note" rows="4" `
+    + `placeholder="Co chcesz zapamiętać? Co sprawdzić na oddziale?">${esc(store.noteOf(a.id))}</textarea>`
+    + `<p class="mini" id="noteSt">Zapisuje się samo.</p></section>`
     + `<section class="cite"><p><b>Źródło:</b> ${esc(src.citation || '')}</p><p><b>Licencja:</b> `
     + `<a href="${esc(a.license?.url || '#')}" target="_blank" rel="noopener">${esc(a.license?.name || '')}</a>. ${rich(a.license?.changes || '')}</p>`
     + `<p>Tłumaczenie przygotowała AI (Claude). Przy dawkach leków i decyzjach klinicznych sprawdzaj ChPL i aktualne wytyczne.</p></section>`;
@@ -141,10 +147,23 @@ async function viewArticle(id) {
     box.hidden = !on; btn.setAttribute('aria-pressed', String(on));
   }));
   $('#readBtn').addEventListener('click', () => {
-    const was = store.isRead(a.id);
+    const was = store.isRead(a.id), btn = $('#readBtn');
     store.markRead(a.id, !was);
-    if (!was) { toast('Brawo! Artykuł zaliczony 🎉'); setTimeout(() => { location.hash = '#/'; }, 700); } else viewArticle(id);
+    btn.classList.toggle('done', !was);
+    btn.textContent = !was ? '✓ Przeczytane – cofnij oznaczenie' : '✓ Oznacz jako przeczytane';
+    if (!was) {
+      toast('Brawo! Artykuł zaliczony 🎉 Teraz quiz');
+      if ($('#quiz')) setTimeout(() => $('#quiz').scrollIntoView({behavior: 'smooth', block: 'start'}), 500);
+    }
   });
+  if ($('#quiz')) quizCard($('#quiz'), a, () => { if (!store.isRead(a.id)) $('#readBtn').click(); });
+  $('#favBtn').addEventListener('click', e => {
+    const b = e.currentTarget, on = store.toggleFav(a.id);
+    b.textContent = on ? '★' : '☆'; b.setAttribute('aria-pressed', String(on));
+    toast(on ? 'Dodano do ulubionych ⭐' : 'Usunięto z ulubionych');
+  });
+  const note = $('#note');
+  note.addEventListener('input', () => { store.setNote(a.id, note.value); $('#noteSt').textContent = 'Zapisano ✓'; });
   /* reading progress: the bar at the top + where to continue next time */
   const bar = $('#bar'), fill = $('#bar i'); bar.hidden = false;
   const pos = store.posOf(a.id);
@@ -156,20 +175,32 @@ async function viewArticle(id) {
 }
 
 /* ---------- Archiwum ---------- */
-let filt = 'all';
+let filt = 'all', query = '', searchT = 0;
+/* search ignores case and Polish letters (ł → l, ą → a …) */
+const norm = t => String(t || '').toLowerCase().replace(/ł/g, 'l').normalize('NFD').replace(/\p{M}/gu, '');
 async function viewArchive() {
   header({title: 'Archiwum'}); tab('archive');
   const all = (await list()).filter(a => a.date <= today());
-  const F = [['all', 'Wszystkie'], ['unread', 'Nieprzeczytane'], ['podstawy', '🧱 Podstawy'], ['nowosci', '✨ Nowości'],
+  const F = [['all', 'Wszystkie'], ['unread', 'Nieprzeczytane'], ['fav', '⭐ Ulubione'], ['notes', '📝 Z notatkami'],
+    ['podstawy', '🧱 Podstawy'], ['nowosci', '✨ Nowości'],
     ...DOMAINS.filter(d => all.some(a => a.domain === d.id)).map(d => [d.id, d.icon + ' ' + d.name])];
-  const pick = a => filt === 'all' ? true : filt === 'unread' ? !store.isRead(a.id) : filt === a.kind || filt === a.domain;
-  const shown = all.filter(pick);
-  app.innerHTML = `<div class="seg" role="toolbar">${F.map(([k, l]) => `<button data-f="${k}" aria-pressed="${filt === k}">${esc(l)}</button>`).join('')}</div>`
+  const pick = a => filt === 'all' ? true : filt === 'unread' ? !store.isRead(a.id) : filt === 'fav' ? store.isFav(a.id)
+    : filt === 'notes' ? !!store.noteOf(a.id) : filt === a.kind || filt === a.domain;
+  const q = norm(query.trim());
+  const hit = a => !q || norm([a.title, a.titleOrig, a.why, domain(a.domain).name, store.noteOf(a.id)].join(' ')).includes(q);
+  const shown = all.filter(a => pick(a) && hit(a));
+  app.innerHTML = `<div class="search"><span>🔎</span><input type="search" id="q" placeholder="Szukaj: tytuł, temat, notatka…" `
+    + `value="${esc(query)}" aria-label="Szukaj w archiwum"></div><div class="seg" role="toolbar">${F.map(([k, l]) => `<button data-f="${k}" aria-pressed="${filt === k}">${esc(l)}</button>`).join('')}</div>`
     + (shown.length ? `<section class="card">${shown.map(rowOf).join('')}</section>`
       : '<section class="card empty"><div class="big">🗂️</div><p>Nic tu jeszcze nie ma.</p></section>')
     + `<p class="mini" style="text-align:center">${all.length} ${plural(all.length, 'artykuł', 'artykuły', 'artykułów')} · przeczytane: `
     + `${all.filter(a => store.isRead(a.id)).length}</p>`;
   $$('.seg button', app).forEach(b => b.addEventListener('click', () => { filt = b.dataset.f; viewArchive(); }));
+  const qi = $('#q');
+  qi.addEventListener('input', () => {
+    query = qi.value; clearTimeout(searchT);
+    searchT = setTimeout(async () => { await viewArchive(); const n = $('#q'); n.focus(); n.setSelectionRange(n.value.length, n.value.length); }, 250);
+  });
 }
 
 /* ---------- Postępy ---------- */
@@ -182,12 +213,16 @@ async function viewProgress() {
   const per = DOMAINS.map(x => ({...x, n: read.filter(a => a.domain === x.id).length})).filter(x => x.n).sort((a, b) => b.n - a.n);
   const mx = Math.max(1, ...per.map(x => x.n));
   const base = read.filter(a => a.kind === 'podstawy').length;
+  const qz = Object.values(d.quiz || {}), qs = qz.reduce((x, r) => x + r.best, 0), qt = qz.reduce((x, r) => x + r.total, 0);
   app.innerHTML = `<div class="stats"><div class="stat"><b>${read.length}</b><small>${plural(read.length, 'artykuł', 'artykuły', 'artykułów')}</small></div>`
     + `<div class="stat"><b>${mins}</b><small>minut lektury</small></div><div class="stat"><b>${wk}/7</b><small>dni w tym tygodniu</small></div></div>`
     + `<section class="card"><h2 style="margin:0 0 4px;font-size:16px">Dziedziny</h2>`
     + (per.length ? `<div class="bars">${per.map(x => `<div class="r"><span>${x.icon} ${esc(x.name)}</span><span class="t"><i style="width:${x.n / mx * 100}%"></i></span>`
       + `<span class="n">${x.n}</span></div>`).join('')}</div><p class="mini">Podstawy: ${base} · Nowości: ${read.length - base}</p>`
       : '<p class="mini">Tu zobaczysz, z czego czytasz najwięcej. Zacznij od artykułu dnia!</p>')
+    + `</section><section class="card"><h2 style="margin:0 0 4px;font-size:16px">🧩 Quizy</h2>`
+    + (qz.length ? `<p style="margin:0">Rozwiązane: <b>${qz.length}</b> · najlepsze wyniki łącznie: <b>${qs}/${qt}</b> (${Math.round(qs / qt * 100)}%)</p>`
+      : '<p class="mini" style="margin:0">Po każdym artykule czeka 5 pytań – tu zobaczysz swoje wyniki.</p>')
     + `</section><section class="card"><p style="margin:0">🔥 <b>Licznik dni z rzędu, cele tygodniowe i miesięczne oraz odznaki</b> dojdą w etapie 3.</p></section>`;
 }
 
@@ -225,7 +260,7 @@ function viewSettings() {
     + `Nowości: zmiany w wytycznych i ważne badania.</p>`
     + DOMAINS.map(d => `<div class="dom"><span>${d.icon} ${esc(d.name)}</span><div class="opts">`
       + W.map(([w, l]) => `<button data-w="${d.id}" data-wv="${w}" aria-pressed="${(s.weights[d.id] ?? 1) === w}">${l}</button>`).join('') + '</div></div>').join('')
-    + sw('quiz', 'Quiz po artykule', '5 pytań w stylu LEK-u (etap 2)') + '</section>'
+    + sw('quiz', 'Quiz po artykule', '5 pytań w stylu LEK-u z wyjaśnieniami') + '</section>'
     + `<section class="card set"><h2>🙂 O Tobie</h2><div class="it"><span>Jak się do Ciebie zwracać</span>`
     + `<input type="text" id="name" maxlength="24" placeholder="np. Mati" value="${esc(s.name)}"></div></section>`
     + `<p class="mini" style="text-align:center">Dawka Wiedzy · ${VERSION}<br>Artykuły z licencjami Creative Commons, przetłumaczone przez AI.</p>`;
@@ -269,7 +304,7 @@ async function route() {
   app.classList.remove('in'); void app.offsetWidth; app.classList.add('in');
   if (stopScroll) { stopScroll(); stopScroll = null; }
   document.body.classList.remove('reading');
-  $('#sheet').hidden = true;
+  $('#sheet').hidden = true; $('#toast').hidden = true;
   const h = decodeURIComponent(location.hash.slice(1) || '/');
   try {
     if (h.startsWith('/a/')) await viewArticle(h.slice(3));

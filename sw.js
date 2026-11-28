@@ -4,9 +4,9 @@
    CACHE must go up with every change of a SHELL file (the robot checks it – tests/cache.mjs).
    Articles (articles/*.json): network first, the last copy from the cache without internet (read on the tram).
    Fonts: cache first. */
-const CACHE = 'dawka-v2';
+const CACHE = 'dawka-v3';
 const SHELL = ['./', './index.html', './style.css', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png',
-  './apple-touch-icon.png', './js/app.js', './js/util.js', './js/domains.js', './js/store.js', './js/articles.js'];
+  './apple-touch-icon.png', './js/app.js', './js/util.js', './js/domains.js', './js/store.js', './js/articles.js', './js/quiz.js'];
 const SHELL_URLS = new Set(SHELL.map(u => new URL(u, self.location.href).pathname));
 const DATA = 'dawka-articles';
 

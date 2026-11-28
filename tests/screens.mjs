@@ -57,10 +57,39 @@ for (const theme of ['light', 'dark']) {
   await check(page, 'tabela', theme);
   await page.locator('.sum').scrollIntoViewIfNeeded();
   await check(page, 'podsumowanie', theme);
+  const id = decodeURIComponent(first.slice(4));
+  const saved = () => page.evaluate(() => JSON.parse(localStorage.getItem('dw_v1') || '{}'));
   await page.click('#readBtn');
-  await page.waitForFunction(() => location.hash === '#/', null, {timeout: 3000}).catch(() => problems.push(`[${theme}] po „przeczytane” nie wraca do Dziś`));
-  const read = await page.evaluate(id => !!JSON.parse(localStorage.getItem('dw_v1')).read[id], decodeURIComponent(first.slice(4)));
-  if (!read) problems.push(`[${theme}] artykuł nie został zapisany jako przeczytany`);
+  await page.waitForTimeout(300);
+  if (!(await saved()).read?.[id]) problems.push(`[${theme}] artykuł nie został zapisany jako przeczytany`);
+  /* quiz: answer all questions (always the first option), a result is saved */
+  await page.click('#quiz [data-go]');
+  for (let i = 0; i < 10 && await page.locator('#quiz .qo').count(); i++) {
+    await page.locator('#quiz .qo').first().click();
+    if (i === 0) { await page.locator('#quiz .qexp').scrollIntoViewIfNeeded(); await check(page, 'quiz', theme); }
+    await page.click('#quiz [data-next]');
+  }
+  await page.waitForSelector('#quiz .qres');
+  await check(page, 'quiz-wynik', theme);
+  const sv = await saved();
+  if (!sv.quiz?.[id]?.total) problems.push(`[${theme}] wynik quizu się nie zapisał`);
+  /* note + favourite */
+  await page.fill('#note', 'Sprawdzić normy kortyzolu w naszym laboratorium');
+  await page.click('#favBtn');
+  await page.waitForTimeout(600);
+  const sv2 = await saved();
+  if (!sv2.notes?.[id] || !sv2.fav?.[id]) problems.push(`[${theme}] notatka lub ulubione się nie zapisały`);
+  await page.locator('.notes').scrollIntoViewIfNeeded();
+  await check(page, 'notatki', theme);
+  /* archive search finds the article by its note (Polish letters ignored) */
+  await page.goto(url + '#/archiwum'); await page.waitForSelector('#q');
+  await page.fill('#q', 'laboratorium'); await page.waitForTimeout(500);
+  if (await page.locator('main .row').count() !== 1) problems.push(`[${theme}] wyszukiwanie po notatce nie działa`);
+  await page.fill('#q', 'nadcisnienie'); await page.waitForTimeout(500);
+  if (await page.locator('main .row').count() !== 1) problems.push(`[${theme}] wyszukiwanie bez polskich znaków nie działa`);
+  await check(page, 'szukaj', theme);
+  await page.fill('#q', ''); await page.waitForTimeout(400);
+  await page.goto(url + '#/');
   await page.waitForSelector('.today, .empty');
   await check(page, 'dzis-po', theme);
   for (const [hash, name] of [['#/archiwum', 'archiwum'], ['#/postepy', 'postepy'], ['#/ustawienia', 'ustawienia']]) {

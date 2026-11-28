@@ -17,11 +17,14 @@ Kolejny etap zaczynamy dopiero na wyraźną komendę Matiego. Po każdym etapie:
       Archiwum, Postępy (podstawowe), Ustawienia (wszystkie ustawienia planu dnia i treści, zapisywane na telefonie).
 - [x] 3 przykładowe artykuły przetłumaczone w całości/skrócie: nadnercza (podstawy), wyrostek (chirurgia), nadciśnienie ESC 2024 (nowości, skrót).
 - [x] Robot testów (artykuły, ekrany, wersja CACHE).
-- [ ] Publikacja na GitHub Pages (zgoda na `main` albo ustawienie Pages).
+- [x] Wysłane na gałąź roboczą. [ ] Publikacja na GitHub Pages (zgoda na `main` albo ustawienie Pages).
 - [ ] Firebase: Mati zakłada projekt → logowanie e-mail/hasło + Firestore (ustawienia i postępy w chmurze).
 
-## Etap 2 – czytnik, quiz, notatki, archiwum
-- Quiz po artykule (5 pytań, wyjaśnienia, wynik zapisany), notatki do artykułu, wyszukiwanie w archiwum, ulubione.
+## Etap 2 – czytnik, quiz, notatki, archiwum ✅
+- [x] Quiz po artykule: pytanie po pytaniu, od razu dobrze/źle + wyjaśnienie, wynik i najlepszy wynik zapisane; po quizie artykuł zaliczony.
+- [x] Notatki do artykułu (zapis automatyczny), ⭐ ulubione.
+- [x] Archiwum: wyszukiwarka (tytuł, temat, notatki; bez polskich znaków też działa), filtry Ulubione i Z notatkami.
+- [x] Postępy: wyniki quizów.
 
 ## Etap 3 – motywacja
 - Licznik dni z rzędu + dzień ochronny, cele tygodniowe i miesięczne, odznaki, statystyki; powtórki fiszek (1, 3, 7, 14, 30 dni).
