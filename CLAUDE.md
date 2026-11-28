@@ -1,0 +1,60 @@
+# Dawka Wiedzy – kontekst projektu dla Claude
+
+Aplikacja (PWA na telefon), która codziennie podsuwa właścicielowi **jeden artykuł naukowy z medycyny po polsku** i motywuje do przeczytania:
+licznik dni, przypomnienia, quiz, powtórki (fiszki), notatki, archiwum, cele.
+Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce być bardzo biegły w podstawach. **Nie programuje.**
+
+## Jak pracować z właścicielem
+- Pisz po polsku, prosto, krok po kroku („za rączkę”) przy każdej czynności technicznej.
+- Większe zmiany: najpierw krótki plan; **kolejny etap z `PLAN.md` zaczynaj dopiero na wyraźną komendę** („zaczynaj”).
+- Niczego nie twórz bez jego zgody (np. zaplanowanych zadań, projektów Firebase).
+- Estetyka jak w jego innych aplikacjach (Budżet M&W): delikatne pastele, zaokrąglone kształty, Nunito, czytelność.
+- Krótkie linie w kodzie (≤ ok. 200 znaków), komentarz w środku linii tylko `/* */`.
+
+## Architektura
+- Bez build stepu i frameworków. `index.html`, `style.css`, moduły ES w `js/`:
+  `app.js` (ekrany i nawigacja `#/`, `#/a/<id>`, `#/archiwum`, `#/postepy`, `#/ustawienia`), `articles.js` (wczytywanie artykułów, plan dnia),
+  `store.js` (ustawienia i postępy – na razie `localStorage` `dw_v1`; później Firestore `users/<uid>`), `domains.js` (dziedziny i rodzaje),
+  `util.js` (daty w Polsce, odmiana, escapowanie).
+- `sw.js`: offline. Pliki aplikacji (`SHELL`) zawsze komplet jednej wersji. **Przy każdej zmianie pliku z `SHELL` podbij `CACHE`** (`dawka-vN`) –
+  robot `tests/cache.mjs` to sprawdza. Artykuły (`articles/*.json`): najpierw sieć, bez internetu ostatnia kopia.
+- Artykuły to pliki w repozytorium: `articles/<data>-<slug>.json` + `articles/index.json` (budowany: `node tools/build-index.mjs`).
+  Repo jest publiczne – dlatego **tylko prace z licencją pozwalającą na tłumaczenie i udostępnianie** (niżej). Prywatne dane (postępy, notatki)
+  nigdy nie trafiają do repo – tylko telefon / Firebase.
+- Ikony: `python3 tools/icons.py`.
+
+## Format artykułu (`articles/<id>.json`)
+`id` = `YYYY-MM-DD-slug` (data = dzień, w którym artykuł jest „artykułem dnia”), `date`, `kind` (`podstawy` | `nowosci`), `domain` (id z `js/domains.js`),
+`minutes` (≈ słowa PL / 150), `long` (true = dłuższa lektura), `lek` (przydatne do LEK-u), `title` (PL), `titleOrig`, `why` (2–3 zdania „dlaczego warto”),
+`scope` `{full, text}` (pełny tekst czy skrót i co pominięto), `readerNotes` (lista: „Czytaj krytycznie” – nieścisłości, ograniczenia, różnice z wytycznymi,
+jednostki), `source` `{authors, journal, year, doi, pmid, pmcid, citation}`, `license` `{name, url, changes}`,
+`blocks` – tekst akapit po akapicie: `{t:'h'|'h3'|'p', pl, en}`, `{t:'ul'|'ol', pl:[…], en:[…]}`, `{t:'table', cap, head:[…], rows:[[…]], note}`;
+w tekście wolno `**pogrubienie**` i `_kursywa_`. `keyPoints`, `practice` („co to zmienia w praktyce”), `safety`,
+`quiz` (5 pytań w stylu LEK-u: `{q, options:[4], correct:0–3, explain}`), `cards` (6–8 fiszek `{front, back}`).
+Robot `node tests/articles.mjs` sprawdza wszystko powyżej.
+
+## 🤖 Cotygodniowy automat (etap 4) – jak przygotować artykuły
+Raz w tygodniu (noc sob→nd) zaplanowane zadanie Claude przygotowuje artykuły na 7 kolejnych dni. Zasady:
+1. **Źródła**: PubMed / PubMed Central (konektor PubMed). Najpierw artykuły przeglądowe, wytyczne i ich omówienia, przełomowe badania,
+   metaanalizy; także klasyki, jeśli nadal aktualne. Wolą renomowane czasopisma; prace jednego autora w słabszych czasopismach tylko z ramką krytyczną.
+2. **Licencja**: pełne tłumaczenie tylko dla CC BY, CC BY-SA, CC BY-NC, CC BY-NC-SA 4.0 lub CC0 (sprawdź `get_copyright_status`;
+   brak potwierdzonej licencji = nie publikuj). **Bez „ND”** (zakaz utworów zależnych). W `license.changes` opisz zmiany.
+3. **Proporcje**: domyślnie 60% podstaw / 40% nowości (ustawienie `basics`). Dziedziny wg wag z ustawień (chirurgia i POZ = „więcej”),
+   ginekologia i położnictwo tak, **psychiatria – nie**. Nastawienie na LEK i na to, co potrzebne każdemu lekarzowi.
+4. **Długość**: zgodnie z ustawieniem `minutes` (10/20/30; ok. 150 słów PL na minutę). Dłuższy tekst: przetłumacz najważniejsze rozdziały
+   i opisz skrót w `scope` – **albo**, gdy praca jest naprawdę wyjątkowo wartościowa, jako **dłuższa lektura** (`long: true`):
+   najwyżej `longPerWeek` (domyślnie 1, maks. 2) w tygodniu, najlepiej w `longDay` (domyślnie sobota).
+5. **Niedziela** (gdy `sundayQuiz`): bez nowego artykułu – quiz z tygodnia. Dni bez artykułu wg ustawienia `days`.
+6. **Tłumaczenie**: wierne, pełne zdania, poprawna polska terminologia medyczna (przy pierwszym użyciu angielski termin w nawiasie, np.
+   „odsetek negatywnych appendektomii (ang. _negative appendectomy rate_, NAR)”). Liczby, dawki, jednostki i progi **dokładnie jak w oryginale**
+   (polski zapis: przecinek dziesiętny). Cudzysłowy polskie „…”. Pomijamy bibliografię i numery odnośników. Ryciny opisujemy słownie.
+7. **Dodatki**: „Dlaczego warto”, „Czytaj krytycznie” (nieścisłości, różnice z aktualnymi wytycznymi ESC/ESH/KDIGO/PTD itd., jednostki w Polsce),
+   wnioski, praktyka, bezpieczeństwo, 5 pytań, 6–8 fiszek.
+8. Po dodaniu: `node tools/build-index.mjs`, `node tests/articles.mjs`, commit i push.
+
+## Testowanie
+- `node tests/articles.mjs` – format, licencje, czas czytania, zgodność indeksu, maks. 2 długie artykuły w tygodniu.
+- `node tests/screens.mjs` – wszystkie ekrany w niewidocznej przeglądarce jak na telefonie (jasny i ciemny motyw): błędy JS, nic poza ekranem,
+  przycisk EN, „przeczytane”, zapis ustawień. Zrzuty: `SHOTS=<katalog> node tests/screens.mjs`.
+- `node tests/cache.mjs <commit przed zmianą>` – podbity `CACHE` w `sw.js` przy zmianie plików aplikacji.
+- Robot `.github/workflows/test.yml` uruchamia to przy każdym push.

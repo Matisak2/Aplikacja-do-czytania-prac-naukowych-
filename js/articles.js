@@ -1,0 +1,41 @@
+// Articles live in articles/: index.json (the list with dates) + one JSON file per article (format: CLAUDE.md → „Format artykułu”).
+import {addDays} from './util.js';
+
+let IDX = null;
+const cache = new Map();
+
+export async function list() {
+  if (!IDX) {
+    const r = await fetch('articles/index.json', {cache: 'no-cache'});
+    if (!r.ok) throw new Error('index ' + r.status);
+    IDX = ((await r.json()).articles || []).slice().sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
+  }
+  return IDX;
+}
+export async function article(id) {
+  if (!cache.has(id)) {
+    const r = await fetch(`articles/${encodeURIComponent(id)}.json`);
+    if (!r.ok) throw new Error(id + ' ' + r.status);
+    cache.set(id, await r.json());
+  }
+  return cache.get(id);
+}
+/* keep the next articles on the phone (the service worker stores what was fetched) – for reading without internet */
+export function warm(ids) { ids.forEach(id => { article(id).catch(() => {}); }); }
+
+/* What the „Dziś” screen shows. today = the article dated today (or, when there is none, the newest unread one);
+   backlog („Zaległe”) = older unread ones, at most 3 (older ones wait quietly in the archive). */
+export function plan(all, read, day) {
+  const due = all.filter(a => a.date <= day);
+  const dated = due.find(a => a.date === day) || null;
+  const unread = due.filter(a => !read[a.id]);
+  const main = dated || unread[0] || null;
+  const backlog = unread.filter(a => a !== main).slice(0, 3);
+  const next = all.filter(a => a.date > day).sort((a, b) => a.date.localeCompare(b.date))[0] || null;
+  return {main, dated: !!dated, backlog, next, more: Math.max(0, unread.filter(a => a !== main).length - 3)};
+}
+/* Monday..Sunday of the week of `day`, each with: read anything that day? */
+export function weekMarks(read, mon) {
+  const days = new Set(Object.values(read).map(r => r.at));
+  return Array.from({length: 7}, (_, i) => { const d = addDays(mon, i); return {d, on: days.has(d)}; });
+}

@@ -1,0 +1,56 @@
+// The owner's data: settings, what was read, where reading stopped, notes.
+// Stage 1: kept on this phone (localStorage). Later (Firebase) the same object is synced to Firestore users/<uid> – keep it plain JSON.
+import {today} from './util.js';
+import {DOMAINS} from './domains.js';
+
+const KEY = 'dw_v1';
+export const DEFAULTS = {
+  settings: {
+    name: '',
+    minutes: 30,          /* daily reading time: 10 / 20 / 30 */
+    pushAt: '06:30',      /* the article of the day (notification) */
+    remindOn: true,
+    remindAt: '20:30',    /* evening reminder when not read yet */
+    days: [1, 2, 3, 4, 5, 6, 0],
+    sundayQuiz: true,     /* Sunday = weekly review quiz instead of a new article */
+    longPerWeek: 1,       /* longer reads (above the daily time) – at most 0/1/2 a week */
+    longDay: 6,           /* preferred day for a longer read (6 = Saturday) */
+    basics: 60,           /* % of fundamentals vs. what changed */
+    weights: Object.fromEntries(DOMAINS.map(d => [d.id, d.weight ?? 1])),
+    quiz: true,
+    theme: 'light', font: 'serif', size: 2, showEn: true,
+  },
+  read: {},   /* id → {at: 'YYYY-MM-DD', ts} */
+  pos: {},    /* id → scroll position 0..1 */
+  notes: {},  /* id → text (stage 2) */
+};
+
+let S = load();
+const subs = new Set();
+
+function load() {
+  let x = null;
+  try { x = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { x = null; }
+  const d = structuredClone(DEFAULTS);
+  if (!x || typeof x !== 'object') return d;
+  return {...d, ...x, settings: {...d.settings, ...(x.settings || {}), weights: {...d.settings.weights, ...(x.settings?.weights || {})}}};
+}
+function save() {
+  try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* private mode – the app still works for this visit */ }
+  subs.forEach(f => f(S));
+}
+let t = 0;
+const saveSoon = () => { clearTimeout(t); t = setTimeout(save, 400); };
+
+export const data = () => S;
+export const settings = () => S.settings;
+export const onChange = f => { subs.add(f); return () => subs.delete(f); };
+export function setSetting(k, v) { S.settings[k] = v; save(); }
+export function setWeight(id, w) { S.settings.weights = {...S.settings.weights, [id]: w}; save(); }
+export function markRead(id, on = true) {
+  if (on) S.read[id] = {at: today(), ts: Date.now()}; else delete S.read[id];
+  save();
+}
+export const isRead = id => !!S.read[id];
+export function setPos(id, f) { S.pos[id] = Math.round(f * 1000) / 1000; saveSoon(); }
+export const posOf = id => S.pos[id] || 0;

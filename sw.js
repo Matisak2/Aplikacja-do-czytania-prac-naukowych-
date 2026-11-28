@@ -1,0 +1,88 @@
+/* Dawka Wiedzy – service worker: the app opens without internet and an update never mixes old and new files.
+   App files (SHELL): always the complete set of one version from this cache. A new version = a new CACHE name: the new worker
+   downloads the WHOLE set first (one failed file = the install fails and the old version stays), then takes over.
+   CACHE must go up with every change of a SHELL file (the robot checks it – tests/cache.mjs).
+   Articles (articles/*.json): network first, the last copy from the cache without internet (read on the tram).
+   Fonts: cache first. */
+const CACHE = 'dawka-v2';
+const SHELL = ['./', './index.html', './style.css', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png',
+  './apple-touch-icon.png', './js/app.js', './js/util.js', './js/domains.js', './js/store.js', './js/articles.js'];
+const SHELL_URLS = new Set(SHELL.map(u => new URL(u, self.location.href).pathname));
+const DATA = 'dawka-articles';
+
+self.addEventListener('install', e => {
+  e.waitUntil((async () => {
+    const c = await caches.open(CACHE);
+    await c.addAll(SHELL.map(u => new Request(u, {cache: 'reload'})));
+    self.skipWaiting();
+  })());
+});
+
+self.addEventListener('activate', e => {
+  e.waitUntil((async () => {
+    for (const k of await caches.keys()) if (k !== CACHE && k !== DATA) await caches.delete(k);
+    await self.clients.claim();
+  })());
+});
+
+async function shellFirst(req, key) {
+  const c = await caches.open(CACHE);
+  const hit = await c.match(key, {ignoreSearch: true}) || (key === './index.html' && await c.match('./'));
+  return hit || networkFirst(req, CACHE);
+}
+
+async function networkFirst(req, name) {
+  const c = await caches.open(name);
+  try {
+    const ctl = new AbortController();
+    const t = setTimeout(() => ctl.abort(), 6000);
+    const res = await fetch(req, {signal: ctl.signal, cache: 'no-cache'});
+    clearTimeout(t);
+    if (res.ok) await c.put(req, res.clone());
+    return res;
+  } catch (err) {
+    return (await c.match(req, {ignoreSearch: true})) || Response.error();
+  }
+}
+
+async function cacheFirst(req) {
+  const c = await caches.open(CACHE);
+  const hit = await c.match(req);
+  if (hit) return hit;
+  const res = await fetch(req);
+  if (res.ok) await c.put(req, res.clone());
+  return res;
+}
+
+self.addEventListener('fetch', e => {
+  const req = e.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (req.mode === 'navigate' || (url.origin === location.origin && /\/(index\.html)?$/.test(url.pathname))) {
+    e.respondWith(shellFirst(req, './index.html'));
+  } else if (url.origin === location.origin && url.pathname.includes('/articles/')) {
+    e.respondWith(networkFirst(req, DATA));
+  } else if (url.origin === location.origin) {
+    e.respondWith(SHELL_URLS.has(url.pathname) ? shellFirst(req, req) : networkFirst(req, CACHE));
+  } else if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com') {
+    e.respondWith(cacheFirst(req));
+  }
+});
+
+/* 🔔 notifications from the automat (stage 4): show them; a tap opens the app at the right place */
+self.addEventListener('push', e => {
+  let d = {};
+  try { d = e.data ? e.data.json() : {}; } catch (err) { d = {body: e.data ? e.data.text() : ''}; }
+  e.waitUntil(self.registration.showNotification(d.title || 'Dawka Wiedzy', {
+    body: d.body || '', icon: './icon-192.png', badge: './icon-192.png', tag: d.tag || 'dawka', renotify: true, data: {url: d.url || './'}
+  }));
+});
+self.addEventListener('notificationclick', e => {
+  e.notification.close();
+  const url = new URL((e.notification.data && e.notification.data.url) || './', self.registration.scope).href;
+  e.waitUntil((async () => {
+    const all = await self.clients.matchAll({type: 'window', includeUncontrolled: true});
+    for (const c of all) if (c.url.startsWith(self.registration.scope)) { await c.navigate(url).catch(() => {}); return c.focus(); }
+    return self.clients.openWindow(url);
+  })());
+});

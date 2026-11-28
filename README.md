@@ -1,1 +1,11 @@
-# Aplikacja-do-czytania-prac-naukowych-
+# Dawka Wiedzy
+
+Codziennie jeden artykuł naukowy z medycyny – przetłumaczony na polski, z podsumowaniem, uwagami „Czytaj krytycznie”, quizem i fiszkami.
+Aplikacja na telefon (PWA) bez frameworków; artykuły w `articles/`.
+
+- Opis architektury, formatu artykułów i zasad doboru: `CLAUDE.md`; plan etapów: `PLAN.md`.
+- Testy: `node tests/articles.mjs`, `node tests/screens.mjs`, `node tests/cache.mjs <commit>`.
+- Nowy artykuł: plik `articles/<data>-<slug>.json`, potem `node tools/build-index.mjs`.
+
+Artykuły pochodzą z PubMed Central i są udostępniane na licencjach Creative Commons podanych przy każdym z nich (autorzy, źródło i zakres zmian
+w stopce artykułu). Tłumaczenia przygotowuje AI (Claude) – przy decyzjach klinicznych sprawdzaj ChPL i aktualne wytyczne.

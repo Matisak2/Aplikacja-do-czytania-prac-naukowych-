@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dawka Wiedzy</title>
+<meta name="description" content="Codziennie jeden artykuł naukowy z medycyny – po polsku, z quizem i powtórkami.">
+<meta name="theme-color" content="#e6f4f1">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Dawka Wiedzy">
+<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- crossorigin: the service worker can keep the fonts for offline reading -->
+<link rel="stylesheet" crossorigin
+  href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,700;1,7..72,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="light" data-size="2" data-font="serif">
+<div id="bar" class="readbar" hidden><i></i></div>
+<header class="top">
+  <div class="in gut">
+    <button id="back" class="hb" aria-label="Wróć" hidden>‹</button>
+    <div class="ttl"><b id="ttl">Dawka Wiedzy</b><small id="sub"></small></div>
+    <button id="aa" class="hb sm" aria-label="Wygląd tekstu" hidden>Aa</button>
+  </div>
+</header>
+<main id="app" class="gut" aria-live="polite"><p class="mini">Ładowanie…</p></main>
+<nav class="tabs" aria-label="Zakładki">
+  <a href="#/" data-tab="home"><span>📖</span>Dziś</a>
+  <a href="#/archiwum" data-tab="archive"><span>🗂️</span>Archiwum</a>
+  <a href="#/postepy" data-tab="progress"><span>📈</span>Postępy</a>
+  <a href="#/ustawienia" data-tab="settings"><span>⚙️</span>Ustawienia</a>
+</nav>
+<div id="sheet" class="sheet" hidden></div>
+<div id="toast" class="toast" hidden></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

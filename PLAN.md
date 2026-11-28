@@ -1,0 +1,34 @@
+# Plan budowy – Dawka Wiedzy
+
+Kolejny etap zaczynamy dopiero na wyraźną komendę Matiego. Po każdym etapie: pokazać efekt na telefonie.
+
+## Ustalenia z właścicielem
+- Stażysta, LEK; do 30 min dziennie; tłumaczenia **poprawne, po polsku**; tylko dla Matiego.
+- Dziedziny: interna (kardiologia, diabetologia, endokrynologia, nefrologia, gastroenterologia, pulmonologia), choroby zakaźne, medycyna ratunkowa,
+  farmakologia kliniczna, pediatria, neurologia, geriatria, **ginekologia i położnictwo**, **chirurgia i POZ (więcej)**. **Bez psychiatrii.**
+- Proporcje: 60% podstaw / 40% nowości (suwak). Dobór przez AI z uzasadnieniem; klasyki, jeśli wciąż aktualne.
+- **Dłuższe lektury** (ponad dzienny czas): tylko gdy naprawdę warto, domyślnie 1× w tygodniu (maks. 2), najlepiej w sobotę.
+- Godziny: artykuł 6:30, przypomnienie 20:30 (do zmiany). Niedziela = quiz z tygodnia. Zaległe maks. 3, 1 dzień ochronny w tygodniu.
+- Tylko powiadomienia w aplikacji (bez maili). Koszty: **opcja A** – przez subskrypcję Claude (zaplanowane zadanie), 0 zł dodatkowo.
+- Firebase: **osobny, trzeci projekt** (obok Budżetu i Kalendarza), darmowy plan.
+
+## Etap 1 – szkielet ✅ (czeka na ocenę Matiego)
+- [x] Aplikacja PWA: Dziś, czytnik artykułu (przycisk EN przy akapicie, postęp czytania, powrót w to samo miejsce, wygląd tekstu Aa),
+      Archiwum, Postępy (podstawowe), Ustawienia (wszystkie ustawienia planu dnia i treści, zapisywane na telefonie).
+- [x] 3 przykładowe artykuły przetłumaczone w całości/skrócie: nadnercza (podstawy), wyrostek (chirurgia), nadciśnienie ESC 2024 (nowości, skrót).
+- [x] Robot testów (artykuły, ekrany, wersja CACHE).
+- [ ] Publikacja na GitHub Pages (zgoda na `main` albo ustawienie Pages).
+- [ ] Firebase: Mati zakłada projekt → logowanie e-mail/hasło + Firestore (ustawienia i postępy w chmurze).
+
+## Etap 2 – czytnik, quiz, notatki, archiwum
+- Quiz po artykule (5 pytań, wyjaśnienia, wynik zapisany), notatki do artykułu, wyszukiwanie w archiwum, ulubione.
+
+## Etap 3 – motywacja
+- Licznik dni z rzędu + dzień ochronny, cele tygodniowe i miesięczne, odznaki, statystyki; powtórki fiszek (1, 3, 7, 14, 30 dni).
+
+## Etap 4 – automaty
+- Cotygodniowe zaplanowane zadanie Claude (noc sob→nd): 7 artykułów naprzód wg zasad z `CLAUDE.md` i ustawień z Firebase.
+- Powiadomienia push (GitHub Actions + Web Push, jak w Budżecie): rano artykuł, wieczorem przypomnienie, tylko gdy nieprzeczytany.
+- Niedzielny quiz z tygodnia.
+
+## Etap 5 – testy i dopracowanie

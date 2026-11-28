@@ -1,0 +1,10 @@
+{
+  "name": "dawka-wiedzy",
+  "private": true,
+  "type": "module",
+  "description": "Codziennie jeden artykuł naukowy z medycyny – po polsku. Bez build stepu; ten plik jest tylko dla testów (Node).",
+  "scripts": {
+    "test": "node tests/articles.mjs && node tests/screens.mjs",
+    "index": "node tools/build-index.mjs"
+  }
+}

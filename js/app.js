@@ -1,0 +1,302 @@
+// Dawka Wiedzy – screens and navigation (hash router): #/ Dziś, #/a/<id> article, #/archiwum, #/postepy, #/ustawienia.
+import {$, $$, esc, rich, today, hourNow, plDate, monday, DAYS_SHORT, plural, minutes} from './util.js';
+import {DOMAINS, domain, kind} from './domains.js';
+import * as store from './store.js';
+import {list, article, plan, warm, weekMarks} from './articles.js';
+
+const app = $('#app');
+const VERSION = 'etap 1 · v1';
+
+/* ---------- look (theme, text size, font) ---------- */
+function applyLook() {
+  const s = store.settings(), b = document.body;
+  b.dataset.theme = s.theme; b.dataset.size = String(s.size); b.dataset.font = s.font;
+  b.classList.toggle('noen', !s.showEn);
+  const meta = document.querySelector('meta[name=theme-color]');
+  if (meta) meta.content = getComputedStyle(b).getPropertyValue('--head').trim() || '#e6f4f1';
+}
+
+function toast(msg) {
+  const t = $('#toast'); t.textContent = msg; t.hidden = false;
+  clearTimeout(toast.h); toast.h = setTimeout(() => { t.hidden = true; }, 2600);
+}
+
+function header({title = 'Dawka Wiedzy', sub = '', back = false, aa = false} = {}) {
+  $('#ttl').textContent = title; $('#sub').textContent = sub;
+  $('#back').hidden = !back; $('#aa').hidden = !aa;
+}
+function tab(name) {
+  $$('.tabs a').forEach(a => { if (a.dataset.tab === name) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+}
+
+const chips = (a, extra = '') => {
+  const k = kind(a.kind), d = domain(a.domain);
+  return `<div class="chips"><span class="chip ${k.cls}">${k.icon} ${esc(k.name)}</span>`
+    + `<span class="chip dom" style="--h:${d.hue}">${d.icon} ${esc(d.name)}</span><span class="chip">⏱️ ${a.minutes} min</span>`
+    + (a.long ? '<span class="chip long">⏳ Dłuższa lektura</span>' : '') + extra + '</div>';
+};
+const rowOf = a => {
+  const r = store.isRead(a.id), d = domain(a.domain);
+  return `<a class="row" href="#/a/${encodeURIComponent(a.id)}"><span class="ic" style="--h:${d.hue}">${d.icon}</span><span class="tx"><b>${esc(a.title)}</b>`
+    + `<small>${esc(kind(a.kind).name)} · ${esc(d.name)} · ${a.minutes} min · ${esc(plDate(a.date, {day: 'numeric', month: 'short'}))}</small></span>`
+    + `<span class="st${r ? ' ok' : ''}">${r ? '✓' : '›'}</span></a>`;
+};
+
+function greeting() {
+  const h = hourNow(), n = store.settings().name.trim();
+  const g = h < 5 ? 'Dobrej nocy' : h < 11 ? 'Dzień dobry' : h < 18 ? 'Cześć' : 'Dobry wieczór';
+  return n ? `${g}, ${esc(n)}!` : `${g}!`;
+}
+
+/* ---------- Dziś ---------- */
+async function viewHome() {
+  header({sub: plDate(today())}); tab('home');
+  const all = await list(), day = today(), d = store.data();
+  const p = plan(all, d.read, day);
+  warm([p.main, ...p.backlog].filter(Boolean).map(a => a.id));
+  const wk = weekMarks(d.read, monday(day));
+  const readWeek = wk.filter(x => x.on).length;
+  let main = '';
+  if (p.main) {
+    const a = p.main, done = store.isRead(a.id), pos = store.posOf(a.id);
+    const lbl = done ? 'Przeczytane ✓ – otwórz ponownie' : pos > 0.03 ? `Czytaj dalej (${Math.round(pos * 100)}%)` : 'Czytaj';
+    main = `<section class="card today" style="--h:${domain(a.domain).hue}">${chips(a, done ? '<span class="chip ok">✓ Przeczytane</span>' : '')}`
+      + `<div class="eyebrow">${p.dated ? '☀️ Artykuł dnia' : '📌 Na dziś proponuję'}</div>`
+      + `<h2 class="atitle">${esc(a.title)}</h2><p class="otitle">${esc(a.titleOrig)}</p>`
+      + `<div class="why"><b class="lbl">Dlaczego warto</b>${rich(a.why || '')}</div>`
+      + `<a class="btn${done ? ' done' : ''}" href="#/a/${encodeURIComponent(a.id)}">${lbl}</a></section>`;
+  } else {
+    main = `<section class="card empty"><div class="big">🌿</div><p><b>Na dziś wszystko przeczytane.</b></p>`
+      + `<p>${p.next ? `Kolejny artykuł: ${esc(plDate(p.next.date))}.` : 'Nowe artykuły przygotuje cotygodniowy automat (etap 4).'}</p></section>`;
+  }
+  const back = p.backlog.length ? `<div class="h2">Zaległe</div><section class="card">${p.backlog.map(rowOf).join('')}`
+    + (p.more ? `<p class="mini">…i ${p.more} ${plural(p.more, 'starszy', 'starsze', 'starszych')} w Archiwum – bez presji.</p>` : '') + '</section>' : '';
+  const week = `<div class="h2">Ten tydzień</div><section class="card"><div class="week">`
+    + wk.map(x => `<div>${DAYS_SHORT[new Date(x.d + 'T12:00:00Z').getUTCDay()]}<i class="${x.on ? 'on' : ''}${x.d === day ? ' now' : ''}">${x.on ? '✓' : ''}</i></div>`).join('')
+    + `</div><p class="mini" style="margin:10px 0 0;text-align:center">${readWeek ? `W tym tygodniu: ${readWeek} ${plural(readWeek, 'dzień', 'dni', 'dni')} z lekturą. Tak trzymaj!`
+      : 'Zacznij tydzień od jednego artykułu – reszta pójdzie łatwiej.'}</p></section>`;
+  app.innerHTML = `<section class="hello"><h1>${greeting()}</h1><p>Twoja dawka wiedzy na dziś 💊</p>`
+    + (readWeek ? `<span class="pill">✓ ${readWeek}/7 w tym tygodniu</span>` : '') + `</section>${main}${back}${week}`;
+}
+
+/* ---------- Artykuł ---------- */
+function blockHtml(b, i) {
+  const en = b.en && (Array.isArray(b.en) ? b.en.length : true);
+  const enBtn = en ? `<button class="enb" data-en="${i}" aria-pressed="false" aria-label="Pokaż oryginał akapitu">EN</button>` : '';
+  const enBox = txt => `<div class="en" id="en${i}" hidden>${txt}</div>`;
+  switch (b.t) {
+    case 'h': return `<h2>${rich(b.pl)}${enBtn}</h2>${en ? enBox(rich(b.en)) : ''}`;
+    case 'h3': return `<h3>${rich(b.pl)}${enBtn}</h3>${en ? enBox(rich(b.en)) : ''}`;
+    case 'p': return `<p>${rich(b.pl)}${enBtn}</p>${en ? enBox(rich(b.en)) : ''}`;
+    case 'ul': case 'ol': {
+      const items = b.pl.map(x => `<li>${rich(x)}</li>`).join('');
+      return `<${b.t}>${items}</${b.t}>${en ? `<p style="margin:-.3em 0 .4em;text-align:right">${enBtn}</p>`
+        + enBox(`<${b.t}>${b.en.map(x => `<li>${rich(x)}</li>`).join('')}</${b.t}>`) : ''}`;
+    }
+    case 'table': {
+      const head = b.head ? `<thead><tr>${b.head.map(h => `<th>${rich(h)}</th>`).join('')}</tr></thead>` : '';
+      const rows = b.rows.map(r => `<tr>${r.map(c => `<td>${rich(c)}</td>`).join('')}</tr>`).join('');
+      return `<div class="tw"><table>${b.cap ? `<caption>${rich(b.cap)}</caption>` : ''}${head}<tbody>${rows}</tbody></table></div>`
+        + (b.note ? `<p class="tnote">${rich(b.note)}</p>` : '');
+    }
+    default: return '';
+  }
+}
+const listBox = (title, items, cls = '') => items?.length
+  ? `<h3>${title}</h3><ul class="${cls}">${items.map(x => `<li>${rich(x)}</li>`).join('')}</ul>` : '';
+
+let stopScroll = null;
+async function viewArticle(id) {
+  header({title: 'Artykuł', back: true, aa: true}); tab('');
+  document.body.classList.add('reading');
+  app.innerHTML = '<p class="mini">Ładowanie artykułu…</p>';
+  let a;
+  try { a = await article(id); } catch (e) {
+    app.innerHTML = `<section class="card empty"><div class="big">📡</div><p>Nie udało się wczytać artykułu. Sprawdź internet i spróbuj ponownie.</p></section>`;
+    return;
+  }
+  const d = domain(a.domain), done = store.isRead(a.id);
+  header({title: d.icon + ' ' + d.name, sub: `${a.minutes} min · ${kind(a.kind).name}`, back: true, aa: true});
+  const src = a.source || {};
+  const links = [src.doi && `<a href="https://doi.org/${esc(src.doi)}" target="_blank" rel="noopener">DOI</a>`,
+    src.pmcid && `<a href="https://pmc.ncbi.nlm.nih.gov/articles/${esc(src.pmcid)}/" target="_blank" rel="noopener">PMC (oryginał)</a>`,
+    src.pmid && `<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(src.pmid)}/" target="_blank" rel="noopener">PubMed</a>`].filter(Boolean).join(' · ');
+  const notes = (a.readerNotes || []).length
+    ? `<section class="note warn"><b class="h">🧐 Czytaj krytycznie</b><ul>${a.readerNotes.map(x => `<li>${rich(x)}</li>`).join('')}</ul></section>` : '';
+  const scope = a.scope && !a.scope.full ? `<section class="note info"><b class="h">✂️ Skrót artykułu</b>${rich(a.scope.text)}</section>` : '';
+  app.innerHTML = `<section class="card art-head" style="--h:${d.hue}">${chips(a)}<h1 class="atitle">${esc(a.title)}</h1><p class="otitle">${esc(a.titleOrig)}</p>`
+    + `<div class="why"><b class="lbl">Dlaczego warto</b>${rich(a.why)}</div>`
+    + `<div class="meta">${esc(src.authors || '')}<br><i>${esc(src.journal || '')}</i> ${esc(String(src.year || ''))}<br>${links}</div></section>`
+    + scope + notes
+    + `<article class="prose" id="prose">${a.blocks.map(blockHtml).join('')}</article>`
+    + `<section class="card sum"><h2>📌 Podsumowanie</h2>${listBox('🎯 Najważniejsze wnioski', a.keyPoints)}`
+    + listBox('🩺 Co to zmienia w praktyce', a.practice) + listBox('⚠️ Bezpieczeństwo', a.safety) + '</section>'
+    + `<button class="btn${done ? ' done' : ''}" id="readBtn">${done ? '✓ Przeczytane – cofnij oznaczenie' : '✓ Oznacz jako przeczytane'}</button>`
+    + `<p class="soon">🧩 Quiz (${(a.quiz || []).length} pytania) i fiszki do powtórek pojawią się w etapie 2.</p>`
+    + `<section class="cite"><p><b>Źródło:</b> ${esc(src.citation || '')}</p><p><b>Licencja:</b> `
+    + `<a href="${esc(a.license?.url || '#')}" target="_blank" rel="noopener">${esc(a.license?.name || '')}</a>. ${rich(a.license?.changes || '')}</p>`
+    + `<p>Tłumaczenie przygotowała AI (Claude). Przy dawkach leków i decyzjach klinicznych sprawdzaj ChPL i aktualne wytyczne.</p></section>`;
+  $$('.enb', app).forEach(btn => btn.addEventListener('click', () => {
+    const box = $('#en' + btn.dataset.en), on = box.hidden;
+    box.hidden = !on; btn.setAttribute('aria-pressed', String(on));
+  }));
+  $('#readBtn').addEventListener('click', () => {
+    const was = store.isRead(a.id);
+    store.markRead(a.id, !was);
+    if (!was) { toast('Brawo! Artykuł zaliczony 🎉'); setTimeout(() => { location.hash = '#/'; }, 700); } else viewArticle(id);
+  });
+  /* reading progress: the bar at the top + where to continue next time */
+  const bar = $('#bar'), fill = $('#bar i'); bar.hidden = false;
+  const pos = store.posOf(a.id);
+  const total = () => Math.max(1, document.documentElement.scrollHeight - innerHeight);
+  requestAnimationFrame(() => { if (pos > 0.03 && pos < 0.98) { scrollTo(0, pos * total()); toast('Wracasz tam, gdzie skończyłeś'); } else scrollTo(0, 0); });
+  const onScroll = () => { const f = Math.min(1, scrollY / total()); fill.style.width = (f * 100).toFixed(1) + '%'; store.setPos(a.id, f); };
+  addEventListener('scroll', onScroll, {passive: true});
+  stopScroll = () => { removeEventListener('scroll', onScroll); bar.hidden = true; fill.style.width = '0'; };
+}
+
+/* ---------- Archiwum ---------- */
+let filt = 'all';
+async function viewArchive() {
+  header({title: 'Archiwum'}); tab('archive');
+  const all = (await list()).filter(a => a.date <= today());
+  const F = [['all', 'Wszystkie'], ['unread', 'Nieprzeczytane'], ['podstawy', '🧱 Podstawy'], ['nowosci', '✨ Nowości'],
+    ...DOMAINS.filter(d => all.some(a => a.domain === d.id)).map(d => [d.id, d.icon + ' ' + d.name])];
+  const pick = a => filt === 'all' ? true : filt === 'unread' ? !store.isRead(a.id) : filt === a.kind || filt === a.domain;
+  const shown = all.filter(pick);
+  app.innerHTML = `<div class="seg" role="toolbar">${F.map(([k, l]) => `<button data-f="${k}" aria-pressed="${filt === k}">${esc(l)}</button>`).join('')}</div>`
+    + (shown.length ? `<section class="card">${shown.map(rowOf).join('')}</section>`
+      : '<section class="card empty"><div class="big">🗂️</div><p>Nic tu jeszcze nie ma.</p></section>')
+    + `<p class="mini" style="text-align:center">${all.length} ${plural(all.length, 'artykuł', 'artykuły', 'artykułów')} · przeczytane: `
+    + `${all.filter(a => store.isRead(a.id)).length}</p>`;
+  $$('.seg button', app).forEach(b => b.addEventListener('click', () => { filt = b.dataset.f; viewArchive(); }));
+}
+
+/* ---------- Postępy ---------- */
+async function viewProgress() {
+  header({title: 'Postępy'}); tab('progress');
+  const all = await list(), d = store.data();
+  const read = all.filter(a => d.read[a.id]);
+  const mins = read.reduce((s, a) => s + (a.minutes || 0), 0);
+  const wk = weekMarks(d.read, monday(today())).filter(x => x.on).length;
+  const per = DOMAINS.map(x => ({...x, n: read.filter(a => a.domain === x.id).length})).filter(x => x.n).sort((a, b) => b.n - a.n);
+  const mx = Math.max(1, ...per.map(x => x.n));
+  const base = read.filter(a => a.kind === 'podstawy').length;
+  app.innerHTML = `<div class="stats"><div class="stat"><b>${read.length}</b><small>${plural(read.length, 'artykuł', 'artykuły', 'artykułów')}</small></div>`
+    + `<div class="stat"><b>${mins}</b><small>minut lektury</small></div><div class="stat"><b>${wk}/7</b><small>dni w tym tygodniu</small></div></div>`
+    + `<section class="card"><h2 style="margin:0 0 4px;font-size:16px">Dziedziny</h2>`
+    + (per.length ? `<div class="bars">${per.map(x => `<div class="r"><span>${x.icon} ${esc(x.name)}</span><span class="t"><i style="width:${x.n / mx * 100}%"></i></span>`
+      + `<span class="n">${x.n}</span></div>`).join('')}</div><p class="mini">Podstawy: ${base} · Nowości: ${read.length - base}</p>`
+      : '<p class="mini">Tu zobaczysz, z czego czytasz najwięcej. Zacznij od artykułu dnia!</p>')
+    + `</section><section class="card"><p style="margin:0">🔥 <b>Licznik dni z rzędu, cele tygodniowe i miesięczne oraz odznaki</b> dojdą w etapie 3.</p></section>`;
+}
+
+/* ---------- Ustawienia ---------- */
+const opt = (k, val, label) => `<button data-k="${k}" data-v="${esc(JSON.stringify(val))}" aria-pressed="${JSON.stringify(store.settings()[k]) === JSON.stringify(val)}">${label}</button>`;
+const sw = (k, label, sub = '') => `<div class="it"><span>${label}${sub ? `<small>${sub}</small>` : ''}</span>`
+  + `<button class="sw" role="switch" data-sw="${k}" aria-checked="${!!store.settings()[k]}" aria-label="${esc(label)}"></button></div>`;
+function viewSettings() {
+  header({title: 'Ustawienia'}); tab('settings');
+  const s = store.settings();
+  const W = [[0, 'Mniej'], [1, 'Normalnie'], [2, 'Więcej']];
+  const order = [1, 2, 3, 4, 5, 6, 0];
+  app.innerHTML = `<section class="card note info" style="border-radius:20px">Ustawienia zapisują się na tym telefonie. Po podłączeniu Firebase `
+    + `będą też w chmurze, a godziny powiadomień zaczną działać w etapie 4.</section>`
+    + `<section class="card set"><h2>📖 Czytanie</h2>`
+    + `<div class="it"><span>Rozmiar tekstu</span><div class="opts">${opt('size', 1, 'A−')}${opt('size', 2, 'A')}${opt('size', 3, 'A+')}${opt('size', 4, 'A++')}</div></div>`
+    + `<div class="it"><span>Motyw</span><div class="opts">${opt('theme', 'light', 'Jasny')}${opt('theme', 'sepia', 'Sepia')}${opt('theme', 'dark', 'Ciemny')}</div></div>`
+    + `<div class="it"><span>Czcionka tekstu</span><div class="opts">${opt('font', 'serif', 'Książkowa')}${opt('font', 'sans', 'Prosta')}</div></div>`
+    + sw('showEn', 'Przyciski „EN” przy akapitach', 'Podgląd oryginału, żeby porównać tłumaczenie') + '</section>'
+    + `<section class="card set"><h2>⏰ Twój dzień</h2>`
+    + `<div class="it"><span>Czas na czytanie<small>Od tego zależy długość artykułów</small></span><div class="opts">`
+    + `${opt('minutes', 10, '10 min')}${opt('minutes', 20, '20 min')}${opt('minutes', 30, '30 min')}</div></div>`
+    + `<div class="it"><span>Artykuł dnia o godzinie</span><input type="time" data-t="pushAt" value="${esc(s.pushAt)}"></div>`
+    + sw('remindOn', 'Przypomnienie wieczorem', 'Tylko gdy artykuł nie jest jeszcze przeczytany')
+    + `<div class="it"${s.remindOn ? '' : ' hidden'}><span>Przypomnienie o godzinie</span><input type="time" data-t="remindAt" value="${esc(s.remindAt)}"></div>`
+    + `<div class="it"><span>Dni z artykułem</span><div class="days">${order.map(d => `<button data-day="${d}" aria-pressed="${s.days.includes(d)}">${DAYS_SHORT[d]}</button>`).join('')}</div></div>`
+    + sw('sundayQuiz', 'Niedziela = quiz z tygodnia', 'Zamiast nowego artykułu krótkie powtórzenie')
+    + `<div class="it"><span>Dłuższe lektury<small>Ponad Twój czas dzienny – tylko gdy naprawdę warto</small></span><div class="opts">`
+    + `${opt('longPerWeek', 0, 'Nie')}${opt('longPerWeek', 1, '1× / tydz.')}${opt('longPerWeek', 2, '2× / tydz.')}</div></div>`
+    + `<div class="it"${s.longPerWeek ? '' : ' hidden'}><span>Najchętniej w dzień</span><div class="days">`
+    + `${order.map(d => opt('longDay', d, DAYS_SHORT[d])).join('')}</div></div></section>`
+    + `<section class="card set"><h2>🧭 Treści</h2><div class="split"><span>🧱 Podstawy ${s.basics}%</span><span>✨ Nowości ${100 - s.basics}%</span></div>`
+    + `<input type="range" min="20" max="80" step="10" value="${s.basics}" id="basics" aria-label="Proporcja podstaw i nowości">`
+    + `<p class="mini" style="margin:2px 0 8px">Podstawy: patofizjologia, farmakologia, diagnostyka i leczenie najczęstszych stanów. `
+    + `Nowości: zmiany w wytycznych i ważne badania.</p>`
+    + DOMAINS.map(d => `<div class="dom"><span>${d.icon} ${esc(d.name)}</span><div class="opts">`
+      + W.map(([w, l]) => `<button data-w="${d.id}" data-wv="${w}" aria-pressed="${(s.weights[d.id] ?? 1) === w}">${l}</button>`).join('') + '</div></div>').join('')
+    + sw('quiz', 'Quiz po artykule', '5 pytań w stylu LEK-u (etap 2)') + '</section>'
+    + `<section class="card set"><h2>🙂 O Tobie</h2><div class="it"><span>Jak się do Ciebie zwracać</span>`
+    + `<input type="text" id="name" maxlength="24" placeholder="np. Mati" value="${esc(s.name)}"></div></section>`
+    + `<p class="mini" style="text-align:center">Dawka Wiedzy · ${VERSION}<br>Artykuły z licencjami Creative Commons, przetłumaczone przez AI.</p>`;
+  $$('[data-k]', app).forEach(b => b.addEventListener('click', () => {
+    store.setSetting(b.dataset.k, JSON.parse(b.dataset.v)); applyLook(); viewSettings();
+  }));
+  $$('[data-sw]', app).forEach(b => b.addEventListener('click', () => {
+    store.setSetting(b.dataset.sw, !store.settings()[b.dataset.sw]); applyLook(); viewSettings();
+  }));
+  $$('[data-t]', app).forEach(i => i.addEventListener('change', () => { if (i.value) { store.setSetting(i.dataset.t, i.value); toast('Zapisano ✓'); } }));
+  $$('[data-day]', app).forEach(b => b.addEventListener('click', () => {
+    const d = +b.dataset.day, cur = store.settings().days;
+    const nx = cur.includes(d) ? cur.filter(x => x !== d) : [...cur, d];
+    if (!nx.length) { toast('Zostaw przynajmniej jeden dzień 🙂'); return; }
+    store.setSetting('days', nx); viewSettings();
+  }));
+  $$('[data-w]', app).forEach(b => b.addEventListener('click', () => { store.setWeight(b.dataset.w, +b.dataset.wv); viewSettings(); }));
+  const r = $('#basics');
+  r.addEventListener('input', () => { $('.split', app).innerHTML = `<span>🧱 Podstawy ${r.value}%</span><span>✨ Nowości ${100 - r.value}%</span>`; });
+  r.addEventListener('change', () => store.setSetting('basics', +r.value));
+  $('#name').addEventListener('change', e => store.setSetting('name', e.target.value.trim()));
+}
+
+/* ---------- Aa sheet (text look while reading) ---------- */
+function openLook() {
+  const sh = $('#sheet');
+  const draw = () => {
+    sh.innerHTML = `<h3>Wygląd tekstu</h3><div class="set"><div class="it"><span>Rozmiar</span><div class="opts">`
+      + `${opt('size', 1, 'A−')}${opt('size', 2, 'A')}${opt('size', 3, 'A+')}${opt('size', 4, 'A++')}</div></div>`
+      + `<div class="it"><span>Motyw</span><div class="opts">${opt('theme', 'light', 'Jasny')}${opt('theme', 'sepia', 'Sepia')}${opt('theme', 'dark', 'Ciemny')}</div></div>`
+      + `<div class="it"><span>Czcionka</span><div class="opts">${opt('font', 'serif', 'Książkowa')}${opt('font', 'sans', 'Prosta')}</div></div>`
+      + `</div><button class="btn soft" id="closeLook">Gotowe</button>`;
+    $$('[data-k]', sh).forEach(b => b.addEventListener('click', () => { store.setSetting(b.dataset.k, JSON.parse(b.dataset.v)); applyLook(); draw(); }));
+    $('#closeLook').addEventListener('click', () => { sh.hidden = true; });
+  };
+  draw(); sh.hidden = false;
+}
+
+/* ---------- router ---------- */
+async function route() {
+  app.classList.remove('in'); void app.offsetWidth; app.classList.add('in');
+  if (stopScroll) { stopScroll(); stopScroll = null; }
+  document.body.classList.remove('reading');
+  $('#sheet').hidden = true;
+  const h = decodeURIComponent(location.hash.slice(1) || '/');
+  try {
+    if (h.startsWith('/a/')) await viewArticle(h.slice(3));
+    else { scrollTo(0, 0);
+      if (h === '/archiwum') await viewArchive();
+      else if (h === '/postepy') await viewProgress();
+      else if (h === '/ustawienia') viewSettings();
+      else await viewHome(); }
+  } catch (e) {
+    console.error(e);
+    app.innerHTML = `<section class="card empty"><div class="big">📡</div><p>Coś poszło nie tak przy wczytywaniu. Sprawdź internet i odśwież.</p></section>`;
+  }
+}
+/* „‹” goes back inside the app; opened straight on an article (e.g. from a notification) it goes to „Dziś” */
+let moves = 0;
+$('#back').addEventListener('click', () => { if (moves > 0) history.back(); else location.hash = '#/'; });
+$('#aa').addEventListener('click', openLook);
+addEventListener('hashchange', () => { moves++; route(); });
+applyLook();
+route();
+
+/* offline + updates: the service worker keeps one complete version; a new one reloads the page when nothing is being read */
+if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (reloaded || document.body.classList.contains('reading')) return;
+    reloaded = true; location.reload();
+  });
+}

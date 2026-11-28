@@ -1,0 +1,76 @@
+/* 🤖 Robot: every article file has everything the app needs (format: CLAUDE.md → „Format artykułu”) and the index matches the files.
+   node tests/articles.mjs   – exit code 1 and a list of problems when something is wrong. */
+import {readdirSync, readFileSync} from 'node:fs';
+import {DOMAINS, KINDS} from '../js/domains.js';
+
+const dir = new URL('../articles/', import.meta.url);
+const bad = [];
+const err = (f, m) => bad.push(`${f}: ${m}`);
+const str = x => typeof x === 'string' && x.trim().length > 0;
+const LICENSES = /^CC (BY|BY-SA|BY-NC|BY-NC-SA) 4\.0$|^CC0 1\.0$/; /* no „ND” – a translation is an adaptation */
+const words = a => a.blocks.reduce((s, b) => s + (b.t === 'table' ? b.rows.flat().join(' ') : [].concat(b.pl).join(' ')).split(/\s+/).length, 0);
+
+const files = readdirSync(dir).filter(f => f !== 'index.json' && f.endsWith('.json'));
+const ids = new Set();
+const all = [];
+for (const f of files) {
+  let a;
+  try { a = JSON.parse(readFileSync(new URL(f, dir), 'utf8')); } catch (e) { err(f, 'to nie jest poprawny JSON – ' + e.message); continue; }
+  all.push(a);
+  if (a.id + '.json' !== f) err(f, `id „${a.id}” nie zgadza się z nazwą pliku`);
+  if (!/^\d{4}-\d\d-\d\d$/.test(a.date || '') || !a.id?.startsWith(a.date)) err(f, 'data (YYYY-MM-DD) musi być początkiem id');
+  if (ids.has(a.id)) err(f, 'powtórzone id'); ids.add(a.id);
+  if (!KINDS[a.kind]) err(f, `nieznany rodzaj „${a.kind}” (podstawy / nowosci)`);
+  if (!DOMAINS.some(d => d.id === a.domain)) err(f, `nieznana dziedzina „${a.domain}” (lista: js/domains.js)`);
+  for (const k of ['title', 'titleOrig', 'why']) if (!str(a[k])) err(f, `brak pola ${k}`);
+  if (!Number.isInteger(a.minutes) || a.minutes < 3 || a.minutes > 120) err(f, 'minutes: liczba całkowita 3–120');
+  if (!a.scope || typeof a.scope.full !== 'boolean' || !str(a.scope.text)) err(f, 'scope: {full: true/false, text}');
+  const s = a.source || {};
+  if (!str(s.citation) || !str(s.journal) || !s.year || !(s.doi || s.pmid)) err(f, 'source: citation, journal, year i doi lub pmid');
+  if (!LICENSES.test(a.license?.name || '') || !/^https:\/\/creativecommons\.org\//.test(a.license?.url || '') || !str(a.license?.changes))
+    err(f, `licencja „${a.license?.name}” niedozwolona lub niepełna (bez ND; potrzebne url i opis zmian)`);
+  if (!Array.isArray(a.blocks) || a.blocks.length < 3) err(f, 'za mało bloków tekstu');
+  (a.blocks || []).forEach((b, i) => {
+    const at = `blok ${i} (${b.t})`;
+    if (['h', 'h3', 'p'].includes(b.t)) { if (!str(b.pl)) err(f, at + ': brak pl'); if (b.en !== undefined && !str(b.en)) err(f, at + ': puste en'); }
+    else if (['ul', 'ol'].includes(b.t)) {
+      if (!Array.isArray(b.pl) || !b.pl.length || !b.pl.every(str)) err(f, at + ': pl musi być listą tekstów');
+      if (b.en && (!Array.isArray(b.en) || b.en.length !== b.pl.length)) err(f, at + ': en musi mieć tyle punktów co pl');
+    } else if (b.t === 'table') {
+      if (!Array.isArray(b.rows) || !b.rows.length) err(f, at + ': brak wierszy');
+      const n = b.head?.length;
+      if (n && b.rows.some(r => r.length !== n)) err(f, at + ': wiersze mają inną liczbę kolumn niż nagłówek');
+    } else err(f, at + ': nieznany typ bloku');
+  });
+  for (const k of ['keyPoints', 'practice']) if (!Array.isArray(a[k]) || a[k].length < 3 || !a[k].every(str)) err(f, `${k}: co najmniej 3 punkty`);
+  if (!Array.isArray(a.quiz) || a.quiz.length < 3) err(f, 'quiz: co najmniej 3 pytania');
+  (a.quiz || []).forEach((q, i) => {
+    if (!str(q.q) || !Array.isArray(q.options) || q.options.length !== 4 || !q.options.every(str)) err(f, `quiz ${i + 1}: pytanie i 4 odpowiedzi`);
+    if (!Number.isInteger(q.correct) || q.correct < 0 || q.correct > 3) err(f, `quiz ${i + 1}: correct 0–3`);
+    if (!str(q.explain)) err(f, `quiz ${i + 1}: brak wyjaśnienia`);
+  });
+  if (!Array.isArray(a.cards) || a.cards.length < 4 || !a.cards.every(c => str(c.front) && str(c.back))) err(f, 'cards: co najmniej 4 fiszki');
+  /* reading time ~150 words a minute (careful reading of a medical text) */
+  if (a.blocks) { const est = words(a) / 150; if (Math.abs(est - a.minutes) > Math.max(4, a.minutes * 0.25))
+    err(f, `minutes=${a.minutes}, a tekst ma ok. ${Math.round(est)} min czytania`); }
+  if (a.long !== true && a.minutes > 35) err(f, 'ponad 35 min – oznacz long: true (dłuższa lektura)');
+}
+
+/* index.json = the files (node tools/build-index.mjs) */
+try {
+  const idx = JSON.parse(readFileSync(new URL('index.json', dir), 'utf8')).articles;
+  const want = new Set(all.map(a => a.id)), have = new Set(idx.map(a => a.id));
+  for (const id of want) if (!have.has(id)) err('index.json', `brak ${id} – uruchom node tools/build-index.mjs`);
+  for (const id of have) if (!want.has(id)) err('index.json', `${id} nie ma pliku`);
+  for (const e of idx) { const a = all.find(x => x.id === e.id);
+    if (a && (a.title !== e.title || a.minutes !== e.minutes || a.date !== e.date || a.kind !== e.kind || a.domain !== e.domain))
+      err('index.json', `${e.id} nieaktualny – uruchom node tools/build-index.mjs`); }
+  /* the long-read rule: at most 2 longer articles in any Monday–Sunday week */
+  const weeks = {};
+  for (const a of all.filter(x => x.long)) { const d = new Date(a.date + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() - (d.getUTCDay() + 6) % 7);
+    const k = d.toISOString().slice(0, 10); weeks[k] = (weeks[k] || 0) + 1; }
+  for (const [k, n] of Object.entries(weeks)) if (n > 2) err('index.json', `tydzień od ${k}: ${n} długie artykuły (maks. 2)`);
+} catch (e) { err('index.json', 'brak lub błędny – ' + e.message); }
+
+if (bad.length) { console.log('❌ Problemy z artykułami:\n- ' + bad.join('\n- ')); process.exit(1); }
+console.log(`✅ Artykuły w porządku (${all.length}).`);

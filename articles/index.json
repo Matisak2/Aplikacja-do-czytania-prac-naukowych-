@@ -1,0 +1,41 @@
+{
+ "updated": "2026-11-28",
+ "articles": [
+  {
+   "id": "2026-11-28-niedoczynnosc-kory-nadnerczy",
+   "date": "2026-11-28",
+   "kind": "podstawy",
+   "domain": "endokrynologia",
+   "minutes": 26,
+   "long": false,
+   "lek": true,
+   "title": "Współczesne podejście do diagnostyki i leczenia niedoczynności kory nadnerczy",
+   "titleOrig": "A Contemporary Approach to the Diagnosis and Management of Adrenal Insufficiency",
+   "why": "Niedoczynność kory nadnerczy łatwo przeoczyć (zmęczenie, chudnięcie, hiponatremia), a nierozpoznana kończy się przełomem nadnerczowym. Ten przegląd porządkuje, **od czego zacząć diagnostykę** (poranny kortyzol, ACTH, DHEAS), kiedy potrzebny jest test z kosyntropiną i **jak dawkować hydrokortyzon na co dzień i w chorobie** – wiedza przydatna na każdym dyżurze i na LEK-u."
+  },
+  {
+   "id": "2026-11-27-nadcisnienie-wytyczne-esh-esc",
+   "date": "2026-11-27",
+   "kind": "nowosci",
+   "domain": "kardiologia",
+   "minutes": 20,
+   "long": false,
+   "lek": true,
+   "title": "Nadciśnieniowa choroba serca: co zmieniły wytyczne ESH 2023 i ESC 2024",
+   "titleOrig": "Diagnosis and Management of Hypertensive Heart Disease: Incorporating 2023 European Society of Hypertension and 2024 European Society of Cardiology Guideline Updates",
+   "why": "Nadciśnienie to najczęstsza choroba, z jaką spotkasz się w POZ i na każdym oddziale – a wytyczne z lat 2023–2024 zmieniły **cele leczenia (120–129 mmHg)**, wprowadziły kategorię **„podwyższonego ciśnienia”** i dopuściły **denerwację nerek**. Ten przegląd zbiera zmiany w jednym miejscu. Czytaj go z ramką „Czytaj krytycznie” – autor miejscami upraszcza."
+  },
+  {
+   "id": "2026-11-26-zapalenie-wyrostka-diagnostyka",
+   "date": "2026-11-26",
+   "kind": "podstawy",
+   "domain": "chirurgia",
+   "minutes": 29,
+   "long": false,
+   "lek": true,
+   "title": "Rozpoznawanie niepowikłanego i powikłanego ostrego zapalenia wyrostka robaczkowego u dorosłych",
+   "titleOrig": "Diagnosis of Uncomplicated and Complicated Appendicitis in Adults",
+   "why": "Ostre zapalenie wyrostka to najczęstsza ostra choroba zapalna jamy brzusznej, z którą zetkniesz się na SOR-ze, w POZ i na chirurgii. Przegląd uczy myśleć w **dwóch krokach**: najpierw czy to w ogóle wyrostek, potem – **czy powikłany**, bo od tego zależy, czy wystarczą antybiotyki. Do tego praktycznie omówione skale (Alvarado, AIRS, AAS) i rola USG, TK i MR."
+  }
+ ]
+}

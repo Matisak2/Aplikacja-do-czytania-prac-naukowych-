@@ -1,0 +1,77 @@
+/* 🤖 Robot: every screen in an invisible browser at phone size – no JavaScript errors, nothing wider than the screen,
+   the main actions work (open the article, show the original, mark as read, settings). Screenshots → SHOTS dir (optional).
+   node tests/screens.mjs            SHOTS=/tmp/x node tests/screens.mjs */
+import {createRequire} from 'node:module';
+import {serve} from './server.mjs';
+import {mkdirSync} from 'node:fs';
+
+/* playwright: from node_modules (CI) or the globally installed copy (NODE_PATH) */
+const {chromium} = await import('playwright').catch(() => createRequire(import.meta.url)('playwright'));
+const {srv, url} = await serve();
+const shots = process.env.SHOTS || '';
+if (shots) mkdirSync(shots, {recursive: true});
+const browser = await chromium.launch();
+const problems = [];
+let n = 0;
+
+async function phone(theme) {
+  const ctx = await browser.newContext({viewport: {width: 390, height: 844}, deviceScaleFactor: shots ? 2 : 1, locale: 'pl-PL',
+    timezoneId: 'Europe/Warsaw', serviceWorkers: 'block'});
+  const page = await ctx.newPage();
+  await page.route(u => !u.href.startsWith(url), r => r.abort()); /* no outside internet in the test (fonts fall back) */
+  page.on('pageerror', e => problems.push(`[${theme}] błąd JS: ${e.message}`));
+  page.on('console', m => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) problems.push(`[${theme}] konsola: ${m.text()}`); });
+  if (theme !== 'light') await page.addInitScript(t => {
+    if (!localStorage.getItem('dw_v1')) localStorage.setItem('dw_v1', JSON.stringify({settings: {theme: t, size: 3, font: 'sans'}}));
+  }, theme);
+  return {ctx, page};
+}
+async function check(page, name, theme) {
+  await page.waitForTimeout(250);
+  const wide = await page.evaluate(() => {
+    const W = document.documentElement.clientWidth, out = [];
+    for (const el of document.querySelectorAll('main *')) {
+      if (el.closest('.tw') || el.closest('.seg')) continue; /* tables and chips scroll sideways on purpose */
+      const r = el.getBoundingClientRect(); if (r.width && (r.right > W + 1 || r.left < -1)) out.push(el.tagName + '.' + el.className);
+    }
+    return {page: document.documentElement.scrollWidth > W + 1, els: out.slice(0, 3)};
+  });
+  if (wide.page || wide.els.length) problems.push(`[${theme}] ${name}: coś wychodzi poza ekran ${wide.els.join(', ')}`);
+  if (shots) await page.screenshot({path: `${shots}/${String(++n).padStart(2, '0')}-${theme}-${name}.png`});
+}
+
+for (const theme of ['light', 'dark']) {
+  const {ctx, page} = await phone(theme);
+  await page.goto(url);
+  await page.waitForSelector('.today, .empty');
+  await check(page, 'dzis', theme);
+  const first = await page.locator('.today a.btn').getAttribute('href');
+  await page.click('.today a.btn');
+  await page.waitForSelector('#prose');
+  await check(page, 'artykul', theme);
+  await page.locator('.enb').nth(1).click();
+  if (await page.locator('.en:not([hidden])').count() !== 1) problems.push(`[${theme}] przycisk EN nie pokazuje oryginału`);
+  await page.locator('.en:not([hidden])').scrollIntoViewIfNeeded();
+  await check(page, 'oryginal', theme);
+  await page.locator('.tw').first().scrollIntoViewIfNeeded().catch(() => {});
+  await check(page, 'tabela', theme);
+  await page.locator('.sum').scrollIntoViewIfNeeded();
+  await check(page, 'podsumowanie', theme);
+  await page.click('#readBtn');
+  await page.waitForFunction(() => location.hash === '#/', null, {timeout: 3000}).catch(() => problems.push(`[${theme}] po „przeczytane” nie wraca do Dziś`));
+  const read = await page.evaluate(id => !!JSON.parse(localStorage.getItem('dw_v1')).read[id], decodeURIComponent(first.slice(4)));
+  if (!read) problems.push(`[${theme}] artykuł nie został zapisany jako przeczytany`);
+  await page.waitForSelector('.today, .empty');
+  await check(page, 'dzis-po', theme);
+  for (const [hash, name] of [['#/archiwum', 'archiwum'], ['#/postepy', 'postepy'], ['#/ustawienia', 'ustawienia']]) {
+    await page.goto(url + hash); await page.waitForSelector('main .card'); await check(page, name, theme);
+  }
+  /* a setting sticks after reload */
+  await page.click('[data-k=minutes][data-v="20"]');
+  await page.reload(); await page.waitForSelector('main .card');
+  if (await page.locator('[data-k=minutes][data-v="20"]').getAttribute('aria-pressed') !== 'true') problems.push(`[${theme}] ustawienie nie zapisało się`);
+  await ctx.close();
+}
+await browser.close(); srv.close();
+if (problems.length) { console.log('❌ Ekrany:\n- ' + problems.join('\n- ')); process.exit(1); }
+console.log('✅ Ekrany jak na telefonie: bez błędów (jasny i ciemny motyw).');

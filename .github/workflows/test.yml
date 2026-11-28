@@ -1,0 +1,32 @@
+# 🤖 Robot Dawki Wiedzy: po każdej zmianie sprawdza artykuły (format, licencje, czas czytania), numer wersji CACHE
+# i wszystkie ekrany w niewidocznej przeglądarce jak na telefonie (jasny i ciemny motyw).
+name: Robot – sprawdzenie
+on:
+  push:
+  pull_request:
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Instalacja narzędzi
+        run: |
+          npm install --no-save --no-audit --no-fund --ignore-scripts playwright@1.49.1
+          npx playwright install --with-deps chromium
+      - name: Składnia plików
+        run: for f in js/*.js sw.js tests/*.mjs tools/*.mjs; do node --check "$f" || exit 1; done
+      - name: Artykuły (format, licencje, indeks)
+        run: node tests/articles.mjs
+      - name: Nowy numer wersji przy zmianie plików (sw.js CACHE)
+        run: node tests/cache.mjs "${{ github.event.before || github.event.pull_request.base.sha }}"
+      - name: Wszystkie ekrany jak na telefonie
+        run: node tests/screens.mjs
