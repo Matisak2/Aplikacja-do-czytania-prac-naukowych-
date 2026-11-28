@@ -1,0 +1,35 @@
+# 🔔 Powiadomienia Dawki Wiedzy: rano artykuł dnia, wieczorem przypomnienie (tylko gdy dziś nic nie zrobiono).
+# Godziny ustawia się w aplikacji (⚙️). GitHub liczy czas w UTC i potrafi spóźnić start – dlatego co 30 minut,
+# a skrypt sam sprawdza, czy to już pora i czy dziś nie wysłał (scripts/when.mjs).
+name: Powiadomienia
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+    inputs:
+      tryb:
+        description: 'test = powiadomienie próbne na wszystkie telefony teraz, auto = jak zwykle'
+        type: choice
+        options: [test, auto]
+        default: test
+permissions:
+  contents: read
+concurrency:
+  group: notify
+  cancel-in-progress: false
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Instalacja
+        run: npm install --no-save --no-audit --no-fund --ignore-scripts firebase-admin@12.7.0 web-push@3.6.7
+      - name: Wysyłka powiadomień
+        run: node scripts/notify.mjs
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+          MODE: ${{ github.event.inputs.tryb || 'auto' }}

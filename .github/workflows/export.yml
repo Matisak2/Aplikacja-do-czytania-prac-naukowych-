@@ -1,0 +1,33 @@
+# 📤 Sobota po południu: ustawienia treści z aplikacji → plan/ustawienia.json (czyta je cotygodniowy automat Claude, który
+# w nocy z soboty na niedzielę przygotowuje artykuły na kolejny tydzień). Tylko preferencje – bez notatek i historii czytania.
+name: Ustawienia dla automatu
+on:
+  schedule:
+    - cron: '13 15 * * 6'
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: export
+  cancel-in-progress: false
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Instalacja
+        run: npm install --no-save --no-audit --no-fund --ignore-scripts firebase-admin@12.7.0
+      - name: Eksport ustawień
+        run: node scripts/export.mjs
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+      - name: Zapis w repozytorium (tylko gdy coś się zmieniło)
+        run: |
+          git config user.name "Dawka Wiedzy – automat"
+          git config user.email "actions@users.noreply.github.com"
+          git add plan/ustawienia.json
+          git diff --cached --quiet || (git commit -m "Ustawienia dla cotygodniowego automatu" && git push)

@@ -16,7 +16,7 @@ const app = initializeApp({
   appId: '1:56173770539:web:bc7288d48643310874b76e',
 });
 const auth = getAuth(app);
-const db = initializeFirestore(app, {localCache: persistentLocalCache({tabManager: persistentMultipleTabManager()})});
+export const db = initializeFirestore(app, {localCache: persistentLocalCache({tabManager: persistentMultipleTabManager()})});
 
 let ready = false, user = null, stopSnap = null, stopSub = null, pushT = 0, lastJson = '';
 const listeners = new Set();

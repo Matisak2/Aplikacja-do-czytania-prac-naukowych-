@@ -48,5 +48,25 @@ const all = [{id: 'c', date: '2026-11-28'}, {id: 'b', date: '2026-11-27'}, {id: 
 const p = plan(all, {b: {at: '2026-11-27'}}, '2026-11-28');
 eq('plan dnia', [p.main.id, p.dated, p.backlog.map(x => x.id), p.next.id], ['c', true, ['a'], 'n']);
 
+/* notifications: when and what (scripts/when.mjs) – 2026-11-30 is a Monday, 2026-11-29 a Sunday */
+const {slots, message, minutesOf} = await import('../scripts/when.mjs');
+const U = (extra = {}) => ({settings: {pushAt: '06:30', remindAt: '20:30', remindOn: true, days: [0, 1, 2, 3, 4, 5, 6], sundayQuiz: true},
+  read: {}, cards: {}, ...extra});
+eq('godzina', minutesOf('06:30'), 390);
+eq('za wcześnie', slots({S: U(), day: '2026-11-30', now: minutesOf('06:00')}), []);
+eq('rano', slots({S: U(), day: '2026-11-30', now: minutesOf('06:40')}), ['m']);
+eq('rano spóźniony automat (do 4 h)', slots({S: U(), day: '2026-11-30', now: minutesOf('10:20')}), ['m']);
+eq('rano już wysłane', slots({S: U(), day: '2026-11-30', now: minutesOf('06:40'), log: {m: '2026-11-30'}}), []);
+eq('wieczór – nic nie zrobione', slots({S: U(), day: '2026-11-30', now: minutesOf('20:45'), log: {m: '2026-11-30'}}), ['e']);
+eq('wieczór – przeczytane, bez przypomnienia',
+  slots({S: U({read: {x: {at: '2026-11-30'}}}), day: '2026-11-30', now: minutesOf('20:45'), log: {m: '2026-11-30'}}), []);
+eq('wieczór wyłączony', slots({S: U({settings: {...U().settings, remindOn: false}}), day: '2026-11-30', now: minutesOf('21:00'), log: {m: '2026-11-30'}}), []);
+eq('dzień bez artykułu', slots({S: U({settings: {...U().settings, days: [2]}}), day: '2026-11-30', now: minutesOf('07:00')}), []);
+const idx = [{id: '2026-11-30-x', date: '2026-11-30', title: 'Hiperkaliemia', minutes: 25}];
+eq('treść rano', message('m', {S: U(), day: '2026-11-30', index: idx}),
+  {title: '☀️ Artykuł dnia', body: 'Hiperkaliemia · 25 min', url: './#/a/2026-11-30-x', tag: 'morning'});
+eq('niedziela = quiz', message('m', {S: U(), day: '2026-11-29', index: idx}).url, './#/quiz-tygodnia');
+eq('wieczór z serią', message('e', {S: U({read: {y: {at: '2026-11-29'}}}), day: '2026-11-30', index: idx}).title, '🔥 Seria 1 dzień – nie przerywaj!');
+
 if (bad) { console.log(`❌ ${bad} błędów w logice`); process.exit(1); }
 console.log('✅ Logika: seria dni, dzień ochronny, cele, odznaki, fiszki, plan dnia.');

@@ -27,6 +27,12 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
   Repo jest publiczne – dlatego **tylko prace z licencją pozwalającą na tłumaczenie i udostępnianie** (niżej). Prywatne dane (postępy, notatki)
   nigdy nie trafiają do repo – tylko telefon / Firebase.
 - Ikony: `python3 tools/icons.py`.
+- 🔔 **Powiadomienia**: `js/push.js` (zgoda, adres telefonu w `users/<uid>/push/<id>`), `sw.js` pokazuje je i otwiera właściwy ekran.
+  Wysyła `scripts/notify.mjs` (robot `.github/workflows/notify.yml` co 30 min; kiedy i co – `scripts/when.mjs`, testy w `tests/logic.mjs`).
+  Klucze Web Push tworzy automat sam: prywatny `srv/vapid` (zamknięty), publiczny `pub/vapid`. Dziennik wysyłki: `users/<uid>/srv/pushlog`.
+- 📤 `scripts/export.mjs` (robot `export.yml`, sobota 16:13): ustawienia treści → `plan/ustawienia.json` (tylko preferencje, bez historii).
+- Sekret GitHuba **`FIREBASE_SA`** = klucz konta usługi Firebase (Ustawienia projektu → Konta usługi → Wygeneruj klucz prywatny,
+  cały plik JSON wklejony w GitHub → Settings → Secrets and variables → Actions).
 
 ## Format artykułu (`articles/<id>.json`)
 `id` = `YYYY-MM-DD-slug` (data = dzień, w którym artykuł jest „artykułem dnia”), `date`, `kind` (`podstawy` | `nowosci`), `domain` (id z `js/domains.js`),
@@ -39,7 +45,10 @@ w tekście wolno `**pogrubienie**` i `_kursywa_`. `keyPoints`, `practice` („co
 Robot `node tests/articles.mjs` sprawdza wszystko powyżej.
 
 ## 🤖 Cotygodniowy automat (etap 4) – jak przygotować artykuły
-Raz w tygodniu (noc sob→nd) zaplanowane zadanie Claude przygotowuje artykuły na 7 kolejnych dni. Zasady:
+Raz w tygodniu (sobota ok. 22:40) zaplanowane zadanie Claude przygotowuje artykuły na **poniedziałek–sobotę** następnego tygodnia
+(niedziela = quiz z tygodnia; daty, których brakuje w `articles/index.json`). Ustawienia bierze z `plan/ustawienia.json`
+(czas `minutes`, proporcje `basics`, wagi `weights` 0/1/2, `longPerWeek`/`longDay`, `weakFields` – dziedziny ze słabszymi quizami → trochę więcej).
+Nie powtarzaj tematów z ostatnich tygodni (sprawdź tytuły w indeksie). Publikuj od razu na `main` (zgoda właściciela). Zasady:
 1. **Źródła**: PubMed / PubMed Central (konektor PubMed). Najpierw artykuły przeglądowe, wytyczne i ich omówienia, przełomowe badania,
    metaanalizy; także klasyki, jeśli nadal aktualne. Wolą renomowane czasopisma; prace jednego autora w słabszych czasopismach tylko z ramką krytyczną.
 2. **Licencja**: pełne tłumaczenie tylko dla CC BY, CC BY-SA, CC BY-NC, CC BY-NC-SA 4.0 lub CC0 (sprawdź `get_copyright_status`;

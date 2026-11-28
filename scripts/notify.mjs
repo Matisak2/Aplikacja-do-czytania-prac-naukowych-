@@ -1,0 +1,37 @@
+// 🔔 Notifications (GitHub Actions every 30 min): the article of the day in the morning, a reminder in the evening when nothing was done.
+// Times come from each user's settings (⚙️ in the app). Sends each message at most once a day (users/<uid>/srv/pushlog).
+// MODE=test → a test notification to every phone now. Secrets: FIREBASE_SA (service account JSON of project aplikacja-do-czytania-prac).
+import webpush from 'web-push';
+import {readFileSync} from 'node:fs';
+import {db, ensureVapid} from './common.mjs';
+import {slots, message, warsaw} from './when.mjs';
+
+const mode = process.env.MODE || 'auto';
+const F = db();
+const keys = await ensureVapid(F);
+webpush.setVapidDetails('https://matisak2.github.io/Aplikacja-do-czytania-prac-naukowych-/', keys.pub, keys.priv);
+const index = JSON.parse(readFileSync(new URL('../articles/index.json', import.meta.url), 'utf8')).articles;
+const {day, now} = warsaw();
+
+let sent = 0, gone = 0, users = 0;
+for (const u of (await F.collection('users').get()).docs) {
+  const S = u.data(), subs = (await u.ref.collection('push').get()).docs.filter(d => d.data().sub?.endpoint);
+  if (!subs.length) continue;
+  users++;
+  const logRef = u.ref.collection('srv').doc('pushlog'), log = (await logRef.get()).data() || {};
+  const todo = mode === 'test' ? ['test'] : slots({S, day, now, log});
+  for (const slot of todo) {
+    const msg = slot === 'test' ? {title: '🔔 Próba powiadomień', body: 'Działa! Rano przyjdzie artykuł dnia, wieczorem – przypomnienie. 💊',
+      url: './', tag: 'test'} : message(slot, {S, day, index});
+    /* „sent” is written first: a crash half-way never sends the same message twice */
+    if (slot !== 'test') await logRef.set({[slot]: day}, {merge: true});
+    if (!msg) continue;
+    for (const d of subs) {
+      try { await webpush.sendNotification(d.data().sub, JSON.stringify(msg), {TTL: 6 * 3600, urgency: 'normal'}); sent++; }
+      catch (e) { if (e.statusCode === 404 || e.statusCode === 410) { await d.ref.delete(); gone++; } else console.log('– nie udało się wysłać (' + (e.statusCode || e.message) + ')'); }
+    }
+  }
+}
+console.log(`✓ ${day} ${Math.floor(now / 60)}:${String(now % 60).padStart(2, '0')} · użytkownicy z powiadomieniami: ${users} · wysłane: ${sent}`
+  + (gone ? ` · usunięte nieaktywne: ${gone}` : ''));
+process.exit(0);

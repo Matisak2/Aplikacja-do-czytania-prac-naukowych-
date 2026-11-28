@@ -33,7 +33,10 @@ Kolejny etap zaczynamy dopiero na wyraźną komendę Matiego. Po każdym etapie:
 - [x] Niedzielny quiz z tygodnia (pytania z przeczytanych artykułów), dostępny też z Postępów.
 
 ## Etap 4 – automaty
-- Cotygodniowe zaplanowane zadanie Claude (noc sob→nd): 7 artykułów naprzód wg zasad z `CLAUDE.md` i ustawień z Firebase.
-- Powiadomienia push (GitHub Actions + Web Push, jak w Budżecie): rano artykuł, wieczorem przypomnienie, tylko gdy nieprzeczytany.
+- [x] Powiadomienia push (GitHub Actions co 30 min + Web Push): rano artykuł dnia (+ fiszki), wieczorem przypomnienie z serią, tylko gdy
+      dziś nic nie zrobiono; niedziela – quiz z tygodnia. Włączanie w ⚙️ → Powiadomienia.
+- [x] Eksport ustawień treści → `plan/ustawienia.json` (sobota) dla automatu.
+- [ ] Mati: sekret `FIREBASE_SA` na GitHubie + nowe reguły Firestore (`firebase/firestore.rules`).
+- [ ] Cotygodniowe zaplanowane zadanie Claude (sobota wieczór): artykuły na pn–sb wg `CLAUDE.md` i `plan/ustawienia.json`.
 
 ## Etap 5 – testy i dopracowanie

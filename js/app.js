@@ -10,7 +10,7 @@ import {dueKeys, parse, STEPS} from './review.js';
 const app = $('#app');
 let cloud = null; /* js/cloud.js once loaded (Firebase); null = this phone only */
 let view = 'home';
-const VERSION = 'etap 3 · v5';
+const VERSION = 'etap 4 · v6';
 
 /* ---------- look (theme, text size, font) ---------- */
 function applyLook() {
@@ -341,7 +341,7 @@ function viewSettings() {
   const s = store.settings();
   const W = [[0, 'Mniej'], [1, 'Normalnie'], [2, 'Więcej']];
   const order = [1, 2, 3, 4, 5, 6, 0];
-  app.innerHTML = accountCard()
+  app.innerHTML = accountCard() + pushCard()
     + `<section class="card set"><h2>📖 Czytanie</h2>`
     + `<div class="it"><span>Rozmiar tekstu</span><div class="opts">${opt('size', 1, 'A−')}${opt('size', 2, 'A')}${opt('size', 3, 'A+')}${opt('size', 4, 'A++')}</div></div>`
     + `<div class="it"><span>Motyw</span><div class="opts">${opt('theme', 'light', 'Jasny')}${opt('theme', 'sepia', 'Sepia')}${opt('theme', 'dark', 'Ciemny')}</div></div>`
@@ -373,7 +373,7 @@ function viewSettings() {
     + `<section class="card set"><h2>🙂 O Tobie</h2><div class="it"><span>Jak się do Ciebie zwracać</span>`
     + `<input type="text" id="name" maxlength="24" placeholder="np. Mati" value="${esc(s.name)}"></div></section>`
     + `<p class="mini" style="text-align:center">Dawka Wiedzy · ${VERSION}<br>Artykuły z licencjami Creative Commons, przetłumaczone przez AI.</p>`;
-  wireAccount();
+  wireAccount(); wirePush();
   $$('[data-k]', app).forEach(b => b.addEventListener('click', () => {
     store.setSetting(b.dataset.k, JSON.parse(b.dataset.v)); applyLook(); viewSettings();
   }));
@@ -424,6 +424,36 @@ function wireAccount() {
     try { await cloud.resetPassword(em); toast('Wysłano e-mail do zmiany hasła 📬'); }
     catch (x) { er.textContent = cloud.errText(x); er.hidden = false; }
   });
+}
+
+/* ---------- powiadomienia ---------- */
+let pushMod = null, pushState = '';
+function pushCard() {
+  if (!cloud?.currentUser()) return '';
+  const st = pushState, s = store.settings();
+  const txt = {on: '✓ Włączone na tym telefonie.', off: 'Wyłączone na tym telefonie.', denied: 'Zablokowane w ustawieniach telefonu.',
+    unsupported: 'Ta przeglądarka nie obsługuje powiadomień.', '': 'Sprawdzam…'}[st] || '';
+  const ios = pushMod?.standaloneNeeded() ? '<p class="mini">📱 Na iPhonie: najpierw dodaj aplikację do ekranu początkowego (Udostępnij → Do ekranu '
+    + 'początkowego) i otwórz ją stamtąd.</p>' : '';
+  return `<section class="card set"><h2>🔔 Powiadomienia</h2><p style="margin:0 0 6px">${txt}</p>`
+    + `<p class="mini" style="margin:0 0 6px">Rano o ${esc(s.pushAt)} – artykuł dnia, ${s.remindOn ? `wieczorem o ${esc(s.remindAt)} – przypomnienie, jeśli dziś nic nie było` : 'bez przypomnień wieczorem'}. `
+    + `Godziny zmienisz niżej. Automat potrafi się spóźnić o kilkanaście minut.</p>${ios}`
+    + (st === 'on' ? '<button class="btn soft" id="pushOff">Wyłącz na tym telefonie</button>'
+      : st === 'off' ? '<button class="btn" id="pushOn">🔔 Włącz powiadomienia</button>' : '')
+    + '<p class="mini err" id="perr" hidden></p></section>';
+}
+async function wirePush() {
+  if (!cloud?.currentUser()) return;
+  if (!pushMod) { try { pushMod = await import('./push.js'); } catch (e) { pushState = 'unsupported'; return; } }
+  const st = await pushMod.status();
+  if (st !== pushState) { pushState = st; if (view === '/ustawienia') { const y = scrollY; viewSettings(); scrollTo(0, y); } return; }
+  $('#pushOn')?.addEventListener('click', async e => {
+    e.target.disabled = true; e.target.textContent = 'Włączam…';
+    try { await pushMod.enable(); pushState = 'on'; toast('Powiadomienia włączone 🔔'); }
+    catch (x) { const er = $('#perr'); er.textContent = pushMod.errText(x); er.hidden = false; e.target.disabled = false; e.target.textContent = '🔔 Włącz powiadomienia'; return; }
+    const y = scrollY; viewSettings(); scrollTo(0, y);
+  });
+  $('#pushOff')?.addEventListener('click', async () => { await pushMod.disable(); pushState = 'off'; toast('Wyłączono'); const y = scrollY; viewSettings(); scrollTo(0, y); });
 }
 
 /* ---------- Aa sheet (text look while reading) ---------- */
