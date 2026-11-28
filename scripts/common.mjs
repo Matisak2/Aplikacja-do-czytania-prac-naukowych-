@@ -6,7 +6,8 @@ import {createECDH} from 'node:crypto';
 export function db() {
   let sa = null;
   try { sa = JSON.parse(process.env.FIREBASE_SA || ''); } catch (e) { sa = null; }
-  if (!sa?.project_id) { console.error('Brak sekretu FIREBASE_SA (klucz konta usługi Firebase) – instrukcja w CLAUDE.md.'); process.exit(1); }
+  /* not set up yet: finish quietly (exit 0) – a red run every 30 minutes would only flood the owner with e-mails */
+  if (!sa?.project_id) { console.log('⏭️  Brak sekretu FIREBASE_SA (klucz konta usługi Firebase) – pomijam. Instrukcja w CLAUDE.md.'); process.exit(0); }
   initializeApp({credential: cert(sa)});
   return getFirestore();
 }
