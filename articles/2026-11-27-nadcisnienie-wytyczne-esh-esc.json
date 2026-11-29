@@ -3,13 +3,17 @@
   "date": "2026-11-27",
   "kind": "nowosci",
   "domain": "kardiologia",
-  "minutes": 20,
+  "minutes": 21,
+  "minutesFull": 35,
   "long": false,
   "lek": true,
   "title": "Nadciśnieniowa choroba serca: co zmieniły wytyczne ESH 2023 i ESC 2024",
   "titleOrig": "Diagnosis and Management of Hypertensive Heart Disease: Incorporating 2023 European Society of Hypertension and 2024 European Society of Cardiology Guideline Updates",
   "why": "Nadciśnienie to najczęstsza choroba, z jaką spotkasz się w POZ i na każdym oddziale – a wytyczne z lat 2023–2024 zmieniły **cele leczenia (120–129 mmHg)**, wprowadziły kategorię **„podwyższonego ciśnienia”** i dopuściły **denerwację nerek**. Ten przegląd zbiera zmiany w jednym miejscu. Czytaj go z ramką „Czytaj krytycznie” – autor miejscami upraszcza.",
-  "scope": {"full": false, "text": "Przetłumaczono rozdziały 1 (Wprowadzenie), 5 (Leczenie), 6 (Szczególne grupy chorych) i 7 (Wnioski) oraz tabele 2 i 3 – to część o zmianach w wytycznych. Pominięto rozdziały 2–4 (patofizjologia, obraz kliniczny, diagnostyka i ocena ryzyka); można je przeczytać w oryginale (link PMC poniżej)."},
+  "scope": {
+    "full": true,
+    "text": "Pełne tłumaczenie tekstu głównego i tabel (bez bibliografii). Część o zmianach w wytycznych – wprowadzenie, leczenie, szczególne grupy chorych i wnioski – czytasz w całości; patofizjologia, obraz kliniczny z diagnostyką oraz ocena ryzyka mają skondensowane omówienie, a pełny tekst pod przyciskiem."
+  },
   "readerNotes": [
     "To przegląd jednego autora w czasopiśmie MDPI, a nie same wytyczne. Przy decyzjach klinicznych sięgaj do wytycznych ESC 2024 (McEvoy i wsp., Eur Heart J 2024) i ESH 2023 oraz do zaleceń PTNT.",
     "Kategorie ESC 2024 (pomiar gabinetowy): ciśnienie **niepodwyższone < 120/70**, **podwyższone 120–139/70–89**, **nadciśnienie ≥ 140/90 mmHg**. W rozdziale 5.1 autor pisze, że ESC definiuje „podwyższone” jako 120–129 mmHg – to niezgodne z jego własnym wstępem i z wytycznymi.",
@@ -29,84 +33,630 @@
   "license": {
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Zmiany: tłumaczenie na język polski, skrót (pominięto rozdziały 2–4, tabelę 1, rycinę i bibliografię), dodanie uwag krytycznych, podsumowania i pytań kontrolnych."
+    "changes": "Zmiany: tłumaczenie na język polski; dodane skondensowane omówienia rozdziałów 2–4 (pełne tłumaczenie dostępne obok); pominięcie bibliografii; dodanie podsumowania, uwag dla czytelnika i pytań kontrolnych."
   },
   "blocks": [
-    {"t": "h", "pl": "1. Wprowadzenie", "en": "1. Introduction"},
-    {"t": "p", "pl": "Nadciśnieniowa choroba serca (ang. _hypertensive heart disease_, HHD) to złożone spektrum chorób sercowo-naczyniowych wywołanych długotrwale podwyższonym ciśnieniem tętniczym. Obejmuje przerost lewej komory (LVH), niewydolność serca, chorobę niedokrwienną serca i zaburzenia rytmu. Rozwija się wskutek przewlekłej ekspozycji na podwyższone ciśnienie, które prowadzi do strukturalnych i czynnościowych zmian w sercu. Na świecie nadciśnienie ma ponad 1,28 mld osób, co czyni je jednym z najważniejszych czynników ryzyka chorobowości i umieralności sercowo-naczyniowej. Wielu chorych nie ma objawów aż do zaawansowanego uszkodzenia serca, dlatego tak ważne są wczesne rozpoznanie i skuteczne leczenie nadciśnienia, które zapobiegają progresji HHD i zmniejszają związane z nią ryzyko.", "en": "Hypertensive heart disease (HHD) refers to a complex spectrum of cardiovascular conditions induced by sustained high blood pressure (BP), which includes left ventricular hypertrophy (LVH), heart failure, ischemic heart disease, and arrhythmias. The pathogenesis of HHD arises from chronic exposure to elevated BP, leading to structural and functional cardiac alterations. Globally, hypertension affects over 1.28 billion people, making it one of the most significant risk factors for cardiovascular morbidity and mortality. Many patients remain asymptomatic until advanced cardiac damage has occurred, highlighting the critical need for early diagnosis and effective management of hypertension to prevent HHD progression and reduce associated cardiovascular risks."},
-    {"t": "p", "pl": "W ostatniej dekadzie znacznie lepiej zrozumieliśmy nadciśnienie i HHD i lepiej je leczymy, a wytyczne ewoluowały wraz z nowymi dowodami. Podstawowe wytyczne – American College of Cardiology (ACC) i American Heart Association (AHA) z 2017 r. oraz European Society of Cardiology (ESC) i European Society of Hypertension (ESH) z 2018 r. – zalecały u większości osób docelowe ciśnienie < 130/80 mmHg. Podkreślały znaczenie wczesnego rozpoznania nadciśnienia, stratyfikacji ryzyka i zmiany stylu życia w zmniejszaniu chorobowości i umieralności związanej z HHD. Kolejne przełomowe badania, takie jak STEP (u starszych chorych z nadciśnieniem) i SPRINT, dostarczyły jednak mocnych dowodów, że bardziej intensywna kontrola ciśnienia może przynieść dodatkowe korzyści sercowo-naczyniowe, co skłoniło do ponownego przemyślenia wartości docelowych.", "en": "Over the past decade, our understanding and management of hypertension and HHD have advanced considerably, with clinical guidelines evolving to reflect emerging evidence. Foundational guidelines, such as those issued by the American College of Cardiology (ACC) and the American Heart Association (AHA) in 2017, as well as the European Society of Cardiology (ESC) and the European Society of Hypertension (ESH) in 2018, recommended a target BP of <130/80 mmHg for most individuals. These recommendations underscored the importance of early hypertension diagnosis, risk stratification, and lifestyle modification in reducing HHD-related morbidity and mortality. However, subsequent landmark trials such as the STEP (Strategy of Blood Pressure Intervention in the Elderly Hypertensive Patients) study and the SPRINT (Systolic Blood Pressure Intervention Trial) have provided compelling evidence that more aggressive BP control may yield additional cardiovascular benefits, thereby prompting a reconsideration of BP targets."},
-    {"t": "p", "pl": "Najnowsze wytyczne – ESH z 2023 r. i ESC z 2024 r. – oznaczają zwrot ku bardziej intensywnej kontroli ciśnienia, niższym progom i szerszym możliwościom leczenia. Wytyczne ESC 2024 zalecają niższy docelowy zakres ciśnienia skurczowego: **120–129 mmHg**, co oznacza bardziej aktywne podejście do leczenia. Wprowadzają też kategorię **„podwyższonego ciśnienia”** (120–139/70–89 mmHg), podkreślającą znaczenie wczesnego wykrywania i interwencji u osób zagrożonych chorobami sercowo-naczyniowymi. Niższy próg ma szczególne znaczenie w grupach dużego ryzyka, np. u chorych na cukrzycę lub przewlekłą chorobę nerek (PChN), u których wczesna i intensywna kontrola ciśnienia wyraźnie zmniejsza liczbę zdarzeń sercowo-naczyniowych.", "en": "The recent 2023 ESH and 2024 ESC hypertension guidelines reflect a paradigm shift towards more intensive BP control, lower BP thresholds, and broader therapeutic strategies. The 2024 ESC guidelines now advocate for a lower systolic BP target range of 120–129 mmHg, underscoring a more proactive approach to BP management. Additionally, the guidelines introduce an “elevated BP” category (120–139/70–89 mmHg), which emphasises the importance of early identification and intervention for individuals at risk of cardiovascular disease (CVD). This lower threshold is particularly relevant for high-risk groups such as those with diabetes or chronic kidney disease (CKD), where early and intensive BP control has been shown to reduce cardiovascular events significantly."},
-    {"t": "p", "pl": "Wytyczne podkreślają też znaczenie **powikłań narządowych nadciśnienia** (ang. _hypertension-mediated organ damage_, HMOD), w tym HHD, w stratyfikacji ryzyka – a różnice między zaleceniami ESC i ESH dają pole do dyskusji i doprecyzowania. Na przykład wytyczne ESC kładą większy nacisk na HMOD jako kluczowy element oceny ryzyka sercowo-naczyniowego, co wpływa na intensywność leczenia i sposób monitorowania.", "en": "The guidelines also highlight the importance of hypertension-mediated organ damage (HMOD), including HHD, in risk stratification, where differences in ESC and ESH recommendations offer further opportunities for discussion and refinement. For example, ESC guidelines place a heightened emphasis on HMOD as a critical component of cardiovascular risk assessment, influencing the prioritisation of treatment intensity and monitoring strategies."},
-    {"t": "p", "pl": "Inną ważną nowością wytycznych ESC 2024 jest zalecenie **denerwacji nerek** u chorych z nadciśnieniem opornym, które od dawna trudno było opanować samymi lekami. Nadciśnienie oporne, definiowane jako utrzymujące się podwyższone ciśnienie mimo stosowania trzech lub więcej leków hipotensyjnych, wiąże się u chorych z HHD z większym ryzykiem niekorzystnych zdarzeń sercowo-naczyniowych. Włączenie denerwacji nerek do opcji leczenia to istotny postęp – daje lekarzom alternatywę w tej grupie chorych i odzwierciedla rosnące przekonanie, że leczenie nadciśnienia wymaga różnorodnych interwencji.", "en": "Another notable update in the 2024 ESC guidelines is the recommendation of renal denervation for patients with resistant hypertension, a condition historically challenging to manage with pharmacologic therapy alone. Resistant hypertension, defined by persistently elevated BP despite the use of three or more antihypertensive agents, has been linked to a higher risk of adverse cardiovascular outcomes in HHD patients. The inclusion of renal denervation as a treatment option signifies an important advancement, offering clinicians an alternative therapeutic approach for this subset of patients and reflecting a growing recognition of the need for diverse interventions in hypertension management."},
-    {"t": "p", "pl": "Niniejsza praca to obszerny przegląd zmian w wytycznych z lat 2023 i 2024, skupiony na ich znaczeniu dla rozpoznawania i leczenia HHD. Analizując nowe zalecenia i porównując je z wcześniejszymi, chcemy podkreślić kliniczne znaczenie wdrażania najnowszej wiedzy opartej na dowodach. Przesunięcie w stronę wcześniejszej interwencji, ostrzejszych celów ciśnienia i nowych metod leczenia to przełom w postępowaniu w HHD, który może wyraźnie poprawić wyniki leczenia i zmniejszyć globalne obciążenie chorobami sercowo-naczyniowymi związanymi z nadciśnieniem.", "en": "This manuscript provides a comprehensive review of the recent 2023 and 2024 guideline updates, focusing on their implications for the diagnosis and management of HHD. By examining these new recommendations and comparing them with previous guidelines, we aim to underscore the clinical significance of incorporating the latest evidence-based practices. The shift towards earlier intervention, stricter BP targets, and novel therapeutic options marks a pivotal change in HHD management, with the potential to substantially enhance patient outcomes and reduce the global burden of hypertension-related CVD."},
-    {"t": "p", "pl": "_[Rozdziały 2–4 oryginału – patofizjologia HHD, obraz kliniczny, diagnostyka oraz ocena ryzyka i rokowanie – pominięto w tym skrócie.]_"},
-    {"t": "h", "pl": "5. Leczenie nadciśnieniowej choroby serca", "en": "5. Management of HHD"},
-    {"t": "p", "pl": "Skuteczne leczenie HHD ma na celu kontrolę ciśnienia, zapobieganie uszkodzeniu narządów docelowych i zmniejszenie ryzyka powikłań, takich jak niewydolność serca i migotanie przedsionków (AF). Wytyczne z lat 2023 i 2024 kładą nacisk na całościowe, wielokierunkowe podejście: zmianę stylu życia, farmakoterapię i – u wybranych chorych – zabiegi interwencyjne. Najnowsze dane przemawiają nie tylko za obniżaniem ciśnienia, lecz także za odwracaniem lub zatrzymywaniem zmian strukturalnych i czynnościowych serca wywołanych przewlekłym nadciśnieniem.", "en": "Effective management of HHD aims to control BP, prevent target organ damage, and reduce the risk of complications such as heart failure and AF. The 2023 and 2024 hypertension guidelines emphasise a holistic, multi-faceted approach, combining lifestyle modifications, pharmacological therapy, and, in selected cases, interventional procedures. Recent evidence supports not only reducing BP but also reversing or halting structural and functional cardiac changes caused by chronic hypertension."},
-    {"t": "h3", "pl": "5.1. „Podwyższone ciśnienie” a nadciśnienie według ESC i ESH", "en": "5.1. Classification of “Elevated BP” vs. Hypertension in the ESC vs. ESH"},
-    {"t": "p", "pl": "Ważnym punktem spornym między wytycznymi ESC i ESH jest klasyfikacja „podwyższonego ciśnienia” i jej konsekwencje dla rozpoznawania i leczenia nadciśnienia. Według autora wytyczne ESC definiują „podwyższone ciśnienie” jako skurczowe 120–129 mmHg i zalecają w tej grupie intensywną zmianę stylu życia, aby zapobiec rozwojowi jawnego nadciśnienia _(uwaga: w wytycznych ESC 2024 zakres ten to 120–139/70–89 mmHg – patrz ramka „Czytaj krytycznie”)_. Wytyczne ESH rozpoznają natomiast nadciśnienie od ciśnienia skurczowego ≥ 140 mmHg lub rozkurczowego ≥ 90 mmHg, a kategorię „podwyższonego ciśnienia” zawężają do mniejszego zakresu stanów przednadciśnieniowych. Ta rozbieżność ma znaczenie kliniczne: podejście ESC stawia na działania wyprzedzające, które dzięki wczesnej zmianie stylu życia mogą zmniejszać ryzyko rozwoju HHD, a definicja ESH koncentruje się na identyfikacji chorych wymagających natychmiastowej farmakoterapii, zwłaszcza w grupach dużego ryzyka.", "en": "An important point of contention in ESC and ESH guidelines is the classification of “elevated BP” and its implications for hypertension diagnosis and management. The ESC guidelines define “elevated BP” as a systolic BP of 120–129 mmHg, advocating for intensive lifestyle interventions to prevent progression to overt hypertension. In contrast, the ESH guidelines classify hypertension beginning at systolic BP ≥ 140 mmHg or diastolic BP ≥ 90 mmHg, reserving the “elevated BP” category for a more limited range of prehypertensive states. This divergence has clinical implications, as the ESC approach emphasises pre-emptive measures, potentially reducing the risk of HHD development through early lifestyle changes. The ESH definition, however, focuses on identifying patients who require immediate pharmacological treatment, particularly in high-risk cohorts."},
-    {"t": "p", "pl": "Różnice te pokazują wagę indywidualnie dobranych strategii: nacisk ESC na prewencję zgadza się z danymi, że wczesna zmiana stylu życia może odwrócić przedkliniczną przebudowę serca, a próg ESH kieruje zasoby do chorych z większym bezpośrednim ryzykiem (ryc. 1 w oryginale – diagram porównujący interwencje zapobiegawcze akcentowane przez ESC, ESH i obie organizacje).", "en": "These differences highlight the importance of tailored strategies, as the ESC’s emphasis on prevention aligns with evidence suggesting that early lifestyle modification can reverse preclinical cardiac remodelling, while the ESH’s threshold ensures resource allocation toward those at higher immediate risk (Figure 1)."},
-    {"t": "h3", "pl": "5.2. Leczenie niefarmakologiczne", "en": "5.2. Non-Pharmacological Management"},
-    {"t": "p", "pl": "Zapobieganie progresji powikłań narządowych nadciśnienia, w tym HHD, wymaga odpowiednio wczesnych interwencji ukierunkowanych na podwyższone ciśnienie. Wytyczne ESC podkreślają znaczenie wczesnego wykrywania i leczenia stanów przednadciśnieniowych, aby zapobiec uszkodzeniu narządów, i traktują „podwyższone ciśnienie” jako stan poprzedzający nadciśnienie. Na tym etapie kluczowa jest zmiana stylu życia: dieta, aktywność fizyczna i radzenie sobie ze stresem. Dane wskazują, że trwałe przestrzeganie tych zaleceń zmniejsza ryzyko LVH i sztywności tętnic – dwóch znaków rozpoznawczych HHD. Wytyczne ESH, ostrożniejsze w definiowaniu stanów przednadciśnieniowych, podkreślają z kolei potrzebę zdecydowanego leczenia osób, które już spełniają kryteria nadciśnienia, by zatrzymać postęp choroby.", "en": "Preventing the progression of hypertension-mediated organ damage, including HHD, requires timely interventions targeting elevated BP. The ESC guidelines underscore the importance of early identification and management of prehypertensive states to prevent target organ damage, promoting the use of the “elevated BP” as a precursor to hypertension. Lifestyle modifications, such as dietary interventions, physical activity, and stress management, are pivotal in this stage. Evidence suggests that sustained adherence to these measures reduces the risk of LVH and arterial stiffness, two hallmark features of HHD. The ESH guidelines, while more conservative in defining prehypertensive states, reinforce the importance of aggressive treatment for individuals already meeting hypertensive thresholds to halt disease progression."},
-    {"t": "p", "pl": "Najważniejsze zmiany stylu życia:", "en": "Key Lifestyle Interventions include:"},
-    {"t": "ol", "pl": [
-      "**Dieta.** Skuteczność w obniżaniu ciśnienia potwierdzono dla takich wzorców jak dieta DASH (ang. _Dietary Approaches to Stop Hypertension_), oparta na warzywach, owocach, produktach pełnoziarnistych i chudym nabiale, z ograniczeniem sodu, czerwonego mięsa i cukrów dodanych. Przegląd Khanjiego i wsp. (2023) potwierdził jej skuteczność, w tym obniżenie ciśnienia skurczowego o 5–10 mmHg. Suplementacja potasu również obniża ciśnienie, zwłaszcza u osób spożywających dużo sodu.",
-      "**Ograniczenie sodu.** Zmniejszenie spożycia sodu do < 2,3 g na dobę istotnie obniża ciśnienie. Przegląd systematyczny Amirkhaniego i wsp. (2023) wykazał bezpośredni związek między ograniczeniem sodu a korzyściami sercowo-naczyniowymi. Wyniki przemawiają za ostrzejszymi limitami u chorych z powikłaniami sercowo-naczyniowymi.",
-      "**Aktywność fizyczna.** Wysiłek aerobowy, np. marsz lub trucht przez co najmniej 150 minut tygodniowo, może obniżyć ciśnienie skurczowe o 5–7 mmHg. Skuteczność treningu potwierdziło badanie porównujące zachodnie i chińskie formy ćwiczeń u chorych z nadciśnieniem, które dały podobne obniżenie ciśnienia.",
-      "**Redukcja masy ciała.** Utrzymywanie prawidłowej masy ciała jest kluczowe w leczeniu nadciśnienia. Według badań Slonovschiego i wsp. (2023) interwencje odchudzające nie tylko obniżają ciśnienie, ale też poprawiają ogólny profil ryzyka sercowo-naczyniowego.",
-      "**Rzucenie palenia i umiar w piciu alkoholu.** Rzucenie palenia zmniejsza uszkodzenie naczyń i poprawia kontrolę ciśnienia. Autor podaje, że umiarkowane picie (≤ 1 porcja dziennie u kobiet i ≤ 2 u mężczyzn) wiązało się z lepszym zdrowiem sercowo-naczyniowym _(uwaga: to stwierdzenie jest nieaktualne – patrz ramka „Czytaj krytycznie”)_. Alghamdi i wsp. (2023) opisali te zachowania i ich wpływ na nadciśnienie.",
-      "**Radzenie sobie ze stresem i joga.** Joga i praktyki uważności zyskują uznanie jako leczenie wspomagające. Badanie Salagre i wsp. (2021) wykazało istotne obniżenie ciśnienia u chorych regularnie praktykujących jogę."
-    ], "en": [
-      "Dietary modifications: Dietary patterns such as the DASH diet (Dietary Approaches to Stop Hypertension) have proven effective in reducing BP. This approach emphasises fruits, vegetables, whole grains, and low-fat dairy while minimising sodium, red meats, and added sugars. A review by Khanji et al. (2023) highlighted the DASH diet’s efficacy, including systolic BP reductions of 5–10 mmHg. Additionally, potassium supplementation has been shown to lower BP, particularly in high-sodium consumers;",
-      "Sodium restriction: Reducing sodium intake to less than 2.3 g per day significantly lowers BP. A systematic review by Amirkhani et al. (2023) observed a direct correlation between sodium reduction and cardiovascular benefits. The findings underscore stricter limits for patients with cardiovascular complications;",
-      "Physical activity: Aerobic exercise, such as walking or jogging for at least 150 min weekly, can lower systolic BP by 5–7 mmHg. The efficacy of exercise training was supported by a study that compared Western and Chinese exercise modalities in hypertensive patients, showing consistent BP reductions;",
-      "Weight reduction: Maintaining a healthy body weight is essential for managing hypertension. Research by Slonovschi et al. (2023) indicates that weight loss interventions not only lower BP but also improve overall cardiovascular risk factors;",
-      "Smoking cessation and alcohol moderation: Smoking cessation reduces vascular damage and improves BP outcomes. Moderate alcohol consumption, defined as ≤1 drink/day for women and ≤2 drinks/day for men, has been linked to improved cardiovascular health outcomes. Alghamdi et al. (2023) provided insights into these behaviours and their impact on hypertension;",
-      "Stress management and yoga: Yoga and mindfulness practices have gained recognition as adjunctive therapies. A study by Salagre et al. (2021) demonstrated significant reductions in BP among patients practising yoga regularly."
-    ]},
-    {"t": "p", "pl": "U chorych, którzy nie osiągają dobrej kontroli ciśnienia samą zmianą stylu życia, niezbędna jest farmakoterapia. Zaktualizowane wytyczne uwzględniają nowe dane, doprecyzowując zalecenia dotyczące grup leków i strategii leczenia.", "en": "For patients who do not achieve adequate BP control through lifestyle modifications, pharmacological therapy is essential. Updated guidelines incorporate recent evidence to refine recommendations on medication classes and treatment strategies."},
-    {"t": "h3", "pl": "5.3. Farmakoterapia", "en": "5.3. Pharmacological Management"},
-    {"t": "p", "pl": "**Leki pierwszego wyboru.** Wytyczne z lat 2023 i 2024 zalecają jako leki pierwszego wyboru grupy wymienione w tabeli 2.", "en": "5.3.1. First-Line Antihypertensive Agents. The 2023 and 2024 guidelines recommend the following first-line agents (Table 2):"},
-    {"t": "table", "cap": "Tabela 2. Leki hipotensyjne pierwszego wyboru według ESH 2023 i ESC 2024", "head": ["Leki", "Opis"], "rows": [
-      ["Inhibitory ACE i sartany (ARB)", "Szeroko stosowane, bo hamują przebudowę mięśnia sercowego, poprawiają czynność lewej komory i obniżają ciśnienie. Szczególnie skuteczne u chorych z LVH lub dużym ryzykiem sercowo-naczyniowym."],
-      ["Antagoniści wapnia (CCB)", "Skutecznie obniżają ciśnienie, zmniejszając obwodowy opór naczyniowy. Pochodne dihydropirydyny (np. amlodypina) są preferowane u chorych z dławicą piersiową lub chorobą wieńcową."],
-      ["Diuretyki tiazydowe i tiazydopodobne", "Leki takie jak chlortalidon obniżają ciśnienie, zwiększając wydalanie sodu."]
-    ], "note": "ACE – konwertaza angiotensyny; ARB – antagoniści receptora angiotensyny II; CCB – antagoniści wapnia; LVH – przerost lewej komory."},
-    {"t": "p", "pl": "**Leczenie skojarzone.** Wytyczne ESC 2024 zalecają rozpoczynanie leczenia od skojarzenia leków u większości chorych, zwłaszcza z nadciśnieniem 2. stopnia lub znacznie podwyższonym ciśnieniem. Częste połączenie to inhibitor ACE lub sartan z antagonistą wapnia albo z diuretykiem tiazydowym. Badanie Hasebe i wsp. (2020), opublikowane w _Journal of Clinical Hypertension_, porównało monoterapię z leczeniem skojarzonym amlodypiną, irbesartanem i indapamidem. Według autora przeglądu leczenie skojarzone istotnie poprawiło kontrolę ciśnienia i zmniejszyło liczbę zdarzeń sercowo-naczyniowych, co przemawia za jego stosowaniem jako leczenia pierwszego rzutu u chorych z nadciśnieniem dużego ryzyka.", "en": "5.3.2. Combination Therapy. The 2024 ESC guidelines recommend initiating combination therapy for most patients, particularly those with stage 2 hypertension or significantly elevated BP. A common combination is ACE inhibitors or ARBs with CCBs or thiazide diuretics. A study by Hasebe et al. (2020) in the Journal of Clinical Hypertension compared monotherapy with combination therapy involving amlodipine, irbesartan, and indapamide. The study demonstrated that combination therapy significantly improved BP control and reduced cardiovascular events, supporting its use as a first-line treatment in patients with high-risk hypertension."},
-    {"t": "p", "pl": "**Beta-adrenolityki.** Pozostają kluczowe u chorych z chorobami współistniejącymi, takimi jak choroba wieńcowa, niewydolność serca czy AF. Choć nie są lekami pierwszego wyboru w samym nadciśnieniu, w tych stanach mają mocne wskazania. Metaanaliza Kotechy i wsp. (2020) w _BMC Medicine_ oceniła skuteczność beta-adrenolityków w różnych wskazaniach sercowo-naczyniowych i wykazała istotne zmniejszenie umieralności, zwłaszcza u chorych z niewydolnością serca i AF, co potwierdza ich ważną rolę w leczeniu HHD z tymi chorobami. W AF beta-adrenolityki są szczególnie cenne, bo kontrolują częstość rytmu, a w połączeniu z leczeniem przeciwkrzepliwym zmniejszają ryzyko powikłań zakrzepowo-zatorowych.", "en": "5.3.3. Beta-Blockers. Beta-blockers remain crucial for patients with comorbidities such as CAD, heart failure, or AF. Although not first-line for hypertension alone, they are strongly indicated for these conditions. A meta-analysis by Kotecha et al. (2020) published in BMC Medicine assessed the efficacy of beta-blockers across various cardiovascular indications. It demonstrated significant reductions in mortality, particularly in patients with heart failure and AF, reinforcing their critical role in managing HHD with these comorbidities. Beta-blockers are especially valuable in improving outcomes in AF by controlling heart rate and reducing thromboembolic risks when combined with anticoagulation therapy."},
-    {"t": "p", "pl": "**Inhibitory SGLT2 (flozyny).** Stały się terapią przełomową, zwłaszcza u chorych z niewydolnością serca lub PChN. Metaanaliza Zelnikera i wsp. (2019) w _The Lancet_ wykazała, że inhibitory SGLT2 zmniejszają liczbę hospitalizacji z powodu niewydolności serca o 23%. Korzyści dotyczyły także osób bez cukrzycy, co pokazuje szerokie zastosowanie tej grupy leków u chorych z nadciśnieniem. Inhibitory SGLT2 chronią też nerki, co czyni je dobrym wyborem u chorych z nadciśnieniem zagrożonych progresją PChN.", "en": "5.3.4. Sodium–Glucose Co-Transporter-2 (SGLT2) Inhibitors. SGLT2 inhibitors have emerged as a game-changing therapy, particularly in patients with heart failure or CKD. A meta-analysis by Zelniker et al. (2019) in The Lancet showed that SGLT2 inhibitors reduced hospitalisations for heart failure by 23%. The benefits extended to non-diabetic populations, highlighting the broad applicability of this drug class in hypertension management. SGLT2 inhibitors also provide renal protection, making them ideal for hypertensive patients at risk of CKD progression."},
-    {"t": "h3", "pl": "5.4. Leczenie powikłań", "en": "5.4. Management of Complications"},
-    {"t": "p", "pl": "**Niewydolność serca.** U chorych z HHD, u których rozwinie się niewydolność serca, postępowanie opiera się na zasadach leczenia niewydolności serca, z naciskiem na kontrolę ciśnienia i łagodzenie objawów. Niedawne badanie Borlauga i wsp. (2024) w _JAMA Cardiology_ wskazuje na dużą częstość niewydolności serca z zachowaną frakcją wyrzutową (HFpEF) u chorych z ciężką wtórną niedomykalnością trójdzielną, co podkreśla znaczenie wczesnego rozpoznania i kompleksowego leczenia. Dane z raportu CVOT Summit (2023) w _Cardiovascular Diabetology_ pokazały, że inhibitory SGLT2 przynoszą wyraźne korzyści w HFpEF, poprawiając wyniki sercowo-naczyniowe i nerkowe – także u osób bez cukrzycy. Wytyczne ESC zalecają diuretyki w leczeniu przewodnienia oraz ścisłe ograniczenie sodu, by zapobiegać zwiększaniu objętości płynów.", "en": "5.4.1. Heart Failure Management. For patients with HHD who develop heart failure, management is guided by heart failure-specific protocols, emphasising BP control and symptom relief. A recent study by Borlaug et al. (2024) in JAMA Cardiology highlights the significant prevalence of HFpEF in patients with severe secondary tricuspid regurgitation, underscoring the importance of early diagnosis and comprehensive management. Evidence from the CVOT Summit Report (2023) in Cardiovascular Diabetology showed that SGLT2 inhibitors provide robust benefits in HFpEF, improving both cardiovascular and kidney outcomes, even in non-diabetic patients. The ESC guidelines recommend diuretics for managing fluid overload, with strict sodium restriction to prevent volume expansion."},
-    {"t": "p", "pl": "**Migotanie przedsionków.** Chorzy z HHD są narażeni na rozwój AF, które zwiększa ryzyko udaru i niewydolności serca. Wytyczne zalecają u kwalifikujących się chorych leczenie przeciwkrzepliwe **doustnymi antykoagulantami niebędącymi antagonistami witaminy K (NOAC)** lub warfaryną oraz kontrolę częstości lub rytmu za pomocą beta-adrenolityków albo leków antyarytmicznych. W przypadkach opornych można rozważyć ablację, na co wskazuje uzgodnienie ekspertów z 2024 r. (EHRA/HRS/APHRS/LAHRS), oparte na lepszych wynikach tego zabiegu u chorych z nadciśnieniem i AF.", "en": "5.4.2. AF Management. Patients with HHD are at high risk of developing AF, which increases stroke and heart failure risks. The guidelines recommend anticoagulation using direct oral anticoagulants (DOACs) or warfarin in eligible patients, alongside rate or rhythm control using beta-blockers or antiarrhythmic drugs. Catheter ablation may also be considered for refractory cases, as highlighted in a 2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm Society/Latin American Heart Rhythm Society consensus statement based on improved outcomes with this intervention in hypertensive patients with AF."},
-    {"t": "h3", "pl": "5.5. Leczenie interwencyjne", "en": "5.5. Interventional Therapies"},
-    {"t": "p", "pl": "Wytyczne ESC 2024 wprowadzają **denerwację nerek** jako potwierdzoną opcję w nadciśnieniu opornym. Ten małoinwazyjny zabieg, polegający na ablacji włókien współczulnych w tętnicach nerkowych, przynosi w najnowszych badaniach obiecujące wyniki – obniża ciśnienie średnio o 10–12 mmHg. Badanie z 2023 r. w _Journal of the American College of Cardiology_ potwierdziło jego bezpieczeństwo i skuteczność u chorych nieodpowiadających na leczenie konwencjonalne, co według autora oznacza przełom w leczeniu nadciśnienia opornego.", "en": "The 2024 ESC guidelines introduce renal denervation as a validated option for resistant hypertension. This minimally invasive procedure, which ablates sympathetic nerves in the renal arteries, has shown promising results in recent trials, lowering BP by an average of 10–12 mmHg. A 2023 study in the Journal of the American College of Cardiology confirmed its safety and efficacy in patients unresponsive to conventional therapy, marking a paradigm shift in managing resistant hypertension."},
-    {"t": "h3", "pl": "5.6. Docelowe wartości ciśnienia w wytycznych z 2024 r.", "en": "5.6. BP Targets in 2024 Guidelines"},
-    {"t": "p", "pl": "Wytyczne z 2024 r. zalecają u większości chorych ostrzejszy cel – **ciśnienie skurczowe 120–129 mmHg** – co odzwierciedla dane, że intensywniejsza kontrola ciśnienia zmniejsza liczbę zdarzeń sercowo-naczyniowych (tab. 3). Cele te trzeba jednak indywidualizować, zwłaszcza u osób starszych lub z zespołem kruchości, u których zaleca się zasadę **ALARA** (ang. _As Low As Reasonably Achievable_ – tak nisko, jak rozsądnie osiągalne), by zrównoważyć korzyści z ryzykiem działań niepożądanych.", "en": "The 2024 guidelines advocate for tighter systolic BP targets of 120–129 mmHg for most patients, reflecting evidence that more intensive BP control reduces cardiovascular events (Table 3). However, these targets must be individualised, particularly in older or frail patients, where an ALARA (As Low As Reasonably Achievable) approach is recommended to balance benefits with potential adverse effects."},
-    {"t": "table", "cap": "Tabela 3. Docelowe ciśnienie według ESC i ESH, w tym w szczególnych grupach (wg autora – zob. „Czytaj krytycznie”)", "head": ["Grupa", "ESC 2018", "ESC 2024", "ESH 2018", "ESH 2023"], "rows": [
-      ["Populacja ogólna", "< 140/90 mmHg", "120–129 mmHg", "< 140/90 mmHg", "< 130 mmHg"],
-      ["Duże ryzyko (ChSN, PChN, cukrzyca)", "< 140 mmHg", "120–129 mmHg", "< 140/90 mmHg", "< 130 mmHg"],
-      ["Starsi (> 65 lat)", "< 140–150 mmHg", "< 140 mmHg", "< 140–150 mmHg", "< 140 mmHg"]
-    ], "note": "ChSN – choroby sercowo-naczyniowe; PChN – przewlekła choroba nerek. Wartości dotyczą ciśnienia skurczowego, o ile nie podano inaczej."},
-    {"t": "p", "pl": "Takie kompleksowe podejście do HHD łączy zalecenia oparte na dowodach z nowymi metodami leczenia, by poprawić wyniki chorych z tą chorobą dużego ryzyka.", "en": "This comprehensive approach to HHD management integrates evidence-based recommendations and novel therapies to optimise outcomes for patients with this high-risk condition."},
-    {"t": "h", "pl": "6. Szczególne grupy chorych i powikłania", "en": "6. Special Populations and Complications"},
-    {"t": "p", "pl": "Leczenie HHD trzeba dostosować do szczególnych trudności i chorób współistniejących w poszczególnych grupach. Osoby starsze, chorzy na cukrzycę i PChN oraz chorzy z AF wymagają indywidualnych strategii, by osiągnąć optymalną kontrolę ciśnienia i zapobiec powikłaniom. Wytyczne z lat 2023 i 2024 podkreślają znaczenie takiego dopasowania leczenia, by zmniejszyć ryzyko niewydolności serca, zaburzeń rytmu, choroby niedokrwiennej serca i innych powikłań.", "en": "The management of HHD must be tailored to address the unique challenges and comorbidities faced by specific populations. Groups such as the elderly, patients with diabetes, and CKD, and those with AF require individualised strategies to achieve optimal BP control and prevent complications. The 2023 and 2024 guidelines emphasise the importance of tailoring treatment to these populations to mitigate risks of heart failure, arrhythmias, ischemic heart disease, and other complications."},
-    {"t": "h3", "pl": "6.1. Osoby starsze i z zespołem kruchości", "en": "6.1. Elderly and Frail Populations"},
-    {"t": "p", "pl": "U osób starszych i z zespołem kruchości leczenie nadciśnienia jest szczególnie trudne z powodu związanej z wiekiem sztywności tętnic, zmienionego metabolizmu leków i częstszych chorób współistniejących, takich jak cukrzyca, PChN i AF. U większości starszych dorosłych wytyczne ESC 2024 zalecają docelowe ciśnienie skurczowe 120–129 mmHg. U osób z zespołem kruchości zaleca się jednak ostrożniejsze podejście i cele według zasady ALARA, by zrównoważyć korzyści z obniżenia ciśnienia z ryzykiem hipotonii, upadków i zaburzeń poznawczych. U chorych po 85. roku życia za właściwe uznaje się często ciśnienie skurczowe < 140 mmHg, zwłaszcza przy ograniczonym przewidywanym czasie przeżycia lub ryzyku hipotonii ortostatycznej.", "en": "In elderly and frail individuals, the management of hypertension presents unique challenges due to age-related arterial stiffness, altered drug metabolism, and a higher prevalence of comorbidities such as diabetes, CKD, and AF. For most elderly adults, the 2024 ESC guidelines recommend a systolic BP target of 120–129 mmHg. However, for frail individuals, a more cautious approach is advised, emphasising ALARA targets to balance the benefits of BP reduction with the risks of hypotension, falls, and cognitive impairment. For patients over 85 years old, a systolic BP target of less than 140 mmHg is often deemed appropriate, particularly in those with a limited life expectancy or risk of orthostatic hypotension."},
-    {"t": "p", "pl": "Starsi chorzy z HHD są bardziej narażeni na powikłania, w tym HFpEF i AF. Związana z wiekiem dysfunkcja rozkurczowa i LVH sprzyjają HFpEF w tej grupie, a poszerzenie przedsionków i przewlekłe nadciśnienie zwiększają częstość AF. Skuteczna kontrola ciśnienia zmniejsza ryzyko tych powikłań, ale wybierając leki, trzeba uwzględnić możliwe działania niepożądane, takie jak odwodnienie po diuretykach czy bradykardia po beta-adrenolitykach.", "en": "Elderly patients with HHD are at higher risk of complications, including HFpEF and AF. Age-related diastolic dysfunction and LVH contribute to the prevalence of HFpEF in this population, while atrial dilation and chronic hypertension increase the incidence of AF. Effective BP control reduces the risk of these complications, but the choice of medications must consider potential adverse effects such as dehydration from diuretics or bradycardia induced by beta-blockers."},
-    {"t": "h3", "pl": "6.2. Chorzy na cukrzycę", "en": "6.2. Patients with Diabetes"},
-    {"t": "p", "pl": "Chorzy na cukrzycę typu 2 są bardziej narażeni na powikłania nadciśnienia, ponieważ cukrzyca i nadciśnienie synergistycznie uszkadzają układ sercowo-naczyniowy. Cukrzyca przyspiesza postęp miażdżycy, włóknienia mięśnia sercowego i PChN, zwiększając prawdopodobieństwo zawału serca, udaru, niewydolności serca i nagłego zgonu sercowego.", "en": "Patients with type 2 diabetes are at an elevated risk for hypertensive complications due to the synergistic effects of diabetes and hypertension on the cardiovascular system. Diabetes accelerates the progression of atherosclerosis, myocardial fibrosis, and CKD, increasing the likelihood of myocardial infarction, stroke, heart failure, and sudden cardiac death."},
-    {"t": "p", "pl": "Wytyczne z lat 2023 i 2024 zalecają u chorych na cukrzycę zdecydowane leczenie nadciśnienia – obniżenie ciśnienia skurczowego do 120–129 mmHg – aby zmniejszyć ryzyko sercowo-naczyniowe i spowolnić postęp choroby nerek. Lekami pierwszego wyboru w tej grupie są **inhibitory układu RAA**, czyli inhibitory ACE lub sartany, ponieważ zmniejszają albuminurię i chronią czynność nerek.", "en": "The 2023 and 2024 guidelines advocate for aggressive BP management in patients with diabetes, recommending systolic BP reduction to 120–129 mmHg to lower cardiovascular risks and slow renal disease progression. RAAS inhibitors, such as ACE inhibitors or ARBs, are the first-line agents in this population, owing to their ability to reduce albuminuria and preserve kidney function."},
-    {"t": "p", "pl": "Chorzy na cukrzycę z HHD częściej rozwijają chorobę niedokrwienną serca z powodu przyspieszonej miażdżycy. Są też bardziej narażeni na niewydolność serca, zwłaszcza HFpEF, oraz na zaburzenia rytmu, takie jak AF. Leczenie tych powikłań często wymaga leków przeciwcukrzycowych o udowodnionych korzyściach sercowo-naczyniowych, takich jak inhibitory SGLT2, obok klasycznych leków hipotensyjnych.", "en": "Diabetic patients with HHD are more likely to develop ischemic heart disease due to accelerated atherosclerosis. They are also at increased risk for heart failure, particularly HFpEF, as well as arrhythmias such as AF. Managing these complications often necessitates the use of glucose-lowering agents with cardiovascular benefits, such as SGLT2 inhibitors, alongside traditional antihypertensive therapies."},
-    {"t": "h3", "pl": "6.3. Chorzy z przewlekłą chorobą nerek", "en": "6.3. Patients with CKD"},
-    {"t": "p", "pl": "Nadciśnienie i PChN często współistnieją i wzajemnie się nasilają. Nadciśnienie przyspiesza postęp PChN, a PChN nasila nadciśnienie, m.in. przez zatrzymywanie sodu i zwiększoną aktywność układu RAA. Wytyczne z 2024 r. podkreślają potrzebę ścisłej kontroli ciśnienia w tej grupie i zalecają ciśnienie skurczowe < 130 mmHg, najlepiej 120–129 mmHg, jeśli jest tolerowane. Lekami pierwszego wyboru są inhibitory układu RAA, zwłaszcza inhibitory ACE lub sartany, ze względu na udowodnioną skuteczność w zmniejszaniu białkomoczu i spowalnianiu pogarszania się czynności nerek.", "en": "Hypertension and CKD frequently coexist, with each condition exacerbating the other. Hypertension accelerates CKD progression, while CKD worsens hypertension through mechanisms such as sodium retention and increased RAAS activity. The 2024 guidelines emphasise the importance of stringent BP control in these patients, recommending a systolic BP target of less than 130 mmHg, ideally within a range of 120–129 mmHg if tolerable. RAAS inhibitors, particularly ACE inhibitors or ARBs, are the preferred first-line agents due to their demonstrated efficacy in reducing proteinuria and slowing renal decline."},
-    {"t": "p", "pl": "Chorzy z PChN i nadciśnieniem są bardziej narażeni na niewydolność serca, zwłaszcza HFpEF, z powodu łącznego działania przewodnienia, włóknienia mięśnia sercowego i LVH. Częstsze są też zaburzenia rytmu, w tym AF, co dodatkowo zwiększa ryzyko udaru i nasila niewydolność serca. Leki trzeba ostrożnie dawkować, by uniknąć zaburzeń elektrolitowych i dalszego uszkodzenia nerek; do leczenia przewodnienia często stosuje się diuretyki.", "en": "CKD patients with hypertension face an increased risk of heart failure, particularly HFpEF, due to the combined effects of volume overload, myocardial fibrosis, and LVH. Arrhythmias, including AF, are also more common in this population, compounding their risk of stroke and worsening heart failure. Careful titration of medications is essential to avoid electrolyte imbalances and further renal damage, with diuretics frequently used to manage fluid overload."},
-    {"t": "h3", "pl": "6.4. Chorzy z migotaniem przedsionków", "en": "6.4. Patients with AF"},
-    {"t": "p", "pl": "AF to częste powikłanie wieloletniego nadciśnienia, wynikające zwykle z przebudowy lewego przedsionka i LVH. Zwiększa ryzyko powikłań zakrzepowo-zatorowych, w tym udaru, i nasila niewydolność serca. Jego obecność komplikuje leczenie nadciśnienia, bo wymaga jednoczesnej kontroli ciśnienia i zapobiegania udarowi.", "en": "AF is a common complication in patients with long-standing hypertension, often resulting from left atrial remodelling and LVH. AF increases the risk of thromboembolic events, including stroke, and exacerbates heart failure. Its presence complicates the management of hypertension, requiring concurrent strategies for BP control and stroke prevention."},
-    {"t": "p", "pl": "Wytyczne z lat 2023 i 2024 zalecają w zapobieganiu udarowi u chorych z nadciśnieniem i AF **NOAC zamiast warfaryny**, ze względu na ich większą skuteczność i bezpieczeństwo. Kontrolę częstości rytmu uzyskuje się zwykle beta-adrenolitykami lub niedihydropirydynowymi antagonistami wapnia, a kontrola rytmu może obejmować leki antyarytmiczne, np. amiodaron, lub – u wybranych chorych – ablację.", "en": "The 2023 and 2024 guidelines recommend DOACs over warfarin for stroke prevention in hypertensive patients with AF, given their superior efficacy and safety. Rate control is often achieved with beta-blockers or non-dihydropyridine calcium channel blockers, while rhythm control may involve antiarrhythmic drugs such as amiodarone or catheter ablation in selected cases."},
-    {"t": "p", "pl": "Optymalna kontrola ciśnienia jest u chorych z nadciśnieniem i AF kluczowa, bo źle kontrolowane nadciśnienie nasila przebudowę przedsionków i zwiększa częstość nawrotów AF. Wytyczne ESC 2024 zalecają w tej grupie ciśnienie skurczowe 120–129 mmHg, ponieważ osiągnięcie tego celu zmniejsza ryzyko udaru i niewydolności serca oraz poprawia ogólne rokowanie sercowo-naczyniowe.", "en": "Optimal BP control is critical in hypertensive patients with AF, as poorly controlled hypertension exacerbates atrial remodelling and increases the frequency of recurrent AF episodes. The 2024 ESC guidelines recommend a systolic BP target of 120–129 mmHg in this population, as achieving this target reduces the risk of stroke and heart failure while improving overall cardiovascular outcomes."},
-    {"t": "h", "pl": "7. Wnioski", "en": "7. Conclusions"},
-    {"t": "p", "pl": "Wraz z wytycznymi z lat 2023 i 2024 leczenie HHD wyraźnie ewoluowało. Zmiany te kładą nacisk na bardziej zdecydowaną kontrolę ciśnienia i zalecają u większości chorych **ciśnienie skurczowe 120–129 mmHg** – co jest istotnym odejściem od wcześniejszych, ostrożniejszych progów. Wprowadzenie kategorii **„podwyższonego ciśnienia” (120–139/70–89 mmHg)** zachęca do wcześniejszej interwencji, zwłaszcza u chorych z dodatkowymi czynnikami ryzyka, takimi jak cukrzyca czy PChN.", "en": "The management of HHD has evolved substantially with the release of the 2023 and 2024 hypertension guidelines. These updates emphasise a more aggressive approach to BP control, recommending a systolic BP target of 120–129 mmHg for most patients, a significant departure from earlier guidelines that suggested more conservative thresholds. The introduction of the “elevated BP” category (120–139/70–89 mmHg) encourages earlier intervention, particularly in patients with additional cardiovascular risk factors such as diabetes or CKD."},
-    {"t": "p", "pl": "Włączenie denerwacji nerek jako opcji w nadciśnieniu opornym to duży postęp w leczeniu niefarmakologicznym – daje lekarzom nowe narzędzie u chorych nieodpowiadających na klasyczne leczenie. Wytyczne podkreślają też znaczenie leczenia chorób współistniejących, takich jak niewydolność serca i AF, równolegle z nadciśnieniem, z indywidualnym podejściem w grupach dużego ryzyka: u osób starszych, chorych na cukrzycę i PChN.", "en": "Incorporating renal denervation as a therapeutic option for resistant hypertension represents a major advancement in non-pharmacological treatment, providing clinicians with a new tool for patients who are unresponsive to traditional therapies. Additionally, the guidelines underscore the importance of managing comorbidities, such as heart failure and AF, alongside hypertension, with tailored approaches for high-risk groups like the elderly, diabetics, and those with CKD."},
-    {"t": "p", "pl": "Przejście do intensywniejszych celów ciśnienia w połączeniu ze spersonalizowanym leczeniem opartym na ocenie ryzyka sercowo-naczyniowego otwiera nową erę w opiece nad chorymi z HHD. Te oparte na dowodach zmiany dają lekarzom kompleksowe ramy postępowania, które pozwalają poprawić wyniki leczenia, zapobiegać postępowi choroby i zmniejszać liczbę zdarzeń sercowo-naczyniowych. Wdrożenie tych wytycznych do praktyki będzie kluczowe dla zmniejszenia globalnego obciążenia HHD i lepszej opieki nad chorymi z grup ryzyka.", "en": "The shift toward more intensive BP targets, combined with personalised management strategies based on cardiovascular risk stratification, marks a transformative era in HHD care. These evidence-based updates provide clinicians with a comprehensive framework to improve patient outcomes, prevent disease progression, and reduce cardiovascular events. Adopting these guidelines in clinical practice will be critical in addressing the global burden of HHD and optimising care for at-risk populations."}
+    {
+      "t": "h",
+      "pl": "1. Wprowadzenie",
+      "en": "1. Introduction"
+    },
+    {
+      "t": "p",
+      "pl": "Nadciśnieniowa choroba serca (ang. _hypertensive heart disease_, HHD) to złożone spektrum chorób sercowo-naczyniowych wywołanych długotrwale podwyższonym ciśnieniem tętniczym. Obejmuje przerost lewej komory (LVH), niewydolność serca, chorobę niedokrwienną serca i zaburzenia rytmu. Rozwija się wskutek przewlekłej ekspozycji na podwyższone ciśnienie, które prowadzi do strukturalnych i czynnościowych zmian w sercu. Na świecie nadciśnienie ma ponad 1,28 mld osób, co czyni je jednym z najważniejszych czynników ryzyka chorobowości i umieralności sercowo-naczyniowej. Wielu chorych nie ma objawów aż do zaawansowanego uszkodzenia serca, dlatego tak ważne są wczesne rozpoznanie i skuteczne leczenie nadciśnienia, które zapobiegają progresji HHD i zmniejszają związane z nią ryzyko.",
+      "en": "Hypertensive heart disease (HHD) refers to a complex spectrum of cardiovascular conditions induced by sustained high blood pressure (BP), which includes left ventricular hypertrophy (LVH), heart failure, ischemic heart disease, and arrhythmias. The pathogenesis of HHD arises from chronic exposure to elevated BP, leading to structural and functional cardiac alterations. Globally, hypertension affects over 1.28 billion people, making it one of the most significant risk factors for cardiovascular morbidity and mortality. Many patients remain asymptomatic until advanced cardiac damage has occurred, highlighting the critical need for early diagnosis and effective management of hypertension to prevent HHD progression and reduce associated cardiovascular risks."
+    },
+    {
+      "t": "p",
+      "pl": "W ostatniej dekadzie znacznie lepiej zrozumieliśmy nadciśnienie i HHD i lepiej je leczymy, a wytyczne ewoluowały wraz z nowymi dowodami. Podstawowe wytyczne – American College of Cardiology (ACC) i American Heart Association (AHA) z 2017 r. oraz European Society of Cardiology (ESC) i European Society of Hypertension (ESH) z 2018 r. – zalecały u większości osób docelowe ciśnienie < 130/80 mmHg. Podkreślały znaczenie wczesnego rozpoznania nadciśnienia, stratyfikacji ryzyka i zmiany stylu życia w zmniejszaniu chorobowości i umieralności związanej z HHD. Kolejne przełomowe badania, takie jak STEP (u starszych chorych z nadciśnieniem) i SPRINT, dostarczyły jednak mocnych dowodów, że bardziej intensywna kontrola ciśnienia może przynieść dodatkowe korzyści sercowo-naczyniowe, co skłoniło do ponownego przemyślenia wartości docelowych.",
+      "en": "Over the past decade, our understanding and management of hypertension and HHD have advanced considerably, with clinical guidelines evolving to reflect emerging evidence. Foundational guidelines, such as those issued by the American College of Cardiology (ACC) and the American Heart Association (AHA) in 2017, as well as the European Society of Cardiology (ESC) and the European Society of Hypertension (ESH) in 2018, recommended a target BP of <130/80 mmHg for most individuals. These recommendations underscored the importance of early hypertension diagnosis, risk stratification, and lifestyle modification in reducing HHD-related morbidity and mortality. However, subsequent landmark trials such as the STEP (Strategy of Blood Pressure Intervention in the Elderly Hypertensive Patients) study and the SPRINT (Systolic Blood Pressure Intervention Trial) have provided compelling evidence that more aggressive BP control may yield additional cardiovascular benefits, thereby prompting a reconsideration of BP targets."
+    },
+    {
+      "t": "p",
+      "pl": "Najnowsze wytyczne – ESH z 2023 r. i ESC z 2024 r. – oznaczają zwrot ku bardziej intensywnej kontroli ciśnienia, niższym progom i szerszym możliwościom leczenia. Wytyczne ESC 2024 zalecają niższy docelowy zakres ciśnienia skurczowego: **120–129 mmHg**, co oznacza bardziej aktywne podejście do leczenia. Wprowadzają też kategorię **„podwyższonego ciśnienia”** (120–139/70–89 mmHg), podkreślającą znaczenie wczesnego wykrywania i interwencji u osób zagrożonych chorobami sercowo-naczyniowymi. Niższy próg ma szczególne znaczenie w grupach dużego ryzyka, np. u chorych na cukrzycę lub przewlekłą chorobę nerek (PChN), u których wczesna i intensywna kontrola ciśnienia wyraźnie zmniejsza liczbę zdarzeń sercowo-naczyniowych.",
+      "en": "The recent 2023 ESH and 2024 ESC hypertension guidelines reflect a paradigm shift towards more intensive BP control, lower BP thresholds, and broader therapeutic strategies. The 2024 ESC guidelines now advocate for a lower systolic BP target range of 120–129 mmHg, underscoring a more proactive approach to BP management. Additionally, the guidelines introduce an “elevated BP” category (120–139/70–89 mmHg), which emphasises the importance of early identification and intervention for individuals at risk of cardiovascular disease (CVD). This lower threshold is particularly relevant for high-risk groups such as those with diabetes or chronic kidney disease (CKD), where early and intensive BP control has been shown to reduce cardiovascular events significantly."
+    },
+    {
+      "t": "p",
+      "pl": "Wytyczne podkreślają też znaczenie **powikłań narządowych nadciśnienia** (ang. _hypertension-mediated organ damage_, HMOD), w tym HHD, w stratyfikacji ryzyka – a różnice między zaleceniami ESC i ESH dają pole do dyskusji i doprecyzowania. Na przykład wytyczne ESC kładą większy nacisk na HMOD jako kluczowy element oceny ryzyka sercowo-naczyniowego, co wpływa na intensywność leczenia i sposób monitorowania.",
+      "en": "The guidelines also highlight the importance of hypertension-mediated organ damage (HMOD), including HHD, in risk stratification, where differences in ESC and ESH recommendations offer further opportunities for discussion and refinement. For example, ESC guidelines place a heightened emphasis on HMOD as a critical component of cardiovascular risk assessment, influencing the prioritisation of treatment intensity and monitoring strategies."
+    },
+    {
+      "t": "p",
+      "pl": "Inną ważną nowością wytycznych ESC 2024 jest zalecenie **denerwacji nerek** u chorych z nadciśnieniem opornym, które od dawna trudno było opanować samymi lekami. Nadciśnienie oporne, definiowane jako utrzymujące się podwyższone ciśnienie mimo stosowania trzech lub więcej leków hipotensyjnych, wiąże się u chorych z HHD z większym ryzykiem niekorzystnych zdarzeń sercowo-naczyniowych. Włączenie denerwacji nerek do opcji leczenia to istotny postęp – daje lekarzom alternatywę w tej grupie chorych i odzwierciedla rosnące przekonanie, że leczenie nadciśnienia wymaga różnorodnych interwencji.",
+      "en": "Another notable update in the 2024 ESC guidelines is the recommendation of renal denervation for patients with resistant hypertension, a condition historically challenging to manage with pharmacologic therapy alone. Resistant hypertension, defined by persistently elevated BP despite the use of three or more antihypertensive agents, has been linked to a higher risk of adverse cardiovascular outcomes in HHD patients. The inclusion of renal denervation as a treatment option signifies an important advancement, offering clinicians an alternative therapeutic approach for this subset of patients and reflecting a growing recognition of the need for diverse interventions in hypertension management."
+    },
+    {
+      "t": "p",
+      "pl": "Niniejsza praca to obszerny przegląd zmian w wytycznych z lat 2023 i 2024, skupiony na ich znaczeniu dla rozpoznawania i leczenia HHD. Analizując nowe zalecenia i porównując je z wcześniejszymi, chcemy podkreślić kliniczne znaczenie wdrażania najnowszej wiedzy opartej na dowodach. Przesunięcie w stronę wcześniejszej interwencji, ostrzejszych celów ciśnienia i nowych metod leczenia to przełom w postępowaniu w HHD, który może wyraźnie poprawić wyniki leczenia i zmniejszyć globalne obciążenie chorobami sercowo-naczyniowymi związanymi z nadciśnieniem.",
+      "en": "This manuscript provides a comprehensive review of the recent 2023 and 2024 guideline updates, focusing on their implications for the diagnosis and management of HHD. By examining these new recommendations and comparing them with previous guidelines, we aim to underscore the clinical significance of incorporating the latest evidence-based practices. The shift towards earlier intervention, stricter BP targets, and novel therapeutic options marks a pivotal change in HHD management, with the potential to substantially enhance patient outcomes and reduce the global burden of hypertension-related CVD."
+    },
+    {
+      "t": "more",
+      "title": "2. Patofizjologia nadciśnieniowej choroby serca",
+      "min": 6,
+      "sum": "Przewlekle podwyższone ciśnienie prowadzi do **przerostu lewej komory** (LVH – znak rozpoznawczy HHD: początkowo adaptacyjny, potem szkodliwy – większe kardiomiocyty, włóknienie śródmiąższowe, gorsza mikrokrążenie wieńcowe → dysfunkcja rozkurczowa, później skurczowa), **przebudowy naczyń i sztywności tętnic** (wyższe ciśnienie skurczowe, większe obciążenie LV, dysfunkcja śródbłonka → miażdżyca), **włóknienia mięśnia sercowego** (głównie przez aktywację RAA – angiotensyna II i aldosteron pobudzają fibroblasty; hamowanie RAA może odwracać włóknienie).\n\nSkutki: **niewydolność serca**, zwłaszcza **HFpEF** (sztywna LV → wyższe ciśnienie w lewym przedsionku → zastój w płucach), z czasem też HFrEF (sprzyjają ChNS i PChN); **arytmie**, głównie **migotanie przedsionków** (poszerzony lewy przedsionek); przewlekła **aktywacja neurohormonalna** (RAA, układ współczulny) napędza przebudowę. ESC 2024 mocniej niż ESH 2023 akcentuje uszkodzenie narządowe (HMOD) i celowane leczenie (β-adrenolityki, inhibitory RAA, antagoniści receptora mineralokortykoidowego).",
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "HHD wynika z przewlekle podwyższonego ciśnienia tętniczego, które powoduje liczne zmiany strukturalne i czynnościowe w sercu i naczyniach. Jej patofizjologia obejmuje kilka powiązanych mechanizmów: przerost lewej komory (LVH), przebudowę naczyń, włóknienie mięśnia sercowego oraz zaburzenia czynności rozkurczowej i skurczowej. Razem zwiększają one ryzyko niewydolności serca, arytmii i choroby niedokrwiennej serca, co czyni HHD istotną chorobą sercowo-naczyniową o złożonych mechanizmach. Wytyczne z 2023 i 2024 r. podkreślają potrzebę uwzględniania tych cech przez wczesną i precyzyjną ocenę ryzyka, z wykorzystaniem nadciśnieniowego uszkodzenia narządowego (HMOD), w tym HHD, do ustalania intensywności leczenia i poprawy wyników.",
+          "en": "HHD is driven by chronic elevated BP that results in multiple structural and functional changes in both the heart and vasculature. The pathophysiology of HHD involves several interrelated mechanisms, including LVH, vascular remodelling, myocardial fibrosis, and impairments in both diastolic and systolic function. Collectively, these alterations elevate the risk of heart failure, arrhythmias, and ischemic heart disease, marking HHD as a significant cardiovascular disorder with complex underlying mechanisms. The 2023 and 2024 guidelines underscore the need to address these pathophysiological features through early and precise risk stratification, emphasising the use of HMOD, including HHD, to guide treatment intensity and improve outcomes."
+        },
+        {
+          "t": "h3",
+          "pl": "2.1. Przerost lewej komory",
+          "en": "2.1. LVH"
+        },
+        {
+          "t": "p",
+          "pl": "LVH uważa się za znak rozpoznawczy HHD. Polega na pogrubieniu mięśnia sercowego w odpowiedzi na przewlekłe przeciążenie ciśnieniowe. Długotrwałe nadciśnienie zwiększa systemowy opór naczyniowy, przez co lewa komora musi wytwarzać większą siłę, by wyrzucić krew, co prowadzi do adaptacyjnego przerostu kardiomiocytów. Początkowo przerost jest korzystny – pomaga utrzymać rzut serca mimo większego obciążenia. Z czasem jednak staje się nieadaptacyjny i prowadzi do zaburzeń strukturalnych i czynnościowych.",
+          "en": "LVH is considered the hallmark of HHD. It is characterised by thickening of the myocardium in response to chronic pressure overload. Prolonged hypertension increases systemic vascular resistance, requiring the left ventricle to exert greater force to eject blood, leading to adaptive hypertrophy of myocardial cells. Initially, this hypertrophic response is beneficial, helping the heart maintain cardiac output despite the increased workload. However, over time, persistent hypertrophy becomes maladaptive, leading to structural and functional impairments."
+        },
+        {
+          "t": "p",
+          "pl": "Histopatologicznie LVH cechuje się powiększeniem kardiomiocytów, nasilonym włóknieniem śródmiąższowym z odkładaniem kolagenu i upośledzonym mikrokrążeniem wieńcowym. Zmiany te przyczyniają się do dysfunkcji rozkurczowej – usztywniona komora gorzej się rozkurcza i wypełnia w rozkurczu. W zaawansowanych stadiach LVH może też prowadzić do dysfunkcji skurczowej, w której zdolność skutecznego skurczu jest upośledzona. Wytyczne ESC 2024 podkreślają znaczenie wczesnego rozpoznania i leczenia LVH, bo przewiduje ona przyszłe zdarzenia sercowo-naczyniowe, w tym niewydolność serca i arytmie, takie jak migotanie przedsionków (AF). Zalecają uwzględnianie LVH jako markera uszkodzenia narządowego w ocenie ryzyka, wskazując na różnice wobec mniej swoistego podejścia ESH do HMOD w ogólnej ocenie ryzyka.",
+          "en": "Histopathologically, LVH is characterised by the enlargement of cardiomyocytes, increased interstitial fibrosis with collagen deposition, and impaired coronary microcirculation. These changes contribute to diastolic dysfunction, as the stiffened ventricle struggles to relax and fill during diastole. In advanced stages, LVH may also lead to systolic dysfunction, where the heart’s ability to contract effectively is compromised. The 2024 ESC guidelines highlight the importance of early recognition and management of LVH as it is predictive of future cardiovascular events, including heart failure and arrhythmias such as atrial fibrillation (AF). The guidelines advocate for incorporating LVH as a marker of HMOC in risk stratification while highlighting differences from the ESH’s less specific approach to HMOD in overall risk assessment."
+        },
+        {
+          "t": "h3",
+          "pl": "2.2. Przebudowa naczyń i sztywność tętnic",
+          "en": "2.2. Vascular Remodelling and Arterial Stiffness"
+        },
+        {
+          "t": "p",
+          "pl": "Przebudowa naczyń i sztywność tętnic to kluczowe elementy postępu HHD. Przewlekłe nadciśnienie powoduje zmiany strukturalne ścian tętnic – ich pogrubienie i utratę elastyczności, czyli sztywność tętnic. Utrzymujące się wysokie ciśnienie wywiera mechaniczny stres na ściany tętnic, co prowadzi do proliferacji mięśni gładkich naczyń i odkładania białek macierzy pozakomórkowej. W efekcie zmniejsza się podatność tętnic i rośnie ciśnienie skurczowe, co zwiększa obciążenie lewej komory.",
+          "en": "Vascular remodelling and arterial stiffness are key components in the progression of HHD. Chronic hypertension causes structural changes in the arterial walls, leading to thickening and loss of elasticity, known as arterial stiffness. Sustained high BP generates mechanical stress on the arterial walls, resulting in vascular smooth muscle proliferation and increased deposition of extracellular matrix proteins. This process leads to reduced arterial compliance and a heightened systolic BP, which increases the workload on the left ventricle."
+        },
+        {
+          "t": "p",
+          "pl": "Sztywne tętnice gorzej amortyzują pulsacyjny przepływ krwi, przez co wyższe ciśnienia skurczowe docierają do mikrokrążenia ważnych narządów, w tym serca. Może to nasilać niedokrwienie mięśnia sercowego i przyspieszać postęp LVH i niewydolności serca. Wytyczne ESC 2024 kładą większy nacisk na sztywność tętnic jako ważny element HMOD i wyraźniej niż wcześniejsze wytyczne ESC/ESH włączają ją do oceny ryzyka sercowo-naczyniowego, inaczej niż ESH. Ponadto sztywności tętnic u chorych z nadciśnieniem często towarzyszy dysfunkcja śródbłonka, która zmniejsza dostępność tlenku azotu i dodatkowo upośledza rozkurcz naczyń. Ta dysfunkcja poprzedza miażdżycę i przyczynia się do rozwoju choroby wieńcowej (CAD) u chorych z nadciśnieniem, co dodatkowo komplikuje leczenie HHD.",
+          "en": "The stiffened arteries impair the vasculature’s ability to buffer the pulsatile blood flow, allowing higher systolic pressures to reach the microvasculature of critical organs, including the heart. This effect can worsen myocardial ischemia and accelerate the progression of LVH and heart failure. The 2024 ESC guidelines place greater emphasis on arterial stiffness as an important component of HMOD, integrating it into cardiovascular risk stratification more explicitly than prior ESC/ESH guidelines, and distinctively from the ESH’s approach. Additionally, endothelial dysfunction often accompanies arterial stiffness in hypertensive patients, reducing nitric oxide availability and further impairing vascular relaxation. This dysfunction is a precursor to atherosclerosis and contributes to the development of coronary artery disease (CAD) in hypertensive patients, further complicating HHD management."
+        },
+        {
+          "t": "h3",
+          "pl": "2.3. Włóknienie mięśnia sercowego",
+          "en": "2.3. Myocardial Fibrosis"
+        },
+        {
+          "t": "p",
+          "pl": "Włóknienie mięśnia sercowego to kluczowa cecha zaawansowanej HHD. Gdy serce przystosowuje się do przewlekłego przeciążenia ciśnieniowego, w przestrzeni śródmiąższowej odkłada się więcej kolagenu i innych składników macierzy pozakomórkowej. Zaburza to prawidłową architekturę tkanki serca, zmniejsza jej elastyczność i upośledza czynność rozkurczową, a z czasem również skurczową. Usztywniona tkanka utrudnia wypełnianie w rozkurczu, a rozległe włóknienie w zaawansowanych stadiach może też upośledzać skurcz.",
+          "en": "Myocardial fibrosis represents a critical pathophysiological feature of advanced HHD. As the heart adapts to chronic pressure overload, there is an increased deposition of collagen and other extracellular matrix components in the myocardial interstitium. This process disrupts the normal architecture of cardiac tissue, reducing its elasticity and impairing both diastolic and, eventually, systolic function. Stiffened myocardial tissue hampers diastolic filling, while extensive fibrosis in advanced stages can also affect systolic contraction."
+        },
+        {
+          "t": "p",
+          "pl": "Głównym czynnikiem napędzającym włóknienie jest aktywacja układu renina–angiotensyna–aldosteron (RAA), który odgrywa zasadniczą rolę w patogenezie HHD. Wysokie stężenia angiotensyny II i aldosteronu pobudzają fibroblasty, zwiększając syntezę i odkładanie kolagenu. Wytyczne z 2023 i 2024 r. podkreślają kluczową rolę hamowania układu RAA jako strategii odwracającej włóknienie i ograniczającej niekorzystną przebudowę. Wytyczne ESC wyraźniej eksponują te interwencje w zapobieganiu postępowi HMOD, a ESH skupia się na szerszych strategiach obniżania ciśnienia.",
+          "en": "A primary driver of myocardial fibrosis is the activation of the renin–angiotensin–aldosterone system (RAAS), which plays a pivotal role in the pathogenesis of HHD. Elevated levels of angiotensin II and aldosterone stimulate fibroblasts, leading to increased collagen synthesis and deposition. The 2023 and 2024 guidelines emphasise the critical role of RAAS inhibition as a therapeutic strategy to reverse fibrosis and mitigate adverse remodelling. Notably, the ESC guidelines more prominently highlight these interventions within their framework for preventing HMOD progression, whereas ESH focuses on broader BP-lowering strategies."
+        },
+        {
+          "t": "h3",
+          "pl": "2.4. Niewydolność serca",
+          "en": "2.4. Heart Failure"
+        },
+        {
+          "t": "p",
+          "pl": "HHD jest jedną z głównych przyczyn niewydolności serca, zwłaszcza niewydolności serca z zachowaną frakcją wyrzutową (HFpEF). Przy LVH i włóknieniu czynność rozkurczowa lewej komory jest upośledzona, co podnosi ciśnienie w lewym przedsionku i prowadzi do zastoju w płucach. Chorzy z HFpEF zwykle zgłaszają duszność, gorszą tolerancję wysiłku i zatrzymywanie płynów, choć we wczesnych stadiach czynność skurczowa jest prawidłowa.",
+          "en": "HHD is a leading cause of heart failure, particularly heart failure with preserved ejection fraction (HFpEF). In the presence of LVH and myocardial fibrosis, the left ventricle’s diastolic function is compromised, leading to increased left atrial pressure and subsequent pulmonary congestion. Patients with HFpEF commonly present with symptoms such as dyspnoea, exercise intolerance, and fluid retention, although they maintain normal systolic function in the early stages."
+        },
+        {
+          "t": "p",
+          "pl": "Z czasem, jeśli nadciśnienie nie jest leczone lub jest leczone niewystarczająco, może rozwinąć się też dysfunkcja skurczowa i niewydolność serca z obniżoną frakcją wyrzutową (HFrEF). Na przejście od nadciśnienia do jawnej niewydolności serca często wpływają choroby współistniejące, takie jak CAD, która zmniejsza perfuzję mięśnia sercowego, i przewlekła choroba nerek (PChN), która nasila przewodnienie. Wytyczne ESC 2024 podkreślają znaczenie intensywnej kontroli nadciśnienia i wczesnego wykrywania HMOD, w tym dysfunkcji rozkurczowej, aby zapobiec rozwojowi niewydolności serca. Różni to je od ogólniejszych zaleceń ESH dotyczących wczesnego obniżania ciśnienia bez tak wyraźnego akcentu na HMOD.",
+          "en": "Over time, if hypertension remains untreated or inadequately managed, systolic dysfunction may also develop, progressing to heart failure with reduced ejection fraction (HFrEF). The transition from hypertension to overt heart failure is often influenced by comorbidities such as CAD, which reduces myocardial perfusion, and CKD, which further exacerbates volume overload. The 2024 ESC guidelines underscore the importance of aggressive hypertension control and early identification of HMOD, including diastolic dysfunction, to prevent progression to heart failure. This contrasts with the ESH’s more generalised recommendations for early BP management without as specific an emphasis on HMOD."
+        },
+        {
+          "t": "h3",
+          "pl": "2.5. Ryzyko arytmii",
+          "en": "2.5. Arrhythmia Risk"
+        },
+        {
+          "t": "p",
+          "pl": "HHD predysponuje do arytmii, szczególnie do AF. Dysfunkcja rozkurczowa i LVH podnoszą ciśnienie w lewym przedsionku i powodują jego poszerzenie, tworząc podłoże dla AF. U chorych z nadciśnieniem i HHD AF może dodatkowo zmniejszać rzut serca i zwiększać ryzyko powikłań zakrzepowo-zatorowych, takich jak udar. Wytyczne z 2023 i 2024 r. podkreślają znaczenie ścisłej kontroli ciśnienia w zapobieganiu powikłaniom AF; wytyczne ESC zawierają bardziej szczegółowe zalecenia włączania leczenia arytmii do całościowej opieki nad HHD niż ESH, które kładą nacisk ogólnie na docelowe wartości ciśnienia.",
+          "en": "HHD predisposes patients to arrhythmias, with AF being particularly prevalent. Diastolic dysfunction and LVH cause elevated left atrial pressures and atrial dilation, creating a substrate for the development of AF. In patients with hypertension and HHD, AF can further compromise cardiac output and increase the risk of thromboembolic events, such as stroke. The 2023 and 2024 guidelines highlight the importance of strict BP control in preventing AF-related complications. Notably, the ESC guidelines provide more specific recommendations for integrating arrhythmia management into overall HHD care compared to the ESH’s broader emphasis on BP targets."
+        },
+        {
+          "t": "h3",
+          "pl": "2.6. Aktywacja neurohormonalna",
+          "en": "2.6. Neurohormonal Activation"
+        },
+        {
+          "t": "p",
+          "pl": "W HHD aktywacja neurohormonalna istotnie napędza postęp zmian w sercu i naczyniach. Przewlekłe nadciśnienie prowadzi do stałej aktywacji układu RAA i układu współczulnego. Sprzyjają one skurczowi naczyń, zatrzymywaniu sodu i zwiększeniu objętości krwi, co razem podnosi ciśnienie i obciążenie serca. Utrzymująca się aktywacja neurohormonalna wywołuje też niekorzystną przebudowę i włóknienie mięśnia sercowego oraz nasila LVH, pogłębiając uszkodzenia strukturalne i zaburzenia czynnościowe.",
+          "en": "In HHD, neurohormonal activation plays a significant role in driving the progression of cardiac and vascular pathology. Chronic hypertension leads to the persistent activation of the RAAS and the sympathetic nervous system. These systems promote vasoconstriction, sodium retention, and increased blood volume, which collectively contribute to elevated BP and heightened cardiac workload. Sustained neurohormonal activation also induces adverse myocardial remodelling and fibrosis, and exacerbates LVH, furthering the structural damage and functional impairments in HHD."
+        },
+        {
+          "t": "p",
+          "pl": "Ponadto zwiększona aktywność współczulna może wywoływać arytmie, przyspieszać czynność serca i zwiększać zapotrzebowanie mięśnia sercowego na tlen, co pogarsza czynność serca. Wytyczne zgodnie zalecają działanie na te szlaki – β-adrenolitykami, inhibitorami układu RAA i antagonistami receptora mineralokortykoidowego. ESC podaje jednak bardziej szczegółowe wskazówki stosowania tych leków w HMOD, co odróżnia je od mniej ukierunkowanego podejścia ESH.",
+          "en": "Additionally, elevated sympathetic activity can precipitate arrhythmias, accelerate heart rate, and increase myocardial oxygen demand, all of which worsen cardiac function. The guidelines uniformly recommend targeting these pathways with therapies such as beta-blockers, RAAS inhibitors, and mineralocorticoid receptor antagonists. However, the ESC provides more detailed guidance on using these therapies to address HMOD, distinguishing its recommendations from the ESH’s less targeted approach."
+        }
+      ]
+    },
+    {
+      "t": "more",
+      "title": "3. Obraz kliniczny i diagnostyka",
+      "min": 5,
+      "sum": "HHD długo rozwija się **bezobjawowo** (LVH widoczna tylko w badaniach obrazowych) – stąd znaczenie badań przesiewowych. Potem pojawiają się objawy **niewydolności serca** (duszność wysiłkowa, orthopnoë, napadowa duszność nocna, zmęczenie, obrzęki), **bóle dławicowe** lub nieme niedokrwienie (większe zapotrzebowanie na tlen i dysfunkcja mikrokrążenia) oraz **migotanie przedsionków** (kołatania, zawroty, omdlenia; ryzyko udaru).\n\n**Diagnostyka:** pomiar ciśnienia w gabinecie uzupełniony o **ABPM i HBPM** (nadciśnienie maskowane i białego fartucha); badanie pod kątem uszkodzeń narządowych (retinopatia, szmery nad tętnicami, przemieszczone uderzenie koniuszkowe). **Echokardiografia** – złoty standard (LVH, dysfunkcja rozkurczowa, lewy przedsionek; strain – wczesna dysfunkcja); **EKG** – mniej czułe (Sokolow–Lyon, Cornell), ale podstawowe w POZ; **MR serca** – najdokładniejsza masa mięśnia i włóknienie; **BNP/NT-proBNP**; badania laboratoryjne (czynność nerek, lipidogram, HbA1c).",
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "HHD często rozwija się latami bezobjawowo, a objawy kliniczne pojawiają się zwykle dopiero w zaawansowanych stadiach. Obraz zależy od rozwijających się powikłań sercowych – LVH, niewydolności serca, choroby niedokrwiennej i arytmii. Wczesne rozpoznanie jest kluczowe dla szybkiej interwencji, bo w chwili pojawienia się objawów istotne uszkodzenie serca może już trwać.",
+          "en": "HHD often progresses silently over the years, with clinical manifestations that typically arise only in advanced stages. The presentation varies based on the specific cardiac complications that develop, including LVH, heart failure, ischemic heart disease, and arrhythmias. Early identification of these manifestations is essential for timely intervention, as significant cardiac damage may already be underway by the time symptoms become apparent."
+        },
+        {
+          "t": "h3",
+          "pl": "3.1. Obraz kliniczny",
+          "en": "3.1. Clinical Presentation of HHD"
+        },
+        {
+          "t": "p",
+          "pl": "Przebieg HHD jest podstępny – wielu chorych przez długi czas nie ma objawów. Gdy się pojawiają, są często subtelne i nie od razu wskazują na serce, co opóźnia rozpoznanie. Wytyczne ESC podkreślają korzystanie z zaawansowanych narzędzi diagnostycznych, a ESH – prostszych parametrów klinicznych do oceny ryzyka u chorych bezobjawowych. Obraz kliniczny można podzielić następująco.",
+          "en": "The clinical course of HHD is insidious, with many patients remaining asymptomatic for extended periods. When symptoms do appear, they are often subtle and may not immediately point to cardiac issues, leading to delays in diagnosis. The ESC guidelines emphasise leveraging advanced diagnostic tools, while the ESH guidelines favour integrating simpler clinical parameters to stratify risk in asymptomatic patients. The clinical presentation of HHD can be broadly categorised as follows:"
+        },
+        {
+          "t": "p",
+          "pl": "**Okres bezobjawowy.** We wczesnych stadiach HHD może zostać wykryta tylko przypadkiem – podczas rutynowego pomiaru ciśnienia lub oceny ryzyka sercowo-naczyniowego. Chorzy z LVH mogą nie mieć żadnych objawów, a przerost widać jedynie w badaniach obrazowych. Ten cichy postęp podkreśla znaczenie regularnych badań przesiewowych i wczesnego leczenia nadciśnienia. Wytyczne ESC zalecają wykrywanie subklinicznego HMOD w echokardiografii i MR, w odróżnieniu od nacisku ESH na strategie populacyjne.",
+          "en": "Asymptomatic Stage. In the early stages, HHD may be detected only incidentally through routine BP measurements or cardiovascular risk assessments. Patients with LVH, for instance, may not experience any symptoms, and the hypertrophy is identifiable only through imaging. This silent progression underscores the importance of regular screenings and early hypertension management to identify HHD before clinical symptoms arise. The 2023 and 2024 ESC guidelines advocate for using echocardiographic and MRI-based detection of subclinical HMOD to enhance early diagnosis, contrasting with the ESH’s focus on broader population-based strategies."
+        },
+        {
+          "t": "p",
+          "pl": "**Objawy niewydolności serca.** W miarę postępu HHD może rozwinąć się dysfunkcja rozkurczowa i HFpEF. Częste objawy to duszność wysiłkowa, orthopnoë i napadowa duszność nocna; typowe są też zmęczenie, obrzęki obwodowe i gorsza tolerancja wysiłku, wskazujące na objawową niewydolność serca. U części chorych pojawia się dysfunkcja skurczowa lewej komory (HFrEF) z cięższymi objawami dekompensacji. Wytyczne ESC podkreślają potrzebę wykrywania subklinicznej dysfunkcji rozkurczowej w zaawansowanych badaniach obrazowych, bo pozwala to zapobiegać jawnej niewydolności serca.",
+          "en": "Symptoms of Heart Failure. As HHD advances, diastolic dysfunction can develop, leading to HFpEF. Common symptoms include exertional dyspnoea, orthopnoea, and paroxysmal nocturnal dyspnoea. Fatigue, peripheral oedema, and reduced exercise tolerance are also common, indicating progression to symptomatic heart failure. In some cases, left ventricular systolic dysfunction may emerge, resulting in HFrEF, accompanied by more severe symptoms of cardiac decompensation. The ESC guidelines highlight the need for identifying subclinical diastolic dysfunction through advanced imaging, emphasising its predictive value in preventing overt HF."
+        },
+        {
+          "t": "p",
+          "pl": "**Ból w klatce piersiowej i objawy niedokrwienia.** LVH zwiększa zapotrzebowanie mięśnia sercowego na tlen i razem z dysfunkcją mikrokrążenia wieńcowego zwiększa ryzyko choroby niedokrwiennej. Chorzy mogą odczuwać ból dławicowy przy wysiłku albo mieć nieme niedokrwienie, zwłaszcza przy współistniejącej CAD. Rozpoznawanie tych objawów u chorych z nadciśnieniem jest kluczowe. Obie wytyczne zalecają włączenie oceny tętnic wieńcowych do rutynowej oceny HHD, zwłaszcza w grupach dużego ryzyka.",
+          "en": "Chest Pain and Ischemic Symptoms. LVH increases myocardial oxygen demand and, together with coronary microvascular dysfunction, raises the risk of ischemic heart disease in hypertensive patients. These patients may experience angina-like chest pain during exertion or even silent myocardial ischemia, especially in the presence of concurrent CAD. Recognising these symptoms in hypertensive individuals is crucial to managing ischemic risks and preventing further complications. Both guidelines recommend integrating coronary artery assessment into routine HHD evaluation, particularly in high-risk populations, to mitigate ischaemic complications."
+        },
+        {
+          "t": "p",
+          "pl": "**Arytmie.** AF to częste powikłanie HHD, zwłaszcza przy długotrwałym nadciśnieniu, LVH lub powiększeniu lewego przedsionka. Objawia się kołataniem serca, zawrotami głowy, a czasem omdleniem, szczególnie przy źle kontrolowanej częstości komór. AF u chorego z nadciśnieniem dodatkowo zwiększa ryzyko powikłań zakrzepowo-zatorowych, takich jak udar, i może nasilać objawy niewydolności serca. ESC kładzie nacisk na kontrolę ciśnienia z celowanym leczeniem rytmu, a ESH podaje ogólniejsze zalecenia obniżania ciśnienia.",
+          "en": "Arrhythmias. AF is a common complication in HHD, especially in individuals with long-standing hypertension, LVH, or left atrial enlargement. AF presents with palpitations, light-headedness, and, in some cases, syncope, particularly if ventricular rates are poorly controlled. The presence of AF in hypertensive patients further elevates the risk of thromboembolic events such as stroke and can exacerbate heart failure symptoms. The guidelines highlight differences in their approach to managing arrhythmias; the ESC emphasises BP control with targeted rhythm management strategies, while the ESH provides more generalised BP-lowering recommendations."
+        },
+        {
+          "t": "h3",
+          "pl": "3.2. Diagnostyka",
+          "en": "3.2. Diagnostic Evaluation"
+        },
+        {
+          "t": "p",
+          "pl": "Szybka i wszechstronna ocena HHD jest niezbędna, by zapobiec nieodwracalnemu uszkodzeniu serca. Diagnostyka łączy ocenę kliniczną, badania obrazowe i laboratoryjne, by określić wpływ nadciśnienia na budowę i czynność serca i pokierować leczeniem.",
+          "en": "Prompt and comprehensive evaluation of HHD is essential to prevent irreversible cardiac damage. The diagnostic approach combines clinical assessment, imaging, and laboratory tests to identify the structural and functional impacts of hypertension on the heart and guide therapeutic decisions."
+        },
+        {
+          "t": "ul",
+          "pl": [
+            "**Pomiar ciśnienia:** dokładny pomiar pozostaje podstawą rozpoznania. Wytyczne z 2023 i 2024 r. zalecają uzupełnianie pomiarów gabinetowych o 24-godzinne ambulatoryjne monitorowanie ciśnienia (ABPM) i domowe pomiary (HBPM), by wykryć nadciśnienie maskowane lub nadciśnienie białego fartucha; dają pełniejszy obraz i mogą ujawnić nierozpoznane nadciśnienie.",
+            "**Ocena uszkodzeń narządowych:** badanie przedmiotowe powinno szukać retinopatii nadciśnieniowej, szmerów nad tętnicami szyjnymi lub w jamie brzusznej (choroba naczyń) i cech LVH, takich jak przemieszczone lub przedłużone uderzenie koniuszkowe. ESC kładzie na to większy nacisk niż ESH."
+          ],
+          "en": [
+            "BP monitoring: Accurate BP measurement remains a cornerstone of HHD diagnosis. The 2023 and 2024 guidelines recommend supplementing office BP measurements with 24 h ambulatory BP monitoring (ABPM) and home BP monitoring (HBPM) to detect masked or white-coat hypertension.",
+            "Assessment of target organ damage: A physical examination should focus on identifying evidence of target organ damage, such as hypertensive retinopathy, carotid, or abdominal bruits (indicating vascular disease), and signs of LVH, such as a displaced or sustained apical impulse."
+          ]
+        },
+        {
+          "t": "ul",
+          "pl": [
+            "**Echokardiografia:** złoty standard oceny przerostu lewej komory, dysfunkcji rozkurczowej i powiększenia lewego przedsionka. Daje szczegółowe informacje o budowie i czynności serca – grubości ścian, wymiarach jam i frakcji wyrzutowej. Zaawansowane techniki, takie jak obrazowanie odkształcenia (ang. _strain_), wykrywają subkliniczną dysfunkcję mięśnia sercowego, umożliwiając wcześniejszą interwencję. Wytyczne z 2023 i 2024 r. potwierdzają znaczenie echokardiografii w rutynowej ocenie HHD.",
+            "**Elektrokardiografia (EKG):** choć mniej czuła niż echokardiografia, jest cennym narzędziem wykrywania LVH i arytmii. Swoiste kryteria, takie jak wskaźnik Sokolowa–Lyona i kryterium woltażowe Cornell, pomagają rozpoznać LVH; w EKG widać też powiększenie przedsionków i arytmie, w tym AF. EKG pozostaje kluczowym badaniem przesiewowym, zwłaszcza w POZ.",
+            "**Rezonans magnetyczny serca:** najdokładniejsza metoda pomiaru masy mięśnia sercowego i wykrywania włóknienia, dokładniejsza niż echokardiografia. Szczególnie przydatny, gdy wynik echa jest niejednoznaczny albo trzeba ocenić włóknienie w kontekście ryzyka arytmii lub postępu HHD. Wytyczne z 2023 i 2024 r. podkreślają rolę MR w zaawansowanej diagnostyce HHD.",
+            "**Biomarkery:** peptyd natriuretyczny typu B (BNP) lub NT-proBNP pomagają ocenić obciążenie mięśnia sercowego i niewydolność serca. Podwyższone stężenia świadczą o zwiększonym napięciu ścian i wskazują na niewydolność serca, zwłaszcza HFpEF; wspierają diagnostykę i kierują dalszymi badaniami u chorych z objawami.",
+            "**Badania laboratoryjne:** przy podejrzeniu HHD rutynowo ocenia się czynność nerek, lipidogram i HbA1c w kierunku cukrzycy i dyslipidemii – częstych chorób współistniejących zwiększających ryzyko. Pełne badania pomagają wykryć czynniki pogarszające HHD i zaplanować zmniejszanie ryzyka."
+          ],
+          "en": [
+            "Echocardiography: This is the gold standard for assessing left ventricular hypertrophy, diastolic dysfunction, and left atrial enlargement. Echocardiography provides detailed information on heart structure and function, measuring parameters such as ventricular wall thickness, chamber sizes, and ejection fraction. Advanced echocardiographic techniques, like strain imaging, can detect subclinical myocardial dysfunction, enabling earlier intervention. The 2023 and 2024 guidelines reinforce the importance of echocardiography in routine HHD evaluation;",
+            "Electrocardiography (ECG): Though less sensitive than echocardiography, ECG is a valuable tool for identifying LVH and arrhythmias. Specific criteria, such as the Sokolow–Lyon index and Cornell voltage criteria, help detect LVH, while atrial enlargement and arrhythmias, including AF, are also identifiable. ECG remains a key screening tool, particularly in primary care settings;",
+            "Cardiac magnetic resonance imaging (MRI): cardiac MRI is the most accurate method for quantifying myocardial mass and detecting myocardial fibrosis, offering superior detail compared to echocardiography. MRI is particularly valuable when echocardiographic findings are inconclusive or when fibrosis needs to be quantified to assess arrhythmia risk or progression of HHD. The 2023 and 2024 guidelines underscore MRI’s role in advanced diagnostic evaluations for HHD;",
+            "Biomarkers: Biomarkers such as B-type natriuretic peptide (BNP) or NT-proBNP are useful in assessing myocardial stress and heart failure. Elevated levels suggest increased myocardial wall stress and are indicative of heart failure, particularly HFpEF. These biomarkers support diagnostic evaluations and help guide further investigations in symptomatic patients;",
+            "Laboratory Tests: Routine laboratory evaluations for suspected HHD include renal function tests, lipid profiles, and HbA1c to screen for diabetes and dyslipidaemia, both of which are common comorbidities that exacerbate cardiovascular risk. Comprehensive lab work helps identify factors that may worsen HHD and guides risk management strategies."
+          ]
+        },
+        {
+          "t": "p",
+          "pl": "Wytyczne ESC podkreślają podejście wielodyscyplinarne, łączące wyniki laboratoryjne, obrazowe i kliniczne, a ESH promuje tanie i powszechnie dostępne narzędzia diagnostyczne.",
+          "en": "The ESC guidelines emphasise a multidisciplinary approach, integrating laboratory, imaging, and clinical findings for optimal HHF management, while the ESH promotes cost-effective and widely accessible diagnostic tools."
+        }
+      ]
+    },
+    {
+      "t": "more",
+      "title": "4. Ocena ryzyka i rokowanie",
+      "min": 5,
+      "sum": "**SCORE2** (ESH 2023 i ESC 2024) szacuje 10-letnie ryzyko zdarzeń sercowo-naczyniowych z uwzględnieniem regionów Europy (w USA – kalkulator ASCVD). Chorzy dużego i bardzo dużego ryzyka (ChSN, PChN, cukrzyca) wymagają ścisłej kontroli – SBP **120–129 mm Hg**; obniżenie o 10 mm Hg zmniejsza ryzyko dużych zdarzeń o ok. 20% (metaanaliza, zgodnie z SPRINT).\n\n**LVH** zwiększa ryzyko arytmii, niewydolności serca i nagłego zgonu; włóknienie w MR to marker zaawansowania. **HFpEF** – częsta u starszych, rokowanie złe; przy źle kontrolowanym ciśnieniu ok. 50% więcej hospitalizacji i 30% wyższa śmiertelność. **AF** u chorych z nadciśnieniem – o 70% częstszy udar niedokrwienny. PChN, cukrzyca i dyslipidemia pogarszają rokowanie: w PChN SBP < 130 mm Hg i inhibitory RAA; w cukrzycy flozyny; statyny z kontrolą ciśnienia – o 32% mniej zdarzeń. ESC mocniej wykorzystuje zaawansowane obrazowanie HMOD, ESH – dostępne echo i EKG.",
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Dokładna ocena ryzyka w HHD jest niezbędna, by przewidywać rokowanie, dobierać leczenie i zmniejszać prawdopodobieństwo zdarzeń, takich jak niewydolność serca, zawał i udar. Wytyczne z 2023 i 2024 r. ponownie podkreślają włączenie oceny ryzyka do rutynowej opieki, z użyciem tradycyjnych i zaawansowanych narzędzi. Obie zalecają indywidualizację leczenia na podstawie ryzyka sercowo-naczyniowego, uwzględniając nasilenie nadciśnienia, choroby współistniejące, uszkodzenie narządowe oraz inne czynniki ryzyka, takie jak cukrzyca czy PChN.",
+          "en": "Accurate risk stratification is essential in HHD to predict outcomes, tailor treatment strategies, and reduce the likelihood of cardiovascular events such as heart failure, myocardial infarction, and stroke. The 2023 and 2024 hypertension guidelines place a renewed emphasis on integrating risk stratification into routine care to optimise treatment strategies, leveraging both traditional and advanced diagnostic tools. Both guidelines emphasise individualising treatment by assessing each patient’s cardiovascular risk based on various factors, including the severity of hypertension, comorbid conditions, target organ damage, and the presence of other risk factors like diabetes or CKD."
+        },
+        {
+          "t": "h3",
+          "pl": "4.1. Skale ryzyka sercowo-naczyniowego",
+          "en": "4.1. Cardiovascular Risk Scores"
+        },
+        {
+          "t": "p",
+          "pl": "Skale ryzyka pozostają podstawą stratyfikacji chorych (tabela 1). Algorytm SCORE2, przyjęty w wytycznych ESH 2023 i ESC 2024, szacuje 10-letnie ryzyko zakończonych i niezakończonych zgonem zdarzeń sercowo-naczyniowych. Podobnie kalkulator ryzyka ASCVD ACC/AHA dobrze przewiduje ryzyko w populacji amerykańskiej. Oba narzędzia uwzględniają wiek, płeć, cholesterol, palenie i ciśnienie skurczowe, ale SCORE2 uwzględnia regionalne różnice ryzyka w Europie, przez co szczególnie nadaje się dla populacji europejskich.",
+          "en": "Cardiovascular risk scores remain foundational in stratifying patients based on their likelihood of adverse outcomes (Table 1). The SCORE2 algorithm, endorsed by the 2023 ESH and 2024 ESC guidelines, estimates 10-year risks for fatal and non-fatal cardiovascular events. Similarly, the ACC/AHA ASCVD Risk Calculator provides robust predictions for American cohorts. Both tools consider age, sex, cholesterol levels, smoking status, and systolic BP, but SCORE2 accounts for regional differences in cardiovascular risk within Europe, making it particularly suited for use in European populations."
+        },
+        {
+          "t": "p",
+          "pl": "Wytyczne ESC 2024 potwierdzają rolę SCORE2 w ustalaniu intensywności leczenia. Chorzy dużego lub bardzo dużego ryzyka – z rozpoznaną ChSN, PChN lub cukrzycą – wymagają intensywnej kontroli ciśnienia, z docelowym ciśnieniem skurczowym 120–129 mm Hg. Metaanaliza opublikowana w „The Lancet” wykazała, że ściślejsza kontrola – obniżenie ciśnienia o 10 mm Hg – zmniejsza ryzyko dużych zdarzeń sercowo-naczyniowych o 20%, zgodnie z wynikami badania SPRINT.",
+          "en": "The 2024 ESC guidelines reaffirm the role of SCORE2 in guiding treatment intensity. Patients classified as high or very high risk—those with existing CVD, CKD, or diabetes—require aggressive BP control, with recommended systolic BP targets of 120–129 mmHg. A meta-analysis published in The Lancet demonstrated that achieving this tighter BP control with a 10 mmHg reduction in BP reduced the risk of major CVD events by 20%, consistent with the findings from the SPRINT trial."
+        },
+        {
+          "t": "table",
+          "cap": "Tabela 1. Kryteria oceny ryzyka w wytycznych ESC i ESH",
+          "head": [
+            "Kryterium",
+            "Wytyczne 2018",
+            "ESH 2023",
+            "ESC 2024"
+          ],
+          "rows": [
+            [
+              "Algorytm oceny ryzyka",
+              "SCORE (starsza wersja SCORE2)",
+              "SCORE2 (10-letnie ryzyko)",
+              "SCORE2"
+            ],
+            [
+              "Różnice regionalne",
+              "Nie",
+              "Nie",
+              "Tak, w całej Europie"
+            ],
+            [
+              "Uwzględnienie HMOD",
+              "Umiarkowane",
+              "Umiarkowane, metody tradycyjne",
+              "Silne, z zaawansowanym obrazowaniem"
+            ],
+            [
+              "Docelowe ciśnienie przy dużym ryzyku",
+              "< 140 mm Hg",
+              "< 130 mm Hg",
+              "< 120–129 mm Hg"
+            ]
+          ],
+          "note": "Tabela jak w oryginale. Uwaga: SCORE2 uwzględnia regiony ryzyka także w wersji przyjętej przez ESH."
+        },
+        {
+          "t": "h3",
+          "pl": "4.2. LVH i jej znaczenie rokownicze",
+          "en": "4.2. LVH and Its Prognostic Implications"
+        },
+        {
+          "t": "p",
+          "pl": "LVH istotnie pogarsza rokowanie w HHD. Badania konsekwentnie pokazują, że LVH, wykrywalna w echokardiografii lub EKG, wiąże się ze zwiększonym ryzykiem arytmii, niewydolności serca i nagłego zgonu sercowego. Wytyczne ESC 2024 podkreślają wczesne wykrywanie LVH jako kluczowy element wstępnej oceny ryzyka. Postęp obrazowania, zwłaszcza MR serca, pozwala dziś wykrywać włóknienie mięśnia sercowego – marker zaawansowanej choroby. Wytyczne podkreślają potrzebę intensywniejszej kontroli ciśnienia i celowanego leczenia zmian strukturalnych.",
+          "en": "LVH significantly worsens the prognosis of HHD. Studies have consistently shown that LVH, identifiable via echocardiography or ECG, correlates with increased risks of arrhythmias, heart failure, and sudden cardiac death. The 2024 ESC guidelines stress the early detection of LVH as a critical component of initial risk stratification. Advances in cardiac imaging, particularly cardiac MRI, now allow for the detection of myocardial fibrosis, a prognostic marker of advanced disease. These updated guidelines underscore the need for intensified BP management and targeted therapies to address structural cardiac changes."
+        },
+        {
+          "t": "h3",
+          "pl": "4.3. Rokowanie w niewydolności serca i migotaniu przedsionków",
+          "en": "4.3. Prognosis in Heart Failure and AF"
+        },
+        {
+          "t": "p",
+          "pl": "Niewydolność serca, zwłaszcza HFpEF, jest częstym powikłaniem HHD o złym rokowaniu. HFpEF dotyczy głównie osób starszych z długotrwałym nadciśnieniem i LVH. Badanie z 2023 r. opisało HFpEF jako stan związany z dużą częstością hospitalizacji i zgonów, zwłaszcza przy niekontrolowanym nadciśnieniu; skuteczne obniżanie ciśnienia zmniejszało to ryzyko. Wytyczne ESC 2024 zalecają ciśnienie skurczowe < 130 mm Hg, by ograniczyć przejście w niewydolność serca, szczególnie u chorych z LVH i przebudową serca. Osoby starsze są nieproporcjonalnie często dotknięte HFpEF: w badaniu Yang i wsp. (2022) chorzy z HFpEF i źle kontrolowanym nadciśnieniem mieli o 50% większe ryzyko hospitalizacji i o 30% większą śmiertelność niż chorzy z dobrze kontrolowanym ciśnieniem.",
+          "en": "Heart failure, especially HFpEF, is a frequent complication of HHD with a poor prognosis. HFpEF predominantly affects older adults with long-standing hypertension and LVH. A 2023 study described HfpEF as a condition associated with elevated hospitalisation and mortality rates, particularly in patients with uncontrolled hypertension. Effective BP management was shown to mitigate these risks. The 2024 ESC guidelines emphasise systolic BP targets below 130 mmHg to reduce the progression to heart failure, particularly in patients with LVH and hypertension-induced cardiac remodelling. Older adults are disproportionately affected by HFpEF. A study by Yang et al. (2022) highlighted that patients with HFpEF and poorly controlled hypertension have a 50% higher risk of hospitalisation and a 30% increased mortality rate compared to those with optimised BP control."
+        },
+        {
+          "t": "p",
+          "pl": "AF, inne częste powikłanie HHD, jest zarówno markerem zaawansowanej choroby, jak i przyczyną złego rokowania – zwiększa ryzyko powikłań zakrzepowo-zatorowych, w tym udaru, i nasila niewydolność serca. Według Trullàs i wsp. (2023) chorzy z nadciśnieniem i AF mają o 70% większe ryzyko udaru niedokrwiennego niż chorzy bez AF. Wytyczne ESC i ESH zalecają kompleksowe leczenie AF: leczenie przeciwkrzepliwe, kontrolę rytmu lub częstości i intensywną optymalizację ciśnienia.",
+          "en": "AF, another common complication of HHD, is both a marker of advanced disease and a contributor to adverse outcomes. AF increases the risk of thromboembolic events, including stroke, as well as worsening heart failure. A study by Trullàs et al. (2023) reported that hypertensive patients with AF are 70% more likely to experience ischemic stroke than those without AF. Both the ESC and ESH guidelines recommend comprehensive AF management, integrating anticoagulation, rhythm or rate control, and aggressive BP optimisation."
+        },
+        {
+          "t": "h3",
+          "pl": "4.4. Wpływ chorób współistniejących",
+          "en": "4.4. Impact of Comorbidities on Prognosis"
+        },
+        {
+          "t": "p",
+          "pl": "Cukrzyca, PChN i dyslipidemia pogarszają rokowanie w HHD, przyspieszając uszkodzenie naczyń i mięśnia sercowego, i wymagają intensywniejszej kontroli ciśnienia – nowe dane popierają cel 120–129 mm Hg. Nadciśnienie przyspiesza postęp PChN i zwiększa ryzyko schyłkowej niewydolności nerek, a PChN utrudnia kontrolę ciśnienia przez zatrzymywanie sodu i nasiloną aktywację układu RAA. W badaniu Cushman i wsp. (2016) utrzymywanie ciśnienia skurczowego < 130 mm Hg u chorych z PChN zmniejszało liczbę zdarzeń sercowo-naczyniowych i spowalniało postęp choroby nerek. Wytyczne ESC 2024 podkreślają stosowanie inhibitorów RAA (ACEI lub sartanów) ze względu na podwójną ochronę serca i nerek; potwierdza to metaanaliza Abu-Hantash i wsp. (2024).",
+          "en": "Comorbid conditions such as diabetes, CKD, and dyslipidaemia exacerbate the prognosis of HHD by accelerating vascular and myocardial damage. The presence of these comorbidities necessitates more aggressive BP management, with recent evidence supporting tighter targets of 120–129 mmHg for systolic BP. Hypertension exacerbates CKD progression, increasing the risk of end-stage renal disease (ESRD). Conversely, CKD complicates BP control through mechanisms such as sodium retention and heightened RAAS activation. A study by Cushman et al. (2016) demonstrated that maintaining a systolic BP below 130 mmHg in patients with CKD not only reduced cardiovascular events but also slowed the progression of kidney disease. The 2024 ESC guidelines highlight the use of RAAS inhibitors, such as ACE inhibitors or ARBs, for their dual cardio–renal protective effects. Evidence from a meta-analysis by Abu-Hantash et al. (2024) supports these findings."
+        },
+        {
+          "t": "p",
+          "pl": "Nadciśnienie i cukrzyca często współistnieją, sumując ryzyko – przyspieszają uszkodzenie naczyń i zwiększają ryzyko zawału, udaru i niewydolności serca. Według Ueki i wsp. (2023) ścisła kontrola glikemii u chorych z cukrzycą i nadciśnieniem istotnie zmniejsza powikłania sercowo-naczyniowe, a nowoczesne leki przeciwcukrzycowe, takie jak inhibitory SGLT2, obniżają ciśnienie i śmiertelność sercowo-naczyniową. Dyslipidemia, częsta u chorych z nadciśnieniem, przyspiesza miażdżycę; w badaniu z 2023 r. leczenie hipolipemizujące połączone z intensywnym obniżaniem ciśnienia zmniejszało liczbę dużych zdarzeń sercowo-naczyniowych o 32%. Jest to zgodne z wytycznymi ESH i ESC, które zalecają łączne leczenie lipidów i ciśnienia.",
+          "en": "Hypertension and diabetes often coexist, compounding cardiovascular risks. The combination accelerates vascular damage, increasing the risk of myocardial infarction, stroke, and heart failure. A study by Ueki et al. (2023) reported that tight glycaemic control in diabetic hypertensive patients significantly reduces cardiovascular complications. The integration of advanced glucose-lowering therapies, such as SGLT2 inhibitors, in hypertensive diabetic patients has shown reductions in BP and cardiovascular mortality. Dyslipidaemia, commonly present in patients with hypertension, accelerates atherosclerosis and increases cardiovascular risk. A 2023 study found that lipid-lowering therapies combined with aggressive BP management reduced major cardiovascular events by 32% in hypertensive patients with dyslipidaemia. This aligns with both the ESH and ESC guidelines, which advocate combined lipid and BP management."
+        },
+        {
+          "t": "h3",
+          "pl": "4.5. HMOD w ocenie ryzyka",
+          "en": "4.5. HMOD in Risk Stratification"
+        },
+        {
+          "t": "p",
+          "pl": "HMOD, w tym HHD, odgrywa centralną rolę w ocenie ryzyka w wytycznych ESC i ESH, ale różnie je wykorzystują. ESC preferuje zaawansowane obrazowanie, np. MR serca do wykrywania subklinicznego włóknienia, które ma lepszą wartość rokowniczą. ESH opiera się na bardziej dostępnych metodach – echokardiografii i EKG – do wykrywania LVH i innych zmian strukturalnych. Wpływa to na zaliczanie chorych do kategorii ryzyka umiarkowanego, dużego i bardzo dużego: ESC częściej klasyfikuje chorych z subklinicznym HMOD (np. włóknieniem) do wyższych grup ryzyka i zaleca intensywniejsze leczenie, a ESH – doceniając wartość rokowniczą HMOD – stosuje podejście bardziej tradycyjne, zwłaszcza tam, gdzie dostęp do zaawansowanego obrazowania jest ograniczony. Pokazuje to potrzebę wyważenia dostępnych zasobów i optymalnej opieki.",
+          "en": "HMOD, including HHD, plays a central role in cardiovascular risk stratification across the ESC and ESH guidelines. However, notable differences exist in how each guideline incorporates HMOD into clinical decision-making. The ESC guidelines prioritise advanced imaging modalities, such as cardiac MRI, for detecting subclinical myocardial fibrosis, which offers superior prognostic value in assessing HHD progression. In contrast, the ESH guidelines rely on more accessible techniques, such as echocardiography and ECG, to identify LVH and other structural abnormalities. These distinctions affect the stratification of patients into moderate-, high-, and very high-risk categories. For example, the ESC guidelines often classify patients with evidence of subclinical HMOD, such as myocardial fibrosis, into higher-risk groups, advocating for intensified treatment. The ESH guidelines, while acknowledging the prognostic value of HMOD, adopt a more traditional approach, particularly in settings with limited access to advanced imaging technologies. This variability underscores the need to balance resource availability with optimal patient care."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "5. Leczenie nadciśnieniowej choroby serca",
+      "en": "5. Management of HHD"
+    },
+    {
+      "t": "p",
+      "pl": "Skuteczne leczenie HHD ma na celu kontrolę ciśnienia, zapobieganie uszkodzeniu narządów docelowych i zmniejszenie ryzyka powikłań, takich jak niewydolność serca i migotanie przedsionków (AF). Wytyczne z lat 2023 i 2024 kładą nacisk na całościowe, wielokierunkowe podejście: zmianę stylu życia, farmakoterapię i – u wybranych chorych – zabiegi interwencyjne. Najnowsze dane przemawiają nie tylko za obniżaniem ciśnienia, lecz także za odwracaniem lub zatrzymywaniem zmian strukturalnych i czynnościowych serca wywołanych przewlekłym nadciśnieniem.",
+      "en": "Effective management of HHD aims to control BP, prevent target organ damage, and reduce the risk of complications such as heart failure and AF. The 2023 and 2024 hypertension guidelines emphasise a holistic, multi-faceted approach, combining lifestyle modifications, pharmacological therapy, and, in selected cases, interventional procedures. Recent evidence supports not only reducing BP but also reversing or halting structural and functional cardiac changes caused by chronic hypertension."
+    },
+    {
+      "t": "h3",
+      "pl": "5.1. „Podwyższone ciśnienie” a nadciśnienie według ESC i ESH",
+      "en": "5.1. Classification of “Elevated BP” vs. Hypertension in the ESC vs. ESH"
+    },
+    {
+      "t": "p",
+      "pl": "Ważnym punktem spornym między wytycznymi ESC i ESH jest klasyfikacja „podwyższonego ciśnienia” i jej konsekwencje dla rozpoznawania i leczenia nadciśnienia. Według autora wytyczne ESC definiują „podwyższone ciśnienie” jako skurczowe 120–129 mmHg i zalecają w tej grupie intensywną zmianę stylu życia, aby zapobiec rozwojowi jawnego nadciśnienia _(uwaga: w wytycznych ESC 2024 zakres ten to 120–139/70–89 mmHg – patrz ramka „Czytaj krytycznie”)_. Wytyczne ESH rozpoznają natomiast nadciśnienie od ciśnienia skurczowego ≥ 140 mmHg lub rozkurczowego ≥ 90 mmHg, a kategorię „podwyższonego ciśnienia” zawężają do mniejszego zakresu stanów przednadciśnieniowych. Ta rozbieżność ma znaczenie kliniczne: podejście ESC stawia na działania wyprzedzające, które dzięki wczesnej zmianie stylu życia mogą zmniejszać ryzyko rozwoju HHD, a definicja ESH koncentruje się na identyfikacji chorych wymagających natychmiastowej farmakoterapii, zwłaszcza w grupach dużego ryzyka.",
+      "en": "An important point of contention in ESC and ESH guidelines is the classification of “elevated BP” and its implications for hypertension diagnosis and management. The ESC guidelines define “elevated BP” as a systolic BP of 120–129 mmHg, advocating for intensive lifestyle interventions to prevent progression to overt hypertension. In contrast, the ESH guidelines classify hypertension beginning at systolic BP ≥ 140 mmHg or diastolic BP ≥ 90 mmHg, reserving the “elevated BP” category for a more limited range of prehypertensive states. This divergence has clinical implications, as the ESC approach emphasises pre-emptive measures, potentially reducing the risk of HHD development through early lifestyle changes. The ESH definition, however, focuses on identifying patients who require immediate pharmacological treatment, particularly in high-risk cohorts."
+    },
+    {
+      "t": "p",
+      "pl": "Różnice te pokazują wagę indywidualnie dobranych strategii: nacisk ESC na prewencję zgadza się z danymi, że wczesna zmiana stylu życia może odwrócić przedkliniczną przebudowę serca, a próg ESH kieruje zasoby do chorych z większym bezpośrednim ryzykiem (ryc. 1 w oryginale – diagram porównujący interwencje zapobiegawcze akcentowane przez ESC, ESH i obie organizacje).",
+      "en": "These differences highlight the importance of tailored strategies, as the ESC’s emphasis on prevention aligns with evidence suggesting that early lifestyle modification can reverse preclinical cardiac remodelling, while the ESH’s threshold ensures resource allocation toward those at higher immediate risk (Figure 1)."
+    },
+    {
+      "t": "h3",
+      "pl": "5.2. Leczenie niefarmakologiczne",
+      "en": "5.2. Non-Pharmacological Management"
+    },
+    {
+      "t": "p",
+      "pl": "Zapobieganie progresji powikłań narządowych nadciśnienia, w tym HHD, wymaga odpowiednio wczesnych interwencji ukierunkowanych na podwyższone ciśnienie. Wytyczne ESC podkreślają znaczenie wczesnego wykrywania i leczenia stanów przednadciśnieniowych, aby zapobiec uszkodzeniu narządów, i traktują „podwyższone ciśnienie” jako stan poprzedzający nadciśnienie. Na tym etapie kluczowa jest zmiana stylu życia: dieta, aktywność fizyczna i radzenie sobie ze stresem. Dane wskazują, że trwałe przestrzeganie tych zaleceń zmniejsza ryzyko LVH i sztywności tętnic – dwóch znaków rozpoznawczych HHD. Wytyczne ESH, ostrożniejsze w definiowaniu stanów przednadciśnieniowych, podkreślają z kolei potrzebę zdecydowanego leczenia osób, które już spełniają kryteria nadciśnienia, by zatrzymać postęp choroby.",
+      "en": "Preventing the progression of hypertension-mediated organ damage, including HHD, requires timely interventions targeting elevated BP. The ESC guidelines underscore the importance of early identification and management of prehypertensive states to prevent target organ damage, promoting the use of the “elevated BP” as a precursor to hypertension. Lifestyle modifications, such as dietary interventions, physical activity, and stress management, are pivotal in this stage. Evidence suggests that sustained adherence to these measures reduces the risk of LVH and arterial stiffness, two hallmark features of HHD. The ESH guidelines, while more conservative in defining prehypertensive states, reinforce the importance of aggressive treatment for individuals already meeting hypertensive thresholds to halt disease progression."
+    },
+    {
+      "t": "p",
+      "pl": "Najważniejsze zmiany stylu życia:",
+      "en": "Key Lifestyle Interventions include:"
+    },
+    {
+      "t": "ol",
+      "pl": [
+        "**Dieta.** Skuteczność w obniżaniu ciśnienia potwierdzono dla takich wzorców jak dieta DASH (ang. _Dietary Approaches to Stop Hypertension_), oparta na warzywach, owocach, produktach pełnoziarnistych i chudym nabiale, z ograniczeniem sodu, czerwonego mięsa i cukrów dodanych. Przegląd Khanjiego i wsp. (2023) potwierdził jej skuteczność, w tym obniżenie ciśnienia skurczowego o 5–10 mmHg. Suplementacja potasu również obniża ciśnienie, zwłaszcza u osób spożywających dużo sodu.",
+        "**Ograniczenie sodu.** Zmniejszenie spożycia sodu do < 2,3 g na dobę istotnie obniża ciśnienie. Przegląd systematyczny Amirkhaniego i wsp. (2023) wykazał bezpośredni związek między ograniczeniem sodu a korzyściami sercowo-naczyniowymi. Wyniki przemawiają za ostrzejszymi limitami u chorych z powikłaniami sercowo-naczyniowymi.",
+        "**Aktywność fizyczna.** Wysiłek aerobowy, np. marsz lub trucht przez co najmniej 150 minut tygodniowo, może obniżyć ciśnienie skurczowe o 5–7 mmHg. Skuteczność treningu potwierdziło badanie porównujące zachodnie i chińskie formy ćwiczeń u chorych z nadciśnieniem, które dały podobne obniżenie ciśnienia.",
+        "**Redukcja masy ciała.** Utrzymywanie prawidłowej masy ciała jest kluczowe w leczeniu nadciśnienia. Według badań Slonovschiego i wsp. (2023) interwencje odchudzające nie tylko obniżają ciśnienie, ale też poprawiają ogólny profil ryzyka sercowo-naczyniowego.",
+        "**Rzucenie palenia i umiar w piciu alkoholu.** Rzucenie palenia zmniejsza uszkodzenie naczyń i poprawia kontrolę ciśnienia. Autor podaje, że umiarkowane picie (≤ 1 porcja dziennie u kobiet i ≤ 2 u mężczyzn) wiązało się z lepszym zdrowiem sercowo-naczyniowym _(uwaga: to stwierdzenie jest nieaktualne – patrz ramka „Czytaj krytycznie”)_. Alghamdi i wsp. (2023) opisali te zachowania i ich wpływ na nadciśnienie.",
+        "**Radzenie sobie ze stresem i joga.** Joga i praktyki uważności zyskują uznanie jako leczenie wspomagające. Badanie Salagre i wsp. (2021) wykazało istotne obniżenie ciśnienia u chorych regularnie praktykujących jogę."
+      ],
+      "en": [
+        "Dietary modifications: Dietary patterns such as the DASH diet (Dietary Approaches to Stop Hypertension) have proven effective in reducing BP. This approach emphasises fruits, vegetables, whole grains, and low-fat dairy while minimising sodium, red meats, and added sugars. A review by Khanji et al. (2023) highlighted the DASH diet’s efficacy, including systolic BP reductions of 5–10 mmHg. Additionally, potassium supplementation has been shown to lower BP, particularly in high-sodium consumers;",
+        "Sodium restriction: Reducing sodium intake to less than 2.3 g per day significantly lowers BP. A systematic review by Amirkhani et al. (2023) observed a direct correlation between sodium reduction and cardiovascular benefits. The findings underscore stricter limits for patients with cardiovascular complications;",
+        "Physical activity: Aerobic exercise, such as walking or jogging for at least 150 min weekly, can lower systolic BP by 5–7 mmHg. The efficacy of exercise training was supported by a study that compared Western and Chinese exercise modalities in hypertensive patients, showing consistent BP reductions;",
+        "Weight reduction: Maintaining a healthy body weight is essential for managing hypertension. Research by Slonovschi et al. (2023) indicates that weight loss interventions not only lower BP but also improve overall cardiovascular risk factors;",
+        "Smoking cessation and alcohol moderation: Smoking cessation reduces vascular damage and improves BP outcomes. Moderate alcohol consumption, defined as ≤1 drink/day for women and ≤2 drinks/day for men, has been linked to improved cardiovascular health outcomes. Alghamdi et al. (2023) provided insights into these behaviours and their impact on hypertension;",
+        "Stress management and yoga: Yoga and mindfulness practices have gained recognition as adjunctive therapies. A study by Salagre et al. (2021) demonstrated significant reductions in BP among patients practising yoga regularly."
+      ]
+    },
+    {
+      "t": "p",
+      "pl": "U chorych, którzy nie osiągają dobrej kontroli ciśnienia samą zmianą stylu życia, niezbędna jest farmakoterapia. Zaktualizowane wytyczne uwzględniają nowe dane, doprecyzowując zalecenia dotyczące grup leków i strategii leczenia.",
+      "en": "For patients who do not achieve adequate BP control through lifestyle modifications, pharmacological therapy is essential. Updated guidelines incorporate recent evidence to refine recommendations on medication classes and treatment strategies."
+    },
+    {
+      "t": "h3",
+      "pl": "5.3. Farmakoterapia",
+      "en": "5.3. Pharmacological Management"
+    },
+    {
+      "t": "p",
+      "pl": "**Leki pierwszego wyboru.** Wytyczne z lat 2023 i 2024 zalecają jako leki pierwszego wyboru grupy wymienione w tabeli 2.",
+      "en": "5.3.1. First-Line Antihypertensive Agents. The 2023 and 2024 guidelines recommend the following first-line agents (Table 2):"
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 2. Leki hipotensyjne pierwszego wyboru według ESH 2023 i ESC 2024",
+      "head": [
+        "Leki",
+        "Opis"
+      ],
+      "rows": [
+        [
+          "Inhibitory ACE i sartany (ARB)",
+          "Szeroko stosowane, bo hamują przebudowę mięśnia sercowego, poprawiają czynność lewej komory i obniżają ciśnienie. Szczególnie skuteczne u chorych z LVH lub dużym ryzykiem sercowo-naczyniowym."
+        ],
+        [
+          "Antagoniści wapnia (CCB)",
+          "Skutecznie obniżają ciśnienie, zmniejszając obwodowy opór naczyniowy. Pochodne dihydropirydyny (np. amlodypina) są preferowane u chorych z dławicą piersiową lub chorobą wieńcową."
+        ],
+        [
+          "Diuretyki tiazydowe i tiazydopodobne",
+          "Leki takie jak chlortalidon obniżają ciśnienie, zwiększając wydalanie sodu."
+        ]
+      ],
+      "note": "ACE – konwertaza angiotensyny; ARB – antagoniści receptora angiotensyny II; CCB – antagoniści wapnia; LVH – przerost lewej komory."
+    },
+    {
+      "t": "p",
+      "pl": "**Leczenie skojarzone.** Wytyczne ESC 2024 zalecają rozpoczynanie leczenia od skojarzenia leków u większości chorych, zwłaszcza z nadciśnieniem 2. stopnia lub znacznie podwyższonym ciśnieniem. Częste połączenie to inhibitor ACE lub sartan z antagonistą wapnia albo z diuretykiem tiazydowym. Badanie Hasebe i wsp. (2020), opublikowane w _Journal of Clinical Hypertension_, porównało monoterapię z leczeniem skojarzonym amlodypiną, irbesartanem i indapamidem. Według autora przeglądu leczenie skojarzone istotnie poprawiło kontrolę ciśnienia i zmniejszyło liczbę zdarzeń sercowo-naczyniowych, co przemawia za jego stosowaniem jako leczenia pierwszego rzutu u chorych z nadciśnieniem dużego ryzyka.",
+      "en": "5.3.2. Combination Therapy. The 2024 ESC guidelines recommend initiating combination therapy for most patients, particularly those with stage 2 hypertension or significantly elevated BP. A common combination is ACE inhibitors or ARBs with CCBs or thiazide diuretics. A study by Hasebe et al. (2020) in the Journal of Clinical Hypertension compared monotherapy with combination therapy involving amlodipine, irbesartan, and indapamide. The study demonstrated that combination therapy significantly improved BP control and reduced cardiovascular events, supporting its use as a first-line treatment in patients with high-risk hypertension."
+    },
+    {
+      "t": "p",
+      "pl": "**Beta-adrenolityki.** Pozostają kluczowe u chorych z chorobami współistniejącymi, takimi jak choroba wieńcowa, niewydolność serca czy AF. Choć nie są lekami pierwszego wyboru w samym nadciśnieniu, w tych stanach mają mocne wskazania. Metaanaliza Kotechy i wsp. (2020) w _BMC Medicine_ oceniła skuteczność beta-adrenolityków w różnych wskazaniach sercowo-naczyniowych i wykazała istotne zmniejszenie umieralności, zwłaszcza u chorych z niewydolnością serca i AF, co potwierdza ich ważną rolę w leczeniu HHD z tymi chorobami. W AF beta-adrenolityki są szczególnie cenne, bo kontrolują częstość rytmu, a w połączeniu z leczeniem przeciwkrzepliwym zmniejszają ryzyko powikłań zakrzepowo-zatorowych.",
+      "en": "5.3.3. Beta-Blockers. Beta-blockers remain crucial for patients with comorbidities such as CAD, heart failure, or AF. Although not first-line for hypertension alone, they are strongly indicated for these conditions. A meta-analysis by Kotecha et al. (2020) published in BMC Medicine assessed the efficacy of beta-blockers across various cardiovascular indications. It demonstrated significant reductions in mortality, particularly in patients with heart failure and AF, reinforcing their critical role in managing HHD with these comorbidities. Beta-blockers are especially valuable in improving outcomes in AF by controlling heart rate and reducing thromboembolic risks when combined with anticoagulation therapy."
+    },
+    {
+      "t": "p",
+      "pl": "**Inhibitory SGLT2 (flozyny).** Stały się terapią przełomową, zwłaszcza u chorych z niewydolnością serca lub PChN. Metaanaliza Zelnikera i wsp. (2019) w _The Lancet_ wykazała, że inhibitory SGLT2 zmniejszają liczbę hospitalizacji z powodu niewydolności serca o 23%. Korzyści dotyczyły także osób bez cukrzycy, co pokazuje szerokie zastosowanie tej grupy leków u chorych z nadciśnieniem. Inhibitory SGLT2 chronią też nerki, co czyni je dobrym wyborem u chorych z nadciśnieniem zagrożonych progresją PChN.",
+      "en": "5.3.4. Sodium–Glucose Co-Transporter-2 (SGLT2) Inhibitors. SGLT2 inhibitors have emerged as a game-changing therapy, particularly in patients with heart failure or CKD. A meta-analysis by Zelniker et al. (2019) in The Lancet showed that SGLT2 inhibitors reduced hospitalisations for heart failure by 23%. The benefits extended to non-diabetic populations, highlighting the broad applicability of this drug class in hypertension management. SGLT2 inhibitors also provide renal protection, making them ideal for hypertensive patients at risk of CKD progression."
+    },
+    {
+      "t": "h3",
+      "pl": "5.4. Leczenie powikłań",
+      "en": "5.4. Management of Complications"
+    },
+    {
+      "t": "p",
+      "pl": "**Niewydolność serca.** U chorych z HHD, u których rozwinie się niewydolność serca, postępowanie opiera się na zasadach leczenia niewydolności serca, z naciskiem na kontrolę ciśnienia i łagodzenie objawów. Niedawne badanie Borlauga i wsp. (2024) w _JAMA Cardiology_ wskazuje na dużą częstość niewydolności serca z zachowaną frakcją wyrzutową (HFpEF) u chorych z ciężką wtórną niedomykalnością trójdzielną, co podkreśla znaczenie wczesnego rozpoznania i kompleksowego leczenia. Dane z raportu CVOT Summit (2023) w _Cardiovascular Diabetology_ pokazały, że inhibitory SGLT2 przynoszą wyraźne korzyści w HFpEF, poprawiając wyniki sercowo-naczyniowe i nerkowe – także u osób bez cukrzycy. Wytyczne ESC zalecają diuretyki w leczeniu przewodnienia oraz ścisłe ograniczenie sodu, by zapobiegać zwiększaniu objętości płynów.",
+      "en": "5.4.1. Heart Failure Management. For patients with HHD who develop heart failure, management is guided by heart failure-specific protocols, emphasising BP control and symptom relief. A recent study by Borlaug et al. (2024) in JAMA Cardiology highlights the significant prevalence of HFpEF in patients with severe secondary tricuspid regurgitation, underscoring the importance of early diagnosis and comprehensive management. Evidence from the CVOT Summit Report (2023) in Cardiovascular Diabetology showed that SGLT2 inhibitors provide robust benefits in HFpEF, improving both cardiovascular and kidney outcomes, even in non-diabetic patients. The ESC guidelines recommend diuretics for managing fluid overload, with strict sodium restriction to prevent volume expansion."
+    },
+    {
+      "t": "p",
+      "pl": "**Migotanie przedsionków.** Chorzy z HHD są narażeni na rozwój AF, które zwiększa ryzyko udaru i niewydolności serca. Wytyczne zalecają u kwalifikujących się chorych leczenie przeciwkrzepliwe **doustnymi antykoagulantami niebędącymi antagonistami witaminy K (NOAC)** lub warfaryną oraz kontrolę częstości lub rytmu za pomocą beta-adrenolityków albo leków antyarytmicznych. W przypadkach opornych można rozważyć ablację, na co wskazuje uzgodnienie ekspertów z 2024 r. (EHRA/HRS/APHRS/LAHRS), oparte na lepszych wynikach tego zabiegu u chorych z nadciśnieniem i AF.",
+      "en": "5.4.2. AF Management. Patients with HHD are at high risk of developing AF, which increases stroke and heart failure risks. The guidelines recommend anticoagulation using direct oral anticoagulants (DOACs) or warfarin in eligible patients, alongside rate or rhythm control using beta-blockers or antiarrhythmic drugs. Catheter ablation may also be considered for refractory cases, as highlighted in a 2024 European Heart Rhythm Association/Heart Rhythm Society/Asia Pacific Heart Rhythm Society/Latin American Heart Rhythm Society consensus statement based on improved outcomes with this intervention in hypertensive patients with AF."
+    },
+    {
+      "t": "h3",
+      "pl": "5.5. Leczenie interwencyjne",
+      "en": "5.5. Interventional Therapies"
+    },
+    {
+      "t": "p",
+      "pl": "Wytyczne ESC 2024 wprowadzają **denerwację nerek** jako potwierdzoną opcję w nadciśnieniu opornym. Ten małoinwazyjny zabieg, polegający na ablacji włókien współczulnych w tętnicach nerkowych, przynosi w najnowszych badaniach obiecujące wyniki – obniża ciśnienie średnio o 10–12 mmHg. Badanie z 2023 r. w _Journal of the American College of Cardiology_ potwierdziło jego bezpieczeństwo i skuteczność u chorych nieodpowiadających na leczenie konwencjonalne, co według autora oznacza przełom w leczeniu nadciśnienia opornego.",
+      "en": "The 2024 ESC guidelines introduce renal denervation as a validated option for resistant hypertension. This minimally invasive procedure, which ablates sympathetic nerves in the renal arteries, has shown promising results in recent trials, lowering BP by an average of 10–12 mmHg. A 2023 study in the Journal of the American College of Cardiology confirmed its safety and efficacy in patients unresponsive to conventional therapy, marking a paradigm shift in managing resistant hypertension."
+    },
+    {
+      "t": "h3",
+      "pl": "5.6. Docelowe wartości ciśnienia w wytycznych z 2024 r.",
+      "en": "5.6. BP Targets in 2024 Guidelines"
+    },
+    {
+      "t": "p",
+      "pl": "Wytyczne z 2024 r. zalecają u większości chorych ostrzejszy cel – **ciśnienie skurczowe 120–129 mmHg** – co odzwierciedla dane, że intensywniejsza kontrola ciśnienia zmniejsza liczbę zdarzeń sercowo-naczyniowych (tab. 3). Cele te trzeba jednak indywidualizować, zwłaszcza u osób starszych lub z zespołem kruchości, u których zaleca się zasadę **ALARA** (ang. _As Low As Reasonably Achievable_ – tak nisko, jak rozsądnie osiągalne), by zrównoważyć korzyści z ryzykiem działań niepożądanych.",
+      "en": "The 2024 guidelines advocate for tighter systolic BP targets of 120–129 mmHg for most patients, reflecting evidence that more intensive BP control reduces cardiovascular events (Table 3). However, these targets must be individualised, particularly in older or frail patients, where an ALARA (As Low As Reasonably Achievable) approach is recommended to balance benefits with potential adverse effects."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 3. Docelowe ciśnienie według ESC i ESH, w tym w szczególnych grupach (wg autora – zob. „Czytaj krytycznie”)",
+      "head": [
+        "Grupa",
+        "ESC 2018",
+        "ESC 2024",
+        "ESH 2018",
+        "ESH 2023"
+      ],
+      "rows": [
+        [
+          "Populacja ogólna",
+          "< 140/90 mmHg",
+          "120–129 mmHg",
+          "< 140/90 mmHg",
+          "< 130 mmHg"
+        ],
+        [
+          "Duże ryzyko (ChSN, PChN, cukrzyca)",
+          "< 140 mmHg",
+          "120–129 mmHg",
+          "< 140/90 mmHg",
+          "< 130 mmHg"
+        ],
+        [
+          "Starsi (> 65 lat)",
+          "< 140–150 mmHg",
+          "< 140 mmHg",
+          "< 140–150 mmHg",
+          "< 140 mmHg"
+        ]
+      ],
+      "note": "ChSN – choroby sercowo-naczyniowe; PChN – przewlekła choroba nerek. Wartości dotyczą ciśnienia skurczowego, o ile nie podano inaczej."
+    },
+    {
+      "t": "p",
+      "pl": "Takie kompleksowe podejście do HHD łączy zalecenia oparte na dowodach z nowymi metodami leczenia, by poprawić wyniki chorych z tą chorobą dużego ryzyka.",
+      "en": "This comprehensive approach to HHD management integrates evidence-based recommendations and novel therapies to optimise outcomes for patients with this high-risk condition."
+    },
+    {
+      "t": "h",
+      "pl": "6. Szczególne grupy chorych i powikłania",
+      "en": "6. Special Populations and Complications"
+    },
+    {
+      "t": "p",
+      "pl": "Leczenie HHD trzeba dostosować do szczególnych trudności i chorób współistniejących w poszczególnych grupach. Osoby starsze, chorzy na cukrzycę i PChN oraz chorzy z AF wymagają indywidualnych strategii, by osiągnąć optymalną kontrolę ciśnienia i zapobiec powikłaniom. Wytyczne z lat 2023 i 2024 podkreślają znaczenie takiego dopasowania leczenia, by zmniejszyć ryzyko niewydolności serca, zaburzeń rytmu, choroby niedokrwiennej serca i innych powikłań.",
+      "en": "The management of HHD must be tailored to address the unique challenges and comorbidities faced by specific populations. Groups such as the elderly, patients with diabetes, and CKD, and those with AF require individualised strategies to achieve optimal BP control and prevent complications. The 2023 and 2024 guidelines emphasise the importance of tailoring treatment to these populations to mitigate risks of heart failure, arrhythmias, ischemic heart disease, and other complications."
+    },
+    {
+      "t": "h3",
+      "pl": "6.1. Osoby starsze i z zespołem kruchości",
+      "en": "6.1. Elderly and Frail Populations"
+    },
+    {
+      "t": "p",
+      "pl": "U osób starszych i z zespołem kruchości leczenie nadciśnienia jest szczególnie trudne z powodu związanej z wiekiem sztywności tętnic, zmienionego metabolizmu leków i częstszych chorób współistniejących, takich jak cukrzyca, PChN i AF. U większości starszych dorosłych wytyczne ESC 2024 zalecają docelowe ciśnienie skurczowe 120–129 mmHg. U osób z zespołem kruchości zaleca się jednak ostrożniejsze podejście i cele według zasady ALARA, by zrównoważyć korzyści z obniżenia ciśnienia z ryzykiem hipotonii, upadków i zaburzeń poznawczych. U chorych po 85. roku życia za właściwe uznaje się często ciśnienie skurczowe < 140 mmHg, zwłaszcza przy ograniczonym przewidywanym czasie przeżycia lub ryzyku hipotonii ortostatycznej.",
+      "en": "In elderly and frail individuals, the management of hypertension presents unique challenges due to age-related arterial stiffness, altered drug metabolism, and a higher prevalence of comorbidities such as diabetes, CKD, and AF. For most elderly adults, the 2024 ESC guidelines recommend a systolic BP target of 120–129 mmHg. However, for frail individuals, a more cautious approach is advised, emphasising ALARA targets to balance the benefits of BP reduction with the risks of hypotension, falls, and cognitive impairment. For patients over 85 years old, a systolic BP target of less than 140 mmHg is often deemed appropriate, particularly in those with a limited life expectancy or risk of orthostatic hypotension."
+    },
+    {
+      "t": "p",
+      "pl": "Starsi chorzy z HHD są bardziej narażeni na powikłania, w tym HFpEF i AF. Związana z wiekiem dysfunkcja rozkurczowa i LVH sprzyjają HFpEF w tej grupie, a poszerzenie przedsionków i przewlekłe nadciśnienie zwiększają częstość AF. Skuteczna kontrola ciśnienia zmniejsza ryzyko tych powikłań, ale wybierając leki, trzeba uwzględnić możliwe działania niepożądane, takie jak odwodnienie po diuretykach czy bradykardia po beta-adrenolitykach.",
+      "en": "Elderly patients with HHD are at higher risk of complications, including HFpEF and AF. Age-related diastolic dysfunction and LVH contribute to the prevalence of HFpEF in this population, while atrial dilation and chronic hypertension increase the incidence of AF. Effective BP control reduces the risk of these complications, but the choice of medications must consider potential adverse effects such as dehydration from diuretics or bradycardia induced by beta-blockers."
+    },
+    {
+      "t": "h3",
+      "pl": "6.2. Chorzy na cukrzycę",
+      "en": "6.2. Patients with Diabetes"
+    },
+    {
+      "t": "p",
+      "pl": "Chorzy na cukrzycę typu 2 są bardziej narażeni na powikłania nadciśnienia, ponieważ cukrzyca i nadciśnienie synergistycznie uszkadzają układ sercowo-naczyniowy. Cukrzyca przyspiesza postęp miażdżycy, włóknienia mięśnia sercowego i PChN, zwiększając prawdopodobieństwo zawału serca, udaru, niewydolności serca i nagłego zgonu sercowego.",
+      "en": "Patients with type 2 diabetes are at an elevated risk for hypertensive complications due to the synergistic effects of diabetes and hypertension on the cardiovascular system. Diabetes accelerates the progression of atherosclerosis, myocardial fibrosis, and CKD, increasing the likelihood of myocardial infarction, stroke, heart failure, and sudden cardiac death."
+    },
+    {
+      "t": "p",
+      "pl": "Wytyczne z lat 2023 i 2024 zalecają u chorych na cukrzycę zdecydowane leczenie nadciśnienia – obniżenie ciśnienia skurczowego do 120–129 mmHg – aby zmniejszyć ryzyko sercowo-naczyniowe i spowolnić postęp choroby nerek. Lekami pierwszego wyboru w tej grupie są **inhibitory układu RAA**, czyli inhibitory ACE lub sartany, ponieważ zmniejszają albuminurię i chronią czynność nerek.",
+      "en": "The 2023 and 2024 guidelines advocate for aggressive BP management in patients with diabetes, recommending systolic BP reduction to 120–129 mmHg to lower cardiovascular risks and slow renal disease progression. RAAS inhibitors, such as ACE inhibitors or ARBs, are the first-line agents in this population, owing to their ability to reduce albuminuria and preserve kidney function."
+    },
+    {
+      "t": "p",
+      "pl": "Chorzy na cukrzycę z HHD częściej rozwijają chorobę niedokrwienną serca z powodu przyspieszonej miażdżycy. Są też bardziej narażeni na niewydolność serca, zwłaszcza HFpEF, oraz na zaburzenia rytmu, takie jak AF. Leczenie tych powikłań często wymaga leków przeciwcukrzycowych o udowodnionych korzyściach sercowo-naczyniowych, takich jak inhibitory SGLT2, obok klasycznych leków hipotensyjnych.",
+      "en": "Diabetic patients with HHD are more likely to develop ischemic heart disease due to accelerated atherosclerosis. They are also at increased risk for heart failure, particularly HFpEF, as well as arrhythmias such as AF. Managing these complications often necessitates the use of glucose-lowering agents with cardiovascular benefits, such as SGLT2 inhibitors, alongside traditional antihypertensive therapies."
+    },
+    {
+      "t": "h3",
+      "pl": "6.3. Chorzy z przewlekłą chorobą nerek",
+      "en": "6.3. Patients with CKD"
+    },
+    {
+      "t": "p",
+      "pl": "Nadciśnienie i PChN często współistnieją i wzajemnie się nasilają. Nadciśnienie przyspiesza postęp PChN, a PChN nasila nadciśnienie, m.in. przez zatrzymywanie sodu i zwiększoną aktywność układu RAA. Wytyczne z 2024 r. podkreślają potrzebę ścisłej kontroli ciśnienia w tej grupie i zalecają ciśnienie skurczowe < 130 mmHg, najlepiej 120–129 mmHg, jeśli jest tolerowane. Lekami pierwszego wyboru są inhibitory układu RAA, zwłaszcza inhibitory ACE lub sartany, ze względu na udowodnioną skuteczność w zmniejszaniu białkomoczu i spowalnianiu pogarszania się czynności nerek.",
+      "en": "Hypertension and CKD frequently coexist, with each condition exacerbating the other. Hypertension accelerates CKD progression, while CKD worsens hypertension through mechanisms such as sodium retention and increased RAAS activity. The 2024 guidelines emphasise the importance of stringent BP control in these patients, recommending a systolic BP target of less than 130 mmHg, ideally within a range of 120–129 mmHg if tolerable. RAAS inhibitors, particularly ACE inhibitors or ARBs, are the preferred first-line agents due to their demonstrated efficacy in reducing proteinuria and slowing renal decline."
+    },
+    {
+      "t": "p",
+      "pl": "Chorzy z PChN i nadciśnieniem są bardziej narażeni na niewydolność serca, zwłaszcza HFpEF, z powodu łącznego działania przewodnienia, włóknienia mięśnia sercowego i LVH. Częstsze są też zaburzenia rytmu, w tym AF, co dodatkowo zwiększa ryzyko udaru i nasila niewydolność serca. Leki trzeba ostrożnie dawkować, by uniknąć zaburzeń elektrolitowych i dalszego uszkodzenia nerek; do leczenia przewodnienia często stosuje się diuretyki.",
+      "en": "CKD patients with hypertension face an increased risk of heart failure, particularly HFpEF, due to the combined effects of volume overload, myocardial fibrosis, and LVH. Arrhythmias, including AF, are also more common in this population, compounding their risk of stroke and worsening heart failure. Careful titration of medications is essential to avoid electrolyte imbalances and further renal damage, with diuretics frequently used to manage fluid overload."
+    },
+    {
+      "t": "h3",
+      "pl": "6.4. Chorzy z migotaniem przedsionków",
+      "en": "6.4. Patients with AF"
+    },
+    {
+      "t": "p",
+      "pl": "AF to częste powikłanie wieloletniego nadciśnienia, wynikające zwykle z przebudowy lewego przedsionka i LVH. Zwiększa ryzyko powikłań zakrzepowo-zatorowych, w tym udaru, i nasila niewydolność serca. Jego obecność komplikuje leczenie nadciśnienia, bo wymaga jednoczesnej kontroli ciśnienia i zapobiegania udarowi.",
+      "en": "AF is a common complication in patients with long-standing hypertension, often resulting from left atrial remodelling and LVH. AF increases the risk of thromboembolic events, including stroke, and exacerbates heart failure. Its presence complicates the management of hypertension, requiring concurrent strategies for BP control and stroke prevention."
+    },
+    {
+      "t": "p",
+      "pl": "Wytyczne z lat 2023 i 2024 zalecają w zapobieganiu udarowi u chorych z nadciśnieniem i AF **NOAC zamiast warfaryny**, ze względu na ich większą skuteczność i bezpieczeństwo. Kontrolę częstości rytmu uzyskuje się zwykle beta-adrenolitykami lub niedihydropirydynowymi antagonistami wapnia, a kontrola rytmu może obejmować leki antyarytmiczne, np. amiodaron, lub – u wybranych chorych – ablację.",
+      "en": "The 2023 and 2024 guidelines recommend DOACs over warfarin for stroke prevention in hypertensive patients with AF, given their superior efficacy and safety. Rate control is often achieved with beta-blockers or non-dihydropyridine calcium channel blockers, while rhythm control may involve antiarrhythmic drugs such as amiodarone or catheter ablation in selected cases."
+    },
+    {
+      "t": "p",
+      "pl": "Optymalna kontrola ciśnienia jest u chorych z nadciśnieniem i AF kluczowa, bo źle kontrolowane nadciśnienie nasila przebudowę przedsionków i zwiększa częstość nawrotów AF. Wytyczne ESC 2024 zalecają w tej grupie ciśnienie skurczowe 120–129 mmHg, ponieważ osiągnięcie tego celu zmniejsza ryzyko udaru i niewydolności serca oraz poprawia ogólne rokowanie sercowo-naczyniowe.",
+      "en": "Optimal BP control is critical in hypertensive patients with AF, as poorly controlled hypertension exacerbates atrial remodelling and increases the frequency of recurrent AF episodes. The 2024 ESC guidelines recommend a systolic BP target of 120–129 mmHg in this population, as achieving this target reduces the risk of stroke and heart failure while improving overall cardiovascular outcomes."
+    },
+    {
+      "t": "h",
+      "pl": "7. Wnioski",
+      "en": "7. Conclusions"
+    },
+    {
+      "t": "p",
+      "pl": "Wraz z wytycznymi z lat 2023 i 2024 leczenie HHD wyraźnie ewoluowało. Zmiany te kładą nacisk na bardziej zdecydowaną kontrolę ciśnienia i zalecają u większości chorych **ciśnienie skurczowe 120–129 mmHg** – co jest istotnym odejściem od wcześniejszych, ostrożniejszych progów. Wprowadzenie kategorii **„podwyższonego ciśnienia” (120–139/70–89 mmHg)** zachęca do wcześniejszej interwencji, zwłaszcza u chorych z dodatkowymi czynnikami ryzyka, takimi jak cukrzyca czy PChN.",
+      "en": "The management of HHD has evolved substantially with the release of the 2023 and 2024 hypertension guidelines. These updates emphasise a more aggressive approach to BP control, recommending a systolic BP target of 120–129 mmHg for most patients, a significant departure from earlier guidelines that suggested more conservative thresholds. The introduction of the “elevated BP” category (120–139/70–89 mmHg) encourages earlier intervention, particularly in patients with additional cardiovascular risk factors such as diabetes or CKD."
+    },
+    {
+      "t": "p",
+      "pl": "Włączenie denerwacji nerek jako opcji w nadciśnieniu opornym to duży postęp w leczeniu niefarmakologicznym – daje lekarzom nowe narzędzie u chorych nieodpowiadających na klasyczne leczenie. Wytyczne podkreślają też znaczenie leczenia chorób współistniejących, takich jak niewydolność serca i AF, równolegle z nadciśnieniem, z indywidualnym podejściem w grupach dużego ryzyka: u osób starszych, chorych na cukrzycę i PChN.",
+      "en": "Incorporating renal denervation as a therapeutic option for resistant hypertension represents a major advancement in non-pharmacological treatment, providing clinicians with a new tool for patients who are unresponsive to traditional therapies. Additionally, the guidelines underscore the importance of managing comorbidities, such as heart failure and AF, alongside hypertension, with tailored approaches for high-risk groups like the elderly, diabetics, and those with CKD."
+    },
+    {
+      "t": "p",
+      "pl": "Przejście do intensywniejszych celów ciśnienia w połączeniu ze spersonalizowanym leczeniem opartym na ocenie ryzyka sercowo-naczyniowego otwiera nową erę w opiece nad chorymi z HHD. Te oparte na dowodach zmiany dają lekarzom kompleksowe ramy postępowania, które pozwalają poprawić wyniki leczenia, zapobiegać postępowi choroby i zmniejszać liczbę zdarzeń sercowo-naczyniowych. Wdrożenie tych wytycznych do praktyki będzie kluczowe dla zmniejszenia globalnego obciążenia HHD i lepszej opieki nad chorymi z grup ryzyka.",
+      "en": "The shift toward more intensive BP targets, combined with personalised management strategies based on cardiovascular risk stratification, marks a transformative era in HHD care. These evidence-based updates provide clinicians with a comprehensive framework to improve patient outcomes, prevent disease progression, and reduce cardiovascular events. Adopting these guidelines in clinical practice will be critical in addressing the global burden of HHD and optimising care for at-risk populations."
+    }
   ],
   "keyPoints": [
     "ESC 2024: **cel skurczowe 120–129 mmHg u większości dorosłych**, jeśli dobrze tolerowane; u kruchych, ≥ 85 lat lub z objawową ortostazą – zasada ALARA.",
@@ -128,18 +678,86 @@
     "Nie łącz ACEI z ARB. Dawki i preparaty złożone sprawdzaj w ChPL oraz wytycznych PTNT/ESC."
   ],
   "quiz": [
-    {"q": "Według ESC 2024 ciśnienie gabinetowe 132/84 mmHg to:", "options": ["Ciśnienie prawidłowe (niepodwyższone)", "Ciśnienie podwyższone", "Nadciśnienie 1. stopnia", "Nadciśnienie izolowane skurczowe"], "correct": 1, "explain": "ESC 2024: niepodwyższone < 120/70, podwyższone 120–139/70–89, nadciśnienie ≥ 140/90 mmHg. 132/84 mieści się w kategorii „podwyższone”."},
-    {"q": "Jaki jest docelowy zakres ciśnienia skurczowego u większości leczonych dorosłych według ESC 2024?", "options": ["< 150 mmHg", "130–139 mmHg", "120–129 mmHg, jeśli leczenie jest dobrze tolerowane", "< 110 mmHg"], "correct": 2, "explain": "ESC 2024 zaleca 120–129 mmHg, jeśli jest dobrze tolerowane. Gdy nie – zasada ALARA (tak nisko, jak rozsądnie osiągalne), zwłaszcza u kruchych i bardzo starych."},
-    {"q": "Mężczyzna, 55 lat, nowo rozpoznane nadciśnienie 158/96 mmHg, bez chorób współistniejących. Od czego zwykle zaczynamy leczenie według ESC 2024?", "options": ["Od beta-adrenolityku w monoterapii", "Od skojarzenia dwóch leków, np. ACEI/ARB + antagonista wapnia lub tiazyd, najlepiej w jednej tabletce", "Od samej zmiany stylu życia przez 12 miesięcy", "Od denerwacji nerek"], "correct": 1, "explain": "U większości chorych z potwierdzonym nadciśnieniem zaleca się początkowe leczenie skojarzone (ACEI/ARB + CCB lub diuretyk), oczywiście razem ze zmianą stylu życia."},
-    {"q": "Denerwacja nerek według przeglądu to opcja przede wszystkim dla chorych:", "options": ["z nowo rozpoznanym nadciśnieniem 1. stopnia", "z nadciśnieniem opornym, mimo ≥ 3 leków hipotensyjnych", "z podwyższonym ciśnieniem 120–139/70–89 mmHg", "z hipotonią ortostatyczną"], "correct": 1, "explain": "Denerwację nerek rozważa się w nadciśnieniu opornym. Średnie obniżenie ciśnienia w badaniach to ok. 10–12 mmHg."},
-    {"q": "Chory z nadciśnieniem i migotaniem przedsionków, CHA₂DS₂-VA 3 pkt, bez zastawki mechanicznej i bez umiarkowanej/ciężkiej stenozy mitralnej. Co zalecają wytyczne do prewencji udaru?", "options": ["Kwas acetylosalicylowy", "NOAC (zamiast warfaryny)", "Brak leczenia przeciwkrzepliwego, wystarczy kontrola ciśnienia", "Klopidogrel z ASA"], "correct": 1, "explain": "Wytyczne zalecają NOAC zamiast warfaryny ze względu na większą skuteczność i bezpieczeństwo (z wyjątkami jak zastawka mechaniczna czy umiarkowana/ciężka stenoza mitralna)."}
+    {
+      "q": "Według ESC 2024 ciśnienie gabinetowe 132/84 mmHg to:",
+      "options": [
+        "Ciśnienie prawidłowe (niepodwyższone)",
+        "Ciśnienie podwyższone",
+        "Nadciśnienie 1. stopnia",
+        "Nadciśnienie izolowane skurczowe"
+      ],
+      "correct": 1,
+      "explain": "ESC 2024: niepodwyższone < 120/70, podwyższone 120–139/70–89, nadciśnienie ≥ 140/90 mmHg. 132/84 mieści się w kategorii „podwyższone”."
+    },
+    {
+      "q": "Jaki jest docelowy zakres ciśnienia skurczowego u większości leczonych dorosłych według ESC 2024?",
+      "options": [
+        "< 150 mmHg",
+        "130–139 mmHg",
+        "120–129 mmHg, jeśli leczenie jest dobrze tolerowane",
+        "< 110 mmHg"
+      ],
+      "correct": 2,
+      "explain": "ESC 2024 zaleca 120–129 mmHg, jeśli jest dobrze tolerowane. Gdy nie – zasada ALARA (tak nisko, jak rozsądnie osiągalne), zwłaszcza u kruchych i bardzo starych."
+    },
+    {
+      "q": "Mężczyzna, 55 lat, nowo rozpoznane nadciśnienie 158/96 mmHg, bez chorób współistniejących. Od czego zwykle zaczynamy leczenie według ESC 2024?",
+      "options": [
+        "Od beta-adrenolityku w monoterapii",
+        "Od skojarzenia dwóch leków, np. ACEI/ARB + antagonista wapnia lub tiazyd, najlepiej w jednej tabletce",
+        "Od samej zmiany stylu życia przez 12 miesięcy",
+        "Od denerwacji nerek"
+      ],
+      "correct": 1,
+      "explain": "U większości chorych z potwierdzonym nadciśnieniem zaleca się początkowe leczenie skojarzone (ACEI/ARB + CCB lub diuretyk), oczywiście razem ze zmianą stylu życia."
+    },
+    {
+      "q": "Denerwacja nerek według przeglądu to opcja przede wszystkim dla chorych:",
+      "options": [
+        "z nowo rozpoznanym nadciśnieniem 1. stopnia",
+        "z nadciśnieniem opornym, mimo ≥ 3 leków hipotensyjnych",
+        "z podwyższonym ciśnieniem 120–139/70–89 mmHg",
+        "z hipotonią ortostatyczną"
+      ],
+      "correct": 1,
+      "explain": "Denerwację nerek rozważa się w nadciśnieniu opornym. Średnie obniżenie ciśnienia w badaniach to ok. 10–12 mmHg."
+    },
+    {
+      "q": "Chory z nadciśnieniem i migotaniem przedsionków, CHA₂DS₂-VA 3 pkt, bez zastawki mechanicznej i bez umiarkowanej/ciężkiej stenozy mitralnej. Co zalecają wytyczne do prewencji udaru?",
+      "options": [
+        "Kwas acetylosalicylowy",
+        "NOAC (zamiast warfaryny)",
+        "Brak leczenia przeciwkrzepliwego, wystarczy kontrola ciśnienia",
+        "Klopidogrel z ASA"
+      ],
+      "correct": 1,
+      "explain": "Wytyczne zalecają NOAC zamiast warfaryny ze względu na większą skuteczność i bezpieczeństwo (z wyjątkami jak zastawka mechaniczna czy umiarkowana/ciężka stenoza mitralna)."
+    }
   ],
   "cards": [
-    {"front": "Kategorie ciśnienia wg ESC 2024 (gabinet)?", "back": "Niepodwyższone < 120/70; podwyższone 120–139/70–89; nadciśnienie ≥ 140/90 mmHg."},
-    {"front": "Cel ciśnienia skurczowego wg ESC 2024?", "back": "120–129 mmHg u większości, jeśli tolerowane; ALARA u kruchych, ≥ 85 lat, z objawową ortostazą lub krótkim przewidywanym przeżyciem."},
-    {"front": "Leczenie początkowe nadciśnienia wg ESC 2024?", "back": "U większości – skojarzenie 2 leków w małych dawkach (ACEI/ARB + CCB lub tiazyd/tiazydopodobny), najlepiej w jednej tabletce."},
-    {"front": "O ile obniżają ciśnienie skurczowe: DASH i wysiłek?", "back": "DASH: 5–10 mmHg; ≥ 150 min wysiłku aerobowego tygodniowo: 5–7 mmHg."},
-    {"front": "Denerwacja nerek – dla kogo i jaki efekt?", "back": "Nadciśnienie oporne (≥ 3 leki) w doświadczonym ośrodku; średnio −10–12 mmHg."},
-    {"front": "Leki pierwszego wyboru przy nadciśnieniu z cukrzycą lub PChN?", "back": "Inhibitory układu RAA (ACEI lub ARB – nie razem); przy niewydolności serca/PChN dołącz inhibitor SGLT2."}
+    {
+      "front": "Kategorie ciśnienia wg ESC 2024 (gabinet)?",
+      "back": "Niepodwyższone < 120/70; podwyższone 120–139/70–89; nadciśnienie ≥ 140/90 mmHg."
+    },
+    {
+      "front": "Cel ciśnienia skurczowego wg ESC 2024?",
+      "back": "120–129 mmHg u większości, jeśli tolerowane; ALARA u kruchych, ≥ 85 lat, z objawową ortostazą lub krótkim przewidywanym przeżyciem."
+    },
+    {
+      "front": "Leczenie początkowe nadciśnienia wg ESC 2024?",
+      "back": "U większości – skojarzenie 2 leków w małych dawkach (ACEI/ARB + CCB lub tiazyd/tiazydopodobny), najlepiej w jednej tabletce."
+    },
+    {
+      "front": "O ile obniżają ciśnienie skurczowe: DASH i wysiłek?",
+      "back": "DASH: 5–10 mmHg; ≥ 150 min wysiłku aerobowego tygodniowo: 5–7 mmHg."
+    },
+    {
+      "front": "Denerwacja nerek – dla kogo i jaki efekt?",
+      "back": "Nadciśnienie oporne (≥ 3 leki) w doświadczonym ośrodku; średnio −10–12 mmHg."
+    },
+    {
+      "front": "Leki pierwszego wyboru przy nadciśnieniu z cukrzycą lub PChN?",
+      "back": "Inhibitory układu RAA (ACEI lub ARB – nie razem); przy niewydolności serca/PChN dołącz inhibitor SGLT2."
+    }
   ]
 }
