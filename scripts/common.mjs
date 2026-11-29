@@ -1,6 +1,7 @@
 // Shared by the automat scripts: Firebase admin and the Web Push keys.
 import {initializeApp, cert} from 'firebase-admin/app';
 import {getFirestore} from 'firebase-admin/firestore';
+import {getAuth} from 'firebase-admin/auth';
 import {createECDH} from 'node:crypto';
 
 export function db() {
@@ -21,4 +22,15 @@ export async function ensureVapid(F) {
   await sec.set(k); await F.collection('pub').doc('vapid').set({key: k.pub});
   console.log('✓ utworzono klucze powiadomień');
   return k;
+}
+
+/* 🔒 only the owner's data counts: the OLDEST account in Firebase Authentication (Mati's – made first), or OWNER_UID when set.
+   A stranger who managed to sign up (sign-up should be off in the console) can neither steer the automat nor get notifications. */
+export async function ownerUid() {
+  if (process.env.OWNER_UID) return process.env.OWNER_UID;
+  let all = [], page;
+  do { const r = await getAuth().listUsers(1000, page); all = all.concat(r.users); page = r.pageToken; } while (page);
+  all.sort((a, b) => Date.parse(a.metadata.creationTime) - Date.parse(b.metadata.creationTime));
+  if (all.length > 1) console.log(`⚠️  W Firebase jest ${all.length} kont – biorę tylko najstarsze (właściciela). Wyłącz zakładanie kont w konsoli.`);
+  return all[0]?.uid || null;
 }

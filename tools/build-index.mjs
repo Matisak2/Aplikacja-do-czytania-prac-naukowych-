@@ -19,4 +19,11 @@ for (const f of files) {
   search[a.id] = ' ' + [...new Set(norm(texts(a).join(' ')).split(/[^\p{L}\p{N}-]+/u).filter(w => w.length > 1))].join(' ');
 }
 writeFileSync(new URL('search.json', dir), JSON.stringify(search) + '\n');
+/* 🎯 articles/study.json: quizzes and summaries of all articles in one small file – the LEK mode and the quick review use it */
+const study = {};
+for (const f of files) {
+  const {id, quiz, keyPoints, practice, safety} = JSON.parse(readFileSync(new URL(f, dir), 'utf8'));
+  study[id] = {quiz: quiz || [], keyPoints: keyPoints || [], practice: practice || [], safety: safety || []};
+}
+writeFileSync(new URL('study.json', dir), JSON.stringify(study) + '\n');
 console.log(`✓ articles/index.json: ${list.length} artykuły`);

@@ -3,7 +3,7 @@
 // MODE=test → a test notification to every phone now. Secrets: FIREBASE_SA (service account JSON of project aplikacja-do-czytania-prac).
 import webpush from 'web-push';
 import {readFileSync} from 'node:fs';
-import {db, ensureVapid} from './common.mjs';
+import {db, ensureVapid, ownerUid} from './common.mjs';
 import {slots, message, warsaw} from './when.mjs';
 
 const mode = process.env.MODE || 'auto';
@@ -14,7 +14,9 @@ const index = JSON.parse(readFileSync(new URL('../articles/index.json', import.m
 const {day, now} = warsaw();
 
 let sent = 0, gone = 0, users = 0;
-for (const u of (await F.collection('users').get()).docs) {
+const uid = await ownerUid();
+for (const u of uid ? [await F.collection('users').doc(uid).get()] : []) {
+  if (!u.exists) continue;
   const S = u.data(), subs = (await u.ref.collection('push').get()).docs.filter(d => d.data().sub?.endpoint);
   if (!subs.length) continue;
   users++;

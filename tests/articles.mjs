@@ -14,7 +14,7 @@ const bw = b => wc(b.t === 'table' ? b.rows.flat().join(' ') : [].concat(b.pl).j
 const words = a => a.blocks.reduce((s, b) => s + (b.t === 'more' ? wc(b.title) + wc(b.sum) : bw(b)), 0);
 const wordsFull = a => a.blocks.reduce((s, b) => s + (b.t === 'more' ? (b.blocks || []).reduce((x, y) => x + bw(y), 0) : bw(b)), 0);
 
-const files = readdirSync(dir).filter(f => !['index.json', 'search.json'].includes(f) && f.endsWith('.json'));
+const files = readdirSync(dir).filter(f => !['index.json', 'search.json', 'study.json'].includes(f) && f.endsWith('.json'));
 const ids = new Set();
 const all = [];
 for (const f of files) {
@@ -58,6 +58,12 @@ for (const f of files) {
     if (!Number.isInteger(q.correct) || q.correct < 0 || q.correct > 3) err(f, `quiz ${i + 1}: correct 0–3`);
     if (!str(q.explain)) err(f, `quiz ${i + 1}: brak wyjaśnienia`);
   });
+  /* 🎯 the right answer must not be guessable: not always the same letter, not usually the longest option */
+  const Qz = (a.quiz || []).filter(q => Array.isArray(q.options) && q.options.length === 4);
+  if (Qz.length >= 4 && new Set(Qz.map(q => q.correct)).size < 2) err(f, 'quiz: poprawna odpowiedź zawsze na tej samej pozycji');
+  const longest = Qz.filter(q => { const l = q.options.map(o => String(o).length), m = l[q.correct];
+    return l.every((x, k) => k === q.correct || m > x * 1.15); }).length;
+  if (longest > 2) err(f, `quiz: poprawna odpowiedź wyraźnie najdłuższa w ${longest} pytaniach (najwyżej 2) – wyrównaj długość odpowiedzi`);
   if (!Array.isArray(a.cards) || a.cards.length < 4 || !a.cards.every(c => str(c.front) && str(c.back))) err(f, 'cards: co najmniej 4 fiszki');
   /* reading time ~150 words a minute (careful reading of a medical text) */
   if (a.blocks) { const est = words(a) / 150; if (Math.abs(est - a.minutes) > Math.max(4, a.minutes * 0.25))
@@ -84,6 +90,13 @@ try {
   for (const a of all.filter(x => x.long)) { const d = new Date(a.date + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() - (d.getUTCDay() + 6) % 7);
     const k = d.toISOString().slice(0, 10); weeks[k] = (weeks[k] || 0) + 1; }
   for (const [k, n] of Object.entries(weeks)) if (n > 2) err('index.json', `tydzień od ${k}: ${n} długie artykuły (maks. 2)`);
+  /* 🎯 study.json (quizzes + summaries) – built together with the index */
+  const st = JSON.parse(readFileSync(new URL('study.json', dir), 'utf8'));
+  for (const id of want) {
+    const a = JSON.parse(readFileSync(new URL(id + '.json', dir), 'utf8'));
+    if (JSON.stringify(st[id]?.quiz) !== JSON.stringify(a.quiz) || JSON.stringify(st[id]?.keyPoints) !== JSON.stringify(a.keyPoints || []))
+      err('study.json', `${id} nieaktualny – uruchom node tools/build-index.mjs`);
+  }
 } catch (e) { err('index.json', 'brak lub błędny – ' + e.message); }
 
 if (bad.length) { console.log('❌ Problemy z artykułami:\n- ' + bad.join('\n- ')); process.exit(1); }

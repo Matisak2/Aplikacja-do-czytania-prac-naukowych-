@@ -1,30 +1,36 @@
-// 📤 Before the weekly automat (Saturday afternoon): the content settings from the app → plan/ustawienia.json in the repository,
+// 📤 Before the weekly automat (Wednesday evening; the automat runs on Thursday ~4:00): the content settings from the app → plan/ustawienia.json in the repository,
 // so the Claude task knows the daily time, proportions, fields, long-read rule and where quizzes go worse.
 // Only these preferences are exported – nothing personal (no notes, no reading history).
 import {readFileSync, writeFileSync, mkdirSync} from 'node:fs';
-import {db} from './common.mjs';
+import {db, ownerUid} from './common.mjs';
+import {DOMAINS} from '../js/domains.js';
+import {weakFields} from '../js/progress.js';
 
 const F = db();
 const index = JSON.parse(readFileSync(new URL('../articles/index.json', import.meta.url), 'utf8')).articles;
 const dom = Object.fromEntries(index.map(a => [a.id, a.domain]));
-const users = (await F.collection('users').get()).docs.map(d => d.data()).filter(x => x.settings);
-if (!users.length) { console.log('– brak ustawień w chmurze (nikt się nie zalogował) – zostają domyślne'); process.exit(0); }
-const S = users.sort((a, b) => (b.updated || 0) - (a.updated || 0))[0], s = S.settings;
-/* fields where quizzes went below 60% → a little more from them */
-const per = {};
-for (const [id, q] of Object.entries(S.quiz || {})) if (dom[id] && q.total) { const p = per[dom[id]] ||= [0, 0]; p[0] += q.best; p[1] += q.total; }
-const weak = Object.entries(per).filter(([, [a, b]]) => a / b < 0.6).map(([d]) => d);
+/* 🔒 only the owner's settings (the oldest account) – a stranger's account can never steer the automat */
+const uid = await ownerUid(), snap = uid ? await F.collection('users').doc(uid).get() : null;
+if (!snap?.exists || !snap.data().settings) { console.log('– brak ustawień w chmurze – zostają domyślne'); process.exit(0); }
+const S = snap.data(), s = S.settings;
+/* only plain numbers and known field ids leave the app (the automat reads this file – no free text ever) */
+const IDS = new Set(DOMAINS.map(d => d.id));
+const num = (v, ok, def) => ok.includes(v) ? v : def;
+const weights = Object.fromEntries(DOMAINS.map(d => [d.id, num(s.weights?.[d.id], [0, 1, 2], d.weight ?? 1)]));
+const days = [...new Set((Array.isArray(s.days) ? s.days : []).filter(d => Number.isInteger(d) && d >= 0 && d <= 6))];
 /* 💬 ratings (only counts – no titles, no history): liked / disliked and too easy / too hard, overall and per field */
 const fb = {up: 0, down: 0, easy: 0, ok: 0, hard: 0, byField: {}};
 for (const [id, r] of Object.entries(S.rate || {})) {
-  const f = fb.byField[dom[id] || '?'] ||= {up: 0, down: 0, easy: 0, hard: 0};
+  if (!IDS.has(dom[id])) continue;
+  const f = fb.byField[dom[id]] ||= {up: 0, down: 0, easy: 0, hard: 0};
   if (r.like === 1) { fb.up++; f.up++; } if (r.like === -1) { fb.down++; f.down++; }
   if (r.level === 'easy') { fb.easy++; f.easy++; } if (r.level === 'hard') { fb.hard++; f.hard++; } if (r.level === 'ok') fb.ok++;
 }
-delete fb.byField['?'];
 const out = {
-  minutes: s.minutes, basics: s.basics, weights: s.weights, days: s.days, sundayQuiz: s.sundayQuiz,
-  longPerWeek: s.longPerWeek, longDay: s.longDay, weakFields: weak, feedback: fb,
+  minutes: num(s.minutes, [10, 20, 30], 30), basics: num(s.basics, [20, 30, 40, 50, 60, 70, 80], 60), weights,
+  days: days.length ? days : [0, 1, 2, 3, 4, 5, 6], sundayQuiz: s.sundayQuiz !== false,
+  longPerWeek: num(s.longPerWeek, [0, 1, 2], 1), longDay: num(s.longDay, [0, 1, 2, 3, 4, 5, 6], 6),
+  weakFields: weakFields(S, index).filter(d => IDS.has(d)), feedback: fb,
 };
 mkdirSync(new URL('../plan/', import.meta.url), {recursive: true});
 writeFileSync(new URL('../plan/ustawienia.json', import.meta.url), JSON.stringify(out, null, 1) + '\n');

@@ -7,14 +7,18 @@ export function merge(a, b) {
   m.settings = b?.settings ? B.settings : A.settings;
   m.read = {...A.read, ...B.read};
   m.fav = {...A.fav, ...B.fav};
-  m.notes = {...A.notes};
-  for (const [k, v] of Object.entries(B.notes)) if (!m.notes[k] || v.length >= m.notes[k].length) m.notes[k] = v;
+  /* notes: the newer change wins (also a note emptied on purpose); without dates (older copies) – the longer text */
+  m.notes = {}; m.noteTs = {...A.noteTs};
+  for (const k of new Set([...Object.keys(A.notes), ...Object.keys(B.notes), ...Object.keys(A.noteTs), ...Object.keys(B.noteTs)])) {
+    const ta = A.noteTs[k] || 0, tb = B.noteTs[k] || 0, a = A.notes[k] || '', b = B.notes[k] || '';
+    const v = ta || tb ? (tb >= ta ? b : a) : (b.length >= a.length ? b : a);
+    if (v) m.notes[k] = v; if (ta || tb) m.noteTs[k] = Math.max(ta, tb);
+  }
   m.pos = {...A.pos};
   for (const [k, v] of Object.entries(B.pos)) m.pos[k] = Math.max(v, m.pos[k] || 0);
   m.quiz = {...A.quiz};
   for (const [k, v] of Object.entries(B.quiz)) { const o = m.quiz[k];
     m.quiz[k] = !o ? v : {...(v.at >= o.at ? v : o), best: Math.max(v.best, o.best), tries: Math.max(v.tries || 0, o.tries || 0)}; }
-  m.fav = {...A.fav, ...B.fav};
   m.badges = {...B.badges, ...A.badges};
   m.cards = {...A.cards};
   for (const [k, v] of Object.entries(B.cards)) { const o = m.cards[k]; if (!o || (v.last || '') > (o.last || '')) m.cards[k] = v; }
@@ -26,6 +30,9 @@ export function merge(a, b) {
   for (const [k, v] of Object.entries(B.hl)) {
     const by = new Map(store.hlNorm(m.hl[k]).map(x => [x.t, x])); for (const x of store.hlNorm(v)) by.set(x.t, x); m.hl[k] = [...by.values()]; }
   m.mine = {...A.mine, ...B.mine};
+  m.lek = [...new Map([...A.lek, ...B.lek].map(x => [JSON.stringify(x), x])).values()].sort((x, y) => x.at.localeCompare(y.at)).slice(-30);
+  m.lekStat = {...A.lekStat};
+  for (const [k, v] of Object.entries(B.lekStat)) { const o = m.lekStat[k]; if (!o || v.n > o.n) m.lekStat[k] = v; }
   m.rate = {...A.rate};
   for (const [k, v] of Object.entries(B.rate)) { const o = m.rate[k]; if (!o || (v.at || '') >= (o.at || '')) m.rate[k] = v; }
   return m;

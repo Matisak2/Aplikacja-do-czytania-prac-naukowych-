@@ -482,10 +482,10 @@
     {
       "q": "Chory na OIT z sepsą: pH 7,14, PaCO₂ 32 mmHg, HCO₃⁻ 11 mmol/l, kreatynina wzrosła trzykrotnie (AKI 3). Co sugerują cytowane wytyczne?",
       "options": [
-        "NaHCO₃ jest przeciwwskazany",
-        "Można rozważyć NaHCO₃ (ciężka kwasica pH ≤ 7,2 z AKI 2–3) – słabe zalecenie",
-        "Tylko 0,9% NaCl w dużej ilości",
-        "Natychmiastowa intubacja zamiast leczenia kwasicy"
+        "NaHCO₃ zaleca się przy każdym pH < 7,3 w sepsie – silne zalecenie",
+        "Można rozważyć NaHCO₃ (pH ≤ 7,2 i AKI 2–3) – słabe zalecenie",
+        "NaHCO₃ nie jest zalecany – w kwasicy mleczanowej zawsze szkodzi",
+        "NaHCO₃ można rozważyć dopiero przy pH < 7,0, niezależnie od AKI"
       ],
       "correct": 1,
       "explain": "Surviving Sepsis 2021 sugeruje NaHCO₃ przy pH ≤ 7,2 i AKI w stadium 2–3 (słabe zalecenie). W BICAR-ICU w tej podgrupie zmniejszył śmiertelność 28-dniową."
@@ -493,23 +493,23 @@
     {
       "q": "Który mechanizm tłumaczy paradoksalną kwasicę po szybkim podaniu NaHCO₃?",
       "options": [
-        "Wodorowęglan zwiększa wydzielanie aldosteronu",
-        "Z wodorowęglanu powstaje CO₂, który łatwo przenika do komórek i płynu mózgowo-rdzeniowego, zakwaszając je, gdy wentylacja nie nadąża",
-        "NaHCO₃ blokuje anhydrazę węglanową",
-        "Wodorowęglan wiąże wapń w kości"
+        "HCO₃⁻ szybko przenika do komórek i wypiera z nich jony H⁺ do osocza i płynu mózgowo-rdzeniowego",
+        "NaHCO₃ hamuje anhydrazę węglanową w kanalikach i blokuje wydalanie kwasów przez nerki",
+        "Powstaje CO₂, który przenika do komórek i płynu mózgowo-rdzeniowego, gdy wentylacja nie nadąża",
+        "Hipertoniczny roztwór sodu nasila beztlenową produkcję mleczanów w mięśniach szkieletowych"
       ],
-      "correct": 1,
+      "correct": 2,
       "explain": "HCO₃⁻ + H⁺ → H₂O + CO₂. CO₂ przenika przez błony (także barierę krew–mózg) – bez odpowiedniej wentylacji dochodzi do kwasicy oddechowej, śródkomórkowej i w płynie mózgowo-rdzeniowym."
     },
     {
       "q": "Pacjent z wysoką ileostomią i dużymi stratami, pH 7,22, luka anionowa prawidłowa. Jaki to typ kwasicy?",
       "options": [
-        "Kwasica z podwyższoną luką anionową",
-        "Kwasica z prawidłową luką anionową (utrata wodorowęglanów przez przewód pokarmowy)",
-        "Zasadowica metaboliczna",
-        "Kwasica oddechowa"
+        "Kwasica z podwyższoną luką anionową (kwasica mleczanowa z odwodnienia)",
+        "Kwasica z prawidłową luką anionową (kwasica cewkowa dystalna, typ 1)",
+        "Kwasica z podwyższoną luką anionową (kwasica ketonowa z głodzenia)",
+        "Kwasica z prawidłową luką anionową (utrata HCO₃⁻ przez przewód pokarmowy)"
       ],
-      "correct": 1,
+      "correct": 3,
       "explain": "Utrata wodorowęglanów przez przewód pokarmowy (biegunka, ileostomia, przetoki trzustkowe) daje NAGMA. Przy złej tolerancji klinicznej wytyczne francuskie zalecają NaHCO₃."
     },
     {
@@ -526,10 +526,10 @@
     {
       "q": "W których sytuacjach w resuscytacji wodorowęglan sodu ma uzasadnienie według AHA/ERC?",
       "options": [
-        "Rutynowo co 10 minut RKO",
-        "Hiperkaliemia, zatrucie trójpierścieniowymi lekami przeciwdepresyjnymi, ciężka kwasica, przedłużająca się RKO przy skutecznej wentylacji",
-        "Tylko w asystolii",
-        "Nigdy"
+        "Rutynowo co 10 minut RKO, niezależnie od przyczyny zatrzymania krążenia",
+        "Hiperkaliemia, zatrucie TLPD, ciężka kwasica, przedłużona RKO przy skutecznej wentylacji",
+        "Każda asystolia i PEA, gdy pierwsza dawka adrenaliny nie przywróciła krążenia",
+        "Hipokaliemia, zatrucie opioidami, hipotermia i hipoglikemia w trakcie RKO"
       ],
       "correct": 1,
       "explain": "Od 2010 r. nie podaje się go rutynowo. AHA: pH < 7,2, K⁺ > 5,5 mmol/l, zatrucie TLPD; ERC: przedłużająca się, nieskuteczna resuscytacja przy skutecznej wentylacji."

@@ -20,6 +20,12 @@ export async function article(id) {
   }
   return cache.get(id);
 }
+/* 🎯 quizzes and summaries of all articles (articles/study.json) – for the LEK mode and the quick review */
+let STUDY = null;
+export async function study() {
+  if (!STUDY) { const r = await fetch('articles/study.json', {cache: 'no-cache'}); if (!r.ok) throw new Error('study ' + r.status); STUDY = await r.json(); }
+  return STUDY;
+}
 /* keep the next articles on the phone (the service worker stores what was fetched) – for reading without internet */
 export function warm(ids) { ids.forEach(id => { article(id).catch(() => {}); }); }
 

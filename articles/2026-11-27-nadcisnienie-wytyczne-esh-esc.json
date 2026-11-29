@@ -692,10 +692,10 @@
     {
       "q": "Jaki jest docelowy zakres ciśnienia skurczowego u większości leczonych dorosłych według ESC 2024?",
       "options": [
-        "< 150 mmHg",
-        "130–139 mmHg",
-        "120–129 mmHg, jeśli leczenie jest dobrze tolerowane",
-        "< 110 mmHg"
+        "130–139 mmHg (gdy dobrze tolerowane)",
+        "110–119 mmHg (gdy dobrze tolerowane)",
+        "120–129 mmHg (gdy dobrze tolerowane)",
+        "< 140 mmHg (u wszystkich chorych)"
       ],
       "correct": 2,
       "explain": "ESC 2024 zaleca 120–129 mmHg, jeśli jest dobrze tolerowane. Gdy nie – zasada ALARA (tak nisko, jak rozsądnie osiągalne), zwłaszcza u kruchych i bardzo starych."
@@ -703,32 +703,32 @@
     {
       "q": "Mężczyzna, 55 lat, nowo rozpoznane nadciśnienie 158/96 mmHg, bez chorób współistniejących. Od czego zwykle zaczynamy leczenie według ESC 2024?",
       "options": [
-        "Od beta-adrenolityku w monoterapii",
-        "Od skojarzenia dwóch leków, np. ACEI/ARB + antagonista wapnia lub tiazyd, najlepiej w jednej tabletce",
-        "Od samej zmiany stylu życia przez 12 miesięcy",
-        "Od denerwacji nerek"
+        "Od jednego leku (ACEI/ARB) i dołączenia drugiego dopiero po 3 miesiącach",
+        "Od samej zmiany stylu życia przez 3–6 miesięcy, a potem od jednego leku",
+        "Od beta-adrenolityku z tiazydem w jednej tabletce, a potem od ACEI/ARB",
+        "Od dwóch leków w jednej tabletce, np. ACEI/ARB + antagonista wapnia lub tiazyd"
       ],
-      "correct": 1,
+      "correct": 3,
       "explain": "U większości chorych z potwierdzonym nadciśnieniem zaleca się początkowe leczenie skojarzone (ACEI/ARB + CCB lub diuretyk), oczywiście razem ze zmianą stylu życia."
     },
     {
       "q": "Denerwacja nerek według przeglądu to opcja przede wszystkim dla chorych:",
       "options": [
-        "z nowo rozpoznanym nadciśnieniem 1. stopnia",
         "z nadciśnieniem opornym, mimo ≥ 3 leków hipotensyjnych",
+        "z nowo rozpoznanym nadciśnieniem 1. stopnia",
         "z podwyższonym ciśnieniem 120–139/70–89 mmHg",
-        "z hipotonią ortostatyczną"
+        "z nadciśnieniem w pierwotnym hiperaldosteronizmie"
       ],
-      "correct": 1,
+      "correct": 0,
       "explain": "Denerwację nerek rozważa się w nadciśnieniu opornym. Średnie obniżenie ciśnienia w badaniach to ok. 10–12 mmHg."
     },
     {
       "q": "Chory z nadciśnieniem i migotaniem przedsionków, CHA₂DS₂-VA 3 pkt, bez zastawki mechanicznej i bez umiarkowanej/ciężkiej stenozy mitralnej. Co zalecają wytyczne do prewencji udaru?",
       "options": [
-        "Kwas acetylosalicylowy",
-        "NOAC (zamiast warfaryny)",
-        "Brak leczenia przeciwkrzepliwego, wystarczy kontrola ciśnienia",
-        "Klopidogrel z ASA"
+        "Kwas acetylosalicylowy 75–100 mg",
+        "NOAC (preferowany zamiast warfaryny)",
+        "Warfaryna (INR 2–3) jako pierwszy wybór",
+        "Klopidogrel z kwasem acetylosalicylowym"
       ],
       "correct": 1,
       "explain": "Wytyczne zalecają NOAC zamiast warfaryny ze względu na większą skuteczność i bezpieczeństwo (z wyjątkami jak zastawka mechaniczna czy umiarkowana/ciężka stenoza mitralna)."

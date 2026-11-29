@@ -565,21 +565,21 @@
     {
       "q": "Jakie jest zalecane leczenie pierwszego rzutu u tego pacjenta (bez cech dekompensacji)?",
       "options": [
-        "Pełna dawka alteplazy od razu",
-        "Leczenie przeciwkrzepliwe i ścisłe monitorowanie przez 2–3 doby, z ratunkową reperfuzją przy pogorszeniu",
-        "Filtr żyły głównej dolnej",
-        "Embolektomia chirurgiczna"
+        "Antykoagulacja i monitorowanie 2–3 doby, reperfuzja ratunkowa przy pogorszeniu",
+        "Tromboliza pełną dawką alteplazy od razu po potwierdzeniu rozpoznania",
+        "Tromboliza połową dawki alteplazy od razu, potem heparyna drobnocząsteczkowa",
+        "Filtr żyły głównej dolnej i antykoagulacja przez co najmniej 3 miesiące"
       ],
-      "correct": 1,
+      "correct": 0,
       "explain": "Rutynowa tromboliza nie jest zalecana (PEITHO: mniej dekompensacji, ale więcej krwawień, bez wpływu na śmiertelność). Antykoagulacja + monitorowanie, reperfuzja ratunkowa w razie pogorszenia."
     },
     {
       "q": "Co wykazało badanie PEITHO (tenekteplaza + heparyna vs heparyna) w ZP pośredniego ryzyka?",
       "options": [
-        "Zmniejszenie śmiertelności 30-dniowej o połowę",
-        "Mniej dekompensacji hemodynamicznych, ale więcej poważnych krwawień i udarów, bez różnicy w śmiertelności",
-        "Brak różnic w czymkolwiek",
-        "Mniej przewlekłego nadciśnienia płucnego po 3 latach"
+        "Mniejsza śmiertelność 30-dniowa, ale więcej poważnych krwawień i udarów krwotocznych",
+        "Mniej dekompensacji, ale więcej poważnych krwawień i udarów; śmiertelność bez różnicy",
+        "Mniej dekompensacji i mniej poważnych krwawień; śmiertelność bez istotnej różnicy",
+        "Brak różnic w dekompensacji, krwawieniach i śmiertelności; mniej CTEPH po 3 latach"
       ],
       "correct": 1,
       "explain": "Zgon lub dekompensacja: 2,6% vs 5,6%; krwawienia pozaczaszkowe 6,3% vs 1,2%, udar 2,4% vs 0,2%; śmiertelność 30-dniowa 2,4% vs 3,2% (NS); po 3 latach bez różnic w CTEPH."
@@ -587,23 +587,23 @@
     {
       "q": "Który objaw w echokardiografii jest typowy dla ostrej ZP z przeciążeniem prawej komory?",
       "options": [
-        "Objaw McConnella – akineza wolnej ściany RV z zachowaną kurczliwością koniuszka",
-        "Przerost lewej komory",
-        "Zwężenie zastawki aortalnej",
-        "Płyn w osierdziu z tamponadą"
+        "Przerost lewej komory z zaburzeniami rozkurczu",
+        "Płyn w osierdziu z cechami tamponady serca",
+        "Objaw McConnella (akineza wolnej ściany RV, zachowany koniuszek)",
+        "Zwężenie zastawki aortalnej z dużym gradientem"
       ],
-      "correct": 0,
+      "correct": 2,
       "explain": "Objaw McConnella, spłaszczenie przegrody, RV/LV > 0,9 i cofanie kontrastu do IVC/żył wątrobowych to cechy RVD w ZP."
     },
     {
       "q": "Które elementy wchodzą w skład skali Bova?",
       "options": [
-        "Wiek, płeć, nowotwór, POChP",
-        "HR ≥ 110/min, SBP 90–100 mm Hg, RVD, podwyższona troponina",
-        "D-dimer, saturacja, gorączka, krwioplucie",
-        "Wynik Wellsa i Genewy"
+        "Wiek > 80 lat, nowotwór, przewlekła choroba serca lub płuc",
+        "HR ≥ 110/min, SaO₂ < 90%, RVD, podwyższone D-dimery",
+        "Wiek, nowotwór, HR ≥ 110/min, podwyższony NT-proBNP",
+        "HR ≥ 110/min, SBP 90–100 mm Hg, RVD, podwyższona troponina"
       ],
-      "correct": 1,
+      "correct": 3,
       "explain": "Bova (0–7 pkt): HR ≥ 110 (1 pkt), SBP 90–100 mm Hg ≥ 15 min (2), RVD (2), troponina (2). Stadium III (> 4 pkt) – 29,2% powikłań i 15,5% zgonów związanych z ZP w 30 dni."
     }
   ],

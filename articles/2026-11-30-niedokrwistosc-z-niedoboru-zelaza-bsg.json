@@ -1220,32 +1220,32 @@
     {
       "q": "Mężczyzna, 58 lat, zmęczenie. Hb 11,2 g/dl, MCV 74 fl, ferrytyna 8 µg/l. Badanie przedmiotowe bez odchyleń, brak objawów z przewodu pokarmowego. Co dalej według BSG?",
       "options": [
-        "Żelazo doustne i kontrola za 3 miesiące, bez dalszej diagnostyki",
-        "Badanie moczu, serologia celiakii oraz gastroskopia i kolonoskopia; leczenie żelazem równolegle",
-        "Tylko test FIT na krew utajoną w kale",
-        "Biopsja szpiku"
+        "Żelazo doustne i morfologia za 3 miesiące; endoskopia, jeśli brak poprawy",
+        "Test FIT na krew utajoną w kale; endoskopia tylko przy dodatnim wyniku",
+        "Serologia celiakii i gastroskopia; kolonoskopia tylko przy objawach z jelita",
+        "Badanie moczu, serologia celiakii, gastroskopia i kolonoskopia; żelazo od razu"
       ],
-      "correct": 1,
+      "correct": 3,
       "explain": "U mężczyzn i kobiet po menopauzie z nowo rozpoznaną IDA pierwszymi badaniami są gastroskopia i kolonoskopia; do tego badanie moczu i serologia celiakii. Leczenia żelazem nie odkłada się (chyba że kolonoskopia jest za kilka dni)."
     },
     {
       "q": "Chora z reumatoidalnym zapaleniem stawów, CRP 35 mg/l, Hb 10,5 g/dl, ferrytyna 60 µg/l. Co jest prawdą?",
       "options": [
-        "Ferrytyna 60 µg/l wyklucza niedobór żelaza",
-        "Ferrytyna jest białkiem ostrej fazy – przy stanie zapalnym niedobór żelaza jest możliwy; pomocne wysycenie transferyny, Retic-Hb i próba leczenia",
-        "Należy od razu przetoczyć krew",
-        "Wysycenie transferyny nie ma tu znaczenia"
+        "Ferrytyna 60 µg/l nie wyklucza niedoboru – pomogą wysycenie transferyny i próba leczenia",
+        "Ferrytyna 60 µg/l wyklucza niedobór żelaza – to niedokrwistość chorób przewlekłych",
+        "Przy CRP > 10 mg/l ferrytyny nie da się ocenić – potrzebna jest biopsja szpiku",
+        "Ferrytyna 60 µg/l potwierdza niedobór, bo przy zapaleniu norma to > 300 µg/l"
       ],
-      "correct": 1,
+      "correct": 0,
       "explain": "Przy stanie zapalnym ferrytyna może być fałszywie prawidłowa. Dopiero > 150 µg/l czyni niedobór bezwzględny mało prawdopodobnym. Wysycenie transferyny < 20%, niska Retic-Hb i odpowiedź na żelazo pomagają w ocenie."
     },
     {
       "q": "Jaki schemat leczenia doustnego zalecają wytyczne BSG na początek?",
       "options": [
-        "3 tabletki dziennie przez 2 tygodnie",
-        "1 tabletka soli żelaza(II) dziennie; przy nietolerancji co drugi dzień lub inny preparat",
-        "Tylko żelazo dożylne",
-        "Żelazo z witaminą C 2 razy dziennie przez 6 miesięcy obowiązkowo"
+        "2–3 tabletki soli żelaza(II) dziennie, aż do normalizacji hemoglobiny",
+        "1 tabletka soli żelaza(II) dziennie; przy nietolerancji co drugi dzień",
+        "Żelazo dożylne od początku – skuteczniejsze i lepiej tolerowane",
+        "1 tabletka dziennie razem z inhibitorem pompy protonowej"
       ],
       "correct": 1,
       "explain": "Mniejsze i rzadsze dawki są podobnie skuteczne i lepiej tolerowane. Leczenie kontynuuje się ok. 3 miesiące po normalizacji Hb."
@@ -1254,22 +1254,22 @@
       "q": "Kobieta, 29 lat, obfite miesiączki, Hb 10,8 g/dl, ferrytyna 6 µg/l, bez objawów alarmowych i bez obciążonego wywiadu. Jakie badanie przewodu pokarmowego należy wykonać rutynowo?",
       "options": [
         "Gastroskopię i kolonoskopię",
+        "Tylko gastroskopię z biopsją dwunastnicy",
         "Tylko badania serologiczne w kierunku celiakii",
-        "Endoskopię kapsułkową",
-        "Kolonografię TK"
+        "Tylko test FIT na krew utajoną w kale"
       ],
-      "correct": 1,
+      "correct": 2,
       "explain": "U młodych kobiet choroby przewodu pokarmowego są rzadkie – po serologii celiakii endoskopia tylko przy dodatkowych niepokojących cechach (wiek > 50, brak miesiączek, objawy alarmowe, wywiad rodzinny, nieproporcjonalna IDA)."
     },
     {
       "q": "Który wynik w trakcie leczenia doustnego silnie przemawia za bezwzględnym niedoborem żelaza?",
       "options": [
-        "Wzrost Hb o ≥ 10 g/l (1 g/dl) w ciągu 2 tygodni",
-        "Spadek ferrytyny po miesiącu",
-        "Wzrost MCV o 1 fl po roku",
-        "Ciemny stolec"
+        "Wzrost ferrytyny powyżej 30 µg/l po 4 tygodniach",
+        "Wzrost MCV o co najmniej 1 fl w ciągu 2 tygodni",
+        "Ciemne zabarwienie stolca w trakcie leczenia",
+        "Wzrost Hb o ≥ 10 g/l (1 g/dl) w ciągu 2 tygodni"
       ],
-      "correct": 0,
+      "correct": 3,
       "explain": "Wzrost Hb o ≥ 10 g/l w ciągu 2 tygodni jest bardzo czułym wskaźnikiem bezwzględnego niedoboru żelaza – nawet gdy badania gospodarki żelazem są niejednoznaczne."
     }
   ],

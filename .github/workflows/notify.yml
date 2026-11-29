@@ -1,6 +1,7 @@
 # 🔔 Powiadomienia Dawki Wiedzy: rano artykuł dnia, wieczorem przypomnienie (tylko gdy dziś nic nie zrobiono).
-# Godziny ustawia się w aplikacji (⚙️). GitHub liczy czas w UTC i potrafi spóźnić start – dlatego co 30 minut,
-# a skrypt sam sprawdza, czy to już pora i czy dziś nie wysłał (scripts/when.mjs).
+# Godziny ustawia się w aplikacji (⚙️). GitHub liczy czas w UTC i potrafi spóźnić (albo pominąć) start nawet o kilka godzin
+# (tak samo w Budżecie M&W) – dlatego co 30 minut i szerokie okna: rano do 13:00, wieczorem do 23:30. Skrypt sam sprawdza,
+# czy to już pora i czy dziś nie wysłał (scripts/when.mjs). Wysyła tylko na telefony właściciela (najstarsze konto).
 name: Powiadomienia
 on:
   schedule:

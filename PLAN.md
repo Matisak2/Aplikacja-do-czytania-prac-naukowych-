@@ -35,9 +35,9 @@ Kolejny etap zaczynamy dopiero na wyraźną komendę Matiego. Po każdym etapie:
 ## Etap 4 – automaty
 - [x] Powiadomienia push (GitHub Actions co 30 min + Web Push): rano artykuł dnia (+ fiszki), wieczorem przypomnienie z serią, tylko gdy
       dziś nic nie zrobiono; niedziela – quiz z tygodnia. Włączanie w ⚙️ → Powiadomienia.
-- [x] Eksport ustawień treści → `plan/ustawienia.json` (sobota) dla automatu.
-- [ ] Mati: sekret `FIREBASE_SA` na GitHubie + nowe reguły Firestore (`firebase/firestore.rules`).
-- [x] Cotygodniowe zaplanowane zadanie Claude (niedziela 3:07): artykuły na pn–sb wg `CLAUDE.md` i `plan/ustawienia.json`.
+- [x] Eksport ustawień treści → `plan/ustawienia.json` (środa wieczorem) dla automatu.
+- [x] Mati: sekret `FIREBASE_SA` na GitHubie (działa – powiadomienia zapisane na telefonie).
+- [x] Cotygodniowe zaplanowane zadanie Claude (czwartek 4:07): artykuły na pn–sb wg `CLAUDE.md` i `plan/ustawienia.json`.
 
 ## Etap 5 – testy i dopracowanie ✅
 - [x] Robot GitHub: składnia, artykuły, logika, wersja CACHE, wszystkie ekrany (jasny/ciemny) – zielony.
@@ -56,4 +56,13 @@ Kolejny etap zaczynamy dopiero na wyraźną komendę Matiego. Po każdym etapie:
 - [x] Automat w czwartek 4:07 (eksport ustawień i ocen w środę wieczorem) + kontrola jakości tłumaczeń.
 - [x] ❌ Bank błędów z quizów w powtórkach, 📶 artykuły tydzień wstecz i naprzód offline, 🔎 wyszukiwanie w całych tekstach,
       📄 notatki i zakreślenia do PDF/pliku, 💾 kopia zapasowa (zapis i wczytanie z łączeniem), poprawka przycisków w ciemnym motywie.
-- [ ] Na później (do decyzji): czytanie na głos, tryb LEK.
+
+## Przegląd v11 (zgoda Matiego, 29.11) ✅
+- [x] Quizy bez podpowiedzi: 45 pytań przepisanych (4 wiarygodne odpowiedzi podobnej długości), kolejność odpowiedzi losowa, robot pilnuje.
+- [x] Powiadomienia: szerokie okna jak w Budżecie (rano do 13:00, wieczorem do 23:30); nic, gdy dziś już zrobione.
+- [x] Bezpieczeństwo: automaty tylko dla konta właściciela, eksport tylko liczb. [ ] Mati: wyłączyć zakładanie kont w konsoli Firebase.
+- [x] Limity fiszek (ile dziennie, ile nowych), opis w Ustawieniach, od kiedy działają zmiany treści.
+- [x] Notatki: przy łączeniu telefonu z chmurą wygrywa nowsza.
+- [x] Automat: rotacja dziedzin, lepsze czasopisma, zasady quizów (CLAUDE.md).
+- [x] 🎯 Tryb LEK, 🎯 wyniki w dziedzinach, 📑 spis treści, ⚡ szybka powtórka, 🌙 motyw „Auto”.
+- [ ] Na później (do decyzji): czytanie na głos, zwinięcie siatki odznak.

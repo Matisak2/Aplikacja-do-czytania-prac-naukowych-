@@ -717,43 +717,43 @@
     {
       "q": "Jak definiuje się nawracające zakażenia układu moczowego?",
       "options": [
-        "≥ 2 zakażenia w roku",
-        "≥ 2 zakażenia w 6 miesięcy lub ≥ 3 w 12 miesięcy",
-        "≥ 3 zakażenia w 6 miesięcy",
-        "Każde zakażenie w ciągu miesiąca po poprzednim"
+        "≥ 2 w 12 miesięcy lub ≥ 3 w 24 miesiące",
+        "≥ 3 w 6 miesięcy lub ≥ 4 w 12 miesięcy",
+        "≥ 2 w 6 miesięcy lub ≥ 3 w 12 miesięcy",
+        "≥ 3 w 12 miesięcy lub ≥ 4 w 24 miesiące"
       ],
-      "correct": 1,
+      "correct": 2,
       "explain": "Przyjęta międzynarodowo definicja: dwa lub więcej ZUM w 6 miesięcy albo trzy lub więcej w 12 miesięcy."
     },
     {
       "q": "Kobieta 62 lata, 4 ZUM w ostatnim roku, pije ok. 2 l płynów dziennie, objawy suchości pochwy. Co jest kolejnym krokiem wg NICE 2024?",
       "options": [
         "Codzienna profilaktyka cyprofloksacyną",
-        "Estrogen dopochwowy",
-        "Hormonalna terapia zastępcza doustna",
-        "Cytrynian potasu z witaminą C"
+        "Doustna hormonalna terapia zastępcza",
+        "Cytrynian potasu z witaminą C",
+        "Estrogen dopochwowy"
       ],
-      "correct": 1,
+      "correct": 3,
       "explain": "Po nieskutecznej samoopiece u kobiet okołomenopauzalnych i po menopauzie zaleca się estrogen dopochwowy (RR 0,42, NNT 2–4). Estrogeny ogólnoustrojowe nie zapobiegają nawrotom."
     },
     {
       "q": "Dlaczego podczas leczenia hipuranem metenaminy nie zaleca się cytrynianu potasu?",
       "options": [
-        "Wywołuje hiperkaliemię",
-        "Alkalizuje mocz, a metenamina działa (przechodzi w formaldehyd) w środowisku kwaśnym",
-        "Nasila działanie metenaminy zbyt mocno",
-        "Powoduje kamicę szczawianową"
+        "Alkalizuje mocz, a metenamina przechodzi w formaldehyd tylko w kwaśnym moczu",
+        "Wiąże metenaminę w świetle jelita i wyraźnie zmniejsza jej wchłanianie",
+        "Zakwasza mocz i nasila drażniące działanie formaldehydu na pęcherz",
+        "Zwiększa nerkowe wydalanie potasu i grozi ciężką hipokaliemią"
       ],
-      "correct": 1,
+      "correct": 0,
       "explain": "Metenamina przekształca się w bakteriobójczy formaldehyd w kwaśnym moczu – środki alkalizujące mogą osłabiać jej działanie."
     },
     {
       "q": "Kobieta 30 lat ma ZUM 1–2 dni po stosunkach, samoopieka nie pomaga. Jaką formę profilaktyki antybiotykowej preferuje NICE w tej sytuacji?",
       "options": [
-        "Codzienną profilaktykę przez rok",
-        "Pojedynczą dawkę antybiotyku po czynniku wyzwalającym (np. nitrofurantoina 100 mg)",
-        "Brak profilaktyki – tylko leczenie każdego epizodu dożylnie",
-        "Profilaktykę fluorochinolonem"
+        "Codzienną profilaktykę nitrofurantoiną przez co najmniej 6 miesięcy",
+        "Jednorazową dawkę antybiotyku po stosunku (np. nitrofurantoina 100 mg)",
+        "Profilaktykę fluorochinolonem raz w tygodniu przez 12 miesięcy",
+        "Antybiotyk tylko przy objawach, bez żadnej formy profilaktyki"
       ],
       "correct": 1,
       "explain": "Przy zidentyfikowanym czynniku wyzwalającym preferuje się jednorazową dawkę po nim, zanim rozważy się profilaktykę codzienną."
@@ -761,12 +761,12 @@
     {
       "q": "Kobieta 66 lat z trzecim w tym roku ZUM. Który element jest szczególnie ważny według NICE?",
       "options": [
-        "Rozpoznanie wyłącznie testem paskowym",
-        "Rozważenie niepilnego skierowania (rak pęcherza) przy niewyjaśnionych nawrotach i posiew przed antybiotykiem",
-        "Rutynowa tomografia jamy brzusznej",
-        "Antybiotyk bez posiewu, bo u starszych oporność jest mała"
+        "Rozpoznanie testem paskowym i antybiotyk empirycznie bez posiewu",
+        "Rutynowe TK jamy brzusznej i miednicy przy każdym kolejnym nawrocie",
+        "Posiew przed antybiotykiem i rozważenie skierowania (rak pęcherza)",
+        "Codzienna profilaktyka bez posiewu, bo to już trzeci epizod w roku"
       ],
-      "correct": 1,
+      "correct": 2,
       "explain": "U kobiet ≥ 60 lat z niewyjaśnionymi nawracającymi ZUM rozważa się niepilne skierowanie (rak pęcherza). Powyżej 65 lat nie rozpoznaje się ZUM testem paskowym, a posiew pobiera się przed antybiotykiem (większe ryzyko oporności)."
     }
   ],

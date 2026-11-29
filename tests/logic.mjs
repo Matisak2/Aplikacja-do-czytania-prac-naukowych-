@@ -1,7 +1,7 @@
 /* 🤖 Robot: motivation and review rules on examples worked out by hand (days in a row, protective day, goals, flash-card intervals,
    the plan of the day). node tests/logic.mjs */
 import {streak, goals, counters, earned, weekStats, lastWeeks} from '../js/progress.js';
-import {addArticle, grade, dueKeys, key} from '../js/review.js';
+import {addArticle, grade, dueKeys, key, todayKeys} from '../js/review.js';
 import {plan} from '../js/articles.js';
 
 let bad = 0;
@@ -37,10 +37,20 @@ const cards = addArticle({}, 'x', 2, '2026-11-28');
 eq('fiszki wchodzą jutro', cards[key('x', 0)], {box: 0, due: '2026-11-29'});
 eq('nic na dziś', dueKeys(cards, '2026-11-28'), []);
 eq('jutro obie', dueKeys(cards, '2026-11-29'), ['x#0', 'x#1']);
+/* 🧮 daily limits: old cards first, new ones at most newMax a day, everything at most revMax (minus what was done today) */
+{
+  const C = {a: {box: 2, due: '2026-11-28', last: '2026-11-21'}, n1: {box: 0, due: '2026-11-29'}, n2: {box: 0, due: '2026-11-29'},
+    n3: {box: 0, due: '2026-11-29'}, d: {box: 1, due: '2026-11-30', last: '2026-11-29', first: '2026-11-29'}};
+  eq('limit nowych', todayKeys({cards: C, settings: {newMax: 2, revMax: 30}}, '2026-11-29').keys, ['a', 'n1']);
+  eq('limit łączny', todayKeys({cards: C, settings: {newMax: 0, revMax: 3}, revLog: {'2026-11-29': 1}}, '2026-11-29').keys, ['a', 'n1']);
+  eq('bez limitu', todayKeys({cards: C, settings: {newMax: 0, revMax: 0}}, '2026-11-29').keys, ['a', 'n1', 'n2', 'n3']);
+  eq('domyślnie', todayKeys({cards: C}, '2026-11-29').waiting, 4);
+  eq('pierwsza powtórka zapamiętana', grade({box: 0, due: '2026-11-29'}, true, '2026-11-29').first, '2026-11-29');
+}
 let k = {box: 0, due: '2026-11-29'};
-k = grade(k, true, '2026-11-29'); eq('pamiętam → 3 dni', k, {box: 1, due: '2026-12-02', last: '2026-11-29'});
+k = grade(k, true, '2026-11-29'); eq('pamiętam → 3 dni', k, {box: 1, due: '2026-12-02', last: '2026-11-29', first: '2026-11-29'});
 k = grade(k, true, '2026-12-02'); eq('pamiętam → 7 dni', k.due, '2026-12-09');
-k = grade(k, false, '2026-12-09'); eq('nie pamiętam → jutro, od nowa', k, {box: 0, due: '2026-12-10', last: '2026-12-09'});
+k = grade(k, false, '2026-12-09'); eq('nie pamiętam → jutro, od nowa', k, {box: 0, due: '2026-12-10', last: '2026-12-09', first: '2026-11-29'});
 eq('nie dubluje fiszek', Object.keys(addArticle({...cards}, 'x', 2)).length, 2);
 
 /* plan of the day */
@@ -55,7 +65,10 @@ const U = (extra = {}) => ({settings: {pushAt: '06:30', remindAt: '20:30', remin
 eq('godzina', minutesOf('06:30'), 390);
 eq('za wcześnie', slots({S: U(), day: '2026-11-30', now: minutesOf('06:00')}), []);
 eq('rano', slots({S: U(), day: '2026-11-30', now: minutesOf('06:40')}), ['m']);
-eq('rano spóźniony automat (do 4 h)', slots({S: U(), day: '2026-11-30', now: minutesOf('10:20')}), ['m']);
+eq('rano spóźniony automat (do 13:00)', slots({S: U(), day: '2026-11-30', now: minutesOf('12:50')}), ['m']);
+eq('rano po 13:00 już nie', slots({S: U(), day: '2026-11-30', now: minutesOf('13:10')}), []);
+eq('rano – już przeczytane', slots({S: U({read: {x: {at: '2026-11-30'}}}), day: '2026-11-30', now: minutesOf('07:00')}), []);
+eq('wieczór spóźniony (do 23:30)', slots({S: U(), day: '2026-11-30', now: minutesOf('23:20'), log: {m: '2026-11-30'}}), ['e']);
 eq('rano już wysłane', slots({S: U(), day: '2026-11-30', now: minutesOf('06:40'), log: {m: '2026-11-30'}}), []);
 eq('wieczór – nic nie zrobione', slots({S: U(), day: '2026-11-30', now: minutesOf('20:45'), log: {m: '2026-11-30'}}), ['e']);
 eq('wieczór – przeczytane, bez przypomnienia',
@@ -76,6 +89,17 @@ const ws = weekStats(W, wl, '2026-11-23');
 eq('tydzień: artykuły', ws.read, 3); eq('tydzień: minuty', ws.min, 35); eq('tydzień: czwartek', ws.days[3].min, 25);
 eq('tydzień: quizy %', ws.quizPct, 60); eq('tydzień: fiszki', ws.rev, 6); eq('tydzień: dziedziny', ws.fields.poz, 2);
 eq('ostatnie tygodnie', lastWeeks(W, '2026-11-30', 3).map(x => x.n).join(), '0,3,1');
+
+/* 🔗 joining phone + cloud: the newer note wins (also an emptied one); old copies without dates keep the longer text */
+const {merge} = await import('../js/merge.js');
+eq('notatka: nowsza wygrywa', merge({notes: {a: 'długa stara notatka'}, noteTs: {a: 1}}, {notes: {a: 'nowa'}, noteTs: {a: 2}}).notes.a, 'nowa');
+eq('notatka: celowo wyczyszczona', merge({notes: {a: 'stara'}, noteTs: {a: 1}}, {notes: {}, noteTs: {a: 2}}).notes.a, undefined);
+eq('notatka: bez dat – dłuższa', merge({notes: {a: 'dłuższa'}}, {notes: {a: 'krót'}}).notes.a, 'dłuższa');
+eq('LEK: przebiegi z obu kopii', merge({lek: [{at: '2026-11-01', ts: 1}]}, {lek: [{at: '2026-11-02', ts: 2}]}).lek.length, 2);
+const {fieldScores, weakFields} = await import('../js/progress.js');
+const FS = {quiz: {x: {best: 5, last: 2, total: 5}}, lekStat: {poz: {ok: 1, n: 4}}};
+eq('dziedziny: ostatnia próba + LEK', fieldScores(FS, [{id: 'x', domain: 'pulmonologia'}]).pulmonologia.pct, 40);
+eq('słabe dziedziny', weakFields(FS, [{id: 'x', domain: 'pulmonologia'}]).sort(), ['poz', 'pulmonologia']);
 
 if (bad) { console.log(`❌ ${bad} błędów w logice`); process.exit(1); }
 console.log('✅ Logika: seria dni, dzień ochronny, cele, odznaki, fiszki, plan dnia.');

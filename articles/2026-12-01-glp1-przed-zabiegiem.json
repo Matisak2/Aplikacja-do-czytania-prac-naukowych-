@@ -9,7 +9,10 @@
   "title": "Agoniści GLP-1 i GLP-1/GIP przed zabiegiem i znieczuleniem – zalecenia 2025",
   "titleOrig": "2025 ADS/ANZCA/GESA/NACOS clinical practice recommendations on the peri-procedural use of GLP-1/GIP receptor agonists",
   "why": "Coraz więcej pacjentów przyjmuje semaglutyd lub tirzepatyd – na cukrzycę albo na odchudzanie, często nawet o tym nie mówiąc. Leki te mocno zwalniają opróżnianie żołądka, co grozi **aspiracją treści pokarmowej** przy znieczuleniu i endoskopii. Krótkie, praktyczne zalecenia: **nie odstawiać leku, za to 24 h diety płynnej przed zabiegiem** – i co zrobić, gdy pacjent jej nie zastosował.",
-  "scope": {"full": true, "text": "Przetłumaczono cały tekst główny wraz z tabelą najważniejszych zaleceń. Rycinę (algorytm) opisano słownie. Pominięto bibliografię."},
+  "scope": {
+    "full": true,
+    "text": "Przetłumaczono cały tekst główny wraz z tabelą najważniejszych zaleceń. Rycinę (algorytm) opisano słownie. Pominięto bibliografię."
+  },
   "readerNotes": [
     "To zalecenia australijsko-nowozelandzkie (ADS, ANZCA, GESA, NACOS). Inne towarzystwa formułowały je różnie – np. ASA w 2023 r. sugerowało odstawienie preparatów podawanych raz w tygodniu na tydzień przed zabiegiem; nowsze stanowiska coraz częściej odchodzą od rutynowego odstawiania na rzecz diety płynnej i indywidualnej oceny ryzyka. W szpitalu stosuj lokalny protokół anestezjologiczny.",
     "Siła dowodów jest niska (opisy przypadków, badania retrospektywne) – autorzy sami nazywają zalecenia „warunkowymi” i zapowiadają aktualizację w 2026 r.",
@@ -30,74 +33,229 @@
     "changes": "Zmiany: tłumaczenie na język polski, słowny opis ryciny, pominięcie bibliografii, dodanie podsumowania, uwag dla czytelnika i pytań kontrolnych. Użytek niekomercyjny."
   },
   "blocks": [
-    {"t": "h", "pl": "Tło", "en": "Background"},
-    {"t": "p", "pl": "Agoniści receptora GLP-1 (ang. _glucagon-like peptide-1 receptor agonists_, GLP-1RA) są w Australii zarejestrowani do leczenia cukrzycy typu 2 i/lub otyłości. Dostępne GLP-1RA to liraglutyd (Victoza, Saxenda), dulaglutyd (Trulicity) i semaglutyd (Ozempic, Wegovy). Tirzepatyd (Mounjaro) jest jedynym zarejestrowanym w Australii podwójnym agonistą receptorów GLP-1 i GIP (GLP-1/GIPRA). Szacuje się, że semaglutyd przyjmuje obecnie 0,7% Australijczyków, a do 2030 r. GLP-1RA może stosować niemal co dziesiąty mieszkaniec kraju.", "en": "GLP-1RAs are registered in Australia for the management of type 2 diabetes and/or obesity. In Australia, available GLP-1RAs include liraglutide (Victoza, Saxenda), dulaglutide (Trulicity) and semaglutide (Ozempic, Wegovy). Tirzepatide (Mounjaro) is the only GLP-1/GIPRA registered in Australia. It is estimated that 0.7% of Australians are currently accessing semaglutide, with predictions that almost one in 10 Australians will be on a GLP-1RA by the year 2030."},
-    {"t": "p", "pl": "Endogenny GLP-1 reguluje glikemię, nasilając zależne od glukozy wydzielanie insuliny, hamując wydzielanie glukagonu i **zwalniając opróżnianie żołądka**. Krótko działające GLP-1RA (eksenatyd podawany dwa razy dziennie i liksysenatyd) wyraźnie zwalniają opróżnianie żołądka zarówno u zdrowych osób, jak i u chorych na cukrzycę typu 2. Opisywano, że wpływ na opróżnianie żołądka jest krótkotrwały, bo przy wlewie GLP-1 rozwija się tachyfilaksja. Na tej podstawie zakładano, że wpływ długo działających GLP-1RA na motorykę żołądka słabnie przy przewlekłym stosowaniu. Wykazano jednak, że liraglutyd, eksenatyd podawany raz w tygodniu i semaglutyd **silnie hamują opróżnianie żołądka zarówno po pierwszej dawce, jak i przy długotrwałym stosowaniu**. Tirzepatyd również opóźnia opróżnianie żołądka u chorych na cukrzycę typu 2. Glukozozależny polipeptyd insulinotropowy (GIP), w przeciwieństwie do GLP-1, nie wpływa na opróżnianie żołądka. Częste działania niepożądane GLP-1RA i GLP-1/GIPRA dotyczą przewodu pokarmowego, m.in. nudności i wymioty. Związek między objawami z górnego odcinka przewodu pokarmowego a spowolnieniem opróżniania żołądka przez GLP-1RA jest jednak słaby.", "en": "Endogenous GLP-1 regulates blood glucose levels by augmenting glucose-dependent insulin release, by suppressing glucagon secretion and by slowing gastric emptying. Short acting (twice daily exenatide and lixisenatide) GLP-1RAs slow gastric emptying markedly in both healthy subjects and people with type 2 diabetes. It has been reported that the effects on gastric emptying are short lived, with infusions of GLP-1 leading to tachyphylaxis of effect. Leading from this, assumptions have been made that the gastric motility effects of longer acting GLP-1RAs are reduced with prolonged dosing. However, liraglutide, weekly exenatide and semaglutide have all been shown to profoundly inhibit gastric emptying, with both acute and sustained use. Tirzepatide has also been shown to delay gastric emptying in people with type 2 diabetes. Glucose-dependent insulinotropic polypeptide (GIP), unlike GLP-1, has no effect on gastric emptying. Common adverse effects of GLP-1RAs and GLP-1/GIPRAs are gastrointestinal, including nausea and vomiting. However, the relationship between upper gastrointestinal symptoms and slowing of gastric emptying by GLP-1RAs is weak."},
-    {"t": "p", "pl": "Przybywa opisów przypadków i małych serii przypadków, w których u chorych na cukrzycę typu 2 i/lub otyłość leczonych GLP-1RA stwierdzano zalegającą treść żołądkową i/lub aspirację podczas gastroskopii lub znieczulenia. Opisy te pokazują, że treść może zalegać w żołądku mimo przedłużonego głodzenia – po stałym posiłku spożytym 20 godzin i szklance wody wypitej 8 godzin przed planowanym zabiegiem. Duże badanie kohortowe chorych poddawanych endoskopii wykazało, że stosowanie GLP-1RA zwiększało ryzyko potencjalnie zagrażającego życiu **zachłystowego zapalenia płuc** w okresie okołozabiegowym (0,83% vs 0,63%; bezwzględny wzrost ryzyka o 0,2%; współczynnik ryzyka 1,33; 95% przedział ufności 1,02–1,74; p = 0,036).", "en": "There are increasing case reports and small case series of retained gastric contents and/or aspiration at the time of gastroscopy or anaesthesia in people with type 2 diabetes and/or obesity treated with GLP-1 RAs. Case reports have revealed that retained gastric contents can be present despite extended fasting following the consumption of a solid meal 20 h prior and a glass of water 8 h prior to a scheduled surgical procedure. A large cohort study of patients undergoing endoscopy found the use of GLP-1RAs increased the risk of potentially life-threatening aspiration pneumonia peri-procedurally (0.83% vs 0.63% absolute risk increase 0.2%; hazard ratio 1.33; 95% confidence interval 1.02 to 1.74; P = 0.036)."},
-    {"t": "p", "pl": "Choć opisy przypadków, retrospektywne badania obserwacyjne i małe badania prospektywne zwykle nie wystarczają do kształtowania praktyki klinicznej, obawy o bezpieczeństwo stosowania GLP-1RA w okresie okołozabiegowym skłoniły ostatnio kilka zagranicznych towarzystw do wydania zaleceń w tej sprawie. Odrębne wytyczne towarzystw australijskich i nowozelandzkich opublikowano w 2024 r.; ten dokument je aktualizuje.", "en": "Although case reports, retrospective observational studies and small prospective studies are usually insufficient to inform clinical practice, the safety concern regarding the peri-procedural use of GLP-1 RAs has recently led a number of overseas bodies to produce clinical practice recommendations regarding the peri-procedural use of GLP-1RAs. Specific Australian and New Zealand societal guidance was published in 2024, and is updated in this document."},
-    {"t": "h", "pl": "Metody", "en": "Methods"},
-    {"t": "p", "pl": "Przedstawiciele Australian Diabetes Society (ADS), Australian and New Zealand College of Anaesthetists (ANZCA), Gastroenterological Society of Australia (GESA) i National Association of Clinical Obesity Services (NACOS) spotkali się, by na podstawie opublikowanych danych opracować zalecenia dotyczące okresu okołozabiegowego u osób przyjmujących GLP-1RA i GLP-1/GIPRA.", "en": "Members of the Australian Diabetes Society (ADS), the Australian and New Zealand College of Anaesthetists (ANZCA), the Gastroenterological Society of Australia (GESA) and the National Association of Clinical Obesity Services (NACOS) met to develop best-practice peri-procedural recommendations based on the available published evidence surrounding GLP-1RAs and GLP-1/GIPRAs."},
-    {"t": "p", "pl": "Przed spotkaniem członków poproszono o przemyślenie następujących zagadnień:", "en": "The members were asked prior to the meeting to consider:"},
-    {"t": "ol", "pl": [
-      "Wpływ GLP-1RA i GLP-1/GIPRA na motorykę żołądka u osób z cukrzycą typu 2 i bez niej.",
-      "Jak długo trzeba odstawić GLP-1RA i GLP-1/GIPRA, by czynność żołądka wróciła do normy.",
-      "Skutki przedłużonego głodzenia i przedłużonej diety wyłącznie płynnej u osób przyjmujących GLP-1RA i GLP-1/GIPRA.",
-      "Działanie leków prokinetycznych u chorych przyjmujących GLP-1RA i GLP-1/GIPRA.",
-      "Metody oceny zawartości żołądka.",
-      "Praktyczne postępowanie u chorych poddawanych zabiegom planowym i pilnym."
-    ], "en": [
-      "The implications of GLP-1RAs and GLP-1/GIPRAs on gastric motility in both people with type 2 diabetes and without type 2 diabetes;",
-      "The duration of cessation of GLP-1RAs and GLP-1/GIPRAs needed to return to normal gastric function;",
-      "The effect of prolonged fasting and prolonged liquid-only diet while on GLP-1RAs and GLP-1/GIPRAs;",
-      "The effect of pro-motilic agents in patients administering GLP-1RA and GLP-1/GIPRAs;",
-      "Methods of assessment of gastric contents;",
-      "Practical management in patients undergoing both elective and emergency procedures."
-    ]},
-    {"t": "p", "pl": "Po pierwszym spotkaniu zastosowano skróconą metodę delficką: podsumowanie zaleceń (wraz z konkretnymi pytaniami) krążyło wśród członków grupy opracowującej wytyczne, aż do uzgodnienia wspólnego zestawu zaleceń. Pierwszą wersję wytycznych opublikowano w czerwcu 2024 r. W grudniu 2024 r. grupa ponownie je przejrzała, uwzględniając zarówno dostępne dane, jak i uwagi praktykujących lekarzy dotyczące stosowania wytycznych w praktyce.", "en": "Following the initial meeting, an abbreviated Delphi process was used whereby the summary of recommendations was circulated amongst the members of the guideline development group (together with specific questions) to develop an agreed set of guidelines. The initial guidelines were released in June 2024. The group again reviewed these guidelines in December 2024, with a review of both the available evidence and feedback from practising clinicians about the practical implementation of the guidelines."},
-    {"t": "h", "pl": "Zalecenia", "en": "Recommendations"},
-    {"t": "p", "pl": "Ostateczne zalecenia przedstawia ryc. 1 w oryginale – algorytm postępowania u osób przyjmujących GLP-1RA lub GLP-1/GIPRA przed znieczuleniem do zabiegów innych niż endoskopowe. Najważniejsze punkty zebrano w tabeli 1.", "en": "The final recommendations are shown in Figure 1. The key points from the guidelines are summarised in Table 1."},
-    {"t": "table", "cap": "Tabela 1. Najważniejsze zalecenia dotyczące GLP-1RA i GLP-1/GIPRA przed zabiegami chirurgicznymi i endoskopowymi", "head": ["", "Zalecenie"], "rows": [
-      ["1", "Przed znieczuleniem lub sedacją do zabiegu chirurgicznego lub endoskopowego trzeba **każdego pacjenta zapytać** o przyjmowanie GLP-1RA i GLP-1/GIPRA i włączyć go w rozmowę oraz planowanie dotyczące ryzyka aspiracji."],
-      ["2", "**Nie zaleca się planowego odstawiania** GLP-1RA i GLP-1/GIPRA przed zabiegiem."],
-      ["3", "Wszystkim pacjentom przyjmującym GLP-1RA i GLP-1/GIPRA należy zalecić **24 godziny diety z płynami klarownymi**, a potem standardowe 6 godzin na czczo."],
-      ["4", "U osób, które nie zrezygnowały z pokarmów stałych na 24 h, należy zastosować metody ograniczania ryzyka."],
-      ["5", "Zasadne jest podanie **erytromycyny**, by przeciwdziałać hamowaniu opróżniania żołądka przez GLP-1RA i GLP-1/GIPRA."],
-      ["6", "Bez modyfikacji ryzyka (24 h diety płynnej) lub jego oceny (USG żołądka, ultracienka gastroskopia) **każdego pacjenta przyjmującego GLP-1RA i GLP-1/GIPRA należy traktować jak niebędącego na czczo** (z pełnym żołądkiem)."]
-    ], "note": "GLP-1RA – agonista receptora GLP-1; GLP-1/GIPRA – podwójny agonista receptorów GLP-1 i GIP."},
-    {"t": "h3", "pl": "Zalecenie 1. Pytać każdego pacjenta", "en": "Recommendation #1"},
-    {"t": "p", "pl": "**Przed znieczuleniem lub sedacją do zabiegów chirurgicznych i endoskopowych każdego pacjenta należy zapytać o przyjmowanie GLP-1RA i GLP-1/GIPRA i włączyć go w rozmowę oraz planowanie dotyczące ryzyka aspiracji.** Pacjenci mogą nie wspominać o tych lekach przed zabiegiem z powodu stygmatyzacji związanej z masą ciała, która utrudnia rozmowę z lekarzem, z przekonania, że leki na odchudzanie „to nie są leki”, albo dlatego, że zdobyli je poza zwykłą drogą (bez recepty).", "en": "Recommendation #1. All patients should be asked about the use of GLP-1RAs and GLP-1/GIPRAs prior to anaesthesia or sedation for surgical and endoscopic procedures and be involved in discussion and planning regarding the risk of aspiration. Patients might not report the use of GLP-1RA/GLP-1/GIPRAs prior to their procedure owing to the effect of existing weight stigma on doctor–patient communication, the belief that weight loss drugs are not medications and because they might have obtained these medications through direct supply, rather than prescription supply."},
-    {"t": "h3", "pl": "Zalecenie 2. Nie odstawiać leku przed planowym zabiegiem", "en": "Recommendation #2"},
-    {"t": "p", "pl": "**Nie zaleca się planowego odstawiania GLP-1RA i GLP-1/GIPRA przed zabiegiem.** Pominięcie długo działających GLP-1RA i GLP-1/GIPRA (dulaglutydu, semaglutydu i tirzepatydu) na 1–2 tygodnie raczej nie zmieni wywołanego przez nie spowolnienia opróżniania żołądka. Dłuższa przerwa może opóźnić pilną operację i/lub pogorszyć kontrolę glikemii, z ryzykiem hiperglikemii okołooperacyjnej – a ta wiąże się z większą chorobowością, dłuższą hospitalizacją i potencjalnie z dalszym spowolnieniem opróżniania żołądka. Ponadto GLP-1RA działają kardio- i nefroprotekcyjnie, a wpływ ich odstawienia na powikłania okołozabiegowe nie jest znany. Zastąpienie ich na kilka tygodni lekiem przeciwcukrzycowym z innej grupy bywa w praktyce trudne, a długa przerwa w leczeniu może pogorszyć kontrolę masy ciała u osób przyjmujących GLP-1RA z tego wskazania.", "en": "Recommendation #2. Elective preprocedural cessation of GLP-1RA and GLP-1/GIPRAs is not recommended. Omission of long-acting GLP-1RA and GLP-1/GIPRAs (dulaglutide, semaglutide and tirzepatide) for 1–2 weeks is unlikely to alter the GLP-1RA induced slowing of gastric emptying. Omission for an extended duration may delay urgent surgery and/or lead to poor glycaemic control with the consequent risk of perioperative hyperglycaemia, which has previously been associated with increased morbidity and length of stay and potentially further deceleration of gastric emptying. Additionally, GLP-1RAs have been shown to have both cardio-protective and reno-protective effects and the effects of withdrawal of these medications on peri-procedural morbidity is unknown. Substitution of a different class of glucose-lowering drug for several weeks is often challenging in practice and the omission of therapy for prolonged periods may compromise weight control where patients are taking GLP-1RAs for this indication."},
-    {"t": "h3", "pl": "Zalecenie 3. Dieta płynna dzień przed zabiegiem", "en": "Recommendation #3"},
-    {"t": "p", "pl": "**Wszystkim pacjentom przyjmującym GLP-1RA i GLP-1/GIPRA należy zalecić modyfikację diety przed zabiegiem: dzień wcześniej wyłącznie płyny klarowne, a w dniu operacji standardowe 6 godzin na czczo.** Przeglądy systematyczne wykazały większe ryzyko zalegania treści w żołądku podczas gastroskopii u osób przyjmujących GLP-1RA niż w grupie kontrolnej. Natomiast u osób przyjmujących GLP-1RA, u których wykonywano jednocześnie gastroskopię i kolonoskopię (a więc z przygotowaniem jelita), odsetek zalegającej treści był istotnie mniejszy. Sugeruje to, że przedłużona dieta z płynów klarownych przed endoskopią może zmniejszyć ryzyko zalegania treści w żołądku bez odstawiania GLP-1RA.", "en": "Recommendation #3. Preprocedural diet modification consisting of a clear fluid diet on the day prior to the procedure, with standard 6-h fasting on the day of surgery, should be recommended for all patients receiving GLP-1 RAs and GLP-1/GIPRAs. Systematic reviews have found an increased risk of retained gastric contents at oesophago-gastroduodenoscopy in GLP-1RA users compared with controls. In contrast, the rate of retained gastric contents in GLP-1RA users undergoing both oesophago-gastroduodenoscopy and colonoscopy was significantly reduced. This suggests that a prolonged clear fluid diet prior to GI endoscopy may mitigate the risk of retained gastric contents without discontinuing GLP-1RA therapy."},
-    {"t": "p", "pl": "Nie określono sztywno „standardowego 6-godzinnego głodzenia” – zalecono stosowanie lokalnych protokołów zgodnie z wytyczną ANZCA PG07 dotyczącą konsultacji przedanestezjologicznej i przygotowania pacjenta. Trzeba pamiętać, że w tej sytuacji protokół „SipTilSend” (popijanie płynów klarownych aż do wezwania na salę) i podobne łagodniejsze schematy głodzenia mogą nie być właściwe u osób leczonych GLP-1RA i GLP-1/GIPRA.", "en": "There was no specific prescriptive ‘standard 6 h fast’, with advice to follow the usual local protocols with reference to ANZCA PG07 ‘Guideline on pre-anaesthesia consultation and patient preparation’. It should be noted that in this context, SipTilSend and similar limited fasting regimens may not be appropriate for patients on GLP-1 RAs and GLP-1/GIPRA therapy."},
-    {"t": "h3", "pl": "Zalecenie 4. Gdy pacjent jadł pokarmy stałe w ciągu ostatnich 24 h", "en": "Recommendation #4"},
-    {"t": "p", "pl": "**U osób, które nie zrezygnowały z pokarmów stałych na 24 godziny, należy zastosować metody ograniczania ryzyka:**", "en": "Recommendation #4. Risk mitigation options should be undertaken for those who have not withheld solids for 24 h."},
-    {"t": "ul", "pl": [
-      "**Przyłóżkowe USG żołądka** (ang. _point-of-care_) pozwala ocenić zawartość i objętość żołądka, a więc ryzyko aspiracji, i pokierować znieczuleniem. Zawartość stałą, cząsteczkową lub gęsty płyn – wiążące się z dużym ryzykiem aspiracji – można rozpoznać po obrazie ultrasonograficznym.",
-      "**Gastroskopia bez sedacji ultracienkim endoskopem** (5–6 mm) jest zwykle dobrze tolerowana i zachowuje odruchy obronne dróg oddechowych. Zalegającą treść widać bezpośrednio. Trzeba pamiętać, że przy ultracienkim endoskopie pacjent może gwałtownie wymiotować na sucho i mimo zachowanych odruchów może być potrzebne odsysanie z jamy ustnej, jeśli treść dostanie się do gardła.",
-      "**Brak objawów ze strony przewodu pokarmowego nie świadczy wiarygodnie o opróżnieniu żołądka.** Większość badań oceniających związek między wpływem GLP-1RA na opróżnianie żołądka a objawami u osób zdrowych, z otyłością lub z cukrzycą typu 2 nie wykazała korelacji albo wykazała słabą korelację między objawami a opóźnionym opróżnianiem."
-    ], "en": [
-      "Bedside point-of-care gastric ultrasound can be used to evaluate gastric content and volume to assess perioperative aspiration risk and guide anaesthetic management. Solid, particulate, or thick fluid content, carrying a high aspiration risk, can be detected based on sonographic appearance.",
-      "Unsedated gastroscopy using ultrathin 5–6-mm endoscopes is often well tolerated and allows preservation of airway protective reflexes. Retained gastric contents can be directly visualised. It is important to note that patients may forcibly retch with use of the ultrathin endoscope and oral suction may be required in the event of pharyngeal contamination despite intact protective reflexes.",
-      "The absence of gastrointestinal symptoms is an unreliable indicator of gastric emptying. The majority of studies that have evaluated the relationship between the effects of GLP-1RAs on gastric emptying and gastrointestinal symptoms in health, obesity or type 2 diabetes report no or low correlation between the appearance of symptoms and delayed gastric emptying."
-    ]},
-    {"t": "h3", "pl": "Zalecenie 5. Erytromycyna", "en": "Recommendation #5"},
-    {"t": "p", "pl": "**Zasadne jest podanie erytromycyny, aby przeciwdziałać hamowaniu opróżniania żołądka przez GLP-1RA i GLP-1/GIPRA.** U zdrowych mężczyzn otrzymujących wlew GLP-1 **200 mg erytromycyny dożylnie** całkowicie znosiło wywołane przez GLP-1 spowolnienie opróżniania żołądka, podczas gdy inne leki prokinetyczne – metoklopramid, cyzapryd i domperydon – nie działały. Należy uwzględnić przeciwwskazania do podania erytromycyny.", "en": "Recommendation #5. It is reasonable to use erythromycin to counteract GLP-1RA and GLP-1/GIPRA induced inhibition of gastric emptying. In healthy male subjects receiving a GLP-1 infusion, 200 mg of intravenous erythromycin completely reverses the GLP-1 induced deceleration of gastric emptying while other prokinetic drugs, including metoclopramide, cisapride and domperidone, have no effect. Contraindications to the administration of erythromycin should be considered."},
-    {"t": "p", "pl": "Skuteczności dożylnej erytromycyny w przyspieszaniu opróżniania żołądka u osób leczonych GLP-1RA w okresie okołozabiegowym jeszcze nie oceniono, dlatego – tam, gdzie to możliwe – efekt erytromycyny należy sprawdzić powtórnym USG żołądka lub gastroskopią ultracienkim (5 mm) endoskopem przy minimalnej sedacji.", "en": "The effectiveness of intravenous erythromycin to accelerate gastric emptying in individuals on GLP-1RA-based therapy in the periprocedural setting has yet to be evaluated, so repeat gastric ultrasound or minimally sedated gastroscopy with ultrathin 5 mm gastroscope should be used where available to assess erythromycin effects on gastric contents."},
-    {"t": "h3", "pl": "Zalecenie 6. W razie wątpliwości – „pełny żołądek”", "en": "Recommendation #6"},
-    {"t": "p", "pl": "**Jeśli nie zastosowano modyfikacji ryzyka (24 h diety z płynów klarownych), oceny ryzyka (USG żołądka, ultracienka gastroskopia) ani dożylnej erytromycyny, każdego pacjenta przyjmującego GLP-1RA i GLP-1/GIPRA należy traktować jak niebędącego na czczo, czyli z pełnym żołądkiem.**", "en": "Recommendation #6. In the absence of risk modification with a 24 h clear fluid diet or risk stratification with gastric ultrasound or ultrathin gastroscopy or administration of intravenous erythromycin, all patients taking GLP-1RA and GLP-1/GIPRAs should be considered non-fasted/to have a full stomach."},
-    {"t": "ul", "pl": [
-      "Jeśli po rozważeniu korzyści i ryzyka zdecydowano o **odroczeniu zabiegu**, należy zalecić pacjentowi 24 godziny diety z płynów klarownych przed nowym terminem. Gdy treść zalegała w żołądku mimo zastosowania tych środków, warto rozważyć dłuższą dietę płynną.",
-      "Jeśli po rozważeniu korzyści i ryzyka zdecydowano o **wykonaniu zabiegu**, znieczulenie należy prowadzić zgodnie z lokalnymi zasadami jak u pacjenta niebędącego na czczo i zastosować techniki chroniące przed aspiracją do płuc. Bez narzucania konkretnego postępowania – warto rozważyć znieczulenie regionalne z minimalną sedacją i zachowaniem odruchów z górnych dróg oddechowych albo **szybką indukcję** (ang. _rapid sequence induction_, RSI) u chorych wymagających znieczulenia ogólnego."
-    ], "en": [
-      "If, after consideration of the risks and benefits, a decision is made to defer the procedure, arrangements should be made for the patient to follow a clear fluid diet for 24 h prior to the rescheduled procedure. Consider a longer period of clear fluid diet if retained gastric contents were present despite following mitigation strategies.",
-      "If, after consideration of the risks and benefits, a decision is made to proceed with the procedure, anaesthesia should be administered according to local practices for a non-fasted patient. Appropriate anaesthetic techniques should be applied to protect against pulmonary aspiration. Without being prescriptive, consideration should be given to regional anaesthetic techniques with minimal sedation and maintenance of upper airways reflexes, or rapid sequence induction for patients requiring general anaesthesia."
-    ]},
-    {"t": "p", "pl": "Dowody, na których opierają się te zalecenia, pochodzą z opisów przypadków i danych retrospektywnych (dowody niskiej jakości), a bilans korzyści i ryzyka kontynuowania GLP-1RA i GLP-1/GIPRA w okresie okołozabiegowym pozostaje niepewny. Dlatego wytyczne mają charakter **zalecenia „warunkowego”** w systemie GRADE.", "en": "The evidence supporting these recommendations is based on case reports and retrospective data (low-quality evidence) and there remains uncertainty between the overall risks and benefits of continuing GLP-1RA and GLP-1/GIPRAs peri-procedurally. Therefore, these guidelines represent a ‘conditional’ GRADE recommendation for clinical practice."},
-    {"t": "p", "pl": "Ze względu na niepewność danych i wiedzy na temat GLP-1RA i GLP-1/GIPRA w okresie okołozabiegowym wytyczne mają zostać zrewidowane w 2026 r. Pełne, zatwierdzone przez organizacje wytyczne są dostępne na ich stronach internetowych (anzca.edu.au, diabetessociety.com.au, gesa.org.au, nacos.org.au).", "en": "Given the uncertainty of the evidence and knowledge base surrounding GLP-1RAs and GLP-1RA/GIPRAs in the peri-procedural period, these guidelines are planned to be reviewed in 2026. The final complete guidelines as approved by the organisations involved are publicly available on the websites of those organisations (anzca.edu.au, diabetessociety.com.au, gesa.org.au, nacos.org.au)."},
-    {"t": "h", "pl": "Wnioski", "en": "Conclusion"},
-    {"t": "p", "pl": "Zaktualizowaliśmy pierwsze australijsko-nowozelandzkie wytyczne kilku towarzystw dotyczące postępowania z pacjentami przyjmującymi GLP-1RA i GLP-1/GIPRA w okresie około- i śródzabiegowym. Wytyczne są pragmatyczne, praktyczne i oparte na dowodach. Poparły je cztery krajowe towarzystwa specjalistyczne, by pomóc lekarzom prowadzącym takich pacjentów i zminimalizować ryzyko potencjalnie zagrażającej życiu aspiracji treści żołądkowej.", "en": "We have updated the first Australian and New Zealand multi-societal guidelines for the management of patients taking GLP-1RAs and GLP-1/GIPRAs in the perioperative and peri-procedural period. The guidelines are pragmatic, practical and evidence‐based. These new guidelines have been endorsed by four national specialty bodies to help inform those managing these patients, with the aim to minimise the risk of potentially life-threatening aspiration of gastric contents."}
+    {
+      "t": "h",
+      "pl": "Tło",
+      "en": "Background"
+    },
+    {
+      "t": "p",
+      "pl": "Agoniści receptora GLP-1 (ang. _glucagon-like peptide-1 receptor agonists_, GLP-1RA) są w Australii zarejestrowani do leczenia cukrzycy typu 2 i/lub otyłości. Dostępne GLP-1RA to liraglutyd (Victoza, Saxenda), dulaglutyd (Trulicity) i semaglutyd (Ozempic, Wegovy). Tirzepatyd (Mounjaro) jest jedynym zarejestrowanym w Australii podwójnym agonistą receptorów GLP-1 i GIP (GLP-1/GIPRA). Szacuje się, że semaglutyd przyjmuje obecnie 0,7% Australijczyków, a do 2030 r. GLP-1RA może stosować niemal co dziesiąty mieszkaniec kraju.",
+      "en": "GLP-1RAs are registered in Australia for the management of type 2 diabetes and/or obesity. In Australia, available GLP-1RAs include liraglutide (Victoza, Saxenda), dulaglutide (Trulicity) and semaglutide (Ozempic, Wegovy). Tirzepatide (Mounjaro) is the only GLP-1/GIPRA registered in Australia. It is estimated that 0.7% of Australians are currently accessing semaglutide, with predictions that almost one in 10 Australians will be on a GLP-1RA by the year 2030."
+    },
+    {
+      "t": "p",
+      "pl": "Endogenny GLP-1 reguluje glikemię, nasilając zależne od glukozy wydzielanie insuliny, hamując wydzielanie glukagonu i **zwalniając opróżnianie żołądka**. Krótko działające GLP-1RA (eksenatyd podawany dwa razy dziennie i liksysenatyd) wyraźnie zwalniają opróżnianie żołądka zarówno u zdrowych osób, jak i u chorych na cukrzycę typu 2. Opisywano, że wpływ na opróżnianie żołądka jest krótkotrwały, bo przy wlewie GLP-1 rozwija się tachyfilaksja. Na tej podstawie zakładano, że wpływ długo działających GLP-1RA na motorykę żołądka słabnie przy przewlekłym stosowaniu. Wykazano jednak, że liraglutyd, eksenatyd podawany raz w tygodniu i semaglutyd **silnie hamują opróżnianie żołądka zarówno po pierwszej dawce, jak i przy długotrwałym stosowaniu**. Tirzepatyd również opóźnia opróżnianie żołądka u chorych na cukrzycę typu 2. Glukozozależny polipeptyd insulinotropowy (GIP), w przeciwieństwie do GLP-1, nie wpływa na opróżnianie żołądka. Częste działania niepożądane GLP-1RA i GLP-1/GIPRA dotyczą przewodu pokarmowego, m.in. nudności i wymioty. Związek między objawami z górnego odcinka przewodu pokarmowego a spowolnieniem opróżniania żołądka przez GLP-1RA jest jednak słaby.",
+      "en": "Endogenous GLP-1 regulates blood glucose levels by augmenting glucose-dependent insulin release, by suppressing glucagon secretion and by slowing gastric emptying. Short acting (twice daily exenatide and lixisenatide) GLP-1RAs slow gastric emptying markedly in both healthy subjects and people with type 2 diabetes. It has been reported that the effects on gastric emptying are short lived, with infusions of GLP-1 leading to tachyphylaxis of effect. Leading from this, assumptions have been made that the gastric motility effects of longer acting GLP-1RAs are reduced with prolonged dosing. However, liraglutide, weekly exenatide and semaglutide have all been shown to profoundly inhibit gastric emptying, with both acute and sustained use. Tirzepatide has also been shown to delay gastric emptying in people with type 2 diabetes. Glucose-dependent insulinotropic polypeptide (GIP), unlike GLP-1, has no effect on gastric emptying. Common adverse effects of GLP-1RAs and GLP-1/GIPRAs are gastrointestinal, including nausea and vomiting. However, the relationship between upper gastrointestinal symptoms and slowing of gastric emptying by GLP-1RAs is weak."
+    },
+    {
+      "t": "p",
+      "pl": "Przybywa opisów przypadków i małych serii przypadków, w których u chorych na cukrzycę typu 2 i/lub otyłość leczonych GLP-1RA stwierdzano zalegającą treść żołądkową i/lub aspirację podczas gastroskopii lub znieczulenia. Opisy te pokazują, że treść może zalegać w żołądku mimo przedłużonego głodzenia – po stałym posiłku spożytym 20 godzin i szklance wody wypitej 8 godzin przed planowanym zabiegiem. Duże badanie kohortowe chorych poddawanych endoskopii wykazało, że stosowanie GLP-1RA zwiększało ryzyko potencjalnie zagrażającego życiu **zachłystowego zapalenia płuc** w okresie okołozabiegowym (0,83% vs 0,63%; bezwzględny wzrost ryzyka o 0,2%; współczynnik ryzyka 1,33; 95% przedział ufności 1,02–1,74; p = 0,036).",
+      "en": "There are increasing case reports and small case series of retained gastric contents and/or aspiration at the time of gastroscopy or anaesthesia in people with type 2 diabetes and/or obesity treated with GLP-1 RAs. Case reports have revealed that retained gastric contents can be present despite extended fasting following the consumption of a solid meal 20 h prior and a glass of water 8 h prior to a scheduled surgical procedure. A large cohort study of patients undergoing endoscopy found the use of GLP-1RAs increased the risk of potentially life-threatening aspiration pneumonia peri-procedurally (0.83% vs 0.63% absolute risk increase 0.2%; hazard ratio 1.33; 95% confidence interval 1.02 to 1.74; P = 0.036)."
+    },
+    {
+      "t": "p",
+      "pl": "Choć opisy przypadków, retrospektywne badania obserwacyjne i małe badania prospektywne zwykle nie wystarczają do kształtowania praktyki klinicznej, obawy o bezpieczeństwo stosowania GLP-1RA w okresie okołozabiegowym skłoniły ostatnio kilka zagranicznych towarzystw do wydania zaleceń w tej sprawie. Odrębne wytyczne towarzystw australijskich i nowozelandzkich opublikowano w 2024 r.; ten dokument je aktualizuje.",
+      "en": "Although case reports, retrospective observational studies and small prospective studies are usually insufficient to inform clinical practice, the safety concern regarding the peri-procedural use of GLP-1 RAs has recently led a number of overseas bodies to produce clinical practice recommendations regarding the peri-procedural use of GLP-1RAs. Specific Australian and New Zealand societal guidance was published in 2024, and is updated in this document."
+    },
+    {
+      "t": "h",
+      "pl": "Metody",
+      "en": "Methods"
+    },
+    {
+      "t": "p",
+      "pl": "Przedstawiciele Australian Diabetes Society (ADS), Australian and New Zealand College of Anaesthetists (ANZCA), Gastroenterological Society of Australia (GESA) i National Association of Clinical Obesity Services (NACOS) spotkali się, by na podstawie opublikowanych danych opracować zalecenia dotyczące okresu okołozabiegowego u osób przyjmujących GLP-1RA i GLP-1/GIPRA.",
+      "en": "Members of the Australian Diabetes Society (ADS), the Australian and New Zealand College of Anaesthetists (ANZCA), the Gastroenterological Society of Australia (GESA) and the National Association of Clinical Obesity Services (NACOS) met to develop best-practice peri-procedural recommendations based on the available published evidence surrounding GLP-1RAs and GLP-1/GIPRAs."
+    },
+    {
+      "t": "p",
+      "pl": "Przed spotkaniem członków poproszono o przemyślenie następujących zagadnień:",
+      "en": "The members were asked prior to the meeting to consider:"
+    },
+    {
+      "t": "ol",
+      "pl": [
+        "Wpływ GLP-1RA i GLP-1/GIPRA na motorykę żołądka u osób z cukrzycą typu 2 i bez niej.",
+        "Jak długo trzeba odstawić GLP-1RA i GLP-1/GIPRA, by czynność żołądka wróciła do normy.",
+        "Skutki przedłużonego głodzenia i przedłużonej diety wyłącznie płynnej u osób przyjmujących GLP-1RA i GLP-1/GIPRA.",
+        "Działanie leków prokinetycznych u chorych przyjmujących GLP-1RA i GLP-1/GIPRA.",
+        "Metody oceny zawartości żołądka.",
+        "Praktyczne postępowanie u chorych poddawanych zabiegom planowym i pilnym."
+      ],
+      "en": [
+        "The implications of GLP-1RAs and GLP-1/GIPRAs on gastric motility in both people with type 2 diabetes and without type 2 diabetes;",
+        "The duration of cessation of GLP-1RAs and GLP-1/GIPRAs needed to return to normal gastric function;",
+        "The effect of prolonged fasting and prolonged liquid-only diet while on GLP-1RAs and GLP-1/GIPRAs;",
+        "The effect of pro-motilic agents in patients administering GLP-1RA and GLP-1/GIPRAs;",
+        "Methods of assessment of gastric contents;",
+        "Practical management in patients undergoing both elective and emergency procedures."
+      ]
+    },
+    {
+      "t": "p",
+      "pl": "Po pierwszym spotkaniu zastosowano skróconą metodę delficką: podsumowanie zaleceń (wraz z konkretnymi pytaniami) krążyło wśród członków grupy opracowującej wytyczne, aż do uzgodnienia wspólnego zestawu zaleceń. Pierwszą wersję wytycznych opublikowano w czerwcu 2024 r. W grudniu 2024 r. grupa ponownie je przejrzała, uwzględniając zarówno dostępne dane, jak i uwagi praktykujących lekarzy dotyczące stosowania wytycznych w praktyce.",
+      "en": "Following the initial meeting, an abbreviated Delphi process was used whereby the summary of recommendations was circulated amongst the members of the guideline development group (together with specific questions) to develop an agreed set of guidelines. The initial guidelines were released in June 2024. The group again reviewed these guidelines in December 2024, with a review of both the available evidence and feedback from practising clinicians about the practical implementation of the guidelines."
+    },
+    {
+      "t": "h",
+      "pl": "Zalecenia",
+      "en": "Recommendations"
+    },
+    {
+      "t": "p",
+      "pl": "Ostateczne zalecenia przedstawia ryc. 1 w oryginale – algorytm postępowania u osób przyjmujących GLP-1RA lub GLP-1/GIPRA przed znieczuleniem do zabiegów innych niż endoskopowe. Najważniejsze punkty zebrano w tabeli 1.",
+      "en": "The final recommendations are shown in Figure 1. The key points from the guidelines are summarised in Table 1."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 1. Najważniejsze zalecenia dotyczące GLP-1RA i GLP-1/GIPRA przed zabiegami chirurgicznymi i endoskopowymi",
+      "head": [
+        "",
+        "Zalecenie"
+      ],
+      "rows": [
+        [
+          "1",
+          "Przed znieczuleniem lub sedacją do zabiegu chirurgicznego lub endoskopowego trzeba **każdego pacjenta zapytać** o przyjmowanie GLP-1RA i GLP-1/GIPRA i włączyć go w rozmowę oraz planowanie dotyczące ryzyka aspiracji."
+        ],
+        [
+          "2",
+          "**Nie zaleca się planowego odstawiania** GLP-1RA i GLP-1/GIPRA przed zabiegiem."
+        ],
+        [
+          "3",
+          "Wszystkim pacjentom przyjmującym GLP-1RA i GLP-1/GIPRA należy zalecić **24 godziny diety z płynami klarownymi**, a potem standardowe 6 godzin na czczo."
+        ],
+        [
+          "4",
+          "U osób, które nie zrezygnowały z pokarmów stałych na 24 h, należy zastosować metody ograniczania ryzyka."
+        ],
+        [
+          "5",
+          "Zasadne jest podanie **erytromycyny**, by przeciwdziałać hamowaniu opróżniania żołądka przez GLP-1RA i GLP-1/GIPRA."
+        ],
+        [
+          "6",
+          "Bez modyfikacji ryzyka (24 h diety płynnej) lub jego oceny (USG żołądka, ultracienka gastroskopia) **każdego pacjenta przyjmującego GLP-1RA i GLP-1/GIPRA należy traktować jak niebędącego na czczo** (z pełnym żołądkiem)."
+        ]
+      ],
+      "note": "GLP-1RA – agonista receptora GLP-1; GLP-1/GIPRA – podwójny agonista receptorów GLP-1 i GIP."
+    },
+    {
+      "t": "h3",
+      "pl": "Zalecenie 1. Pytać każdego pacjenta",
+      "en": "Recommendation #1"
+    },
+    {
+      "t": "p",
+      "pl": "**Przed znieczuleniem lub sedacją do zabiegów chirurgicznych i endoskopowych każdego pacjenta należy zapytać o przyjmowanie GLP-1RA i GLP-1/GIPRA i włączyć go w rozmowę oraz planowanie dotyczące ryzyka aspiracji.** Pacjenci mogą nie wspominać o tych lekach przed zabiegiem z powodu stygmatyzacji związanej z masą ciała, która utrudnia rozmowę z lekarzem, z przekonania, że leki na odchudzanie „to nie są leki”, albo dlatego, że zdobyli je poza zwykłą drogą (bez recepty).",
+      "en": "Recommendation #1. All patients should be asked about the use of GLP-1RAs and GLP-1/GIPRAs prior to anaesthesia or sedation for surgical and endoscopic procedures and be involved in discussion and planning regarding the risk of aspiration. Patients might not report the use of GLP-1RA/GLP-1/GIPRAs prior to their procedure owing to the effect of existing weight stigma on doctor–patient communication, the belief that weight loss drugs are not medications and because they might have obtained these medications through direct supply, rather than prescription supply."
+    },
+    {
+      "t": "h3",
+      "pl": "Zalecenie 2. Nie odstawiać leku przed planowym zabiegiem",
+      "en": "Recommendation #2"
+    },
+    {
+      "t": "p",
+      "pl": "**Nie zaleca się planowego odstawiania GLP-1RA i GLP-1/GIPRA przed zabiegiem.** Pominięcie długo działających GLP-1RA i GLP-1/GIPRA (dulaglutydu, semaglutydu i tirzepatydu) na 1–2 tygodnie raczej nie zmieni wywołanego przez nie spowolnienia opróżniania żołądka. Dłuższa przerwa może opóźnić pilną operację i/lub pogorszyć kontrolę glikemii, z ryzykiem hiperglikemii okołooperacyjnej – a ta wiąże się z większą chorobowością, dłuższą hospitalizacją i potencjalnie z dalszym spowolnieniem opróżniania żołądka. Ponadto GLP-1RA działają kardio- i nefroprotekcyjnie, a wpływ ich odstawienia na powikłania okołozabiegowe nie jest znany. Zastąpienie ich na kilka tygodni lekiem przeciwcukrzycowym z innej grupy bywa w praktyce trudne, a długa przerwa w leczeniu może pogorszyć kontrolę masy ciała u osób przyjmujących GLP-1RA z tego wskazania.",
+      "en": "Recommendation #2. Elective preprocedural cessation of GLP-1RA and GLP-1/GIPRAs is not recommended. Omission of long-acting GLP-1RA and GLP-1/GIPRAs (dulaglutide, semaglutide and tirzepatide) for 1–2 weeks is unlikely to alter the GLP-1RA induced slowing of gastric emptying. Omission for an extended duration may delay urgent surgery and/or lead to poor glycaemic control with the consequent risk of perioperative hyperglycaemia, which has previously been associated with increased morbidity and length of stay and potentially further deceleration of gastric emptying. Additionally, GLP-1RAs have been shown to have both cardio-protective and reno-protective effects and the effects of withdrawal of these medications on peri-procedural morbidity is unknown. Substitution of a different class of glucose-lowering drug for several weeks is often challenging in practice and the omission of therapy for prolonged periods may compromise weight control where patients are taking GLP-1RAs for this indication."
+    },
+    {
+      "t": "h3",
+      "pl": "Zalecenie 3. Dieta płynna dzień przed zabiegiem",
+      "en": "Recommendation #3"
+    },
+    {
+      "t": "p",
+      "pl": "**Wszystkim pacjentom przyjmującym GLP-1RA i GLP-1/GIPRA należy zalecić modyfikację diety przed zabiegiem: dzień wcześniej wyłącznie płyny klarowne, a w dniu operacji standardowe 6 godzin na czczo.** Przeglądy systematyczne wykazały większe ryzyko zalegania treści w żołądku podczas gastroskopii u osób przyjmujących GLP-1RA niż w grupie kontrolnej. Natomiast u osób przyjmujących GLP-1RA, u których wykonywano jednocześnie gastroskopię i kolonoskopię (a więc z przygotowaniem jelita), odsetek zalegającej treści był istotnie mniejszy. Sugeruje to, że przedłużona dieta z płynów klarownych przed endoskopią może zmniejszyć ryzyko zalegania treści w żołądku bez odstawiania GLP-1RA.",
+      "en": "Recommendation #3. Preprocedural diet modification consisting of a clear fluid diet on the day prior to the procedure, with standard 6-h fasting on the day of surgery, should be recommended for all patients receiving GLP-1 RAs and GLP-1/GIPRAs. Systematic reviews have found an increased risk of retained gastric contents at oesophago-gastroduodenoscopy in GLP-1RA users compared with controls. In contrast, the rate of retained gastric contents in GLP-1RA users undergoing both oesophago-gastroduodenoscopy and colonoscopy was significantly reduced. This suggests that a prolonged clear fluid diet prior to GI endoscopy may mitigate the risk of retained gastric contents without discontinuing GLP-1RA therapy."
+    },
+    {
+      "t": "p",
+      "pl": "Nie określono sztywno „standardowego 6-godzinnego głodzenia” – zalecono stosowanie lokalnych protokołów zgodnie z wytyczną ANZCA PG07 dotyczącą konsultacji przedanestezjologicznej i przygotowania pacjenta. Trzeba pamiętać, że w tej sytuacji protokół „SipTilSend” (popijanie płynów klarownych aż do wezwania na salę) i podobne łagodniejsze schematy głodzenia mogą nie być właściwe u osób leczonych GLP-1RA i GLP-1/GIPRA.",
+      "en": "There was no specific prescriptive ‘standard 6 h fast’, with advice to follow the usual local protocols with reference to ANZCA PG07 ‘Guideline on pre-anaesthesia consultation and patient preparation’. It should be noted that in this context, SipTilSend and similar limited fasting regimens may not be appropriate for patients on GLP-1 RAs and GLP-1/GIPRA therapy."
+    },
+    {
+      "t": "h3",
+      "pl": "Zalecenie 4. Gdy pacjent jadł pokarmy stałe w ciągu ostatnich 24 h",
+      "en": "Recommendation #4"
+    },
+    {
+      "t": "p",
+      "pl": "**U osób, które nie zrezygnowały z pokarmów stałych na 24 godziny, należy zastosować metody ograniczania ryzyka:**",
+      "en": "Recommendation #4. Risk mitigation options should be undertaken for those who have not withheld solids for 24 h."
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "**Przyłóżkowe USG żołądka** (ang. _point-of-care_) pozwala ocenić zawartość i objętość żołądka, a więc ryzyko aspiracji, i pokierować znieczuleniem. Zawartość stałą, cząsteczkową lub gęsty płyn – wiążące się z dużym ryzykiem aspiracji – można rozpoznać po obrazie ultrasonograficznym.",
+        "**Gastroskopia bez sedacji ultracienkim endoskopem** (5–6 mm) jest zwykle dobrze tolerowana i zachowuje odruchy obronne dróg oddechowych. Zalegającą treść widać bezpośrednio. Trzeba pamiętać, że przy ultracienkim endoskopie pacjent może gwałtownie wymiotować na sucho i mimo zachowanych odruchów może być potrzebne odsysanie z jamy ustnej, jeśli treść dostanie się do gardła.",
+        "**Brak objawów ze strony przewodu pokarmowego nie świadczy wiarygodnie o opróżnieniu żołądka.** Większość badań oceniających związek między wpływem GLP-1RA na opróżnianie żołądka a objawami u osób zdrowych, z otyłością lub z cukrzycą typu 2 nie wykazała korelacji albo wykazała słabą korelację między objawami a opóźnionym opróżnianiem."
+      ],
+      "en": [
+        "Bedside point-of-care gastric ultrasound can be used to evaluate gastric content and volume to assess perioperative aspiration risk and guide anaesthetic management. Solid, particulate, or thick fluid content, carrying a high aspiration risk, can be detected based on sonographic appearance.",
+        "Unsedated gastroscopy using ultrathin 5–6-mm endoscopes is often well tolerated and allows preservation of airway protective reflexes. Retained gastric contents can be directly visualised. It is important to note that patients may forcibly retch with use of the ultrathin endoscope and oral suction may be required in the event of pharyngeal contamination despite intact protective reflexes.",
+        "The absence of gastrointestinal symptoms is an unreliable indicator of gastric emptying. The majority of studies that have evaluated the relationship between the effects of GLP-1RAs on gastric emptying and gastrointestinal symptoms in health, obesity or type 2 diabetes report no or low correlation between the appearance of symptoms and delayed gastric emptying."
+      ]
+    },
+    {
+      "t": "h3",
+      "pl": "Zalecenie 5. Erytromycyna",
+      "en": "Recommendation #5"
+    },
+    {
+      "t": "p",
+      "pl": "**Zasadne jest podanie erytromycyny, aby przeciwdziałać hamowaniu opróżniania żołądka przez GLP-1RA i GLP-1/GIPRA.** U zdrowych mężczyzn otrzymujących wlew GLP-1 **200 mg erytromycyny dożylnie** całkowicie znosiło wywołane przez GLP-1 spowolnienie opróżniania żołądka, podczas gdy inne leki prokinetyczne – metoklopramid, cyzapryd i domperydon – nie działały. Należy uwzględnić przeciwwskazania do podania erytromycyny.",
+      "en": "Recommendation #5. It is reasonable to use erythromycin to counteract GLP-1RA and GLP-1/GIPRA induced inhibition of gastric emptying. In healthy male subjects receiving a GLP-1 infusion, 200 mg of intravenous erythromycin completely reverses the GLP-1 induced deceleration of gastric emptying while other prokinetic drugs, including metoclopramide, cisapride and domperidone, have no effect. Contraindications to the administration of erythromycin should be considered."
+    },
+    {
+      "t": "p",
+      "pl": "Skuteczności dożylnej erytromycyny w przyspieszaniu opróżniania żołądka u osób leczonych GLP-1RA w okresie okołozabiegowym jeszcze nie oceniono, dlatego – tam, gdzie to możliwe – efekt erytromycyny należy sprawdzić powtórnym USG żołądka lub gastroskopią ultracienkim (5 mm) endoskopem przy minimalnej sedacji.",
+      "en": "The effectiveness of intravenous erythromycin to accelerate gastric emptying in individuals on GLP-1RA-based therapy in the periprocedural setting has yet to be evaluated, so repeat gastric ultrasound or minimally sedated gastroscopy with ultrathin 5 mm gastroscope should be used where available to assess erythromycin effects on gastric contents."
+    },
+    {
+      "t": "h3",
+      "pl": "Zalecenie 6. W razie wątpliwości – „pełny żołądek”",
+      "en": "Recommendation #6"
+    },
+    {
+      "t": "p",
+      "pl": "**Jeśli nie zastosowano modyfikacji ryzyka (24 h diety z płynów klarownych), oceny ryzyka (USG żołądka, ultracienka gastroskopia) ani dożylnej erytromycyny, każdego pacjenta przyjmującego GLP-1RA i GLP-1/GIPRA należy traktować jak niebędącego na czczo, czyli z pełnym żołądkiem.**",
+      "en": "Recommendation #6. In the absence of risk modification with a 24 h clear fluid diet or risk stratification with gastric ultrasound or ultrathin gastroscopy or administration of intravenous erythromycin, all patients taking GLP-1RA and GLP-1/GIPRAs should be considered non-fasted/to have a full stomach."
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "Jeśli po rozważeniu korzyści i ryzyka zdecydowano o **odroczeniu zabiegu**, należy zalecić pacjentowi 24 godziny diety z płynów klarownych przed nowym terminem. Gdy treść zalegała w żołądku mimo zastosowania tych środków, warto rozważyć dłuższą dietę płynną.",
+        "Jeśli po rozważeniu korzyści i ryzyka zdecydowano o **wykonaniu zabiegu**, znieczulenie należy prowadzić zgodnie z lokalnymi zasadami jak u pacjenta niebędącego na czczo i zastosować techniki chroniące przed aspiracją do płuc. Bez narzucania konkretnego postępowania – warto rozważyć znieczulenie regionalne z minimalną sedacją i zachowaniem odruchów z górnych dróg oddechowych albo **szybką indukcję** (ang. _rapid sequence induction_, RSI) u chorych wymagających znieczulenia ogólnego."
+      ],
+      "en": [
+        "If, after consideration of the risks and benefits, a decision is made to defer the procedure, arrangements should be made for the patient to follow a clear fluid diet for 24 h prior to the rescheduled procedure. Consider a longer period of clear fluid diet if retained gastric contents were present despite following mitigation strategies.",
+        "If, after consideration of the risks and benefits, a decision is made to proceed with the procedure, anaesthesia should be administered according to local practices for a non-fasted patient. Appropriate anaesthetic techniques should be applied to protect against pulmonary aspiration. Without being prescriptive, consideration should be given to regional anaesthetic techniques with minimal sedation and maintenance of upper airways reflexes, or rapid sequence induction for patients requiring general anaesthesia."
+      ]
+    },
+    {
+      "t": "p",
+      "pl": "Dowody, na których opierają się te zalecenia, pochodzą z opisów przypadków i danych retrospektywnych (dowody niskiej jakości), a bilans korzyści i ryzyka kontynuowania GLP-1RA i GLP-1/GIPRA w okresie okołozabiegowym pozostaje niepewny. Dlatego wytyczne mają charakter **zalecenia „warunkowego”** w systemie GRADE.",
+      "en": "The evidence supporting these recommendations is based on case reports and retrospective data (low-quality evidence) and there remains uncertainty between the overall risks and benefits of continuing GLP-1RA and GLP-1/GIPRAs peri-procedurally. Therefore, these guidelines represent a ‘conditional’ GRADE recommendation for clinical practice."
+    },
+    {
+      "t": "p",
+      "pl": "Ze względu na niepewność danych i wiedzy na temat GLP-1RA i GLP-1/GIPRA w okresie okołozabiegowym wytyczne mają zostać zrewidowane w 2026 r. Pełne, zatwierdzone przez organizacje wytyczne są dostępne na ich stronach internetowych (anzca.edu.au, diabetessociety.com.au, gesa.org.au, nacos.org.au).",
+      "en": "Given the uncertainty of the evidence and knowledge base surrounding GLP-1RAs and GLP-1RA/GIPRAs in the peri-procedural period, these guidelines are planned to be reviewed in 2026. The final complete guidelines as approved by the organisations involved are publicly available on the websites of those organisations (anzca.edu.au, diabetessociety.com.au, gesa.org.au, nacos.org.au)."
+    },
+    {
+      "t": "h",
+      "pl": "Wnioski",
+      "en": "Conclusion"
+    },
+    {
+      "t": "p",
+      "pl": "Zaktualizowaliśmy pierwsze australijsko-nowozelandzkie wytyczne kilku towarzystw dotyczące postępowania z pacjentami przyjmującymi GLP-1RA i GLP-1/GIPRA w okresie około- i śródzabiegowym. Wytyczne są pragmatyczne, praktyczne i oparte na dowodach. Poparły je cztery krajowe towarzystwa specjalistyczne, by pomóc lekarzom prowadzącym takich pacjentów i zminimalizować ryzyko potencjalnie zagrażającej życiu aspiracji treści żołądkowej.",
+      "en": "We have updated the first Australian and New Zealand multi-societal guidelines for the management of patients taking GLP-1RAs and GLP-1/GIPRAs in the perioperative and peri-procedural period. The guidelines are pragmatic, practical and evidence‐based. These new guidelines have been endorsed by four national specialty bodies to help inform those managing these patients, with the aim to minimise the risk of potentially life-threatening aspiration of gastric contents."
+    }
   ],
   "keyPoints": [
     "GLP-1RA (semaglutyd, liraglutyd, dulaglutyd) i tirzepatyd **silnie zwalniają opróżnianie żołądka także przy długotrwałym stosowaniu** – rośnie ryzyko zalegania treści i aspiracji.",
@@ -118,18 +276,86 @@
     "Zasady przygotowania do znieczulenia ustala anestezjolog wg lokalnego protokołu; ten artykuł to wytyczne australijskie, nie polskie."
   ],
   "quiz": [
-    {"q": "Pacjentka 52 lata, otyłość, przyjmuje semaglutyd 2,4 mg raz w tygodniu, za 10 dni planowa cholecystektomia laparoskopowa. Co zalecają omawiane wytyczne?", "options": ["Odstawić semaglutyd na 2 tygodnie przed zabiegiem", "Kontynuować lek, dzień przed zabiegiem dieta z płynów klarownych, potem 6 h na czczo", "Kontynuować lek bez żadnych zmian w przygotowaniu", "Zamienić semaglutyd na metoklopramid na tydzień przed zabiegiem"], "correct": 1, "explain": "Wytyczne nie zalecają planowego odstawiania GLP-1RA (1–2 tygodnie przerwy nie przywracają opróżniania żołądka). Zalecają 24 h diety z płynów klarownych i standardowe 6 h na czczo."},
-    {"q": "Który lek prokinetyczny w badaniu u zdrowych ochotników całkowicie znosił spowolnienie opróżniania żołądka wywołane przez GLP-1?", "options": ["Metoklopramid", "Domperydon", "Erytromycyna 200 mg i.v.", "Cyzapryd"], "correct": 2, "explain": "Erytromycyna 200 mg dożylnie całkowicie odwracała efekt GLP-1, a metoklopramid, cyzapryd i domperydon nie działały."},
-    {"q": "Pacjent na tirzepatydzie zgłasza się do gastroskopii. Zjadł lekkie śniadanie wczoraj, dziś nic. Nie ma nudności ani wzdęć. Jak go traktować według wytycznych, jeśli nie ma możliwości USG żołądka ani ultracienkiej gastroskopii i nie podano erytromycyny?", "options": ["Jak pacjenta na czczo, bo nie ma objawów", "Jak pacjenta z pełnym żołądkiem (niebędącego na czczo)", "Wystarczy podać metoklopramid", "Odroczyć zabieg o 2 tygodnie i odstawić lek"], "correct": 1, "explain": "Bez 24 h diety płynnej, oceny ryzyka (USG/ultracienka gastroskopia) lub erytromycyny pacjenta na GLP-1RA/GLP-1/GIPRA traktuje się jak niebędącego na czczo. Brak objawów nie jest wiarygodny."},
-    {"q": "Który hormon – w przeciwieństwie do GLP-1 – nie wpływa na opróżnianie żołądka?", "options": ["Glukagon", "GIP (glukozozależny polipeptyd insulinotropowy)", "Cholecystokinina", "Amylina"], "correct": 1, "explain": "GIP nie wpływa na opróżnianie żołądka. Tirzepatyd (GLP-1/GIP) zwalnia je jednak przez komponentę GLP-1."},
-    {"q": "Dlaczego wytyczne nie zalecają odstawiania GLP-1RA na 1–2 tygodnie przed zabiegiem?", "options": ["Bo GLP-1RA nie wpływają na żołądek", "Bo taka przerwa raczej nie przywróci opróżniania żołądka, a grozi hiperglikemią, opóźnieniem zabiegu i utratą korzyści kardio- i nefroprotekcyjnych", "Bo odstawienie wywołuje zespół odstawienny z drgawkami", "Bo leki te działają tylko 24 h"], "correct": 1, "explain": "Długo działające preparaty spowalniają żołądek długo; krótka przerwa nie pomaga, a dłuższa niesie ryzyko hiperglikemii i opóźnienia pilnej operacji."}
+    {
+      "q": "Pacjentka 52 lata, otyłość, przyjmuje semaglutyd 2,4 mg raz w tygodniu, za 10 dni planowa cholecystektomia laparoskopowa. Co zalecają omawiane wytyczne?",
+      "options": [
+        "Kontynuować lek; dzień przed zabiegiem płyny klarowne, potem 6 h na czczo",
+        "Odstawić lek tydzień przed zabiegiem; potem standardowe 6 h na czczo",
+        "Kontynuować lek bez zmian; wystarczy standardowe 6 h na czczo",
+        "Odstawić lek 3 tygodnie przed zabiegiem; dzień wcześniej płyny klarowne"
+      ],
+      "correct": 0,
+      "explain": "Wytyczne nie zalecają planowego odstawiania GLP-1RA (1–2 tygodnie przerwy nie przywracają opróżniania żołądka). Zalecają 24 h diety z płynów klarownych i standardowe 6 h na czczo."
+    },
+    {
+      "q": "Który lek prokinetyczny w badaniu u zdrowych ochotników całkowicie znosił spowolnienie opróżniania żołądka wywołane przez GLP-1?",
+      "options": [
+        "Metoklopramid",
+        "Erytromycyna",
+        "Domperydon",
+        "Cyzapryd"
+      ],
+      "correct": 1,
+      "explain": "Erytromycyna 200 mg dożylnie całkowicie odwracała efekt GLP-1, a metoklopramid, cyzapryd i domperydon nie działały."
+    },
+    {
+      "q": "Pacjent na tirzepatydzie zgłasza się do gastroskopii. Zjadł lekkie śniadanie wczoraj, dziś nic. Nie ma nudności ani wzdęć. Jak go traktować według wytycznych, jeśli nie ma możliwości USG żołądka ani ultracienkiej gastroskopii i nie podano erytromycyny?",
+      "options": [
+        "Jak pacjenta na czczo, bo nie ma objawów z przewodu",
+        "Jak pacjenta na czczo, bo od posiłku minęło ponad 12 h",
+        "Jak pacjenta z pełnym żołądkiem (niebędącego na czczo)",
+        "Jak pacjenta na czczo po podaniu metoklopramidu i.v."
+      ],
+      "correct": 2,
+      "explain": "Bez 24 h diety płynnej, oceny ryzyka (USG/ultracienka gastroskopia) lub erytromycyny pacjenta na GLP-1RA/GLP-1/GIPRA traktuje się jak niebędącego na czczo. Brak objawów nie jest wiarygodny."
+    },
+    {
+      "q": "Który hormon – w przeciwieństwie do GLP-1 – nie wpływa na opróżnianie żołądka?",
+      "options": [
+        "Glukagon",
+        "Cholecystokinina",
+        "Amylina",
+        "GIP"
+      ],
+      "correct": 3,
+      "explain": "GIP nie wpływa na opróżnianie żołądka. Tirzepatyd (GLP-1/GIP) zwalnia je jednak przez komponentę GLP-1."
+    },
+    {
+      "q": "Dlaczego wytyczne nie zalecają odstawiania GLP-1RA na 1–2 tygodnie przed zabiegiem?",
+      "options": [
+        "Krótka przerwa nie przywróci opróżniania żołądka, a grozi hiperglikemią i utratą korzyści leku",
+        "Odstawienie grozi efektem z odbicia – nagłym przyspieszeniem opróżniania żołądka",
+        "GLP-1RA przyspieszają opróżnianie żołądka, więc same zmniejszają ryzyko aspiracji",
+        "Leki te działają krótko i znikają z organizmu po 24 h, więc dłuższa przerwa jest zbędna"
+      ],
+      "correct": 0,
+      "explain": "Długo działające preparaty spowalniają żołądek długo; krótka przerwa nie pomaga, a dłuższa niesie ryzyko hiperglikemii i opóźnienia pilnej operacji."
+    }
   ],
   "cards": [
-    {"front": "Jak GLP-1RA wpływają na żołądek i czym to grozi przy znieczuleniu?", "back": "Silnie zwalniają opróżnianie żołądka (także przy długim stosowaniu) → zalegająca treść → ryzyko aspiracji i zachłystowego zapalenia płuc."},
-    {"front": "Czy odstawiać semaglutyd/tirzepatyd przed planowym zabiegiem (wytyczne ADS/ANZCA 2025)?", "back": "Nie rutynowo. Zamiast tego 24 h diety z płynów klarownych, potem standardowe 6 h na czczo."},
-    {"front": "Co, jeśli pacjent na GLP-1 nie stosował 24 h diety płynnej?", "back": "USG żołądka przy łóżku, gastroskopia ultracienkim endoskopem lub erytromycyna 200 mg i.v.; bez tego – traktować jak pełny żołądek (np. RSI, znieczulenie regionalne)."},
-    {"front": "Czy brak nudności oznacza pusty żołądek u pacjenta na GLP-1?", "back": "Nie – objawy żołądkowo-jelitowe słabo korelują z opóźnionym opróżnianiem żołądka."},
-    {"front": "Który prokinetyk odwraca działanie GLP-1 na żołądek?", "back": "Erytromycyna 200 mg i.v. (metoklopramid, domperydon, cyzapryd – nie). Uwaga na QT i interakcje."},
-    {"front": "O co zawsze zapytać przed zabiegiem w sedacji/znieczuleniu?", "back": "O „zastrzyki na cukrzycę lub odchudzanie” (GLP-1RA, tirzepatyd) – pacjenci często o nich nie mówią."}
+    {
+      "front": "Jak GLP-1RA wpływają na żołądek i czym to grozi przy znieczuleniu?",
+      "back": "Silnie zwalniają opróżnianie żołądka (także przy długim stosowaniu) → zalegająca treść → ryzyko aspiracji i zachłystowego zapalenia płuc."
+    },
+    {
+      "front": "Czy odstawiać semaglutyd/tirzepatyd przed planowym zabiegiem (wytyczne ADS/ANZCA 2025)?",
+      "back": "Nie rutynowo. Zamiast tego 24 h diety z płynów klarownych, potem standardowe 6 h na czczo."
+    },
+    {
+      "front": "Co, jeśli pacjent na GLP-1 nie stosował 24 h diety płynnej?",
+      "back": "USG żołądka przy łóżku, gastroskopia ultracienkim endoskopem lub erytromycyna 200 mg i.v.; bez tego – traktować jak pełny żołądek (np. RSI, znieczulenie regionalne)."
+    },
+    {
+      "front": "Czy brak nudności oznacza pusty żołądek u pacjenta na GLP-1?",
+      "back": "Nie – objawy żołądkowo-jelitowe słabo korelują z opóźnionym opróżnianiem żołądka."
+    },
+    {
+      "front": "Który prokinetyk odwraca działanie GLP-1 na żołądek?",
+      "back": "Erytromycyna 200 mg i.v. (metoklopramid, domperydon, cyzapryd – nie). Uwaga na QT i interakcje."
+    },
+    {
+      "front": "O co zawsze zapytać przed zabiegiem w sedacji/znieczuleniu?",
+      "back": "O „zastrzyki na cukrzycę lub odchudzanie” (GLP-1RA, tirzepatyd) – pacjenci często o nich nie mówią."
+    }
   ]
 }

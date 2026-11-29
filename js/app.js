@@ -2,22 +2,25 @@
 import {$, $$, esc, rich, today, hourNow, plDate, monday, weekday, addDays, DAYS_SHORT, plural} from './util.js';
 import {DOMAINS, domain, kind} from './domains.js';
 import * as store from './store.js';
-import {list, article, plan, warm, weekMarks} from './articles.js';
-import {quizCard} from './quiz.js';
-import {streak, goals, counters, BADGES, earned, weekStats, lastWeeks} from './progress.js';
+import {list, article, plan, warm, weekMarks, study} from './articles.js';
+import {quizCard, order, L} from './quiz.js';
+import {streak, goals, counters, BADGES, earned, weekStats, lastWeeks, fieldScores} from './progress.js';
 import {GLOSS, annotate} from './glossary.js';
 import {applyMarks, clearMarks, recolor, selectedIn, COLORS, colorName} from './marks.js';
-import {dueKeys, parse, STEPS} from './review.js';
+import {todayKeys, parse, STEPS} from './review.js';
 
 const app = $('#app');
 let cloud = null; /* js/cloud.js once loaded (Firebase); null = this phone only */
 let view = 'home';
-const VERSION = 'etap 4 · v10';
+const VERSION = 'v11';
 
 /* ---------- look (theme, text size, font) ---------- */
+/* 🌙 „Auto” follows the phone (dark at night when the phone switches) */
+const DARK = matchMedia('(prefers-color-scheme: dark)');
+DARK.addEventListener?.('change', () => applyLook());
 function applyLook() {
   const s = store.settings(), b = document.body;
-  b.dataset.theme = s.theme; b.dataset.size = String(s.size); b.dataset.font = s.font;
+  b.dataset.theme = s.theme === 'auto' ? (DARK.matches ? 'dark' : 'light') : s.theme; b.dataset.size = String(s.size); b.dataset.font = s.font;
   b.classList.toggle('noen', !s.showEn);
   const meta = document.querySelector('meta[name=theme-color]');
   if (meta) meta.content = getComputedStyle(b).getPropertyValue('--head').trim() || '#e6f4f1';
@@ -109,9 +112,10 @@ async function viewHome() {
     + `</div><p class="mini" style="margin:10px 0 0;text-align:center">${readWeek ? `W tym tygodniu: ${readWeek} ${plural(readWeek, 'dzień', 'dni', 'dni')} z lekturą. Tak trzymaj!`
       : 'Zacznij tydzień od jednego artykułu – reszta pójdzie łatwiej.'}</p></section>`;
   const st = streak(d, day), gl = goals(d, day);
-  const due = dueKeys(d.cards, day).length, anyCards = Object.keys(d.cards).length;
+  const tk = todayKeys(d, day), due = tk.keys.length, anyCards = Object.keys(d.cards).length, wait = tk.waiting - due;
   const rev = due ? `<section class="card revcard"><div><b>🔁 Powtórki na dziś</b><small>${due} ${plural(due, 'fiszka', 'fiszki', 'fiszek')} · ok. `
-    + `${Math.max(1, Math.round(due / 2))} min</small></div><a class="btn" href="#/powtorki">Powtórz</a></section>`
+    + `${Math.max(1, Math.round(due / 2))} min${wait > 0 ? ` · ${wait} poczeka na kolejne dni (limit w ⚙️)` : ''}</small></div>`
+    + `<a class="btn" href="#/powtorki">Powtórz</a></section>`
     : anyCards ? '<p class="mini center">🔁 Powtórki na dziś zrobione ✓</p>' : '';
   let sunday = '';
   if (weekday(day) === 0 && d.settings.sundayQuiz) {
@@ -127,7 +131,8 @@ async function viewHome() {
   app.innerHTML = `<section class="hello"><h1>${greeting()}</h1><p>Twoja dawka wiedzy na dziś 💊</p>`
     + `<div class="pills"><span class="pill fire${st.n ? '' : ' off'}">🔥 ${st.n} ${plural(st.n, 'dzień', 'dni', 'dni')} z rzędu</span>`
     + `<span class="pill">🎯 ${gl.week.done}/${gl.week.goal} w tygodniu</span></div></section>`
-    + `${login}${sunday}${main}${rev}${back}${week}`;
+    + `${login}${sunday}${main}${rev}${back}${week}`
+    + '<div class="qlinks"><a class="btn soft" href="#/lek">🎯 Tryb LEK</a><a class="btn soft" href="#/szybko">⚡ Szybka powtórka</a></div>';
 }
 
 /* ---------- Artykuł ---------- */
@@ -136,7 +141,7 @@ function blockHtml(b, i) {
   const enBtn = en ? `<button class="enb" data-en="${i}" aria-pressed="false" aria-label="Pokaż oryginał akapitu">EN</button>` : '';
   const enBox = txt => `<div class="en" id="en${i}" hidden>${txt}</div>`;
   switch (b.t) {
-    case 'h': return `<h2>${rich(b.pl)}${enBtn}</h2>${en ? enBox(rich(b.en)) : ''}`;
+    case 'h': return `<h2 id="s${i}">${rich(b.pl)}${enBtn}</h2>${en ? enBox(rich(b.en)) : ''}`;
     case 'h3': return `<h3>${rich(b.pl)}${enBtn}</h3>${en ? enBox(rich(b.en)) : ''}`;
     case 'p': return `<p>${rich(b.pl)}${enBtn}</p>${en ? enBox(rich(b.en)) : ''}`;
     case 'ul': case 'ol': {
@@ -147,7 +152,7 @@ function blockHtml(b, i) {
     case 'more': {
       const inner = (b.blocks || []).map((x, j) => blockHtml(x, `${i}_${j}`)).join('');
       const sum = String(b.sum || '').split(/\n\n+/).map(x => `<p>${rich(x)}</p>`).join('');
-      return `<section class="more"><h2>${rich(b.title)}</h2><div class="msum"><b class="lbl">W skrócie</b>${sum}</div>`
+      return `<section class="more" id="s${i}"><h2>${rich(b.title)}</h2><div class="msum"><b class="lbl">W skrócie</b>${sum}</div>`
         + `<button class="mbtn" data-more="${i}" aria-expanded="false">📖 Cały rozdział po polsku${b.min ? ` · ${b.min} min` : ''}</button>`
         + `<div class="mfull" id="mf${i}" hidden>${inner}<button class="mbtn" data-less="${i}">▲ Zwiń rozdział</button></div></section>`;
     }
@@ -307,24 +312,34 @@ async function viewArticle(id) {
     + `${rich(a.scope.text)}${hasMore ? `<p class="mini" style="margin:6px 0 0">Rozdziały oznaczone „W skrócie” to skondensowane omówienie – `
       + `przycisk „📖 Cały rozdział” pokazuje pełne tłumaczenie. Cała praca: ok. ${a.minutesFull || a.minutes} min.</p>` : ''}</section>` : '';
   const fav = store.isFav(a.id);
+  /* 📑 table of contents (3+ chapters): jump to a chapter, the summary or the quiz */
+  const heads = a.blocks.map((b, i) => [b, i]).filter(([b]) => b.t === 'h' || b.t === 'more');
+  const toc = heads.length >= 3 ? `<details class="card toc"><summary>📑 Spis treści · ${heads.length} `
+    + `${plural(heads.length, 'rozdział', 'rozdziały', 'rozdziałów')}</summary><ol>${heads.map(([b, i]) => `<li><button data-to="s${i}">`
+      + `${rich(b.t === 'more' ? b.title : b.pl)}${b.t === 'more' ? ' <small>· w skrócie</small>' : ''}</button></li>`).join('')}</ol>`
+    + `<p class="tocx"><button data-to="sumCard">📌 Podsumowanie</button>${store.settings().quiz ? '<button data-to="quiz">🧩 Quiz</button>' : ''}`
+    + '<button data-to="noteCard">📝 Notatki</button></p></details>' : '';
   app.innerHTML = `<section class="card art-head" style="--h:${d.hue}">`
     + `<button class="favb" id="favBtn" aria-pressed="${fav}" aria-label="Ulubione">${fav ? '★' : '☆'}</button>${chips(a)}<h1 class="atitle">${esc(a.title)}</h1><p class="otitle">${esc(a.titleOrig)}</p>`
     + `<div class="why"><b class="lbl">Dlaczego warto</b>${rich(a.why)}</div>`
     + `<div class="meta">${esc(src.authors || '')}<br><i>${esc(src.journal || '')}</i> ${esc(String(src.year || ''))}<br>${links}</div></section>`
-    + scope + notes
+    + scope + notes + toc
     + `<article class="prose" id="prose">${a.blocks.map(blockHtml).join('')}</article>`
-    + `<section class="card sum"><h2>📌 Podsumowanie</h2>${listBox('🎯 Najważniejsze wnioski', a.keyPoints)}`
+    + `<section class="card sum" id="sumCard"><h2>📌 Podsumowanie</h2>${listBox('🎯 Najważniejsze wnioski', a.keyPoints)}`
     + listBox('🩺 Co to zmienia w praktyce', a.practice) + listBox('⚠️ Bezpieczeństwo', a.safety) + '</section>'
     + `<button class="btn${done ? ' done' : ''}" id="readBtn">${done ? '✓ Przeczytane – cofnij oznaczenie' : '✓ Oznacz jako przeczytane'}</button>`
     + (store.settings().quiz ? '<section class="card quiz" id="quiz"></section>' : '')
     + `<section class="card rate" id="rate">${rateHtml(a.id)}</section>`
-    + `<section class="card notes"><h2>📝 Moje notatki</h2><textarea id="note" rows="4" `
+    + `<section class="card notes" id="noteCard"><h2>📝 Moje notatki</h2><textarea id="note" rows="4" `
     + `placeholder="Co chcesz zapamiętać? Co sprawdzić na oddziale?">${esc(store.noteOf(a.id))}</textarea>`
     + `<p class="mini" id="noteSt">Zapisuje się samo. 🖍️ Zaznacz zdanie w tekście, żeby je zakreślić jednym z 8 kolorów, dodać tutaj albo zrobić z niego fiszkę.</p>`
     + `<div id="hlList"></div><div id="myCards">${myCardsHtml(a.id)}</div></section>`
     + origBtn + `<section class="cite"><p><b>Źródło:</b> ${esc(src.citation || '')}</p><p><b>Licencja:</b> `
     + `<a href="${esc(a.license?.url || '#')}" target="_blank" rel="noopener">${esc(a.license?.name || '')}</a>. ${rich(a.license?.changes || '')}</p>`
     + `<p>Tłumaczenie przygotowała AI (Claude). Przy dawkach leków i decyzjach klinicznych sprawdzaj ChPL i aktualne wytyczne.</p></section>`;
+  $$('.toc [data-to]', app).forEach(btn => btn.addEventListener('click', () => {
+    $('#' + btn.dataset.to)?.scrollIntoView({behavior: 'smooth', block: 'start'}); btn.closest('details').open = false;
+  }));
   $$('[data-more]', app).forEach(btn => btn.addEventListener('click', () => {
     const f = $('#mf' + btn.dataset.more); f.hidden = false; btn.hidden = true;
   }));
@@ -423,6 +438,7 @@ async function viewProgress() {
   const qz = Object.values(d.quiz || {}), qs = qz.reduce((x, r) => x + r.best, 0), qt = qz.reduce((x, r) => x + r.total, 0);
   const cards = Object.values(d.cards), learned = cards.filter(k => k.box >= 3).length;
   const got = new Set(Object.keys(d.badges));
+  const fsl = Object.entries(fieldScores(d, all)).sort((a, b) => a[1].pct - b[1].pct);
   app.innerHTML = `<section class="card streak"><div class="flame">🔥</div><div><b>${st.n}</b> ${plural(st.n, 'dzień', 'dni', 'dni')} z rzędu`
     + `<small>${st.todayDone ? 'Dzisiaj zaliczone ✓' : st.n ? 'Przeczytaj dziś, żeby nie przerwać serii' : 'Zacznij serię od artykułu dnia'}`
     + ` · najdłuższa: ${c.best}<br>🛡️ Dzień ochronny w tym tygodniu: ${st.shieldUsed ? 'wykorzystany' : 'dostępny'}</small></div></section>`
@@ -444,6 +460,13 @@ async function viewProgress() {
       : '<p class="mini" style="margin:0 0 4px">Po każdym artykule czeka 5 pytań – tu zobaczysz wyniki.</p>')
     + `<p style="margin:0">Fiszki: <b>${cards.length}</b> · dobrze utrwalone (≥ 2 tygodnie): <b>${learned}</b></p>`
     + `<a class="btn soft" href="#/quiz-tygodnia">📆 Quiz z bieżącego tygodnia</a></section>`
+    + `<section class="card"><h2 class="ch">🎯 Wyniki w dziedzinach</h2>` + (fsl.length ? `<div class="bars fs">${fsl.map(([id, x]) => {
+      const dm = domain(id), weak = x.n >= 3 && x.pct < 60;
+      return `<a class="r${weak ? ' weak' : ''}" href="#/lek/${id}"><span>${dm.icon} ${esc(dm.name)}</span><span class="t"><i style="width:${x.pct}%"></i></span>`
+        + `<span class="n">${x.pct}%</span></a>`; }).join('')}</div><p class="mini">Ostatnia próba każdego quizu i odpowiedzi w Trybie LEK. `
+      + '<b class="wk">Czerwone</b> = poniżej 60% – dotknij, żeby poćwiczyć tę dziedzinę; automat dobierze z niej trochę więcej artykułów.</p>'
+      : '<p class="mini">Po pierwszych quizach zobaczysz tu, które dziedziny idą Ci najlepiej, a które warto poćwiczyć.</p>')
+    + '<div class="two"><a class="btn soft" href="#/lek">🎯 Tryb LEK</a><a class="btn soft" href="#/szybko">⚡ Szybka powtórka</a></div></section>'
     + '<a class="btn soft" href="#/tydzien">📊 Podsumowanie tygodnia</a><a class="btn soft" href="#/zakreslenia">🖍️ Moje zakreślenia</a>'
     + '<a class="btn soft" href="#/slowniczek">📖 Słowniczek skrótów</a><a class="btn soft" href="#/eksport">📄 Notatki do pliku i kopia zapasowa</a>';
 }
@@ -451,7 +474,7 @@ async function viewProgress() {
 /* ---------- Powtórki (fiszki) ---------- */
 async function viewReview() {
   header({title: '🔁 Powtórki', back: true}); tab('');
-  const keys = dueKeys(store.data().cards).slice(0, 30);
+  const keys = todayKeys(store.data()).keys;
   if (!keys.length) {
     app.innerHTML = `<section class="card empty"><div class="big">✅</div><p><b>Na dziś wszystko powtórzone.</b></p>`
       + `<p>Fiszki z przeczytanych artykułów, Twoje fiszki i pytania z błędnymi odpowiedziami z quizów wracają po 1, 3, 7, 14, 30 i 60 dniach.</p>`
@@ -471,14 +494,14 @@ async function viewReview() {
       checkBadges(); return;
     }
     const x = cards[n], a = x.own ? (idx[x.own.art] || {id: x.own.art, title: 'artykuł', domain: 'poz'}) : arts[x.id];
-    const q = x.miss ? a.quiz[x.i] : null, L = ['A', 'B', 'C', 'D'];
-    const c = x.own || (q ? {front: q.q, back: `**${L[q.correct]}. ${q.options[q.correct]}**\n\n${q.explain}`} : a.cards[x.i]);
+    const q = x.miss ? a.quiz[x.i] : null, ord = q ? order(q.options.length) : [];
+    const c = x.own || (q ? {front: q.q, back: `**${L[ord.indexOf(q.correct)]}. ${q.options[q.correct]}**\n\n${q.explain}`} : a.cards[x.i]);
     const dm = domain(a.domain), box = store.data().cards[x.k]?.box || 0;
     app.innerHTML = `<div class="revtop"><span>${n + 1} / ${cards.length}</span><span class="gbar"><i style="width:${n / cards.length * 100}%"></i></span></div>`
       + `<section class="card flash" style="--h:${dm.hue}"><span class="chip dom" style="--h:${dm.hue}">${dm.icon} ${esc(dm.name)}</span>`
       + (x.own ? ' <span class="chip">🃏 Twoja fiszka</span>' : q ? ' <span class="chip bad">❌ Pytanie z quizu</span>' : '')
       + `<p class="front">${x.own ? esc(c.front) : rich(c.front)}</p>`
-      + (q ? `<ol class="qlist">${q.options.map(o => `<li>${rich(o)}</li>`).join('')}</ol><p class="mini">Wybierz w myślach odpowiedź.</p>` : '')
+      + (q ? `<ol class="qlist">${ord.map(k => `<li>${rich(q.options[k])}</li>`).join('')}</ol><p class="mini">Wybierz w myślach odpowiedź.</p>` : '')
       + `<div id="ans" hidden><hr><div class="backt">${x.own ? esc(c.back).replace(/\n/g, '<br>')
         : String(c.back).split(/\n\n/).map(t => `<p>${rich(t)}</p>`).join('')}</div>`
       + `<p class="mini">z artykułu: <a href="#/a/${encodeURIComponent(a.id)}">${esc(a.title)}</a></p></div>`
@@ -629,6 +652,66 @@ async function viewExport() {
   });
 }
 
+/* ---------- 🎯 Tryb LEK: random questions from all articles ---------- */
+const lekOpt = {dom: 'all', n: 20, src: 'all'};
+async function viewLek(dom) {
+  header({title: '🎯 Tryb LEK', back: true}); tab('');
+  if (dom) lekOpt.dom = DOMAINS.some(x => x.id === dom) ? dom : 'all';
+  const all = (await list()).filter(a => a.date <= today()), st = await study(), d = store.data();
+  const pool = o => all.filter(a => (o.dom === 'all' || a.domain === o.dom) && (o.src === 'all' || store.isRead(a.id)))
+    .flatMap(a => (st[a.id]?.quiz || []).map((q, qi) => ({...q, from: a.title, aid: a.id, qi, dom: a.domain})));
+  const doms = DOMAINS.filter(x => all.some(a => a.domain === x.id)), runs = (d.lek || []).slice(-5).reverse();
+  const draw = () => {
+    const P = pool(lekOpt), n = Math.min(lekOpt.n, P.length);
+    const b = (k, v, l) => `<button data-lk="${k}" data-lv="${esc(String(v))}" aria-pressed="${lekOpt[k] === v}">${l}</button>`;
+    app.innerHTML = `<section class="card set lek"><p class="mini" style="margin:0 0 8px">Losowe pytania z artykułów – jak na egzaminie: odpowiedzi `
+      + `w losowej kolejności, wyjaśnienie po każdej. Błędne wracają w powtórkach.</p><p class="lbl2">Dziedzina</p>`
+      + `<div class="seg wrap">${b('dom', 'all', 'Wszystkie')}${doms.map(x => b('dom', x.id, x.icon + ' ' + esc(x.name))).join('')}</div>`
+      + `<div class="it"><span>Pytania</span><div class="opts">${b('src', 'all', 'Wszystkie')}${b('src', 'read', 'Z przeczytanych')}</div></div>`
+      + `<div class="it"><span>Ile pytań</span><div class="opts">${[10, 20, 30].map(x => b('n', x, String(x))).join('')}</div></div>`
+      + (n ? `<button class="btn" id="lekGo">Start – ${n} ${plural(n, 'pytanie', 'pytania', 'pytań')}</button>`
+        : '<p class="mini">Brak pytań w tym wyborze – zmień dziedzinę albo wybierz „Wszystkie”.</p>')
+      + (n && P.length < lekOpt.n ? `<p class="mini">Na razie w bazie: ${P.length} ${plural(P.length, 'pytanie', 'pytania', 'pytań')} – `
+        + 'z każdym artykułem przybywa 5.</p>' : '') + '</section>'
+      + (runs.length ? `<section class="card"><h2 class="ch">Ostatnie podejścia</h2>${runs.map(r => `<p class="lrun"><span>`
+        + `${esc(plDate(r.at, {day: 'numeric', month: 'short'}))} · ${esc(r.dom === 'all' ? 'wszystkie dziedziny' : domain(r.dom).name)}</span>`
+        + `<b>${r.s}/${r.t} · ${Math.round(r.s / r.t * 100)}%</b></p>`).join('')}</section>` : '');
+    $$('[data-lk]', app).forEach(x => x.addEventListener('click', () => {
+      const k = x.dataset.lk; lekOpt[k] = k === 'n' ? +x.dataset.lv : x.dataset.lv; draw();
+    }));
+    $('#lekGo')?.addEventListener('click', () => {
+      const Q = order(P.length).slice(0, n).map(i => P[i]), dm = lekOpt.dom;
+      app.innerHTML = '<section class="card quiz" id="lq"></section>';
+      quizCard($('#lq'), {id: 'lek', quiz: Q}, () => checkBadges(), {title: '🎯 Tryb LEK', prev: null,
+        save: (sc, t) => store.saveLek(dm, sc, t), onAnswer: (q, ok) => store.lekAnswer(q.dom, ok)});
+      $('#lq [data-go]')?.click(); scrollTo(0, 0);
+    });
+  };
+  draw();
+}
+
+/* ---------- ⚡ Szybka powtórka: only the summaries, one under another ---------- */
+let qrDom = 'all', qrRead = true;
+async function viewQuick() {
+  header({title: '⚡ Szybka powtórka', back: true}); tab('');
+  const all = (await list()).filter(a => a.date <= today()), st = await study();
+  const doms = DOMAINS.filter(x => all.some(a => a.domain === x.id));
+  const shown = all.filter(a => (qrDom === 'all' || a.domain === qrDom) && (!qrRead || store.isRead(a.id)));
+  const ul = (t, l) => l?.length ? `<h3>${t}</h3><ul>${l.map(x => `<li>${rich(x)}</li>`).join('')}</ul>` : '';
+  app.innerHTML = '<p class="mini" style="margin:0 0 8px">Same podsumowania – wnioski, praktyka i bezpieczeństwo – jedno pod drugim. Np. przed dyżurem.</p>'
+    + `<div class="seg" role="toolbar"><button data-r="1" aria-pressed="${qrRead}">✓ Przeczytane</button>`
+    + `<button data-r="0" aria-pressed="${!qrRead}">Wszystkie</button></div><div class="seg" role="toolbar">`
+    + `<button data-d="all" aria-pressed="${qrDom === 'all'}">Każda dziedzina</button>`
+    + doms.map(x => `<button data-d="${x.id}" aria-pressed="${qrDom === x.id}">${x.icon} ${esc(x.name)}</button>`).join('') + '</div>'
+    + (shown.length ? shown.map(a => { const s = st[a.id] || {}, dm = domain(a.domain);
+      return `<section class="card sum quick"><a class="ht" href="#/a/${encodeURIComponent(a.id)}">${dm.icon} ${esc(a.title)} ›</a>`
+        + ul('🎯 Najważniejsze wnioski', s.keyPoints) + ul('🩺 Co to zmienia w praktyce', s.practice) + ul('⚠️ Bezpieczeństwo', s.safety) + '</section>';
+    }).join('') : `<section class="card empty"><div class="big">⚡</div><p>${qrRead ? 'Nie ma tu jeszcze przeczytanych artykułów – wybierz „Wszystkie”.'
+      : 'Brak artykułów w tej dziedzinie.'}</p></section>`);
+  $$('[data-r]', app).forEach(b => b.addEventListener('click', () => { qrRead = b.dataset.r === '1'; viewQuick(); }));
+  $$('[data-d]', app).forEach(b => b.addEventListener('click', () => { qrDom = b.dataset.d; viewQuick(); }));
+}
+
 /* ---------- 📖 Słowniczek ---------- */
 let gq = '';
 function viewGlossary() {
@@ -659,10 +742,13 @@ function viewSettings() {
   app.innerHTML = accountCard() + pushCard()
     + `<section class="card set"><h2>📖 Czytanie</h2>`
     + `<div class="it"><span>Rozmiar tekstu</span><div class="opts">${opt('size', 1, 'A−')}${opt('size', 2, 'A')}${opt('size', 3, 'A+')}${opt('size', 4, 'A++')}</div></div>`
-    + `<div class="it"><span>Motyw</span><div class="opts">${opt('theme', 'light', 'Jasny')}${opt('theme', 'sepia', 'Sepia')}${opt('theme', 'dark', 'Ciemny')}</div></div>`
+    + `<div class="it"><span>Motyw</span><div class="opts">${opt('theme', 'auto', 'Auto')}`
+    + `${opt('theme', 'light', 'Jasny')}${opt('theme', 'sepia', 'Sepia')}${opt('theme', 'dark', 'Ciemny')}</div></div>`
     + `<div class="it"><span>Czcionka tekstu</span><div class="opts">${opt('font', 'serif', 'Książkowa')}${opt('font', 'sans', 'Prosta')}</div></div>`
     + sw('showEn', 'Przyciski „EN” przy akapitach', 'Podgląd oryginału, żeby porównać tłumaczenie') + '</section>'
-    + `<section class="card set"><h2>⏰ Twój dzień</h2>`
+    + `<section class="card set"><h2>⏰ Twój dzień</h2><p class="mini newset">🗓️ Czas czytania, dni, dłuższe lektury i wszystko w „Treściach” `
+    + `działa od <b>nowych</b> artykułów: automat układa je w czwartek nad ranem na kolejny tydzień (ustawienia odczytuje w środę wieczorem). `
+    + `Godziny powiadomień i wygląd działają od razu.</p>`
     + `<div class="it"><span>Czas na czytanie<small>Od tego zależy długość artykułów</small></span><div class="opts">`
     + `${opt('minutes', 10, '10 min')}${opt('minutes', 20, '20 min')}${opt('minutes', 30, '30 min')}</div></div>`
     + `<div class="it"><span>Artykuł dnia o godzinie</span><input type="time" data-t="pushAt" value="${esc(s.pushAt)}"></div>`
@@ -674,6 +760,11 @@ function viewSettings() {
     + `${opt('longPerWeek', 0, 'Nie')}${opt('longPerWeek', 1, '1× / tydz.')}${opt('longPerWeek', 2, '2× / tydz.')}</div></div>`
     + `<div class="it"${s.longPerWeek ? '' : ' hidden'}><span>Najchętniej w dzień</span><div class="days">`
     + `${order.map(d => opt('longDay', d, DAYS_SHORT[d])).join('')}</div></div></section>`
+    + `<section class="card set"><h2>🔁 Powtórki fiszek</h2><div class="it"><span>Najwyżej dziennie<small>Reszta poczeka na kolejne dni</small></span>`
+    + `<div class="opts">${opt('revMax', 20, '20')}${opt('revMax', 30, '30')}${opt('revMax', 50, '50')}${opt('revMax', 0, 'Bez limitu')}</div></div>`
+    + `<div class="it"><span>Nowych dziennie<small>Fiszki z nowych artykułów i błędy z quizów</small></span>`
+    + `<div class="opts">${opt('newMax', 10, '10')}${opt('newMax', 15, '15')}${opt('newMax', 20, '20')}${opt('newMax', 0, 'Bez limitu')}</div></div>`
+    + `<p class="mini" style="margin:4px 0 0">Najpierw wracają fiszki, które już znasz (żeby nie wypadły z pamięci), potem nowe.</p></section>`
     + `<section class="card set"><h2>🎯 Cele</h2><div class="it"><span>Artykułów w tygodniu</span><div class="opts">`
     + [3, 4, 5, 6, 7].map(n => opt('goalWeek', n, String(n))).join('') + `</div></div><div class="it"><span>Artykułów w miesiącu</span><div class="opts">`
     + [10, 15, 20, 25].map(n => opt('goalMonth', n, String(n))).join('') + `</div></div>`
@@ -758,7 +849,8 @@ function pushCard() {
     + 'początkowego) i otwórz ją stamtąd.</p>' : '';
   return `<section class="card set"><h2>🔔 Powiadomienia</h2><p style="margin:0 0 6px">${txt}</p>`
     + `<p class="mini" style="margin:0 0 6px">Rano o ${esc(s.pushAt)} – artykuł dnia, ${s.remindOn ? `wieczorem o ${esc(s.remindAt)} – przypomnienie, jeśli dziś nic nie było` : 'bez przypomnień wieczorem'}. `
-    + `Godziny zmienisz niżej. Automat potrafi się spóźnić o kilkanaście minut.</p>${ios}`
+    + `Godziny zmienisz niżej. GitHub potrafi spóźnić automat nawet o kilka godzin – wtedy poranne przyjdzie później `
+    + `(najpóźniej do 13:00), a gdy dziś już coś zrobiłeś, nie przyjdzie wcale.</p>${ios}`
     + (st === 'on' ? '<button class="btn soft" id="pushOff">Wyłącz na tym telefonie</button>'
       : st === 'off' ? '<button class="btn" id="pushOn">🔔 Włącz powiadomienia</button>' : '')
     + '<p class="mini err" id="perr" hidden></p></section>';
@@ -783,7 +875,8 @@ function openLook() {
   const draw = () => {
     sh.innerHTML = `<h3>Wygląd tekstu</h3><div class="set"><div class="it"><span>Rozmiar</span><div class="opts">`
       + `${opt('size', 1, 'A−')}${opt('size', 2, 'A')}${opt('size', 3, 'A+')}${opt('size', 4, 'A++')}</div></div>`
-      + `<div class="it"><span>Motyw</span><div class="opts">${opt('theme', 'light', 'Jasny')}${opt('theme', 'sepia', 'Sepia')}${opt('theme', 'dark', 'Ciemny')}</div></div>`
+      + `<div class="it"><span>Motyw</span><div class="opts">${opt('theme', 'auto', 'Auto')}`
+      + `${opt('theme', 'light', 'Jasny')}${opt('theme', 'sepia', 'Sepia')}${opt('theme', 'dark', 'Ciemny')}</div></div>`
       + `<div class="it"><span>Czcionka</span><div class="opts">${opt('font', 'serif', 'Książkowa')}${opt('font', 'sans', 'Prosta')}</div></div>`
       + `</div><button class="btn soft" id="closeLook">Gotowe</button>`;
     $$('[data-k]', sh).forEach(b => b.addEventListener('click', () => { store.setSetting(b.dataset.k, JSON.parse(b.dataset.v)); applyLook(); draw(); }));
@@ -808,6 +901,8 @@ async function route() {
       else if (h === '/powtorki') await viewReview();
       else if (h === '/quiz-tygodnia') await viewWeekQuiz();
       else if (h.startsWith('/tydzien')) await viewWeek(h.slice(9));
+      else if (h === '/lek' || h.startsWith('/lek/')) await viewLek(h.slice(5));
+      else if (h === '/szybko') await viewQuick();
       else if (h === '/slowniczek') viewGlossary();
       else if (h === '/zakreslenia') await viewHighlights();
       else if (h === '/eksport') await viewExport();

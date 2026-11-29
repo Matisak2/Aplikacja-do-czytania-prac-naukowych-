@@ -19,6 +19,8 @@ export const DEFAULTS = {
     basics: 60,           /* % of fundamentals vs. what changed */
     weights: Object.fromEntries(DOMAINS.map(d => [d.id, d.weight ?? 1])),
     quiz: true,
+    revMax: 30,           /* 🔁 flash cards a day at most (0 = no limit) */
+    newMax: 15,           /* new cards a day at most (fresh article cards + quiz misses; 0 = no limit) */
     goalWeek: 5,          /* articles a week */
     goalMonth: 20,        /* articles a month */
     theme: 'light', font: 'serif', size: 2, showEn: true,
@@ -28,6 +30,7 @@ export const DEFAULTS = {
   read: {},   /* id → {at: 'YYYY-MM-DD', ts} */
   pos: {},    /* id → scroll position 0..1 */
   notes: {},  /* id → text */
+  noteTs: {}, /* id → when the note was last changed (ms) – the newer copy wins when phone and cloud are joined (also an emptied note) */
   quiz: {},   /* id → {best, last, total, at, tries} */
   fav: {},    /* id → true */
   cards: {},  /* '<id>#<i>' → {box, due, last} – flash-card reviews */
@@ -37,6 +40,8 @@ export const DEFAULTS = {
   hl: {},     /* id → [highlighted text, …] 🖍️ */
   mine: {},   /* 'mine#<ts>' → {art, front, back, at} – own flash cards (their review state lives in cards) */
   rate: {},   /* id → {like: 1 | -1 | 0, level: 'easy' | 'ok' | 'hard' | '', at} */
+  lek: [],    /* 🎯 LEK mode runs: [{at, dom, s, t}] (the last 30) */
+  lekStat: {}, /* domain → {ok, n} – answers in the LEK mode (Postępy → quiz results per field) */
 };
 
 let S = load();
@@ -76,7 +81,7 @@ export const isRead = id => !!S.read[id];
 export function setPos(id, f) { S.pos[id] = Math.round(f * 1000) / 1000; saveSoon(); }
 export const posOf = id => S.pos[id] || 0;
 export const noteOf = id => S.notes[id] || '';
-export function setNote(id, txt) { if (txt.trim()) S.notes[id] = txt; else delete S.notes[id]; saveSoon(); }
+export function setNote(id, txt) { if (txt.trim()) S.notes[id] = txt; else delete S.notes[id]; S.noteTs[id] = Date.now(); saveSoon(); }
 export const isFav = id => !!S.fav[id];
 export function toggleFav(id) { if (S.fav[id]) delete S.fav[id]; else S.fav[id] = true; save(); return !!S.fav[id]; }
 export const quizOf = id => S.quiz[id] || null;
@@ -112,7 +117,9 @@ export function addHl(id, txt, c = 'y') {
   S.hl[id] = l; S.settings.hlLast = c; save();
 }
 export function removeHl(id, txt) { const l = hlOf(id).filter(x => x.t !== txt); if (l.length) S.hl[id] = l; else delete S.hl[id]; save(); }
-export function appendNote(id, txt) { const n = noteOf(id).trimEnd(); S.notes[id] = (n ? n + '\n\n' : '') + txt; save(); }
+export function appendNote(id, txt) {
+  const n = noteOf(id).trimEnd(); S.notes[id] = (n ? n + '\n\n' : '') + txt; S.noteTs[id] = Date.now(); save();
+}
 /* 🃏 own flash cards: join the reviews tomorrow */
 export function addMyCard(art, front, back) {
   const k = 'mine#' + Date.now();
@@ -130,3 +137,9 @@ export function addMiss(art, i) {
 /* 👍/👎 and „za trudny / za łatwy” */
 export const rateOf = id => S.rate[id] || {like: 0, level: ''};
 export function setRate(id, k, v) { S.rate[id] = {...rateOf(id), [k]: v, at: today()}; save(); }
+/* 🎯 LEK mode: every answer counts for its field; a finished run is kept (the last 30) */
+export function lekAnswer(dom, ok) {
+  if (!dom) return; const x = S.lekStat[dom] || {ok: 0, n: 0};
+  S.lekStat[dom] = {ok: x.ok + (ok ? 1 : 0), n: x.n + 1}; saveSoon();
+}
+export function saveLek(dom, s, t) { S.lek = [...(S.lek || []), {at: today(), ts: Date.now(), dom, s, t}].slice(-30); save(); }

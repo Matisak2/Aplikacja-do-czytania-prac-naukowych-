@@ -58,6 +58,13 @@ for (const theme of ['light', 'dark']) {
   await page.locator('.sum').scrollIntoViewIfNeeded();
   await check(page, 'podsumowanie', theme);
   const id = decodeURIComponent(first.slice(4));
+  /* 📑 table of contents jumps to a chapter */
+  if (await page.locator('.toc').count()) {
+    await page.click('.toc summary'); await check(page, 'spis-tresci', theme);
+    await page.locator('.toc [data-to]').nth(1).click(); await page.waitForTimeout(600);
+    if (await page.evaluate(() => scrollY) < 200) problems.push(`[${theme}] spis treści: nie przenosi do rozdziału`);
+    await page.evaluate(() => scrollTo(0, 0));
+  }
   const saved = () => page.evaluate(() => JSON.parse(localStorage.getItem('dw_v1') || '{}'));
   /* 📖 glossary: a term is marked and opens its explanation */
   if (!await page.locator('#prose .gl').count()) problems.push(`[${theme}] słowniczek: brak podkreślonych skrótów`);
@@ -158,6 +165,22 @@ for (const theme of ['light', 'dark']) {
   await page.waitForSelector('#wq .qres');
   if (!Object.keys((await saved()).weekQuiz || {}).length) problems.push(`[${theme}] wynik quizu tygodnia się nie zapisał`);
   if (!Object.keys((await saved()).badges || {}).includes('first')) problems.push(`[${theme}] brak odznaki „Pierwszy krok”`);
+  /* 🎯 LEK mode: random questions from all articles, answers counted per field */
+  await page.goto(url + '#/lek'); await page.waitForSelector('#lekGo'); await check(page, 'tryb-lek', theme);
+  await page.click('[data-lk=n][data-lv="10"]'); await page.click('#lekGo'); await page.waitForSelector('#lq .qo');
+  for (let i = 0; i < 12 && await page.locator('#lq .qo').count(); i++) {
+    await page.locator('#lq .qo').nth(2).click(); if (i === 0) await check(page, 'tryb-lek-pytanie', theme);
+    await page.click('#lq [data-next]');
+  }
+  await page.waitForSelector('#lq .qres');
+  const lk = await saved();
+  if (lk.lek?.length !== 1 || lk.lek[0].t !== 10 || !Object.values(lk.lekStat || {}).some(x => x.n > 0)) problems.push(`[${theme}] Tryb LEK: wynik się nie zapisał`);
+  /* ⚡ quick review: the summary of the article read above */
+  await page.goto(url + '#/szybko'); await page.waitForSelector('main .card');
+  if (!await page.locator('.quick').count()) problems.push(`[${theme}] szybka powtórka: brak podsumowań przeczytanych artykułów`);
+  await check(page, 'szybka-powtorka', theme);
+  await page.goto(url + '#/postepy'); await page.waitForSelector('main .card');
+  if (!await page.locator('.bars.fs .r').count()) problems.push(`[${theme}] Postępy: brak wyników w dziedzinach`);
   await page.goto(url + '#/');
   await page.waitForSelector('.today, .empty');
   await check(page, 'dzis-po', theme);
@@ -176,6 +199,9 @@ for (const theme of ['light', 'dark']) {
   await page.click('[data-k=minutes][data-v="20"]');
   await page.reload(); await page.waitForSelector('main .card');
   if (await page.locator('[data-k=minutes][data-v="20"]').getAttribute('aria-pressed') !== 'true') problems.push(`[${theme}] ustawienie nie zapisało się`);
+  /* 🌙 „Auto” follows the phone's dark mode */
+  await page.emulateMedia({colorScheme: 'dark'}); await page.click('[data-k=theme][data-v=\'"auto"\']');
+  if (await page.evaluate(() => document.body.dataset.theme) !== 'dark') problems.push(`[${theme}] motyw Auto nie idzie za telefonem`);
   await ctx.close();
 }
 await browser.close(); srv.close();

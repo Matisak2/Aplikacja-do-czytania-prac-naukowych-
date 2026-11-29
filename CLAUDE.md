@@ -19,10 +19,14 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
   `review.js` (fiszki: 1, 3, 7, 14, 30, 60 dni; własne fiszki Matiego mają klucz `mine#<ts>`, treść w `store.mine`;
   ❌ błędne odpowiedzi z quizów wracają jako `quiz#<artykuł>#<nr pytania>`), `merge.js` (łączenie dwóch kopii danych – chmura i plik kopii),
   `#/eksport` (notatki/zakreślenia do PDF i pliku .md, kopia zapasowa .json do zapisania i wczytania), wyszukiwarka w archiwum szuka też
-  w całych tekstach (`articles/search.json`, budowany razem z indeksem),
+  w całych tekstach (`articles/search.json`, budowany razem z indeksem; tak samo `articles/study.json` – quizy i podsumowania),
   `glossary.js` (📖 słowniczek skrótów – `GLOSS`, w artykule podkreślone kropkami, ekran `#/slowniczek`),
   `marks.js` (🖍️ zakreślacz: zaznaczenie → zakreślenie / do notatek / własna fiszka; `store.hl`),
   ocena artykułu 👍/👎 + „za łatwy / w sam raz / za trudny” (`store.rate`), 📊 podsumowanie tygodnia `#/tydzien` (`progress.weekStats`),
+  🎯 Tryb LEK `#/lek[/<dziedzina>]` (losowe pytania z `articles/study.json`, `store.lek`, `store.lekStat`), ⚡ szybka powtórka `#/szybko`
+  (same podsumowania), 🎯 wyniki w dziedzinach w Postępach (`progress.fieldScores` – ostatnia próba quizu + Tryb LEK; to samo liczy eksport
+  `weakFields`), 📑 spis treści w artykule (≥ 3 rozdziały), limity fiszek `revMax`/`newMax` (`review.todayKeys`), motyw „Auto” (za telefonem),
+  odpowiedzi w quizach i powtórkach zawsze w losowej kolejności (`quiz.order`), notatki z datą zmiany `store.noteTs` (przy łączeniu wygrywa nowsza),
   `cloud.js` (Firebase, ładowany leniwie: logowanie e-mail/hasło, Firestore `users/<uid>` = ten sam obiekt co w `store.js`;
   po zalogowaniu kopia z telefonu i z chmury są **łączone** – nic przeczytanego, rozwiązanego ani zanotowanego nie ginie).
 - **Firebase**: projekt `aplikacja-do-czytania-prac` (osobny od Budżetu i Kalendarza), SDK z gstatic, wersja zamrożona 10.14.1.
@@ -35,6 +39,11 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
 - Ikony: `python3 tools/icons.py`.
 - 🔔 **Powiadomienia**: `js/push.js` (zgoda, adres telefonu w `users/<uid>/push/<id>`), `sw.js` pokazuje je i otwiera właściwy ekran.
   Wysyła `scripts/notify.mjs` (robot `.github/workflows/notify.yml` co 30 min; kiedy i co – `scripts/when.mjs`, testy w `tests/logic.mjs`).
+  GitHub spóźnia/pomija starty o godziny (jak w Budżecie M&W) → szerokie okna: rano od `pushAt` do 13:00, wieczorem od `remindAt` do 23:30;
+  gdy dziś już coś zrobione – nic nie wysyła.
+- 🔒 Automaty (`notify.mjs`, `export.mjs`) biorą **tylko konto właściciela** = najstarsze w Firebase Authentication (`ownerUid` w
+  `scripts/common.mjs`, ewentualnie zmienna `OWNER_UID`). Eksport przepuszcza tylko liczby i znane id dziedzin (żadnego wolnego tekstu).
+  W konsoli Firebase: Authentication → Ustawienia → Działania użytkowników → **wyłączone zakładanie kont**.
   Klucze Web Push tworzy automat sam: prywatny `srv/vapid` (zamknięty), publiczny `pub/vapid`. Dziennik wysyłki: `users/<uid>/srv/pushlog`.
 - 📤 `scripts/export.mjs` (robot `export.yml`, środa 21:13 zimą): ustawienia treści → `plan/ustawienia.json` (tylko preferencje, bez historii).
 - Sekret GitHuba **`FIREBASE_SA`** = klucz konta usługi Firebase (Ustawienia projektu → Konta usługi → Wygeneruj klucz prywatny,
@@ -48,6 +57,10 @@ jednostki), `source` `{authors, journal, year, doi, pmid, pmcid, citation}`, `li
 `blocks` – tekst akapit po akapicie: `{t:'h'|'h3'|'p', pl, en}`, `{t:'ul'|'ol', pl:[…], en:[…]}`, `{t:'table', cap, head:[…], rows:[[…]], note}`;
 w tekście wolno `**pogrubienie**` i `_kursywa_`. `keyPoints`, `practice` („co to zmienia w praktyce”), `safety`,
 `quiz` (5 pytań w stylu LEK-u: `{q, options:[4], correct:0–3, explain}`), `cards` (6–8 fiszek `{front, back}`).
+**Quiz bez podpowiedzi**: wszystkie 4 odpowiedzi wiarygodne (typowe pomyłki, sąsiednie progi, leki z tej samej grupy – nie „nigdy” / „zawsze” /
+absurdy), podobnej długości i budowy; poprawna nie może być najdłuższa i najdokładniejsza „z wyglądu”; `correct` rozłożone po 0–3.
+Aplikacja i tak miesza kolejność odpowiedzi, a robot sprawdza: ta sama pozycja we wszystkich pytaniach = błąd, poprawna wyraźnie najdłuższa
+(> 15% od każdej innej) w więcej niż 2 pytaniach = błąd. Wyjaśnienie nie może odwoływać się do liter („B”), tylko do treści.
 Rozdziały poza dziennym czasem: blok `{t:'more', title, sum, min, blocks:[…]}` – `sum` to skondensowane, ale **kompletne** omówienie
 (wszystkie liczby i wnioski rozdziału, akapity rozdziela `\n\n`), `blocks` – pełne tłumaczenie rozdziału (rozwijane przyciskiem); wtedy też `minutesFull`
 (cała praca), a `minutes` = główny tekst + omówienia.
@@ -62,11 +75,17 @@ Raz w tygodniu (**czwartek ok. 4:07** – limit tygodniowy Matiego odnawia się 
 więcej „za łatwy” → bardziej zaawansowane; dziedzina z przewagą 👎 → mniej lub inny typ prac).
 Nie powtarzaj tematów z ostatnich tygodni (sprawdź tytuły w indeksie). Publikuj od razu na `main` (zgoda właściciela). Zasady:
 1. **Źródła**: PubMed / PubMed Central (konektor PubMed). Najpierw artykuły przeglądowe, wytyczne i ich omówienia, przełomowe badania,
-   metaanalizy; także klasyki, jeśli nadal aktualne. Wolą renomowane czasopisma; prace jednego autora w słabszych czasopismach tylko z ramką krytyczną.
+   metaanalizy; także klasyki, jeśli nadal aktualne. **Renomowane czasopisma** (np. BMJ i czasopisma BMJ, Lancet-y w otwartym dostępie,
+   JAMA Network Open, CMAJ, Am Fam Physician – jeśli licencja pozwala, czasopisma towarzystw naukowych, Cochrane z licencją CC, BMC/PLOS
+   do badań). Wydawnictwa masowe (MDPI, Frontiers, Cureus, Hindawi) **tylko gdy w danym temacie nie ma nic lepszego** – wtedy w „Czytaj
+   krytycznie” punkt o czasopiśmie i jego ograniczeniach; najwyżej 1 taka praca w tygodniu. Prace jednego autora w słabszych czasopismach – też z ramką.
 2. **Licencja**: pełne tłumaczenie tylko dla CC BY, CC BY-SA, CC BY-NC, CC BY-NC-SA 4.0 lub CC0 (sprawdź `get_copyright_status`;
    brak potwierdzonej licencji = nie publikuj). **Bez „ND”** (zakaz utworów zależnych). W `license.changes` opisz zmiany.
 3. **Proporcje**: domyślnie 60% podstaw / 40% nowości (ustawienie `basics`). Dziedziny wg wag z ustawień (chirurgia i POZ = „więcej”),
    ginekologia i położnictwo tak, **psychiatria – nie**. Nastawienie na LEK i na to, co potrzebne każdemu lekarzowi.
+   **Rotacja**: każda dziedzina z wagą ≥ 1 (Normalnie/Więcej) co najmniej raz na 4 tygodnie – sprawdź w `articles/index.json`, których dziedzin
+   najdłużej nie było (zwłaszcza pediatria, ginekologia i położnictwo, choroby zakaźne, diabetologia, geriatria) i daj im pierwszeństwo.
+   Dziedzina z wagą 0 (Mniej) – najwyżej raz na 4 tygodnie. Nie dwa artykuły z tej samej dziedziny dzień po dniu (poza „Więcej”).
 4. **Długość**: zgodnie z ustawieniem `minutes` (10/20/30; ok. 150 słów PL na minutę). **Zawsze tłumacz całą pracę** (bez bibliografii) – nic nie
    pomijamy (życzenie Matiego). Gdy całość przekracza dzienny czas: najważniejsze rozdziały (LEK, praktyka, dawki, wnioski) w tekście głównym,
    pozostałe jako bloki `more` (omówienie + pełny rozdział pod przyciskiem); `scope.full = true`, w `scope.text` napisz, co jest w omówieniach.
@@ -77,7 +96,7 @@ Nie powtarzaj tematów z ostatnich tygodni (sprawdź tytuły w indeksie). Publik
    „odsetek negatywnych appendektomii (ang. _negative appendectomy rate_, NAR)”). Liczby, dawki, jednostki i progi **dokładnie jak w oryginale**
    (polski zapis: przecinek dziesiętny). Cudzysłowy polskie „…”. Pomijamy bibliografię i numery odnośników. Ryciny opisujemy słownie.
 7. **Dodatki**: „Dlaczego warto”, „Czytaj krytycznie” (nieścisłości, różnice z aktualnymi wytycznymi ESC/ESH/KDIGO/PTD itd., jednostki w Polsce),
-   wnioski, praktyka, bezpieczeństwo, 5 pytań, 6–8 fiszek.
+   wnioski, praktyka, bezpieczeństwo, 5 pytań (zasady „Quiz bez podpowiedzi” wyżej), 6–8 fiszek.
 8. **Kontrola jakości** (po każdym artykule, przed commitem): jeszcze raz przejdź oryginał akapit po akapicie i porównaj z tłumaczeniem
    wszystkie liczby, dawki, jednostki, progi, przedziały ufności, nazwy badań i leków, autorów (z `get_article_metadata`), DOI/PMID/PMCID,
    oraz czy żadne zdanie nie zginęło (także w blokach `more`). Odpowiedzi w quizie i fiszkach muszą wynikać z tekstu. Błędy popraw,
@@ -86,7 +105,8 @@ Nie powtarzaj tematów z ostatnich tygodni (sprawdź tytuły w indeksie). Publik
 10. Po dodaniu: `node tools/build-index.mjs` (buduje też `search.json`), `node tests/articles.mjs`, commit i push.
 
 ## Testowanie
-- `node tests/logic.mjs` – seria dni, dzień ochronny, cele, odznaki, fiszki, plan dnia (przykłady policzone ręcznie).
+- `node tests/logic.mjs` – seria dni, dzień ochronny, cele, odznaki, fiszki i ich limity, plan dnia, okna powiadomień, łączenie notatek,
+  wyniki w dziedzinach (przykłady policzone ręcznie).
 - `node tests/articles.mjs` – format, licencje, czas czytania, zgodność indeksu, maks. 2 długie artykuły w tygodniu.
 - `node tests/screens.mjs` – wszystkie ekrany w niewidocznej przeglądarce jak na telefonie (jasny i ciemny motyw): błędy JS, nic poza ekranem,
   przycisk EN, „przeczytane”, zapis ustawień. Zrzuty: `SHOTS=<katalog> node tests/screens.mjs`.

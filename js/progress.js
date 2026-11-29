@@ -107,3 +107,16 @@ export function weekStats(S, list, mon) {
 export const lastWeeks = (S, mon, n = 6) => Array.from({length: n}, (_, i) => {
   const m = addDays(mon, -7 * (n - 1 - i)); return {mon: m, n: countIn(S, m, addDays(m, 6))};
 });
+
+/* 🎯 quiz results per field: the last try of each article quiz + answers in the LEK mode (S.lekStat); list = index entries.
+   {domain: {ok, n, pct}} – only fields with at least one answer. Shown in Postępy and exported for the automat (weakFields). */
+export function fieldScores(S, list) {
+  const dom = Object.fromEntries(list.map(a => [a.id, a.domain])), out = {};
+  const add = (d, ok, n) => { if (!d || !n) return; const x = out[d] ||= {ok: 0, n: 0}; x.ok += ok; x.n += n; };
+  for (const [id, q] of Object.entries(S.quiz || {})) add(dom[id], q.last ?? q.best ?? 0, q.total || 0);
+  for (const [d, x] of Object.entries(S.lekStat || {})) add(d, x.ok || 0, x.n || 0);
+  for (const x of Object.values(out)) x.pct = Math.round(x.ok / x.n * 100);
+  return out;
+}
+/* fields below 60% (at least 3 answers) – a little more of them next week */
+export const weakFields = (S, list) => Object.entries(fieldScores(S, list)).filter(([, x]) => x.n >= 3 && x.pct < 60).map(([d]) => d);
