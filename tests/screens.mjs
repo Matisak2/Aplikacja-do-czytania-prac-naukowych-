@@ -80,9 +80,10 @@ for (const theme of ['light', 'dark']) {
   if (!await page.locator('#hlbar').isVisible()) problems.push(`[${theme}] zakreślacz: pasek nie pojawia się po zaznaczeniu`);
   else {
     await check(page, 'zakreslacz', theme);
-    await page.click('#hlbar [data-h=hl]'); await page.waitForTimeout(300);
-    if (!(await saved()).hl?.[id]?.includes(frag) || !await page.locator('#prose mark.hl').count())
-      problems.push(`[${theme}] zakreślenie się nie zapisało`);
+    await page.click('#hlbar .dot[data-c=g]'); await page.waitForTimeout(300);
+    if (!(await saved()).hl?.[id]?.some(h => h.t === frag && h.c === 'g') || !await page.locator('#prose mark.hl[data-c=g]').count())
+      problems.push(`[${theme}] zakreślenie (zielone) się nie zapisało`);
+    if (!await page.locator('#hlList .hli').count()) problems.push(`[${theme}] brak listy „Moje zakreślenia”`);
     await page.locator('#prose mark.hl').first().click();
     await page.click('#sheet [data-a=card]');
     await page.fill('#cfF', 'Pytanie testowe?'); await check(page, 'nowa-fiszka', theme); await page.click('#cfS');
@@ -156,7 +157,7 @@ for (const theme of ['light', 'dark']) {
   await page.goto(url + '#/');
   await page.waitForSelector('.today, .empty');
   await check(page, 'dzis-po', theme);
-  for (const [hash, name] of [['#/archiwum', 'archiwum'], ['#/postepy', 'postepy'], ['#/tydzien', 'tydzien'], ['#/slowniczek', 'slowniczek'],
+  for (const [hash, name] of [['#/archiwum', 'archiwum'], ['#/postepy', 'postepy'], ['#/tydzien', 'tydzien'], ['#/slowniczek', 'slowniczek'], ['#/zakreslenia', 'zakreslenia'],
     ['#/ustawienia', 'ustawienia']]) {
     await page.goto(url + hash); await page.waitForSelector('main .card'); await check(page, name, theme);
   }

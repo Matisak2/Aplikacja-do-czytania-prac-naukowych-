@@ -8,7 +8,11 @@ const bad = [];
 const err = (f, m) => bad.push(`${f}: ${m}`);
 const str = x => typeof x === 'string' && x.trim().length > 0;
 const LICENSES = /^CC (BY|BY-SA|BY-NC|BY-NC-SA) 4\.0$|^CC0 1\.0$/; /* no „ND” – a translation is an adaptation */
-const words = a => a.blocks.reduce((s, b) => s + (b.t === 'table' ? b.rows.flat().join(' ') : [].concat(b.pl).join(' ')).split(/\s+/).length, 0);
+const wc = t => String(t).split(/\s+/).filter(Boolean).length;
+const bw = b => wc(b.t === 'table' ? b.rows.flat().join(' ') : [].concat(b.pl).join(' '));
+/* default reading = main blocks + the compressed reviews; full = main blocks + the full chapters */
+const words = a => a.blocks.reduce((s, b) => s + (b.t === 'more' ? wc(b.title) + wc(b.sum) : bw(b)), 0);
+const wordsFull = a => a.blocks.reduce((s, b) => s + (b.t === 'more' ? (b.blocks || []).reduce((x, y) => x + bw(y), 0) : bw(b)), 0);
 
 const files = readdirSync(dir).filter(f => f !== 'index.json' && f.endsWith('.json'));
 const ids = new Set();
@@ -30,8 +34,7 @@ for (const f of files) {
   if (!LICENSES.test(a.license?.name || '') || !/^https:\/\/creativecommons\.org\//.test(a.license?.url || '') || !str(a.license?.changes))
     err(f, `licencja „${a.license?.name}” niedozwolona lub niepełna (bez ND; potrzebne url i opis zmian)`);
   if (!Array.isArray(a.blocks) || a.blocks.length < 3) err(f, 'za mało bloków tekstu');
-  (a.blocks || []).forEach((b, i) => {
-    const at = `blok ${i} (${b.t})`;
+  const check = (b, at) => {
     if (['h', 'h3', 'p'].includes(b.t)) { if (!str(b.pl)) err(f, at + ': brak pl'); if (b.en !== undefined && !str(b.en)) err(f, at + ': puste en'); }
     else if (['ul', 'ol'].includes(b.t)) {
       if (!Array.isArray(b.pl) || !b.pl.length || !b.pl.every(str)) err(f, at + ': pl musi być listą tekstów');
@@ -40,8 +43,14 @@ for (const f of files) {
       if (!Array.isArray(b.rows) || !b.rows.length) err(f, at + ': brak wierszy');
       const n = b.head?.length;
       if (n && b.rows.some(r => r.length !== n)) err(f, at + ': wiersze mają inną liczbę kolumn niż nagłówek');
+    } else if (b.t === 'more' && !at.includes('›')) {
+      if (!str(b.title) || !str(b.sum)) err(f, at + ': rozdział „more” potrzebuje title i sum (omówienie)');
+      if (!Array.isArray(b.blocks) || !b.blocks.length) err(f, at + ': rozdział „more” bez pełnego tekstu (blocks)');
+      (b.blocks || []).forEach((x, j) => check(x, `${at} › ${j} (${x.t})`));
+      if (wc(b.sum) > 0.8 * (b.blocks || []).reduce((x, y) => x + bw(y), 0)) err(f, at + ': omówienie dłuższe niż 80% pełnego rozdziału');
     } else err(f, at + ': nieznany typ bloku');
-  });
+  };
+  (a.blocks || []).forEach((b, i) => check(b, `blok ${i} (${b.t})`));
   for (const k of ['keyPoints', 'practice']) if (!Array.isArray(a[k]) || a[k].length < 3 || !a[k].every(str)) err(f, `${k}: co najmniej 3 punkty`);
   if (!Array.isArray(a.quiz) || a.quiz.length < 3) err(f, 'quiz: co najmniej 3 pytania');
   (a.quiz || []).forEach((q, i) => {
@@ -53,6 +62,11 @@ for (const f of files) {
   /* reading time ~150 words a minute (careful reading of a medical text) */
   if (a.blocks) { const est = words(a) / 150; if (Math.abs(est - a.minutes) > Math.max(4, a.minutes * 0.25))
     err(f, `minutes=${a.minutes}, a tekst ma ok. ${Math.round(est)} min czytania`); }
+  if (a.blocks?.some(b => b.t === 'more')) {
+    const est = wordsFull(a) / 150;
+    if (!Number.isInteger(a.minutesFull) || Math.abs(est - a.minutesFull) > Math.max(4, a.minutesFull * 0.25))
+      err(f, `minutesFull=${a.minutesFull}, a pełny tekst ma ok. ${Math.round(est)} min czytania`);
+  }
   if (a.long !== true && a.minutes > 35) err(f, 'ponad 35 min – oznacz long: true (dłuższa lektura)');
 }
 

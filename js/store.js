@@ -22,6 +22,8 @@ export const DEFAULTS = {
     goalWeek: 5,          /* articles a week */
     goalMonth: 20,        /* articles a month */
     theme: 'light', font: 'serif', size: 2, showEn: true,
+    hlLast: 'y',          /* the last highlighter colour */
+    hlNames: {},          /* own names of the 8 highlighter colours (empty = default) */
   },
   read: {},   /* id → {at: 'YYYY-MM-DD', ts} */
   pos: {},    /* id → scroll position 0..1 */
@@ -99,10 +101,15 @@ export function addBadges(ids) {
   return nw;
 }
 
-/* 🖍️ highlights */
-export const hlOf = id => S.hl[id] || [];
-export function addHl(id, txt) { const l = hlOf(id); if (!l.includes(txt)) S.hl[id] = [...l, txt]; save(); }
-export function removeHl(id, txt) { const l = hlOf(id).filter(x => x !== txt); if (l.length) S.hl[id] = l; else delete S.hl[id]; save(); }
+/* 🖍️ highlights: [{t: text, c: colour, at}] (older copies kept plain strings = yellow) */
+export const hlNorm = l => (l || []).map(x => typeof x === 'string' ? {t: x, c: 'y'} : x);
+export const hlOf = id => hlNorm(S.hl[id]);
+export function addHl(id, txt, c = 'y') {
+  const l = hlOf(id), o = l.find(x => x.t === txt);
+  if (o) o.c = c; else l.push({t: txt, c, at: today()});
+  S.hl[id] = l; S.settings.hlLast = c; save();
+}
+export function removeHl(id, txt) { const l = hlOf(id).filter(x => x.t !== txt); if (l.length) S.hl[id] = l; else delete S.hl[id]; save(); }
 export function appendNote(id, txt) { const n = noteOf(id).trimEnd(); S.notes[id] = (n ? n + '\n\n' : '') + txt; save(); }
 /* 🃏 own flash cards: join the reviews tomorrow */
 export function addMyCard(art, front, back) {

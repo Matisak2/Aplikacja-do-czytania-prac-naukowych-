@@ -6,13 +6,13 @@ import {list, article, plan, warm, weekMarks} from './articles.js';
 import {quizCard} from './quiz.js';
 import {streak, goals, counters, BADGES, earned, weekStats, lastWeeks} from './progress.js';
 import {GLOSS, annotate} from './glossary.js';
-import {applyMarks, clearMarks, selectedIn} from './marks.js';
+import {applyMarks, clearMarks, recolor, selectedIn, COLORS, colorName} from './marks.js';
 import {dueKeys, parse, STEPS} from './review.js';
 
 const app = $('#app');
 let cloud = null; /* js/cloud.js once loaded (Firebase); null = this phone only */
 let view = 'home';
-const VERSION = 'etap 4 · v7';
+const VERSION = 'etap 4 · v8';
 
 /* ---------- look (theme, text size, font) ---------- */
 function applyLook() {
@@ -143,6 +143,13 @@ function blockHtml(b, i) {
       return `<${b.t}>${items}</${b.t}>${en ? `<p style="margin:-.3em 0 .4em;text-align:right">${enBtn}</p>`
         + enBox(`<${b.t}>${b.en.map(x => `<li>${rich(x)}</li>`).join('')}</${b.t}>`) : ''}`;
     }
+    case 'more': {
+      const inner = (b.blocks || []).map((x, j) => blockHtml(x, `${i}_${j}`)).join('');
+      const sum = String(b.sum || '').split(/\n\n+/).map(x => `<p>${rich(x)}</p>`).join('');
+      return `<section class="more"><h2>${rich(b.title)}</h2><div class="msum"><b class="lbl">W skrócie</b>${sum}</div>`
+        + `<button class="mbtn" data-more="${i}" aria-expanded="false">📖 Cały rozdział po polsku${b.min ? ` · ${b.min} min` : ''}</button>`
+        + `<div class="mfull" id="mf${i}" hidden>${inner}<button class="mbtn" data-less="${i}">▲ Zwiń rozdział</button></div></section>`;
+    }
     case 'table': {
       const head = b.head ? `<thead><tr>${b.head.map(h => `<th>${rich(h)}</th>`).join('')}</tr></thead>` : '';
       const rows = b.rows.map(r => `<tr>${r.map(c => `<td>${rich(c)}</td>`).join('')}</tr>`).join('');
@@ -200,19 +207,47 @@ function toNotes(a, txt) {
   store.appendNote(a.id, `„${txt}”`); $('#note').value = store.noteOf(a.id); $('#noteSt').textContent = 'Dodano do notatek ✓';
   toast('Dodano do notatek 📝');
 }
-function highlight(a, txt) {
-  const prose = $('#prose');
-  if (!store.hlOf(a.id).includes(txt)) { store.addHl(a.id, txt); applyMarks(prose, [txt]); }
+const hlName = c => colorName(c, store.settings().hlNames);
+const dots = (cur = '') => COLORS.map(x => `<button class="dot" data-c="${x.c}" aria-pressed="${x.c === cur}">`
+  + `<i data-c="${x.c}"></i>${esc(hlName(x.c))}</button>`).join('');
+function highlight(a, txt, c = store.settings().hlLast || 'y') {
+  const prose = $('#prose'), had = store.hlOf(a.id).some(x => x.t === txt);
+  store.addHl(a.id, txt, c);
+  if (had) recolor(prose, txt, c); else applyMarks(prose, [{t: txt, c}]);
+  refreshHl(a);
+}
+/* „Moje zakreślenia” in the notes card, grouped by colour */
+function hlListHtml(id) {
+  const l = store.hlOf(id);
+  if (!l.length) return '';
+  return `<h3>🖍️ Moje zakreślenia (${l.length})</h3>` + COLORS.filter(x => l.some(h => h.c === x.c)).map(x =>
+    `<div class="hlg" data-c="${x.c}"><b><i></i>${esc(hlName(x.c))}</b>${l.filter(h => h.c === x.c)
+      .map(h => `<button class="hli" data-go="${esc(h.t)}">${esc(h.t)}</button>`).join('')}</div>`).join('')
+    + '<p class="mini">Wszystkie zakreślenia ze wszystkich artykułów: <a href="#/zakreslenia">🖍️ Zakreślenia</a></p>';
+}
+function refreshHl(a) {
+  const box = $('#hlList'); if (!box) return;
+  box.innerHTML = hlListHtml(a.id);
+  $$('[data-go]', box).forEach(b => b.addEventListener('click', () => {
+    const m = [...$$('#prose mark.hl')].find(x => x.dataset.hl === b.dataset.go);
+    if (m) { m.closest('.mfull')?.removeAttribute('hidden'); m.scrollIntoView({behavior: 'smooth', block: 'center'});
+      m.classList.add('flash'); setTimeout(() => m.classList.remove('flash'), 1600); }
+  }));
 }
 function markSheet(a, txt) {
-  const sh = sheet(`<h3>🖍️ Zakreślony fragment</h3><blockquote class="q">${esc(txt)}</blockquote>`
+  const cur = store.hlOf(a.id).find(x => x.t === txt)?.c || 'y';
+  const sh = sheet(`<h3>🖍️ Zakreślony fragment</h3><blockquote class="q" data-c="${cur}">${esc(txt)}</blockquote>`
+    + `<p class="mini" style="margin:0 0 4px">Kolor:</p><div class="dots">${dots(cur)}</div>`
     + '<div class="acts"><button class="btn soft" data-a="note">📝 Do notatek</button><button class="btn soft" data-a="card">🃏 Zrób fiszkę</button>'
     + '<button class="btn soft no" data-a="del">🗑️ Usuń zakreślenie</button></div><button class="btn soft" data-close>Zamknij</button>');
+  $$('.dot', sh).forEach(b => b.addEventListener('click', () => {
+    highlight(a, txt, b.dataset.c); sh.hidden = true; toast(`Kolor: ${hlName(b.dataset.c)}`);
+  }));
   $$('[data-a]', sh).forEach(b => b.addEventListener('click', () => {
     sh.hidden = true;
     if (b.dataset.a === 'note') toNotes(a, txt);
     else if (b.dataset.a === 'card') cardSheet(a, txt);
-    else { store.removeHl(a.id, txt); clearMarks($('#prose'), txt); toast('Usunięto zakreślenie'); }
+    else { store.removeHl(a.id, txt); clearMarks($('#prose'), txt); refreshHl(a); toast('Usunięto zakreślenie'); }
   }));
 }
 /* selecting text in the article shows a small bar: 🖍️ / 📝 / 🃏 */
@@ -220,21 +255,22 @@ function wireSelection(a, prose) {
   let hb = $('#hlbar');
   if (!hb) {
     hb = document.createElement('div'); hb.id = 'hlbar'; hb.className = 'hlbar'; hb.hidden = true;
-    hb.innerHTML = '<button data-h="hl">🖍️ Zakreśl</button><button data-h="note">📝 Do notatek</button><button data-h="card">🃏 Fiszka</button>';
     document.body.append(hb);
   }
+  hb.innerHTML = `<div class="dots" role="toolbar" aria-label="Zakreśl kolorem">${dots()}</div>`
+    + '<div class="hacts"><button data-h="note">📝 Do notatek</button><button data-h="card">🃏 Fiszka</button></div>';
   let pending = '', t = 0;
   const onSel = () => { clearTimeout(t); t = setTimeout(() => {
     const s = selectedIn(prose); if (s && s.length >= 3) { pending = s; hb.hidden = false; } else if (!hb.contains(document.activeElement)) hb.hidden = true;
   }, 250); };
   const act = e => {
-    const b = e.target.closest('[data-h]'); if (!b || !pending) return;
+    const b = e.target.closest('[data-h], .dot'); if (!b || !pending) return;
     e.preventDefault();
     const txt = pending; pending = ''; hb.hidden = true;
-    highlight(a, txt); getSelection()?.removeAllRanges();
+    highlight(a, txt, b.dataset.c || store.settings().hlLast || 'y'); getSelection()?.removeAllRanges();
     if (b.dataset.h === 'note') toNotes(a, txt);
     else if (b.dataset.h === 'card') cardSheet(a, txt);
-    else toast('Zakreślono 🖍️ – dotknij, żeby dodać do notatek lub fiszek');
+    else toast(`🖍️ ${hlName(b.dataset.c)} – dotknij zakreślenia, żeby zmienić kolor lub zrobić fiszkę`);
   };
   const keep = e => e.preventDefault(); /* tapping the bar must not clear the selection first */
   document.addEventListener('selectionchange', onSel);
@@ -263,7 +299,12 @@ async function viewArticle(id) {
     src.pmid && `<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(src.pmid)}/" target="_blank" rel="noopener">PubMed</a>`].filter(Boolean).join(' · ');
   const notes = (a.readerNotes || []).length
     ? `<section class="note warn"><b class="h">🧐 Czytaj krytycznie</b><ul>${a.readerNotes.map(x => `<li>${rich(x)}</li>`).join('')}</ul></section>` : '';
-  const scope = a.scope && !a.scope.full ? `<section class="note info"><b class="h">✂️ Skrót artykułu</b>${rich(a.scope.text)}</section>` : '';
+  const hasMore = a.blocks.some(b => b.t === 'more');
+  const orig = src.pmcid ? `https://pmc.ncbi.nlm.nih.gov/articles/${src.pmcid}/` : src.doi ? `https://doi.org/${src.doi}` : '';
+  const origBtn = orig ? `<a class="btn soft orig" href="${esc(orig)}" target="_blank" rel="noopener">🔗 Oryginał po angielsku${src.pmcid ? ' (PMC)' : ''}</a>` : '';
+  const scope = a.scope && (!a.scope.full || hasMore) ? `<section class="note info"><b class="h">${a.scope.full ? '📖 Pełne tłumaczenie' : '✂️ Skrót artykułu'}</b>`
+    + `${rich(a.scope.text)}${hasMore ? `<p class="mini" style="margin:6px 0 0">Rozdziały oznaczone „W skrócie” to skondensowane omówienie – `
+      + `przycisk „📖 Cały rozdział” pokazuje pełne tłumaczenie. Cała praca: ok. ${a.minutesFull || a.minutes} min.</p>` : ''}</section>` : '';
   const fav = store.isFav(a.id);
   app.innerHTML = `<section class="card art-head" style="--h:${d.hue}">`
     + `<button class="favb" id="favBtn" aria-pressed="${fav}" aria-label="Ulubione">${fav ? '★' : '☆'}</button>${chips(a)}<h1 class="atitle">${esc(a.title)}</h1><p class="otitle">${esc(a.titleOrig)}</p>`
@@ -278,12 +319,19 @@ async function viewArticle(id) {
     + `<section class="card rate" id="rate">${rateHtml(a.id)}</section>`
     + `<section class="card notes"><h2>📝 Moje notatki</h2><textarea id="note" rows="4" `
     + `placeholder="Co chcesz zapamiętać? Co sprawdzić na oddziale?">${esc(store.noteOf(a.id))}</textarea>`
-    + `<p class="mini" id="noteSt">Zapisuje się samo. 🖍️ Zaznacz zdanie w tekście, żeby je zakreślić, dodać tutaj albo zrobić z niego fiszkę.</p>`
-    + `<div id="myCards">${myCardsHtml(a.id)}</div></section>`
-    + `<section class="cite"><p><b>Źródło:</b> ${esc(src.citation || '')}</p><p><b>Licencja:</b> `
+    + `<p class="mini" id="noteSt">Zapisuje się samo. 🖍️ Zaznacz zdanie w tekście, żeby je zakreślić jednym z 8 kolorów, dodać tutaj albo zrobić z niego fiszkę.</p>`
+    + `<div id="hlList"></div><div id="myCards">${myCardsHtml(a.id)}</div></section>`
+    + origBtn + `<section class="cite"><p><b>Źródło:</b> ${esc(src.citation || '')}</p><p><b>Licencja:</b> `
     + `<a href="${esc(a.license?.url || '#')}" target="_blank" rel="noopener">${esc(a.license?.name || '')}</a>. ${rich(a.license?.changes || '')}</p>`
     + `<p>Tłumaczenie przygotowała AI (Claude). Przy dawkach leków i decyzjach klinicznych sprawdzaj ChPL i aktualne wytyczne.</p></section>`;
-  $$('.enb', app).forEach(btn => btn.addEventListener('click', () => {
+  $$('[data-more]', app).forEach(btn => btn.addEventListener('click', () => {
+    const f = $('#mf' + btn.dataset.more); f.hidden = false; btn.hidden = true;
+  }));
+  $$('[data-less]', app).forEach(btn => btn.addEventListener('click', () => {
+    const f = $('#mf' + btn.dataset.less), open = $(`[data-more="${btn.dataset.less}"]`);
+    f.hidden = true; open.hidden = false; open.scrollIntoView({block: 'center'});
+  }));
+  $$('#prose .enb').forEach(btn => btn.addEventListener('click', () => {
     const box = $('#en' + btn.dataset.en), on = box.hidden;
     box.hidden = !on; btn.setAttribute('aria-pressed', String(on));
   }));
@@ -309,7 +357,7 @@ async function viewArticle(id) {
   wireRate(a.id); wireMyCards(a.id);
   /* 🖍️ highlights, then 📖 glossary (so a highlight never splits a term) */
   const prose = $('#prose');
-  applyMarks(prose, store.hlOf(a.id));
+  applyMarks(prose, store.hlOf(a.id)); refreshHl(a);
   const dict = {...GLOSS, ...(a.gloss || {})};
   for (const el of [$('.art-head .why', app), $('.note.warn', app), prose, $('.sum', app)]) if (el) annotate(el, a.gloss || {});
   const onTap = e => {
@@ -335,11 +383,11 @@ const norm = t => String(t || '').toLowerCase().replace(/ł/g, 'l').normalize('N
 async function viewArchive() {
   header({title: 'Archiwum'}); tab('archive');
   const all = (await list()).filter(a => a.date <= today());
-  const F = [['all', 'Wszystkie'], ['unread', 'Nieprzeczytane'], ['fav', '⭐ Ulubione'], ['notes', '📝 Z notatkami'],
+  const F = [['all', 'Wszystkie'], ['unread', 'Nieprzeczytane'], ['fav', '⭐ Ulubione'], ['notes', '📝 Z notatkami'], ['hl', '🖍️ Z zakreśleniami'],
     ['podstawy', '🧱 Podstawy'], ['nowosci', '✨ Nowości'],
     ...DOMAINS.filter(d => all.some(a => a.domain === d.id)).map(d => [d.id, d.icon + ' ' + d.name])];
   const pick = a => filt === 'all' ? true : filt === 'unread' ? !store.isRead(a.id) : filt === 'fav' ? store.isFav(a.id)
-    : filt === 'notes' ? !!store.noteOf(a.id) : filt === a.kind || filt === a.domain;
+    : filt === 'notes' ? !!store.noteOf(a.id) : filt === 'hl' ? store.hlOf(a.id).length > 0 : filt === a.kind || filt === a.domain;
   const q = norm(query.trim());
   const hit = a => !q || norm([a.title, a.titleOrig, a.why, domain(a.domain).name, store.noteOf(a.id)].join(' ')).includes(q);
   const shown = all.filter(a => pick(a) && hit(a));
@@ -392,7 +440,8 @@ async function viewProgress() {
       : '<p class="mini" style="margin:0 0 4px">Po każdym artykule czeka 5 pytań – tu zobaczysz wyniki.</p>')
     + `<p style="margin:0">Fiszki: <b>${cards.length}</b> · dobrze utrwalone (≥ 2 tygodnie): <b>${learned}</b></p>`
     + `<a class="btn soft" href="#/quiz-tygodnia">📆 Quiz z bieżącego tygodnia</a></section>`
-    + '<a class="btn soft" href="#/tydzien">📊 Podsumowanie tygodnia</a><a class="btn soft" href="#/slowniczek">📖 Słowniczek skrótów</a>';
+    + '<a class="btn soft" href="#/tydzien">📊 Podsumowanie tygodnia</a><a class="btn soft" href="#/zakreslenia">🖍️ Moje zakreślenia</a>'
+    + '<a class="btn soft" href="#/slowniczek">📖 Słowniczek skrótów</a>';
 }
 
 /* ---------- Powtórki (fiszki) ---------- */
@@ -504,6 +553,26 @@ async function viewWeek(mon) {
   })));
 }
 
+/* ---------- 🖍️ Wszystkie zakreślenia ---------- */
+let hlF = 'all';
+async function viewHighlights() {
+  header({title: '🖍️ Zakreślenia', back: true}); tab('');
+  const idx = Object.fromEntries((await list()).map(m => [m.id, m])), H = store.data().hl;
+  const items = Object.entries(H).flatMap(([id, l]) => store.hlNorm(l).map(h => ({...h, id}))).filter(h => idx[h.id]);
+  const used = COLORS.filter(x => items.some(h => h.c === x.c));
+  const shown = items.filter(h => hlF === 'all' || h.c === hlF);
+  const byArt = [...new Set(shown.map(h => h.id))].sort((x, y) => idx[y].date.localeCompare(idx[x].date));
+  app.innerHTML = `<div class="seg" role="toolbar"><button data-f="all" aria-pressed="${hlF === 'all'}">Wszystkie · ${items.length}</button>`
+    + used.map(x => `<button data-f="${x.c}" aria-pressed="${hlF === x.c}"><i class="sw8" data-c="${x.c}"></i>${esc(hlName(x.c))} · `
+      + `${items.filter(h => h.c === x.c).length}</button>`).join('') + '</div>'
+    + (byArt.length ? byArt.map(id => `<section class="card hlart"><a class="ht" href="#/a/${encodeURIComponent(id)}">${esc(idx[id].title)} ›</a>`
+      + shown.filter(h => h.id === id).map(h => `<blockquote class="q" data-c="${h.c}">${esc(h.t)}<small>${esc(hlName(h.c))}</small></blockquote>`).join('')
+      + '</section>').join('')
+      : `<section class="card empty"><div class="big">🖍️</div><p>Jeszcze nic nie zakreśliłeś.</p><p class="mini">W artykule zaznacz palcem zdanie `
+        + `i wybierz kolor – tu zobaczysz wszystko w jednym miejscu, np. same zielone „Na LEK” przed egzaminem.</p></section>`);
+  $$('.seg button', app).forEach(b => b.addEventListener('click', () => { hlF = b.dataset.f; viewHighlights(); }));
+}
+
 /* ---------- 📖 Słowniczek ---------- */
 let gq = '';
 function viewGlossary() {
@@ -560,6 +629,9 @@ function viewSettings() {
     + DOMAINS.map(d => `<div class="dom"><span>${d.icon} ${esc(d.name)}</span><div class="opts">`
       + W.map(([w, l]) => `<button data-w="${d.id}" data-wv="${w}" aria-pressed="${(s.weights[d.id] ?? 1) === w}">${l}</button>`).join('') + '</div></div>').join('')
     + sw('quiz', 'Quiz po artykule', '5 pytań w stylu LEK-u z wyjaśnieniami') + '</section>'
+    + `<section class="card set"><h2>🖍️ Kolory zakreślacza</h2><p class="mini" style="margin:0 0 6px">Możesz zmienić znaczenie każdego koloru `
+    + `(puste pole = domyślne).</p>${COLORS.map(x => `<div class="it hln"><span><i class="sw8" data-c="${x.c}"></i></span>`
+      + `<input type="text" data-hln="${x.c}" maxlength="28" placeholder="${esc(x.name)}" value="${esc(s.hlNames?.[x.c] || '')}"></div>`).join('')}</section>`
     + `<section class="card set"><h2>🙂 O Tobie</h2><div class="it"><span>Jak się do Ciebie zwracać</span>`
     + `<input type="text" id="name" maxlength="24" placeholder="np. Mati" value="${esc(s.name)}"></div></section>`
     + `<p class="mini" style="text-align:center">Dawka Wiedzy · ${VERSION}<br>Artykuły z licencjami Creative Commons, przetłumaczone przez AI.</p>`;
@@ -582,6 +654,9 @@ function viewSettings() {
   r.addEventListener('input', () => { $('.split', app).innerHTML = `<span>🧱 Podstawy ${r.value}%</span><span>✨ Nowości ${100 - r.value}%</span>`; });
   r.addEventListener('change', () => store.setSetting('basics', +r.value));
   $('#name').addEventListener('change', e => store.setSetting('name', e.target.value.trim()));
+  $$('[data-hln]', app).forEach(i => i.addEventListener('change', () => {
+    store.setSetting('hlNames', {...store.settings().hlNames, [i.dataset.hln]: i.value.trim()}); toast('Zapisano ✓');
+  }));
 }
 
 /* ---------- konto (Firebase) ---------- */
@@ -678,6 +753,7 @@ async function route() {
       else if (h === '/quiz-tygodnia') await viewWeekQuiz();
       else if (h.startsWith('/tydzien')) await viewWeek(h.slice(9));
       else if (h === '/slowniczek') viewGlossary();
+      else if (h === '/zakreslenia') await viewHighlights();
       else if (h === '/ustawienia') viewSettings();
       else await viewHome(); }
   } catch (e) {

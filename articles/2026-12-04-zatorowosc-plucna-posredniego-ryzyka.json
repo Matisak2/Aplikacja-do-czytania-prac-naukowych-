@@ -4,12 +4,16 @@
   "kind": "podstawy",
   "domain": "pulmonologia",
   "minutes": 20,
+  "minutesFull": 30,
   "long": false,
   "lek": true,
   "title": "Zatorowość płucna pośredniego ryzyka – rozpoznanie, stratyfikacja i leczenie",
   "titleOrig": "Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management",
   "why": "Pacjent z zatorowością płucną, który ma **prawidłowe ciśnienie**, ale przeciążoną prawą komorę, to najtrudniejsza grupa: większość wyzdrowieje na samej heparynie, a część nagle się zdekompensuje. Ten przegląd porządkuje, jak liczyć **PESI/sPESI**, kiedy patrzeć na **RV/LV** i troponinę, co naprawdę wykazało badanie **PEITHO** i dlaczego nie podajemy rutynowo trombolizy. Na LEK – pewniak.",
-  "scope": {"full": false, "text": "Skrót: przetłumaczono wstęp, definicje i klasyfikację, stratyfikację ryzyka (dysfunkcja prawej komory, troponiny, peptydy natriuretyczne, PESI/sPESI, skala Bova), leczenie przeciwkrzepliwe, trombolizę ogólnoustrojową i w zmniejszonej dawce, leczenie przezcewnikowe (w skrócie), embolektomię chirurgiczną, filtry żyły głównej dolnej, zespoły PERT i wnioski. Pominięto omówienie mniej używanych biomarkerów (h-FABP, NGAL, cystatyna C, GDF-15), szczegółowe porównanie metaanaliz, urządzenia wspomagania krążenia, NLPZ, leki rozszerzające naczynia płucne i nowe leki oraz część tabel z wynikami badań."},
+  "scope": {
+    "full": true,
+    "text": "Pełne tłumaczenie tekstu głównego i tabel (bez ryciny 1 i bibliografii). Najważniejsze rozdziały – definicje, stratyfikacja ryzyka, leczenie przeciwkrzepliwe i trombolityczne, filtry, PERT, wnioski – czytasz w całości; inne biomarkery, leczenie przezcewnikowe, porównanie metaanaliz, tabele i inne metody leczenia mają skondensowane omówienie, a pełny tekst pod przyciskiem."
+  },
   "readerNotes": [
     "W oryginale w opisie klasyfikacji ESC jest pomyłka: zamiast „pośrednie-niskie” i „pośrednie-wysokie” napisano „niskie” i „wysokie”. W tłumaczeniu poprawiono to zgodnie z wytycznymi ESC 2019 (pośrednie-wysokie = **dysfunkcja RV w obrazowaniu i podwyższona troponina**; pośrednie-niskie = jedno z nich albo żadne przy PESI III–V / sPESI ≥ 1).",
     "Wg ESC 2019 pacjent z sPESI = 0, ale z cechami przeciążenia RV w obrazowaniu lub podwyższonymi biomarkerami też należy do grupy **pośredniego-niskiego** ryzyka – w tekście to nie wybrzmiewa. PESI ma klasy I–V (pośrednie ryzyko to klasa III–V, nie tylko III–IV).",
@@ -29,62 +33,503 @@
   "license": {
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Zmiany: tłumaczenie na język polski, skrót (wybrane rozdziały – opis w ramce „Skrót artykułu”), poprawienie oczywistej pomyłki w opisie klasyfikacji ESC (oznaczone w uwagach), pominięcie ryciny, części tabel i bibliografii, dodanie podsumowania, uwag dla czytelnika i pytań kontrolnych."
+    "changes": "Zmiany: tłumaczenie na język polski; dodane skondensowane omówienia wybranych rozdziałów (pełne tłumaczenie dostępne obok); poprawienie oczywistej pomyłki w opisie klasyfikacji ESC (oznaczone w uwagach); pominięcie ryciny i bibliografii; dodanie podsumowania, uwag dla czytelnika i pytań kontrolnych."
   },
   "blocks": [
-    {"t": "h", "pl": "Wprowadzenie", "en": "Introduction"},
-    {"t": "p", "pl": "Zatorowość płucna (ZP) jest trzecią najczęstszą przyczyną zgonów wśród pacjentów hospitalizowanych. Dzieli się ją na ZP niskiego, pośredniego (ang. _submassive_) i wysokiego ryzyka – na podstawie stabilności hemodynamicznej i obecności przeciążenia prawej komory. Pacjenta uważa się za **niestabilnego hemodynamicznie**, jeśli ciśnienie skurczowe (SBP) wynosi **< 90 mm Hg** albo spadło o **≥ 40 mm Hg** od wartości wyjściowej, albo hipotensja wymaga leków inotropowych lub wazopresyjnych. U pacjentów stabilnych hemodynamicznie ZP jest niskiego ryzyka, jeśli nie ma cech przeciążenia prawego serca, a pośredniego ryzyka – jeśli takie cechy są. ZP wysokiego ryzyka to ZP z niestabilnością hemodynamiczną. O ile postępowanie w ZP wysokiego i niskiego ryzyka jest stosunkowo dobrze poznane, o tyle wiedza o najlepszym leczeniu ZP pośredniego ryzyka pozostaje ograniczona. Śmiertelność w ZP pośredniego ryzyka wynosi według doniesień **3–14%**. Próby poprawy rokowania przynoszą ograniczone efekty z powodu dużej zmienności obrazu klinicznego i sposobu rozpoznawania. Głównymi trudnościami są nieliczne badania o zbyt małej mocy, różne definicje ZP pośredniego ryzyka i niestandaryzowane parametry dysfunkcji prawej komory (ang. _right ventricular dysfunction_, RVD). Brakuje też informacji, co zapowiada dekompensację, a co stabilność, przez co trudno przewidywać ryzyko w krótkim i średnim okresie. W tym przeglądzie omawiamy definicje, czynniki rokownicze, stratyfikację ryzyka i leczenie ZP pośredniego ryzyka.", "en": "Pulmonary embolism (PE) is the third most common cause of death among hospitalized patients. PE can be classified into low-risk, intermediate-risk (or submassive), and high-risk PE based on the hemodynamic stability and presence of right ventricular strain. Patients are considered hemodynamically unstable if systolic blood pressure (SBP) is <90 mmHg or a drop in SBP of ≥40 mm Hg or more from baseline or hypotension requires inotropes or vasopressors. Among hemodynamically stable patients, PE is described as low-risk if there is no evidence of right heart strain, and intermediate-risk in the presence of right heart strain. PE is stratified as high-risk when there is hemodynamic instability. Though often the management of high- and low-risk PE is reasonably well understood, our understanding on the management and best practices in intermediate-risk remains limited. Mortality from intermediate-risk PE has been reported to range from 3 to 14%. Efforts to improve prognosis in people with intermediate-risk PE have yielded limited success due to the wide variability in the presentation and diagnosis of these patients. Limited and underpowered research studies, different definitions of intermediate-risk PE, and non-standardized right ventricular dysfunction (RVD) parameters are some of the main challenges faced. Furthermore, there is limited information about predictors of decompensation versus stability in this population which makes risk prediction challenging in the short and intermediate term. To explore treatment recommendations, we review the definitions, prognostic variables, risk stratification, and management of intermediate-risk PE."},
-    {"t": "h", "pl": "Definicje i klasyfikacja", "en": "Definitions and Classification"},
-    {"t": "p", "pl": "Określenie „ZP pośredniego ryzyka” dotyczy pacjentów, których stan jest cięższy niż w typowej ZP niskiego ryzyka, ale lżejszy niż w masywnej ZP z niestabilnością hemodynamiczną. Kluczową rolę w tej stratyfikacji odgrywa RVD, często łączona z podwyższonymi biomarkerami sercowymi. W piśmiennictwie toczy się jednak dyskusja, czy niezbędne jest jedno z tych kryteriów, czy oba. Wytyczne American Heart Association (AHA), American College of Chest Physicians (ACCP) i Europejskiego Towarzystwa Kardiologicznego (ESC) różnią się w tej kwestii (tabela 1).", "en": "The term “intermediate-risk PE” refers to a population of patients whose illness severity falls between that of massive PE, which is marked by hemodynamic instability, and standard low-risk PE. Because of its crucial role in disease severity, RVD is vital to this risk-stratification. In defining intermediate-risk PE, RVD is frequently paired with elevated cardiac biomarkers. However, whether one or both conditions are essential has been subject to significant discussion in the literature. The American Heart Association (AHA), American College of Chest Physicians (ACCP), and European Society of Cardiology (ESC) have all issued varying guidelines that emphasize this heterogeneity (Table 1)."},
-    {"t": "p", "pl": "Według AHA ZP pośredniego ryzyka to ostra ZP bez hipotensji układowej, ale z cechami RVD, które można wykazać w echokardiografii lub tomografii komputerowej (TK), w biomarkerach przeciążenia i/lub niedokrwienia prawej komory (peptyd natriuretyczny typu B – BNP – lub troponina) i/lub w typowych zmianach w EKG (**odwrócone załamki T w odprowadzeniach przedsercowych prawostronnych V1–V4 ± w odprowadzeniach dolnych II, III i aVF**). Definicja ACCP jest spełniona, jeśli występuje RVD albo nieprawidłowe biomarkery sercowe (BNP lub troponiny). Wytyczne ESC dzielą ZP pośredniego ryzyka na dwie kategorie: **pośrednie-wysokie** i **pośrednie-niskie** ryzyko, z wykorzystaniem skal PESI (ang. _Pulmonary Embolism Severity Index_) i uproszczonej sPESI. Ryzyko pośrednie-niskie oznacza PESI klasy III–IV lub sPESI ≥ 1 oraz obecność jednego z dwóch (albo żadnego): (1) cech RVD w obrazowaniu (TK/echokardiografia) lub (2) podwyższonego biomarkera prawej komory (troponina lub BNP). Ryzyko pośrednie-wysokie oznacza PESI klasy III–IV lub sPESI ≥ 1 oraz **jednocześnie** cechy RVD w obrazowaniu i podwyższony biomarker (troponina lub BNP).", "en": "Intermediate-risk PE is defined in the AHA guidelines as acute PE without systemic hypotension but with evidence of RVD, which can be identified by echocardiography or computed tomography (CT) imaging, biomarkers indicative of right ventricular (RV) strain, and/or ischemia (brain natriuretic peptide (BNP) or troponin), and/or particular changes seen on electrocardiography (T wave inversions in the right precordial leads V1–V4 ± the inferior leads II, III, and aVF). The ACCP definition of intermediate-risk PE is fulfilled if either RVD or abnormal cardiac biomarkers are present (including abnormal BNP in addition to elevated troponins). The ESC guidelines divide intermediate-risk PE into two categories: intermediate-high risk and intermediate-low risk. The ESC incorporates scoring systems such as Pulmonary Embolism Severity Index (PESI) and simplified PESI (sPESI) in defining intermediate-risk PE. Low risk is defined by PESI class III/IV or simplified PESI score ≥ 1 and with or without one of either (1) Evidence of RVD on imaging (CT/Echocardiography) or (2) an elevated RV biomarker (troponin or BNP). High risk is defined by PESI class III/IV or sPESI score ≥1, in addition to imaging evidence of RVD (as seen on CT or echocardiography), and an elevated RV biomarker (troponin or BNP)."},
-    {"t": "table", "cap": "Tabela 1. Klasyfikacja zatorowości płucnej według ciężkości", "head": ["Kategoria", "Niestabilność hemodynamiczna", "RVD lub podwyższone biomarkery", "PESI / sPESI"], "rows": [
-      ["**ACCP** – niskie ryzyko", "Nie", "Nie", "–"],
-      ["ACCP – pośrednie ryzyko", "Nie", "Jedno z nich", "–"],
-      ["ACCP – wysokie ryzyko", "Tak", "–", "–"],
-      ["**AHA** – niskie ryzyko", "Nie", "Nie", "–"],
-      ["AHA – submasywna", "Nie", "Jedno z nich", "–"],
-      ["AHA – masywna", "Tak", "–", "–"],
-      ["**ESC** – niskie ryzyko", "Nie", "Nie", "Nie (PESI I–II / sPESI 0)"],
-      ["ESC – pośrednie-niskie", "Nie", "Jedno z nich (lub żadne)", "PESI III–IV lub sPESI ≥ 1"],
-      ["ESC – pośrednie-wysokie", "Nie", "Oba", "PESI III–IV lub sPESI ≥ 1"],
-      ["ESC – wysokie ryzyko", "Tak", "–", "–"]
-    ], "note": "RVD – dysfunkcja prawej komory. W wytycznych ESC 2019 klasy PESI to I–V; pośrednie ryzyko to klasy III–V."},
-    {"t": "h", "pl": "Stratyfikacja ryzyka", "en": "Approach to Risk Stratification"},
-    {"t": "p", "pl": "U pacjentów z ZP pośredniego ryzyka aktualne wytyczne ESC zalecają **stopniowe łączenie** skal klinicznych, biomarkerów i obrazowania. ZP pośredniego ryzyka obejmuje bardzo zróżnicowaną grupę – od pacjentów, których można leczyć podczas krótkiej hospitalizacji, po tych, którzy wymagają ścisłego monitorowania z myślą o ewentualnej ratunkowej trombolizie, trombektomii aspiracyjnej, trombolizie przezcewnikowej lub embolektomii chirurgicznej. Postępowanie jest szczególnie trudne, ponieważ u części pacjentów – mimo szybko włączonego leczenia przeciwkrzepliwego – może **nagle** dojść do głębokiej hipotensji, wstrząsu zaporowego lub kardiogennego i nagłego zgonu, bez wcześniejszych niepokojących objawów. Dlatego decyzje terapeutyczne trzeba opierać na odpowiednich narzędziach oceny ryzyka.", "en": "For individuals with intermediate-risk PE, current ESC guidelines recommend a progressive combination of clinical scoring systems, biomarkers, and imaging. Intermediate risk PE encompasses a diverse population and a wide spectrum of severity, from patients who can be managed with a short hospital stay to those who need close monitoring for potential rescue thrombolysis, aspiration thrombectomy, catheter-directed thrombolytics, or surgical embolectomy. Nevertheless, the management of this population can be most challenging because a subset may suddenly develop profound arterial hypotension, obstructive or cardiogenic shock, and sudden death without ominous signs despite prompt therapeutic anticoagulation. Therefore, it is essential to use appropriate risk stratification tools to guide treatment decisions."},
-    {"t": "h3", "pl": "Dysfunkcja prawej komory", "en": "Right Ventricular Dysfunction"},
-    {"t": "p", "pl": "Nagły wzrost ciśnienia w tętnicy płucnej w przebiegu ZP zwiększa obciążenie następcze prawej komory i napięcie jej ściany. Prawa komora się poszerza, co prowadzi do niedostatecznego wypełniania lewej komory (LV) i zmniejszenia przepływu wieńcowego. W efekcie dochodzi do gorszej perfuzji prawej komory i jej dysfunkcji z niedokrwienia. RVD stwierdzona w angio-TK lub echokardiografii wiąże się z gorszym rokowaniem, dlatego obie metody służą do stratyfikacji ryzyka. **Powiększenie prawej komory, definiowane jako stosunek wymiaru RV do LV > 0,90** w angio-TK lub echokardiografii, wskazuje na RVD. Angio-TK jest szerzej dostępna niż echokardiografia i często jest pierwszym badaniem obrazowym. Najsilniejszym wskaźnikiem rokowniczym jest stosunek RV/LV mierzony w przekrojach poprzecznych; RV/LV ≥ 0,9 wiązał się ze zwiększonym ryzykiem pogorszenia stanu i zgonu. W metaanalizie z większą śmiertelnością całkowitą wiązały się: **RV/LV ≥ 1, uwypuklenie przegrody międzykomorowej i cofanie się kontrastu do żyły głównej dolnej**. Wartość predykcyjna tych parametrów dotyczy jednak nieselekcjonowanych pacjentów z ZP i może nie sprawdzać się u chorych bardzo niskiego ryzyka – w jednym badaniu RV/LV ≥ 0,9 lub ≥ 1,0 nie wiązał się z gorszym rokowaniem u pacjentów z sPESI = 0. Inne echokardiograficzne cechy RVD to spłaszczenie przegrody międzykomorowej, cofanie się kontrastu do żyły głównej dolnej i żył wątrobowych oraz **objaw McConnella** (osłabiona kurczliwość wolnej ściany prawej komory z zachowaną kurczliwością koniuszka). Wskaźnik Tei, odkształcenie podłużne RV i frakcjonalna zmiana pola mogą pomagać w ocenie ryzyka, ale ich pomiar jest czasochłonny i bywa trudny u ciężko chorych.", "en": "The abrupt increase in pulmonary artery pressure from PE results in an increased RV afterload along with consequent elevation of right ventricular tension. As the afterload increases, the right ventricle dilates with resultant left ventricular (LV) underfilling and reduction in coronary artery blood supply. These changes result in decreased RV perfusion and subsequent dysfunction from ischemia. RV dysfunction identified by computed tomography angiogram (CTA) or echocardiogram is associated with adverse clinical outcomes. CTA and echocardiogram are thus used in risk stratifying PE based on the presence of RV dysfunction. RV enlargement, defined as an RV diameter to LV diameter ratio of >0.90 based on measurements from a CTA or echocardiogram is indicative of RV dysfunction. CTA is more widely accessible than echocardiography and is often the first imaging modality pursued in this clinical scenario. The most predictive indicator is the RV/LV ratio as determined on transverse sections, and an RV/LV ratio ≥ 0.9 was linked to an elevated risk of clinical deterioration and mortality in prior studies. The predictive value of several CTA factors was assessed by a meta-analysis, and the following factors were known to be associated with increased all-cause mortality: An RV/LV ratio of ≥1, bowing of the interventricular septum, and contrast reflux into the inferior vena cava. These parameters’ predictive value only applies to patients with unselected PE; hence, it might not be able to accurately prognosticate patients with very low-risk condition. This is confirmed by the findings of a prior study where an RV/LV of ≥0.9 or ≥1.0 was not linked to worse outcomes in patients with a sPESI score of zero. Additional echocardiographic findings indicative of RVD include flattening of the interventricular septum and contrast reflux into the inferior vena cava and hepatic veins and McConnell’s sign (decreased RV free wall function with apical sparing). RV myocardial function (Tei index), RV longitudinal strain, and fractional area change may be useful in risk stratification; however, they are time-consuming and may be difficult to obtain in acutely ill patients."},
-    {"t": "h3", "pl": "Troponiny sercowe", "en": "Cardiac Troponins"},
-    {"t": "p", "pl": "Troponina sercowa jest bardzo czułym i swoistym markerem uszkodzenia kardiomiocytów i podstawowym biomarkerem w rozpoznawaniu zawału serca. W ZP jej uwalnianie wynika z ostrego przeciążenia ciśnieniowego prawej komory, upośledzonego przepływu wieńcowego i ciężkiej hipoksemii. W niedawnej metaanalizie podwyższona troponina wiązała się z istotnie większym ryzykiem zgonu i powikłań w krótkim okresie. Oznaczenie troponiny zwiększa wartość predykcyjną echokardiografii i zostało włączone do systemów oceny ryzyka. Jeśli jednak troponina jest podwyższona nieproporcjonalnie do ZP, trzeba szukać ostrego zespołu wieńcowego i innych przyczyn. Testy troponin o wysokiej czułości umożliwiają szybsze potwierdzenie i wykluczenie zawału, bo przy niskich stężeniach (**< 14 ng/l**) mają dużą ujemną wartość predykcyjną. To, że wielu pacjentów z ZP „niskiego ryzyka” umiera lub rozwija RVD, sugeruje lukę w opiece, którą mogą pomóc wypełnić właśnie badania laboratoryjne, zwłaszcza troponiny o wysokiej czułości.", "en": "Cardiac troponin T is a highly sensitive and specific marker of myocardial cell injury and is being used as the preferred biomarker for the diagnosis of myocardial infarction. Theoretically, the release of cardiac troponin from the myocardium results from acute RV pressure overload, impaired coronary blood flow, and severe hypoxemia caused by PE. Elevated troponin was associated with a significant risk of short-term mortality and adverse outcomes in a recently conducted meta-analysis. Troponin testing has been shown to improve the predictive value of echocardiography in PE, and biomarkers have been successfully integrated into echocardiography-based risk assessment systems. In the setting of troponin elevation out of proportion to PE, acute coronary syndrome and alternate etiologies should be investigated. They also enable a quicker “rule-in” and “rule-out” of myocardial infarction as they have a high negative predictive value at low levels (<14 ng/L). The fact that many low-risk PE patients die or develop RVD suggests a care gap, and laboratory testing, particularly high-sensitivity cardiac troponin assays, may be useful in filling this gap."},
-    {"t": "h3", "pl": "Peptydy natriuretyczne", "en": "Natriuretic Peptides"},
-    {"t": "p", "pl": "BNP i N-końcowy fragment propeptydu natriuretycznego typu B (NT-proBNP) są markerami dysfunkcji i przeciążenia ciśnieniowego komór. Liczne badania wykazały związek wysokiego BNP lub NT-proBNP z pogorszeniem stanu klinicznego w ostrej ZP. Pacjentów niskiego ryzyka identyfikują wartości BNP **50 lub 90 ng/l**, a wysokiego ryzyka – **> 500 ng/l**; różnice w punktach odcięcia wynikają prawdopodobnie z małych prób i różnic między badanymi grupami. U pacjentów z wysokimi wartościami pomocna jest echokardiografia, która wyodrębnia podgrupę wysokiego ryzyka. Na RVD i złe rokowanie wskazuje utrzymywanie się wysokiego NT-proBNP (> 7500 ng/l po 24 h lub spadek o mniej niż 50%). Podwyższone stężenia peptydów natriuretycznych mają jednak **małą dodatnią wartość predykcyjną**, bo występują w wielu innych stanach.", "en": "BNP and N-terminal pro-brain natriuretic peptide (NT-proBNP) are markers of ventricular dysfunction and pressure overload. Numerous studies have found a link between high BNP or NT-proBNP concentrations and clinical worsening in patients with acute PE. Low-risk patients are identified by BNP values of 50 or 90 ng/L; high-risk patients have BNP values of >500 ng/L. Small sample numbers and variances in patient characteristics are likely to be the cause of reported differences in cutoff values when using the same test. The use of echocardiography to identify a high-risk subpopulation in patients with high values is beneficial. RV dysfunction and a bad prognosis are indicated by persistent elevations in NT-proBNP (values > 7500 ng/L after 24 h or a 50% drop). However, increased natriuretic peptide concentrations have a low positive predictive value since they can occur in a variety of other conditions."},
-    {"t": "p", "pl": "_[Omówienie innych biomarkerów – h-FABP, NGAL, cystatyny C i GDF-15 – pominięto w tym skrócie.]_"},
-    {"t": "h3", "pl": "Skale przyłóżkowe: PESI, sPESI i Bova", "en": "Bedside Scoring Systems"},
-    {"t": "p", "pl": "Ponieważ wcześniejsze algorytmy oparte na biomarkerach nie pozwalały wskazać pacjentów pośredniego ryzyka, którzy skorzystaliby z trombolizy, opracowano i zwalidowano nowe skale kliniczne przewidujące śmiertelność 30-dniową. Pozwalają one wyłonić pacjentów niskiego ryzyka, których można wypisać i leczyć ambulatoryjnie, oraz pacjentów ryzyka pośredniego-wysokiego, których trzeba monitorować pod kątem dekompensacji i potrzeby ratunkowej reperfuzji.", "en": "Since prior biomarker-based risk stratification algorithms failed to identify people at intermediate risk who might benefit from thrombolytics, new clinical risk scores for predicting 30-day mortality were created and validated. These scoring tools add value because they allow for the identification of patients at low risk who can be discharged and treated outpatient, as well as patients at intermediate-to-high risk who need to be monitored for hemodynamic decompensation and the need for rescue reperfusion therapy."},
-    {"t": "p", "pl": "**PESI i sPESI** to sprawdzone skale oparte na wskaźnikach klinicznych, stosowane przy łóżku chorego do oceny rokowania i podejmowania decyzji terapeutycznych. Wyższa punktacja oznacza większą śmiertelność 30-dniową. W połączeniu z oceną funkcji prawej komory służą do zaliczenia pacjenta do ryzyka pośredniego-niskiego lub pośredniego-wysokiego. W grupie pośredniego ryzyka (PESI ≥ III lub sPESI ≥ 1) dalsza ocena musi obejmować obrazowanie RVD w echokardiografii lub angio-TK; badanie biomarkerów dodaje informacji rokowniczych. Pacjenci z **podwyższonymi biomarkerami, zwłaszcza dodatnią troponiną, i cechami RVD w obrazowaniu** należą do grupy **pośredniego-wysokiego** ryzyka. Wymagają ścisłego monitorowania przez pierwsze **2–3 doby**, aby wcześnie wychwycić dekompensację i potrzebę ratunkowej reperfuzji.", "en": "PESI and sPESI are proven risk stratification tools for patients with PE based on clinical indicators and are used at the bedside for prognostication of the risk of adverse events and therapeutic decision making. Patients with high PESI and sPESI scores have a higher 30-day mortality rate. These measures, in combination with an evaluation of RV function, have been used to classify patients as intermediate-low risk or intermediate-high risk, and to aid in treatment decisions. Further risk assessment must involve imaging evidence of RV dysfunction by echocardiography or CTA within the intermediate-risk group (PESI III or sPESI 1). Biomarker testing thus adds to the prognostic knowledge. As a result, patients with elevated cardiac biomarker concentrations, especially a positive cardiac troponin test, and imaging evidence of RVD should be classed as intermediate-high risk. These patients must be closely monitored for the first two to three days to detect hemodynamic decompensation and the necessity for rescue reperfusion therapy."},
-    {"t": "p", "pl": "**Skalę Bova** opracowano, by wskazać pacjentów stabilnych hemodynamicznie z gorszym rokowaniem. To 7-punktowa skala z czterema zmiennymi: **częstość rytmu serca ≥ 110/min (1 pkt), SBP 90–100 mm Hg przez co najmniej 15 min (2 pkt), RVD (2 pkt) i podwyższona troponina (2 pkt)**. Dzieli pacjentów normotensyjnych na trzy stadia: I (0–2 pkt), II (3–4 pkt) i III (> 4 pkt), z częstością 30-dniowych powikłań związanych z ZP odpowiednio 4,2%, 10,8% i 29,2% oraz 30-dniową śmiertelnością związaną z ZP 1,7%, 5,0% i 15,5%. Metaanaliza dziewięciu badań potwierdziła, że skala dobrze rozróżnia rokowanie krótkoterminowe w normotensyjnej ZP.", "en": "The Bova score was created to assess which patients with PE who were hemodynamically stable had inferior outcomes. It is a seven-point scoring system consisting of four clinical variables: heart rate ≥ 110 beats per minute (1 point), SBP of 90–100 mmHg for at least 15 min (2 points), RV dysfunction (2 points), and high cardiac troponin (2 points). This scoring system divides normotensive PE patients into three groups: stage I (0–2 points), stage II (3–4 points), and stage III (>4 points), with 30-day composite PE-related adverse complication rates of 4.2 percent, 10.8 percent, and 29.2 percent, respectively, while 30-day PE related mortality was 1.7%, 5.0% and 15.5% for stages I, II and III, respectively. A meta-analysis of nine studies confirmed the effectiveness of the Bova score in differentiating normotensive PE with different short-term prognosis and recognizing patients at higher risk of short-term adverse events."},
-    {"t": "h", "pl": "Leczenie", "en": "Management"},
-    {"t": "p", "pl": "ZP pośredniego ryzyka leczy się przede wszystkim **przeciwkrzepliwie**. Inne możliwości to leczenie przezcewnikowe, tromboliza ogólnoustrojowa i embolektomia chirurgiczna.", "en": "Intermediate risk PE is managed mainly by systemic anticoagulation. Other options include catheter-based therapy, systemic thrombolysis, and surgical embolectomy."},
-    {"t": "h3", "pl": "Leczenie przeciwkrzepliwe", "en": "Systemic Anticoagulation"},
-    {"t": "p", "pl": "Leczenie przeciwkrzepliwe pozostaje podstawą terapii ZP pośredniego ryzyka. Nie ma jednoznacznych zaleceń co do wyboru leku. Na początku wybiera się zwykle **heparynę drobnocząsteczkową (HDCz) albo doustny antykoagulant niebędący antagonistą witaminy K (DOAC)**, bo wiążą się z mniejszym ryzykiem krwawienia niż heparyna niefrakcjonowana (HNF). Pacjentowi na granicy dekompensacji lepiej jednak podać **dożylnie HNF**, ponieważ może wymagać trombolizy, zabiegu przezcewnikowego lub operacji.", "en": "Anticoagulation remains the cornerstone of treatment for patients with intermediate-risk PE. There are no clear recommendations on the anticoagulant of choice. The initial choice of anticoagulation in patients with intermediate-risk PE is generally between low-molecular weight heparin and a direct oral anticoagulant, as these are associated with a lower risk of bleeding compared to unfractionated heparin. However, a patient on the verge of hemodynamic compromise may be best served by intravenous unfractionated heparin as they might require additional therapy with fibrinolysis, catheter-based intervention, or surgery."},
-    {"t": "p", "pl": "Jeśli pacjent z ZP pośredniego-wysokiego ryzyka ma którąkolwiek z cech zagrażającej dekompensacji – umiarkowaną lub ciężką dysfunkcję skurczową RV, umiarkowaną lub znaczną tachykardię, tachypnoë lub hipoksemię, graniczną hipotensję, duży ładunek zatorowy lub resztkową zakrzepicę żył głębokich, choroby układu krążenia – wymaga to intensyfikacji opieki. Pacjentów bez pogorszenia można po **24–48 godzinach** obserwacji przestawić na leczenie doustne. W razie pogorszenia klinicznego zaleca się **ratunkową reperfuzję**: trombolizę ogólnoustrojową, trombolizę przezcewnikową lub embolektomię chirurgiczną.", "en": "If intermediate high-risk PE patient has any of the following characteristics of decompensation including moderate to severe RV systolic dysfunction, moderate to severe tachycardia, tachypnea, or hypoxemia, borderline hypotension, extensive embolic burden/residual deep vein thrombosis (DVT), cardiovascular comorbidities, it warrants escalation of care. Those patients without deterioration can be switched to oral anticoagulation after observation for 24 to 48 h. At the time of clinical deterioration of intermediate high-risk PE patients, initiation of rescue reperfusion therapy is recommended. This may be in the form of systemic thrombolysis, catheter-directed thrombolysis, or surgical embolectomy."},
-    {"t": "h3", "pl": "Tromboliza ogólnoustrojowa", "en": "Systemic Thrombolysis"},
-    {"t": "p", "pl": "Tromboliza ogólnoustrojowa szybko usuwa skrzeplinę i szybciej niż samo leczenie przeciwkrzepliwe poprawia ciśnienie płucne, funkcję RV i hemodynamikę. O ile w masywnej ZP zmniejsza śmiertelność, o tyle korzyść w ZP pośredniego ryzyka jest niepewna: w badaniach z randomizacją porównujących heparynę z alteplazą tromboliza zmniejszała potrzebę eskalacji leczenia, ale nie wpływała na śmiertelność. Dlatego wytyczne **nie zalecają rutynowej trombolizy ogólnoustrojowej** w ZP pośredniego ryzyka.", "en": "Rapid thrombus clearance is achieved using systemic thrombolysis, which improves pulmonary pressure, RVD, and hemodynamics more quickly than anticoagulation alone. While patients with major PE have a lower mortality rate, the benefit in patients with intermediate-risk PE is unclear. This is because randomized studies that compared heparin with alteplase in intermediate-risk PE patients showed there was reduced escalation to emergency treatment without affecting mortality in patients receiving thrombolytic treatment. Therefore, the guidelines do not recommend the routine use of systemic thrombolysis in intermediate-risk PE."},
-    {"t": "p", "pl": "Badanie **PEITHO** – największe dotąd badanie z randomizacją dotyczące trombolizy w ZP – porównywało tenekteplazę z heparyną i samą heparynę; pierwszorzędowym punktem końcowym był zgon z jakiejkolwiek przyczyny lub zapaść hemodynamiczna w ciągu 7 dni. W grupie trombolizy było istotnie mniej dekompensacji hemodynamicznych (2,6% vs 5,6%), ale więcej poważnych krwawień (pozaczaszkowe 6,3% vs 1,2%; udar 2,4% vs 0,2%, w większości krwotoczny). Śmiertelność po 7 i 30 dniach się nie zmniejszyła (po 30 dniach 2,4% vs 3,2%). W 3-letniej obserwacji nie było różnic w śmiertelności ani w częstości przewlekłego zakrzepowo-zatorowego nadciśnienia płucnego (CTEPH). Badanie TOPCOAT, porównujące HDCz z tenekteplazą i samą HDCz, wykazało lepszą wydolność i jakość życia po 3 miesiącach w grupie trombolizy, ale z powodu małej mocy i przedwczesnego zakończenia nie mogło wykazać wpływu na śmiertelność.", "en": "The Pulmonary Embolism Thrombolysis (PEITHO) trial, the largest randomized controlled trial of systemic thrombolysis in PE to date, compared the effects of systemic thrombolysis with tenecteplase followed by anticoagulation with heparin versus heparin alone on the primary outcome of all-cause mortality or hemodynamic collapse within 7 days of randomization. The study concluded that although hemodynamic decompensation was significantly less in the thrombolysis group, higher rates of major bleeding was observed. No reduction in mortality at day 7 or day 30 was noted in the thrombolysis arm. Three years follow-up showed no difference in mortality or incidence of chronic thromboembolic pulmonary hypertension between the two groups. The TOPCOAT trial also investigated thrombolysis in patients with intermediate-risk PE and compared low molecular weight heparin and tenecteplase with low molecular weight heparin. Better functional capacity and quality of life at 3 months with fewer adverse outcomes were noted in the systemic thrombolytic group. However, this study could not demonstrate benefit in mortality due to low power and early termination of the trial."},
-    {"t": "p", "pl": "We wszystkich dotychczasowych badaniach i metaanalizach korzyść z trombolizy w ZP pośredniego ryzyka w zakresie śmiertelności pozostaje dyskusyjna, natomiast większość z nich wykazała wyraźny związek ze zwiększonym ryzykiem krwawień, w tym **krwawienia wewnątrzczaszkowego** – szczególnie z wiekiem. Tromboliza daje korzyść krótkoterminową i można ją rozważyć u pacjentów **poniżej 75. roku życia**. Sposobem na zmniejszenie ryzyka krwawień może być tromboliza w zmniejszonej dawce i leczenie przezcewnikowe.", "en": "In all the studies and meta-analyses conducted to date on systemic thrombolysis, mortality benefits in intermediate-risk PE remain debatable. However, most of the studies showed a significant association with increased bleeding including intracranial hemorrhage. This was especially noted to be true with increasing age. Thrombolysis does have a short-term benefit and can be considered in patients under 75 years of age. To offset the risk of major bleeding with systemic thrombolysis, some potential solutions include reduced-dose thrombolysis and catheter-based interventions."},
-    {"t": "h3", "pl": "Tromboliza w zmniejszonej dawce", "en": "Reduced Dose Thrombolytics"},
-    {"t": "p", "pl": "Badanie MOPETT oceniało trombolizę w mniejszej dawce z leczeniem przeciwkrzepliwym w porównaniu z samym leczeniem przeciwkrzepliwym. Obniżenie ciśnienia w tętnicy płucnej było natychmiastowe i utrzymywało się przez 28 miesięcy obserwacji; autorzy uznali mniejszą dawkę za bezpieczną i skuteczną w „umiarkowanej” ZP. Kiser i wsp. porównali połowę dawki alteplazy z pełną dawką u 3768 pacjentów (ok. 700 otrzymało połowę dawki): w grupie połowy dawki częściej trzeba było eskalować leczenie (powtórna tromboliza, leczenie przezcewnikowe), a śmiertelność szpitalna, krwawienia wewnątrzczaszkowe i z przewodu pokarmowego były podobne. Bezpieczeństwo i skuteczność trombolizy w połowie dawki pozostają więc niepewne i wymagają dalszych badań.", "en": "The MOPETT trial evaluated the role of lower dose thrombolysis along with anticoagulation vs. anticoagulation alone. A reduction in pulmonary artery hypertension was noted which was immediate and lasted the duration of the study of 28 months. The study concluded that the lower dose is safe and effective in the management of moderate PE. Kiser et al. compared half-dose fibrinolysis versus full-dose fibrinolysis in acute PE patients. The study included 3768 patients, out of which about 700 patients received half-dose alteplase while the rest received full-dose alteplase. Half-dose fibrinolysis group showed an increased frequency of treatment escalation requiring secondary fibrinolysis and catheter directed treatment. Hospital mortality, intracranial hemorrhage, GI bleeding and blood loss anemia were similar between the two groups. Thus, the safety and efficacy of half-dose thrombolysis remains questionable, needing further studies prior to recommending its use in the management of PE."},
-    {"t": "h3", "pl": "Leczenie przezcewnikowe", "en": "Catheter-Directed Therapy"},
-    {"t": "p", "pl": "Leczenie przezcewnikowe (ang. _catheter-directed therapy_, CDT) obejmuje trombolizę przezcewnikową i mechaniczną trombektomię aspiracyjną; skrzeplina musi być położona proksymalnie. W CDT małe dawki leku trombolitycznego podaje się przez 12–24 h bezpośrednio do tętnicy płucnej przez zwykły cewnik lub z użyciem ultradźwięków (USAT), przy czym USAT nie okazała się klinicznie lepsza od zwykłej CDT. W badaniach (ULTIMA, SEATTLE II, OPTALYSE) CDT szybko zmniejszała przeciążenie prawej komory (np. RV/LV po 24 h), ale **żadne nie wykazało zmniejszenia śmiertelności** ani nie oceniało skutków odległych (CTEPH, zespół pozatorowy). Optymalnym kandydatem do CDT jest pacjent z ZP pośredniego ryzyka **na granicy dekompensacji**. Urządzenie AngioJet (trombektomia reolityczna) może uwalniać adenozynę i wywołać dekompensację – FDA zaleca, by nie stosować go jako leczenia pierwszego wyboru.", "en": "Catheter-directed therapy (CDT) includes catheter-based thrombolysis and mechanical aspiration thrombectomy. The embolus must be proximal for the therapy to be effective. CDT includes low-dose fibrinolytic agents injected over 12 to 24 h into the pulmonary artery directly via a standard catheter or ultrasound-assisted thrombolysis (USAT). USAT does not confer such an advantage over traditional CDT clinically. The trials showed acute short-term benefits in reduction in RV dysfunction; however, none of them were designed to compare long-term effects such as chronic thromboembolic pulmonary hypertension or post PE syndrome. Based on available data there is no mortality benefit in intermediate-risk PE patients receiving CDT. The optimal patient for catheter-directed therapy is an intermediate-risk PE patient who is on the verge of hemodynamic compromise. Rheolytic thrombectomy sometimes releases adenosine leading to hemodynamic decompensation; the FDA suggested the AngioJet device should not be used as the initial treatment."},
-    {"t": "p", "pl": "_[Szczegółowe omówienie badań nad CDT i trombektomią mechaniczną oraz porównanie metaanaliz trombolizy pominięto w tym skrócie.]_"},
-    {"t": "h3", "pl": "Embolektomia chirurgiczna", "en": "Surgical Embolectomy"},
-    {"t": "p", "pl": "Embolektomię chirurgiczną można wykonać do poziomu tętnic segmentowych. Stosuje się ją, gdy tromboliza jest przeciwwskazana, ale jej dostępność bardzo zależy od ośrodka i operatora. W rejestrze stanu Nowy Jork po trombektomii chirurgicznej rzadziej występowały udary, ponowne zabiegi i nawroty ZP, bez różnicy w śmiertelności krótkoterminowej w porównaniu z trombolizą. W masywnej ZP śmiertelność szpitalna po embolektomii wynosiła nawet tylko 11,7%; w ZP pośredniego ryzyka brakuje takich danych.", "en": "Surgical embolectomy can be conducted up to the level of the segmental pulmonary arteries. It can be used when thrombolysis is contraindicated; however, its use varies widely by center and operator. A study on the New York state registry showed lower rates of stroke, need for reintervention, and recurrent PE in patients undergoing surgical thrombectomy for treatment of acute PE. However, there is no difference in short-term mortality when compared to systemic thrombolysis. Data in massive PE have shown in-hospital mortality to be as low as 11.7%. Such data are lacking in intermediate-risk PE."},
-    {"t": "h3", "pl": "Filtr żyły głównej dolnej", "en": "Inferior Vena Cava Filter"},
-    {"t": "p", "pl": "Filtr żyły głównej dolnej (IVC) można rozważyć przy **nawrocie ZP mimo leczenia przeciwkrzepliwego w dawkach terapeutycznych**, przy małej rezerwie krążeniowo-oddechowej (kolejny zator mógłby być śmiertelny) albo przy **przeciwwskazaniach do leczenia przeciwkrzepliwego**. W badaniu PREPIC2 dodanie filtra do leczenia przeciwkrzepliwego u pacjentów z ciężką ZP i zakrzepicą żył głębokich nie dało różnicy po 6 miesiącach. Metaanaliza wykazała, że filtr zmniejsza krótkoterminowe ryzyko kolejnej ZP, ale zwiększa długoterminowe ryzyko zakrzepicy żył głębokich i nie wpływa na śmiertelność. Filtry mają własne powikłania (zakrzepica filtra, perforacja IVC, złamanie lub przemieszczenie, przechylenie), dlatego trzeba je **usuwać możliwie wcześnie**, gdy przestają być potrzebne.", "en": "IVC filters can be considered if the patient has recurrent PE despite therapeutic anticoagulation or has limited cardiopulmonary reserve that can lead to death from a subsequent PE or when there are contraindications to anticoagulation. The PREPIC2 trial compared anticoagulation in addition to IVC filter placement and anticoagulation alone. No difference was found between the 2 groups at 6 months. A meta-analysis concluded there is a benefit to IVC filter placement in reduction of short-term risk of subsequent PE; however, this increases the risk of DVT in the long run. IVC filters were found to have no impact on overall mortality. IVC filters themselves have complications including filter thrombosis, IVC penetration, perforation, fracture or migration of filter, device tilt, etc. It is, therefore, important to retrieve IVC filters at the earliest when deemed no longer necessary."},
-    {"t": "p", "pl": "_[Rozdziały o mechanicznym wspomaganiu krążenia (ECMO, Impella), NLPZ, lekach rozszerzających naczynia płucne i nowych lekach pominięto w tym skrócie.]_"},
-    {"t": "h", "pl": "Zespoły szybkiego reagowania w ZP (PERT)", "en": "Pulmonary Embolism Response Team (PERT)"},
-    {"t": "p", "pl": "Zespoły PERT (ang. _Pulmonary Embolism Response Team_) to grupy specjalistów, które wspólnie koordynują leczenie i trudne decyzje u pacjentów z ZP. W jednym badaniu 91% wezwań PERT dotyczyło ZP pośredniego ryzyka. Nie wiadomo jeszcze, czy ta inicjatywa poprawia wyniki leczenia.", "en": "PERTs are an initiative that has been suggested for better management of intermediate-risk PE patients. PERT consists of a group of specialists who coordinate the management and complex decision-making for patients with PE. A recent study showed that 91% of the PERT activations were for intermediate-risk PE. We are yet to see if this initiative improves clinical outcomes in PE patients."},
-    {"t": "h", "pl": "Wnioski", "en": "Conclusions"},
-    {"t": "p", "pl": "Leczenie ZP pośredniego ryzyka jest złożone z powodu braku obszernych dowodów i jednoznacznych wytycznych; wymaga wielodyscyplinarnego podejmowania decyzji. Pomocne są TK/echokardiografia, biomarkery i skale ryzyka. Po wstępnej ocenie pacjentów z ZP pośredniego ryzyka należy podzielić na grupy ryzyka **pośredniego-niskiego i pośredniego-wysokiego** na podstawie RVD w obrazowaniu i biomarkerów sercowych. W obu grupach **nie zaleca się rutynowej pierwotnej trombolizy ogólnoustrojowej**. Pacjentów pośredniego-wysokiego ryzyka trzeba ściśle monitorować podczas leczenia przeciwkrzepliwego, by wcześnie wykryć dekompensację i szybko wdrożyć ratunkową reperfuzję. Jeśli w czasie obserwacji pojawią się objawy dekompensacji (nawet bez hipotensji), można rozważyć trombolizę ogólnoustrojową. Przy dekompensacji lub jej zagrożeniu należy rozważyć trombolizę przezcewnikową lub ogólnoustrojową alteplazą, a przy dużym ryzyku krwawienia – przezskórną trombektomię mechaniczną lub trombektomię chirurgiczną.", "en": "The management of patients with intermediate-risk PE is complex due to the absence of extensive evidence regarding interventions and lack of guidelines and calls for a multidisciplinary approach to decision-making. CT/echocardiography, biomarkers, and risk-stratification strategies help in therapeutic decision-making. Patients with intermediate-risk PE should be subcategorized into intermediate-low and intermediate-high risk based on evidence of RVD on imaging or cardiac laboratory biomarker evaluation after the initial assessment and risk stratification. In patients with intermediate-low or intermediate-high risk PE, routine use of primary systemic thrombolysis is not advised. Patients with intermediate-high risk should be closely monitored while on systemic anticoagulation to allow for early detection of hemodynamic decompensation and prompt commencement of rescue reperfusion treatment. If clinical symptoms of hemodynamic decompensation (even without hypotension) emerge during surveillance with systemic anticoagulation, systemic thrombolysis may be considered. If hemodynamic decompensation ensues or is impending in patients with intermediate-high risk PE, catheter directed thrombolysis or systemic thrombolysis with tPA should be considered, and percutaneous mechanical thrombectomy or surgical thrombectomy should be considered if the risk of bleeding under thrombolytic treatment is high."}
+    {
+      "t": "h",
+      "pl": "Wprowadzenie",
+      "en": "Introduction"
+    },
+    {
+      "t": "p",
+      "pl": "Zatorowość płucna (ZP) jest trzecią najczęstszą przyczyną zgonów wśród pacjentów hospitalizowanych. Dzieli się ją na ZP niskiego, pośredniego (ang. _submassive_) i wysokiego ryzyka – na podstawie stabilności hemodynamicznej i obecności przeciążenia prawej komory. Pacjenta uważa się za **niestabilnego hemodynamicznie**, jeśli ciśnienie skurczowe (SBP) wynosi **< 90 mm Hg** albo spadło o **≥ 40 mm Hg** od wartości wyjściowej, albo hipotensja wymaga leków inotropowych lub wazopresyjnych. U pacjentów stabilnych hemodynamicznie ZP jest niskiego ryzyka, jeśli nie ma cech przeciążenia prawego serca, a pośredniego ryzyka – jeśli takie cechy są. ZP wysokiego ryzyka to ZP z niestabilnością hemodynamiczną. O ile postępowanie w ZP wysokiego i niskiego ryzyka jest stosunkowo dobrze poznane, o tyle wiedza o najlepszym leczeniu ZP pośredniego ryzyka pozostaje ograniczona. Śmiertelność w ZP pośredniego ryzyka wynosi według doniesień **3–14%**. Próby poprawy rokowania przynoszą ograniczone efekty z powodu dużej zmienności obrazu klinicznego i sposobu rozpoznawania. Głównymi trudnościami są nieliczne badania o zbyt małej mocy, różne definicje ZP pośredniego ryzyka i niestandaryzowane parametry dysfunkcji prawej komory (ang. _right ventricular dysfunction_, RVD). Brakuje też informacji, co zapowiada dekompensację, a co stabilność, przez co trudno przewidywać ryzyko w krótkim i średnim okresie. W tym przeglądzie omawiamy definicje, czynniki rokownicze, stratyfikację ryzyka i leczenie ZP pośredniego ryzyka.",
+      "en": "Pulmonary embolism (PE) is the third most common cause of death among hospitalized patients. PE can be classified into low-risk, intermediate-risk (or submassive), and high-risk PE based on the hemodynamic stability and presence of right ventricular strain. Patients are considered hemodynamically unstable if systolic blood pressure (SBP) is <90 mmHg or a drop in SBP of ≥40 mm Hg or more from baseline or hypotension requires inotropes or vasopressors. Among hemodynamically stable patients, PE is described as low-risk if there is no evidence of right heart strain, and intermediate-risk in the presence of right heart strain. PE is stratified as high-risk when there is hemodynamic instability. Though often the management of high- and low-risk PE is reasonably well understood, our understanding on the management and best practices in intermediate-risk remains limited. Mortality from intermediate-risk PE has been reported to range from 3 to 14%. Efforts to improve prognosis in people with intermediate-risk PE have yielded limited success due to the wide variability in the presentation and diagnosis of these patients. Limited and underpowered research studies, different definitions of intermediate-risk PE, and non-standardized right ventricular dysfunction (RVD) parameters are some of the main challenges faced. Furthermore, there is limited information about predictors of decompensation versus stability in this population which makes risk prediction challenging in the short and intermediate term. To explore treatment recommendations, we review the definitions, prognostic variables, risk stratification, and management of intermediate-risk PE."
+    },
+    {
+      "t": "h",
+      "pl": "Definicje i klasyfikacja",
+      "en": "Definitions and Classification"
+    },
+    {
+      "t": "p",
+      "pl": "Określenie „ZP pośredniego ryzyka” dotyczy pacjentów, których stan jest cięższy niż w typowej ZP niskiego ryzyka, ale lżejszy niż w masywnej ZP z niestabilnością hemodynamiczną. Kluczową rolę w tej stratyfikacji odgrywa RVD, często łączona z podwyższonymi biomarkerami sercowymi. W piśmiennictwie toczy się jednak dyskusja, czy niezbędne jest jedno z tych kryteriów, czy oba. Wytyczne American Heart Association (AHA), American College of Chest Physicians (ACCP) i Europejskiego Towarzystwa Kardiologicznego (ESC) różnią się w tej kwestii (tabela 1).",
+      "en": "The term “intermediate-risk PE” refers to a population of patients whose illness severity falls between that of massive PE, which is marked by hemodynamic instability, and standard low-risk PE. Because of its crucial role in disease severity, RVD is vital to this risk-stratification. In defining intermediate-risk PE, RVD is frequently paired with elevated cardiac biomarkers. However, whether one or both conditions are essential has been subject to significant discussion in the literature. The American Heart Association (AHA), American College of Chest Physicians (ACCP), and European Society of Cardiology (ESC) have all issued varying guidelines that emphasize this heterogeneity (Table 1)."
+    },
+    {
+      "t": "p",
+      "pl": "Według AHA ZP pośredniego ryzyka to ostra ZP bez hipotensji układowej, ale z cechami RVD, które można wykazać w echokardiografii lub tomografii komputerowej (TK), w biomarkerach przeciążenia i/lub niedokrwienia prawej komory (peptyd natriuretyczny typu B – BNP – lub troponina) i/lub w typowych zmianach w EKG (**odwrócone załamki T w odprowadzeniach przedsercowych prawostronnych V1–V4 ± w odprowadzeniach dolnych II, III i aVF**). Definicja ACCP jest spełniona, jeśli występuje RVD albo nieprawidłowe biomarkery sercowe (BNP lub troponiny). Wytyczne ESC dzielą ZP pośredniego ryzyka na dwie kategorie: **pośrednie-wysokie** i **pośrednie-niskie** ryzyko, z wykorzystaniem skal PESI (ang. _Pulmonary Embolism Severity Index_) i uproszczonej sPESI. Ryzyko pośrednie-niskie oznacza PESI klasy III–IV lub sPESI ≥ 1 oraz obecność jednego z dwóch (albo żadnego): (1) cech RVD w obrazowaniu (TK/echokardiografia) lub (2) podwyższonego biomarkera prawej komory (troponina lub BNP). Ryzyko pośrednie-wysokie oznacza PESI klasy III–IV lub sPESI ≥ 1 oraz **jednocześnie** cechy RVD w obrazowaniu i podwyższony biomarker (troponina lub BNP).",
+      "en": "Intermediate-risk PE is defined in the AHA guidelines as acute PE without systemic hypotension but with evidence of RVD, which can be identified by echocardiography or computed tomography (CT) imaging, biomarkers indicative of right ventricular (RV) strain, and/or ischemia (brain natriuretic peptide (BNP) or troponin), and/or particular changes seen on electrocardiography (T wave inversions in the right precordial leads V1–V4 ± the inferior leads II, III, and aVF). The ACCP definition of intermediate-risk PE is fulfilled if either RVD or abnormal cardiac biomarkers are present (including abnormal BNP in addition to elevated troponins). The ESC guidelines divide intermediate-risk PE into two categories: intermediate-high risk and intermediate-low risk. The ESC incorporates scoring systems such as Pulmonary Embolism Severity Index (PESI) and simplified PESI (sPESI) in defining intermediate-risk PE. Low risk is defined by PESI class III/IV or simplified PESI score ≥ 1 and with or without one of either (1) Evidence of RVD on imaging (CT/Echocardiography) or (2) an elevated RV biomarker (troponin or BNP). High risk is defined by PESI class III/IV or sPESI score ≥1, in addition to imaging evidence of RVD (as seen on CT or echocardiography), and an elevated RV biomarker (troponin or BNP)."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 1. Klasyfikacja zatorowości płucnej według ciężkości",
+      "head": [
+        "Kategoria",
+        "Niestabilność hemodynamiczna",
+        "RVD lub podwyższone biomarkery",
+        "PESI / sPESI"
+      ],
+      "rows": [
+        [
+          "**ACCP** – niskie ryzyko",
+          "Nie",
+          "Nie",
+          "–"
+        ],
+        [
+          "ACCP – pośrednie ryzyko",
+          "Nie",
+          "Jedno z nich",
+          "–"
+        ],
+        [
+          "ACCP – wysokie ryzyko",
+          "Tak",
+          "–",
+          "–"
+        ],
+        [
+          "**AHA** – niskie ryzyko",
+          "Nie",
+          "Nie",
+          "–"
+        ],
+        [
+          "AHA – submasywna",
+          "Nie",
+          "Jedno z nich",
+          "–"
+        ],
+        [
+          "AHA – masywna",
+          "Tak",
+          "–",
+          "–"
+        ],
+        [
+          "**ESC** – niskie ryzyko",
+          "Nie",
+          "Nie",
+          "Nie (PESI I–II / sPESI 0)"
+        ],
+        [
+          "ESC – pośrednie-niskie",
+          "Nie",
+          "Jedno z nich (lub żadne)",
+          "PESI III–IV lub sPESI ≥ 1"
+        ],
+        [
+          "ESC – pośrednie-wysokie",
+          "Nie",
+          "Oba",
+          "PESI III–IV lub sPESI ≥ 1"
+        ],
+        [
+          "ESC – wysokie ryzyko",
+          "Tak",
+          "–",
+          "–"
+        ]
+      ],
+      "note": "RVD – dysfunkcja prawej komory. W wytycznych ESC 2019 klasy PESI to I–V; pośrednie ryzyko to klasy III–V."
+    },
+    {
+      "t": "h",
+      "pl": "Stratyfikacja ryzyka",
+      "en": "Approach to Risk Stratification"
+    },
+    {
+      "t": "p",
+      "pl": "U pacjentów z ZP pośredniego ryzyka aktualne wytyczne ESC zalecają **stopniowe łączenie** skal klinicznych, biomarkerów i obrazowania. ZP pośredniego ryzyka obejmuje bardzo zróżnicowaną grupę – od pacjentów, których można leczyć podczas krótkiej hospitalizacji, po tych, którzy wymagają ścisłego monitorowania z myślą o ewentualnej ratunkowej trombolizie, trombektomii aspiracyjnej, trombolizie przezcewnikowej lub embolektomii chirurgicznej. Postępowanie jest szczególnie trudne, ponieważ u części pacjentów – mimo szybko włączonego leczenia przeciwkrzepliwego – może **nagle** dojść do głębokiej hipotensji, wstrząsu zaporowego lub kardiogennego i nagłego zgonu, bez wcześniejszych niepokojących objawów. Dlatego decyzje terapeutyczne trzeba opierać na odpowiednich narzędziach oceny ryzyka.",
+      "en": "For individuals with intermediate-risk PE, current ESC guidelines recommend a progressive combination of clinical scoring systems, biomarkers, and imaging. Intermediate risk PE encompasses a diverse population and a wide spectrum of severity, from patients who can be managed with a short hospital stay to those who need close monitoring for potential rescue thrombolysis, aspiration thrombectomy, catheter-directed thrombolytics, or surgical embolectomy. Nevertheless, the management of this population can be most challenging because a subset may suddenly develop profound arterial hypotension, obstructive or cardiogenic shock, and sudden death without ominous signs despite prompt therapeutic anticoagulation. Therefore, it is essential to use appropriate risk stratification tools to guide treatment decisions."
+    },
+    {
+      "t": "h3",
+      "pl": "Dysfunkcja prawej komory",
+      "en": "Right Ventricular Dysfunction"
+    },
+    {
+      "t": "p",
+      "pl": "Nagły wzrost ciśnienia w tętnicy płucnej w przebiegu ZP zwiększa obciążenie następcze prawej komory i napięcie jej ściany. Prawa komora się poszerza, co prowadzi do niedostatecznego wypełniania lewej komory (LV) i zmniejszenia przepływu wieńcowego. W efekcie dochodzi do gorszej perfuzji prawej komory i jej dysfunkcji z niedokrwienia. RVD stwierdzona w angio-TK lub echokardiografii wiąże się z gorszym rokowaniem, dlatego obie metody służą do stratyfikacji ryzyka. **Powiększenie prawej komory, definiowane jako stosunek wymiaru RV do LV > 0,90** w angio-TK lub echokardiografii, wskazuje na RVD. Angio-TK jest szerzej dostępna niż echokardiografia i często jest pierwszym badaniem obrazowym. Najsilniejszym wskaźnikiem rokowniczym jest stosunek RV/LV mierzony w przekrojach poprzecznych; RV/LV ≥ 0,9 wiązał się ze zwiększonym ryzykiem pogorszenia stanu i zgonu. W metaanalizie z większą śmiertelnością całkowitą wiązały się: **RV/LV ≥ 1, uwypuklenie przegrody międzykomorowej i cofanie się kontrastu do żyły głównej dolnej**. Wartość predykcyjna tych parametrów dotyczy jednak nieselekcjonowanych pacjentów z ZP i może nie sprawdzać się u chorych bardzo niskiego ryzyka – w jednym badaniu RV/LV ≥ 0,9 lub ≥ 1,0 nie wiązał się z gorszym rokowaniem u pacjentów z sPESI = 0. Inne echokardiograficzne cechy RVD to spłaszczenie przegrody międzykomorowej, cofanie się kontrastu do żyły głównej dolnej i żył wątrobowych oraz **objaw McConnella** (osłabiona kurczliwość wolnej ściany prawej komory z zachowaną kurczliwością koniuszka). Wskaźnik Tei, odkształcenie podłużne RV i frakcjonalna zmiana pola mogą pomagać w ocenie ryzyka, ale ich pomiar jest czasochłonny i bywa trudny u ciężko chorych.",
+      "en": "The abrupt increase in pulmonary artery pressure from PE results in an increased RV afterload along with consequent elevation of right ventricular tension. As the afterload increases, the right ventricle dilates with resultant left ventricular (LV) underfilling and reduction in coronary artery blood supply. These changes result in decreased RV perfusion and subsequent dysfunction from ischemia. RV dysfunction identified by computed tomography angiogram (CTA) or echocardiogram is associated with adverse clinical outcomes. CTA and echocardiogram are thus used in risk stratifying PE based on the presence of RV dysfunction. RV enlargement, defined as an RV diameter to LV diameter ratio of >0.90 based on measurements from a CTA or echocardiogram is indicative of RV dysfunction. CTA is more widely accessible than echocardiography and is often the first imaging modality pursued in this clinical scenario. The most predictive indicator is the RV/LV ratio as determined on transverse sections, and an RV/LV ratio ≥ 0.9 was linked to an elevated risk of clinical deterioration and mortality in prior studies. The predictive value of several CTA factors was assessed by a meta-analysis, and the following factors were known to be associated with increased all-cause mortality: An RV/LV ratio of ≥1, bowing of the interventricular septum, and contrast reflux into the inferior vena cava. These parameters’ predictive value only applies to patients with unselected PE; hence, it might not be able to accurately prognosticate patients with very low-risk condition. This is confirmed by the findings of a prior study where an RV/LV of ≥0.9 or ≥1.0 was not linked to worse outcomes in patients with a sPESI score of zero. Additional echocardiographic findings indicative of RVD include flattening of the interventricular septum and contrast reflux into the inferior vena cava and hepatic veins and McConnell’s sign (decreased RV free wall function with apical sparing). RV myocardial function (Tei index), RV longitudinal strain, and fractional area change may be useful in risk stratification; however, they are time-consuming and may be difficult to obtain in acutely ill patients."
+    },
+    {
+      "t": "h3",
+      "pl": "Troponiny sercowe",
+      "en": "Cardiac Troponins"
+    },
+    {
+      "t": "p",
+      "pl": "Troponina sercowa T jest bardzo czułym i swoistym markerem uszkodzenia kardiomiocytów i podstawowym biomarkerem w rozpoznawaniu zawału serca. Teoretycznie jej uwalnianie w ZP wynika z ostrego przeciążenia ciśnieniowego prawej komory, upośledzonego przepływu wieńcowego i ciężkiej hipoksemii. W niedawnej metaanalizie podwyższona troponina wiązała się z istotnie większym ryzykiem zgonu i powikłań w krótkim okresie. Wykazano, że oznaczenie troponiny zwiększa wartość predykcyjną echokardiografii w ZP, a biomarkery z powodzeniem włączono do systemów oceny ryzyka opartych na echokardiografii. Choć istnieją pewne dane o przydatności podwyższonej troponiny w przewidywaniu zgonu i powikłań u normotensyjnych pacjentów z ZP, to przy troponinie podwyższonej nieproporcjonalnie do ZP trzeba szukać ostrego zespołu wieńcowego i innych przyczyn. Wyniki dużych wieloośrodkowych badań wielokrotnie pokazały, że testy troponin o wysokiej czułości poprawiają rozpoznawanie zawału w chwili przyjęcia w porównaniu z testami konwencjonalnymi, zwłaszcza u pacjentów zgłaszających się wkrótce po wystąpieniu bólu w klatce piersiowej. Umożliwiają też szybsze potwierdzenie i wykluczenie zawału, bo przy niskich stężeniach (**< 14 ng/l**) mają dużą ujemną wartość predykcyjną. To, że wielu pacjentów z ZP „niskiego ryzyka” umiera lub rozwija RVD, sugeruje lukę w opiece, którą mogą pomóc wypełnić badania laboratoryjne, zwłaszcza troponiny o wysokiej czułości.",
+      "en": "Cardiac troponin T is a highly sensitive and specific marker of myocardial cell injury and is being used as the preferred biomarker for the diagnosis of myocardial infarction. Theoretically, the release of cardiac troponin from the myocardium results from acute RV pressure overload, impaired coronary blood flow, and severe hypoxemia caused by PE. Elevated troponin was associated with a significant risk of short-term mortality and adverse outcomes in a recently conducted meta-analysis. Troponin testing has been shown to improve the predictive value of echocardiography in PE, and biomarkers have been successfully integrated into echocardiography-based risk assessment systems. Although there is some evidence regarding the feasibility of elevated troponin in the prediction of mortality and complications in normotensive patients with PE in the setting of troponin elevation out of proportion to PE, acute coronary syndrome and alternate etiologies should be investigated. Large multicenter studies’ results have repeatedly demonstrated that high-sensitivity cardiac troponin assays improve myocardial infarction diagnosis at the time of presentation compared to conventional assays, particularly in patients who present soon after the onset of chest pain. They also enable a quicker “rule-in” and “rule-out” of myocardial infarction as they have a high negative predictive value at low levels (<14 ng/L). The fact that many low-risk PE patients die or develop RVD suggests a care gap, and laboratory testing, particularly high-sensitivity cardiac troponin assays, may be useful in filling this gap."
+    },
+    {
+      "t": "h3",
+      "pl": "Peptydy natriuretyczne",
+      "en": "Natriuretic Peptides"
+    },
+    {
+      "t": "p",
+      "pl": "BNP i N-końcowy fragment propeptydu natriuretycznego typu B (NT-proBNP) są markerami dysfunkcji i przeciążenia ciśnieniowego komór. Liczne badania wykazały związek wysokiego BNP lub NT-proBNP z pogorszeniem stanu klinicznego w ostrej ZP. Pacjentów niskiego ryzyka identyfikują wartości BNP **50 lub 90 ng/l**, a wysokiego ryzyka – **> 500 ng/l**; różnice w punktach odcięcia wynikają prawdopodobnie z małych prób i różnic między badanymi grupami. U pacjentów z wysokimi wartościami pomocna jest echokardiografia, która wyodrębnia podgrupę wysokiego ryzyka. Na RVD i złe rokowanie wskazuje utrzymywanie się wysokiego NT-proBNP (> 7500 ng/l po 24 h lub spadek o mniej niż 50%). Podwyższone stężenia peptydów natriuretycznych mają jednak **małą dodatnią wartość predykcyjną**, bo występują w wielu innych stanach.",
+      "en": "BNP and N-terminal pro-brain natriuretic peptide (NT-proBNP) are markers of ventricular dysfunction and pressure overload. Numerous studies have found a link between high BNP or NT-proBNP concentrations and clinical worsening in patients with acute PE. Low-risk patients are identified by BNP values of 50 or 90 ng/L; high-risk patients have BNP values of >500 ng/L. Small sample numbers and variances in patient characteristics are likely to be the cause of reported differences in cutoff values when using the same test. The use of echocardiography to identify a high-risk subpopulation in patients with high values is beneficial. RV dysfunction and a bad prognosis are indicated by persistent elevations in NT-proBNP (values > 7500 ng/L after 24 h or a 50% drop). However, increased natriuretic peptide concentrations have a low positive predictive value since they can occur in a variety of other conditions."
+    },
+    {
+      "t": "more",
+      "title": "Inne biomarkery",
+      "min": 2,
+      "sum": "**h-FABP** (sercowe białko wiążące kwasy tłuszczowe) uwalnia się przy uszkodzeniu mięśnia sercowego. W badaniach (Dellas, Lauque) jego podwyższone stężenie przy przyjęciu silnie wiązało się ze śmiertelnością i powikłaniami w 30 dni – lepiej niż troponina, NT-proBNP i RVD w echu; wiązało się też z większą śmiertelnością odległą. Wg ESC h-FABP poniżej progu 6 ng/ml ma 99% ujemnej wartości predykcyjnej u pacjentów normotensyjnych.\n\n**Biomarkery nerkowe** – NGAL i **cystatyna C** – w badaniu 142 pacjentów przewidywały śmiertelność 30-dniową; cystatyna C była najsilniejszym niezależnym predyktorem. **GDF-15** (cytokina uwalniana przy przeciążeniu i niedokrwieniu serca) w badaniu 123 pacjentów niezależnie przewidywał niekorzystny przebieg i zwiększał wartość rokowniczą troponiny, NT-proBNP i echa.",
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Na potrzeby rozpoznania i stratyfikacji ryzyka ZP zaproponowano też kilka innych biomarkerów, które pomagają w podejmowaniu decyzji terapeutycznych. **Sercowe białko wiążące kwasy tłuszczowe** (ang. _heart-type fatty acid binding protein_, h-FABP) jest jednym z najliczniej występujących nieenzymatycznych białek serca. Uwalnia się w odpowiedzi na uszkodzenie mięśnia sercowego i okazało się czułym i swoistym wskaźnikiem tego uszkodzenia. W różnych badaniach pomagało przewidywać niekorzystny przebieg ostrej ZP. Dellas i wsp. opisali przydatność h-FABP w stratyfikacji ryzyka ostrej normotensyjnej ZP: podwyższone stężenie przy przyjęciu silnie wiązało się ze śmiertelnością 30-dniową i częstością powikłań. h-FABP miało lepszą wartość rokowniczą niż wcześniej zwalidowane biomarkery, takie jak troponina i NT-proBNP, a także niż wykrycie RVD w echokardiografii. Ponadto wysokie stężenie h-FABP przy przyjęciu wiązało się z większą śmiertelnością odległą po ostrej ZP. Lauque i wsp. w prospektywnym badaniu z 2015 r. wykazali, że h-FABP jest silniejszym predyktorem niekorzystnego przebiegu niż troponina i BNP. Według wytycznych ESC stężenie h-FABP ≥ 6 ng/ml miało u pacjentów normotensyjnych ujemną wartość predykcyjną 99%.",
+          "en": "Several other biomarkers have been utilized recently in risk stratification and assist therapeutic decision-making. Heart-type fatty acid binding protein (h-FABP) is one of the most abundant non-enzyme proteins in the heart, and is produced in response to myocardial injury and has been shown to be sensitive and specific in sensing myocardial damage. It has also been shown to be beneficial in predicting poor outcomes in patients with acute PE in various studies. Dellas et al. described the utility of h-FABP in the risk stratification of acute normotensive PE and found that elevated h-FABP levels on admission were strongly associated with the 30-day mortality and adverse event rate. h-FABP appeared to have a better prognostic value than previously validated biomarkers such as troponin and pro-BNP, as well as the detection of RV dysfunction on echocardiography. Furthermore, high h-FABP levels at the time of presentation were linked to increased long-term mortality after acute PE. Lauque et al. in 2015 through their prospective study showed that h-FABP was a stronger predictor of adverse outcomes compared to troponin and BNP. According to ESC guidelines circulating h-FABP levels ≥6 ng/mL had a negative predictive value of 99% in normotensive patients."
+        },
+        {
+          "t": "p",
+          "pl": "U pacjentów z ostrą ZP obserwowano też dysfunkcję nerek, która wiąże się z gorszym rokowaniem krótkoterminowym. Lipokalina związana z żelatynazą neutrofilów (NGAL) i cystatyna C są dobrymi biomarkerami dysfunkcji nerek. W prospektywnym badaniu obserwacyjnym 142 pacjentów podwyższone stężenia NGAL i cystatyny C istotnie przewidywały śmiertelność całkowitą i związaną z ZP w ciągu 30 dni. Cystatyna C była najsilniejszym biomarkerem nerkowym, niezależnie przewidującym zgon w analizie wieloczynnikowej. Wyniki te wskazują, że NGAL i cystatyna C mogą mieć wartość rokowniczą w ostrej ZP. Czynnik różnicowania wzrostu 15 (GDF-15) to cytokina wytwarzana w sercu w odpowiedzi na nadmierne obciążenie ciśnieniowe lub niedokrwienie, o udowodnionej wartości rokowniczej w ZP. Lankeit i wsp. w prospektywnym badaniu 123 pacjentów wykazali, że podwyższone GDF-15 niezależnie przewidywało niekorzystny przebieg w ciągu 30 dni i zwiększało wartość predykcyjną troponiny, NT-proBNP i echokardiograficznych cech RVD.",
+          "en": "Kidney dysfunction has been seen in individuals with acute PE before, and it has been linked to poor short-term adverse outcomes. Plasma neutrophil gelatinase-associated lipocalin and cystatin C are excellent biomarkers of kidney dysfunction. In a prospective observational study of 142 patients, elevated neutrophil gelatinase-associated lipocalin and cystatin C levels were found to be significant predictors of all-cause and PE-related 30-day mortality. Plasma cystatin C was the strongest renal biomarker which independently predicted mortality on multivariable analysis. These results indicate that serum neutrophil gelatinase-associated lipocalin and cystatin C may have a predictive function in acute PE. Growth differentiation factor 15 is a cytokine produced in the heart because of excess pressure or ischemia and has been shown to have a prognostic value in PE. Lankeit et al. through a prospective study demonstrated that increased growth differentiation factor 15 was found to be an independent predictor of adverse 30-day outcomes in a prospective investigation of 123 individuals. Growth differentiation factor 15 also intensified the adverse outcome predictive ability of cardiac troponin, NT-proBNP, and echocardiographic findings of RVD."
+        }
+      ]
+    },
+    {
+      "t": "h3",
+      "pl": "Skale przyłóżkowe: PESI, sPESI i Bova",
+      "en": "Bedside Scoring Systems"
+    },
+    {
+      "t": "p",
+      "pl": "Ponieważ wcześniejsze algorytmy oparte na biomarkerach nie pozwalały wskazać pacjentów pośredniego ryzyka, którzy skorzystaliby z trombolizy, opracowano i zwalidowano nowe skale kliniczne przewidujące śmiertelność 30-dniową. Pozwalają one wyłonić pacjentów niskiego ryzyka, których można wypisać i leczyć ambulatoryjnie, oraz pacjentów ryzyka pośredniego-wysokiego, których trzeba monitorować pod kątem dekompensacji i potrzeby ratunkowej reperfuzji.",
+      "en": "Since prior biomarker-based risk stratification algorithms failed to identify people at intermediate risk who might benefit from thrombolytics, new clinical risk scores for predicting 30-day mortality were created and validated. These scoring tools add value because they allow for the identification of patients at low risk who can be discharged and treated outpatient, as well as patients at intermediate-to-high risk who need to be monitored for hemodynamic decompensation and the need for rescue reperfusion therapy."
+    },
+    {
+      "t": "p",
+      "pl": "**PESI i sPESI** to sprawdzone skale oparte na wskaźnikach klinicznych, stosowane przy łóżku chorego do oceny rokowania i podejmowania decyzji terapeutycznych. Wyższa punktacja oznacza większą śmiertelność 30-dniową. W połączeniu z oceną funkcji prawej komory służą do zaliczenia pacjenta do ryzyka pośredniego-niskiego lub pośredniego-wysokiego. W grupie pośredniego ryzyka (PESI ≥ III lub sPESI ≥ 1) dalsza ocena musi obejmować obrazowanie RVD w echokardiografii lub angio-TK; badanie biomarkerów dodaje informacji rokowniczych. Pacjenci z **podwyższonymi biomarkerami, zwłaszcza dodatnią troponiną, i cechami RVD w obrazowaniu** należą do grupy **pośredniego-wysokiego** ryzyka. Wymagają ścisłego monitorowania przez pierwsze **2–3 doby**, aby wcześnie wychwycić dekompensację i potrzebę ratunkowej reperfuzji.",
+      "en": "PESI and sPESI are proven risk stratification tools for patients with PE based on clinical indicators and are used at the bedside for prognostication of the risk of adverse events and therapeutic decision making. Patients with high PESI and sPESI scores have a higher 30-day mortality rate. These measures, in combination with an evaluation of RV function, have been used to classify patients as intermediate-low risk or intermediate-high risk, and to aid in treatment decisions. Further risk assessment must involve imaging evidence of RV dysfunction by echocardiography or CTA within the intermediate-risk group (PESI III or sPESI 1). Biomarker testing thus adds to the prognostic knowledge. As a result, patients with elevated cardiac biomarker concentrations, especially a positive cardiac troponin test, and imaging evidence of RVD should be classed as intermediate-high risk. These patients must be closely monitored for the first two to three days to detect hemodynamic decompensation and the necessity for rescue reperfusion therapy."
+    },
+    {
+      "t": "p",
+      "pl": "**Skalę Bova** opracowano, by wskazać pacjentów stabilnych hemodynamicznie z gorszym rokowaniem. To 7-punktowa skala z czterema zmiennymi: **częstość rytmu serca ≥ 110/min (1 pkt), SBP 90–100 mm Hg przez co najmniej 15 min (2 pkt), RVD (2 pkt) i podwyższona troponina (2 pkt)**. Dzieli pacjentów normotensyjnych na trzy stadia: I (0–2 pkt), II (3–4 pkt) i III (> 4 pkt), z częstością 30-dniowych powikłań związanych z ZP odpowiednio 4,2%, 10,8% i 29,2% oraz 30-dniową śmiertelnością związaną z ZP 1,7%, 5,0% i 15,5%. Metaanaliza dziewięciu badań potwierdziła, że skala dobrze rozróżnia rokowanie krótkoterminowe w normotensyjnej ZP.",
+      "en": "The Bova score was created to assess which patients with PE who were hemodynamically stable had inferior outcomes. It is a seven-point scoring system consisting of four clinical variables: heart rate ≥ 110 beats per minute (1 point), SBP of 90–100 mmHg for at least 15 min (2 points), RV dysfunction (2 points), and high cardiac troponin (2 points). This scoring system divides normotensive PE patients into three groups: stage I (0–2 points), stage II (3–4 points), and stage III (>4 points), with 30-day composite PE-related adverse complication rates of 4.2 percent, 10.8 percent, and 29.2 percent, respectively, while 30-day PE related mortality was 1.7%, 5.0% and 15.5% for stages I, II and III, respectively. A meta-analysis of nine studies confirmed the effectiveness of the Bova score in differentiating normotensive PE with different short-term prognosis and recognizing patients at higher risk of short-term adverse events."
+    },
+    {
+      "t": "h",
+      "pl": "Leczenie",
+      "en": "Management"
+    },
+    {
+      "t": "p",
+      "pl": "ZP pośredniego ryzyka leczy się przede wszystkim **przeciwkrzepliwie**. Inne możliwości to leczenie przezcewnikowe, tromboliza ogólnoustrojowa i embolektomia chirurgiczna.",
+      "en": "Intermediate risk PE is managed mainly by systemic anticoagulation. Other options include catheter-based therapy, systemic thrombolysis, and surgical embolectomy."
+    },
+    {
+      "t": "more",
+      "title": "Tabela 2. Zalety i wady metod leczenia",
+      "min": 1,
+      "sum": "**Antykoagulacja** – najmniej krwawień, DOAC bez monitorowania, ale mało danych o DOAC w ZP pośredniego ryzyka. **Tromboliza ogólnoustrojowa** – szybka reperfuzja i poprawa RV, ale 1–5% krwawień wewnątrzczaszkowych (więcej > 75 lat). **Zmniejszona dawka** – mniej krwawień, częściej potrzebna eskalacja. **CDT** – mniej krwawień niż tromboliza ogólnoustrojowa, ale ograniczone dane odległe. **Embolektomia chirurgiczna** – bez trombolityku, tylko do tętnic segmentowych, mało danych odległych.",
+      "blocks": [
+        {
+          "t": "table",
+          "cap": "Tabela 2. Zalety i wady głównych metod leczenia ZP pośredniego ryzyka",
+          "head": [
+            "Metoda",
+            "Zalety",
+            "Wady"
+          ],
+          "rows": [
+            [
+              "Leczenie przeciwkrzepliwe",
+              "Mniejsze ryzyko krwawienia, gdy potrzebne jest leczenie ratunkowe; zapobiega nawrotom przy dość korzystnym profilu krwawień; DOAC działają przewidywalnie i nie wymagają monitorowania; odwracalne w razie krwawienia lub zabiegu",
+              "Mało danych o DOAC w ZP pośredniego ryzyka – większość badań kwalifikowała według wielkości skrzepliny, nie RVD czy biomarkerów"
+            ],
+            [
+              "Tromboliza ogólnoustrojowa",
+              "Szybkie podanie i reperfuzja płucna; zmniejsza objawy i przyspiesza powrót funkcji RV; zapobiega pogorszeniu hemodynamicznemu; zmniejsza śmiertelność",
+              "Ryzyko krwawienia wewnątrzczaszkowego 1–5%, większe u osób starszych (> 75 lat)"
+            ],
+            [
+              "Tromboliza w zmniejszonej dawce",
+              "Mniejsze ryzyko krwawienia niż przy pełnej dawce",
+              "Częściej potrzebna eskalacja – powtórna tromboliza lub CDT"
+            ],
+            [
+              "Leczenie przezcewnikowe",
+              "Zmniejsza objawy i przyspiesza powrót funkcji RV; mniejsze ryzyko poważnych krwawień i krwawienia wewnątrzczaszkowego niż tromboliza ogólnoustrojowa; niektóre urządzenia umożliwiają embolektomię mechaniczną",
+              "Ograniczone korzyści odległe; organizacja może wymagać więcej czasu"
+            ],
+            [
+              "Embolektomia chirurgiczna",
+              "Zmniejsza objawy i przyspiesza powrót funkcji RV; nie wymaga trombolizy; mniejsze ryzyko krwawienia wewnątrzczaszkowego",
+              "Tylko do poziomu tętnic segmentowych i dla zatorów położonych bardziej centralnie; mało danych odległych"
+            ]
+          ],
+          "note": ""
+        }
+      ]
+    },
+    {
+      "t": "h3",
+      "pl": "Leczenie przeciwkrzepliwe",
+      "en": "Systemic Anticoagulation"
+    },
+    {
+      "t": "p",
+      "pl": "Leczenie przeciwkrzepliwe pozostaje podstawą terapii ZP pośredniego ryzyka. Nie ma jednoznacznych zaleceń co do wyboru leku. Na początku wybiera się zwykle **heparynę drobnocząsteczkową (HDCz) albo doustny antykoagulant niebędący antagonistą witaminy K (DOAC)**, bo wiążą się z mniejszym ryzykiem krwawienia niż heparyna niefrakcjonowana (HNF). Pacjentowi na granicy dekompensacji lepiej jednak podać **dożylnie HNF**, ponieważ może wymagać trombolizy, zabiegu przezcewnikowego lub operacji.",
+      "en": "Anticoagulation remains the cornerstone of treatment for patients with intermediate-risk PE. There are no clear recommendations on the anticoagulant of choice. The initial choice of anticoagulation in patients with intermediate-risk PE is generally between low-molecular weight heparin and a direct oral anticoagulant, as these are associated with a lower risk of bleeding compared to unfractionated heparin. However, a patient on the verge of hemodynamic compromise may be best served by intravenous unfractionated heparin as they might require additional therapy with fibrinolysis, catheter-based intervention, or surgery."
+    },
+    {
+      "t": "p",
+      "pl": "Jeśli pacjent z ZP pośredniego-wysokiego ryzyka ma którąkolwiek z cech zagrażającej dekompensacji – umiarkowaną lub ciężką dysfunkcję skurczową RV, umiarkowaną lub znaczną tachykardię, tachypnoë lub hipoksemię, graniczną hipotensję, duży ładunek zatorowy lub resztkową zakrzepicę żył głębokich, choroby układu krążenia – wymaga to intensyfikacji opieki. Pacjentów bez pogorszenia można po **24–48 godzinach** obserwacji przestawić na leczenie doustne. W razie pogorszenia klinicznego zaleca się **ratunkową reperfuzję**: trombolizę ogólnoustrojową, trombolizę przezcewnikową lub embolektomię chirurgiczną.",
+      "en": "If intermediate high-risk PE patient has any of the following characteristics of decompensation including moderate to severe RV systolic dysfunction, moderate to severe tachycardia, tachypnea, or hypoxemia, borderline hypotension, extensive embolic burden/residual deep vein thrombosis (DVT), cardiovascular comorbidities, it warrants escalation of care. Those patients without deterioration can be switched to oral anticoagulation after observation for 24 to 48 h. At the time of clinical deterioration of intermediate high-risk PE patients, initiation of rescue reperfusion therapy is recommended. This may be in the form of systemic thrombolysis, catheter-directed thrombolysis, or surgical embolectomy."
+    },
+    {
+      "t": "h3",
+      "pl": "Tromboliza ogólnoustrojowa",
+      "en": "Systemic Thrombolysis"
+    },
+    {
+      "t": "p",
+      "pl": "Tromboliza ogólnoustrojowa szybko usuwa skrzeplinę i szybciej niż samo leczenie przeciwkrzepliwe poprawia ciśnienie płucne, funkcję RV i hemodynamikę. O ile w masywnej ZP zmniejsza śmiertelność, o tyle korzyść w ZP pośredniego ryzyka jest niepewna: w badaniach z randomizacją porównujących heparynę z alteplazą tromboliza zmniejszała potrzebę eskalacji leczenia, ale nie wpływała na śmiertelność. Dlatego wytyczne **nie zalecają rutynowej trombolizy ogólnoustrojowej** w ZP pośredniego ryzyka.",
+      "en": "Rapid thrombus clearance is achieved using systemic thrombolysis, which improves pulmonary pressure, RVD, and hemodynamics more quickly than anticoagulation alone. While patients with major PE have a lower mortality rate, the benefit in patients with intermediate-risk PE is unclear. This is because randomized studies that compared heparin with alteplase in intermediate-risk PE patients showed there was reduced escalation to emergency treatment without affecting mortality in patients receiving thrombolytic treatment. Therefore, the guidelines do not recommend the routine use of systemic thrombolysis in intermediate-risk PE."
+    },
+    {
+      "t": "p",
+      "pl": "Badanie **PEITHO** – największe dotąd badanie z randomizacją dotyczące trombolizy w ZP – porównywało tenekteplazę z heparyną i samą heparynę; pierwszorzędowym punktem końcowym był zgon z jakiejkolwiek przyczyny lub zapaść hemodynamiczna w ciągu 7 dni. W grupie trombolizy było istotnie mniej dekompensacji hemodynamicznych (2,6% vs 5,6%), ale więcej poważnych krwawień (pozaczaszkowe 6,3% vs 1,2%; udar 2,4% vs 0,2%, w większości krwotoczny). Śmiertelność po 7 i 30 dniach się nie zmniejszyła (po 30 dniach 2,4% vs 3,2%). W 3-letniej obserwacji nie było różnic w śmiertelności ani w częstości przewlekłego zakrzepowo-zatorowego nadciśnienia płucnego (CTEPH). Badanie TOPCOAT, porównujące HDCz z tenekteplazą i samą HDCz, wykazało lepszą wydolność i jakość życia po 3 miesiącach w grupie trombolizy, ale z powodu małej mocy i przedwczesnego zakończenia nie mogło wykazać wpływu na śmiertelność.",
+      "en": "The Pulmonary Embolism Thrombolysis (PEITHO) trial, the largest randomized controlled trial of systemic thrombolysis in PE to date, compared the effects of systemic thrombolysis with tenecteplase followed by anticoagulation with heparin versus heparin alone on the primary outcome of all-cause mortality or hemodynamic collapse within 7 days of randomization. The study concluded that although hemodynamic decompensation was significantly less in the thrombolysis group, higher rates of major bleeding was observed. No reduction in mortality at day 7 or day 30 was noted in the thrombolysis arm. Three years follow-up showed no difference in mortality or incidence of chronic thromboembolic pulmonary hypertension between the two groups. The TOPCOAT trial also investigated thrombolysis in patients with intermediate-risk PE and compared low molecular weight heparin and tenecteplase with low molecular weight heparin. Better functional capacity and quality of life at 3 months with fewer adverse outcomes were noted in the systemic thrombolytic group. However, this study could not demonstrate benefit in mortality due to low power and early termination of the trial."
+    },
+    {
+      "t": "p",
+      "pl": "We wszystkich dotychczasowych badaniach i metaanalizach korzyść z trombolizy w ZP pośredniego ryzyka w zakresie śmiertelności pozostaje dyskusyjna, natomiast większość z nich wykazała wyraźny związek ze zwiększonym ryzykiem krwawień, w tym **krwawienia wewnątrzczaszkowego** – szczególnie z wiekiem. Tromboliza daje korzyść krótkoterminową i można ją rozważyć u pacjentów **poniżej 75. roku życia**. Sposobem na zmniejszenie ryzyka krwawień może być tromboliza w zmniejszonej dawce i leczenie przezcewnikowe.",
+      "en": "In all the studies and meta-analyses conducted to date on systemic thrombolysis, mortality benefits in intermediate-risk PE remain debatable. However, most of the studies showed a significant association with increased bleeding including intracranial hemorrhage. This was especially noted to be true with increasing age. Thrombolysis does have a short-term benefit and can be considered in patients under 75 years of age. To offset the risk of major bleeding with systemic thrombolysis, some potential solutions include reduced-dose thrombolysis and catheter-based interventions."
+    },
+    {
+      "t": "h3",
+      "pl": "Tromboliza w zmniejszonej dawce",
+      "en": "Reduced Dose Thrombolytics"
+    },
+    {
+      "t": "p",
+      "pl": "Badanie MOPETT (ang. _Moderate pulmonary embolism treated with thrombolysis_) oceniało trombolizę w mniejszej dawce z leczeniem przeciwkrzepliwym w porównaniu z samym leczeniem przeciwkrzepliwym. Obniżenie ciśnienia w tętnicy płucnej było natychmiastowe i utrzymywało się przez cały 28-miesięczny okres badania; autorzy uznali mniejszą dawkę za bezpieczną i skuteczną w leczeniu „umiarkowanej” ZP. Inne badanie porównywało trombolizę w małej dawce z HDCz z samą HDCz w ZP pośredniego ryzyka (po 38 pacjentów w każdej grupie): w grupie badanej było istotnie mniej zgonów i dekompensacji hemodynamicznych po 30 dniach, bez zwiększenia ryzyka krwawień.",
+      "en": "The MOPETT (Moderate pulmonary embolism treated with thrombolysis) trial evaluated the role of lower dose thrombolysis along with anticoagulation vs. anticoagulation alone. A reduction in pulmonary artery hypertension was noted which was immediate and lasted the duration of the study of 28 months. The study concluded that the lower dose is safe and effective in the management of moderate PE. Another study compared low dose thrombolysis plus low molecular weight heparin (LMWH) to LMWH alone in intermediate-risk PE. 38 patients were enrolled in each of the two groups. The study group had significantly fewer deaths and hemodynamic compromises at 30 days without increasing the risk of bleeding."
+    },
+    {
+      "t": "p",
+      "pl": "Opisywano też podanie **jednej czwartej** standardowej dawki trombolityku ze skutecznym obniżeniem ciśnienia w tętnicy płucnej i stosunku RV/LV: 10 mg tkankowego aktywatora plazminogenu (tPA) w ciągu 1 minuty, a następnie 15 mg w ciągu 2 godzin; przez 24 godziny podawano heparynę niefrakcjonowaną, a potem DOAC jako leczenie podtrzymujące.",
+      "en": "There has also been mention of using a quarter of the standard thrombolysis dose with a successful reduction in pulmonary artery pressure and right ventricle/left ventricle ratio. The treatment in this study included 10 mg of tissue plasminogen activator (tPA) given in 1 min followed by 15 mg in 2 h. Unfractionated heparin was given for 24 h followed by a direct oral anticoagulant which was used for maintenance therapy thereafter."
+    },
+    {
+      "t": "p",
+      "pl": "Aby sprawdzić hipotezę, że połowa dawki jest równie skuteczna, a bezpieczniejsza, Kiser i wsp. porównali trombolizę w połowie dawki z pełną dawką u pacjentów z ostrą ZP. Badanie objęło 3768 pacjentów, z których ok. 700 otrzymało połowę dawki alteplazy, a pozostali – pełną. W grupie połowy dawki częściej trzeba było eskalować leczenie (powtórna tromboliza, leczenie przezcewnikowe). Śmiertelność szpitalna, krwawienia wewnątrzczaszkowe, krwawienia z przewodu pokarmowego i niedokrwistość z utraty krwi były podobne w obu grupach. Bezpieczeństwo i skuteczność trombolizy w połowie dawki pozostają więc wątpliwe i wymagają dalszych badań, zanim będzie można ją zalecać w ZP.",
+      "en": "In order to test the hypothesis of similar efficacy and reduced bleeding risk with half-dose thrombolysis, Kiser et al. compared half-dose fibrinolysis versus full-dose fibrinolysis in acute PE patients. The study included 3768 patients, out of which about 700 patients received half-dose alteplase while the rest received full-dose alteplase. Half-dose fibrinolysis group showed an increased frequency of treatment escalation requiring secondary fibrinolysis and catheter directed treatment. Hospital mortality, intracranial hemorrhage, GI bleeding and blood loss anemia were similar between the two groups. Thus, the safety and efficacy of half-dose thrombolysis remains questionable, needing further studies prior to recommending its use in the management of PE."
+    },
+    {
+      "t": "more",
+      "title": "Leczenie przezcewnikowe",
+      "min": 3,
+      "sum": "Leczenie przezcewnikowe (ang. _catheter-directed therapy_, CDT) obejmuje trombolizę przezcewnikową i mechaniczną trombektomię aspiracyjną; skrzeplina musi być położona proksymalnie. W CDT małe dawki leku trombolitycznego podaje się przez 12–24 h bezpośrednio do tętnicy płucnej przez zwykły cewnik lub z użyciem ultradźwięków (USAT), przy czym USAT nie okazała się klinicznie lepsza od zwykłej CDT. W badaniach (ULTIMA, SEATTLE II, OPTALYSE) CDT szybko zmniejszała przeciążenie prawej komory (np. RV/LV po 24 h), ale **żadne nie wykazało zmniejszenia śmiertelności** ani nie oceniało skutków odległych (CTEPH, zespół pozatorowy). Optymalnym kandydatem do CDT jest pacjent z ZP pośredniego ryzyka **na granicy dekompensacji**. Urządzenie AngioJet (trombektomia reolityczna) może uwalniać adenozynę i wywołać dekompensację – FDA zaleca, by nie stosować go jako leczenia pierwszego wyboru.",
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Leczenie przezcewnikowe (ang. _catheter-directed therapy_, CDT) obejmuje trombolizę przezcewnikową i mechaniczną trombektomię aspiracyjną. Skuteczność trombolizy przezcewnikowej zależy od położenia skrzepliny – zator musi być proksymalny, zwłaszcza przy trombektomii aspiracyjnej. Skuteczność i bezpieczeństwo CDT w ZP pośredniego ryzyka wykazano w badaniu PERFECT (ang. _Pulmonary Embolism Response to Fragmentation, Embolectomy, and Catheter thrombolysis_): sukces kliniczny – stabilność hemodynamiczną, zmniejszenie nadciśnienia płucnego lub przeciążenia prawego serca albo oba – osiągnięto bez poważnych powikłań zabiegowych i bez poważnych krwawień.",
+          "en": "Catheter-directed therapy (CDT) includes catheter-based thrombolysis and mechanical aspiration thrombectomy. Catheter-directed thrombolysis depends on the location of the clot as the embolus must be proximal for the therapy to be effective, especially for aspiration thrombectomy. The effectiveness and safety of CDT in the management of intermediate-risk PE were demonstrated in the PERFECT trial. Clinical success defined as hemodynamic stability, improvement in pulmonary hypertension or right heart strain, or both were achieved with no major procedure-related complications or major bleeds."
+        },
+        {
+          "t": "p",
+          "pl": "W CDT małe dawki leku fibrynolitycznego podaje się przez 12–24 godziny bezpośrednio do tętnicy płucnej przez zwykły cewnik albo z użyciem ultradźwięków (ang. _ultrasound-assisted thrombolysis_, USAT). Badanie SUNSET sPE randomizowało pacjentów z ZP pośredniego ryzyka do zwykłej trombolizy przezcewnikowej albo USAT. Obie grupy otrzymały podobną dawkę alteplazy przez podobny czas, a zmniejszenie skrzepliny w tętnicy płucnej było porównywalne. Choć teoretycznie ultradźwięki zwiększają skuteczność trombolizy, klinicznie USAT nie daje przewagi nad zwykłą CDT.",
+          "en": "CDT includes low-dose fibrinolytic agents injected over 12 to 24 h into the pulmonary artery directly via a standard catheter or ultrasound-assisted thrombolysis (USAT). SUNSET sPE trial randomized patients with intermediate-risk PE to standard catheter-directed thrombolysis or ultrasound-assisted thrombolysis. Both arms received a similar dose and duration of alteplase resulting in comparable pulmonary artery thrombus reduction. Although ultrasound increases the efficacy of thrombolysis theoretically, USAT does not confer such an advantage over traditional CDT clinically."
+        },
+        {
+          "t": "p",
+          "pl": "CDT w ZP pośredniego ryzyka oceniano w badaniu ULTIMA: pacjentów randomizowano do samej heparyny albo heparyny z trombolizą przezcewnikową (tPA i USAT). Pierwszorzędowym punktem końcowym była zmiana stosunku RV/LV w echokardiografii między przyjęciem a 24. godziną, drugorzędowymi – śmiertelność 90-dniowa, nawrót żylnej choroby zakrzepowo-zatorowej i krwawienia. Wskaźnik dysfunkcji RV po 24 godzinach poprawił się w grupie heparyna + CDT, ale różnica nie utrzymała się po 90 dniach. W drugorzędowych punktach końcowych nie było różnic.",
+          "en": "CDT in the treatment of intermediate-risk PE was evaluated in the ULTIMA study. In this study, patients were randomized to receive heparin alone or heparin with catheter-directed thrombolysis (tPA and USAT) with the primary endpoint of RV dysfunction measured by the difference in RV by LV ratio on echo between presentation to 24 h later. Secondary outcomes included 90-day mortality, recurrent venous thromboembolism, and bleeding. There was an improvement in the RV dysfunction index at 24 h in the heparin plus CDT arm; however, this did not hold true at 90 days. There was no difference in secondary outcomes between the two groups."
+        },
+        {
+          "t": "p",
+          "pl": "Badanie SEATTLE II, obejmujące głównie pacjentów z ZP pośredniego ryzyka, wykazało zmniejszenie dysfunkcji RV w TK po 48 godzinach w grupie CDT/USAT z leczeniem przeciwkrzepliwym; poważne krwawienia częściej występowały u pacjentów z ZP wysokiego ryzyka. Badanie OPTALYSE pokazało, że nawet mniejsza dawka trombolityku podana z USAT przez krótki czas (6–12 godzin) zmniejsza przeciążenie RV i jej obciążenie następcze.",
+          "en": "SEATTLE II trial which included predominantly intermediate-risk PE patients proved a decrease in RV dysfunction by CT scan at 48 h in the group receiving CDT/USAT with anticoagulation. Major bleeding events were noted to be more likely in high-risk PE patients. OPTALYSE trial demonstrated that even a lower dose thrombolytic agent with ultrasound-assisted catheter thrombolysis for a short period of 6 to 12 h improved RV strain and decreased RV afterload."
+        },
+        {
+          "t": "p",
+          "pl": "Na podstawie badań optymalnym kandydatem do CDT jest pacjent z ZP pośredniego ryzyka **na granicy dekompensacji hemodynamicznej**. Opisane badania wykazały krótkoterminową korzyść w postaci zmniejszenia dysfunkcji RV, ale żadne nie było zaprojektowane do oceny skutków odległych, takich jak przewlekłe zakrzepowo-zatorowe nadciśnienie płucne czy zespół pozatorowy. Głównym punktem końcowym, zwłaszcza krótkoterminowo, jest śmiertelność – a według dostępnych danych **CDT nie zmniejsza śmiertelności** w ZP pośredniego ryzyka. W przyszłości tromboliza przezcewnikowa może być stosowana częściej, ale luki w wiedzy – czas do założenia cewnika, dane o śmiertelności, koszty i wyniki w porównaniu z samym leczeniem przeciwkrzepliwym – utrudniają jej stosowanie w praktyce, zwłaszcza w ZP pośredniego ryzyka.",
+          "en": "The optimal patient for catheter-directed therapy based on the studies is an intermediate-risk PE patient who is on the verge of hemodynamic compromise. The above trials showed acute short-term benefits in reduction in RV dysfunction; however, none of them were designed to compare long-term effects such as chronic thromboembolic pulmonary hypertension or post PE syndrome. The main clinical outcome of interest, especially in the short term for patients with intermediate-risk PE, is mortality. Based on available data there is no mortality benefit in intermediate-risk PE patients receiving CDT. Moving forward catheter mediated thrombolysis may be more frequently used. The knowledge gaps in areas of time to catheter placement, mortality data, cost, and clinical outcomes compared to anticoagulation challenge use in clinical practice, especially in intermediate-risk PE patients."
+        },
+        {
+          "t": "p",
+          "pl": "Skrzeplinę można też usuwać mechanicznie różnymi urządzeniami. **Trombektomia reolityczna** usuwa skrzeplinę dzięki podciśnieniu wytwarzanemu przez strumień soli fizjologicznej pod wysokim ciśnieniem; czasem uwalnia adenozynę, co prowadzi do dekompensacji hemodynamicznej. Amerykańska FDA wydała ostrzeżenie (tzw. czarną skrzynkę), że urządzenia AngioJet nie należy stosować jako leczenia pierwszego wyboru u tych pacjentów. W badaniu FLARE trombektomia mechaniczna systemem FlowTriever u pacjentów z ZP pośredniego ryzyka wiązała się z 3,8% działań niepożądanych i istotną poprawą RV/LV po 48 godzinach. Wstępne wyniki rejestru FLASH wykazały natychmiastową poprawę hemodynamiczną już na stole zabiegowym, krótszy pobyt w szpitalu i bezpieczeństwo systemu FlowTriever (śmiertelność całkowita 0,2% po 6 miesiącach). Na tej podstawie rozpoczęto badanie z randomizacją PEERLESS, porównujące FlowTriever z trombolizą przezcewnikową.",
+          "en": "Mechanical removal of clots can be achieved with different devices. Rheolytic thrombectomy removes the thrombus by creating negative pressure force using a saline jet at high pressure. This technique sometimes releases adenosine leading to hemodynamic decompensation. United States Food and Drug Administration issued a black box based on safety concerns, suggesting the AngioJet device should not be used as the initial treatment in these patients. The FLARE study on mechanical thrombectomy with the FlowTriever System in intermediate-risk PE patients noted an adverse event rate of 3.8% while gaining significant improvement in RV/LV ratio at 48 h. The more recent data on the interim results of the FLASH registry proved a significant immediate hemodynamic improvement while on-table for the procedure and reduced admitted days in the hospital. The results also emphasize the safety of the FlowTriever system with 0.2% all-cause mortality at the 6-month mark. Based on these results, PEERLESS, a randomized controlled trial comparing FlowTriever and catheter-directed thrombolysis was announced and is underway."
+        }
+      ]
+    },
+    {
+      "t": "more",
+      "title": "Tromboliza czy samo leczenie przeciwkrzepliwe – metaanalizy",
+      "min": 5,
+      "sum": "Korzyść z trombolizy (ogólnoustrojowej lub przezcewnikowej) w ZP pośredniego ryzyka pozostaje sporna. Metaanaliza **Chatterjee 2014** (16 RCT) wykazała mniejszą śmiertelność całkowitą (2,17% vs 3,89%; OR 0,53) kosztem większej liczby poważnych krwawień (9,24% vs 3,42%; OR 2,73), także w podgrupie pośredniego ryzyka (1,39% vs 2,92%; OR 0,48). Metaanaliza **Nakamura 2014** (6 RCT) nie wykazała różnic w śmiertelności (2,3% vs 3,7%) ani krwawieniach. Różnice wynikają z doboru badań – Chatterjee włączył m.in. MOPETT (inna definicja ZP, zgony po 28 miesiącach) i ULTIMA (tromboliza przezcewnikowa).\n\nULTIMA to jedyne RCT porównujące trombolizę przezcewnikową z samą heparyną. Metaanaliza łącząca je z badaniami obserwacyjnymi sugeruje mniejszą śmiertelność szpitalną, 30- i 90-dniową po CDT (RR ok. 0,4) bez istotnego wzrostu krwawień – ale to głównie dane obserwacyjne.",
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Korzyści z trombolizy (ogólnoustrojowej lub przezcewnikowej) w porównaniu z samym leczeniem przeciwkrzepliwym w ZP pośredniego ryzyka pozostają kontrowersyjne. O ile w masywnej ZP tromboliza zmniejsza śmiertelność, o tyle w ZP pośredniego ryzyka korzyści nie wykazano jednoznacznie (przegląd głównych badań – tabela 3).",
+          "en": "The benefits of thrombolysis (systemic or catheter-directed) compared to anticoagulation alone, in intermediate-risk PE remains controversial. While patients with massive PE have improved mortality rates, its benefit in patients with intermediate-risk PE has not been clearly demonstrated. An overview of the major trials comparing these two strategies is described in Table 3."
+        },
+        {
+          "t": "p",
+          "pl": "Korzyści i szkody trombolizy w ZP oceniało wiele przeglądów systematycznych i metaanaliz, ale w ZP pośredniego ryzyka dały one sprzeczne wyniki. Metaanaliza 16 badań z randomizacją (Chatterjee i wsp., 2014) wykazała, że tromboliza zmniejsza śmiertelność całkowitą w ZP pośredniego ryzyka: 2,17% vs 3,89% (OR 0,53; 95% PU 0,32–0,88), przy większym ryzyku poważnych krwawień (OR 2,73; 95% PU 1,91–3,91; 9,24% vs 3,42%). Zaplanowana analiza ośmiu badań obejmujących wyłącznie pacjentów z ZP pośredniego ryzyka potwierdziła zmniejszenie śmiertelności całkowitej (OR 0,48; 95% PU 0,25–0,92; 1,39% vs 2,92%). Metaanaliza Nakamury i wsp. z tego samego roku (sześć badań porównujących trombolizę z heparyną w ZP pośredniego ryzyka) nie wykazała jednak istotnej różnicy w śmiertelności całkowitej (RR 0,72; 95% PU 0,39–1,31; 2,3% vs 3,7%) ani w poważnych krwawieniach (RR 2,07; 95% PU 0,58–7,35; 6,6% vs 1,9%); autorzy uznali, że tromboliza nie zmniejsza ryzyka zgonu w ZP pośredniego ryzyka. Jedną z przyczyn rozbieżności jest dobór badań: Chatterjee i wsp. włączyli osiem dodatkowych badań, m.in. MOPETT i ULTIMA, których nie uwzględniła metaanaliza Nakamury; poza tym badania pierwotne były w obu metaanalizach takie same. Włączenie MOPETT było nietypowe, bo obejmowało ono pacjentów z „umiarkowaną” ZP określaną na podstawie wielkości skrzepliny, a nie RVD czy dodatnich biomarkerów; nie oceniano też śmiertelności krótkoterminowej, a zgony wystąpiły w 28-miesięcznej obserwacji. Szczególnie nietypowe było włączenie ULTIMA, bo dotyczyło ono trombolizy przezcewnikowej, a nie ogólnoustrojowej.",
+          "en": "A large number of systematic reviews and meta-analyses have evaluated the benefits and harms of thrombolytic therapy in PE. However, meta-analyses in intermediate-risk PE have generated conflicting results. For example, a meta-analysis of 16 RCT studies by Chatterjee et al. in 2014 demonstrated that thrombolysis decreased all-cause mortality in intermediate-risk PE. Thrombolytic therapy was associated with lower all-cause mortality (2.17% vs. 3.89%, OR 0.53, 95% CI 0.32–0.88) and an increased risk of major bleeding (OR, 2.73; 95% CI, 1.91–3.91; 9.24% vs. 3.42%). The prespecified analysis of eight studies that only included patients with intermediate-risk PE sustained the reduction in all-cause mortality (OR 0.48, 95% CI 0.25–0.92; 1.39% vs. 2.92%). However, a meta-analysis by Nakamura et al. in the same year reported different outcomes. Six RCTs that compared thrombolysis with heparin in intermediate-risk PE constituted the meta-analysis. There was no significant difference in all-cause mortality (RR 0.72, 95% CI 0.39–1.31; 2.3% vs. 3.7%) or major bleeding (RR 2.07, 95% CI 0.58–7.35; 6.6% vs. 1.9%) between the two groups. The authors concluded that thrombolysis did not lower the risk of death in intermediate-risk PE. The inclusion of many primary studies is one rationale for the conflicting outcomes. Eight additional RCTs that were not qualified for the Nakamura et al. review, including MOPETT and ULTIMA, were included by Chatterjee et al. Other than that, the primary research shared by the two metanalyses were identical. It was unique to include MOPETT since it only included individuals with “moderate” PE, which was determined by clot burden rather than RVD or positive cardiac biomarkers. Additionally, the short-term mortality was not assessed, and the deaths occurred after a 28-month follow-up. The ULTIMA study’s inclusion was particularly unusual because it focused on CDT rather than systemic thrombolysis."
+        },
+        {
+          "t": "p",
+          "pl": "Badanie ULTIMA pozostaje jedynym dotąd badaniem z randomizacją porównującym trombolizę przezcewnikową z leczeniem przeciwkrzepliwym a samym leczeniem przeciwkrzepliwym (heparyną). Niedawna metaanaliza obejmująca badania obserwacyjne i ULTIMA wykazała, że tromboliza przezcewnikowa wiązała się z istotnie mniejszą śmiertelnością szpitalną (RR 0,41; 95% PU 0,30–0,56; p < 0,00001), 30-dniową (RR 0,37; 95% PU 0,18–0,73; p = 0,004) i 90-dniową (RR 0,36; 95% PU 0,17–0,72; p = 0,004) oraz tendencją do mniejszej śmiertelności rocznej (RR 0,56; 95% PU 0,29–1,05; p = 0,07) w porównaniu z samym leczeniem przeciwkrzepliwym. Ryzyko poważnych krwawień (RR 1,31; 95% PU 0,57–3,01; p = 0,53), drobnych krwawień (RR 1,67; 95% PU 0,77–3,63; p = 0,20) i przetoczeń krwi (RR 0,34; 95% PU 0,10–1,15; p = 0,08) było podobne w obu strategiach.",
+          "en": "Furthermore, the ULTIMA trial remains the only randomized controlled trial to date to compare outcomes of catheter-directed thrombolysis plus anticoagulation with anticoagulation (heparin) alone. A recent meta-analysis that included both observational studies and the ULTIMA trial showed that, catheter-directed thrombolysis was associated with significantly lower in-hospital mortality (RR 0.41, 95% CI 0.30 to 0.56, p < 0.00001), 30-day mortality (RR 0.37, 95% CI 0.18 to 0.73, p = 0.004), 90-day mortality (RR 0.36, 95% CI 0.17 to 0.72, p = 0.004), and a tendency toward lower 1-year mortality (RR 0.56, 95% CI 0.29 to 1.05, p = 0.07) when compared with anticoagulation alone. The risks of major bleeding (RR 1.31, 95% CI 0.57 to 3.01, p = 0.53), minor bleeding (RR 1.67, 95% CI 0.77 to 3.63, p = 0.20), and the rates of blood transfusion (RR 0.34, 95% CI 0.10 to 1.15, p = 0.08) were similar between the two strategies."
+        },
+        {
+          "t": "table",
+          "cap": "Tabela 3. Główne badania porównujące trombolizę z samym leczeniem przeciwkrzepliwym w ZP pośredniego ryzyka",
+          "head": [
+            "Badanie",
+            "Porównanie",
+            "Wyniki",
+            "Wniosek"
+          ],
+          "rows": [
+            [
+              "MAPPET-3, 2002",
+              "Heparyna + alteplaza vs heparyna + placebo",
+              "Zgon w szpitalu lub pogorszenie wymagające eskalacji: istotnie częściej w grupie placebo (p = 0,006), głównie przez eskalację leczenia (24,6% vs 10,2%); śmiertelność niska w obu grupach (3,4% vs 2,2%; p = 0,71); bez krwawień śmiertelnych i mózgowych po alteplazie",
+              "Tromboliza może zapobiec pogorszeniu wymagającemu eskalacji leczenia w szpitalu"
+            ],
+            [
+              "TIPES, 2010",
+              "Tenekteplaza + heparyna vs placebo + heparyna",
+              "Zmniejszenie RV/LV po 24 h: 0,31 ± 0,08 vs 0,10 ± 0,07 (p = 0,04); zdarzenia kliniczne: 1 vs 3; poważne niezakończone zgonem krwawienia: 2 vs 1",
+              "Jednorazowa dawka trombolityku zmniejsza RVD po 24 h"
+            ],
+            [
+              "MOPETT, 2013",
+              "Tromboliza w mniejszej dawce + antykoagulacja vs antykoagulacja",
+              "Nadciśnienie płucne: 16% vs 57% (p < 0,001); hospitalizacja 2,2 ± 0,5 vs 4,9 ± 0,8 dnia; zgon + nawrót ZP: 1,6% vs 10% (p = 0,04); bez krwawień",
+              "Mniejsza dawka bezpieczna i skuteczna w „umiarkowanej” ZP; efekt utrzymany przez 28 miesięcy"
+            ],
+            [
+              "PEITHO, 2014",
+              "Tenekteplaza + heparyna vs heparyna",
+              "Zgon lub dekompensacja: 2,6% vs 5,6% (p = 0,02); zgon do 7. dnia: 1,2% vs 1,8% (p = 0,42); krwawienia pozaczaszkowe 6,3% vs 1,2%; udar 2,4% (10 krwotocznych) vs 0,2%; zgon do 30. dnia 2,4% vs 3,2%",
+              "Tromboliza zapobiega dekompensacji, ale zwiększa ryzyko poważnych krwawień i udaru"
+            ],
+            [
+              "TOPCOAT, 2014",
+              "HDCz + tenekteplaza vs HDCz",
+              "Przedwcześnie zakończone; co najmniej jedno niekorzystne zdarzenie w 90 dni: 15% vs 37% (p = 0,017)",
+              "Tenekteplaza – większe prawdopodobieństwo korzystnego wyniku złożonego"
+            ],
+            [
+              "ULTIMA, 2014",
+              "Heparyna vs heparyna + tromboliza przezcewnikowa (tPA, USAT)",
+              "RV/LV: z 1,28 do 0,99 po 24 h w grupie USAT vs z 1,20 do 1,17 (p = 0,31) w grupie heparyny; po 90 dniach 1 zgon (heparyna), bez poważnych krwawień",
+              "USAT lepiej niż sama heparyna odwraca poszerzenie RV po 24 h, bez wzrostu krwawień"
+            ]
+          ],
+          "note": "RV/LV – stosunek wymiarów prawej i lewej komory; USAT – tromboliza przezcewnikowa wspomagana ultradźwiękami."
+        }
+      ]
+    },
+    {
+      "t": "h3",
+      "pl": "Embolektomia chirurgiczna",
+      "en": "Surgical Embolectomy"
+    },
+    {
+      "t": "p",
+      "pl": "Embolektomię chirurgiczną można wykonać do poziomu tętnic segmentowych. Stosuje się ją, gdy tromboliza jest przeciwwskazana, ale jej dostępność bardzo zależy od ośrodka i operatora. W rejestrze stanu Nowy Jork po trombektomii chirurgicznej rzadziej występowały udary, ponowne zabiegi i nawroty ZP, bez różnicy w śmiertelności krótkoterminowej w porównaniu z trombolizą. W masywnej ZP śmiertelność szpitalna po embolektomii wynosiła nawet tylko 11,7%; w ZP pośredniego ryzyka brakuje takich danych.",
+      "en": "Surgical embolectomy can be conducted up to the level of the segmental pulmonary arteries. It can be used when thrombolysis is contraindicated; however, its use varies widely by center and operator. A study on the New York state registry showed lower rates of stroke, need for reintervention, and recurrent PE in patients undergoing surgical thrombectomy for treatment of acute PE. However, there is no difference in short-term mortality when compared to systemic thrombolysis. Data in massive PE have shown in-hospital mortality to be as low as 11.7%. Such data are lacking in intermediate-risk PE."
+    },
+    {
+      "t": "h3",
+      "pl": "Filtr żyły głównej dolnej",
+      "en": "Inferior Vena Cava Filter"
+    },
+    {
+      "t": "p",
+      "pl": "Filtr żyły głównej dolnej (IVC) można rozważyć przy **nawrocie ZP mimo leczenia przeciwkrzepliwego w dawkach terapeutycznych**, przy małej rezerwie krążeniowo-oddechowej (kolejny zator mógłby być śmiertelny) albo przy **przeciwwskazaniach do leczenia przeciwkrzepliwego**. W badaniu PREPIC2 dodanie filtra do leczenia przeciwkrzepliwego u pacjentów z ciężką ZP i zakrzepicą żył głębokich nie dało różnicy po 6 miesiącach. Czasowe zakładanie filtrów u pacjentów leczonych trombolizą opisywano sporadycznie, a w analizie rejestru ICOPER i ogólnokrajowej bazie hospitalizacji pacjenci stabilni hemodynamicznie leczeni trombolizą i filtrem mieli małą śmiertelność – potrzeba jednak więcej danych. Metaanaliza wykazała, że filtr zmniejsza krótkoterminowe ryzyko kolejnej ZP, ale zwiększa długoterminowe ryzyko zakrzepicy żył głębokich i nie wpływa na śmiertelność. Filtry mają własne powikłania (zakrzepica filtra, perforacja IVC, złamanie lub przemieszczenie, przechylenie), dlatego trzeba je **usuwać możliwie wcześnie**, gdy przestają być potrzebne.",
+      "en": "IVC filters can be considered if the patient has recurrent PE despite therapeutic anticoagulation or has limited cardiopulmonary reserve that can lead to death from a subsequent PE or when there are contraindications to anticoagulation. The PREPIC2 trial compared anticoagulation in addition to IVC filter placement and anticoagulation alone. No difference was found between the 2 groups at 6 months. A meta-analysis concluded there is a benefit to IVC filter placement in reduction of short-term risk of subsequent PE; however, this increases the risk of DVT in the long run. IVC filters were found to have no impact on overall mortality. IVC filters themselves have complications including filter thrombosis, IVC penetration, perforation, fracture or migration of filter, device tilt, etc. It is, therefore, important to retrieve IVC filters at the earliest when deemed no longer necessary."
+    },
+    {
+      "t": "more",
+      "title": "Inne metody leczenia",
+      "min": 3,
+      "sum": "**Mechaniczne wspomaganie krążenia** – w ZP pośredniego ryzyka często są cechy wstrząsu kardiogennego mimo prawidłowego ciśnienia. **VA-ECMO** (samo lub z reperfuzją) może poprawiać przeżycie przy zagrażającej dekompensacji i być pomostem do regeneracji RV, ale dane w ZP pośredniego ryzyka to pojedyncze przypadki. **Impella RP** – mniejsze ryzyko krwawienia niż ECMO, ale bez oksygenatora (nie przy ciężkiej hipoksji); seria 5 chorych – poprawa i przeżycie. Opisano też czasowe wspomaganie prawej komory (RVAD) i TandemHeart.\n\n**Diklofenak dożylnie** (próba ograniczenia zapalenia w RV) – badanie przerwane z powodu wolnej rekrutacji, bez poprawy RVD. **Tlenek azotu wziewnie** (50 ppm przez 24 h) – wynik nieistotny statystycznie (prawidłowa RV i troponina < 14 pg/ml u 24% vs 13% w grupie placebo). **Nowe leki** – inhibitory czynnika XI i XII, cele zwiększające fibrynolizę (TAFI, α2-antyplazmina) i tromboliza celowana – jeszcze nie badane w ZP pośredniego ryzyka.",
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Badano też dodatkowe strategie: mechaniczne wspomaganie krążenia, filtry żyły głównej dolnej, dożylne niesteroidowe leki przeciwzapalne i leki rozszerzające naczynia płucne. Poniżej omówiono też kilka nowszych możliwości.",
+          "en": "Additional treatment strategies that have been tested include mechanical support devices, inferior vena cava (IVC) filters, IV nonsteroidal anti-inflammatory drugs, and pulmonary arterial vasodilators. Some newer treatment options are also mentioned below."
+        },
+        {
+          "t": "h3",
+          "pl": "Mechaniczne wspomaganie krążenia",
+          "en": "Mechanical Support Devices"
+        },
+        {
+          "t": "p",
+          "pl": "Pacjenci z ZP pośredniego ryzyka są pozornie stabilni hemodynamicznie, ale często mają parametry hemodynamiczne typowe dla wstrząsu kardiogennego, mimo prawidłowego ciśnienia i częstości rytmu przy przyjęciu. Mechaniczne wspomaganie krążenia można stosować w ZP na granicy zatrzymania krążenia i/lub przy przeciwwskazaniach do trombolizy ogólnoustrojowej albo jej niepowodzeniu. U pacjentów z zagrażającą dekompensacją pozaustrojowe natlenianie krwi w układzie żylno-tętniczym (VA-ECMO) – samodzielnie lub jako element strategii reperfuzji – może poprawiać przeżycie w porównaniu z samą trombolizą. ECMO opisywano jednak w ZP rzadko, zwłaszcza w ZP pośredniego ryzyka. ECMO jest też pomostem do regeneracji RV, podczas gdy wdraża się inne metody zmniejszania skrzepliny. W retrospektywnym badaniu z ośrodka referencyjnego przeanalizowano czterech pacjentów z ZP leczonych ECMO (trzech z masywną, jeden z ZP pośredniego ryzyka); przeżył jeden pacjent, który w przeciwnym razie prawdopodobnie by zmarł. Podkreśla to potrzebę dalszych badań nad czynnikami ryzyka i predyktorami wyników.",
+          "en": "Intermediate-risk PEs have apparent hemodynamic stability but often have hemodynamic characteristics consistent with cardiogenic shock, despite normal blood pressure and heart rates at presentation. Mechanical hemodynamic support can be used in the management of PE on the cusp of cardiac arrest, and/or in the presence of contraindications to or failure of systemic thrombolysis. In patients with impending decompensation, veno-arterial-extracorporeal membrane oxygenation (ECMO) alone or as part of reperfusion strategy along with other management options might offer survival benefits compared to thrombolysis alone. ECMO has only been described sparingly in the PE population, especially the intermediate-risk PE population. ECMO also acts as a bridge to RV recovery while other strategies are implemented to reduce the thrombus burden. In a retrospective study conducted at a tertiary care center, four patients were included in the analysis to study the role of ECMO in PE patients. Three of the four patients had massive PE while one had intermediate-risk PE. One of them who was otherwise expected to die survived. This highlighted the need to study risk factors and outcome predictors with further studies."
+        },
+        {
+          "t": "p",
+          "pl": "Impella może być rozsądnym wyborem, gdy RVD utrzymuje się po reperfuzji. Ryzyko krwawienia może być mniejsze niż przy ECMO, co pozwala łączyć ją z trombolizą. Urządzenie nie ma oksygenatora, co ogranicza jego użycie u pacjentów z ciężką hipoksją. W serii pięciu pacjentów ze wstrząsem w przebiegu masywnej lub pośredniego ryzyka ZP wszczepienie Impella RP dało natychmiastową poprawę hemodynamiczną i przeżycie do wypisu. W opisie przypadku pacjent z ZP pośredniego ryzyka przeszedł embolektomię chirurgiczną w krążeniu pozaustrojowym z powodu skrzepliny w prawym przedsionku; rozwinęła się ostra niewydolność prawej komory, która ustąpiła po czasowym wspomaganiu prawej komory (RVAD) – co sugeruje przydatność RVAD w niewydolności RV po reperfuzji. TandemHeart to pozaustrojowa pompa odśrodkowa, do której w razie potrzeby można dodać oksygenator; jego miejsce w leczeniu ZP nie jest dobrze zbadane.",
+          "en": "Impella may be reasonable in scenarios where RVD persists the following reperfusion. The risk of bleeding may be lower compared to ECMO and may allow utilization with thrombolytics. An Impella device has no oxygenators and therefore limits its use in severely hypoxic patients. A case series on five patients with shock due to massive or intermediate-risk PE resulted in immediate hemodynamic benefit and survival to discharge with Impella RP device implantation. In a case report, an intermediate-risk PE patient underwent surgical embolectomy under extracorporeal circulation owing to the presence of a right atrium thrombus. This patient developed acute right heart failure that resolved with a temporary right ventricular assist device (RVAD) support. Tandem heart is an extracorporeal centrifugal pump to which an oxygenator may be added if necessary. Its place in PE management is not widely studied."
+        },
+        {
+          "t": "h3",
+          "pl": "Niesteroidowe leki przeciwzapalne",
+          "en": "Non-Steroidal Anti-Inflammatory Drugs"
+        },
+        {
+          "t": "p",
+          "pl": "W nadziei na odwrócenie reakcji zapalnej przyczyniającej się do RVD Jiménez i wsp. przydzielali pacjentów z ZP pośredniego ryzyka do dożylnego diklofenaku lub placebo, oprócz standardowego leczenia przeciwkrzepliwego. Badanie przerwano przedwcześnie z powodu wolnej rekrutacji; w analizie zgodnej z zamiarem leczenia RVD utrzymywała się po 48 godzinach i 7 dniach.",
+          "en": "In the hope to reverse the inflammatory reaction contributing to the RVD in patients with PE, Jimenez et al. assigned intermediate-risk PE patients to receive intravenous diclofenac or IV placebo in addition to standard anticoagulation. This study was stopped prematurely due to slow recruitment. However, an intention to treat analysis showed persistent RVD at 48 h and 7 days."
+        },
+        {
+          "t": "h3",
+          "pl": "Leki rozszerzające naczynia płucne",
+          "en": "Vasodilators"
+        },
+        {
+          "t": "p",
+          "pl": "Leki rozszerzające tętnice płucne, takie jak wziewny tlenek azotu czy doustne inhibitory fosfodiesterazy, obniżałyby ciśnienie w tętnicy płucnej i odciążały RV. Kline i wsp. w badaniu z randomizacją i placebo podawali pacjentom z ZP pośredniego ryzyka przez 24 godziny tlen z 50 ppm azotu (placebo) albo tlen z 50 ppm tlenku azotu (NO). Wyniki nie były istotne statystycznie, ale pierwszorzędowy punkt końcowy – prawidłową RV w echu i troponinę < 14 pg/ml – osiągnęło 24% pacjentów otrzymujących NO wobec 13% w grupie placebo.",
+          "en": "Pulmonary arterial vasodilators such as inhaled nitric oxide or oral phosphodiesterase inhibitors would lower the pulmonary artery pressure and unload the RV. Kline et al. conducted a randomized placebo-controlled trial where intermediate PE patients were assigned to receive oxygen plus 50 ppm nitrogen (placebo) or oxygen plus 50 ppm nitric oxide (NO) for 24 h. The results were not statistically significant; however, 24% of patients receiving NO reached the primary endpoint of normal RV on echo and plasma troponin less than 14 pg per mL compared to 13% receiving placebo."
+        },
+        {
+          "t": "h3",
+          "pl": "Nowe możliwości",
+          "en": "Newer Treatment Options"
+        },
+        {
+          "t": "p",
+          "pl": "Leki przeciwkrzepliwe skierowane przeciw czynnikom XI i XII są obiecujące w zapobieganiu żylnej chorobie zakrzepowo-zatorowej, ale nie badano ich jeszcze w leczeniu istniejącej skrzepliny. Nowo zidentyfikowanymi celami zwiększającymi fibrynolizę są inhibitor fibrynolizy aktywowany trombiną (TAFI) i α2-antyplazmina. Opracowuje się też trombolizę celowaną – skierowaną na składniki skrzepliny, takie jak fibryna, czynniki krzepnięcia czy aktywowane płytki. Nie wiadomo jeszcze, czy te metody okażą się skuteczne w ZP pośredniego ryzyka.",
+          "en": "Anti-coagulants against factor XI and XII have demonstrated promise in venous thromboembolism prevention and are yet to be studied in the treatment of an established thrombus. Thrombin activatable fibrinolysis inhibitor (TAFI) and alpha2-antiplasmin are newly identified targets that enhance fibrinolysis. Targeted thrombolysis strategies that target specific components of thrombus such as fibrin, coagulation factors, or activated platelets are also in the works. It is still to be established if these novel options will be effective in the context of intermediate-risk PE."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Zespoły szybkiego reagowania w ZP (PERT)",
+      "en": "Pulmonary Embolism Response Team (PERT)"
+    },
+    {
+      "t": "p",
+      "pl": "Zespoły PERT (ang. _Pulmonary Embolism Response Team_) to grupy specjalistów, które wspólnie koordynują leczenie i trudne decyzje u pacjentów z ZP. W jednym badaniu 91% wezwań PERT dotyczyło ZP pośredniego ryzyka. Nie wiadomo jeszcze, czy ta inicjatywa poprawia wyniki leczenia.",
+      "en": "PERTs are an initiative that has been suggested for better management of intermediate-risk PE patients. PERT consists of a group of specialists who coordinate the management and complex decision-making for patients with PE. A recent study showed that 91% of the PERT activations were for intermediate-risk PE. We are yet to see if this initiative improves clinical outcomes in PE patients."
+    },
+    {
+      "t": "h",
+      "pl": "Wnioski",
+      "en": "Conclusions"
+    },
+    {
+      "t": "p",
+      "pl": "Leczenie ZP pośredniego ryzyka jest złożone z powodu braku obszernych dowodów i jednoznacznych wytycznych; wymaga wielodyscyplinarnego podejmowania decyzji. Pomocne są TK/echokardiografia, biomarkery i skale ryzyka. Po wstępnej ocenie pacjentów z ZP pośredniego ryzyka należy podzielić na grupy ryzyka **pośredniego-niskiego i pośredniego-wysokiego** na podstawie RVD w obrazowaniu i biomarkerów sercowych. W obu grupach **nie zaleca się rutynowej pierwotnej trombolizy ogólnoustrojowej**. Pacjentów pośredniego-wysokiego ryzyka trzeba ściśle monitorować podczas leczenia przeciwkrzepliwego, by wcześnie wykryć dekompensację i szybko wdrożyć ratunkową reperfuzję. Jeśli w czasie obserwacji pojawią się objawy dekompensacji (nawet bez hipotensji), można rozważyć trombolizę ogólnoustrojową. Przy dekompensacji lub jej zagrożeniu należy rozważyć trombolizę przezcewnikową lub ogólnoustrojową alteplazą, a przy dużym ryzyku krwawienia – przezskórną trombektomię mechaniczną lub trombektomię chirurgiczną.",
+      "en": "The management of patients with intermediate-risk PE is complex due to the absence of extensive evidence regarding interventions and lack of guidelines and calls for a multidisciplinary approach to decision-making. CT/echocardiography, biomarkers, and risk-stratification strategies help in therapeutic decision-making. Patients with intermediate-risk PE should be subcategorized into intermediate-low and intermediate-high risk based on evidence of RVD on imaging or cardiac laboratory biomarker evaluation after the initial assessment and risk stratification. In patients with intermediate-low or intermediate-high risk PE, routine use of primary systemic thrombolysis is not advised. Patients with intermediate-high risk should be closely monitored while on systemic anticoagulation to allow for early detection of hemodynamic decompensation and prompt commencement of rescue reperfusion treatment. If clinical symptoms of hemodynamic decompensation (even without hypotension) emerge during surveillance with systemic anticoagulation, systemic thrombolysis may be considered. If hemodynamic decompensation ensues or is impending in patients with intermediate-high risk PE, catheter directed thrombolysis or systemic thrombolysis with tPA should be considered, and percutaneous mechanical thrombectomy or surgical thrombectomy should be considered if the risk of bleeding under thrombolytic treatment is high."
+    }
   ],
   "keyPoints": [
     "Niestabilność hemodynamiczna = SBP < 90 mm Hg, spadek o ≥ 40 mm Hg lub potrzeba amin → ZP **wysokiego** ryzyka.",
@@ -106,19 +551,90 @@
     "Troponina podwyższona nieproporcjonalnie do ZP – wyklucz ostry zespół wieńcowy."
   ],
   "quiz": [
-    {"q": "Mężczyzna 68 lat z potwierdzoną ZP, RR 128/80 mm Hg, HR 104/min, sPESI 1, w angio-TK RV/LV 1,2, troponina hs podwyższona. Jak go sklasyfikować wg ESC 2019?", "options": ["Niskie ryzyko", "Pośrednie-niskie ryzyko", "Pośrednie-wysokie ryzyko", "Wysokie ryzyko"], "correct": 2, "explain": "Stabilny hemodynamicznie, sPESI ≥ 1, a jednocześnie RVD w obrazowaniu i podwyższona troponina → ryzyko pośrednie-wysokie."},
-    {"q": "Jakie jest zalecane leczenie pierwszego rzutu u tego pacjenta (bez cech dekompensacji)?", "options": ["Pełna dawka alteplazy od razu", "Leczenie przeciwkrzepliwe i ścisłe monitorowanie przez 2–3 doby, z ratunkową reperfuzją przy pogorszeniu", "Filtr żyły głównej dolnej", "Embolektomia chirurgiczna"], "correct": 1, "explain": "Rutynowa tromboliza nie jest zalecana (PEITHO: mniej dekompensacji, ale więcej krwawień, bez wpływu na śmiertelność). Antykoagulacja + monitorowanie, reperfuzja ratunkowa w razie pogorszenia."},
-    {"q": "Co wykazało badanie PEITHO (tenekteplaza + heparyna vs heparyna) w ZP pośredniego ryzyka?", "options": ["Zmniejszenie śmiertelności 30-dniowej o połowę", "Mniej dekompensacji hemodynamicznych, ale więcej poważnych krwawień i udarów, bez różnicy w śmiertelności", "Brak różnic w czymkolwiek", "Mniej przewlekłego nadciśnienia płucnego po 3 latach"], "correct": 1, "explain": "Zgon lub dekompensacja: 2,6% vs 5,6%; krwawienia pozaczaszkowe 6,3% vs 1,2%, udar 2,4% vs 0,2%; śmiertelność 30-dniowa 2,4% vs 3,2% (NS); po 3 latach bez różnic w CTEPH."},
-    {"q": "Który objaw w echokardiografii jest typowy dla ostrej ZP z przeciążeniem prawej komory?", "options": ["Objaw McConnella – akineza wolnej ściany RV z zachowaną kurczliwością koniuszka", "Przerost lewej komory", "Zwężenie zastawki aortalnej", "Płyn w osierdziu z tamponadą"], "correct": 0, "explain": "Objaw McConnella, spłaszczenie przegrody, RV/LV > 0,9 i cofanie kontrastu do IVC/żył wątrobowych to cechy RVD w ZP."},
-    {"q": "Które elementy wchodzą w skład skali Bova?", "options": ["Wiek, płeć, nowotwór, POChP", "HR ≥ 110/min, SBP 90–100 mm Hg, RVD, podwyższona troponina", "D-dimer, saturacja, gorączka, krwioplucie", "Wynik Wellsa i Genewy"], "correct": 1, "explain": "Bova (0–7 pkt): HR ≥ 110 (1 pkt), SBP 90–100 mm Hg ≥ 15 min (2), RVD (2), troponina (2). Stadium III (> 4 pkt) – 29,2% powikłań i 15,5% zgonów związanych z ZP w 30 dni."}
+    {
+      "q": "Mężczyzna 68 lat z potwierdzoną ZP, RR 128/80 mm Hg, HR 104/min, sPESI 1, w angio-TK RV/LV 1,2, troponina hs podwyższona. Jak go sklasyfikować wg ESC 2019?",
+      "options": [
+        "Niskie ryzyko",
+        "Pośrednie-niskie ryzyko",
+        "Pośrednie-wysokie ryzyko",
+        "Wysokie ryzyko"
+      ],
+      "correct": 2,
+      "explain": "Stabilny hemodynamicznie, sPESI ≥ 1, a jednocześnie RVD w obrazowaniu i podwyższona troponina → ryzyko pośrednie-wysokie."
+    },
+    {
+      "q": "Jakie jest zalecane leczenie pierwszego rzutu u tego pacjenta (bez cech dekompensacji)?",
+      "options": [
+        "Pełna dawka alteplazy od razu",
+        "Leczenie przeciwkrzepliwe i ścisłe monitorowanie przez 2–3 doby, z ratunkową reperfuzją przy pogorszeniu",
+        "Filtr żyły głównej dolnej",
+        "Embolektomia chirurgiczna"
+      ],
+      "correct": 1,
+      "explain": "Rutynowa tromboliza nie jest zalecana (PEITHO: mniej dekompensacji, ale więcej krwawień, bez wpływu na śmiertelność). Antykoagulacja + monitorowanie, reperfuzja ratunkowa w razie pogorszenia."
+    },
+    {
+      "q": "Co wykazało badanie PEITHO (tenekteplaza + heparyna vs heparyna) w ZP pośredniego ryzyka?",
+      "options": [
+        "Zmniejszenie śmiertelności 30-dniowej o połowę",
+        "Mniej dekompensacji hemodynamicznych, ale więcej poważnych krwawień i udarów, bez różnicy w śmiertelności",
+        "Brak różnic w czymkolwiek",
+        "Mniej przewlekłego nadciśnienia płucnego po 3 latach"
+      ],
+      "correct": 1,
+      "explain": "Zgon lub dekompensacja: 2,6% vs 5,6%; krwawienia pozaczaszkowe 6,3% vs 1,2%, udar 2,4% vs 0,2%; śmiertelność 30-dniowa 2,4% vs 3,2% (NS); po 3 latach bez różnic w CTEPH."
+    },
+    {
+      "q": "Który objaw w echokardiografii jest typowy dla ostrej ZP z przeciążeniem prawej komory?",
+      "options": [
+        "Objaw McConnella – akineza wolnej ściany RV z zachowaną kurczliwością koniuszka",
+        "Przerost lewej komory",
+        "Zwężenie zastawki aortalnej",
+        "Płyn w osierdziu z tamponadą"
+      ],
+      "correct": 0,
+      "explain": "Objaw McConnella, spłaszczenie przegrody, RV/LV > 0,9 i cofanie kontrastu do IVC/żył wątrobowych to cechy RVD w ZP."
+    },
+    {
+      "q": "Które elementy wchodzą w skład skali Bova?",
+      "options": [
+        "Wiek, płeć, nowotwór, POChP",
+        "HR ≥ 110/min, SBP 90–100 mm Hg, RVD, podwyższona troponina",
+        "D-dimer, saturacja, gorączka, krwioplucie",
+        "Wynik Wellsa i Genewy"
+      ],
+      "correct": 1,
+      "explain": "Bova (0–7 pkt): HR ≥ 110 (1 pkt), SBP 90–100 mm Hg ≥ 15 min (2), RVD (2), troponina (2). Stadium III (> 4 pkt) – 29,2% powikłań i 15,5% zgonów związanych z ZP w 30 dni."
+    }
   ],
   "cards": [
-    {"front": "Kryteria niestabilności hemodynamicznej w ZP?", "back": "SBP < 90 mm Hg, spadek SBP o ≥ 40 mm Hg od wartości wyjściowej lub potrzeba amin presyjnych/inotropów → ZP wysokiego ryzyka."},
-    {"front": "ZP pośrednie-wysokie vs pośrednie-niskie (ESC 2019)?", "back": "Oba stabilne, PESI III–V / sPESI ≥ 1. Pośrednie-wysokie: RVD w obrazowaniu ORAZ podwyższona troponina. Pośrednie-niskie: jedno lub żadne."},
-    {"front": "Próg RV/LV wskazujący na dysfunkcję prawej komory?", "back": "> 0,9 (angio-TK lub echo); RV/LV ≥ 1 wiąże się z większą śmiertelnością."},
-    {"front": "Skala Bova – składowe?", "back": "HR ≥ 110/min (1 pkt), SBP 90–100 mm Hg przez ≥ 15 min (2), RVD (2), podwyższona troponina (2). Stadia: I 0–2, II 3–4, III > 4 pkt."},
-    {"front": "Badanie PEITHO – wynik w jednym zdaniu?", "back": "Tenekteplaza w ZP pośredniego ryzyka: mniej dekompensacji, więcej krwawień i udarów krwotocznych, bez zmniejszenia śmiertelności."},
-    {"front": "Jaki antykoagulant u pacjenta z ZP na granicy dekompensacji?", "back": "HNF dożylnie – krótki czas działania, ułatwia trombolizę, zabieg przezcewnikowy lub operację."},
-    {"front": "Wskazania do filtra żyły głównej dolnej?", "back": "Przeciwwskazania do antykoagulacji, nawrót ZP mimo terapeutycznej antykoagulacji, mała rezerwa krążeniowo-oddechowa; usunąć możliwie wcześnie."}
+    {
+      "front": "Kryteria niestabilności hemodynamicznej w ZP?",
+      "back": "SBP < 90 mm Hg, spadek SBP o ≥ 40 mm Hg od wartości wyjściowej lub potrzeba amin presyjnych/inotropów → ZP wysokiego ryzyka."
+    },
+    {
+      "front": "ZP pośrednie-wysokie vs pośrednie-niskie (ESC 2019)?",
+      "back": "Oba stabilne, PESI III–V / sPESI ≥ 1. Pośrednie-wysokie: RVD w obrazowaniu ORAZ podwyższona troponina. Pośrednie-niskie: jedno lub żadne."
+    },
+    {
+      "front": "Próg RV/LV wskazujący na dysfunkcję prawej komory?",
+      "back": "> 0,9 (angio-TK lub echo); RV/LV ≥ 1 wiąże się z większą śmiertelnością."
+    },
+    {
+      "front": "Skala Bova – składowe?",
+      "back": "HR ≥ 110/min (1 pkt), SBP 90–100 mm Hg przez ≥ 15 min (2), RVD (2), podwyższona troponina (2). Stadia: I 0–2, II 3–4, III > 4 pkt."
+    },
+    {
+      "front": "Badanie PEITHO – wynik w jednym zdaniu?",
+      "back": "Tenekteplaza w ZP pośredniego ryzyka: mniej dekompensacji, więcej krwawień i udarów krwotocznych, bez zmniejszenia śmiertelności."
+    },
+    {
+      "front": "Jaki antykoagulant u pacjenta z ZP na granicy dekompensacji?",
+      "back": "HNF dożylnie – krótki czas działania, ułatwia trombolizę, zabieg przezcewnikowy lub operację."
+    },
+    {
+      "front": "Wskazania do filtra żyły głównej dolnej?",
+      "back": "Przeciwwskazania do antykoagulacji, nawrót ZP mimo terapeutycznej antykoagulacji, mała rezerwa krążeniowo-oddechowa; usunąć możliwie wcześnie."
+    }
   ]
 }

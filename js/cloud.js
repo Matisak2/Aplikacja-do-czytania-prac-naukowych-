@@ -48,7 +48,8 @@ export function merge(a, b) {
   m.weekQuiz = {...A.weekQuiz};
   for (const [k, v] of Object.entries(B.weekQuiz)) { const o = m.weekQuiz[k]; m.weekQuiz[k] = !o ? v : {...v, best: Math.max(v.best, o.best)}; }
   m.hl = {...A.hl};
-  for (const [k, v] of Object.entries(B.hl)) m.hl[k] = [...new Set([...(m.hl[k] || []), ...v])];
+  for (const [k, v] of Object.entries(B.hl)) {
+    const by = new Map(store.hlNorm(m.hl[k]).map(x => [x.t, x])); for (const x of store.hlNorm(v)) by.set(x.t, x); m.hl[k] = [...by.values()]; }
   m.mine = {...A.mine, ...B.mine};
   m.rate = {...A.rate};
   for (const [k, v] of Object.entries(B.rate)) { const o = m.rate[k]; if (!o || (v.at || '') >= (o.at || '')) m.rate[k] = v; }
