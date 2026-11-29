@@ -1,9 +1,9 @@
-# 📤 Sobota po południu: ustawienia treści z aplikacji → plan/ustawienia.json (czyta je cotygodniowy automat Claude, który
-# w nocy z soboty na niedzielę przygotowuje artykuły na kolejny tydzień). Tylko preferencje – bez notatek i historii czytania.
+# 📤 Środa wieczorem (21:13 zimą, 22:13 latem – cron jest w UTC): ustawienia treści z aplikacji → plan/ustawienia.json (czyta je cotygodniowy
+# automat Claude, który w czwartek ok. 4:00 przygotowuje artykuły na kolejny tydzień). Tylko preferencje – bez notatek i historii czytania.
 name: Ustawienia dla automatu
 on:
   schedule:
-    - cron: '13 15 * * 6'
+    - cron: '13 20 * * 3'
   workflow_dispatch: {}
 permissions:
   contents: write

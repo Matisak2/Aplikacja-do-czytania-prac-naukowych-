@@ -58,6 +58,8 @@ function keep() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e
 function save(origin = 'local') { keep(); subs.forEach(f => f(S, origin)); }
 /* the cloud sent a newer copy (cloud.js) */
 export function replaceData(x) { S = normalize(x); save('cloud'); }
+/* a backup file merged in (merge.js) – a local change, so it goes up to the cloud as well */
+export function importData(x) { S = normalize(x); save(); }
 let t = 0;
 const saveSoon = () => { clearTimeout(t); t = setTimeout(save, 400); };
 
@@ -119,6 +121,12 @@ export function addMyCard(art, front, back) {
 }
 export function removeMyCard(k) { delete S.mine[k]; delete S.cards[k]; save(); }
 export const myCardsOf = id => Object.entries(S.mine).filter(([, c]) => c.art === id).map(([k, c]) => ({k, ...c}));
+/* ❌ a wrong quiz answer → the question joins the reviews tomorrow (key 'quiz#<article>#<i>'; back in box 0 when missed again) */
+export function addMiss(art, i) {
+  const k = `quiz#${art}#${i}`;
+  S.cards[k] = {...(S.cards[k] || {}), box: 0, due: addDays(today(), 1)};
+  save();
+}
 /* 👍/👎 and „za trudny / za łatwy” */
 export const rateOf = id => S.rate[id] || {like: 0, level: ''};
 export function setRate(id, k, v) { S.rate[id] = {...rateOf(id), [k]: v, at: today()}; save(); }

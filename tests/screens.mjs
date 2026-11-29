@@ -112,8 +112,10 @@ for (const theme of ['light', 'dark']) {
   await check(page, 'quiz-wynik', theme);
   const sv = await saved();
   if (!sv.quiz?.[id]?.total) problems.push(`[${theme}] wynik quizu się nie zapisał`);
+  if (sv.quiz[id].best < sv.quiz[id].total && !Object.keys(sv.cards || {}).some(k => k.startsWith('quiz#' + id)))
+    problems.push(`[${theme}] błędna odpowiedź z quizu nie trafiła do powtórek`);
   /* note + favourite */
-  await page.fill('#note', 'Sprawdzić normy kortyzolu w naszym laboratorium');
+  await page.fill('#note', 'Sprawdzić normy kortyzolu – zebrazebra');
   await page.click('#favBtn');
   await page.waitForTimeout(600);
   const sv2 = await saved();
@@ -122,11 +124,13 @@ for (const theme of ['light', 'dark']) {
   await check(page, 'notatki', theme);
   /* archive search finds the article by its note (Polish letters ignored) */
   await page.goto(url + '#/archiwum'); await page.waitForSelector('#q');
-  await page.fill('#q', 'laboratorium'); await page.waitForTimeout(500);
+  await page.fill('#q', 'zebrazebra'); await page.waitForTimeout(500);
   if (await page.locator('main .row').count() !== 1) problems.push(`[${theme}] wyszukiwanie po notatce nie działa`);
   await page.fill('#q', 'niedoczynnosc kory'); await page.waitForTimeout(500);
   if (await page.locator('main .row').count() !== 1) problems.push(`[${theme}] wyszukiwanie bez polskich znaków nie działa`);
   await check(page, 'szukaj', theme);
+  await page.fill('#q', 'alvarado'); await page.waitForTimeout(700);
+  if (!await page.locator('main .row').count()) problems.push(`[${theme}] wyszukiwanie w treści artykułów nie działa`);
   await page.fill('#q', ''); await page.waitForTimeout(400);
   /* flash cards: pretend tomorrow came (cards due today), review them all */
   await page.evaluate(() => { const S = JSON.parse(localStorage.getItem('dw_v1'));
@@ -157,7 +161,7 @@ for (const theme of ['light', 'dark']) {
   await page.goto(url + '#/');
   await page.waitForSelector('.today, .empty');
   await check(page, 'dzis-po', theme);
-  for (const [hash, name] of [['#/archiwum', 'archiwum'], ['#/postepy', 'postepy'], ['#/tydzien', 'tydzien'], ['#/slowniczek', 'slowniczek'], ['#/zakreslenia', 'zakreslenia'],
+  for (const [hash, name] of [['#/archiwum', 'archiwum'], ['#/postepy', 'postepy'], ['#/tydzien', 'tydzien'], ['#/slowniczek', 'slowniczek'], ['#/zakreslenia', 'zakreslenia'], ['#/eksport', 'eksport'],
     ['#/ustawienia', 'ustawienia']]) {
     await page.goto(url + hash); await page.waitForSelector('main .card'); await check(page, name, theme);
   }

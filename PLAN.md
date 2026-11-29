@@ -53,4 +53,7 @@ Kolejny etap zaczynamy dopiero na wyraźną komendę Matiego. Po każdym etapie:
 - [x] 🖍️ Zakreślacz w 8 kolorach ze znaczeniami (do zmiany w ⚙️), lista zakreśleń w artykule i ekran „Zakreślenia” z filtrem koloru.
 - [x] 📖 Pełne tłumaczenia: rozdziały poza dziennym czasem jako „W skrócie” + „Cały rozdział po polsku”; przycisk „Oryginał (PMC)”.
       Dotychczasowe skróty (nadciśnienie, BSG, wodorowęglan, ZUM, zatorowość) uzupełnione.
-- [ ] Na później (do decyzji): czytanie na głos, tryb LEK, kopia zapasowa do pliku.
+- [x] Automat w czwartek 4:07 (eksport ustawień i ocen w środę wieczorem) + kontrola jakości tłumaczeń.
+- [x] ❌ Bank błędów z quizów w powtórkach, 📶 artykuły tydzień wstecz i naprzód offline, 🔎 wyszukiwanie w całych tekstach,
+      📄 notatki i zakreślenia do PDF/pliku, 💾 kopia zapasowa (zapis i wczytanie z łączeniem), poprawka przycisków w ciemnym motywie.
+- [ ] Na później (do decyzji): czytanie na głos, tryb LEK.

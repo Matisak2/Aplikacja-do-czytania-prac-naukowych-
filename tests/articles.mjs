@@ -14,7 +14,7 @@ const bw = b => wc(b.t === 'table' ? b.rows.flat().join(' ') : [].concat(b.pl).j
 const words = a => a.blocks.reduce((s, b) => s + (b.t === 'more' ? wc(b.title) + wc(b.sum) : bw(b)), 0);
 const wordsFull = a => a.blocks.reduce((s, b) => s + (b.t === 'more' ? (b.blocks || []).reduce((x, y) => x + bw(y), 0) : bw(b)), 0);
 
-const files = readdirSync(dir).filter(f => f !== 'index.json' && f.endsWith('.json'));
+const files = readdirSync(dir).filter(f => !['index.json', 'search.json'].includes(f) && f.endsWith('.json'));
 const ids = new Set();
 const all = [];
 for (const f of files) {

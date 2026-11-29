@@ -25,9 +25,12 @@ export function quizCard(box, a, onDone, opt = {}) {
       + q.options.map((o, k) => `<button class="qo" data-k="${k}"><b>${L[k]}</b><span>${rich(o)}</span></button>`).join('') + '</div>';
     $$('.qo', box).forEach(b => b.addEventListener('click', () => {
       const k = +b.dataset.k, ok = k === q.correct;
+      const aid = q.aid || a.id, qi = q.qi ?? i;
+      if (!ok && !String(aid).startsWith('week-')) store.addMiss(aid, qi);
       $$('.qo', box).forEach(x => { x.disabled = true; const kk = +x.dataset.k;
         if (kk === q.correct) x.classList.add('ok'); else if (kk === k) x.classList.add('bad'); });
-      box.insertAdjacentHTML('beforeend', `<div class="qexp ${ok ? 'ok' : 'bad'}"><b>${ok ? '✓ Dobrze!' : '✗ Niestety.'}</b> ${rich(q.explain)}</div>`
+      box.insertAdjacentHTML('beforeend', `<div class="qexp ${ok ? 'ok' : 'bad'}"><b>${ok ? '✓ Dobrze!' : '✗ Niestety.'}</b> ${rich(q.explain)}`
+        + `${ok ? '' : '<small class="qmiss">❌ To pytanie wróci jutro w powtórkach.</small>'}</div>`
         + `<button class="btn" data-next>${i + 1 < Q.length ? 'Dalej →' : 'Zobacz wynik'}</button>`);
       box.querySelector('[data-next]').addEventListener('click', () => { ask(i + 1, score + (ok ? 1 : 0)); box.scrollIntoView({block: 'start'}); });
     }));

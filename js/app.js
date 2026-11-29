@@ -12,7 +12,7 @@ import {dueKeys, parse, STEPS} from './review.js';
 const app = $('#app');
 let cloud = null; /* js/cloud.js once loaded (Firebase); null = this phone only */
 let view = 'home';
-const VERSION = 'etap 4 · v9';
+const VERSION = 'etap 4 · v10';
 
 /* ---------- look (theme, text size, font) ---------- */
 function applyLook() {
@@ -84,7 +84,8 @@ async function viewHome() {
   header({sub: plDate(today())}); tab('home');
   const all = await list(), day = today(), d = store.data();
   const p = plan(all, d.read, day);
-  warm([p.main, ...p.backlog].filter(Boolean).map(a => a.id));
+  warm([...new Set([p.main, ...p.backlog].filter(Boolean).map(a => a.id)
+    .concat(all.filter(a => a.date >= addDays(day, -7) && a.date <= addDays(day, 7)).map(a => a.id)))]); /* 📶 a week back and ahead offline */
   const wk = weekMarks(d.read, monday(day));
   const readWeek = wk.filter(x => x.on).length;
   let main = '';
@@ -377,7 +378,7 @@ async function viewArticle(id) {
 }
 
 /* ---------- Archiwum ---------- */
-let filt = 'all', query = '', searchT = 0;
+let filt = 'all', query = '', searchT = 0, SEARCH = null;
 /* search ignores case and Polish letters (ł → l, ą → a …) */
 const norm = t => String(t || '').toLowerCase().replace(/ł/g, 'l').normalize('NFD').replace(/\p{M}/gu, '');
 async function viewArchive() {
@@ -388,10 +389,13 @@ async function viewArchive() {
     ...DOMAINS.filter(d => all.some(a => a.domain === d.id)).map(d => [d.id, d.icon + ' ' + d.name])];
   const pick = a => filt === 'all' ? true : filt === 'unread' ? !store.isRead(a.id) : filt === 'fav' ? store.isFav(a.id)
     : filt === 'notes' ? !!store.noteOf(a.id) : filt === 'hl' ? store.hlOf(a.id).length > 0 : filt === a.kind || filt === a.domain;
-  const q = norm(query.trim());
-  const hit = a => !q || norm([a.title, a.titleOrig, a.why, domain(a.domain).name, store.noteOf(a.id)].join(' ')).includes(q);
+  const q = norm(query.trim()), words = q.split(/\s+/).filter(Boolean);
+  if (q.length >= 3 && !SEARCH) SEARCH = await fetch('articles/search.json').then(r => r.json()).catch(() => ({}));
+  const meta = a => norm([a.title, a.titleOrig, a.why, domain(a.domain).name, store.noteOf(a.id), ...store.hlOf(a.id).map(h => h.t)].join(' '));
+  const inText = a => q.length >= 3 && words.every(w => (SEARCH?.[a.id] || '').includes(w));
+  const hit = a => !q || words.every(w => meta(a).includes(w)) || inText(a);
   const shown = all.filter(a => pick(a) && hit(a));
-  app.innerHTML = `<div class="search"><span>🔎</span><input type="search" id="q" placeholder="Szukaj: tytuł, temat, notatka…" `
+  app.innerHTML = `<div class="search"><span>🔎</span><input type="search" id="q" placeholder="Szukaj w tekstach, notatkach, zakreśleniach…" `
     + `value="${esc(query)}" aria-label="Szukaj w archiwum"></div><a class="card cloudtip" href="#/slowniczek">📖 <span><b>Słowniczek</b> – skróty i terminy z artykułów</span> ›</a><div class="seg" role="toolbar">${F.map(([k, l]) => `<button data-f="${k}" aria-pressed="${filt === k}">${esc(l)}</button>`).join('')}</div>`
     + (shown.length ? `<section class="card">${shown.map(rowOf).join('')}</section>`
       : '<section class="card empty"><div class="big">🗂️</div><p>Nic tu jeszcze nie ma.</p></section>')
@@ -441,7 +445,7 @@ async function viewProgress() {
     + `<p style="margin:0">Fiszki: <b>${cards.length}</b> · dobrze utrwalone (≥ 2 tygodnie): <b>${learned}</b></p>`
     + `<a class="btn soft" href="#/quiz-tygodnia">📆 Quiz z bieżącego tygodnia</a></section>`
     + '<a class="btn soft" href="#/tydzien">📊 Podsumowanie tygodnia</a><a class="btn soft" href="#/zakreslenia">🖍️ Moje zakreślenia</a>'
-    + '<a class="btn soft" href="#/slowniczek">📖 Słowniczek skrótów</a>';
+    + '<a class="btn soft" href="#/slowniczek">📖 Słowniczek skrótów</a><a class="btn soft" href="#/eksport">📄 Notatki do pliku i kopia zapasowa</a>';
 }
 
 /* ---------- Powtórki (fiszki) ---------- */
@@ -450,13 +454,15 @@ async function viewReview() {
   const keys = dueKeys(store.data().cards).slice(0, 30);
   if (!keys.length) {
     app.innerHTML = `<section class="card empty"><div class="big">✅</div><p><b>Na dziś wszystko powtórzone.</b></p>`
-      + `<p>Fiszki z przeczytanych artykułów wracają po 1, 3, 7, 14, 30 i 60 dniach.</p><a class="btn soft" href="#/">Wróć do Dziś</a></section>`;
+      + `<p>Fiszki z przeczytanych artykułów, Twoje fiszki i pytania z błędnymi odpowiedziami z quizów wracają po 1, 3, 7, 14, 30 i 60 dniach.</p>`
+      + `<a class="btn soft" href="#/">Wróć do Dziś</a></section>`;
     return;
   }
   const arts = {}, mine = store.data().mine, idx = Object.fromEntries((await list()).map(m => [m.id, m]));
-  for (const k of keys) { if (k.startsWith('mine#')) continue; const {id} = parse(k); if (!arts[id]) arts[id] = await article(id).catch(() => null); }
-  const cards = keys.map(k => k.startsWith('mine#') ? (mine[k] ? {k, own: mine[k]} : null) : {k, ...parse(k)})
-    .filter(x => x && (x.own || arts[x.id]?.cards?.[x.i]));
+  const P = k => k.startsWith('quiz#') ? {k, ...parse(k.slice(5)), miss: true} : {k, ...parse(k)};
+  for (const k of keys) { if (k.startsWith('mine#')) continue; const {id} = P(k); if (!arts[id]) arts[id] = await article(id).catch(() => null); }
+  const cards = keys.map(k => k.startsWith('mine#') ? (mine[k] ? {k, own: mine[k]} : null) : P(k))
+    .filter(x => x && (x.own || (x.miss ? arts[x.id]?.quiz?.[x.i] : arts[x.id]?.cards?.[x.i])));
   let n = 0, ok = 0;
   const show = () => {
     if (n >= cards.length) {
@@ -465,12 +471,16 @@ async function viewReview() {
       checkBadges(); return;
     }
     const x = cards[n], a = x.own ? (idx[x.own.art] || {id: x.own.art, title: 'artykuł', domain: 'poz'}) : arts[x.id];
-    const c = x.own || a.cards[x.i], dm = domain(a.domain), box = store.data().cards[x.k]?.box || 0;
+    const q = x.miss ? a.quiz[x.i] : null, L = ['A', 'B', 'C', 'D'];
+    const c = x.own || (q ? {front: q.q, back: `**${L[q.correct]}. ${q.options[q.correct]}**\n\n${q.explain}`} : a.cards[x.i]);
+    const dm = domain(a.domain), box = store.data().cards[x.k]?.box || 0;
     app.innerHTML = `<div class="revtop"><span>${n + 1} / ${cards.length}</span><span class="gbar"><i style="width:${n / cards.length * 100}%"></i></span></div>`
       + `<section class="card flash" style="--h:${dm.hue}"><span class="chip dom" style="--h:${dm.hue}">${dm.icon} ${esc(dm.name)}</span>`
-      + (x.own ? ' <span class="chip">🃏 Twoja fiszka</span>' : '')
-      + `<p class="front">${x.own ? esc(c.front) : rich(c.front)}</p><div id="ans" hidden><hr>`
-      + `<p class="backt">${x.own ? esc(c.back).replace(/\n/g, '<br>') : rich(c.back)}</p>`
+      + (x.own ? ' <span class="chip">🃏 Twoja fiszka</span>' : q ? ' <span class="chip bad">❌ Pytanie z quizu</span>' : '')
+      + `<p class="front">${x.own ? esc(c.front) : rich(c.front)}</p>`
+      + (q ? `<ol class="qlist">${q.options.map(o => `<li>${rich(o)}</li>`).join('')}</ol><p class="mini">Wybierz w myślach odpowiedź.</p>` : '')
+      + `<div id="ans" hidden><hr><div class="backt">${x.own ? esc(c.back).replace(/\n/g, '<br>')
+        : String(c.back).split(/\n\n/).map(t => `<p>${rich(t)}</p>`).join('')}</div>`
       + `<p class="mini">z artykułu: <a href="#/a/${encodeURIComponent(a.id)}">${esc(a.title)}</a></p></div>`
       + `<button class="btn soft" id="reveal">Pokaż odpowiedź</button><div class="grade" id="grade" hidden>`
       + `<button class="btn no" data-ok="0">😕 Nie pamiętam<small>wróci jutro</small></button>`
@@ -495,7 +505,7 @@ async function viewWeekQuiz() {
   const Q = [];
   for (const meta of w.arts) {
     const a = await article(meta.id).catch(() => null);
-    const qs = (a?.quiz || []).map(q => ({...q, from: a.title})).sort(() => Math.random() - .5);
+    const qs = (a?.quiz || []).map((q, qi) => ({...q, from: a.title, aid: a.id, qi})).sort(() => Math.random() - .5);
     Q.push(...qs.slice(0, w.arts.length > 4 ? 2 : 3));
   }
   Q.sort(() => Math.random() - .5);
@@ -571,6 +581,52 @@ async function viewHighlights() {
       : `<section class="card empty"><div class="big">🖍️</div><p>Jeszcze nic nie zakreśliłeś.</p><p class="mini">W artykule zaznacz palcem zdanie `
         + `i wybierz kolor – tu zobaczysz wszystko w jednym miejscu, np. same zielone „Na LEK” przed egzaminem.</p></section>`);
   $$('.seg button', app).forEach(b => b.addEventListener('click', () => { hlF = b.dataset.f; viewHighlights(); }));
+}
+
+/* ---------- 📄 Notatki do pliku + kopia zapasowa ---------- */
+const download = (name, text, type) => {
+  const u = URL.createObjectURL(new Blob([text], {type})), l = document.createElement('a');
+  l.href = u; l.download = name; document.body.append(l); l.click(); l.remove(); setTimeout(() => URL.revokeObjectURL(u), 2000);
+};
+async function viewExport() {
+  header({title: '📄 Notatki i kopia', back: true}); tab('');
+  const all = await list(), d = store.data();
+  const ids = all.map(a => a.id).filter(id => store.noteOf(id) || store.hlOf(id).length || store.myCardsOf(id).length);
+  const byId = Object.fromEntries(all.map(a => [a.id, a]));
+  const md = ['# Dawka Wiedzy – moje notatki', `_${plDate(today(), {day: 'numeric', month: 'long', year: 'numeric'})}_`, ''];
+  const html = ids.map(id => {
+    const a = byId[id], hl = store.hlOf(id), my = store.myCardsOf(id), n = store.noteOf(id);
+    md.push(`## ${a.title}`, `${plDate(a.date, {day: 'numeric', month: 'long', year: 'numeric'})} · ${domain(a.domain).name}`, '');
+    if (n) md.push('**Notatki:**', n, '');
+    if (hl.length) { md.push('**Zakreślenia:**'); COLORS.forEach(c => hl.filter(h => h.c === c.c).forEach(h => md.push(`- [${hlName(c.c)}] ${h.t}`))); md.push(''); }
+    if (my.length) { md.push('**Moje fiszki:**'); my.forEach(c => md.push(`- ${c.front} → ${c.back}`)); md.push(''); }
+    return `<section class="card exp"><h2>${esc(a.title)}</h2><p class="mini">${esc(plDate(a.date, {day: 'numeric', month: 'long'}))} · `
+      + `${esc(domain(a.domain).name)}</p>${n ? `<h3>📝 Notatki</h3><p class="nt">${esc(n)}</p>` : ''}`
+      + (hl.length ? `<h3>🖍️ Zakreślenia</h3>${COLORS.filter(c => hl.some(h => h.c === c.c)).map(c => hl.filter(h => h.c === c.c)
+        .map(h => `<blockquote class="q" data-c="${c.c}">${esc(h.t)}<small>${esc(hlName(c.c))}</small></blockquote>`).join('')).join('')}` : '')
+      + (my.length ? `<h3>🃏 Moje fiszki</h3><ul>${my.map(c => `<li><b>${esc(c.front)}</b> – ${esc(c.back)}</li>`).join('')}</ul>` : '')
+      + '</section>';
+  }).join('');
+  app.innerHTML = `<section class="card noprint"><h2 class="ch">📄 Notatki do pliku</h2><p class="mini" style="margin:0 0 8px">Wszystkie notatki, zakreślenia `
+    + `i Twoje fiszki z ${ids.length} ${plural(ids.length, 'artykułu', 'artykułów', 'artykułów')} – do nauki przed LEK-iem.</p>`
+    + `<div class="two"><button class="btn soft" id="pdf">🖨️ PDF / druk</button><button class="btn soft" id="md">⬇️ Plik tekstowy</button></div></section>`
+    + `<section class="card noprint"><h2 class="ch">💾 Kopia zapasowa</h2><p class="mini" style="margin:0 0 8px">Cały Twój postęp (przeczytane, quizy, fiszki, `
+    + `notatki, zakreślenia, ustawienia) w jednym pliku. Wczytanie kopii <b>łączy</b> ją z tym, co jest w telefonie – nic nie ginie.</p>`
+    + `<div class="two"><button class="btn soft" id="bk">⬇️ Zapisz kopię</button><label class="btn soft">⬆️ Wczytaj kopię<input type="file" id="rs" `
+    + `accept=".json,application/json" hidden></label></div></section>`
+    + (ids.length ? html : '<section class="card empty"><div class="big">📝</div><p>Jeszcze nie ma notatek ani zakreśleń.</p></section>');
+  $('#pdf').addEventListener('click', () => print());
+  $('#md').addEventListener('click', () => download(`dawka-wiedzy-notatki-${today()}.md`, md.join('\n'), 'text/markdown'));
+  $('#bk').addEventListener('click', () => download(`dawka-wiedzy-kopia-${today()}.json`, JSON.stringify({app: 'dawka-wiedzy', v: 1, data: d}), 'application/json'));
+  $('#rs').addEventListener('change', async e => {
+    const f = e.target.files[0]; if (!f) return;
+    try {
+      const j = JSON.parse(await f.text()), x = j.data || j;
+      if (!x || typeof x !== 'object' || !x.settings) throw new Error('to nie jest kopia Dawki Wiedzy');
+      const {merge} = await import('./merge.js');
+      store.importData(merge(store.data(), x)); toast('Kopia wczytana i połączona ✓'); viewExport();
+    } catch (err) { toast('Nie udało się wczytać: ' + err.message); }
+  });
 }
 
 /* ---------- 📖 Słowniczek ---------- */
@@ -754,6 +810,7 @@ async function route() {
       else if (h.startsWith('/tydzien')) await viewWeek(h.slice(9));
       else if (h === '/slowniczek') viewGlossary();
       else if (h === '/zakreslenia') await viewHighlights();
+      else if (h === '/eksport') await viewExport();
       else if (h === '/ustawienia') viewSettings();
       else await viewHome(); }
   } catch (e) {

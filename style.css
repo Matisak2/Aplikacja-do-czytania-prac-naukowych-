@@ -459,3 +459,22 @@ blockquote.q small{display:block;margin-top:4px;font-family:var(--ui);font-size:
   color:var(--acc-ink);font-family:var(--ui);font-weight:800;font-size:14.5px}
 .mfull{border-top:1px dashed var(--line);margin-top:10px}
 .btn.orig{margin-top:2px}
+
+/* dark theme: soft buttons were dark text on a dark tint */
+body[data-theme=dark] .btn.soft{color:var(--acc-ink)}
+.qexp .qmiss{display:block;margin-top:6px;font-weight:800}
+.chip.bad{background:#fff1f2;color:#9f1239;border-color:#fda4af}
+body[data-theme=dark] .chip.bad{background:#3b1820;color:#fecdd3;border-color:#7f2a3a}
+.qlist{margin:6px 0 4px;padding-left:1.4em;list-style:upper-alpha}
+.qlist li{margin:4px 0}
+.backt p{margin:.4em 0}
+label.btn{cursor:pointer}
+.exp h2{margin:0 0 2px;font-size:17px}
+.exp h3{margin:12px 0 4px;font-size:14px}
+.exp .nt{white-space:pre-line;margin:0}
+@media print{
+  .top,.tabs,.noprint,#toast,#sheet,#hlbar,.readbar{display:none!important}
+  body{background:#fff;color:#000;padding:0}
+  .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid}
+  main{max-width:none}
+}

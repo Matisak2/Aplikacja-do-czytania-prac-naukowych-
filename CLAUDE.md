@@ -16,7 +16,10 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
   `app.js` (ekrany i nawigacja `#/`, `#/a/<id>`, `#/archiwum`, `#/postepy`, `#/ustawienia`), `articles.js` (wczytywanie artykułów, plan dnia),
   `store.js` (ustawienia i postępy – na razie `localStorage` `dw_v1`; później Firestore `users/<uid>`), `domains.js` (dziedziny i rodzaje),
   `util.js` (daty w Polsce, odmiana, escapowanie), `quiz.js` (quiz po artykule i quiz tygodnia), `progress.js` (seria dni, dzień ochronny, cele, odznaki),
-  `review.js` (fiszki: 1, 3, 7, 14, 30, 60 dni; własne fiszki Matiego mają klucz `mine#<ts>`, treść w `store.mine`),
+  `review.js` (fiszki: 1, 3, 7, 14, 30, 60 dni; własne fiszki Matiego mają klucz `mine#<ts>`, treść w `store.mine`;
+  ❌ błędne odpowiedzi z quizów wracają jako `quiz#<artykuł>#<nr pytania>`), `merge.js` (łączenie dwóch kopii danych – chmura i plik kopii),
+  `#/eksport` (notatki/zakreślenia do PDF i pliku .md, kopia zapasowa .json do zapisania i wczytania), wyszukiwarka w archiwum szuka też
+  w całych tekstach (`articles/search.json`, budowany razem z indeksem),
   `glossary.js` (📖 słowniczek skrótów – `GLOSS`, w artykule podkreślone kropkami, ekran `#/slowniczek`),
   `marks.js` (🖍️ zakreślacz: zaznaczenie → zakreślenie / do notatek / własna fiszka; `store.hl`),
   ocena artykułu 👍/👎 + „za łatwy / w sam raz / za trudny” (`store.rate`), 📊 podsumowanie tygodnia `#/tydzien` (`progress.weekStats`),
@@ -33,7 +36,7 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
 - 🔔 **Powiadomienia**: `js/push.js` (zgoda, adres telefonu w `users/<uid>/push/<id>`), `sw.js` pokazuje je i otwiera właściwy ekran.
   Wysyła `scripts/notify.mjs` (robot `.github/workflows/notify.yml` co 30 min; kiedy i co – `scripts/when.mjs`, testy w `tests/logic.mjs`).
   Klucze Web Push tworzy automat sam: prywatny `srv/vapid` (zamknięty), publiczny `pub/vapid`. Dziennik wysyłki: `users/<uid>/srv/pushlog`.
-- 📤 `scripts/export.mjs` (robot `export.yml`, sobota 16:13): ustawienia treści → `plan/ustawienia.json` (tylko preferencje, bez historii).
+- 📤 `scripts/export.mjs` (robot `export.yml`, środa 21:13 zimą): ustawienia treści → `plan/ustawienia.json` (tylko preferencje, bez historii).
 - Sekret GitHuba **`FIREBASE_SA`** = klucz konta usługi Firebase (Ustawienia projektu → Konta usługi → Wygeneruj klucz prywatny,
   cały plik JSON wklejony w GitHub → Settings → Secrets and variables → Actions).
 
@@ -52,7 +55,7 @@ Opcjonalnie `gloss` (`{"SKRÓT": "wyjaśnienie"}`) – skróty spoza `js/glossar
 Robot `node tests/articles.mjs` sprawdza wszystko powyżej.
 
 ## 🤖 Cotygodniowy automat (etap 4) – jak przygotować artykuły
-Raz w tygodniu (**niedziela ok. 3:07** – wtedy limit Matiego jest pełny; zadanie budzi tę samą sesję Claude) zaplanowane zadanie Claude przygotowuje artykuły na **poniedziałek–sobotę** następnego tygodnia
+Raz w tygodniu (**czwartek ok. 4:07** – limit tygodniowy Matiego odnawia się w środę wieczorem; zadanie budzi tę samą sesję Claude) zaplanowane zadanie Claude przygotowuje artykuły na **poniedziałek–sobotę** następnego tygodnia (4 dni zapasu na poprawki)
 (niedziela = quiz z tygodnia; daty, których brakuje w `articles/index.json`). Ustawienia bierze z `plan/ustawienia.json`
 (czas `minutes`, proporcje `basics`, wagi `weights` 0/1/2, `longPerWeek`/`longDay`, `weakFields` – dziedziny ze słabszymi quizami → trochę więcej,
 `feedback` – oceny Matiego: `up/down` (👍/👎), `easy/ok/hard` i to samo w `byField`; więcej „za trudny” → prostsze przeglądy i podstawy,
@@ -75,8 +78,12 @@ Nie powtarzaj tematów z ostatnich tygodni (sprawdź tytuły w indeksie). Publik
    (polski zapis: przecinek dziesiętny). Cudzysłowy polskie „…”. Pomijamy bibliografię i numery odnośników. Ryciny opisujemy słownie.
 7. **Dodatki**: „Dlaczego warto”, „Czytaj krytycznie” (nieścisłości, różnice z aktualnymi wytycznymi ESC/ESH/KDIGO/PTD itd., jednostki w Polsce),
    wnioski, praktyka, bezpieczeństwo, 5 pytań, 6–8 fiszek.
-8. Słowniczek: nowe skróty z artykułów dopisz do `js/glossary.js` (wtedy podbij `CACHE` w `sw.js`) albo do pola `gloss` artykułu.
-9. Po dodaniu: `node tools/build-index.mjs`, `node tests/articles.mjs`, commit i push.
+8. **Kontrola jakości** (po każdym artykule, przed commitem): jeszcze raz przejdź oryginał akapit po akapicie i porównaj z tłumaczeniem
+   wszystkie liczby, dawki, jednostki, progi, przedziały ufności, nazwy badań i leków, autorów (z `get_article_metadata`), DOI/PMID/PMCID,
+   oraz czy żadne zdanie nie zginęło (także w blokach `more`). Odpowiedzi w quizie i fiszkach muszą wynikać z tekstu. Błędy popraw,
+   a wątpliwości oryginału (literówki, sprzeczności) opisz w „Czytaj krytycznie”. W podsumowaniu dla Matiego napisz, co poprawiono.
+9. Słowniczek: nowe skróty z artykułów dopisz do `js/glossary.js` (wtedy podbij `CACHE` w `sw.js`) albo do pola `gloss` artykułu.
+10. Po dodaniu: `node tools/build-index.mjs` (buduje też `search.json`), `node tests/articles.mjs`, commit i push.
 
 ## Testowanie
 - `node tests/logic.mjs` – seria dni, dzień ochronny, cele, odznaki, fiszki, plan dnia (przykłady policzone ręcznie).
