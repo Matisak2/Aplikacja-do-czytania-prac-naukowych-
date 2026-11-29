@@ -50,4 +50,7 @@ Kolejny etap zaczynamy dopiero na wyraźną komendę Matiego. Po każdym etapie:
 - [x] 💬 Ocena artykułu 👍/👎 + „za łatwy / w sam raz / za trudny” → `plan/ustawienia.json` (`feedback`) dla automatu.
 - [x] 📖 Słowniczek skrótów i terminów: dotknij podkreślonego skrótu → wyjaśnienie; cały słowniczek z wyszukiwarką.
 - [x] 📊 Podsumowanie tygodnia z wykresami (minuty dzień po dniu, 6 ostatnich tygodni vs cel, quizy, dziedziny) – w niedzielę na ekranie Dziś.
+- [x] 🖍️ Zakreślacz w 8 kolorach ze znaczeniami (do zmiany w ⚙️), lista zakreśleń w artykule i ekran „Zakreślenia” z filtrem koloru.
+- [x] 📖 Pełne tłumaczenia: rozdziały poza dziennym czasem jako „W skrócie” + „Cały rozdział po polsku”; przycisk „Oryginał (PMC)”.
+      Dotychczasowe skróty (nadciśnienie, BSG, wodorowęglan, ZUM, zatorowość) uzupełnione.
 - [ ] Na później (do decyzji): czytanie na głos, tryb LEK, kopia zapasowa do pliku.

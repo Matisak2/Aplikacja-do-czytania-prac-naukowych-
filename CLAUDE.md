@@ -45,6 +45,9 @@ jednostki), `source` `{authors, journal, year, doi, pmid, pmcid, citation}`, `li
 `blocks` – tekst akapit po akapicie: `{t:'h'|'h3'|'p', pl, en}`, `{t:'ul'|'ol', pl:[…], en:[…]}`, `{t:'table', cap, head:[…], rows:[[…]], note}`;
 w tekście wolno `**pogrubienie**` i `_kursywa_`. `keyPoints`, `practice` („co to zmienia w praktyce”), `safety`,
 `quiz` (5 pytań w stylu LEK-u: `{q, options:[4], correct:0–3, explain}`), `cards` (6–8 fiszek `{front, back}`).
+Rozdziały poza dziennym czasem: blok `{t:'more', title, sum, min, blocks:[…]}` – `sum` to skondensowane, ale **kompletne** omówienie
+(wszystkie liczby i wnioski rozdziału, akapity rozdziela `\n\n`), `blocks` – pełne tłumaczenie rozdziału (rozwijane przyciskiem); wtedy też `minutesFull`
+(cała praca), a `minutes` = główny tekst + omówienia.
 Opcjonalnie `gloss` (`{"SKRÓT": "wyjaśnienie"}`) – skróty spoza `js/glossary.js` (nowe, częste skróty lepiej dopisać od razu do `GLOSS`).
 Robot `node tests/articles.mjs` sprawdza wszystko powyżej.
 
@@ -61,9 +64,11 @@ Nie powtarzaj tematów z ostatnich tygodni (sprawdź tytuły w indeksie). Publik
    brak potwierdzonej licencji = nie publikuj). **Bez „ND”** (zakaz utworów zależnych). W `license.changes` opisz zmiany.
 3. **Proporcje**: domyślnie 60% podstaw / 40% nowości (ustawienie `basics`). Dziedziny wg wag z ustawień (chirurgia i POZ = „więcej”),
    ginekologia i położnictwo tak, **psychiatria – nie**. Nastawienie na LEK i na to, co potrzebne każdemu lekarzowi.
-4. **Długość**: zgodnie z ustawieniem `minutes` (10/20/30; ok. 150 słów PL na minutę). Dłuższy tekst: przetłumacz najważniejsze rozdziały
-   i opisz skrót w `scope` – **albo**, gdy praca jest naprawdę wyjątkowo wartościowa, jako **dłuższa lektura** (`long: true`):
-   najwyżej `longPerWeek` (domyślnie 1, maks. 2) w tygodniu, najlepiej w `longDay` (domyślnie sobota).
+4. **Długość**: zgodnie z ustawieniem `minutes` (10/20/30; ok. 150 słów PL na minutę). **Zawsze tłumacz całą pracę** (bez bibliografii) – nic nie
+   pomijamy (życzenie Matiego). Gdy całość przekracza dzienny czas: najważniejsze rozdziały (LEK, praktyka, dawki, wnioski) w tekście głównym,
+   pozostałe jako bloki `more` (omówienie + pełny rozdział pod przyciskiem); `scope.full = true`, w `scope.text` napisz, co jest w omówieniach.
+   Wyjątkowo wartościowa praca może być **dłuższą lekturą** (`long: true`): najwyżej `longPerWeek` (domyślnie 1, maks. 2) w tygodniu,
+   najlepiej w `longDay` (domyślnie sobota). Zalecenia powtarzane w treści (np. wytyczne) wystarczy podać raz – zaznacz to.
 5. **Niedziela** (gdy `sundayQuiz`): bez nowego artykułu – quiz z tygodnia. Dni bez artykułu wg ustawienia `days`.
 6. **Tłumaczenie**: wierne, pełne zdania, poprawna polska terminologia medyczna (przy pierwszym użyciu angielski termin w nawiasie, np.
    „odsetek negatywnych appendektomii (ang. _negative appendectomy rate_, NAR)”). Liczby, dawki, jednostki i progi **dokładnie jak w oryginale**
