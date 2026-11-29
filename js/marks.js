@@ -20,15 +20,18 @@ function texts(bl) {
 /* wrap characters [from, to) of the block's text in marks (one <mark> per text node it crosses) */
 function wrap(bl, from, to, txt, c) {
   let pos = 0;
+  const made = [];
   for (const node of texts(bl)) {
     const len = node.nodeValue.length, a = Math.max(from, pos), b = Math.min(to, pos + len);
     if (a < b) {
       const r = document.createRange(); r.setStart(node, a - pos); r.setEnd(node, b - pos);
       const m = document.createElement('mark'); m.className = 'hl'; m.dataset.hl = txt; m.dataset.c = c || 'y';
-      r.surroundContents(m);
+      r.surroundContents(m); made.push(m);
     }
     pos += len;
   }
+  /* one fragment across bold/italic = several marks: round only the outer ends, so it reads as one stroke */
+  if (made.length > 1) made.forEach((m, i) => m.classList.add(i === 0 ? 'hl-a' : i === made.length - 1 ? 'hl-z' : 'hl-m'));
 }
 /* highlight every stored fragment {t, c} (a fragment may span lines = several blocks) */
 export function applyMarks(root, list) {

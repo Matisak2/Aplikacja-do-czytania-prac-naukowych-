@@ -12,7 +12,7 @@ import {dueKeys, parse, STEPS} from './review.js';
 const app = $('#app');
 let cloud = null; /* js/cloud.js once loaded (Firebase); null = this phone only */
 let view = 'home';
-const VERSION = 'etap 4 · v8';
+const VERSION = 'etap 4 · v9';
 
 /* ---------- look (theme, text size, font) ---------- */
 function applyLook() {
