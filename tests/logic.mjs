@@ -1,6 +1,6 @@
 /* 🤖 Robot: motivation and review rules on examples worked out by hand (days in a row, protective day, goals, flash-card intervals,
    the plan of the day). node tests/logic.mjs */
-import {streak, goals, counters, earned} from '../js/progress.js';
+import {streak, goals, counters, earned, weekStats, lastWeeks} from '../js/progress.js';
 import {addArticle, grade, dueKeys, key} from '../js/review.js';
 import {plan} from '../js/articles.js';
 
@@ -67,6 +67,15 @@ eq('treść rano', message('m', {S: U(), day: '2026-11-30', index: idx}),
   {title: '☀️ Artykuł dnia', body: 'Hiperkaliemia · 25 min', url: './#/a/2026-11-30-x', tag: 'morning'});
 eq('niedziela = quiz', message('m', {S: U(), day: '2026-11-29', index: idx}).url, './#/quiz-tygodnia');
 eq('wieczór z serią', message('e', {S: U({read: {y: {at: '2026-11-29'}}}), day: '2026-11-30', index: idx}).title, '🔥 Seria 1 dzień – nie przerywaj!');
+
+/* 📊 weekly summary: Mon 23.11 – Sun 29.11; a0 (10 min) on Tue, a1 (20 min) + a2 (5 min) on Thu, one outside the week */
+const W = {read: {a0: {at: '2026-11-24'}, a1: {at: '2026-11-26'}, a2: {at: '2026-11-26'}, z: {at: '2026-11-30'}},
+  quiz: {a0: {best: 4, total: 5}, a1: {best: 2, total: 5}}, revLog: {'2026-11-29': 6}, weekQuiz: {}};
+const wl = [{id: 'a0', domain: 'chirurgia', minutes: 10}, {id: 'a1', domain: 'poz', minutes: 20}, {id: 'a2', domain: 'poz', minutes: 5}];
+const ws = weekStats(W, wl, '2026-11-23');
+eq('tydzień: artykuły', ws.read, 3); eq('tydzień: minuty', ws.min, 35); eq('tydzień: czwartek', ws.days[3].min, 25);
+eq('tydzień: quizy %', ws.quizPct, 60); eq('tydzień: fiszki', ws.rev, 6); eq('tydzień: dziedziny', ws.fields.poz, 2);
+eq('ostatnie tygodnie', lastWeeks(W, '2026-11-30', 3).map(x => x.n).join(), '0,3,1');
 
 if (bad) { console.log(`❌ ${bad} błędów w logice`); process.exit(1); }
 console.log('✅ Logika: seria dni, dzień ochronny, cele, odznaki, fiszki, plan dnia.');

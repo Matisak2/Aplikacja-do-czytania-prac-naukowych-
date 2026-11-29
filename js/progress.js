@@ -88,3 +88,22 @@ export const BADGES = [
   {id: 'goal4', icon: '🗓️', name: 'Cztery tygodnie', desc: 'Cel tygodniowy 4 razy', ok: c => c.weeks >= 4},
 ];
 export const earned = c => BADGES.filter(b => b.ok(c)).map(b => b.id);
+
+/* 📊 the week Monday `mon` … Sunday: per-day minutes, articles, quizzes, reviews; list = articles/index.json entries */
+export function weekStats(S, list, mon) {
+  const byId = Object.fromEntries(list.map(a => [a.id, a])), end = addDays(mon, 6);
+  const days = Array.from({length: 7}, (_, i) => ({d: addDays(mon, i), min: 0, n: 0, rev: (S.revLog || {})[addDays(mon, i)] || 0}));
+  const ids = Object.entries(S.read || {}).filter(([, r]) => r.at >= mon && r.at <= end);
+  for (const [id, r] of ids) { const x = days[Math.round((Date.parse(r.at) - Date.parse(mon)) / 864e5)], a = byId[id];
+    if (x) { x.n++; x.min += a?.minutes || 0; } }
+  const qz = ids.map(([id]) => (S.quiz || {})[id]).filter(q => q?.total);
+  const qs = qz.reduce((x, q) => x + q.best, 0), qt = qz.reduce((x, q) => x + q.total, 0);
+  const fields = {};
+  for (const [id] of ids) { const dm = byId[id]?.domain; if (dm) fields[dm] = (fields[dm] || 0) + 1; }
+  return {mon, days, read: ids.length, min: days.reduce((x, y) => x + y.min, 0), rev: days.reduce((x, y) => x + y.rev, 0),
+    quizPct: qt ? Math.round(qs / qt * 100) : null, fields, weekQuiz: (S.weekQuiz || {})[mon] || null};
+}
+/* articles read in each of the last n weeks (oldest first), ending with the week of `mon` */
+export const lastWeeks = (S, mon, n = 6) => Array.from({length: n}, (_, i) => {
+  const m = addDays(mon, -7 * (n - 1 - i)); return {mon: m, n: countIn(S, m, addDays(m, 6))};
+});

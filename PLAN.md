@@ -37,10 +37,17 @@ Kolejny etap zaczynamy dopiero na wyraźną komendę Matiego. Po każdym etapie:
       dziś nic nie zrobiono; niedziela – quiz z tygodnia. Włączanie w ⚙️ → Powiadomienia.
 - [x] Eksport ustawień treści → `plan/ustawienia.json` (sobota) dla automatu.
 - [ ] Mati: sekret `FIREBASE_SA` na GitHubie + nowe reguły Firestore (`firebase/firestore.rules`).
-- [ ] Cotygodniowe zaplanowane zadanie Claude (sobota wieczór): artykuły na pn–sb wg `CLAUDE.md` i `plan/ustawienia.json`.
+- [x] Cotygodniowe zaplanowane zadanie Claude (niedziela 3:07): artykuły na pn–sb wg `CLAUDE.md` i `plan/ustawienia.json`.
 
 ## Etap 5 – testy i dopracowanie ✅
 - [x] Robot GitHub: składnia, artykuły, logika, wersja CACHE, wszystkie ekrany (jasny/ciemny) – zielony.
 - [x] Automaty bez sekretu kończą się spokojnie (bez maili o błędach).
 - [x] Artykuły na 30.11–2.12 przygotowane ręcznie (pierwszy tydzień), dalej automat.
 - [ ] Mati: konektor PubMed w zaplanowanym zadaniu (claude.ai), sekret FIREBASE_SA, nowe reguły Firestore, powiadomienia na telefonie.
+
+## Udoskonalenia (zgoda Matiego) ✅
+- [x] 🖍️ Zakreślacz: zaznacz zdanie → zakreśl, dodaj do notatek albo zrób własną fiszkę (wraca w powtórkach).
+- [x] 💬 Ocena artykułu 👍/👎 + „za łatwy / w sam raz / za trudny” → `plan/ustawienia.json` (`feedback`) dla automatu.
+- [x] 📖 Słowniczek skrótów i terminów: dotknij podkreślonego skrótu → wyjaśnienie; cały słowniczek z wyszukiwarką.
+- [x] 📊 Podsumowanie tygodnia z wykresami (minuty dzień po dniu, 6 ostatnich tygodni vs cel, quizy, dziedziny) – w niedzielę na ekranie Dziś.
+- [ ] Na później (do decyzji): czytanie na głos, tryb LEK, kopia zapasowa do pliku.

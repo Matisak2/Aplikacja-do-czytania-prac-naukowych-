@@ -16,7 +16,10 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
   `app.js` (ekrany i nawigacja `#/`, `#/a/<id>`, `#/archiwum`, `#/postepy`, `#/ustawienia`), `articles.js` (wczytywanie artykułów, plan dnia),
   `store.js` (ustawienia i postępy – na razie `localStorage` `dw_v1`; później Firestore `users/<uid>`), `domains.js` (dziedziny i rodzaje),
   `util.js` (daty w Polsce, odmiana, escapowanie), `quiz.js` (quiz po artykule i quiz tygodnia), `progress.js` (seria dni, dzień ochronny, cele, odznaki),
-  `review.js` (fiszki: 1, 3, 7, 14, 30, 60 dni),
+  `review.js` (fiszki: 1, 3, 7, 14, 30, 60 dni; własne fiszki Matiego mają klucz `mine#<ts>`, treść w `store.mine`),
+  `glossary.js` (📖 słowniczek skrótów – `GLOSS`, w artykule podkreślone kropkami, ekran `#/slowniczek`),
+  `marks.js` (🖍️ zakreślacz: zaznaczenie → zakreślenie / do notatek / własna fiszka; `store.hl`),
+  ocena artykułu 👍/👎 + „za łatwy / w sam raz / za trudny” (`store.rate`), 📊 podsumowanie tygodnia `#/tydzien` (`progress.weekStats`),
   `cloud.js` (Firebase, ładowany leniwie: logowanie e-mail/hasło, Firestore `users/<uid>` = ten sam obiekt co w `store.js`;
   po zalogowaniu kopia z telefonu i z chmury są **łączone** – nic przeczytanego, rozwiązanego ani zanotowanego nie ginie).
 - **Firebase**: projekt `aplikacja-do-czytania-prac` (osobny od Budżetu i Kalendarza), SDK z gstatic, wersja zamrożona 10.14.1.
@@ -42,12 +45,15 @@ jednostki), `source` `{authors, journal, year, doi, pmid, pmcid, citation}`, `li
 `blocks` – tekst akapit po akapicie: `{t:'h'|'h3'|'p', pl, en}`, `{t:'ul'|'ol', pl:[…], en:[…]}`, `{t:'table', cap, head:[…], rows:[[…]], note}`;
 w tekście wolno `**pogrubienie**` i `_kursywa_`. `keyPoints`, `practice` („co to zmienia w praktyce”), `safety`,
 `quiz` (5 pytań w stylu LEK-u: `{q, options:[4], correct:0–3, explain}`), `cards` (6–8 fiszek `{front, back}`).
+Opcjonalnie `gloss` (`{"SKRÓT": "wyjaśnienie"}`) – skróty spoza `js/glossary.js` (nowe, częste skróty lepiej dopisać od razu do `GLOSS`).
 Robot `node tests/articles.mjs` sprawdza wszystko powyżej.
 
 ## 🤖 Cotygodniowy automat (etap 4) – jak przygotować artykuły
-Raz w tygodniu (sobota ok. 22:40) zaplanowane zadanie Claude przygotowuje artykuły na **poniedziałek–sobotę** następnego tygodnia
+Raz w tygodniu (**niedziela ok. 3:07** – wtedy limit Matiego jest pełny; zadanie budzi tę samą sesję Claude) zaplanowane zadanie Claude przygotowuje artykuły na **poniedziałek–sobotę** następnego tygodnia
 (niedziela = quiz z tygodnia; daty, których brakuje w `articles/index.json`). Ustawienia bierze z `plan/ustawienia.json`
-(czas `minutes`, proporcje `basics`, wagi `weights` 0/1/2, `longPerWeek`/`longDay`, `weakFields` – dziedziny ze słabszymi quizami → trochę więcej).
+(czas `minutes`, proporcje `basics`, wagi `weights` 0/1/2, `longPerWeek`/`longDay`, `weakFields` – dziedziny ze słabszymi quizami → trochę więcej,
+`feedback` – oceny Matiego: `up/down` (👍/👎), `easy/ok/hard` i to samo w `byField`; więcej „za trudny” → prostsze przeglądy i podstawy,
+więcej „za łatwy” → bardziej zaawansowane; dziedzina z przewagą 👎 → mniej lub inny typ prac).
 Nie powtarzaj tematów z ostatnich tygodni (sprawdź tytuły w indeksie). Publikuj od razu na `main` (zgoda właściciela). Zasady:
 1. **Źródła**: PubMed / PubMed Central (konektor PubMed). Najpierw artykuły przeglądowe, wytyczne i ich omówienia, przełomowe badania,
    metaanalizy; także klasyki, jeśli nadal aktualne. Wolą renomowane czasopisma; prace jednego autora w słabszych czasopismach tylko z ramką krytyczną.
@@ -64,7 +70,8 @@ Nie powtarzaj tematów z ostatnich tygodni (sprawdź tytuły w indeksie). Publik
    (polski zapis: przecinek dziesiętny). Cudzysłowy polskie „…”. Pomijamy bibliografię i numery odnośników. Ryciny opisujemy słownie.
 7. **Dodatki**: „Dlaczego warto”, „Czytaj krytycznie” (nieścisłości, różnice z aktualnymi wytycznymi ESC/ESH/KDIGO/PTD itd., jednostki w Polsce),
    wnioski, praktyka, bezpieczeństwo, 5 pytań, 6–8 fiszek.
-8. Po dodaniu: `node tools/build-index.mjs`, `node tests/articles.mjs`, commit i push.
+8. Słowniczek: nowe skróty z artykułów dopisz do `js/glossary.js` (wtedy podbij `CACHE` w `sw.js`) albo do pola `gloss` artykułu.
+9. Po dodaniu: `node tools/build-index.mjs`, `node tests/articles.mjs`, commit i push.
 
 ## Testowanie
 - `node tests/logic.mjs` – seria dni, dzień ochronny, cele, odznaki, fiszki, plan dnia (przykłady policzone ręcznie).

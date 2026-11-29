@@ -59,6 +59,44 @@ for (const theme of ['light', 'dark']) {
   await check(page, 'podsumowanie', theme);
   const id = decodeURIComponent(first.slice(4));
   const saved = () => page.evaluate(() => JSON.parse(localStorage.getItem('dw_v1') || '{}'));
+  /* 📖 glossary: a term is marked and opens its explanation */
+  if (!await page.locator('#prose .gl').count()) problems.push(`[${theme}] słowniczek: brak podkreślonych skrótów`);
+  else {
+    await page.locator('#prose .gl').first().scrollIntoViewIfNeeded(); await page.locator('#prose .gl').first().click();
+    if (!await page.locator('#sheet .glx').isVisible() || !(await page.locator('#sheet .glx').textContent()).trim())
+      problems.push(`[${theme}] słowniczek: wyjaśnienie się nie pokazuje`);
+    await check(page, 'slowniczek-skrot', theme);
+    await page.click('#sheet [data-close]');
+  }
+  /* 🖍️ select a sentence → highlight, then a flash card from it */
+  const pick = () => page.evaluate(() => {
+    const p = [...document.querySelectorAll('#prose p')].find(x => x.firstChild?.nodeType === 3 && x.firstChild.nodeValue.length > 60);
+    p.scrollIntoView({block: 'center'});
+    const r = document.createRange(); r.setStart(p.firstChild, 0); r.setEnd(p.firstChild, 40);
+    const s = getSelection(); s.removeAllRanges(); s.addRange(r); return s.toString().trim();
+  });
+  const frag = await pick();
+  await page.waitForSelector('#hlbar:not([hidden])', {timeout: 2000}).catch(() => {});
+  if (!await page.locator('#hlbar').isVisible()) problems.push(`[${theme}] zakreślacz: pasek nie pojawia się po zaznaczeniu`);
+  else {
+    await check(page, 'zakreslacz', theme);
+    await page.click('#hlbar [data-h=hl]'); await page.waitForTimeout(300);
+    if (!(await saved()).hl?.[id]?.includes(frag) || !await page.locator('#prose mark.hl').count())
+      problems.push(`[${theme}] zakreślenie się nie zapisało`);
+    await page.locator('#prose mark.hl').first().click();
+    await page.click('#sheet [data-a=card]');
+    await page.fill('#cfF', 'Pytanie testowe?'); await check(page, 'nowa-fiszka', theme); await page.click('#cfS');
+    await page.waitForTimeout(300);
+    const sv = await saved(), mk = Object.keys(sv.mine || {})[0];
+    if (!mk || !sv.cards?.[mk] || !await page.locator('#myCards li').count()) problems.push(`[${theme}] własna fiszka się nie zapisała`);
+  }
+  /* 💬 rating */
+  await page.locator('#rate').scrollIntoViewIfNeeded();
+  await page.click('#rate [data-rk=like][data-rv="1"]'); await page.click('#rate [data-rk=level][data-rv=hard]');
+  await page.waitForTimeout(200);
+  const rt = (await saved()).rate?.[id];
+  if (rt?.like !== 1 || rt?.level !== 'hard') problems.push(`[${theme}] ocena artykułu się nie zapisała`);
+  await check(page, 'ocena', theme);
   await page.click('#readBtn');
   await page.waitForTimeout(300);
   if (!(await saved()).read?.[id]) problems.push(`[${theme}] artykuł nie został zapisany jako przeczytany`);
@@ -85,7 +123,7 @@ for (const theme of ['light', 'dark']) {
   await page.goto(url + '#/archiwum'); await page.waitForSelector('#q');
   await page.fill('#q', 'laboratorium'); await page.waitForTimeout(500);
   if (await page.locator('main .row').count() !== 1) problems.push(`[${theme}] wyszukiwanie po notatce nie działa`);
-  await page.fill('#q', 'nadcisnienie'); await page.waitForTimeout(500);
+  await page.fill('#q', 'niedoczynnosc kory'); await page.waitForTimeout(500);
   if (await page.locator('main .row').count() !== 1) problems.push(`[${theme}] wyszukiwanie bez polskich znaków nie działa`);
   await check(page, 'szukaj', theme);
   await page.fill('#q', ''); await page.waitForTimeout(400);
@@ -118,9 +156,17 @@ for (const theme of ['light', 'dark']) {
   await page.goto(url + '#/');
   await page.waitForSelector('.today, .empty');
   await check(page, 'dzis-po', theme);
-  for (const [hash, name] of [['#/archiwum', 'archiwum'], ['#/postepy', 'postepy'], ['#/ustawienia', 'ustawienia']]) {
+  for (const [hash, name] of [['#/archiwum', 'archiwum'], ['#/postepy', 'postepy'], ['#/tydzien', 'tydzien'], ['#/slowniczek', 'slowniczek'],
+    ['#/ustawienia', 'ustawienia']]) {
     await page.goto(url + hash); await page.waitForSelector('main .card'); await check(page, name, theme);
   }
+  await page.goto(url + '#/tydzien'); await page.waitForSelector('.wchart .wb');
+  if (await page.locator('.wchart').first().locator('.wb').count() !== 7) problems.push(`[${theme}] podsumowanie tygodnia: brak 7 słupków`);
+  await page.locator('.wchart .wb').nth(2).click();
+  if (!/min/.test(await page.locator('#tip1').textContent())) problems.push(`[${theme}] podsumowanie tygodnia: słupek nie pokazuje szczegółów`);
+  await page.goto(url + '#/slowniczek'); await page.waitForSelector('#gq'); await page.fill('#gq', 'zatorowosc');
+  if (!await page.locator('.gi').count()) problems.push(`[${theme}] słowniczek: wyszukiwanie nie działa`);
+  await page.goto(url + '#/ustawienia'); await page.waitForSelector('main .card');
   /* a setting sticks after reload */
   await page.click('[data-k=minutes][data-v="20"]');
   await page.reload(); await page.waitForSelector('main .card');

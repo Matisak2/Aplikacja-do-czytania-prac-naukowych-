@@ -370,3 +370,59 @@ body[data-theme=dark] .badge.on{background:linear-gradient(160deg,#3a2f14,var(--
 .btn.no{background:#ffe4e6;color:#9f1239} .btn.yes{background:var(--ok);color:var(--ok-ink)}
 body[data-theme=dark] .btn.no{background:#3b1820;color:#fecdd3}
 .qfrom{margin:8px 0 -4px}
+
+/* 📖 glossary terms: dotted underline, tap → explanation */
+.gl{font:inherit;color:inherit;background:none;padding:0;border:0;display:inline;text-decoration:underline dotted;text-decoration-color:var(--acc);
+  text-underline-offset:3px;text-decoration-thickness:1.5px;cursor:help;border-radius:3px}
+.gl:active{background:var(--acc-soft)}
+.glx{font-size:16px;line-height:1.5;margin:4px 0 10px}
+.glist{padding:6px 16px}
+.gi{display:grid;grid-template-columns:minmax(64px,auto) 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.gi:last-child{border-bottom:0}
+.gi b{color:var(--acc-ink);font-weight:900;overflow-wrap:anywhere}
+.center{text-align:center}
+
+/* 🖍️ highlighter */
+mark.hl{background:color-mix(in srgb,#fde68a 75%,transparent);color:inherit;border-radius:3px;padding:0 1px;box-decoration-break:clone;
+  -webkit-box-decoration-break:clone}
+body[data-theme=dark] mark.hl{background:#5a4a1e}
+.hlbar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:35;display:flex;gap:4px;
+  padding:5px;border-radius:999px;background:var(--fg);box-shadow:0 8px 28px rgba(0,0,0,.25);max-width:calc(100vw - 32px)}
+.hlbar button{color:var(--bg);font-weight:800;font-size:14px;padding:9px 12px;border-radius:999px;white-space:nowrap}
+.hlbar button:active{background:color-mix(in srgb,var(--bg) 20%,transparent)}
+blockquote.q{margin:6px 0 12px;padding:10px 12px;border-left:4px solid #f59e0b;background:var(--surface-2);border-radius:0 12px 12px 0;
+  font-family:var(--read);font-size:15.5px;white-space:pre-line}
+.acts{display:flex;flex-direction:column;gap:8px;margin-bottom:8px}
+.fl{display:block;font-weight:800;font-size:13.5px;color:var(--muted);margin:8px 0}
+.fl textarea{display:block;width:100%;margin-top:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.mycards{list-style:none;padding:0;margin:4px 0 0}
+.mycards li{display:flex;gap:8px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line)}
+.mycards span{flex:1;min-width:0;overflow-wrap:anywhere}
+.mycards small{display:block;color:var(--muted);white-space:pre-line}
+.mycards button{width:32px;height:32px;border-radius:10px;color:var(--muted);flex:none}
+
+/* 💬 rating */
+.rate h2{margin:0 0 8px;font-size:17px}
+.rrow{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0;flex-wrap:wrap}
+.rrow > span{font-weight:800;font-size:14px;color:var(--muted)}
+
+/* 📊 week summary – single-series bar charts, value on tap */
+.wnav{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;text-align:center}
+.wnav .hb{color:var(--acc-ink);text-decoration:none}
+.stat .dl{display:block;font-size:11.5px;font-weight:800;color:var(--muted);margin-top:2px}
+.stat .dl.up{color:var(--ok-ink)}
+.wchart{position:relative;display:grid;grid-template-columns:repeat(7,1fr);gap:6px;height:150px;align-items:end;
+  border-bottom:1px solid var(--line);margin-top:8px;padding-top:18px}
+.wchart.six{grid-template-columns:repeat(6,1fr)}
+.wb{position:relative;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;min-width:0}
+.wb i{display:block;width:min(70%,34px);height:calc(var(--v) * (100% - 18px));min-height:0;border-radius:4px 4px 0 0;
+  background:var(--acc);transition:height .4s ease}
+.wb.past i{background:var(--acc-line)}
+.wb.sel i{outline:2px solid var(--fg);outline-offset:2px}
+.wb .bv{font-size:12px;font-weight:900;color:var(--fg);line-height:18px;min-height:18px}
+.wb .bl{position:absolute;top:100%;font-size:11.5px;font-weight:800;color:var(--muted);padding-top:4px;white-space:nowrap}
+.wb.now .bl{color:var(--acc-ink)}
+.wtip{margin:26px 0 0;min-height:18px}
+.goal-line{position:absolute;left:0;right:0;bottom:calc(var(--g) * (100% - 18px));border-top:2px dashed var(--muted);opacity:.55;pointer-events:none}
+.goal-line em{position:absolute;right:0;top:-17px;font-size:11px;font-style:normal;font-weight:800;color:var(--muted)}

@@ -1,6 +1,6 @@
 // The owner's data: settings, what was read, where reading stopped, notes.
 // Stage 1: kept on this phone (localStorage). Later (Firebase) the same object is synced to Firestore users/<uid> – keep it plain JSON.
-import {today} from './util.js';
+import {today, addDays} from './util.js';
 import {addArticle, grade} from './review.js';
 import {DOMAINS} from './domains.js';
 
@@ -32,6 +32,9 @@ export const DEFAULTS = {
   revLog: {}, /* day → cards reviewed */
   weekQuiz: {}, /* Monday of the week → {best, last, total, at} */
   badges: {}, /* badge id → day earned */
+  hl: {},     /* id → [highlighted text, …] 🖍️ */
+  mine: {},   /* 'mine#<ts>' → {art, front, back, at} – own flash cards (their review state lives in cards) */
+  rate: {},   /* id → {like: 1 | -1 | 0, level: 'easy' | 'ok' | 'hard' | '', at} */
 };
 
 let S = load();
@@ -95,3 +98,20 @@ export function addBadges(ids) {
   if (nw.length) { nw.forEach(id => { S.badges[id] = today(); }); save(); }
   return nw;
 }
+
+/* 🖍️ highlights */
+export const hlOf = id => S.hl[id] || [];
+export function addHl(id, txt) { const l = hlOf(id); if (!l.includes(txt)) S.hl[id] = [...l, txt]; save(); }
+export function removeHl(id, txt) { const l = hlOf(id).filter(x => x !== txt); if (l.length) S.hl[id] = l; else delete S.hl[id]; save(); }
+export function appendNote(id, txt) { const n = noteOf(id).trimEnd(); S.notes[id] = (n ? n + '\n\n' : '') + txt; save(); }
+/* 🃏 own flash cards: join the reviews tomorrow */
+export function addMyCard(art, front, back) {
+  const k = 'mine#' + Date.now();
+  S.mine[k] = {art, front, back, at: today()}; S.cards[k] = {box: 0, due: addDays(today(), 1)};
+  save(); return k;
+}
+export function removeMyCard(k) { delete S.mine[k]; delete S.cards[k]; save(); }
+export const myCardsOf = id => Object.entries(S.mine).filter(([, c]) => c.art === id).map(([k, c]) => ({k, ...c}));
+/* 👍/👎 and „za trudny / za łatwy” */
+export const rateOf = id => S.rate[id] || {like: 0, level: ''};
+export function setRate(id, k, v) { S.rate[id] = {...rateOf(id), [k]: v, at: today()}; save(); }

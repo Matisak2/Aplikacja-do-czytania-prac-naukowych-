@@ -1,16 +1,18 @@
 // Dawka Wiedzy – screens and navigation (hash router): #/ Dziś, #/a/<id> article, #/archiwum, #/postepy, #/ustawienia.
-import {$, $$, esc, rich, today, hourNow, plDate, monday, weekday, DAYS_SHORT, plural} from './util.js';
+import {$, $$, esc, rich, today, hourNow, plDate, monday, weekday, addDays, DAYS_SHORT, plural} from './util.js';
 import {DOMAINS, domain, kind} from './domains.js';
 import * as store from './store.js';
 import {list, article, plan, warm, weekMarks} from './articles.js';
 import {quizCard} from './quiz.js';
-import {streak, goals, counters, BADGES, earned} from './progress.js';
+import {streak, goals, counters, BADGES, earned, weekStats, lastWeeks} from './progress.js';
+import {GLOSS, annotate} from './glossary.js';
+import {applyMarks, clearMarks, selectedIn} from './marks.js';
 import {dueKeys, parse, STEPS} from './review.js';
 
 const app = $('#app');
 let cloud = null; /* js/cloud.js once loaded (Firebase); null = this phone only */
 let view = 'home';
-const VERSION = 'etap 4 · v6';
+const VERSION = 'etap 4 · v7';
 
 /* ---------- look (theme, text size, font) ---------- */
 function applyLook() {
@@ -24,6 +26,17 @@ function applyLook() {
 function toast(msg) {
   const t = $('#toast'); t.textContent = msg; t.hidden = false;
   clearTimeout(toast.h); toast.h = setTimeout(() => { t.hidden = true; }, 2600);
+}
+
+/* bottom sheet with any content; returns the element */
+function sheet(html) {
+  const sh = $('#sheet'); sh.innerHTML = html; sh.hidden = false;
+  $$('[data-close]', sh).forEach(b => b.addEventListener('click', () => { sh.hidden = true; }));
+  return sh;
+}
+function glossSheet(term, dict) {
+  sheet(`<h3>📖 ${esc(term)}</h3><p class="glx">${esc(dict[term] || GLOSS[term] || '')}</p>`
+    + '<p class="mini"><a href="#/slowniczek">Cały słowniczek ›</a></p><button class="btn soft" data-close>Zamknij</button>');
 }
 
 function header({title = 'Dawka Wiedzy', sub = '', back = false, aa = false} = {}) {
@@ -105,7 +118,8 @@ async function viewHome() {
     sunday = `<section class="card sunq"><div class="eyebrow">📆 Niedziela</div><h2 class="atitle">Quiz z tygodnia</h2>`
       + (w.arts.length ? `<p>Pytania z ${w.arts.length} ${plural(w.arts.length, 'artykułu', 'artykułów', 'artykułów')} przeczytanych w tym tygodniu.`
         + `${wq ? ` Twój wynik: <b>${wq.best}/${wq.total}</b>.` : ''}</p><a class="btn" href="#/quiz-tygodnia">${wq ? '↻ Jeszcze raz' : 'Rozwiąż quiz'}</a>`
-        : '<p>W tym tygodniu nie było jeszcze przeczytanych artykułów – nadrób zaległy, a w przyszłą niedzielę będzie quiz 🙂</p>') + '</section>';
+        : '<p>W tym tygodniu nie było jeszcze przeczytanych artykułów – nadrób zaległy, a w przyszłą niedzielę będzie quiz 🙂</p>')
+      + '<a class="btn soft" href="#/tydzien">📊 Podsumowanie tygodnia</a></section>';
   }
   const login = cloud?.isReady() && !cloud.currentUser()
     ? '<a class="card cloudtip" href="#/ustawienia">☁️ <span><b>Zaloguj się</b>, żeby postępy, notatki i quizy były bezpieczne w chmurze.</span> ›</a>' : '';
@@ -141,6 +155,96 @@ function blockHtml(b, i) {
 const listBox = (title, items, cls = '') => items?.length
   ? `<h3>${title}</h3><ul class="${cls}">${items.map(x => `<li>${rich(x)}</li>`).join('')}</ul>` : '';
 
+/* 💬 rating: 👍/👎 and the level (goes to plan/ustawienia.json for the weekly automat) */
+function rateHtml(id) {
+  const r = store.rateOf(id), b = (k, v, l) => `<button data-rk="${k}" data-rv="${v}" aria-pressed="${r[k] === v}">${l}</button>`;
+  return '<h2>💬 Jak Ci się czytało?</h2>'
+    + `<div class="rrow"><span>Artykuł</span><div class="opts">${b('like', 1, '👍 Dobry')}${b('like', -1, '👎 Słaby')}</div></div>`
+    + `<div class="rrow"><span>Poziom</span><div class="opts">${b('level', 'easy', 'Za łatwy')}${b('level', 'ok', 'W sam raz')}`
+    + `${b('level', 'hard', 'Za trudny')}</div></div><p class="mini">Oceny pomagają automatowi dobierać kolejne artykuły.</p>`;
+}
+function wireRate(id) {
+  $$('#rate [data-rk]').forEach(btn => btn.addEventListener('click', () => {
+    const k = btn.dataset.rk, v = k === 'like' ? +btn.dataset.rv : btn.dataset.rv, cur = store.rateOf(id)[k];
+    store.setRate(id, k, cur === v ? (k === 'like' ? 0 : '') : v);
+    $('#rate').innerHTML = rateHtml(id); wireRate(id);
+    if (cur !== v) toast('Dzięki za ocenę 🙂');
+  }));
+}
+/* 🃏 own flash cards of this article */
+function myCardsHtml(id) {
+  const l = store.myCardsOf(id);
+  return l.length ? `<h3>🃏 Moje fiszki (${l.length})</h3><ul class="mycards">${l.map(c => `<li><span><b>${esc(c.front)}</b>`
+    + `<small>${esc(c.back)}</small></span><button data-del="${esc(c.k)}" aria-label="Usuń fiszkę">✕</button></li>`).join('')}</ul>` : '';
+}
+function wireMyCards(id) {
+  $$('#myCards [data-del]').forEach(b => b.addEventListener('click', () => {
+    store.removeMyCard(b.dataset.del); $('#myCards').innerHTML = myCardsHtml(id); wireMyCards(id); toast('Usunięto fiszkę');
+  }));
+}
+function cardSheet(a, txt) {
+  const sh = sheet(`<h3>🃏 Nowa fiszka</h3><label class="fl">Pytanie (przód)<textarea id="cfF" rows="2" `
+    + `placeholder="np. Jaki próg RV/LV oznacza przeciążenie prawej komory?"></textarea></label>`
+    + `<label class="fl">Odpowiedź (tył)<textarea id="cfB" rows="4">${esc(txt)}</textarea></label>`
+    + '<div class="two"><button class="btn soft" data-close>Anuluj</button><button class="btn" id="cfS">Zapisz fiszkę</button></div>');
+  $('#cfF', sh).focus();
+  $('#cfS', sh).addEventListener('click', () => {
+    const f = $('#cfF', sh).value.trim(), b = $('#cfB', sh).value.trim();
+    if (!f || !b) { toast('Wpisz pytanie i odpowiedź'); return; }
+    store.addMyCard(a.id, f, b); sh.hidden = true;
+    $('#myCards').innerHTML = myCardsHtml(a.id); wireMyCards(a.id);
+    toast('Fiszka dodana – wróci jutro w powtórkach 🔁');
+  });
+}
+function toNotes(a, txt) {
+  store.appendNote(a.id, `„${txt}”`); $('#note').value = store.noteOf(a.id); $('#noteSt').textContent = 'Dodano do notatek ✓';
+  toast('Dodano do notatek 📝');
+}
+function highlight(a, txt) {
+  const prose = $('#prose');
+  if (!store.hlOf(a.id).includes(txt)) { store.addHl(a.id, txt); applyMarks(prose, [txt]); }
+}
+function markSheet(a, txt) {
+  const sh = sheet(`<h3>🖍️ Zakreślony fragment</h3><blockquote class="q">${esc(txt)}</blockquote>`
+    + '<div class="acts"><button class="btn soft" data-a="note">📝 Do notatek</button><button class="btn soft" data-a="card">🃏 Zrób fiszkę</button>'
+    + '<button class="btn soft no" data-a="del">🗑️ Usuń zakreślenie</button></div><button class="btn soft" data-close>Zamknij</button>');
+  $$('[data-a]', sh).forEach(b => b.addEventListener('click', () => {
+    sh.hidden = true;
+    if (b.dataset.a === 'note') toNotes(a, txt);
+    else if (b.dataset.a === 'card') cardSheet(a, txt);
+    else { store.removeHl(a.id, txt); clearMarks($('#prose'), txt); toast('Usunięto zakreślenie'); }
+  }));
+}
+/* selecting text in the article shows a small bar: 🖍️ / 📝 / 🃏 */
+function wireSelection(a, prose) {
+  let hb = $('#hlbar');
+  if (!hb) {
+    hb = document.createElement('div'); hb.id = 'hlbar'; hb.className = 'hlbar'; hb.hidden = true;
+    hb.innerHTML = '<button data-h="hl">🖍️ Zakreśl</button><button data-h="note">📝 Do notatek</button><button data-h="card">🃏 Fiszka</button>';
+    document.body.append(hb);
+  }
+  let pending = '', t = 0;
+  const onSel = () => { clearTimeout(t); t = setTimeout(() => {
+    const s = selectedIn(prose); if (s && s.length >= 3) { pending = s; hb.hidden = false; } else if (!hb.contains(document.activeElement)) hb.hidden = true;
+  }, 250); };
+  const act = e => {
+    const b = e.target.closest('[data-h]'); if (!b || !pending) return;
+    e.preventDefault();
+    const txt = pending; pending = ''; hb.hidden = true;
+    highlight(a, txt); getSelection()?.removeAllRanges();
+    if (b.dataset.h === 'note') toNotes(a, txt);
+    else if (b.dataset.h === 'card') cardSheet(a, txt);
+    else toast('Zakreślono 🖍️ – dotknij, żeby dodać do notatek lub fiszek');
+  };
+  const keep = e => e.preventDefault(); /* tapping the bar must not clear the selection first */
+  document.addEventListener('selectionchange', onSel);
+  hb.addEventListener('pointerdown', keep); hb.addEventListener('mousedown', keep); hb.addEventListener('click', act);
+  return () => {
+    document.removeEventListener('selectionchange', onSel); clearTimeout(t); hb.hidden = true;
+    hb.removeEventListener('pointerdown', keep); hb.removeEventListener('mousedown', keep); hb.removeEventListener('click', act);
+  };
+}
+
 let stopScroll = null;
 async function viewArticle(id) {
   header({title: 'Artykuł', back: true, aa: true}); tab('');
@@ -171,9 +275,11 @@ async function viewArticle(id) {
     + listBox('🩺 Co to zmienia w praktyce', a.practice) + listBox('⚠️ Bezpieczeństwo', a.safety) + '</section>'
     + `<button class="btn${done ? ' done' : ''}" id="readBtn">${done ? '✓ Przeczytane – cofnij oznaczenie' : '✓ Oznacz jako przeczytane'}</button>`
     + (store.settings().quiz ? '<section class="card quiz" id="quiz"></section>' : '')
+    + `<section class="card rate" id="rate">${rateHtml(a.id)}</section>`
     + `<section class="card notes"><h2>📝 Moje notatki</h2><textarea id="note" rows="4" `
     + `placeholder="Co chcesz zapamiętać? Co sprawdzić na oddziale?">${esc(store.noteOf(a.id))}</textarea>`
-    + `<p class="mini" id="noteSt">Zapisuje się samo.</p></section>`
+    + `<p class="mini" id="noteSt">Zapisuje się samo. 🖍️ Zaznacz zdanie w tekście, żeby je zakreślić, dodać tutaj albo zrobić z niego fiszkę.</p>`
+    + `<div id="myCards">${myCardsHtml(a.id)}</div></section>`
     + `<section class="cite"><p><b>Źródło:</b> ${esc(src.citation || '')}</p><p><b>Licencja:</b> `
     + `<a href="${esc(a.license?.url || '#')}" target="_blank" rel="noopener">${esc(a.license?.name || '')}</a>. ${rich(a.license?.changes || '')}</p>`
     + `<p>Tłumaczenie przygotowała AI (Claude). Przy dawkach leków i decyzjach klinicznych sprawdzaj ChPL i aktualne wytyczne.</p></section>`;
@@ -200,6 +306,18 @@ async function viewArticle(id) {
   });
   const note = $('#note');
   note.addEventListener('input', () => { store.setNote(a.id, note.value); $('#noteSt').textContent = 'Zapisano ✓'; });
+  wireRate(a.id); wireMyCards(a.id);
+  /* 🖍️ highlights, then 📖 glossary (so a highlight never splits a term) */
+  const prose = $('#prose');
+  applyMarks(prose, store.hlOf(a.id));
+  const dict = {...GLOSS, ...(a.gloss || {})};
+  for (const el of [$('.art-head .why', app), $('.note.warn', app), prose, $('.sum', app)]) if (el) annotate(el, a.gloss || {});
+  const onTap = e => {
+    const g = e.target.closest('.gl'); if (g) { e.preventDefault(); glossSheet(g.dataset.g, dict); return; }
+    const m = e.target.closest('mark.hl'); if (m && !selectedIn(prose)) markSheet(a, m.dataset.hl);
+  };
+  app.addEventListener('click', onTap);
+  const stopSel = wireSelection(a, prose), stopTap = () => app.removeEventListener('click', onTap);
   /* reading progress: the bar at the top + where to continue next time */
   const bar = $('#bar'), fill = $('#bar i'); bar.hidden = false;
   const pos = store.posOf(a.id);
@@ -207,7 +325,7 @@ async function viewArticle(id) {
   requestAnimationFrame(() => { if (pos > 0.03 && pos < 0.98) { scrollTo(0, pos * total()); toast('Wracasz tam, gdzie skończyłeś'); } else scrollTo(0, 0); });
   const onScroll = () => { const f = Math.min(1, scrollY / total()); fill.style.width = (f * 100).toFixed(1) + '%'; store.setPos(a.id, f); };
   addEventListener('scroll', onScroll, {passive: true});
-  stopScroll = () => { removeEventListener('scroll', onScroll); bar.hidden = true; fill.style.width = '0'; };
+  stopScroll = () => { removeEventListener('scroll', onScroll); bar.hidden = true; fill.style.width = '0'; stopSel(); stopTap(); };
 }
 
 /* ---------- Archiwum ---------- */
@@ -226,7 +344,7 @@ async function viewArchive() {
   const hit = a => !q || norm([a.title, a.titleOrig, a.why, domain(a.domain).name, store.noteOf(a.id)].join(' ')).includes(q);
   const shown = all.filter(a => pick(a) && hit(a));
   app.innerHTML = `<div class="search"><span>🔎</span><input type="search" id="q" placeholder="Szukaj: tytuł, temat, notatka…" `
-    + `value="${esc(query)}" aria-label="Szukaj w archiwum"></div><div class="seg" role="toolbar">${F.map(([k, l]) => `<button data-f="${k}" aria-pressed="${filt === k}">${esc(l)}</button>`).join('')}</div>`
+    + `value="${esc(query)}" aria-label="Szukaj w archiwum"></div><a class="card cloudtip" href="#/slowniczek">📖 <span><b>Słowniczek</b> – skróty i terminy z artykułów</span> ›</a><div class="seg" role="toolbar">${F.map(([k, l]) => `<button data-f="${k}" aria-pressed="${filt === k}">${esc(l)}</button>`).join('')}</div>`
     + (shown.length ? `<section class="card">${shown.map(rowOf).join('')}</section>`
       : '<section class="card empty"><div class="big">🗂️</div><p>Nic tu jeszcze nie ma.</p></section>')
     + `<p class="mini" style="text-align:center">${all.length} ${plural(all.length, 'artykuł', 'artykuły', 'artykułów')} · przeczytane: `
@@ -273,7 +391,8 @@ async function viewProgress() {
     + (qz.length ? `<p style="margin:0 0 4px">Quizy: <b>${qz.length}</b> · najlepsze wyniki łącznie: <b>${qs}/${qt}</b> (${Math.round(qs / qt * 100)}%)</p>`
       : '<p class="mini" style="margin:0 0 4px">Po każdym artykule czeka 5 pytań – tu zobaczysz wyniki.</p>')
     + `<p style="margin:0">Fiszki: <b>${cards.length}</b> · dobrze utrwalone (≥ 2 tygodnie): <b>${learned}</b></p>`
-    + `<a class="btn soft" href="#/quiz-tygodnia">📆 Quiz z bieżącego tygodnia</a></section>`;
+    + `<a class="btn soft" href="#/quiz-tygodnia">📆 Quiz z bieżącego tygodnia</a></section>`
+    + '<a class="btn soft" href="#/tydzien">📊 Podsumowanie tygodnia</a><a class="btn soft" href="#/slowniczek">📖 Słowniczek skrótów</a>';
 }
 
 /* ---------- Powtórki (fiszki) ---------- */
@@ -285,9 +404,10 @@ async function viewReview() {
       + `<p>Fiszki z przeczytanych artykułów wracają po 1, 3, 7, 14, 30 i 60 dniach.</p><a class="btn soft" href="#/">Wróć do Dziś</a></section>`;
     return;
   }
-  const arts = {};
-  for (const k of keys) { const {id} = parse(k); if (!arts[id]) arts[id] = await article(id).catch(() => null); }
-  const cards = keys.map(k => ({k, ...parse(k)})).filter(x => arts[x.id]?.cards?.[x.i]);
+  const arts = {}, mine = store.data().mine, idx = Object.fromEntries((await list()).map(m => [m.id, m]));
+  for (const k of keys) { if (k.startsWith('mine#')) continue; const {id} = parse(k); if (!arts[id]) arts[id] = await article(id).catch(() => null); }
+  const cards = keys.map(k => k.startsWith('mine#') ? (mine[k] ? {k, own: mine[k]} : null) : {k, ...parse(k)})
+    .filter(x => x && (x.own || arts[x.id]?.cards?.[x.i]));
   let n = 0, ok = 0;
   const show = () => {
     if (n >= cards.length) {
@@ -295,10 +415,13 @@ async function viewReview() {
         + `<p>Pamiętałeś ${ok} z ${cards.length}. Te, których nie pamiętałeś, wrócą jutro.</p><a class="btn" href="#/">Wróć do Dziś</a></section>`;
       checkBadges(); return;
     }
-    const x = cards[n], a = arts[x.id], c = a.cards[x.i], dm = domain(a.domain), box = store.data().cards[x.k]?.box || 0;
+    const x = cards[n], a = x.own ? (idx[x.own.art] || {id: x.own.art, title: 'artykuł', domain: 'poz'}) : arts[x.id];
+    const c = x.own || a.cards[x.i], dm = domain(a.domain), box = store.data().cards[x.k]?.box || 0;
     app.innerHTML = `<div class="revtop"><span>${n + 1} / ${cards.length}</span><span class="gbar"><i style="width:${n / cards.length * 100}%"></i></span></div>`
       + `<section class="card flash" style="--h:${dm.hue}"><span class="chip dom" style="--h:${dm.hue}">${dm.icon} ${esc(dm.name)}</span>`
-      + `<p class="front">${rich(c.front)}</p><div id="ans" hidden><hr><p class="backt">${rich(c.back)}</p>`
+      + (x.own ? ' <span class="chip">🃏 Twoja fiszka</span>' : '')
+      + `<p class="front">${x.own ? esc(c.front) : rich(c.front)}</p><div id="ans" hidden><hr>`
+      + `<p class="backt">${x.own ? esc(c.back).replace(/\n/g, '<br>') : rich(c.back)}</p>`
       + `<p class="mini">z artykułu: <a href="#/a/${encodeURIComponent(a.id)}">${esc(a.title)}</a></p></div>`
       + `<button class="btn soft" id="reveal">Pokaż odpowiedź</button><div class="grade" id="grade" hidden>`
       + `<button class="btn no" data-ok="0">😕 Nie pamiętam<small>wróci jutro</small></button>`
@@ -330,6 +453,73 @@ async function viewWeekQuiz() {
   app.innerHTML = '<section class="card quiz" id="wq"></section>';
   quizCard($('#wq'), {id: 'week-' + w.mon, quiz: Q.slice(0, 12)}, () => checkBadges(),
     {title: '📆 Quiz z tygodnia', prev: d.weekQuiz[w.mon] || null, save: (sc, t) => store.saveWeekQuiz(w.mon, sc, t)});
+}
+
+/* ---------- 📊 Podsumowanie tygodnia ---------- */
+const DAYS_LONG = ['niedziela', 'poniedziałek', 'wtorek', 'środa', 'czwartek', 'piątek', 'sobota'];
+const delta = (a, b) => a === b ? '<small class="dl">= bez zmian</small>'
+  : `<small class="dl ${a > b ? 'up' : 'down'}">${a > b ? '▲' : '▼'} ${Math.abs(a - b)}</small>`;
+async function viewWeek(mon) {
+  header({title: '📊 Podsumowanie tygodnia', back: true}); tab('');
+  const all = await list(), d = store.data(), day = today(), cur = monday(day);
+  mon = /^\d{4}-\d{2}-\d{2}$/.test(mon || '') ? monday(mon) : cur;
+  if (mon > cur) mon = cur;
+  const w = weekStats(d, all, mon), p = weekStats(d, all, addDays(mon, -7)), hist = lastWeeks(d, mon, 6);
+  const goal = d.settings.goalWeek || 5, mx = Math.max(10, ...w.days.map(x => x.min));
+  const range = `${plDate(mon, {day: 'numeric', month: 'short'})} – ${plDate(addDays(mon, 6), {day: 'numeric', month: 'short'})}`;
+  const bars = w.days.map(x => {
+    const tip = `${DAYS_LONG[weekday(x.d)]}: ${x.min} min, ${x.n} ${plural(x.n, 'artykuł', 'artykuły', 'artykułów')}, ${x.rev} ${plural(x.rev, 'fiszka', 'fiszki', 'fiszek')}`;
+    return `<button class="wb${x.d === day ? ' now' : ''}" data-tip="${esc(tip)}" aria-label="${esc(tip)}" style="--v:${x.min / mx}">`
+      + `<span class="bv">${x.min || ''}</span><i></i><span class="bl">${DAYS_SHORT[weekday(x.d)]}</span></button>`;
+  }).join('');
+  const hm = Math.max(goal, ...hist.map(x => x.n), 1);
+  const wbars = hist.map(x => {
+    const tip = `tydzień od ${plDate(x.mon, {day: 'numeric', month: 'short'})}: ${x.n} ${plural(x.n, 'artykuł', 'artykuły', 'artykułów')}`;
+    return `<button class="wb${x.mon === mon ? ' now' : ' past'}" data-tip="${esc(tip)}" aria-label="${esc(tip)}" style="--v:${x.n / hm}">`
+      + `<span class="bv">${x.n || ''}</span><i></i><span class="bl">${esc(plDate(x.mon, {day: 'numeric', month: 'numeric'}))}</span></button>`;
+  }).join('');
+  const fields = Object.entries(w.fields).sort((a, b) => b[1] - a[1])
+    .map(([id, n]) => { const x = domain(id); return `<span class="chip dom" style="--h:${x.hue}">${x.icon} ${esc(x.name)} · ${n}</span>`; }).join('');
+  const msg = !w.read ? 'Ten tydzień był spokojny – nic straconego. Zacznij od jednego krótkiego artykułu 🌱'
+    : w.read >= goal ? `Cel tygodnia osiągnięty (${w.read}/${goal}) – świetna robota! 🎉`
+      : `Przeczytane ${w.read} z ${goal}. ${mon === cur ? 'Jeszcze możesz dobić do celu 💪' : 'Następny tydzień będzie lepszy 💪'}`;
+  app.innerHTML = `<div class="wnav"><a class="hb" href="#/tydzien/${addDays(mon, -7)}" aria-label="Poprzedni tydzień">‹</a>`
+    + `<b>${esc(range)}</b>${mon < cur ? `<a class="hb" href="#/tydzien/${addDays(mon, 7)}" aria-label="Następny tydzień">›</a>` : '<span></span>'}</div>`
+    + `<section class="card"><p style="margin:0">${msg}</p></section>`
+    + `<div class="stats"><div class="stat"><b>${w.read}</b><small>${plural(w.read, 'artykuł', 'artykuły', 'artykułów')}</small>${delta(w.read, p.read)}</div>`
+    + `<div class="stat"><b>${w.min}</b><small>minut lektury</small>${delta(w.min, p.min)}</div>`
+    + `<div class="stat"><b>${w.rev}</b><small>powtórzonych fiszek</small>${delta(w.rev, p.rev)}</div></div>`
+    + '<p class="mini center" style="margin:-6px 0 0">▲▼ – zmiana wobec poprzedniego tygodnia</p>'
+    + `<section class="card"><h2 class="ch">⏱️ Minuty lektury dzień po dniu</h2><div class="wchart">${bars}</div>`
+    + `<p class="mini wtip" id="tip1">Dotknij słupka, żeby zobaczyć szczegóły.</p></section>`
+    + `<section class="card"><h2 class="ch">📚 Artykuły w ostatnich 6 tygodniach</h2><div class="wchart six" style="--g:${goal / hm}">`
+    + `<span class="goal-line"><em>cel ${goal}</em></span>${wbars}</div><p class="mini wtip" id="tip2">Linia przerywana = Twój cel tygodniowy.</p></section>`
+    + `<section class="card"><h2 class="ch">🧩 Quizy</h2><p style="margin:0">${w.quizPct === null ? 'W tym tygodniu bez quizów po artykułach.'
+      : `Średni wynik quizów po artykułach: <b>${w.quizPct}%</b>${p.quizPct !== null ? ` (tydzień wcześniej: ${p.quizPct}%)` : ''}.`}</p>`
+    + `<p style="margin:6px 0 0">Quiz z tygodnia: ${w.weekQuiz ? `<b>${w.weekQuiz.best}/${w.weekQuiz.total}</b>` : 'jeszcze nie'}</p>`
+    + (mon === cur ? '<a class="btn soft" href="#/quiz-tygodnia">📆 Quiz z tygodnia</a>' : '') + '</section>'
+    + (fields ? `<section class="card"><h2 class="ch">🗂️ Dziedziny w tym tygodniu</h2><div class="chips">${fields}</div></section>` : '');
+  $$('.wchart', app).forEach((ch, i) => $$('.wb', ch).forEach(b => b.addEventListener('click', () => {
+    $$('.wb', ch).forEach(x => x.classList.toggle('sel', x === b)); $('#tip' + (i + 1)).textContent = b.dataset.tip;
+  })));
+}
+
+/* ---------- 📖 Słowniczek ---------- */
+let gq = '';
+function viewGlossary() {
+  header({title: '📖 Słowniczek', back: true}); tab('');
+  const keys = Object.keys(GLOSS).sort((a, b) => a.localeCompare(b, 'pl', {sensitivity: 'base'}));
+  const draw = () => {
+    const q = norm(gq.trim());
+    const hits = keys.filter(k => !q || norm(k + ' ' + GLOSS[k]).includes(q));
+    $('#gl').innerHTML = hits.length ? hits.map(k => `<div class="gi"><b>${esc(k)}</b><span>${esc(GLOSS[k])}</span></div>`).join('')
+      : '<p class="mini">Nie ma takiego hasła. Napisz do Claude, co dodać 🙂</p>';
+  };
+  app.innerHTML = `<div class="search"><span>🔎</span><input type="search" id="gq" placeholder="Szukaj skrótu lub słowa…" value="${esc(gq)}" `
+    + `aria-label="Szukaj w słowniczku"></div><section class="card glist" id="gl"></section>`
+    + `<p class="mini center">${keys.length} haseł · w artykułach skróty są podkreślone kropkami – dotknij, żeby zobaczyć wyjaśnienie.</p>`;
+  draw();
+  $('#gq').addEventListener('input', e => { gq = e.target.value; draw(); });
 }
 
 /* ---------- Ustawienia ---------- */
@@ -486,6 +676,8 @@ async function route() {
       else if (h === '/postepy') await viewProgress();
       else if (h === '/powtorki') await viewReview();
       else if (h === '/quiz-tygodnia') await viewWeekQuiz();
+      else if (h.startsWith('/tydzien')) await viewWeek(h.slice(9));
+      else if (h === '/slowniczek') viewGlossary();
       else if (h === '/ustawienia') viewSettings();
       else await viewHome(); }
   } catch (e) {
