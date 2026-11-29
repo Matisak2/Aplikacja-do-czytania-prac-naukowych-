@@ -1,6 +1,42 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "articles": [
+  {
+   "id": "2026-12-05-ostre-nadcisnienie-wewnatrzczaszkowe",
+   "date": "2026-12-05",
+   "kind": "podstawy",
+   "domain": "neurologia",
+   "minutes": 20,
+   "long": false,
+   "lek": true,
+   "title": "Ostre nadciśnienie wewnątrzczaszkowe – rozpoznanie i pierwsze godziny leczenia",
+   "titleOrig": "Initial Diagnosis and Management of Acutely Elevated Intracranial Pressure",
+   "why": "Pacjent nieprzytomny, z rozszerzoną źrenicą, a Ty jeszcze nie wiesz, czy to uraz, krwotok czy guz. Ten przegląd daje **prosty, uniwersalny schemat na pierwsze minuty**: ułożenie 30°, prawidłowe parametry życiowe, bezpieczna intubacja „neuroprotekcyjna”, sól hipertoniczna lub mannitol i krótka hiperwentylacja – oraz czego **nie** robić (sterydy „na wszelki wypadek”, lidokaina dożylnie). Przydatne na SOR, na dyżurze i na LEK."
+  },
+  {
+   "id": "2026-12-04-zatorowosc-plucna-posredniego-ryzyka",
+   "date": "2026-12-04",
+   "kind": "podstawy",
+   "domain": "pulmonologia",
+   "minutes": 20,
+   "long": false,
+   "lek": true,
+   "title": "Zatorowość płucna pośredniego ryzyka – rozpoznanie, stratyfikacja i leczenie",
+   "titleOrig": "Intermediate-Risk Pulmonary Embolism: A Review of Contemporary Diagnosis, Risk Stratification and Management",
+   "why": "Pacjent z zatorowością płucną, który ma **prawidłowe ciśnienie**, ale przeciążoną prawą komorę, to najtrudniejsza grupa: większość wyzdrowieje na samej heparynie, a część nagle się zdekompensuje. Ten przegląd porządkuje, jak liczyć **PESI/sPESI**, kiedy patrzeć na **RV/LV** i troponinę, co naprawdę wykazało badanie **PEITHO** i dlaczego nie podajemy rutynowo trombolizy. Na LEK – pewniak."
+  },
+  {
+   "id": "2026-12-03-nawracajace-zum-u-kobiet",
+   "date": "2026-12-03",
+   "kind": "nowosci",
+   "domain": "poz",
+   "minutes": 19,
+   "long": false,
+   "lek": true,
+   "title": "Nawracające zakażenia układu moczowego u kobiet – co nowego (NICE 2024)",
+   "titleOrig": "Update to the management of recurrent urinary tract infections in women aged 16 years and older",
+   "why": "Nawracające ZUM to jedna z najczęstszych spraw w gabinecie POZ – i jedno z głównych źródeł niepotrzebnych antybiotyków. Nowe zalecenia NICE każą działać **stopniowo**: najpierw nawodnienie i samoopieka, potem **estrogen dopochwowy** i **hipuran metenaminy**, a dopiero na końcu antybiotyk – najlepiej jednorazowo po czynniku wyzwalającym. Do tego jasno: **kiedy szukać raka pęcherza**."
+  },
   {
    "id": "2026-12-02-wodoroweglan-sodu-ostra-kwasica",
    "date": "2026-12-02",
