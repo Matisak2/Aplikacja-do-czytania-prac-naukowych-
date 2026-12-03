@@ -1,0 +1,823 @@
+{
+  "id": "2026-12-10-cukrzyca-a-zakazenia",
+  "date": "2026-12-10",
+  "kind": "podstawy",
+  "domain": "zakazne",
+  "minutes": 33,
+  "minutesFull": 40,
+  "long": false,
+  "lek": true,
+  "title": "Cukrzyca a zakażenia – od bakteriurii po mukormykozę: co rozpoznać, jak leczyć, jak zapobiegać",
+  "titleOrig": "Diabetes Mellitus and Infectious Diseases: Current Evidence and Clinical Implications",
+  "why": "Co drugi pacjent na internie czy chirurgii ma cukrzycę – a zakażenia są u niego częstsze, cięższe i bywają **nietypowe** (rozedmowe odmiedniczkowe zapalenie nerek, złośliwe zapalenie ucha, mukormykoza, ropień wątroby z Klebsiella). Przegląd zbiera je w jednym miejscu razem z praktycznymi zasadami: **stopa cukrzycowa** (klasyfikacja i antybiotyki), **glikemia na OIT**, **bezobjawowa bakteriuria** i **szczepienia**.",
+  "scope": {
+    "full": true,
+    "text": "Pełne tłumaczenie całej pracy (bez bibliografii), z Tabelami 1–3 i opisem Ryc. 1. Dane epidemiologiczne i patofizjologia mają skondensowane omówienie, a pełne tłumaczenie pod przyciskiem. Ryc. „Key figure” (graficzne streszczenie) pominięta – jej treść powtarza „Najważniejsze”."
+  },
+  "readerNotes": [
+    "Autorzy są z Korei – część danych (np. zapalenie powięzi, gruźlica, kolumna szczepień „w Korei”) dotyczy populacji azjatyckiej. W Polsce szczepienia sprawdź w aktualnym Programie Szczepień Ochronnych i komunikatach GIS – zakres refundacji bywa inny niż w Korei.",
+    "Czas leczenia zakażeń stopy: w tekście „1–2 tygodnie” dla umiarkowanych i ciężkich, a w Tabeli 2 „2–4 tygodnie” dla umiarkowanych. Aktualne wytyczne IWGDF/IDSA 2023 zalecają 1–2 tygodnie dla zakażeń skóry i tkanek miękkich (dłużej przy powolnej poprawie lub ciężkim niedokrwieniu).",
+    "Tabela 2 łączy klasyfikację IWGDF/IDSA z przykładami leków; wybór antybiotyku w Polsce opieraj na lokalnej oporności (np. rekomendacje NPOA).",
+    "W akapicie o patogenach stopy oryginał ma urwane zdanie („Hyperglycemic tissues foster increased.”) – w tłumaczeniu zaznaczono.",
+    "W tekście jest pomyłka zapisu: „OR 3,6%” dla HCV – to iloraz szans 3,6 (bez procentów). Wartość „HBV 95% CI 1,2–2,13” podano jak w oryginale.",
+    "Cele glikemii: 7,8–10 mmol/l = 140–180 mg/dl (w Polsce glikemię podaje się zwykle w mg/dl). NICE-SUGAR: większa śmiertelność 90-dniowa przy intensywnej kontroli.",
+    "Deferazyroks: badanie z randomizacją (DEFEAT Mucor) wykazało większą śmiertelność – nie stosuje się go rutynowo."
+  ],
+  "source": {
+    "authors": "Taeeun Kim, Sang-Ho Choi",
+    "journal": "Diabetes & Metabolism Journal",
+    "year": 2025,
+    "doi": "10.4093/dmj.2025.0508",
+    "pmid": "40859782",
+    "pmcid": "PMC12436038",
+    "citation": "Kim T, Choi SH. Diabetes Mellitus and Infectious Diseases: Current Evidence and Clinical Implications. Diabetes Metab J. 2025;49(5):915-933. doi:10.4093/dmj.2025.0508"
+  },
+  "license": {
+    "name": "CC BY-NC 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "changes": "Zmiany: tłumaczenie na język polski; skondensowane omówienia rozdziałów o epidemiologii i patofizjologii (pełne tłumaczenie obok); tabele przetłumaczone i uporządkowane; ryciny opisane słownie; pominięcie bibliografii i numerów odnośników; dodanie podsumowania, uwag dla czytelnika, pytań i fiszek."
+  },
+  "blocks": [
+    {
+      "t": "h",
+      "pl": "Najważniejsze",
+      "en": "Highlights"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "Cukrzyca wiąże się z **1,5–4-krotnie** większym ryzykiem częstych i ciężkich zakażeń.",
+        "Hiperglikemia upośledza obronę gospodarza; angiopatia i neuropatia zwiększają podatność.",
+        "Spektrum kliniczne obejmuje od częstych zakażeń układu moczowego po zagrażającą życiu mukormykozę nosowo-oczodołową.",
+        "Leczenie wymaga dopasowanej kontroli glikemii, racjonalnej antybiotykoterapii i dbałości o bezpieczeństwo leków.",
+        "Profilaktyka wymaga pełnych szczepień oraz regularnej kontroli stóp z odciążaniem."
+      ],
+      "en": [
+        "Diabetes confers a 1.5– to 4-fold higher risk of common and severe infections.",
+        "Hyperglycemia impairs host defenses; vasculopathy and neuropathy raise vulnerability.",
+        "Clinical spectrum spans common UTI to life-threatening rhino-orbital mucormycosis.",
+        "Management adds tailored glycemic control, stewardship and drug-safety issues.",
+        "Prevention needs comprehensive vaccination and foot surveillance with off-loading."
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Wprowadzenie",
+      "en": "Introduction"
+    },
+    {
+      "t": "p",
+      "pl": "W 2024 r. na świecie cukrzycę miało szacunkowo **588,7 mln** dorosłych (w wieku 20–79 lat), a do 2050 r. liczba ta ma wzrosnąć do 852,5 mln. W regionie Zachodniego Pacyfiku Republika Korei zajmuje piąte miejsce pod względem bezwzględnej liczby chorych. Ok. **45%** chorych na cukrzycę pozostaje nierozpoznanych, a u znacznej części rozpoznanych kontrola glikemii jest niewystarczająca.",
+      "en": "In 2024, an estimated 588.7 million adults (aged 20 to 79 years) worldwide had diabetes mellitus, and this number is projected to increase to 852.5 million by 2050 [1]. In the Western Pacific Region, the Republic of Korea ranks fifth in the absolute number of the affected adults. Moreover, approximately 45% of people with diabetes remain undiagnosed, and suboptimal glycemic control persists in a substantial proportion of those already diagnosed [1]."
+    },
+    {
+      "t": "p",
+      "pl": "Jak zauważył Frederick Banting w wykładzie noblowskim w 1923 r.: „Insulina nie leczy cukrzycy – jest terapią”, co podkreśla, że samo obniżanie glikemii nie usuwa odległych powikłań. Przez stulecie po odkryciu insuliny nastąpił ogromny postęp farmakoterapii i technologii leczenia cukrzycy. Nadal jednak nie w pełni rozumiemy związek cukrzycy z zakażeniami i nie wiadomo, czy nowoczesna opieka diabetologiczna zmniejszyła ryzyko ciężkich zakażeń. Na przykład wpływ długoterminowej kontroli glikemii (mierzonej hemoglobiną glikowaną, HbA1c) na podatność na zakażenia i ich przebieg pozostaje sporny, zwłaszcza u osób starszych.",
+      "en": "As Frederick Banting famously noted in his 1923 Nobel lecture, ‘Insulin is not a cure for diabetes; it is a treatment,’ underscoring that glucose-lowering therapy alone does not eliminate long-term complications. Over the past century, the discovery of insulin has been accompanied by major advances in pharmacotherapy and diabetes-management technologies. Nevertheless, gaps remain in our understanding of the relationship between diabetes and infection, and it is not yet clear whether modern diabetes care has reduced the risk of a serious infection. For example, the effect of long-term glycemic control (as measured by glycosylated hemoglobin [HbA1c]) on susceptibility to infectious diseases and on clinical outcomes remains controversial, particularly among older adults [2]."
+    },
+    {
+      "t": "p",
+      "pl": "Cukrzycę i choroby zakaźne łączy **zależność dwukierunkowa**. Cukrzyca predysponuje do wielu zakażeń, które nadal powodują dużą chorobowość i śmiertelność. Z kolei niektóre zakażenia mogą wywołać cukrzycę lub nasilić zaburzenia glikemii. Na przykład zakażenia enterowirusowe w dzieciństwie wiąże się z wyzwoleniem autoimmunologicznego niszczenia komórek β i cukrzycy typu 1 (T1DM), a nowe dane sugerują, że zakażenia u dorosłych – przede wszystkim SARS-CoV-2 – mogą wywołać nową cukrzycę typu 2 (T2DM). Pandemia COVID-19 odnowiła zainteresowanie tą złożoną zależnością. Ponadto niektóre zakażenia i ich leczenie (np. HIV i terapia przeciwretrowirusowa) prawdopodobnie zwiększają późniejsze ryzyko cukrzycy.",
+      "en": "Diabetes and infectious diseases are linked by a bidirectional relationship. Diabetes is a predisposing factor in many infections, which continue to cause substantial morbidity and mortality. Conversely, certain infections can precipitate diabetes or exacerbate glycemic dysregulation [3,4]. For example, enteroviral infections in childhood have been implicated in triggering autoimmune β-cell destruction and type 1 diabetes mellitus (T1DM) [5], while emerging evidence has suggested that adult infections, most notably severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), may precipitate new-onset type 2 diabetes mellitus (T2DM) [6,7]. Indeed, the coronavirus disease 2019 (COVID-19) pandemic has reignited interest in this complex relationship. Moreover, some infections and their treatments (such as human immunodeficiency virus [HIV] and antiretroviral therapy) likely increase the subsequent risk of developing diabetes [8,9]."
+    },
+    {
+      "t": "p",
+      "pl": "Chorzy na cukrzycę częściej i ciężej niż populacja ogólna przechodzą częste zakażenia: zakażenia układu moczowego (ZUM), zakażenia skóry i tkanek miękkich (ang. _skin and soft tissue infection_, SSTI), zapalenie kości i szpiku, ropień wątroby i gruźlicę. Są też szczególnie podatni na pewne agresywne zakażenia: **złośliwe zapalenie ucha zewnętrznego**, **mukormykozę nosowo-oczodołowo-mózgową** i **rozedmowe ZUM** (Tabela 1). Znajomość tych związków jest kluczowa dla wczesnego rozpoznania i właściwego leczenia.",
+      "en": "People with diabetes experience common infectious diseases, such as urinary tract infection (UTI), skin and soft tissue infection (SSTI), osteomyelitis, liver abscess, and tuberculosis (TB), more frequently and with greater severity than the general population does. They are also uniquely predisposed to certain aggressive infections, including malignant otitis externa, rhino-orbital-cerebral mucormycosis, and emphysematous UTIs (Table 1) [2]. Therefore, awareness of these associations is essential for early recognition and appropriate management."
+    },
+    {
+      "t": "p",
+      "pl": "Przegląd opisuje mechanizmy, przez które cukrzyca zwiększa ryzyko i ciężkość zakażeń, podsumowuje epidemiologię najważniejszych zakażeń u chorych na cukrzycę oraz przedstawia zasady leczenia i profilaktyki, w tym szczepień.",
+      "en": "This review describes the mechanisms by which diabetes increases the infection risk and severity, summarize the epidemiology of key infections in diabetic populations, and outline the principles of treatment and prevention, including vaccination strategies."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 1. Zakażenia związane z cukrzycą",
+      "head": [
+        "Kategoria (znaczenie kliniczne)",
+        "Przykłady"
+      ],
+      "rows": [
+        [
+          "Zakażenia częste – występują częściej i ciężej niż w populacji ogólnej",
+          "Zakażenie układu moczowego; zakażenie skóry i tkanek miękkich; pozaszpitalne zapalenie płuc; zakażenie kości i stawów; ropień wątroby; zakażenie miejsca operowanego; gruźlica"
+        ],
+        [
+          "Zakażenia rzadkie, ale agresywne – niemal wyłącznie u chorych na cukrzycę",
+          "Mukormykoza nosowo-mózgowa; złośliwe zapalenie ucha zewnętrznego; zakażona stopa cukrzycowa; zapalenie wszystkich błon gałki ocznej; zgorzel Fourniera"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Wpływ cukrzycy na ryzyko i przebieg zakażeń – najważniejsze",
+      "en": "Impact of diabetes on the risks and outcomes of infectious diseases – keynotes"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "Chorzy na cukrzycę mają 2–4-krotnie większe ryzyko hospitalizacji z powodu zakażenia i do 1,5-krotnie większe ryzyko zakażeń leczonych ambulatoryjnie.",
+        "Największy względny wzrost dotyczy ZUM, zapalenia kości i szpiku oraz zakażeń stopy cukrzycowej; zwiększona jest też podatność na kilka wirusów.",
+        "W krajach o niskim i średnim dochodzie, gdzie cukrzyca jest dziś najczęstsza, wyraźnie zwiększa ryzyko zakażeń endemicznych – zwłaszcza gruźlicy, melioidozy i inwazyjnych zakażeń S. aureus.",
+        "Badania populacyjne pokazują, że cukrzyca znacznie zwiększa liczbę hospitalizacji, przyjęć na OIT i zgonów z powodu zakażeń – zwłaszcza ropnia wątroby, SSTI, zakażeń OUN oraz kości i stawów.",
+        "Zła kontrola glikemii (wysokie HbA1c), dłuższy czas trwania cukrzycy i choroby współistniejące dodatkowo zwiększają ryzyko i ciężkość zakażeń; śmiertelność z powodu zakażeń pozostaje zwiększona mimo postępów w leczeniu cukrzycy."
+      ],
+      "en": [
+        "People with diabetes experience a 2- to 4-fold higher risk of infection-related hospitalization and up to a 1.5-fold higher risk of infections managed in outpatient settings.",
+        "The greatest site-specific relative increases occur in UTI, osteomyelitis and diabetic foot infection; susceptibility to several viral pathogens is also heightened.",
+        "In low-and middle-income countries, where diabetes is now most prevalent, it markedly amplifies the risk of endemic infections—notably tuberculosis, melioidosis and invasive S. aureus disease.",
+        "Population-based studies show that diabetes substantially increases infection-related hospitalization, ICU admission, and mortality—particularly for pyogenic liver abscess, skin and soft tissue infection, central nervous system infection, and bone and joint infection.",
+        "Poor glycemic control (elevated HbA1c), longer diabetes duration, and comorbidities further amplify infection risk and severity; infection-related mortality remains elevated despite advances in diabetes care."
+      ]
+    },
+    {
+      "t": "more",
+      "title": "Wpływ cukrzycy na ryzyko i przebieg zakażeń – dane epidemiologiczne",
+      "sum": "Holenderska kohorta 7000 chorych: zakażenia dolnych dróg oddechowych – aOR 1,42 (T1DM) i 1,32 (T2DM), ZUM – aOR 1,96 i 1,24 (vs nadciśnienie bez cukrzycy). Ryzyko hospitalizacji z powodu zakażeń 2–4-krotne, zakażeń ambulatoryjnych do 1,5-krotne; w USA 10% wizyt chorych na cukrzycę na SOR to zakażenia, a hospitalizacja jest 2 razy częstsza. Ryzyko według narządu: nerki 3,0–4,9 ×, kości 4,4–15,7 ×, stopa 6,0–14,7 ×. Wirusy (metaanaliza): SARS-CoV-2 OR 10,8, HCV 3,6, HHV-8 2,7, grypa H1N1 2,1, HBV 1,6, HSV-1 1,5.\n\nW krajach o niskim i średnim dochodzie cukrzyca 3-krotnie zwiększa ryzyko gruźlicy (jeden z 5 czynników ryzyka obok ubóstwa, niedożywienia, palenia i HIV), odpowiada za > 50% melioidozy (ryzyko 12 ×) i zwiększa ryzyko inwazyjnych zakażeń S. aureus.\n\nKorea (66 426 chorych vs 132 852 kontroli): hospitalizacje – ropień wątroby aIRR 10,17, zakażenia OUN 8,72, SSTI inne niż cellulitis 3,52; OIT/zgon – SSTI 11,75, OUN 5,25, kości i stawy 4,78. Gruźlica (4,4 mln osób, 8 lat): zapadalność 0,6%, HR 1,48, rośnie z czasem trwania cukrzycy.\n\nŚmiertelność (97 kohort, 820 900 chorych): ogólna RR 1,80, z zakażeń (bez zapalenia płuc) 2,39, z zapalenia płuc 1,65. Wielka Brytania: hospitalizacje IRR 3,71 (T1DM) i 1,88 (T2DM), zgony z zakażeń 7,72 i 1,92. Australia (T1DM): zgony z zapalenia płuc 5,8 ×, zapalenia kości 29,6 ×, sepsy 9,9 ×. Mimo lepszej kontroli cukrzycy liczba hospitalizacji z powodu zakażeń nie spadła; wpływ intensywnej kontroli glikemii jest niejasny.",
+      "min": 4,
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Przyczynowy związek cukrzycy z chorobami zakaźnymi wykazano w wielu dużych badaniach kohortowych. W prospektywnej holenderskiej kohorcie 7000 chorych na cukrzycę obserwowanych przez rok T1DM i T2DM wiązały się niezależnie z większą szansą zakażeń dolnych dróg oddechowych (T1DM: skorygowany iloraz szans, aOR 1,42; 95% CI 0,96–2,08; T2DM: aOR 1,32; 95% CI 1,13–1,53) i ZUM (T1DM: aOR 1,96; 95% CI 1,49–2,58; T2DM: aOR 1,24; 95% CI 1,10–1,39) w porównaniu z grupą kontrolną z nadciśnieniem bez cukrzycy. Większość populacyjnych badań kohortowych wykazała **2–4-krotnie** większe ryzyko hospitalizacji z powodu zakażenia i do **1,5-krotnie** większe ryzyko zakażeń leczonych ambulatoryjnie. Badanie z USA oszacowało, że 10% wizyt chorych na cukrzycę na SOR wiąże się z zakażeniem, a ci chorzy dwukrotnie częściej niż osoby bez cukrzycy wymagają hospitalizacji z powodu zakażenia.",
+          "en": "The causal association between diabetes mellitus and infectious diseases has been demonstrated in multiple large-scale cohort studies. In a prospective Dutch cohort of 7,000 patients with diabetes followed for 1 year, T1DM and T2DM are independently associated with increased odds of lower respiratory tract infections (T1DM: adjusted odds ratio [aOR] 1.42; 95% confidence interval [CI], 0.96 to 2.08; and T2DM: aOR, 1.32; 95% CI, 1.13 to 1.53) and UTIs (T1DM: aOR, 1.96; 95% CI, 1.49 to 2.58; and T2DM: aOR, 1.24; 95% CI, 1.10 to 1.39) compared with those of control patients who had hypertension without diabetes [10]. Most population-based cohort studies have reported a 2- to 4-fold increased risk of infection-related hospitalization and up to a 1.5-fold increased risk of infection presenting in an outpatient setting [11-13]. A study in the United States has estimated that 10% of emergency department visits by patients with diabetes are infection-related, and these patients are twice as likely to require hospitalization for infection as non-diabetic patients [14]."
+        },
+        {
+          "t": "p",
+          "pl": "Według umiejscowienia największe jest ryzyko zakażenia nerek (3,0–4,9-krotnie), zapalenia kości i szpiku (4,4–15,7-krotnie) i zakażenia stopy (6,0–14,7-krotnie). Chorzy na cukrzycę częściej mają też zapalenie płuc, SSTI, zakażenie miejsca operowanego i sepsę. Niedawna metaanaliza badań kliniczno-kontrolnych i kohortowych wykazała, że cukrzyca nieautoimmunologiczna wiąże się z większą podatnością na kilka wirusów, zwłaszcza SARS-CoV-2 (iloraz szans, OR 10,8; 95% CI 10,3–11,4), HCV (OR 3,6; 95% CI 2,7–4,9), ludzki herpeswirus 8 (OR 2,7; 95% CI 1,3–5,4), wirus grypy A H1N1 (OR 2,1; 95% CI 1,7–2,5), HBV (OR 1,6; 95% CI 1,2–2,13) i HSV-1 (OR 1,5; 95% CI 1,1–2,0).",
+          "en": "By infection site, the risks are most pronounced for kidney infection (3.0- to 4.9-fold), osteomyelitis (4.4- to 15.7-fold), and foot infection (6.0- to 14.7-fold) [11,15-17]. Pneumonia, SSTI, surgical site infection, and general sepsis also occur more frequently in patients with diabetes. A recent meta-analysis of case-control and cohort studies has revealed non-autoimmune diabetes is associated with increased susceptibility to several viral pathogens, especially SARS-CoV-2 (odds ratio [OR], 10.8; 95% CI, 10.3 to 11.4), hepatitis C virus (OR, 3.6%; 95% CI, 2.7 to 4.9), human herpes virus 8 (OR, 2.7; 95% CI, 1.3 to 5.4), influenza A virus subtype H1N1 (OR, 2.1; 95% CI, 1.7 to 2.5), hepatitis B virus (OR, 1.6; 95% CI, 1.2 to 2.13), and herpes simplex virus type 1 (OR, 1.5; 95% CI, 1.1 to 2.0) [18]."
+        },
+        {
+          "t": "p",
+          "pl": "Na świecie cukrzyca dominuje obecnie w krajach o niskim i średnim dochodzie, gdzie **trzykrotnie zwiększa ryzyko gruźlicy** – jest jednym z pięciu czynników ryzyka gruźlicy obok ubóstwa, niedożywienia, palenia i zakażenia HIV. Odpowiada za ponad połowę przypadków melioidozy, wywoływanej przez Gram-ujemną pałeczkę _Burkholderia pseudomallei_ (ryzyko 12-krotnie większe). Jest też dobrze znanym czynnikiem ryzyka inwazyjnych zakażeń _Staphylococcus aureus_, w tym tropikalnego ropnego zapalenia mięśni.",
+          "en": "Globally, diabetes now predominates in low-and middle-income countries [1], where it increases the risk of TB by 3-fold [19]; consequently, it is one of the five risk factors, along with poverty, undernutrition, smoking, and HIV infection [20]. It accounts for more than half of melioidosis cases, which is caused by the Gram-negative bacterium Burkholderia pseudomallei with a 12-fold increased risk [21]. It is also a well-established risk factor for invasive Staphylococcus aureus infection, including tropical pyomyositis [22]."
+        },
+        {
+          "t": "p",
+          "pl": "W kohorcie koreańskiego Narodowego Funduszu Ubezpieczeń Zdrowotnych (66 426 osób z cukrzycą i 132 852 osoby bez cukrzycy dobrane wiekiem, płcią i regionem) cukrzyca wiązała się z większym ryzykiem niemal wszystkich rodzajów zakażeń. Skorygowane współczynniki częstości (aIRR) hospitalizacji z powodu zakażeń były największe dla **ropnia wątroby** (aIRR 10,17; 95% CI 7,04–14,67), następnie zakażeń ośrodkowego układu nerwowego (aIRR 8,72; 95% CI 6,64–11,45) i SSTI innych niż zapalenie tkanki łącznej (aIRR 3,52; 95% CI 3,23–3,88). Chorzy na cukrzycę mieli też większe ryzyko przyjęcia na OIT i zgonu z powodu SSTI (aIRR 11,75; 95% CI 7,32–18,86), zakażeń OUN (aIRR 5,25; 95% CI 3,53–7,79) i zakażeń kości i stawów (aIRR 4,78; 95% CI 3,09–7,39). Inne populacyjne badanie kohortowe przeanalizowało 8 lat obserwacji 4 443 177 osób poddanych badaniom przesiewowym w ramach Narodowego Funduszu, by ocenić ryzyko gruźlicy u osób z cukrzycą. Zapadalność na czynną gruźlicę wyniosła 0,6%, a osoby z cukrzycą miały skorygowany iloraz ryzyka (HR) 1,48 (95% CI 1,42–1,53); zapadalność rosła wraz z czasem trwania cukrzycy.",
+          "en": "In a South Korean National Health Insurance Service cohort of 66,426 individuals with diabetes and 132,852 age-sex-region matched non-diabetes controls, diabetes is associated with a greater risk of almost all the types of infections compared with non-diabetes controls [23]. For example, the adjusted incidence rate ratios (aIRR) of infection-related hospitalizations are the highest for liver abscess (aIRR, 10.17; 95% CI, 7.04 to 14.67), followed by central nervous system infections (aIRR, 8.72; 95% CI, 6.64 to 11.45) and SSTIs other than cellulitis (aIRR, 3.52; 95% CI, 3.23 to 3.88). Patients with diabetes also exhibited increased risk of intensive care unit (ICU) admission and mortality due to SSTIs (aIRR, 11.75; 95% CI, 7.32 to 18.86), central nervous system infection (aIRR, 5.25; 95% CI, 3.53 to 7.79), and bone and joint infections (aIRR, 4.78; 95% CI, 3.09 to 7.39). Another population-based cohort study has analyzed 8 years of follow-up data from 4,443,177 people who underwent health screening under the National Health Insurance to assess the risk of developing TB in participants with diabetes. Overall, the incidence of active TB is 0.6%, and individuals with diabetes exhibit an adjusted hazard ratio of 1.48 (95% CI, 1.42 to 1.53). Furthermore, the incidence increases progressively with the prolonged duration of diabetes."
+        },
+        {
+          "t": "p",
+          "pl": "Meta-epidemiologiczny przegląd 97 prospektywnych kohort (820 900 osób z cukrzycą) wykazał łączne ryzyko względne (RR) zgonu z jakiejkolwiek przyczyny 1,80 (95% CI 1,71–1,90) w porównaniu z osobami bez cukrzycy. Zwiększona jest śmiertelność z powodu zakażeń (bez zapalenia płuc: RR 2,39; 95% CI 1,95–2,93) i z powodu zapalenia płuc (RR 1,65; 95% CI 1,45–1,92). W brytyjskich danych z podstawowej opieki zdrowotnej (102 493 chorych w wieku 40–89 lat) IRR hospitalizacji z powodu zakażeń wyniosły 3,71 (95% CI 3,27–4,21) w T1DM i 1,88 (95% CI 1,83–1,92) w T2DM. Odpowiednie ryzyko zgonu z powodu zakażenia było większe 7,72-krotnie (95% CI 4,47–13,33) w T1DM i 1,92-krotnie (95% CI 1,75–2,1) w T2DM. Australijska kohorta wykazała u chorych z T1DM 5,8-krotny wzrost zgonów z powodu zapalenia płuc, 29,6-krotny z powodu zapalenia kości i szpiku i 9,9-krotny z powodu sepsy.",
+          "en": "A meta-epidemiological review of 97 prospective cohorts comprising 820,900 people with diabetes has reported a pooled relative risk (RR) of all-cause mortality of 1.80 (95% CI, 1.71 to 1.90) compared with that of individuals without diabetes. Infection-related mortality (excluding pneumonia: RR, 2.39; 95% CI, 1.95 to 2.93) and pneumonia-specific mortality (RR, 1.65; 95% CI, 1.45 to 1.92) increase [24]. In United Kingdom primary care data on 102,493 patients aged 40 to 89 years, the IRRs for infection-related hospitalization are 3.71 (95% CI, 3.27 to 4.21) and 1.88 (95% CI, 1.83 to 1.92) for T1DM and T2DM, respectively. The corresponding increased risks of death from infection were 7.72 (95% CI, 4.47 to 13.33) for T1DM and 1.92 (95% CI, 1.75 to 2.1) for T2DM [25]. An Australian cohort has shown a 5.8-fold increase in pneumonia death, 29.6-fold increase in osteomyelitis, and 9.9-fold increase in sepsis among patients with T1DM [26]."
+        },
+        {
+          "t": "p",
+          "pl": "Mimo poprawy kontroli glikemii i zmniejszenia częstości powikłań makro- i mikronaczyniowych odsetek hospitalizacji z powodu zakażeń przez ostatnie dwie dekady pozostawał stały lub się wahał. Wyższe HbA1c wiąże się z tendencją do cięższych zakażeń, zwłaszcza gruźlicy i zakażeń nerek, ale wpływ intensywniejszej kontroli glikemii na ryzyko zakażeń pozostaje niejasny i wymaga dalszych badań.",
+          "en": "Despite improvements in glycemic control and reductions in macrovascular and microvascular complications, the rates of infection-related hospitalization have remained stable or fluctuated over the past two decades [2,11,15,27,28]. Although higher HbA1c levels show a tendency toward more severe infections, particularly TB and renal infection, the potential of more intensive glycemic control on infection risk remains unclear and warrants further investigation."
+        }
+      ]
+    },
+    {
+      "t": "more",
+      "title": "Patofizjologia: dlaczego chorzy na cukrzycę częściej chorują",
+      "sum": "**Hiperglikemia** jest pożywką dla bakterii, nasila przyleganie i biofilm (np. w stopie cukrzycowej). Ryzyko rośnie stopniowo z HbA1c: przy HbA1c 6–7% hospitalizacje z powodu zakażeń o 41% częstsze niż bez cukrzycy, przy HbA1c ≥ 11% – prawie 5 razy (IRR 4,70). Zła kontrola odpowiada za 46% zakażeń kości i stawów, 26% zapaleń wsierdzia, 24% gruźlicy, 21% sepsy, 17% hospitalizacji i 16% zgonów z powodu zakażeń.\n\n**Odporność wrodzona:** słabsza chemotaksja neutrofilów, mniejszy wychwyt glukozy przez GLUT1 → mniej NADPH, reaktywnych form tlenu i NO; zmieniony C3 – gorsza opsonizacja; spontaniczne NET i apoptoza; uszkodzone bariery skóry i śluzówek; słabsze komórki NK. **Odporność nabyta:** gorsza prezentacja antygenu, mniej Th1/Th2/Th17 – gorsze usuwanie patogenów wewnątrzkomórkowych (gruźlica) i słabsza odpowiedź na szczepienia.\n\n**Mikroangiopatia i neuropatia:** niedotlenienie (nisza dla beztlenowców), gorsze dostarczanie komórek i antybiotyków, wolne gojenie; brak czucia ochronnego i niezauważone urazy; neuropatia autonomiczna – zaburzenia motoryki i niedożywienie. **S. aureus:** częstsza kolonizacja nosa i owrzodzeń, także MRSA (glikacja macierzy ułatwia przyleganie). **Inne:** więcej antybiotyków (recepty w zakażeniach dróg oddechowych +60%, ZUM +15% w latach 1995–2003) → więcej oporności; częstsze hospitalizacje, cewniki, przewlekła choroba nerek i dializy.",
+      "min": 6,
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Cukrzyca polega głównie na zaburzeniu sygnalizacji insulinowej z powodu niedoboru insuliny (T1DM) lub insulinooporności (T2DM). T2DM stanowi ok. 90% przypadków cukrzycy, a na jej rozwój wpływają główne czynniki ryzyka: otyłość, siedzący tryb życia, dieta wysokokaloryczna i starzenie się populacji. Prawidłowa sygnalizacja insulinowa podtrzymuje podstawowe procesy komórkowe: wychwyt i metabolizm glukozy, syntezę makrocząsteczek i proliferację komórek. Skutki cukrzycy wykraczają więc poza zaburzenia metaboliczne – pojawiają się liczne powikłania, w tym choroby naczyń, neuropatia, miopatia i rozregulowanie odpowiedzi immunologicznej. Mechanizmy większej podatności chorych na cukrzycę na zakażenia są więc złożone i wieloczynnikowe (Ryc. 1).",
+          "en": "Diabetes mellitus is mainly characterized by impaired insulin signaling cascades caused by insufficient insulin production (T1DM) or insulin resistance (T2DM). T2DM accounts for approximately 90% of all diabetes cases, and its development are influenced by primary risk factors, namely, obesity, sedentary lifestyles, high-caloric diets, and population aging [29-31]. Functional insulin signaling maintains essential cellular processes, including glucose uptake and metabolism, biomacromolecule synthesis, and cell proliferation. As such, the repercussions of diabetes extend beyond metabolic disturbances; consequently, numerous health complications, including vascular diseases, neuropathy, myopathy, and dysregulated immune responses, occur [32-34]. Therefore, the mechanisms contributing to the increased susceptibility to infections among patients with diabetes are complex and multifactorial (Fig. 1)."
+        },
+        {
+          "t": "h3",
+          "pl": "Hiperglikemia",
+          "en": "Hyperglycemia"
+        },
+        {
+          "t": "p",
+          "pl": "Przewlekła hiperglikemia, cecha niekontrolowanej cukrzycy, zmienia lokalne środowisko w miejscu zakażenia, sprzyjając namnażaniu drobnoustrojów i ich zjadliwości. Duże stężenie glukozy w tkankach jest obfitym źródłem węgla dla wielu patogenów – zwiększa się liczba bakterii, a kluczowe zachowania zjadliwości, jak przyleganie do powierzchni i tworzenie biofilmu, ulegają nasileniu, co sprzyja przewlekłości zakażenia i tolerancji antybiotyków. Na przykład w zakażeniach stopy cukrzycowej wielogatunkowe biofilmy uczestniczą w metabolicznym „karmieniu krzyżowym” i adaptacjach fenotypowych, które dodatkowo utrudniają eradykację.",
+          "en": "Chronic hyperglycemia, the hallmark of uncontrolled diabetes, alters the local nutrient milieu at infection sites; as a result, it creates an environment that favors microbial proliferation and enhanced virulence. Increased glucose concentrations in tissues serve as an abundant carbon source for many pathogens; consequently, bacterial burden increases, and key virulence behaviors such as surface adherence and biofilm formation become triggered, and contribute to chronicity and antibiotic tolerance [12,35-37]. For example, in diabetic foot infections, polymicrobial biofilms are involved in metabolic cross-feeding and phenotypic adaptations that further hinder eradication [38]."
+        },
+        {
+          "t": "p",
+          "pl": "Kliniczne skutki hiperglikemii wykraczają poza te mechanizmy. Duża angielska kohorta z podstawowej opieki zdrowotnej wykazała stopniowy wzrost ryzyka zakażeń wraz z pogarszaniem się kontroli glikemii: częstość hospitalizacji z powodu zakażeń u chorych z „optymalną” kontrolą (HbA1c 6–7%) była o **41%** większa niż u osób bez cukrzycy (IRR 1,41; 95% CI 1,36–1,47), a u chorych ze złą kontrolą (HbA1c ≥ 11%) – prawie **5-krotnie** większa (IRR 4,70; 95% CI 4,24–5,21). Frakcja przypisana złej kontroli glikemii (w porównaniu z optymalną) jest szczególnie duża dla ciężkich zakażeń: kości i stawów (46%), zapalenia wsierdzia (26%), gruźlicy (24%), sepsy (21%); duża jest też dla ogółu hospitalizacji z powodu zakażeń (17%) i zgonów (16%).",
+          "en": "The clinical consequences of hyperglycemia extend beyond these mechanistic insights. A large English primary care cohort demonstrated a graded rise in infection risk as glycemic control worsens; that is, the rate of infection-related hospitalization (IRR, 1.41; 95% CI, 1.36 to 1.47) of patients with ‘optimal’ control (HbA1c 6%–7%) is 41% higher than that of nondiabetic individuals; conversely, patients with poor control (HbA1c ≥11%) experience a nearly 5-fold increased risk (IRR, 4.70; 95% CI, 4.24 to 5.21). The attributable fraction of poor glycemic control (versus optimal control) is particularly high for serious infections, including bone and joint infections (46%), endocarditis (26%), TB (24%), sepsis (21%); it is also high for overall infection-related hospitalization (17%) and mortality (16%) [34]."
+        },
+        {
+          "t": "h3",
+          "pl": "Upośledzona odporność",
+          "en": "Impaired immune function"
+        },
+        {
+          "t": "p",
+          "pl": "Obrona przed czynnikami zakaźnymi obejmuje bariery (nieuszkodzoną skórę i błony śluzowe), odporność komórkową i humoralną, wytwarzanie cytokin i chemokin oraz reaktywnych form tlenu. Prawidłowa odpowiedź wymaga koordynacji tych elementów, która w cukrzycy może być zaburzona.",
+          "en": "The maintenance of host defenses against infectious agents includes barrier defenses (e.g., intact skin and mucosal surfaces), cellular and humoral immunity, cytokine and chemokine production, and reactive oxygen species production. An adequate host immune response requires the appropriate coordination of these factors, which may change in diabetes cases."
+        },
+        {
+          "t": "h3",
+          "pl": "Upośledzona funkcja komórek odporności wrodzonej",
+          "en": "Impaired innate immune cell function"
+        },
+        {
+          "t": "p",
+          "pl": "Obrona wrodzona jest w cukrzycy upośledzona przez wiele powiązanych mechanizmów, m.in. zaburzenia migracji i chemotaksji komórek odporności wrodzonej. Neutrofile – pierwsza linia obrony i główne komórki usuwające bakterie – u chorych na cukrzycę wykazują **słabszą chemotaksję**. Przewlekła hiperglikemia i zmieniona sygnalizacja metaboliczna zaburzają też metaboliczne przeprogramowanie neutrofilów, monocytów i makrofagów, niezbędne do fagocytozy. Komórki te wychwytują mniej glukozy przez transporter GLUT1, przez co zmniejsza się wytwarzanie NADPH, reaktywnych form tlenu i tlenku azotu.",
+          "en": "Innate host defense becomes compromised in patients with diabetes through multiple interrelated mechanisms. Because of diabetes, the ability of innate immune cells to respond to infection is compromised through migratory and chemotactic mechanisms [39-41]. Neutrophils are the first responders and primary mediators of clearing invading bacteria. Neutrophils from patients with diabetes display reduced chemotaxis compared with non-diabetic individuals [39-41]. Furthermore, chronic hyperglycemia and altered metabolic signaling disrupt the metabolic reprogramming of neutrophils, monocytes, and macrophages, which are normally required for phagocytosis. These cells exhibit a reduced glucose uptake mediated by glucose transporter 1 (GLUT1); as a result, the production of nicotinamide adenine dinucleotide phosphate (NADPH), reactive oxygen species, and nitric oxide decrease [42,43]."
+        },
+        {
+          "t": "p",
+          "pl": "Upośledzone jest też działanie dopełniacza. Cukrzyca i hiperglikemia są stanami przewlekłego zapalenia z aktywacją wielu elementów odporności wrodzonej i zwiększonym wytwarzaniem cytokin prozapalnych. Choć stężenia C3 i C4 we krwi mogą być zwiększone, hiperglikemia zmienia strukturę C3 i hamuje opsonizację przez C3b oraz tworzenie kompleksu atakującego błonę, co osłabia kontrolę zakażeń bakteryjnych. Zwiększony wyjściowy stres oksydacyjny sprzyja spontanicznemu tworzeniu zewnątrzkomórkowych pułapek neutrofilowych (NET) i apoptozie, nasilając zapalenie i uszkodzenie tkanek bez skutecznego usuwania drobnoustrojów.",
+          "en": "Similarly, complement function is compromised. Diabetes and hyperglycemia represent chronic inflammation states associated with the activation of several components of the innate immune system and the increased production of several proinflammatory cytokines [44]. Although circulating C3 and C4 levels may be increased, hyperglycemia alters the C3 structure and inhibits C3b-mediated opsonization and membrane attack complex formation; consequently, the immune control of bacterial infection is inhibited. In addition, increased baseline oxidative stress promotes spontaneous neutrophil extracellular trap formation and apoptosis; thus, it exacerbates inflammation and tissue injury without effective microbial clearance [45-47]."
+        },
+        {
+          "t": "p",
+          "pl": "Osłabione są też bariery. Hiperglikemia narusza integralność nabłonka skóry i błon śluzowych, zwiększając podatność na owrzodzenia stopy cukrzycowej i zakażenia jelitowe. Zmniejsza się też cytotoksyczność komórek NK, zwłaszcza w długotrwałej T1DM, co dodatkowo utrudnia wczesne usuwanie drobnoustrojów.",
+          "en": "Barrier defenses further weaken. Hyperglycemia disrupts skin and mucosal epithelial integrity, increasing susceptibility to diabetic foot ulcers and enteric infections [48]. Natural killer (NK) cell cytotoxicity also diminishes, especially in long-standing T1DM [49], further compromising early microbial clearance."
+        },
+        {
+          "t": "h3",
+          "pl": "Rozregulowana odporność nabyta",
+          "en": "Dysregulated adaptive immunity"
+        },
+        {
+          "t": "p",
+          "pl": "Odporność nabyta jest w cukrzycy osłabiona przez upośledzoną rekrutację i funkcję komórek prezentujących antygen; zmniejsza się namnażanie subpopulacji limfocytów pomocniczych (Th1, Th2, Th17) i wytwarzanie cytokin swoistych dla patogenu. Upośledza to usuwanie patogenów wewnątrzkomórkowych przez limfocyty i **zmniejsza odpowiedź na szczepienia**, przyczyniając się do większej częstości i ciężkości zakażeń, takich jak gruźlica, u osób ze złą kontrolą glikemii.",
+          "en": "Adaptive immunity is attenuated in patients with diabetes through impaired antigen-presenting cell recruitment and function; as a result, the expansion of T helper subsets (Th1, Th2, and Th17 lymphocytes) is reduced, the pathogen-specific cytokine production is decreased. This defect undermines the lymphocyte-mediated clearance of intracellular pathogens and diminishes vaccine responsiveness; thus, it contributes to the increased incidence and severity of infections such as TB in individuals with poor glycemic control [50]."
+        },
+        {
+          "t": "h3",
+          "pl": "Mikroangiopatia, neuropatia i upośledzone gojenie ran",
+          "en": "Microangiopathy, neuropathy, and impaired wound healing"
+        },
+        {
+          "t": "p",
+          "pl": "Cukrzyca wywołuje dysfunkcję śródbłonka przez stres oksydacyjny, dyslipidemię oraz upośledzoną angiogenezę i rozszerzanie naczyń, co prowadzi do uszkodzenia mikrokrążenia i niedotlenienia tkanek. Niedokrwienie osłabia zależne od tlenu zabijanie bakterii przez leukocyty i tworzy niszę dla drobnoustrojów mikroaerofilnych i beztlenowych. Mikroangiopatia utrudnia też dotarcie komórek odpornościowych i antybiotyków do zakażonych tkanek. Ponadto opóźnione gojenie ran predysponuje do SSTI, zwłaszcza owrzodzeń stopy cukrzycowej.",
+          "en": "Diabetes induces endothelial dysfunction through oxidative stress, dyslipidemia, and impaired angiogenesis and vasodilation, resulting in microvascular damage and tissue hypoxia [51]. This ischemia diminishes oxygen-dependent bacterial killing by leukocytes; thus, it creates a favorable niche for microaerophilic and anaerobic organisms. Concurrent microangiopathy also impairs the delivery of immune cells and antimicrobial agents to infected tissues, further compromising infection control [52]. In addition, delayed wound healing in patients with diabetes predisposes them to SSTIs, particularly diabetic foot ulcers [53]."
+        },
+        {
+          "t": "p",
+          "pl": "Obwodowa neuropatia czuciowa zwiększa ryzyko niezauważonych urazów i owrzodzeń, upośledzając czucie ochronne i przepływ krwi w skórze. Neuropatia autonomiczna zaburza motorykę przewodu pokarmowego, co może prowadzić do niedożywienia i wtórnych zaburzeń odporności.",
+          "en": "Peripheral sensory neuropathy increases the risk of unnoticed trauma and ulcer formation by impairing protective sensation and cutaneous blood flow. Similarly, autonomic neuropathy disrupts gastrointestinal motility, which may cause malnutrition and secondary immune dysfunction."
+        },
+        {
+          "t": "h3",
+          "pl": "Nasilona kolonizacja S. aureus",
+          "en": "Enhanced colonization of S. aureus"
+        },
+        {
+          "t": "p",
+          "pl": "Patogeny chętnie wykorzystujące glukozę – _S. aureus_, paciorkowce i enterokoki – korzystają z hiperglikemii. Przedsionek nosa i uszkodzona skóra (np. owrzodzenia stopy) są u chorych na cukrzycę znacznie częściej skolonizowane przez _S. aureus_ niż u osób zdrowych. Przewlekła hiperglikemia sprzyja nieenzymatycznej glikacji białek macierzy zewnątrzkomórkowej, co ułatwia przyleganie bakterii; mikroangiopatia i neuropatia dodatkowo osłabiają ich usuwanie, łącznie sprzyjając utrwalonemu nosicielstwu. W tej populacji częstsza jest też kolonizacja **MRSA**.",
+          "en": "Preferentially glucose‐utilizing bacterial pathogens, such as S. aureus, streptococci, and enterococci, exploit the hyperglycemic milieu in patients with diabetes [12,34-36,54]. Anterior nares and compromised skin sites (e.g., diabetic foot ulcers) exhibit markedly higher S. aureus colonization rates in people with diabetes than in healthy individuals. Mechanistically, chronic hyperglycemia promotes the nonenzymatic glycation of extracellular matrix proteins, thereby enhancing bacterial adhesion; concomitant microangiopathy and neuropathy further impair innate clearance, collectively facilitating persistent carriage. Notably, the prevalence of methicillin‐resistant S. aureus colonization is also increased in this population [55,56]."
+        },
+        {
+          "t": "h3",
+          "pl": "Inne czynniki",
+          "en": "Other contributory factors"
+        },
+        {
+          "t": "p",
+          "pl": "Ekspozycja na antybiotyki jest u chorych na cukrzycę znacznie większa niż u osób zdrowych; w latach 1995–2003 liczba recept z powodu zakażeń dolnych dróg oddechowych i ZUM wzrosła odpowiednio o 60% i 15%. Wraz z większym zużyciem antybiotyków przybyło zakażeń bakteriami wielolekoopornymi, także w owrzodzeniach stopy cukrzycowej. Środowisko zakażenia w cukrzycy – duże stężenie glukozy, upośledzone usuwanie drobnoustrojów i powtarzana ekspozycja na antybiotyki – sprzyja selekcji szczepów tolerancyjnych i opornych. Problem może nasilać związana z cukrzycą immunosupresja, bo oporne drobnoustroje łatwiej się zadomawiają i szerzą.",
+          "en": "Antibiotic exposure is substantially greater in patients with diabetes than in healthy individuals; in 1995 to 2003, the prescription rates for lower respiratory tract infections and UTIs increased by 60% and 15%, respectively [57]. With this increased antibiotic use, multidrug-resistant bacterial infections, including those complicating diabetic foot ulcers, have increased [58,59]. The diabetic infection microenvironment characterized by high glucose, impaired immune clearance, and recurrent antimicrobial exposure favors the selection of tolerant and resistant strains. Moreover, this problem may be exacerbated by diabetes-associated immune suppression because of resistant organisms that establish and propagate more readily."
+        },
+        {
+          "t": "p",
+          "pl": "Chorzy na cukrzycę częściej niż osoby bez cukrzycy są hospitalizowani z powodu różnych chorób współistniejących, co zwiększa ich kontakt ze środowiskiem szpitalnym. Procedury inwazyjne, takie jak cewnikowanie żył centralnych i pęcherza moczowego, dodatkowo zwiększają ryzyko zakażeń związanych z opieką zdrowotną. Progresja nefropatii cukrzycowej do przewlekłej choroby nerek pogłębia immunosupresję, a rozpoczęcie dializ jeszcze bardziej zwiększa podatność na zakażenia.",
+          "en": "People with diabetes are hospitalized more frequently than non-diabetic individuals for a various comorbid conditions, thereby increasing their exposure to the nosocomial environment. Invasive procedures, such as central venous catheterization and urinary catheterization, further increase the risk of healthcare-associated infections. The progression of diabetic nephropathy to chronic kidney disease induces additional immunosuppression, and dialysis initiation further heightens susceptibility to infection."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Zakażenia u chorych na cukrzycę – cechy szczególne",
+      "en": "Characteristics of infectious diseases in patients with diabetes mellitus"
+    },
+    {
+      "t": "h3",
+      "pl": "Zakażenia układu moczowego",
+      "en": "Uti"
+    },
+    {
+      "t": "p",
+      "pl": "Chorzy na cukrzycę mają większe ryzyko ZUM na każdym poziomie ciężkości: od bezobjawowej bakteriurii, przez zapalenie pęcherza i ostre odmiedniczkowe zapalenie nerek, po ropień nerki i okołonerkowy oraz zagrażające życiu rozedmowe zapalenie pęcherza i nerek. Cukromocz tworzy bogate w składniki odżywcze środowisko dla uropatogenów – _Escherichia coli_, _Klebsiella pneumoniae_, _Enterococcus faecalis_ i paciorkowców grupy B – sprzyjając ich wzrostowi i utrzymywaniu się w drogach moczowych. Uropatogenne _E. coli_ wykorzystuje gromadzące się w hiperglikemii na powierzchni nabłonka końcowe produkty zaawansowanej glikacji jako alternatywne receptory fimbrii typu 1 – nasila to przyleganie, inwazję komórek nabłonka pęcherza i tworzenie wewnątrzkomórkowych skupisk bakterii. Ryzyko zwiększa neuropatia autonomiczna, upośledzając odruchy wypieracza i czucie pęcherzowe, co prowadzi do zastoju moczu, większego zalegania i odpływu pęcherzowo-moczowodowego. Częstsze są zakażenia grzybicze (zwłaszcza kandyduria) i ZUM wywołane przez drobnoustroje inne niż _E. coli_. Stosowanie inhibitorów SGLT2 wiąże się z większym ryzykiem zakażeń narządów płciowych, ale nie wydaje się istotnie zwiększać częstości ZUM.",
+      "en": "People with diabetes have an increased risk of UTI at all levels of severity, from asymptomatic bacteriuria through cystitis and acute pyelonephritis to renal and perinephric abscess and lifethreatening emphysematous cystitis and pyelonephritis [60]. Glycosuria creates an abundant nutrient milieu for uropathogens such as Escherichia coli, Klebsiella pneumoniae, Enterococcus faecalis, and group B Streptococcus, promoting their growth and persistence in the urinary tract [61,62]. Uropathogenic E. coli exploits hyperglycemia‐induced accumulation of advanced glycation end products on urothelial surfaces as alternative receptors for type 1 pili; consequently, bacterial adhesion, bladder epithelial cells invasion, and intracellular bacterial community formation are enhanced [63-66]. These risks are complicated by autonomic neuropathy by impairing detrusor reflexes and bladder sensation; as a result, urinary stasis, increased residual volume, and vesicoureteric reflux occur [67]. Fungal infections, most notably candiduria, and UTIs caused by non‐E. coli organisms are more frequent in diabetes [60]. Although sodium-glucose cotransporter 2 (SGLT‐2) inhibitor use is related to an increased risk of genital infections, it does not appear to considerably affect UTI incidence [68]."
+    },
+    {
+      "t": "h3",
+      "pl": "Bezobjawowa bakteriuria",
+      "en": "Asymptomatic bacteriuria"
+    },
+    {
+      "t": "p",
+      "pl": "Bezobjawowa bakteriuria jest ok. **3–4 razy częstsza u kobiet** z cukrzycą niż bez niej; u mężczyzn z cukrzycą nie wykazano wzrostu. Znaczenie kliniczne jest jednak niepewne, bo leczenie przeciwdrobnoustrojowe nie zmniejsza progresji do objawowego ZUM ani odmiedniczkowego zapalenia nerek ani liczby hospitalizacji, a naraża na działania niepożądane antybiotyków. Dlatego **nie zaleca się rutynowych badań przesiewowych ani leczenia bezobjawowej bakteriurii** u chorych na cukrzycę.",
+      "en": "Asymptomatic bacteriuria is approximately 3- to 4-fold more prevalent in women with diabetes than in non‐diabetic women; conversely, no increase has been demonstrated in males with diabetes [69]. However, the clinical significance of this finding is uncertain because antimicrobial treatment neither reduces progression to symptomatic UTI or pyelonephritis nor decreases hospital admissions, and may expose patients to antibiotic-related adverse events [60,69]. Accordingly, the routine screening for and antimicrobial therapy of asymptomatic bacteriuria are not recommended for individuals with diabetes [70]."
+    },
+    {
+      "t": "h3",
+      "pl": "Zapalenie pęcherza i ostre odmiedniczkowe zapalenie nerek",
+      "en": "Cystitis and acute pyelonephritis"
+    },
+    {
+      "t": "p",
+      "pl": "Obraz kliniczny zapalenia pęcherza i ostrego odmiedniczkowego zapalenia nerek jest u chorych na cukrzycę podobny jak u osób bez cukrzycy. Częściej jednak występuje **obustronne** zajęcie nerek, a ryzyko bakteriemii jest ok. **4 razy** większe. Większe jest też ryzyko powikłań: ropnia nerki lub okołonerkowego i rozedmowego odmiedniczkowego zapalenia nerek. **Gorączka utrzymująca się > 72 h** powinna skłonić do poszukiwania tych powikłań – w USG nerek lub lepiej w tomografii komputerowej (TK).",
+      "en": "The clinical presentation of cystitis and acute pyelonephritis in patients with diabetes is similar to that in non-diabetic individuals. However, patients with diabetes more frequently develop bilateral renal involvement in acute pyelonephritis [71], and the risk of bacteremia is approximately four times higher [72]. They are also at an increased risk for complications such as renal or perinephric abscesses and emphysematous pyelonephritis [72]. Fever persisting beyond 72 hours should prompt investigations into such complications, and renal ultrasound or preferably computed tomography (CT) should be performed for definitive evaluation [73]."
+    },
+    {
+      "t": "h3",
+      "pl": "Rozedmowe zapalenie pęcherza moczowego",
+      "en": "Emphysematous cystitis"
+    },
+    {
+      "t": "p",
+      "pl": "Rozedmowe zapalenie pęcherza moczowego to rzadkie, ale niemal wyłącznie cukrzycowe powikłanie zakażenia dolnych dróg moczowych. Najczęstszym patogenem jest _E. coli_, choć odpowiadać mogą też _Enterobacter_, _Proteus_, _Klebsiella_ i _Candida_. Objawy często przypominają niepowikłane zapalenie pęcherza, ale **krwiomocz makroskopowy lub odchodzenie gazów z moczem (pneumaturia)** powinny wzbudzić podejrzenie. Rozpoznanie potwierdza uwidocznienie gazu w ścianie pęcherza w badaniu obrazowym. Część chorych zgłasza przewlekły dyskomfort w podbrzuszu. W przeciwieństwie do rozedmowego odmiedniczkowego zapalenia nerek rozedmowe zapalenie pęcherza zwykle ustępuje po samym leczeniu zachowawczym.",
+      "en": "Emphysematous cystitis is a rare but almost exclusively diabetic complication of lower UTI [74]. E. coli is the most common pathogen although Enterobacter, Proteus, Klebsiella, and Candida species may be responsible [75]. Clinical symptoms often resemble uncomplicated cystitis, but the presence of gross hematuria or pneumaturia should raise suspicion. Radiographic demonstration of gas within the bladder wall confirms the diagnosis. Some patients report chronic lower abdominal discomfort. Unlike emphysematous pyelonephritis, emphysematous cystitis generally responds to medical therapy alone [76]."
+    },
+    {
+      "t": "h3",
+      "pl": "Rozedmowe odmiedniczkowe zapalenie nerek",
+      "en": "Emphysematous pyelonephritis"
+    },
+    {
+      "t": "p",
+      "pl": "Rozedmowe odmiedniczkowe zapalenie nerek to martwicze powikłanie ostrego odmiedniczkowego zapalenia z gazem w układzie kielichowo-miedniczkowym, miąższu nerki i/lub tkankach okołonerkowych. **70–90%** przypadków dotyczy chorych na cukrzycę; dwukrotnie częściej chorują kobiety, a choroba wiąże się z niedrożnością dróg moczowych. Typowo występują wysoka gorączka, dreszcze, ból w okolicy lędźwiowej, nudności i wymioty; w badaniu można stwierdzić wyczuwalny opór w okolicy lędźwiowej lub trzeszczenia. _E. coli_ odpowiada za 50–75% przypadków; inne patogeny to _Klebsiella_, _Enterobacter_, _Proteus_, _Streptococcus_ i _Candida_. Mimo wytwarzania gazu bezwzględne beztlenowce nie są głównymi patogenami i **nie trzeba leczyć przeciw beztlenowcom**. Metodą diagnostyczną z wyboru jest **TK**, bo USG ma mniejszą czułość.",
+      "en": "Emphysematous pyelonephritis is a necrotizing complication of acute pyelonephritis characterized by gas formation in the renal collecting system, renal parenchyma, and/or perirenal tissues [77]. Approximately 70% to 90% of cases occur in patients with diabetes, with a 2-fold female predominance and an association with urinary tract obstruction [77,78]. Patients typically present with high fever, chills, flank pain, nausea, and vomiting; a palpable flank mass or crepitus may be noted on examination. E. coli accounts for 50% to 75% of cases; other implicated organisms include Klebsiella spp., Enterobacter spp., Proteus spp., Streptococcus spp., and Candida spp. [79]. Despite gas production, obligatory anaerobes are not primary pathogens, and anaerobic coverage is not required. CT is the diagnostic modality of choice because ultrasound has lower sensitivity [77]."
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "Gdy gaz ogranicza się do miedniczki nerkowej (rozedmowe zapalenie miedniczki), zwykle wystarczają odbarczenie niedrożności i antybiotyki.",
+        "Gdy zajęty jest miąższ nerki, oprócz antybiotyków należy wykonać drenaż przezskórny; rozległy gaz okołonerkowy lub brak poprawy może wymagać nefrektomii."
+      ],
+      "en": [
+        "When gas is confined to the renal pelvis (emphysematous pyelitis), obstruction relief and antibiotic therapy alone are usually sufficient.",
+        "When the renal parenchyma is affected, percutaneous drainage should be performed in addition to antibiotics treatment; extensive perirenal gas or failure to improve may require nephrectomy."
+      ]
+    },
+    {
+      "t": "h3",
+      "pl": "Zakażenia układu oddechowego: pozaszpitalne zapalenie płuc",
+      "en": "Community-acquired pneumonia"
+    },
+    {
+      "t": "p",
+      "pl": "Chorzy z T2DM mają **1,3–2,6-krotnie (ok. 1,5-krotnie)** większe ryzyko pozaszpitalnego zapalenia płuc niż osoby bez cukrzycy, rosnące wraz z gorszą kontrolą glikemii. Najczęstszym patogenem pozostaje _Streptococcus pneumoniae_, ale chorzy na cukrzycę częściej mają zapalenie płuc wywołane przez _S. aureus_ i bakterie Gram-ujemne, np. _K. pneumoniae_. W pneumokokowym zapaleniu płuc odsetek bakteriemii i zgonów jest u nich większy. Cukrzyca jest najczęstszym czynnikiem predysponującym do **ropniaka opłucnej**, w którym ważnymi patogenami są _Klebsiella_, paciorkowce, _S. aureus_ i beztlenowce.",
+      "en": "Patients with T2DM have a 1.3- to 2.6-fold (approximately 1.5-fold) higher risk of community-acquired pneumonia than non-diabetic individuals, and the risk increases with poorer glycemic control [11,15,80]. Although Streptococcus pneumoniae remains the most common pathogen, patients with diabetes more frequently develop pneumonia because of S. aureus and Gram-negative organisms such as K. pneumoniae. In cases of pneumococcal pneumonia, the rates of bacteremia and mortality of patients with diabetes are higher than those of non-diabetic patients. Diabetes is the most common underlying predisposing factor for thoracic empyema, in which Klebsiella spp., streptococci, S. aureus, and anaerobes are notable pathogens [81,82]."
+    },
+    {
+      "t": "h3",
+      "pl": "Grypa",
+      "en": "Influenza"
+    },
+    {
+      "t": "p",
+      "pl": "Grypa pozostaje jedną z głównych przyczyn zgonów na świecie – ok. **500 000** rocznie. Chorzy na cukrzycę mają wyraźnie większe ryzyko ciężkiego przebiegu: w metaanalizach rośnie prawdopodobieństwo hospitalizacji, wtórnego zapalenia płuc, leczenia na OIT lub wentylacji mechanicznej, a szansa ciężkiej choroby jest do 4 razy większa u młodych dorosłych (15–50 lat) z cukrzycą niż u rówieśników bez cukrzycy. Analizy populacyjne wykazały 3,7-krotnie większe korzystanie z opieki zdrowotnej z powodu grypy u chorych na cukrzycę w ostatnich sezonach.",
+      "en": "Influenza remains a leading cause of global mortality and accounts for approximately 500,000 deaths annually [83]. Individuals with diabetes are at a markedly increased risk of severe influenza‐related outcomes; meta‐analytic data show that the likelihood of hospitalization, secondary pneumonia, and the need for intensive care or mechanical ventilation increases, and the odds of severe disease are up to 4-fold greater in young adults (aged 15 to 50 years) with diabetes than in non-diabetic peers [84,85]. Population‐based analyses report a 3.7-fold increase in influenza-associated healthcare utilization among people with diabetes in recent seasons [86]."
+    },
+    {
+      "t": "p",
+      "pl": "Grypa i wtórne bakteryjne zapalenie płuc nasilają u chorych na cukrzycę stan prozakrzepowy i prozapalny, wywołując ostre zespoły wieńcowe, których ryzyko może utrzymywać się tygodnie–miesiące po zakażeniu. Śmiertelność z powodu grypy jest w populacji z cukrzycą istotnie większa, a cukrzyca jest niezależnym czynnikiem predykcyjnym zgonu wewnątrzszpitalnego z powodu grypy lub zapalenia płuc.",
+      "en": "Mechanistically, influenza, and subsequent bacterial pneumonia exacerbates a prothrombotic and proinflammatory milieu in patients with diabetes; they consequently cause acute coronary events that may persist for weeks to months post-infection. Moreover, mortality rates from influenza are significantly higher in diabetic populations than in healthy individuals, and the diabetic status has been identified as an independent predictor of in-hospital death due to influenza or pneumonia [87,88]."
+    },
+    {
+      "t": "h3",
+      "pl": "Zakażenia głowy i szyi: złośliwe zapalenie ucha zewnętrznego",
+      "en": "Malignant otitis externa"
+    },
+    {
+      "t": "p",
+      "pl": "Złośliwe zapalenie ucha zewnętrznego to zagrażające życiu zakażenie przewodu słuchowego zewnętrznego i podstawy czaszki, występujące głównie u **starszych chorych na cukrzycę**. W retrospektywnych danych kliniczno-kontrolnych 54,8% przypadków miało wcześniej cukrzycę wobec 13,9% dobranych kontroli (OR 7,50; 95% CI 6,22–9,03). W seriach przypadków 51–93% chorych ma cukrzycę, a większość badań dotyczy osób starszych ze źle kontrolowaną cukrzycą. W innej retrospektywnej serii 28 chorych przyjętych do ośrodka referencyjnego w latach 2000–2014 23 (82,1%) miało cukrzycę. Najczęściej izolowano **_Pseudomonas aeruginosa_** (13/28; 46,4%), następnie MRSA (10/28), _Enterobacter_ (3/28), _K. pneumoniae_ (2/28) i _Aspergillus fumigatus_ (2/28). Czynniki predysponujące: niedawna operacja ucha, płukanie przewodu słuchowego wodą i aparat słuchowy.",
+      "en": "Malignant otitis externa is a life-threatening infection of the external auditory canal and skull base, occurring predominantly in elderly patients with diabetes [89]. In a retrospective case-control data, 54.8% of malignant otitis externa cases have pre-existing diabetes versus 13.9% of matched controls (OR, 7.50; 95% CI, 6.22 to 9.03) [90]. A case series report has shown that 51% to 93% of patients with malignant otitis externa have diabetes, and most studies have focused on the elderly with poorly controlled diabetics [91]. In another retrospective series of 28 patients admitted to a tertiary care center between 2000 and 2014, 23 (82.1%) had diabetes. The results also showed that Pseudomonas aeruginosa was the most frequently isolated pathogen (13/28, 46.4%), followed by methicillin-resistant S. aureus (10/28), Enterobacter spp. (3/28), K. pneumoniae (2/28), and Aspergillus fumigatus (2/28) [92]. Predisposing factors include recent aural surgery, ear canal irrigation with water, and hearing aid use."
+    },
+    {
+      "t": "p",
+      "pl": "Klinicznie występują silny ból ucha, ropny wyciek, niedosłuch przewodzeniowy i tkliwość ściany przewodu. Zakażenie szerzy się przez połączenie kostno-chrzęstne, obejmując staw skroniowo-żuchwowy i podstawę czaszki i wywołując zapalenie kości; może sięgać opon, zatoki esowatej i mózgowia. Naciek otworu rylcowo-sutkowego powoduje **porażenie nerwu twarzowego w ok. 1/3** przypadków, a zajęcie innych otworów czaszki – deficyty kolejnych nerwów czaszkowych. Do oceny zajęcia tkanek miękkich i kości potrzebny jest rezonans magnetyczny. Optymalne leczenie łączy wczesną konsultację laryngologiczną, posiew, radykalne chirurgiczne usunięcie tkanek martwiczych i długotrwałą celowaną antybiotykoterapię.",
+      "en": "Clinically, patients present with severe otalgia, purulent otorrhea, conductive hearing loss, and canal wall tenderness [93]. The infection spreads via the osseocartilaginous junction, affecting the temporal-mandibular joint and skull base and leading to osteomyelitis; it may extend further to the meninges, sigmoid sinus, and cerebral parenchyma. The invasion of the stylomastoid foramen causes facial nerve palsy in approximately one-third of cases, while the involvement of additional cranial foramina manifests as other cranial nerve deficits. Magnetic resonance imaging is necessary to delineate soft tissue and bony involvement. Optimal management combines early otolaryngologic evaluation, microbiologic culture, aggressive surgical debridement of necrotic tissues, and a prolonged and targeted antimicrobial therapy [89]."
+    },
+    {
+      "t": "h3",
+      "pl": "Mukormykoza nosowo-oczodołowo-mózgowa",
+      "en": "Rhino-orbital-cerebral mucormycosis"
+    },
+    {
+      "t": "p",
+      "pl": "Mukormykoza nosowo-oczodołowo-mózgowa to najczęstsza i najcięższa postać mukormykozy u osób z niedoborem odporności, wywoływana przez grzyby z rzędu _Mucorales_ (np. _Rhizopus_, _Mucor_, _Rhizomucor_, _Cunninghamella_). Stanowi ok. 40–50% przypadków mukormykozy i występuje głównie u chorych na cukrzycę, zwłaszcza w **cukrzycowej kwasicy ketonowej (DKA)**. Zapadalność na mukormykozę na świecie wynosi 0,005–1,7 na milion mieszkańców rocznie, w Azji jest znacznie większa (w Indiach do 140 na milion). W azjatyckiej kohorcie ośrodka referencyjnego (64 chorych, 1996–2012) 36 (56,3%) miało postać nosowo-oczodołowo-mózgową: 19 – postać nosowo-mózgową bez zajęcia oczodołu, 14 – izolowane zapalenie zatok, 3 – zajęcie zatok i oczodołu. Ogółem cukrzycę miało 43/64 chorych (67,2%), a w postaci nosowo-oczodołowo-mózgowej 27/36 (75,0%).",
+      "en": "Rhino-orbital-cerebral mucormycosis is the most common and most severe presentation of mucormycosis in immunocompromised hosts caused by fungi belonging to the order Mucorales (e.g., Rhizopus, Mucor, Rhizomucor, and Cunninghamella) [94,95]. It accounts for approximately 40% to 50% of all mucormycosis cases and occurs predominantly in patients with diabetes, especially those in diabetic ketoacidosis (DKA) [96,97]. The global incidence of mucormycosis ranges from 0.005 to 1.7 per million population per year, and the rates in Asia are substantially higher (up to 140 per million in India) [98]. In an Asian tertiary-care cohort of 64 patients treated between 1996 and 2012, 36 (56.3%) had rhino-orbital-cerebral disease. Of these patients, 19 had a rhinocerebral disease without orbital extension, 14 had isolated sinusitis, and three had sino-orbital involvement. Overall, 43/64 patients (67.2%) had diabetes, and among those with rhino-orbital-cerebral involvement, 27/36 (75.0%) had diabetes [99]."
+    },
+    {
+      "t": "p",
+      "pl": "Choroba zaczyna się zwykle w jamie nosa lub zatokach przynosowych i szerzy na podniebienie, zatokę klinową, zatokę jamistą, oczodół i struktury wewnątrzczaszkowe. Wczesne objawy to gorączka, ból głowy, ból i obrzęk twarzy, ból okołooczodołowy i niedrożność nosa; mogą przejść w utratę wzroku, obrzęk spojówek, porażenie mięśni gałki ocznej, porażenia nerwów czaszkowych i udar. Martwica niedokrwienna daje **czarny strup** na śluzówce nosa lub podniebieniu w do 40% przypadków.",
+      "en": "Rhino-orbital-cerebral mucormycosis typically begins in the nasal cavity or paranasal sinuses and then extends to the palate, sphenoid sinus, cavernous sinus, orbit, and intracranial structures [95]. Early features include fever, headache, facial pain and swelling, periorbital ache, and nasal congestion; then, they likely progress to vision loss, conjunctival edema, ophthalmoplegia, cranial nerve palsies, and stroke. Ischemic necrosis produces black eschar in the nasal mucosa or palate in up to 40% of cases."
+    },
+    {
+      "t": "p",
+      "pl": "DKA bardzo zwiększa ryzyko. Kwasica upośledza chemotaksję neutrofilów, a słabsze wiązanie przez transferynę zwiększa ilość wolnego żelaza – kluczowego czynnika wzrostu _Mucorales_. Dlatego **suplementacja żelaza i deferoksamina są przeciwwskazane**. Choć chelator żelaza deferazyroks wykazał synergię z liposomalną amfoterycyną B w badaniach przedklinicznych i małych kohortach ratunkowych, badanie z randomizacją wykazało większą śmiertelność przy jego stosowaniu; powinien pozostać przedmiotem dalszych badań.",
+      "en": "DKA profoundly increases risk [100-102]. Acidosis impairs neutrophil chemotaxis, while reduced transferrin binding increases free iron, a critical growth factor for Mucorales. Consequently, exogenous iron supplementation and deferoxamine are contraindicated. Although deferasirox, an iron chelator, showed synergistic benefit with liposomal amphotericin B in preclinical and small salvage cohorts [103], a randomized trial has demonstrated higher mortality with its use; however, it should be further investigational [104]."
+    },
+    {
+      "t": "p",
+      "pl": "Pewne rozpoznanie wymaga **biopsji** wykazującej szerokie, nieprzegrodzone strzępki z naciekaniem naczyń; posiew potwierdza gatunek. Badania obrazowe (TK lub MR) określają zasięg. Leczenie wymaga szybkiego, radykalnego chirurgicznego usunięcia zakażonych tkanek w połączeniu z dużymi dawkami lipidowej postaci **amfoterycyny B (5–10 mg/kg/d)**, wyrównania DKA i ścisłej kontroli glikemii. W przypadkach opornych lub gdy wskazane jest leczenie doustne zaleca się przejście na **pozakonazol lub izawukonazol**.",
+      "en": "Definitive diagnosis requires tissue biopsy to reveal broad, non-septate hyphae with angioinvasion, and culturing confirms species identity [105]. Imaging (CT or magnetic resonance imaging [MRI]) defines the extent of involvement. Treatment demands prompt and aggressive surgical debridement of infected tissues combined with high-dose lipid‐formulation amphotericin B (5 to 10 mg/kg/day), correction of DKA, and strict glycemic control. In refractory cases or when oral therapy is indicated, step-down to posaconazole or isavuconazole is recommended [105]."
+    },
+    {
+      "t": "h3",
+      "pl": "Zakażenia skóry i tkanek miękkich",
+      "en": "Skin and soft tissue infection"
+    },
+    {
+      "t": "p",
+      "pl": "Zakażenia skóry i tkanek miękkich wywołane przez ziarniaki Gram-dodatnie są u chorych na cukrzycę częstsze. SSTI w cukrzycy obejmują zakażenia powierzchowne (np. dermatofitozy i wyprzenie drożdżakowe), bakteryjne zapalenie tkanki łącznej (cellulitis), ropnie skóry i ciężkie martwicze zapalenie powięzi; najczęściej dotyczą kończyn dolnych (zakażenia stopy cukrzycowej). SSTI są dużym obciążeniem, prowadząc do zgorzeli, zapalenia kości i szpiku, bakteriemii i sepsy. Cellulitis lub ropień mogą zapowiadać bakteriemię, a cukrzyca wiąże się z większą śmiertelnością w sepsie, zwłaszcza u starszych. Czynniki predysponujące to obwodowa neuropatia czuciowa i potoruchowa (sucha, pękająca skóra), dermatofitozy i mikroangiopatia – wszystkie osłabiają barierę skórną. Głównymi patogenami cellulitis są paciorkowce β-hemolizujące i _S. aureus_, w kohortach chorych na cukrzycę coraz częściej metycylinooporny z powodu częstego kontaktu z opieką zdrowotną.",
+      "en": "The incidence of SSTIs arising from Gram-positive cocci in individuals with diabetes is greater than that in non-diabetic individuals [106]. Diabetic SSTIs include superficial skin infections (e.g., dermatophyte infections and candidal intertrigo), bacterial cellulitis, skin abscesses, and severe necrotizing fasciitis; they most frequently manifest on the lower extremities, which are known as diabetic foot infections. SSTIs pose a substantial burden on patients with diabetes [107], causing complications such as gangrene, osteomyelitis, bacteremia, and sepsis. Cellulitis or abscess may herald systemic bacteremia, and diabetes is related to an increased sepsis‐related mortality, particularly in older patients. Predisposing factors include peripheral sensory and sudomotor neuropathy (leading to dry, fissured skin), dermatophytosis, and microangiopathy, all of which compromise the skin barrier [108]. β-Hemolytic streptococci and S. aureus, increasingly methicillin‐resistant in diabetic cohorts because of frequent healthcare exposures, are the principal pathogens for cellulitis [106]."
+    },
+    {
+      "t": "h3",
+      "pl": "Martwicze zapalenie powięzi",
+      "en": "Necrotizing fasciitis"
+    },
+    {
+      "t": "p",
+      "pl": "Rzadszym, ale zagrażającym życiu zakażeniem jest **martwicze zapalenie powięzi** – szybko postępujące zapalenie i martwica powięzi, tkanki podskórnej i mięśni. Cukrzyca jest najważniejszym czynnikiem ryzyka. Do **60%** przypadków **zgorzeli Fourniera** (postaci zajmującej krocze) dotyczy chorych na cukrzycę. W wieloośrodkowej serii (2012–2015) 161 chorych z martwiczym zapaleniem powięzi 41% miało cukrzycę. Inny retrospektywny przegląd 165 przypadków z ośrodka referencyjnego (1997–2013) wykazał cukrzycę u 51% chorych; częściej mieli zakażenia wielobakteryjne i amputacje kończyn. Ogólnokrajowa analiza przekrojowa danych koreańskiej Służby Oceny i Przeglądu Ubezpieczeń Zdrowotnych z lat 2012–2017 wykazała średnią roczną zapadalność 0,86 na 100 000; rosła z wiekiem, była 2,5 razy większa u mężczyzn, dwie trzecie przypadków dotyczyły chorych na cukrzycę, z wyraźnym szczytem latem (wpływ temperatury).",
+      "en": "A less common but life‐threatening infection is necrotizing fasciitis, which is characterized by rapidly progressive inflammation and necrosis of the fascia, subcutaneous fat, and muscle. Diabetes is the most important risk factor. Up to 60% of cases of Fournier’s gangrene, a form of necrotizing fasciitis affecting the perineum, have comorbid diabetes [109]. In a multicenter series (2012–2015) of 161 patients with necrotizing fasciitis, 41% had diabetes [110]. Another retrospective review of 165 cases in a tertiary center (1997–2013) revealed that 51% of patients had diabetes; they were more susceptible to polymicrobial diseases and were more likely to receive limb amputation [111]. Moreover, a nationwide cross-sectional analysis of Health Insurance Review and Assessment Service claims from 2012 to 2017 reported an average annual necrotizing fasciitis incidence of 0.86 per 100,000 population. This incidence increased with age, and it was 2.5 times higher in males than in females; two-thirds of the cases occurred in patients with diabetes and exhibited a pronounced summer peak, suggesting temperature-related seasonal variation [112]."
+    },
+    {
+      "t": "p",
+      "pl": "Najczęściej zajęte są kończyny dolne, choć mogą być też kończyny górne, powłoki brzuszne i krocze. Zakażenie może szerzyć się krwiopochodnie lub przez ciągłość ze skóry. Na początku chory może zgłaszać **ból nieproporcjonalny do zmian skórnych**, a następnie pojawiają się tkliwość, obrzęk i gorączka; gdy dochodzi do zakrzepicy naczyń powięzi – przebarwienie skóry, pęcherze, martwica i utrata czucia. Gaz w tkankach miękkich jest widoczny na zdjęciu RTG w ok. 25% przypadków, a trzeszczenia wyczuwalne w do 1/3. Typowe są zakażenia mieszane: tlenowe pałeczki Gram-ujemne (_E. coli_, _Klebsiella_, _Proteus_, _Enterobacter_) i beztlenowce (np. _Bacteroides_, paciorkowce beztlenowe). Leczenie opiera się na dużej czujności, szybkiej antybiotykoterapii o szerokim spektrum i wczesnym, radykalnym chirurgicznym usunięciu wszystkich tkanek martwiczych.",
+      "en": "The lower extremities are most often involved although the upper limbs, abdominal wall, and perineum may also be affected. Infections may spread hematogenously or directly extend from the skin. Early in its course, patients may report pain out of proportion to skin findings, and the subsequent signs include tenderness, swelling, and fever; when fascial vessels thrombose, overlying skin discoloration, bullae, ncerosis, and sensory loss occur. Soft tissue gas may be visible on plain radiographs in approximately 25% of cases, and crepitus may be palpable in up to one-third of cases. Polymicrobial infections, including aerobic gram-negatives (E. coli, Klebsiella spp., Proteus spp., and Enterobacter spp.) and anaerobes (e.g., Bacteroides spp., anaerobic streptococci), typically occur. Management hinges on a high index of suspicion, prompt broad-spectrum antibiotic therapy, and early aggressive surgical debridement of all necrotic tissues."
+    },
+    {
+      "t": "h3",
+      "pl": "Zakażenie stopy cukrzycowej",
+      "en": "Diabetic foot infection"
+    },
+    {
+      "t": "p",
+      "pl": "Zakażenia stopy cukrzycowej to najczęstsze SSTI kończyn dolnych u chorych na cukrzycę; są częstą przyczyną hospitalizacji i **główną przyczyną amputacji kończyn dolnych**. Ryzyko owrzodzenia stopy w ciągu życia wynosi **19–35%**, a 50–60% owrzodzeń ulega zakażeniu. Spośród chorych z zakażeniem stopy 15–20% wymaga amputacji dla opanowania ogniska, po czym oczekiwana długość życia w kolejnych 2 latach wyraźnie się skraca.",
+      "en": "Diabetic foot infections are the most common skin and softtissue infections of the lower extremities in people with diabetes; thus, they account for frequent hospitalizations and represent the leading precipitant of lower-limb amputation [113-115]. The lifetime incidence of diabetic foot ulcers ranges from 19% to 35%; of these cases, 50% to 60% become infected [116]. Among those with diabetic foot infections, 15% to 20% require amputation to achieve adequate source control, which is followed by a marked reduction in life expectancy over the subsequent 2 years [116]."
+    },
+    {
+      "t": "p",
+      "pl": "Czynniki predysponujące to obwodowa neuropatia czuciowa i potoruchowa (utrata czucia ochronnego, sucha i pękająca skóra), zniekształcenia stopy tworzące punkty ucisku oraz niedokrwienie w mikroangiopatii, które sprzyja owrzodzeniom i utrudnia dotarcie komórek odpornościowych i antybiotyków. Ryzyko zwiększają zła kontrola glikemii i współistniejąca choroba tętnic obwodowych; owrzodzenia niedokrwienne sprzyjają głębokiemu zakażeniu, zapaleniu kości i sepsie – u chorych z neuropatią często **bez wyraźnej gorączki czy dreszczy**. Do połowy przypadków to zakażenia wielobakteryjne. Dominują _S. aureus_ i paciorkowce β-hemolizujące; pałeczki Gram-ujemne (_E. coli_, _Klebsiella_, _Proteus_, _Enterobacter_) i beztlenowce są częstsze w ranach przewlekłych, głębokich lub wcześniej leczonych. W tkankach z hiperglikemią wzrost i zjadliwość tych patogenów są większe (w oryginale w tym miejscu urwane zdanie).",
+      "en": "Predisposing factors include peripheral sensory and sudomotor neuropathy that result in the loss of protective sensation and dry, fissured skin; foot deformities that generate focal pressure points; and microangiopathic ischemia that both precipitates ulceration and impairs the delivery of immune cells and antibiotics [51,117]. Poor glycemic control and coexisting peripheral artery disease further increased the risk; ischemic ulcers are predisposed to deep infection, osteomyelitis, and systemic sepsis, often without prominent fever or chills in neuropathic patients. Up to half of the cases are attributed to polymicrobial causes. S. aureus and β-hemolytic streptococci predominate; gram-negative rods (E. coli, Klebsiella spp., Proteus spp., and Enterobacter spp.) and anaerobes are more common in chronic, deep, or previously treated wounds [118]. Hyperglycemic tissues foster increased. The growth and virulence of these pathogens increase in hyperglycemic tissues."
+    },
+    {
+      "t": "p",
+      "pl": "Rozpoznanie jest **kliniczne** – co najmniej **dwa miejscowe objawy zapalenia** (rumień, ocieplenie, obrzęk, ból, ropa) – a ciężkość ocenia się w skali IWGDF/IDSA (od łagodnego do ciężkiego), która kieruje leczeniem (Tabela 2). Gdy objawy są niejednoznaczne (np. przy neuropatii lub niedokrwieniu), pomóc mogą biomarkery (CRP, OB, prokalcytonina). Ponieważ powierzchowne wymazy lub posiewy z dna rany często dają mieszaninę z nadreprezentacją zanieczyszczeń i niedoszacowaniem beztlenowców, do posiewu preferuje się **wycinki tkanek głębokich lub kości** pobrane aseptycznie; podstawową metodą identyfikacji pozostaje klasyczna mikrobiologia.",
+      "en": "Diagnosis should be clinical based on at least two local signs of inflammation (erythema, warmth, swelling, pain, and purulence) and graded by the International Working Group on the Diabetic Foot (IWGDF)/Infectious Diseases Society of America (IDSA) severity scale (mild-severe) to guide management (Table 2) [119]. When clinical signs are equivocal (e.g., neuropathy or ischemia), serum biomarkers (C-reactive protein, erythrocyte sedimentation rate [ESR], or procalcitonin) may help with diagnosis. Because superficial swab or wound‐bed cultures often yield a polymicrobial mix that overrepresents contaminants and under detects anaerobic pathogens, deep tissue or bone specimens obtained aseptically are preferred for culture, and conventional microbiological techniques remains the first‐line method for pathogen identification [119]."
+    },
+    {
+      "t": "p",
+      "pl": "Zakażenie kości stopy trzeba rozpoznać, bo znacznie zwiększa ryzyko małych i dużych amputacji. Zapalenie kości i szpiku rozpoznaje się na podstawie **testu „probe-to-bone”** (wyczucie kości przez owrzodzenie jałowym zgłębnikiem – czułość 0,87, swoistość 0,83) i zdjęć RTG (mało czułych w ostrym zapaleniu) oraz wskaźników zapalnych (**OB ≥ 70 mm/h** – czułość 0,81, swoistość 0,80); w razie wątpliwości – MR lub, alternatywnie, badań izotopowych. MR ma dużą czułość i swoistość i jako jedyne pozwala ocenić zasięg zajęcia tkanek miękkich. Gdy to możliwe, zaleca się biopsję kości do posiewu.",
+      "en": "Bone infection of the foot should be diagnosed because its presence greatly increases the risk of minor and major amputations. Osteomyelitis is diagnosed using a probe-to-bone test (palpation of the bone through the ulcer with a sterile probe having a sensitivity of 0.87 and a specificity 0.83) and radiographs (insensitive to acute osteomyelitis) plus inflammatory markers (ESR ≥70 mm/hr having a sensitivity of 0.81 and a specificity of 0.80); in cases of uncertainties, it is diagnosed through MRI or nuclear imaging as an alternative to MRI. MRI provides high sensitivity and specificity for osteomyelitis and uniquely allows the assessment of the extent of adjacent soft tissue involvement. Bone biopsy for culture is advised when feasible [119]."
+    },
+    {
+      "t": "p",
+      "pl": "Empiryczna antybiotykoterapia powinna obejmować prawdopodobne patogeny: łagodne zakażenia stopy bez wcześniejszych antybiotyków leczy się lekami działającymi tylko na tlenowe ziarniaki Gram-dodatnie (paciorkowce β-hemolizujące i _S. aureus_). Zakażenia umiarkowane i ciężkie wymagają szerszych schematów, obejmujących bakterie Gram-ujemne i beztlenowce, np. ampicyliny z sulbaktamem, zwykle przez **1–2 tygodnie** (3–4 tygodnie przy powolnej odpowiedzi lub ciężkiej chorobie tętnic obwodowych). Empiryczne leczenie przeciw _Pseudomonas_ zarezerwowane jest dla chorych z niedawną izolacją lub z regionów dużego ryzyka. **Klinicznie niezakażonych owrzodzeń nie należy nigdy leczyć antybiotykami** (Tabela 2).",
+      "en": "Empiric antibiotic therapy should cover likely pathogens; for instance, mild diabetic foot infections without prior antibiotics are managed with agents targeting aerobic gram-positive cocci only (β-hemolytic streptococci and S. aureus). Conversely, moderate-severe infections require broader regimens, including gram-negatives and anaerobes, including ampicillin/sulbactam, typically for 1 to 2 weeks (extend to 3–4 weeks if response is slow or if peripheral artery diseases are severe). Empiric anti‐Pseudomonas coverage is reserved for those with recent isolation or in high-risk regions. Clinically uninfected ulcers should never receive antibiotics (Table 2)."
+    },
+    {
+      "t": "p",
+      "pl": "Przy martwicy lub zgorzeli konieczne jest szybkie chirurgiczne opracowanie brzegów i drenaż. Gdy zakażenie nie reaguje na antybiotyki lub towarzyszy mu zgorzel, zaleca się amputację. U chorego z zakażeniem kości lub stawu należy rozważyć antybiotykoterapię do **3 tygodni po małej amputacji** z powodu zapalenia kości stopy i dodatnim posiewem z brzegu kostnego oraz **6 tygodni** w zapaleniu kości bez resekcji kości czy amputacji (Tabela 2). Aby zapobiec nawrotom, należy wprowadzić ścisłą kontrolę glikemii, edukację w zakresie pielęgnacji stóp i ocenę/leczenie niedokrwienia.",
+      "en": "When tissue necrosis or gangrene is present, prompt marginal surgical debridement and drainage are required. When an infection fails to respond to antimicrobial therapy or is accompanied by gangrene, amputation is recommended. In a person with diabetes and a bone or joint infection, antibiotic therapy for up to 3 weeks should be considered after minor amputation for diabetes-related osteomyelitis of the foot and positive bone margin culture and 6 weeks for diabetes-related foot osteomyelitis without bone resection or amputation (Table 2) [119]. Strict glycemic control, patient education on foot care, and assessment/correction of vascular insufficiency should be implemented to prevent recurrence."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 2. Klasyfikacja ciężkości zakażenia stopy cukrzycowej i najważniejsze zalecenia leczenia",
+      "head": [
+        "Ciężkość",
+        "Definicja kliniczna",
+        "Empiryczne leczenie",
+        "Droga / czas"
+      ],
+      "rows": [
+        [
+          "Bez zakażenia",
+          "Brak objawów ogólnych i miejscowych",
+          "Bez antybiotyków",
+          "–"
+        ],
+        [
+          "Łagodne",
+          "Bez objawów ogólnych i ≥ 2 objawy miejscowe: rumień > 0,5 do < 2 cm, ocieplenie, tkliwość, obrzęk/stwardnienie, ropa",
+          "Na ziarniaki Gram-dodatnie (gronkowce, paciorkowce): cefalosporyna I generacji (cefaleksyna)",
+          "Doustnie / 1–2 tygodnie"
+        ],
+        [
+          "Umiarkowane",
+          "Bez objawów ogólnych i rumień ≥ 2 cm od brzegu owrzodzenia i/lub zajęcie tkanek głębokich (ścięgno, mięsień, staw, kość)",
+          "Na ziarniaki Gram-dodatnie ± pałeczki Gram-ujemne: β-laktam z inhibitorem β-laktamaz (ampicylina/sulbaktam, amoksycylina/klawulanian) lub cefalosporyna II–III generacji (cefuroksym, cefotaksym, ceftriakson)",
+          "Początkowo dożylnie → doustnie / 2–4 tygodnie (10 dni po opracowaniu chirurgicznym)"
+        ],
+        [
+          "Ciężkie",
+          "Każde zakażenie stopy z SIRS – ≥ 2 z: temperatura > 38°C lub < 36°C; tętno > 90/min; oddechy > 20/min lub PaCO₂ < 32 mm Hg; leukocyty > 12 000/mm³, < 4000/mm³ lub > 10% form niedojrzałych (pałeczkowatych)",
+          "Po niedawnej antybiotykoterapii – rozważ piperacylinę/tazobaktam lub ertapenem; owrzodzenie macerowane lub ciepły klimat – pokrycie Gram-ujemnych, w tym _Pseudomonas_; kończyna niedokrwiona / martwica / gaz – Gram-dodatnie ± Gram-ujemne ± beztlenowce: β-laktam z inhibitorem (ampicylina/sulbaktam, piperacylina/tazobaktam), cefalosporyna II–III generacji + klindamycyna lub metronidazol, ertapenem lub mero-/imipenem",
+          "–"
+        ],
+        [
+          "Zapalenie kości i szpiku",
+          "Zakażenie obejmujące kość",
+          "Lek dobrze penetrujący do kości",
+          "Po resekcji: 2–5 dni; po małej amputacji: 3 tygodnie; bez operacji: 6 tygodni"
+        ]
+      ]
+    },
+    {
+      "t": "h3",
+      "pl": "Zakażenia w jamie brzusznej: rozedmowe zapalenie pęcherzyka żółciowego",
+      "en": "Emphysematous cholecystitis"
+    },
+    {
+      "t": "p",
+      "pl": "Rozedmowe zapalenie pęcherzyka żółciowego to rzadka, zagrażająca życiu odmiana ostrego zapalenia z gazem w ścianie pęcherzyka. Ok. **30–50%** przypadków dotyczy chorych na cukrzycę. Obraz kliniczny przypomina niepowikłane ostre zapalenie, ale częstość martwicy, perforacji i zgonów (**15–25%**) jest znacznie większa. Kamienie występują tylko u ok. połowy chorych. W badaniu często brak objawów otrzewnowych, a czasem wyczuwalne są trzeszczenia w sąsiedniej powłoce brzusznej. Częste są zakażenia mieszane jelitowymi pałeczkami Gram-ujemnymi i beztlenowcami. Rozpoznanie potwierdza przeglądowe RTG jamy brzusznej lub TK z gazem w ścianie. Leczenie wymaga wczesnych antybiotyków o szerokim spektrum i **pilnej cholecystektomii**.",
+      "en": "Emphysematous cholecystitis is a rare, life-threatening variant of acute cholecystitis characterized by gas formation within the gallbladder wall [120]. Approximately 30% to 50% of emphysematous cholecystitis cases occur in patients with diabetes [120,121]. Clinical presentation is similar to that of uncomplicated acute cholecystitis, but rates of gallbladder necrosis, perforation, and mortality (15% to 25%) are substantially higher. Gallstones are present in only approximately half of the patients. Physical examination often lacks peritoneal signs, and crepitus may be occasionally palpable in the adjacent abdominal wall. Mixed infections with enteric Gram-negative bacilli and anaerobes are common. Diagnosis is confirmed by plain abdominal radiography or CT demonstrating intramural gas. Management requires early broad-spectrum antibiotic therapy and prompt cholecystectomy [121]."
+    },
+    {
+      "t": "h3",
+      "pl": "Ropień wątroby",
+      "en": "Pyogenic liver abscess"
+    },
+    {
+      "t": "p",
+      "pl": "Cukrzyca niezależnie zwiększa częstość i pogarsza wyniki leczenia ropnia wątroby. Dane populacyjne wskazują na większą częstość cukrzycy u chorych (11,2% vs 2,6%) i 3,6-krotnie większe skorygowane ryzyko (aRR 3,6; 95% CI 2,9–4,5) niż w grupie kontrolnej. Zła kontrola glikemii upośledza fagocytozę neutrofilów, zwłaszcza wobec _K. pneumoniae_, i wiąże się z zależnym od dawki wzrostem częstości ropni; otyłość dodatkowo zwiększa ryzyko niezależnie od cukrzycy. W diagnostyce preferuje się **TK jamy brzusznej** (czułość 100% vs 85,8% dla USG) – należy ją wykonać, gdy tylko to możliwe.",
+      "en": "Diabetes mellitus independently increases the incidence and adverse outcomes of pyogenic liver abscess [122,123]. Population‐based data show a higher diabetes prevalence among the affected patients (11.2% vs. 2.6%) and a 3.6-fold adjusted risk (aRR, 3.6; 95% CI, 2.9 to 4.5) than non-diabetic controls [122]. Poor glycemic control impairs neutrophil phagocytosis, particularly against K. pneumoniae; it is associated with a dose-response increase in the incidence of abscess, and obesity further amplifies this risk independent of the diabetic status [124,125]. For diagnosis, abdominal CT is preferred (sensitivity 100% vs. 85.8% for ultrasound) and should be performed whenever feasible [126]."
+    },
+    {
+      "t": "p",
+      "pl": "U chorych na cukrzycę badania obrazowe typowo pokazują duże (> 10 cm), wieloogniskowe, obupłatowe ropnie z gazem. Zmiany związane z _K. pneumoniae_ częściej mają postać pojedynczych, jednopłatowych, litych, wielokomorowych jam z zakrzepicą żyły wrotnej lub wątrobowych. Mikrobiologicznie u chorych na cukrzycę dominuje **_K. pneumoniae_**, zwłaszcza hiperwirulentne szczepy K1/K2 o fenotypie hiperśluzowym, napędzane regulatorami fenotypu śluzowego (rmpA/rmpA2) i wydajnymi systemami sideroforów; ich gęsta otoczka utrudnia drenaż przezskórny i sprzyja przerzutowym ogniskom (np. **zapalenie wnętrza gałki ocznej** i zapalenie opon). Choć większość szczepów jest wrażliwa na wszystko poza ampicyliną, możliwość nabycia plazmidów wielolekooporności utrudnia leczenie. Ropień wątroby w cukrzycy wiąże się z dłuższą hospitalizacją, większym ryzykiem niewydolności wielonarządowej i nawrotów; wymaga szybkiego opanowania ogniska, antybiotykoterapii zgodnej z antybiogramem i starannej kontroli glikemii.",
+      "en": "In diabetic hosts, imaging typically shows large (>10 cm), multifocal, bilobar, gas-forming abscesses [127]. In addition, K. pneumoniae-associated lesions more often present as solitary, unilobar, solid, multilocular cavities with portal or hepatic vein thrombosis [128]. Microbiologically, K. pneumoniae, especially hypervirulent K1/K2 strains exhibiting a hypermucoviscous phenotype, predominates in diabetic hosts [123,129]. Hypervirulent K1/K2 strains, which are driven by regulators of the mucoid phenotype A (rmpA)/rmpA2 and enhanced siderophore systems, predominate, and their hypermucoviscous capsule impedes percutaneous drainage and facilitates metastatic spread (e.g., endophthalmitis and meningitis) [123,129,130]. Although most remain pan-sensitive except to ampicillin, the potential for acquiring multidrug-resistance plasmids complicates therapy [130-132]. Diabetic pyogenic liver abscess is linked to prolonged hospitalization, increased risk of multiorgan dysfunction, and recurrence; thus, it requires prompt source control, susceptibility-guided antimicrobial regimens, and rigorous glycemic optimization to improve outcomes [123,125,129,132]."
+    },
+    {
+      "t": "h3",
+      "pl": "Zakażenia przewodu pokarmowego",
+      "en": "Gastrointestinal infections"
+    },
+    {
+      "t": "p",
+      "pl": "Niektóre patogeny jelitowe – _Salmonella enterica_ serowar Enteritidis, _Campylobacter_ i _Listeria monocytogenes_ – częściej zakażają chorych na cukrzycę. Większa podatność wynika prawdopodobnie z gastroparezy cukrzycowej i zwolnionej motoryki jelit, które upośledzają obronę śluzówki i sprzyjają nadmiernemu rozrostowi patogenów.",
+      "en": "Certain enteric pathogens, such as Salmonella enterica serovar Enteritidis, Campylobacter spp., and Listeria monocytogenes, have an increased incidence in patients with diabetes. This increased susceptibility is likely caused by diabetic gastroparesis and reduced intestinal motility, which impair mucosal defenses and facilitate pathogen overgrowth [133,134]."
+    },
+    {
+      "t": "h3",
+      "pl": "Gruźlica",
+      "en": "Tuberculosis"
+    },
+    {
+      "t": "p",
+      "pl": "Chorzy na cukrzycę ok. **2–3 razy częściej** zapadają na czynną gruźlicę niż populacja ogólna; ryzyko jest jeszcze większe tam, gdzie obie choroby są endemiczne, zwłaszcza w krajach o niskim i średnim dochodzie w Afryce i Azji Południowo-Wschodniej. W Hongkongu różnica ryzyka gruźlicy między osobami z cukrzycą i bez niej utrzymywała się przez dekadę na poziomie 2–3-krotnym u osób w średnim wieku, a u młodszych sięgała 7-krotnej. W Indiach cukrzyca odpowiada za 15% przypadków gruźlicy płuc i 20% przypadków prątkujących, z największym obciążeniem w miastach.",
+      "en": "People with diabetes are approximately two to three times more likely to develop active TB than the general population; this risk increases further in settings where diabetes and TB are endemic, particularly in low- and middle-income countries in Africa and Southeast Asia [135,136]. In Hong Kong, the TB risk differential between people with and without diabetes has remained at 2- to 3-fold over a decade for middle-aged adults and reached 7-fold in younger age groups [15]. In India, diabetes contributes to 15% of pulmonary TB and 20% of smear-positive TB cases; among them, the greatest burden is recorded in urban areas [137]."
+    },
+    {
+      "t": "p",
+      "pl": "Nadmiar ryzyka gruźlicy w cukrzycy wynika prawdopodobnie z upośledzenia odporności komórkowej. Dłuższy czas trwania cukrzycy, starszy wiek i niskie BMI dodatkowo zwiększają podatność. Chorzy na cukrzycę częściej mają **nietypowy obraz gruźlicy płuc** – zajęcie płatów dolnych lub wielu płatów i wysięk w opłucnej. Gruźlica pozapłucna nie wydaje się częstsza, ale ryzyko **nawrotu** po skutecznym leczeniu jest ok. **4 razy** większe, a śmiertelność w trakcie leczenia – ponad **6 razy** większa.",
+      "en": "This excess TB risk in diabetes is possibly attributed to the diabetes-associated impairment of cell-mediated immunity. Prolonged diabetes duration, older age, and low body mass index further amplify TB susceptibility. Moreover, patients with diabetes more frequently present with atypical pulmonary TB manifestations, such as lower-lobe or multilobar involvement and concomitant pleural effusions [138]. Although the rates of extrapulmonary TB do not appear to be increased, the relapse risk following successful treatment is approximately four times higher, and mortality during TB therapy is more than six times greater in people with diabetes [138,139]."
+    },
+    {
+      "t": "p",
+      "pl": "Dwukierunkowa zależność gruźlicy i cukrzycy pogarsza przebieg obu chorób. Gruźlica może nasilać hiperglikemię mechanizmami stresowymi, często wymagając intensyfikacji leczenia hipoglikemizującego do czasu wyleczenia zakażenia. Utajone zakażenie prątkiem wiąże się z 20% większym ryzykiem rozwoju T2DM, niezależnie od leczenia gruźlicy. Dlatego WHO zaleca, by – gdy pozwalają zasoby – **wszystkich chorych z nowo rozpoznaną czynną gruźlicą badać w kierunku cukrzycy**, bo wczesna kontrola glikemii może poprawić wyniki leczenia gruźlicy. Rutynowe badania w kierunku gruźlicy u chorych na cukrzycę zarezerwowane są zwykle dla obszarów o dużej zapadalności (> 100/100 000), chorych z objawami gruźlicy lub z niewyjaśnionym pogorszeniem kontroli glikemii.",
+      "en": "The bidirectional interplay between TB and diabetes worsens the outcomes of both conditions. TB infection can exacerbate hyperglycemia via stress-induced mechanisms, often necessitating the intensification of glucose-lowering regimens until the infection resolves. Latent TB infection has been related to a 20% increased risk of progressing to T2DM, independent of TB treatment [140]. In light of these interactions, the World Health Organization recommends screening all patients with newly diagnosed active TB for diabetes where resources permit since early glucose control may improve TB outcomes [141]. Routine TB screening in people with diabetes is generally reserved for high-incidence settings (TB prevalence >100 per 100,000), patients presenting with TB symptoms or signs, or individuals experiencing unexplained deterioration in glycemic control."
+    },
+    {
+      "t": "h",
+      "pl": "Leczenie zakażeń u chorych na cukrzycę – na co uważać",
+      "en": "Issues in the management of infectious diseases in patients with diabetes mellitus"
+    },
+    {
+      "t": "p",
+      "pl": "Leczenie częstych zakażeń u chorych na cukrzycę opiera się zasadniczo na tych samych zasadach co w populacji ogólnej. Wytyczne w większości przypadków nie zalecają innych schematów ani niższego progu rozpoczęcia leczenia, choć są wyjątki. Na przykład przy niższym progu należy rozważyć **wczesne leczenie przeciwwirusowe** – nirmatrelwirem z rytonawirem (Paxlovid) w COVID-19 lub inhibitorami neuraminidazy w grypie.",
+      "en": "The treatment of common infections in people with diabetes generally follows the same evidence-based principles as for the general population. Clinical practice guidelines do not recommend different antimicrobial regimens or a lower threshold for the initiation of therapy in most cases although some cases have exceptions. For example, early antiviral therapy, with agents such as nirmatrelvir/ritonavir (Paxlovid, Pfizer, New York, NY, USA) for COVID-19 or neuraminidase inhibitors for influenza, should be considered at a lower threshold in people with diabetes."
+    },
+    {
+      "t": "h3",
+      "pl": "Kontrola glikemii w ostrym zakażeniu",
+      "en": "Glycemic control during acute infections"
+    },
+    {
+      "t": "p",
+      "pl": "Hiperglikemia przy przyjęciu i w czasie hospitalizacji z powodu sepsy i innych ciężkich zakażeń konsekwentnie wiąże się z dłuższym pobytem i większą śmiertelnością. Jednak w przełomowym badaniu **NICE-SUGAR** intensywna kontrola glikemii (4,5–6,0 mmol/l) u chorych na OIT (ok. 20% z sepsą) nie poprawiła przeżycia w porównaniu z celem konwencjonalnym (≤ 10 mmol/l), wiązała się z wyraźnym wzrostem ciężkiej hipoglikemii (6,8% vs 0,5%) i większą śmiertelnością 90-dniową (27,5% vs 24,9%). Dlatego obecne wytyczne zalecają u chorych w stanie krytycznym umiarkowane cele glikemii (np. **7,8–10 mmol/l**, czyli ok. 140–180 mg/dl), równoważąc ryzyko hiper- i hipoglikemii.",
+      "en": "Hyperglycemia on admission and during hospitalization for sepsis and other serious infections is consistently associated with extended lengths of stay and increased mortality. However, in the landmark Normoglycemia in Intensive Care Evaluation- Survival Using Glucose Algorithm Regulation (NICESUGAR) trial, targeting intensive blood glucose control (4.5 to 6.0 mmol/L) in ICU patients, of whom approximately 20% had sepsis, does not improve survival compared with that of a conventional target (≤10 mmol/L); it is also linked to a marked increase in severe hypoglycemia (6.8% vs. 0.5%) and a increase in 90-day mortality (27.5% vs. 24.9%) [142]. Accordingly, current guidelines recommend moderate glycemic targets (e.g., 7.8 to 10 mmol/L) in critically ill patients to balance the risks of hyperglycemia and hypoglycemia [143]."
+    },
+    {
+      "t": "p",
+      "pl": "Z powodu ryzyka **euglikemicznej kwasicy ketonowej** w ostrej chorobie inhibitory SGLT2 należy odstawić u chorych w stanie krytycznym lub niestabilnych hemodynamicznie. W badaniu z randomizacją DARE-19 (dapagliflozyna vs placebo u chorych hospitalizowanych z COVID-19 i kardiometabolicznymi chorobami współistniejącymi) rozpoczęcie leczenia w szpitalu nie zwiększyło liczby dni bez wsparcia narządowego ani nie zmniejszyło śmiertelności, ale też nie zwiększyło częstości DKA ani ostrego uszkodzenia nerek.",
+      "en": "Because of the risk of euglycemic DKA in acute illness, SGLT-2 inhibitors should be held in critically ill or hemodynamically unstable patients. In the Dapagliflozin in patients with cardiometabolic risk factors hospitalised with COVID-19 (DARE- 19) randomized trial of dapagliflozin versus placebo in hospitalized patients with COVID-19 and cardiometabolic comorbidities, the in-hospital initiation of therapy neither reduced organ-support-free days and mortality nor increased the rates of DKA or acute kidney injury [144]."
+    },
+    {
+      "t": "h3",
+      "pl": "Bezpieczeństwo leków: interakcje i toksyczność",
+      "en": "Optimizing medication safety: drug interaction and toxicity monitoring"
+    },
+    {
+      "t": "p",
+      "pl": "Chorzy na cukrzycę często mają wiele chorób współistniejących i przyjmują wiele leków – wymagają czujnego monitorowania interakcji i toksyczności. Upośledzona czynność nerek w przewlekłej chorobie nerek wymaga zmniejszenia dawek lub wydłużenia odstępów między dawkami antybiotyków; ryzyko ostrego uszkodzenia nerek zwiększają leki nefrotoksyczne (np. aminoglikozydy i wankomycyna). **Ryfampicyna**, silny induktor cytochromu P450, przyspiesza metabolizm pochodnych sulfonylomocznika i może pogorszyć kontrolę glikemii. **Etambutol** (neuropatia nerwu wzrokowego) i **izoniazyd** (neuropatia obwodowa) mogą nasilać zaburzenia wzroku i czucia u chorych z retinopatią lub neuropatią cukrzycową.",
+      "en": "People with diabetes often have multiple comorbidities and are exposed to polypharmacy; as such, they require vigilant monitoring to avoid drug–drug interactions and toxicities. For example, an impaired renal function in chronic kidney disease necessitates antibiotic dose reductions or extended dosing intervals; the risk of acute kidney injury is further increased by nephrotoxic agents (e.g., aminoglycosides and vancomycin). Rifampicin, a potent cytochrome P450 inducer, accelerates sulfonylurea metabolism and possibly compromises glycemic control. Likewise, drugs such as ethambutol (optic neuropathy) and isoniazid (peripheral neuropathy) can exacerbate visual and sensory deficits in patients already affected by diabetic retinopathy or neuropathic complications."
+    },
+    {
+      "t": "h3",
+      "pl": "Racjonalna antybiotykoterapia: unikanie nadmiernego leczenia",
+      "en": "Antimicrobial stewardship: avoidance of overtreatment"
+    },
+    {
+      "t": "p",
+      "pl": "Ponieważ chorzy na cukrzycę częściej są nosicielami patogenów wielolekoopornych i mają gorsze wyniki leczenia zakażeń, kluczowe jest przestrzeganie zasad racjonalnej antybiotykoterapii: najwęższe skuteczne spektrum, najkrótszy skuteczny czas i deeskalacja na podstawie posiewów.",
+      "en": "Given that people with diabetes are more likely to harbor multidrug-resistant pathogens and experience worse outcomes from infections than normal individuals, it is essential to adhere to the principles of antibiotic stewardship using the narrowest effective spectrum, the shortest effective duration, and optimal de-escalation based on culture results."
+    },
+    {
+      "t": "p",
+      "pl": "Na przykład leczenie bezobjawowej bakteriurii u chorych na cukrzycę nie zmniejsza ryzyka objawowego ZUM ani odmiedniczkowego zapalenia nerek. Dlatego wytyczne IDSA i europejskie zalecają, by **poza ciążą nie badać przesiewowo ani nie leczyć** bezobjawowej bakteriurii u chorych na cukrzycę. Podobnie profilaktyczne antybiotyki w niezakażonych owrzodzeniach stopy nie poprawiają gojenia ani nie zapobiegają zakażeniu – wytyczne IDSA odradzają ich rutynowe stosowanie.",
+      "en": "For example, the treatment of asymptomatic bacteriuria in diabetes does not reduce the risk of subsequent symptomatic UTI or pyelonephritis. Accordingly, the IDSA and European guidelines recommend against screening for or treating asymptomatic bacteriuria in people with diabetes outside of pregnancy [70,145]. Similarly, prophylactic antibiotics for uninfected diabetic foot ulcers do not improve ulcer healing or prevent infection. Therefore, IDSA diabetic foot infection guidelines advise against routine antimicrobial use in uninfected ulcers [119]."
+    },
+    {
+      "t": "h",
+      "pl": "Szczepienia dorosłych z cukrzycą",
+      "en": "Vaccine recommendation for adults with diabetes"
+    },
+    {
+      "t": "p",
+      "pl": "Duże badanie kohortowe z podstawowej opieki zdrowotnej i badania z randomizacją nie wykazały, by intensywna kontrola glikemii lub redukcja masy ciała zmniejszały częstość zakażeń u chorych na cukrzycę. Części częstych zakażeń można zapobiegać szczepieniami; wytyczne międzynarodowe zalecają u dorosłych z cukrzycą rutynowe szczepienia: **coroczne przeciw grypie, przeciw pneumokokom, SARS-CoV-2, WZW B (u młodszych dorosłych), rekombinowaną szczepionkę przeciw półpaścowi (≥ 50 lat) i dawkę przypominającą Tdap/Td co 10 lat** (Tabela 3). Choć wyszczepialność różni się między krajami, skuteczność szczepień u chorych na cukrzycę jest porównywalna lub czasem większa niż w populacji ogólnej. Na przykład szczepienie przeciw grypie w duńskiej kohorcie wiązało się z **15%** mniejszą śmiertelnością ogólną i 16% mniejszą sercowo-naczyniową, a badanie kanadyjskie wykazało po szczepieniu o 31% mniejszą częstość udarów u chorych na cukrzycę (vs 17% u osób bez cukrzycy). Badania z randomizacją i dane z praktyki wskazują, że szczepionki przeciw COVID-19 chronią równie dobrze osoby z cukrzycą i bez niej; w kohorcie z Hongkongu trzy dawki zmniejszyły śmiertelność z powodu COVID-19 u chorych na cukrzycę o 95%, a hospitalizacje/przyjęcia na OIT o 85–95%.",
+      "en": "A large primary care cohort study and randomized trials have failed to show that intensive glycemic control or weight reduction decreases infection rates in people with diabetes [34,142]. Some common infections are preventable through vaccination, and international guidelines recommend routine immunization, including annual seasonal influenza, pneumococcal, SARS-CoV-2, hepatitis B in younger adults, recombinant herpes zoster vaccine (≥50 years), and a tetanus, diphtheria and acellular pertussis (Tdap or Td) booster every 10 years for adults with diabetes (Table 3). Although vaccine uptake varies between countries, efficacy in people with diabetes is comparable with or sometimes greater than that in the general population. For instance, influenza vaccination in a Danish cohort is associated with a 15% reduction in all-cause mortality and a 16% reduction in cardiovascular mortality [146]; and a Canadian study has demonstrated a 31% lower stroke incidence post-vaccination in people with diabetes versus 17% in those without diabetes [147]. Similarly, randomized trials and real-world data indicate that COVID-19 vaccines provide equivalent protection against infection and severe outcomes in people with and without diabetes [148]; three doses of these vaccines reduce COVID-19-related mortality by 95% and hospitalization/ICU admission by 85% to 95% in a Hong Kong cohort of patients with diabetes [149]."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 3. Najważniejsze zalecenia szczepień dorosłych z cukrzycą",
+      "head": [
+        "Szczepionka",
+        "Wskazanie",
+        "Schemat",
+        "Zalecenie w Korei"
+      ],
+      "rows": [
+        [
+          "Grypa sezonowa",
+          "Wszyscy",
+          "Co roku",
+          "Co roku jesienią (październik–listopad)"
+        ],
+        [
+          "Pneumokoki",
+          "Wszyscy",
+          "Wg lokalnych wytycznych",
+          "Jedna dawka PCV20 albo PCV15, a po roku PPSV23"
+        ],
+        [
+          "SARS-CoV-2",
+          "Wszyscy",
+          "Wg lokalnych wytycznych",
+          "Zalecane"
+        ],
+        [
+          "WZW typu B",
+          "< 60 lat; ≥ 60 lat po rozmowie z lekarzem",
+          "Schemat 2-dawkowy* lub 3-dawkowy",
+          "Ogólny schemat dorosłych 0, 1, 6 miesięcy (zwłaszcza 19–59 lat)"
+        ],
+        [
+          "Półpasiec (szczepionka rekombinowana)",
+          "≥ 50 lat",
+          "2 dawki w odstępie 2–6 miesięcy",
+          "Zalecana ≥ 50 lat (jak u dorosłych)†"
+        ],
+        [
+          "Tężec, błonica, krztusiec (Td/Tdap)",
+          "Wszyscy",
+          "1 dawka, potem przypominająca co 10 lat",
+          "Td lub Tdap wg kalendarza dorosłych; przypominająca co 10 lat; Tdap raz, jeśli nigdy nie podano"
+        ],
+        [
+          "HPV",
+          "≤ 26 lat; 27–45 lat po rozmowie z lekarzem",
+          "3 dawki w ciągu 6 miesięcy",
+          "Wg zwykłych wskazań u dorosłych (bez dodatkowych przeciwwskazań)"
+        ],
+        [
+          "WZW A, MMR, ospa wietrzna, meningokoki",
+          "",
+          "",
+          "Wg zwykłych wskazań u dorosłych (bez dodatkowych przeciwwskazań)"
+        ]
+      ],
+      "note": "PCV – skoniugowana szczepionka przeciw pneumokokom; PPSV – polisacharydowa; MMR – odra, świnka, różyczka. Zalecenia koreańskie wg Koreańskiego Towarzystwa Chorób Zakaźnych. * Schemat 2-dawkowy tylko przy 2 dawkach Heplisav-B w odstępie ≥ 4 tygodni (CDC). † U osób bez przeciwwskazań do szczepionek żywych zamiast rekombinowanej można podać żywą szczepionkę (ZVL)."
+    },
+    {
+      "t": "h",
+      "pl": "Wnioski",
+      "en": "Conclusions"
+    },
+    {
+      "t": "p",
+      "pl": "Chorzy na cukrzycę dźwigają wyraźnie większe obciążenie chorobami zakaźnymi, wynikające z zaburzeń odporności wywołanych przewlekłą hiperglikemią, powikłań mikronaczyniowych i neuropatycznych oraz środowiska tkankowego sprzyjającego namnażaniu drobnoustrojów, tworzeniu biofilmu i tolerancji antybiotyków. Badania epidemiologiczne konsekwentnie wskazują na 2–4-krotnie większe ryzyko zarówno częstych zakażeń (układu moczowego i oddechowego), jak i zagrażających życiu zespołów, takich jak rozedmowe zapalenie pęcherzyka i martwicze zapalenie powięzi. Hiperglikemia upośledza chemotaksję neutrofilów, wybuch tlenowy, aktywację dopełniacza i integralność nabłonka, a także sprzyja drobnoustrojom opornym i utrudnia leczenie. Postacie dużego ryzyka – złośliwe zapalenie ucha zewnętrznego i mukormykoza nosowo-oczodołowo-mózgowa – wymagają szczególnej czujności i szybkiego, agresywnego leczenia.",
+      "en": "People with diabetes face a markedly increased burden of infectious diseases driven by chronic hyperglycemia-mediated immune dysfunction, microvascular and neuropathic complications, and a tissue environment that favors microbial proliferation, biofilm formation, and antibiotic tolerance. Epidemiologic studies consistently report 2- to 4-fold increased risks of both common infections (urinary and respiratory tract) and life-threatening syndromes, such as emphysematous cholecystitis and necrotizing fasciitis. Hyperglycemia impairs neutrophil chemotaxis, oxidative burst, complement activation, and epithelial barrier integrity; it also promotes resistant organisms and complicates treatment. High-risk presentations in diabetes, including malignant otitis externa and rhino-orbital-cerebral mucormycosis, demand heightened clinical vigilance and prompt, aggressive management."
+    },
+    {
+      "t": "p",
+      "pl": "Zasady leczenia są w zasadzie takie jak u osób bez cukrzycy, ale wymagają dostosowania: indywidualne cele glikemii, dawkowanie antybiotyków dostosowane do czynności nerek i interakcji, ścisła racjonalna antybiotykoterapia ograniczająca oporność oraz – w razie potrzeby – szybkie chirurgiczne opracowanie i współpraca wielodyscyplinarna dla opanowania ogniska. Profilaktyka obejmuje pełne szczepienia (grypa, pneumokoki, SARS-CoV-2, WZW B, półpasiec, Tdap/Td) i regularną kontrolę stóp z odciążaniem, by zapobiegać owrzodzeniom. Przyszłe prace powinny ujednolicić definicje zakażeń, włączyć punkty końcowe zakaźne do badań nad cukrzycą oraz zbadać szlaki zależne od hiperglikemii i interwencje dotyczące mikrobioty.",
+      "en": "Therapeutic principles generally mirror those for the nondiabetic population but require tailored considerations. Effective care hinges on individualized glycemic targets, antimicrobial dosing tailored for renal function and drug interactions, strict antimicrobial stewardship to curb resistance, and prompt debridement alongside multidisciplinary collaboration as appropriate to optimize source control and patient outcomes. Preventive strategies include comprehensive vaccination (influenza, pneumococcus, SARS-CoV-2, hepatitis B, herpes zoster, and Tdap/Td) and regular foot surveillance with offloading to avert ulceration. Future efforts should standardize infection case definitions, integrate infectious disease endpoints into diabetes trials, and explore hyperglycemia-driven pathways and microbiome interventions to further mitigate infection-related risks."
+    },
+    {
+      "t": "p",
+      "pl": "Ryc. 1. Patofizjologiczne zależności między cukrzycą a zakażeniem. Przewlekła hiperglikemia napędza przewlekłe zapalenie małego stopnia i bezpośrednio upośledza odporność wrodzoną i nabytą – zmniejsza chemotaksję neutrofilów, fagocytozę, funkcję komórek NK, aktywację dopełniacza i prezentację antygenów. Mikroangiopatia ogranicza perfuzję tkanek i dostarczanie antybiotyków, a neuropatia obwodowa i autonomiczna zwiększa ryzyko urazów, uszkodzeń skóry i opóźnia gojenie. Hiperglikemia wiąże się też z dysbiozą mikrobioty skóry i jelit oraz z nasilonym namnażaniem bakterii, tworzeniem biofilmu i zjadliwością. Łącznie czynniki te predysponują chorych na cukrzycę do szerokiego spektrum zakażeń, także ciężkich i oportunistycznych. TNF-α – czynnik martwicy nowotworów α; IL – interleukina; IFN-γ – interferon γ.",
+      "en": "Fig. 1. Pathophysiological interactions between diabetes mellitus and infection. Chronic hyperglycemia drives low grade inflammation and directly impairs innate and adaptive immunity—diminishing neutrophil chemotaxis, phagocytosis, natural killer (NK) cell function, complement activation, and antigen presentation. Microangiopathy restricts tissue perfusion and antibiotic delivery, while peripheral and autonomic neuropathy increase trauma, skin breakdown, and delay wound repair. Hyperglycemia is also associated with dysbiosis of the skin and gut microbiota, along with enhanced bacterial proliferation, biofilm formation and virulence. Collectively, these factors predispose individuals with diabetes to a wide range of infections, including severe and opportunistic pathogens. TNF-α, tumor necrosis factor-α; IL, interleukin; IFN-γ, interferon γ."
+    }
+  ],
+  "keyPoints": [
+    "Cukrzyca: 2–4 × więcej hospitalizacji z powodu zakażeń; największy wzrost – nerki, kości, stopa; śmiertelność z zakażeń większa mimo lepszego leczenia cukrzycy.",
+    "Mechanizmy: hiperglikemia (gorsza chemotaksja i wybuch tlenowy neutrofilów, dopełniacz), mikroangiopatia, neuropatia, kolonizacja S. aureus, oporność.",
+    "Bezobjawowej bakteriurii u chorych na cukrzycę nie badamy i nie leczymy (poza ciążą).",
+    "Odmiedniczkowe zapalenie nerek: częściej obustronne, bakteriemia 4 ×; gorączka > 72 h → TK (ropień, postać rozedmowa – 70–90% to chorzy na cukrzycę).",
+    "Złośliwe zapalenie ucha zewnętrznego – starszy chory z cukrzycą, P. aeruginosa, porażenie n. VII w 1/3; mukormykoza – DKA, czarny strup, amfoterycyna B 5–10 mg/kg/d + chirurgia.",
+    "Stopa cukrzycowa: rozpoznanie kliniczne (≥ 2 objawy zapalenia), klasyfikacja IWGDF/IDSA, posiew z głębokiej tkanki/kości; probe-to-bone, OB ≥ 70, MR; niezakażonych owrzodzeń nie leczymy antybiotykiem.",
+    "Ropień wątroby – K. pneumoniae hiperwirulentna (K1/K2) → szukaj zapalenia wnętrza gałki ocznej; gruźlica 2–3 × częstsza, nawroty 4 ×.",
+    "OIT: glikemia 7,8–10 mmol/l (140–180 mg/dl); SGLT2i odstawić w stanie krytycznym; szczepienia: grypa, pneumokoki, COVID-19, WZW B, półpasiec ≥ 50 lat, Td/Tdap."
+  ],
+  "practice": [
+    "Chory na cukrzycę z odmiedniczkowym zapaleniem nerek bez poprawy po 72 h – TK jamy brzusznej, a nie tylko zmiana antybiotyku.",
+    "Ból ucha z wyciekiem u starszego chorego z cukrzycą, niereagujący na krople – myśl o złośliwym zapaleniu ucha (laryngolog, MR, leczenie przeciw Pseudomonas).",
+    "Ból twarzy, obrzęk okołooczodołowy, czarny strup w nosie/podniebieniu u chorego z DKA – pilna laryngologia, biopsja, amfoterycyna B.",
+    "Na stopę patrz przy każdej wizycie; zakażoną stopę oceniaj w skali IWGDF/IDSA, sprawdź probe-to-bone i ukrwienie; nie dawaj antybiotyku na czyste owrzodzenie.",
+    "Uzupełnij szczepienia – u chorego z cukrzycą działają tak samo dobrze jak u innych, a szczepienie przeciw grypie zmniejsza śmiertelność ogólną."
+  ],
+  "safety": [
+    "Euglikemiczna kwasica ketonowa – odstaw inhibitory SGLT2 w ciężkiej chorobie, przed operacją i przy niestabilności hemodynamicznej.",
+    "Ryfampicyna obniża skuteczność pochodnych sulfonylomocznika; etambutol i izoniazyd mogą nasilać retinopatię i neuropatię; aminoglikozydy i wankomycyna – nefrotoksyczność.",
+    "W mukormykozie nie podawaj żelaza ani deferoksaminy.",
+    "Martwicze zapalenie powięzi: ból nieproporcjonalny do zmian skórnych – wczesny chirurg, nie czekaj na gaz w RTG (widoczny tylko w ok. 25%)."
+  ],
+  "quiz": [
+    {
+      "q": "Kobieta, 64 lata, cukrzyca typu 2, w badaniu ogólnym moczu bakteriuria, posiew 10⁵ CFU/ml E. coli, bez objawów. Co robisz?",
+      "options": [
+        "Nitrofurantoina przez 5 dni",
+        "Nie leczysz i nie powtarzasz badań przesiewowych",
+        "Fosfomycyna jednorazowo i posiew kontrolny",
+        "Cyprofloksacyna przez 7 dni"
+      ],
+      "correct": 1,
+      "explain": "Leczenie bezobjawowej bakteriurii u chorych na cukrzycę nie zmniejsza ryzyka objawowego ZUM ani odmiedniczkowego zapalenia nerek – IDSA i wytyczne europejskie zalecają, by poza ciążą jej nie badać ani nie leczyć."
+    },
+    {
+      "q": "Najczęstszy patogen złośliwego zapalenia ucha zewnętrznego u chorych na cukrzycę to:",
+      "options": [
+        "Staphylococcus aureus metycylinooporny",
+        "Aspergillus fumigatus",
+        "Klebsiella pneumoniae",
+        "Pseudomonas aeruginosa"
+      ],
+      "correct": 3,
+      "explain": "W serii 28 chorych P. aeruginosa izolowano w 46,4%, następnie MRSA, Enterobacter, K. pneumoniae i A. fumigatus."
+    },
+    {
+      "q": "Chory na cukrzycę z ropniem wątroby wywołanym przez hiperwirulentną K. pneumoniae. Jakie powikłanie przerzutowe trzeba aktywnie wykluczyć?",
+      "options": [
+        "Zapalenie wnętrza gałki ocznej",
+        "Zapalenie wsierdzia zastawki trójdzielnej",
+        "Ropień śledziony",
+        "Zapalenie kości kręgosłupa"
+      ],
+      "correct": 0,
+      "explain": "Szczepy K1/K2 o fenotypie hiperśluzowym sprzyjają przerzutowym ogniskom – zapaleniu wnętrza gałki ocznej i zapaleniu opon – dlatego warto zbadać wzrok i dno oka."
+    },
+    {
+      "q": "Jaki zakres glikemii zalecają obecne wytyczne u chorych w stanie krytycznym (np. w sepsie)?",
+      "options": [
+        "4,5–6,0 mmol/l",
+        "6,0–7,8 mmol/l",
+        "7,8–10 mmol/l",
+        "10–12 mmol/l"
+      ],
+      "correct": 2,
+      "explain": "W NICE-SUGAR cel 4,5–6,0 mmol/l zwiększył częstość ciężkiej hipoglikemii (6,8% vs 0,5%) i śmiertelność 90-dniową (27,5% vs 24,9%), dlatego zaleca się umiarkowany cel 7,8–10 mmol/l (140–180 mg/dl)."
+    },
+    {
+      "q": "Chory na cukrzycę z owrzodzeniem stopy, rumień 3 cm od brzegu rany, bez gorączki, tętno 82/min, leukocyty 9000/mm³. Jak sklasyfikujesz zakażenie wg IWGDF/IDSA?",
+      "options": [
+        "Łagodne",
+        "Umiarkowane",
+        "Ciężkie",
+        "Bez zakażenia – kolonizacja"
+      ],
+      "correct": 1,
+      "explain": "Rumień ≥ 2 cm od brzegu owrzodzenia (lub zajęcie głębszych tkanek) bez objawów ogólnych (SIRS) to zakażenie umiarkowane; łagodne – rumień 0,5–2 cm; ciężkie – ≥ 2 kryteria SIRS."
+    }
+  ],
+  "cards": [
+    {
+      "front": "O ile cukrzyca zwiększa ryzyko zakażeń?",
+      "back": "Hospitalizacje z powodu zakażeń 2–4 ×, zakażenia ambulatoryjne do 1,5 ×; nerki 3–4,9 ×, kości 4,4–15,7 ×, stopa 6–14,7 ×."
+    },
+    {
+      "front": "Zakażenia niemal wyłącznie u chorych na cukrzycę?",
+      "back": "Złośliwe zapalenie ucha zewnętrznego, mukormykoza nosowo-oczodołowo-mózgowa, rozedmowe zapalenie pęcherza moczowego i nerek, rozedmowe zapalenie pęcherzyka, zgorzel Fourniera, zakażona stopa cukrzycowa."
+    },
+    {
+      "front": "Rozedmowe odmiedniczkowe zapalenie nerek – rozpoznanie i leczenie?",
+      "back": "TK (USG mniej czułe); 70–90% to chorzy na cukrzycę, E. coli 50–75%. Gaz w miedniczce – odbarczenie + antybiotyk; w miąższu – drenaż przezskórny; rozległy gaz/brak poprawy – nefrektomia. Beztlenowców nie trzeba pokrywać."
+    },
+    {
+      "front": "Mukormykoza nosowo-oczodołowo-mózgowa – czynnik ryzyka, objaw, leczenie?",
+      "back": "DKA (kwasica, wolne żelazo); czarny strup na śluzówce nosa/podniebieniu (do 40%); biopsja – szerokie nieprzegrodzone strzępki; chirurgia + lipidowa amfoterycyna B 5–10 mg/kg/d, potem pozakonazol/izawukonazol; bez żelaza i deferoksaminy."
+    },
+    {
+      "front": "Zapalenie kości stopy cukrzycowej – jak rozpoznać i jak długo leczyć?",
+      "back": "Probe-to-bone (czułość 0,87, swoistość 0,83), OB ≥ 70 mm/h, RTG, MR; biopsja kości. Leczenie: po resekcji 2–5 dni, po małej amputacji 3 tyg., bez operacji 6 tyg."
+    },
+    {
+      "front": "Gruźlica a cukrzyca?",
+      "back": "Ryzyko 2–3 ×; częściej płaty dolne, wiele płatów, wysięk; nawroty 4 ×, zgony w trakcie leczenia > 6 ×. WHO: każdego z nową gruźlicą zbadać w kierunku cukrzycy. Ryfampicyna osłabia sulfonylomoczniki."
+    },
+    {
+      "front": "Rozedmowe zapalenie pęcherzyka żółciowego?",
+      "back": "30–50% to chorzy na cukrzycę; kamienie tylko u połowy; często brak objawów otrzewnowych; śmiertelność 15–25%; gaz w ścianie w RTG/TK → antybiotyk o szerokim spektrum + pilna cholecystektomia."
+    },
+    {
+      "front": "Szczepienia dorosłych z cukrzycą?",
+      "back": "Grypa co roku, pneumokoki (PCV20 lub PCV15 + PPSV23), COVID-19, WZW B (< 60 lat), półpasiec rekombinowany ≥ 50 lat (2 dawki), Td/Tdap co 10 lat."
+    }
+  ]
+}

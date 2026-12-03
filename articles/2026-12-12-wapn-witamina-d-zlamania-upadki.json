@@ -1,0 +1,800 @@
+{
+  "id": "2026-12-12-wapn-witamina-d-zlamania-upadki",
+  "date": "2026-12-12",
+  "kind": "nowosci",
+  "domain": "geriatria",
+  "minutes": 31,
+  "long": false,
+  "lek": true,
+  "title": "Wapń, witamina D czy oba – czy suplementy zapobiegają złamaniom i upadkom? Przegląd systematyczny i metaanaliza 69 badań",
+  "titleOrig": "Calcium, vitamin D, or combined supplementation to prevent fractures and falls: systematic review and meta-analysis",
+  "why": "Witamina D i wapń to jedne z najczęściej zalecanych „na wszelki wypadek” preparatów u starszych pacjentów. Ta metaanaliza z BMJ (2026, **69 badań, ponad 150 tys. osób**) sprawdza, czy rzeczywiście zmniejszają ryzyko złamań i upadków – z oceną pewności danych GRADE i progami istotności klinicznej. Wnioski są ważne dla codziennej praktyki w POZ i geriatrii – i dobrze uczą, czym różni się **istotność statystyczna od klinicznej** (NNT).",
+  "scope": {
+    "full": true,
+    "text": "Pełne tłumaczenie całej pracy (bez bibliografii i streszczenia, którego treść powtarza wyniki), z Tabelami 1–2 i opisem rycin. Materiały uzupełniające (tabele i ryciny S1–S17) nie były dostępne w tekście – zostały tylko odwołania do nich."
+  },
+  "readerNotes": [
+    "**Polskie zalecenia są inne**: polskie wytyczne suplementacji witaminy D (2023) zalecają ją m.in. osobom starszym (np. 800–2000 j./d, zależnie od masy ciała i stężenia 25(OH)D), a w osteoporozie wapń i witamina D są leczeniem towarzyszącym. Przegląd nie dotyczy osób leczonych lekami na osteoporozę ani udokumentowanego niedoboru – nie odstawiaj suplementów chorym z tych grup.",
+    "Liczby różnią się między częściami pracy: witamina D, jakiekolwiek złamanie – 92 045 uczestników w streszczeniu, a 92 415 w tekście i Tabeli 2; złamanie biodra – 72 344 w tekście, a 74 344 w Tabeli 2. Wyniki (RR) są te same.",
+    "Tabela 2, witamina D, złamanie pozakręgowe: różnica bezwzględna „0,5 (−0,3 do 0,4)” – wartość punktowa poza przedziałem ufności, to zapewne błąd (przy ryzyku 6,4% → 6,4% powinno być ok. 0,0). Wapń, złamanie kręgu: „−1,0”, choć 4,2% → 3,4% to −0,8. Zostawiono jak w oryginale.",
+    "Tabela 1: „≥ 800 mg/d – 20 (21)” – 20 z 69 badań to 29%, nie 21%. Przypis o dawkach przerywanych mówi „częściej niż raz w miesiącu”, a z kontekstu chodzi o podawanie **rzadziej** niż raz w miesiącu. Wiersze „< 25” i „< 50 nmol/l” się zawierają (dlatego suma > 69).",
+    "Progi istotności klinicznej (np. 2% dla złamań, 0,7% dla biodra) autorzy przyjęli **arbitralnie**, sami to przyznają. Przy innych progach wynik dla wapnia z witaminą D (NNT 100 dla złamań, 63 dla pozakręgowych) ktoś mógłby uznać za wart rozważenia u osób dużego ryzyka.",
+    "Większość badań dotyczyła osób mieszkających w domu i bez dużego ryzyka, często z prawidłowym stężeniem witaminy D; dane dla mieszkańców domów opieki i osób z niedoborem są skąpe. Pozytywny wynik leczenia łącznego zależy głównie od jednego badania (francuskie badanie u kobiet ok. 84 lat w placówkach opieki).",
+    "Większość badań miała wysokie ryzyko błędu, a w grupach kontrolnych często przyjmowano suplementy na własną rękę – to mogło zmniejszać obserwowane różnice.",
+    "Informacja o prawach autorskich w PubMed podaje rok „2019”, choć praca jest z 2026 r. – to prawdopodobnie błąd w metadanych; licencja CC BY-NC."
+  ],
+  "source": {
+    "authors": "Olivier Massé, Claudia Mei Mercurio, Sébastien Dupuis, Maya Al Sahwi, Alexandra Arruda, Gabriel Dallaire, Katherine Desforges, Nicolas Dugré, David Williamson",
+    "journal": "BMJ",
+    "year": 2026,
+    "doi": "10.1136/bmj-2025-088050",
+    "pmid": "42161415",
+    "pmcid": "PMC13188451",
+    "citation": "Massé O, Mercurio CM, Dupuis S, et al. Calcium, vitamin D, or combined supplementation to prevent fractures and falls: systematic review and meta-analysis. BMJ. 2026;393:e088050. doi:10.1136/bmj-2025-088050"
+  },
+  "license": {
+    "name": "CC BY-NC 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "changes": "Zmiany: tłumaczenie na język polski; tabele przetłumaczone i uporządkowane (Tabela 2 – kolumny połączone, by mieściła się na telefonie); ryciny opisane słownie; pominięcie streszczenia, bibliografii i numerów odnośników; dodanie podsumowania, uwag dla czytelnika, pytań i fiszek."
+  },
+  "blocks": [
+    {
+      "t": "h",
+      "pl": "Wprowadzenie",
+      "en": "Introduction"
+    },
+    {
+      "t": "p",
+      "pl": "Prawie jedna trzecia starszych dorosłych (≥ 65 lat) upada co najmniej raz w roku. Upadki są główną przyczyną zarówno śmiertelnych, jak i niezakończonych zgonem urazów w tej grupie, co zwiększa korzystanie z opieki zdrowotnej i powoduje znaczne koszty. Nawet **85%** starszych osób po upadku boi się kolejnego, co ogranicza codzienne funkcjonowanie i zwiększa ryzyko następnych upadków. Ponadto **połowa kobiet i jedna piąta mężczyzn** dozna w ciągu życia złamania niskoenergetycznego, często w wyniku upadku. U starszych dorosłych złamania wiążą się silnie z złymi wynikami: bólem, upośledzeniem sprawności, gorszą jakością życia, częstszym korzystaniem z opieki zdrowotnej, potrzebą opieki instytucjonalnej i kosztami. Dlatego zapobieganie upadkom i złamaniom stało się światowym priorytetem zdrowia publicznego.",
+      "en": "Almost a third of older adults (≥65 years) experience at least one fall annually. Falls are the primary cause of both fatal and non-fatal injuries in this population, resulting in increased healthcare utilisation and substantial economic costs. As much as 85% of older adults have a fear of falling because of a fall, contributing to reduced daily functioning and increased risk of subsequent falls. Furthermore, half of women and one fifth of men will sustain a low trauma fracture during their lifetime, often due to a fall. Among older adults, fractures are strongly associated with poor outcomes such as pain, functional impairment, diminished quality of life, increased healthcare utilisation, need for residential care, and economic costs. Therefore, preventing falls and fractures has become a global public health priority."
+    },
+    {
+      "t": "p",
+      "pl": "Wapń i witamina D odgrywają ważną rolę w regulacji homeostazy kości oraz w różnicowaniu, metabolizmie i czynności komórek mięśniowych. W badaniach obserwacyjnych małe spożycie wapnia w diecie i małe stężenie witaminy D w surowicy wiązały się z utratą gęstości mineralnej kości, słabszą czynnością mięśni, upadkami i złamaniami. Od 1990 r. w wielu badaniach z randomizacją oceniano, czy suplementacja wapnia, witaminy D lub obu łącznie służy układowi mięśniowo-szkieletowemu. Na podstawie początkowo obiecujących wyników suplementację witaminy D (z wapniem lub bez) szeroko zalecano w zapobieganiu złamaniom i upadkom. W wielu krajach odnotowano znaczny wzrost liczby recept na wapń i witaminę D, co oznacza duże obciążenie ekonomiczne.",
+      "en": "Calcium and vitamin D play major roles in regulating bone homoeostasis and muscle cell differentiation, metabolism, and function. In observational studies, low dietary calcium intake and low serum vitamin D levels have been associated with loss of bone mineral density, reduced muscle function, falls, and fractures. Since 1990, several randomised controlled trials have assessed whether calcium, vitamin D, or combined supplementation benefits musculoskeletal health. Based on initially promising findings, vitamin D supplementation (with or without calcium) has been widely recommended to prevent fractures and falls. A substantial increase in calcium and vitamin D prescriptions has been reported in many countries, leading to high economic burden."
+    },
+    {
+      "t": "p",
+      "pl": "Choć niedawne przeglądy systematyczne zgodnie wykazały, że suplementacja wapnia lub witaminy D nie zapobiega złamaniom, nadal nie było pewne, jak monoterapia witaminą D wpływa na upadki i czy korzystne jest łączne podawanie wapnia i witaminy D. Najobszerniejsze przeglądy systematyczne dotyczące wapnia i witaminy D w zdrowiu układu ruchu opublikowano w latach 2014–2019, ale miały one istotne ograniczenia: brak metaanaliz wpływu witaminy D w połączeniu z wapniem, wykluczenie osób w placówkach opieki długoterminowej, brak danych o upadkach, niewystarczające analizy podgrup dotyczące dawki witaminy D i brak formalnej oceny pewności danych. Od tego czasu przeprowadzono kilka dużych badań z randomizacją (łącznie **54 383** nowych uczestników), co uzasadniało aktualizację przeglądu. Przeprowadziliśmy więc przegląd systematyczny badań z randomizacją, oceniający wpływ suplementacji wapnia, witaminy D lub obu łącznie na zmniejszenie liczby złamań i upadków u dorosłych w porównaniu z placebo lub brakiem leczenia.",
+      "en": "Although recent systematic reviews have reached a consensus that calcium or vitamin D supplementation offer no benefit in the prevention of fractures, uncertainty remains about the effect of vitamin D monotherapy on falls and the benefit of combined calcium and vitamin D supplementation. The most comprehensive systematic reviews of calcium and vitamin D for musculoskeletal health were published between 2014 and 2019, but these reviews had important limitations, including the absence of meta-analyses on the effect of vitamin D combined with calcium, exclusion of adults in residential care homes, absence of reporting on falls, insufficient subgroup analyses to explore the impact of vitamin D dosing, and absence of a formal assessment of the certainty of evidence. Since the publication of these reviews, several large scale randomised controlled trials (including 54 383 new participants) have been conducted, highlighting the need for an updated systematic review. We therefore performed a systematic review of randomised controlled trials to assess the effect of calcium, vitamin D, or combined supplementation on reducing the number of fractures and falls in adults compared with placebo or no treatment."
+    },
+    {
+      "t": "h",
+      "pl": "Metody",
+      "en": "Methods"
+    },
+    {
+      "t": "h3",
+      "pl": "Standard raportowania i rejestracja",
+      "en": "Standardised reporting and registration"
+    },
+    {
+      "t": "p",
+      "pl": "Przegląd systematyczny i metaanalizę przeprowadzono i opisano zgodnie z wytycznymi PRISMA 2020 (tabela uzupełniająca S1). Protokół zarejestrowano w PROSPERO i wcześniej opublikowano. Wprowadzono niewielkie zmiany w protokole, doprecyzowujące plan analizy statystycznej, głównie przed syntezą danych (tabela uzupełniająca S2). Wszystkie analizy _post hoc_ opisano w pracy.",
+      "en": "We conducted and reported this systematic review and meta-analysis following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 statement (see supplementary table S1). The protocol was registered on PROSPERO and has been previously published. Minor modifications were made to the protocol to clarify the statistical analysis plan, and primarily occurred before data synthesis (see supplementary table S2). All post hoc analyses are described in the paper."
+    },
+    {
+      "t": "h3",
+      "pl": "Kryteria włączenia",
+      "en": "Eligibility criteria"
+    },
+    {
+      "t": "p",
+      "pl": "Włączano badania z randomizacją obejmujące dorosłych (≥ 18 lat), porównujące podawanie wapnia, witaminy D lub obu łącznie z placebo lub brakiem leczenia i podające dane o co najmniej jednym z wcześniej określonych punktów końcowych. Pierwszorzędowym punktem końcowym było **ryzyko jakiegokolwiek złamania**. Drugorzędowe: ryzyko złamania biodra, złamania pozakręgowego, złamania kręgu i upadku oraz całkowita liczba upadków.",
+      "en": "We included randomised controlled trials that enrolled adults (≥18 years), compared the administration of calcium, vitamin D, or combined supplementation versus placebo or no treatment, and reported data on at least one prespecified outcome. The primary outcome was the risk of any fracture. Secondary outcomes included the risk of hip fracture, non-vertebral fracture, vertebral fracture, and falling, as well as the total number of falls."
+    },
+    {
+      "t": "p",
+      "pl": "Wykluczano badania dotyczące leków na osteoporozę, długotrwałego leczenia glikokortykosteroidami lub aktywnych analogów witaminy D. Wykluczano też badania, w których losowo przydzielano inne interwencje (np. trening fizyczny, zalecenia dietetyczne, terapię hormonalną), jeśli interwencji nie stosowano w obu ramionach. Nie ograniczano rodzaju ani dawki wapnia i witaminy D, liczby uczestników lub zdarzeń ani długości obserwacji.",
+      "en": "We excluded trials that focused on osteoporosis drugs, long term corticosteroid treatment, or active vitamin D analogues. Trials that randomised participants to other interventions (eg, exercise training, dietary instructions, hormonal therapy) were also excluded if the intervention was not administered to both arms. We applied no restrictions on type or dose of calcium and vitamin D, number of participants or events, or length of follow-up."
+    },
+    {
+      "t": "h3",
+      "pl": "Źródła danych i strategia wyszukiwania",
+      "en": "Data sources and search strategy"
+    },
+    {
+      "t": "p",
+      "pl": "Kompleksowe przeszukiwanie piśmiennictwa przeprowadzono do 19 lutego 2025 r., bez ograniczeń języka czy statusu publikacji. Razem z bibliotekarzem naukowym opracowano dwuetapową strategię (tabela uzupełniająca S3). Najpierw przeszukano Medline i Embase (od 2014 r.) w poszukiwaniu przeglądów systematycznych wpływu wapnia, witaminy D lub obu łącznie na złamania lub upadki. Następnie przeszukano Medline, Embase i CENTRAL (od 2017 r.), by znaleźć nowe badania nieuwzględnione w tych przeglądach. Sprawdzono też ClinicalTrials.gov, platformę ICTRP, streszczenia ze zjazdów naukowych i bibliografie wszystkich włączonych prac.",
+      "en": "A comprehensive literature search was conducted to 19 February 2025, with no restrictions on language or publication status. In collaboration with a research librarian, we developed a two step search strategy (see supplementary table S3). Firstly, we searched Medline and Embase (from 2014) to identify systematic reviews assessing the effect of calcium, vitamin D, or combined supplementation on fractures or falls. Next, we searched Medline, Embase, and CENTRAL (from 2017) to identify new trials not captured by the included systematic reviews. We also consulted ClinicalTrials.gov, International Clinical Trials Registry Platform, abstracts from scientific meetings, and reference lists of all included studies."
+    },
+    {
+      "t": "h3",
+      "pl": "Wybór badań i wyodrębnianie danych",
+      "en": "Study selection and data extraction"
+    },
+    {
+      "t": "p",
+      "pl": "Pary recenzentów niezależnie przeglądały tytuły i streszczenia, oceniały pełne teksty potencjalnie kwalifikujących się badań i wyodrębniały dane na standardowym, wcześniej sprawdzonym formularzu. Rozbieżności rozstrzygano przez konsensus. Cytowania i dane zarządzano w programie Covidence. W razie potrzeby kontaktowano się z autorami badań, by wyjaśnić kwalifikację i uzyskać dane.",
+      "en": "Pairs of reviewers independently screened titles and abstracts, assessed full text of potentially eligible studies, and extracted data from eligible studies using a standardised, pretested form. Disagreements were resolved through consensus. Covidence was used for managing citations and extracting data. We contacted study authors when necessary to clarify eligibility and obtain data."
+    },
+    {
+      "t": "p",
+      "pl": "Złamania i upadki rejestrowano niezależnie od energii urazu, z najdłuższej dostępnej obserwacji w trakcie leczenia i zgodnie z zamiarem leczenia. Gdy badanie miało kilka ramion aktywnych, łączono je w jedną grupę leczoną. Jeśli w innym przeglądzie systematycznym znaleziono nieopublikowane dane (nieuzyskane w drodze osobistej korespondencji), wykorzystywano ten przegląd do uzupełnienia danych.",
+      "en": "We recorded data on fractures and falls regardless of level of trauma, using the longest available follow-up on treatment and an intention-to-treat approach. When trials included multiple treatment arms, we combined the arms to form a single treatment group. If unpublished data, not obtained through personal communications, were found in another systematic review, we used that review to complete data extraction."
+    },
+    {
+      "t": "p",
+      "pl": "Gdy nie podano danych o jakimkolwiek złamaniu, korzystano z danych dla największej dostępnej grupy uczestników z nowym złamaniem pozakręgowym lub osteoporotycznym. Jeśli nie podano całkowitej liczby upadków, kolejność pierwszeństwa była następująca: upadki z urazem, upadki prowadzące do wizyty u lekarza, upadki wymagające hospitalizacji. W razie potrzeby współczynniki częstości upadków obliczano ręcznie z liczby upadków w każdej grupie i odpowiadającej jej liczby pacjento-lat obserwacji.",
+      "en": "When data on any fracture were not provided, we used data from the largest available group of participants with a new non-vertebral or osteoporotic fracture. If data on total falls was not reported, we prioritised fall data in the order: injurious falls, falls resulting in a healthcare or medical visit, or falls requiring hospital admission. If necessary, rate ratios of falls were manually calculated using the number of falls in each group and the corresponding patient years of follow-up."
+    },
+    {
+      "t": "h3",
+      "pl": "Ryzyko błędu systematycznego",
+      "en": "Risk of bias"
+    },
+    {
+      "t": "p",
+      "pl": "Pary recenzentów niezależnie oceniały ryzyko błędu systematycznego narzędziem Cochrane RoB 2.0. Rozbieżności rozstrzygano przez konsensus. Każdą domenę klasyfikowano jako niskie ryzyko, „pewne zastrzeżenia” lub wysokie ryzyko błędu. Ogólne ryzyko wyznaczała domena o najwyższym ryzyku. Ryciny przygotowano w programie Robvis.",
+      "en": "Pairs of reviewers independently assessed risk of bias of eligible studies using Cochrane’s risk of bias (RoB 2.0) tool. Disagreements were resolved through consensus. Each domain was classified as having low risk, raising some concerns, or having high risk of bias. The overall risk of bias was determined based on the highest risk domain. We used Robvis software to generate figures."
+    },
+    {
+      "t": "h3",
+      "pl": "Analiza statystyczna",
+      "en": "Statistical analysis"
+    },
+    {
+      "t": "p",
+      "pl": "Ze względu na spodziewaną niejednorodność kliniczną populacji i schematów dawkowania wykonano metaanalizy z efektami losowymi z ważeniem odwrotnością wariancji. Do łączenia efektów stosowano metodę typu Walda lub Hartunga-Knappa-Sidika-Jonkmana, zależnie od oszacowania niejednorodności i liczby badań w metaanalizie. Dla ryzyka złamania lub upadku podawano ryzyko względne (RR), a dla całkowitej liczby upadków – iloraz częstości zdarzeń (IRR). Badania bez zdarzeń w obu ramionach wykluczano z metaanaliz. Niejednorodność między badaniami ilościowo określano statystyką τ² metodą ograniczonej największej wiarygodności (REML). Udział zmienności wynikającej z niejednorodności badano wzrokowo na wykresach typu _forest plot_ oraz statystyką I². Wszystkie analizy wykonano w programie Cochrane Review Manager. Dla każdej metaanalizy z ≥ 10 badaniami oceniano błąd publikacji wykresami lejkowymi oraz testami Begga i Eggera (pakiet metafor w R, wersja 4.5.0). Asymetria wykresu lub p < 0,05 w jednym z testów sugerowały możliwy błąd.",
+      "en": "Given the clinical heterogeneity expected from study populations and dosing regimens, we conducted random effects meta-analyses using inverse variance weighting models. The Wald-type or Hartung-Knapp-Sidik-Jonkman method was used to pool effect estimates, according to the estimate of heterogeneity and the number of trials included in each meta-analysis. We reported risk ratios for the risk of fracture or falling, and incidence rate ratios for the total number of falls. Trials with no events in both arms were excluded from the meta-analyses. Heterogeneity between trials was quantified by the τ² statistic using the restricted maximum likelihood method. The proportion of variability due to heterogeneity was investigated through visual inspection of the forest plots, and the I² statistic. All analyses were performed using Cochrane’s Review Manager. For each meta-analysis including 10 or more trials, we assessed publication bias using funnel plots and Begg’s and Egger’s tests with the metafor package in R (version 4.5.0). Asymmetry on the funnel plot or a P<0.05 on one of these tests suggested potential bias."
+    },
+    {
+      "t": "h3",
+      "pl": "Analiza podgrup",
+      "en": "Subgroup analysis"
+    },
+    {
+      "t": "p",
+      "pl": "Plan analiz podgrup ustalono na podstawie wcześniejszych przeglądów, wytycznych i dyskusji autorów. Główna analiza podgrup porównywała badania w populacjach **dużego ryzyka** z badaniami w populacjach bez dużego ryzyka. Populację dużego ryzyka definiowano jako: średni wiek ≥ 80 lat, pobyt w placówce opieki długoterminowej, przebyte złamanie lub upadek, rozpoznana osteoporoza lub średni wyjściowy niedobór witaminy D (< 25 nmol/l). Dla każdej metaanalizy z ≥ 10 badaniami wykonano dodatkowe analizy podgrup, by zbadać źródła niejednorodności: cechy populacji (≥ 65 lat vs młodsi, ≥ 80 lat vs młodsi, tylko kobiety vs mężczyźni lub obie płcie, opieka instytucjonalna vs mieszkający w domu, przebyte złamanie vs brak, przebyty upadek vs brak, z osteoporozą vs bez), średnie wyjściowe stężenie witaminy D (< 25 nmol/l vs więcej, < 50 nmol/l vs więcej) i średnie spożycie wapnia w diecie (< 800 mg vs więcej), cechy witaminy D (D₂ vs D₃, podawanie od codziennego do comiesięcznego vs przerywane lub duże dawki, < 1000 vs 1000–2000 vs > 2000 j./d – z wyłączeniem dawek przerywanych lub dużych) oraz cechy badań (≥ 1000 vs < 1000 uczestników, obserwacja ≤ 1 vs > 1 rok).",
+      "en": "The subgroup analysis plan was determined based on previous systematic reviews and guidelines and discussions among authors. The primary subgroup analysis compared trials involving populations at high risk versus those not at high risk. High risk populations were defined as those with a mean age of 80 years or older, requiring residential care, with a fracture or fall history, with a diagnosis of osteoporosis, or with a mean baseline vitamin D deficiency (<25 nmol/L). For every meta-analysis including 10 or more trials, we conducted additional subgroup analyses to explore potential heterogeneity—namely, population characteristics (≥65 years v younger, ≥80 years v younger, women only v men or both sexes, requiring residential care v community dwelling, previous v no previous fracture, previous v no previous fall, with v without osteoporosis), mean baseline vitamin D level (<25 nmol/L v higher, <50 nmol/L v higher) and mean dietary calcium intake (<800 mg v higher), vitamin D characteristics (vitamin D₂ v D₃, daily to monthly administration v intermittent or high doses, <1000 v 1000-2000 v >2000 units daily, excluding intermittent or high doses), and trial characteristics (≥1000 v <1000 participants, ≤1 v >1 year of follow-up)."
+    },
+    {
+      "t": "h3",
+      "pl": "Analiza wrażliwości",
+      "en": "Sensitivity analysis"
+    },
+    {
+      "t": "p",
+      "pl": "W analizach wrażliwości sprawdzano trwałość wyników: metaanalizy z efektami stałymi, wykluczenie badań z wysokim ryzykiem błędu, metoda „pomiń jedno” (_leave-one-out_), wykluczenie badań z obserwacją < 1000 pacjento-lat i wykluczenie badań dopuszczających suplementację wapnia lub witaminy D poza badaniem. Wykonano też analizy wrażliwości _post hoc_ z wykluczeniem badań, w których złamania osteoporotyczne lub pozakręgowe liczono jako wszystkie złamania albo w których jako punkt końcowy przyjęto szczególny rodzaj upadków (np. z urazem).",
+      "en": "In sensitivity analyses, we assessed the robustness of our findings by performing fixed effects meta-analyses, excluding trials at high risk of bias, using the leave-one-out method, excluding trials with less than 1000 patient years of follow-up, and excluding trials that allowed non-trial supplementation of calcium or vitamin D. We also performed post hoc sensitivity analyses excluding studies in which osteoporotic or non-vertebral fractures were counted as total fractures, or where a specific subtype of falls (eg, injurious) was used as the falls outcome."
+    },
+    {
+      "t": "h3",
+      "pl": "Metaregresja",
+      "en": "Meta-regression"
+    },
+    {
+      "t": "p",
+      "pl": "Wykonano metaregresję _post hoc_ z modelami efektów mieszanych, by sprawdzić, czy wyjściowe i osiągnięte stężenie witaminy D (jako zmienne ciągłe) modyfikują efekt leczenia. Miało to pogłębić wyniki analiz podgrup i lepiej pokazać kliniczne znaczenie stężeń witaminy D. Metaregresję wykonano dla każdej metaanalizy witaminy D obejmującej ≥ 10 badań z danymi o wyjściowym lub osiągniętym stężeniu. Wszystkie analizy – w pakiecie metafor w R (wersja 4.5.0).",
+      "en": "We conducted post hoc meta-regression analyses using mixed effects models to explore whether baseline and achieved vitamin D levels, treated as continuous covariates, modified treatment effects. These analyses were undertaken to further investigate findings from subgroup analyses and to provide a more nuanced understanding of the clinical relevance of vitamin D levels. We performed meta-regression analyses for each meta-analysis on vitamin D that included 10 or more trials reporting baseline or achieved vitamin D levels. All analyses were conducted using the metafor package in R (version 4.5.0)."
+    },
+    {
+      "t": "h3",
+      "pl": "Ocena GRADE",
+      "en": "GRADE assessment"
+    },
+    {
+      "t": "p",
+      "pl": "Pewność danych dla wszystkich wyników oceniano metodą GRADE jako wysoką, umiarkowaną, niską lub bardzo niską. Metoda ta systematycznie ocenia ryzyko błędu, niebezpośredniość, niespójność, nieprecyzyjność i błąd publikacji, by określić pewność, że istotny efekt rzeczywiście istnieje. Dwóch autorów niezależnie wykonało ocenę GRADE, a rozbieżności rozstrzygano przez konsensus. Ostateczną ocenę przedstawiono wszystkim autorom do dyskusji i zatwierdzenia na osobnym spotkaniu. Wyniki zebrano w zmodyfikowanej tabeli podsumowania wyników ze standardowymi opisami prostym językiem.",
+      "en": "We used the GRADE (Grading of Recommendations Assessment, Development and Evaluation) approach to rate the certainty of evidence for all findings as high, moderate, low, or very low. This approach systematically evaluates risk of bias, indirectness, heterogeneity, imprecision, and publication bias to reflect the certainty that an important effect is truly present. Two authors independently conducted GRADE assessments, with disagreements resolved through consensus. The final assessment was presented to all authors for discussion and approval during a dedicated session. We synthesised results in a modified summary of findings table with standardised plain language summaries."
+    },
+    {
+      "t": "p",
+      "pl": "Nieprecyzyjność oceniano podejściem minimalnie kontekstualizowanym. **Minimalne istotne klinicznie różnice** ustalono _a priori_: bezwzględne zmniejszenie o **0,7%** dla złamań biodra, o **2%** dla jakichkolwiek złamań, złamań pozakręgowych i złamań kręgów, o **3%** dla ryzyka upadku oraz o **5 upadków na 100 osobolat**. Ponieważ nie ma ustalonych minimalnych istotnych różnic dla złamań i upadków, progi wyznaczono konsensusem autorów, na podstawie nieustrukturyzowanego przeglądu piśmiennictwa o preferencjach lekarzy i pacjentów. Progi te pomagały ocenić, czy efekty są istotne klinicznie, i interpretować przedziały ufności.",
+      "en": "Imprecision was assessed using a minimally contextualised approach. The minimal clinically important differences were a priori defined as 0.7% absolute reduction for hip fractures, 2% for any fractures, non-vertebral fractures, and vertebral fractures, 3% for risk of falling, and five falls per 100 person years. With no established minimal clinically important differences for fractures and falls, we determined thresholds by author consensus, informed by an unstructured review of literature on clinician and patient preferences on fractures and falls. These thresholds helped assess whether treatment effects were clinically meaningful and aided interpretation of confidence interval (CIs)."
+    },
+    {
+      "t": "h3",
+      "pl": "Udział pacjentów i społeczeństwa",
+      "en": "Patient and public involvement"
+    },
+    {
+      "t": "p",
+      "pl": "Pacjenci ani przedstawiciele społeczeństwa nie uczestniczyli w planowaniu, prowadzeniu ani opisie przeglądu. Uniemożliwiły to ograniczone fundusze i czas. Przegląd dotyczy jednak priorytetów, o których starsze osoby mówią podczas wizyt i obchodów – zapobiegania złamaniom i upadkom.",
+      "en": "No patients or members of the public were involved in the design, conduct, or reporting of this review. Limited funding and time constraints precluded their formal involvement. We acknowledge, however, that this systematic review addresses priorities voiced by older adults during clinical consultations or hospital rounds—specifically the prevention of fractures and falls."
+    },
+    {
+      "t": "h",
+      "pl": "Wyniki",
+      "en": "Results"
+    },
+    {
+      "t": "h3",
+      "pl": "Opis włączonych badań",
+      "en": "Description of included trials"
+    },
+    {
+      "t": "p",
+      "pl": "Spośród 10 260 unikalnych cytowań włączono 79 publikacji i **69 badań** obejmujących **153 902 uczestników** (ryc. 1 i ryc. uzupełniająca S1). 67 z 69 badań znaleziono w istniejących przeglądach systematycznych, a pozostałe dwa – w przeszukiwaniu baz. Dwa badania (123 uczestników) wykluczono z metaanalizy, bo nie miały zdarzeń w żadnym ramieniu. Dodatkowe dane o złamaniach lub upadkach uzyskano bezpośrednio od autorów jednego badania i z wcześniejszych przeglądów systematycznych dla 13 badań (tabela uzupełniająca S4).",
+      "en": "Of 10 260 unique citations, we included 79 reports and 69 trials involving 153 902 participants (fig 1 and supplementary figure S1). Of the 69 trials, 67 were identified through our search of existing systematic reviews, while the remaining two were retrieved through our database searches. Two trials (including 123 participants) were excluded from the meta-analysis, as they reported no events in both arms. We obtained additional data on fractures or falls directly from trial authors for one trial and previous systematic reviews for 13 trials (see supplementary table S4)."
+    },
+    {
+      "t": "p",
+      "pl": "Ryc. 1. Schemat PRISMA – przebieg wyboru badań (od 10 260 cytowań do 69 badań).",
+      "en": "Fig 1 PRISMA flow diagram of study selection process"
+    },
+    {
+      "t": "p",
+      "pl": "Tabela 1 podsumowuje cechy włączonych badań (główne cechy – tabela uzupełniająca S5). Większość badań (87%, 60/69) była kontrolowana placebo, a 20 (29%, 20/69) obejmowało interwencje dodatkowe stosowane w obu grupach. Spośród 69 badań 23% (16/69) dotyczyło monoterapii wapniem, 67% (46/69) monoterapii witaminą D, a 25% (17/69) łącznej suplementacji wapnia i witaminy D. Witaminę D podawano głównie od codziennie do raz w miesiącu (71%, 41/58), czasem w dawkach przerywanych lub jednorazowo dużych (29%, 17/58). Mediana czasu obserwacji, w którym uczestnicy otrzymywali badane interwencje, wynosiła 2,0 lata (rozstęp międzykwartylowy, IQR 1,0–3,2). 59% badań (41/69) miało średnią obserwację dłuższą niż rok. Większość badań przeprowadzono w Europie (43%, 30/69), Ameryce Północnej (23%, 16/69) oraz w Australii i/lub Nowej Zelandii (16%, 11/69).",
+      "en": "Table 1 summarises the characteristics of the included trials (see supplementary table S5 for the main characteristics). Most trials (87%, 60/69) were placebo controlled, and 20 trials (29%, 20/69) included co-interventions given to both groups. Of the 69 trials, 23% (16/69) studied calcium monotherapy, 67% (46/69) studied vitamin D monotherapy, and 25% (17/69) studied calcium and vitamin D combined. Vitamin D was mostly administered daily to monthly (71%, 41/58) but occasionally was given in intermittent or high single doses (29%, 17/58). The median follow-up duration across trials was 2.0 years (interquartile range (IQR) 1.0-3.2 years), during which participants received the study interventions. Of the 69 trials, 59% (41/69) reported a mean follow-up of more than one year. Most trials were conducted in Europe (43%, 30/69), North America (23%, 16/69), and Australia or New Zealand, or both (16%, 11/69)."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 1. Cechy 69 włączonych badań – liczba (%) badań, chyba że podano inaczej",
+      "head": [
+        "Cecha",
+        "Wartość"
+      ],
+      "rows": [
+        [
+          "Rok publikacji: ≤ 2000 / 2001–10 / 2011–20 / 2021–25",
+          "12 (17) / 23 (33) / 25 (36) / 9 (13)"
+        ],
+        [
+          "Region: Ameryka Płn. / Ameryka Płd. / Europa / Azja",
+          "16 (23) / 1 (1) / 30 (43) / 7 (10)"
+        ],
+        [
+          "Region: Australia i/lub Nowa Zelandia / Afryka / kilka kontynentów",
+          "11 (16) / 1 (1) / 3 (4)"
+        ],
+        [
+          "Mediana (IQR) liczebności próby",
+          "327 (134–1460)"
+        ],
+        [
+          "Mediana (IQR) obserwacji (lata)",
+          "2,0 (1,0–3,2)"
+        ],
+        [
+          "Obserwacja ≤ 1 rok",
+          "28 (41)"
+        ],
+        [
+          "Suplementacja: witamina D / wapń / wapń + witamina D",
+          "46 (67) / 16 (23) / 17 (25)"
+        ],
+        [
+          "Podawanie witaminy D*: od codziennego do comiesięcznego / przerywane lub jednorazowa duża dawka",
+          "41/58 (71) / 17/58 (29)"
+        ],
+        [
+          "Dawka witaminy D (podawanie codzienne–comiesięczne, j./d): < 1000 / 1000–2000 / > 2000",
+          "23/41 (56) / 12/41 (29) / 6/41 (15)"
+        ],
+        [
+          "Wyjściowe stężenie witaminy D₃ (nmol/l): < 25 / < 50 / ≥ 50 / brak danych",
+          "2 (3) / 22 (32) / 27 (39) / 20 (30)"
+        ],
+        [
+          "Osiągnięte stężenie witaminy D₃ (nmol/l)†: < 50 / ≥ 50 / ≥ 75 / brak danych",
+          "5/58 (9) / 32/58 (55) / 19/58 (33) / 21/58 (36)"
+        ],
+        [
+          "Wyjściowe spożycie wapnia w diecie (mg/d): < 800 / ≥ 800 / brak danych",
+          "14 (20) / 20 (21) / 35 (51)"
+        ],
+        [
+          "Populacja dużego ryzyka",
+          "19 (28)"
+        ],
+        [
+          "Mediana (IQR) wieku (lata)",
+          "71,2 (63,8–76,9)"
+        ],
+        [
+          "Wiek ≥ 65 / ≥ 80 lat",
+          "58 (84) / 11 (16)"
+        ],
+        [
+          "Tylko kobiety / tylko mężczyźni lub obie płcie",
+          "26 (38) / 43 (62)"
+        ],
+        [
+          "Placówka opieki długoterminowej",
+          "9 (13)"
+        ],
+        [
+          "Przebyte złamania / przebyte upadki / rozpoznana osteoporoza",
+          "4 (6) / 3 (4) / 4 (6)"
+        ]
+      ],
+      "note": "Gdy cechy nie podano we wszystkich badaniach, liczba badań jest zapisana jako n/liczba badań (%). IQR – rozstęp międzykwartylowy. * Dawki przerywane lub jednorazowo duże: każde podanie z dawką nasycającą lub rzadziej niż raz w miesiącu (w oryginale: „częściej niż raz w miesiącu” – zob. „Czytaj krytycznie”). † Tylko gdy podawano witaminę D."
+    },
+    {
+      "t": "p",
+      "pl": "Większość badań obejmowała **mieszkających w domu starszych dorosłych bez dużego ryzyka** złamań i upadków. Mediana wieku wynosiła 71,2 roku (IQR 63,8–76,9), a 58 badań (84%) podało średni wiek co najmniej 65 lat. Tylko 28% badań (19/69) dotyczyło populacji dużego ryzyka, 87% (60/69) obejmowało wyłącznie mieszkających w domu, a 38% (26/69) – tylko kobiety. Mniejszość badań obejmowała wyłącznie osoby po złamaniu (6%, 4/69), po upadku (4%, 3/69) lub z rozpoznaną osteoporozą (6%, 4/69). Większość badań (71%, 49/69) podała wyjściowe stężenie witaminy D. Średnie wyjściowe stężenie < 50 nmol/l i < 25 nmol/l odnotowano odpowiednio w 32% (22/69) i 3% (2/69) badań.",
+      "en": "Most trials included community dwelling older adults not at high risk of fractures and falls. The median age across trials was 71.2 (IQR 63.8-76.9) years, with 58 trials (84%) reporting a mean age of at least 65 years. Of the 69 trials, only 28% (19/69) studied high risk populations, 87% (60/69) included only community dwelling adults, and 38% (26/69) recruited only women. A minority of trials included only participants with previous fractures (6%, 4/69), previous falls (4%, 3/69), or osteoporosis diagnosis (6%, 4/69). Most trials (71%, 49/69) reported baseline vitamin D levels. Mean baseline vitamin D levels <50 nmol/L and <25 nmol/L were reported in 32% (22/69) and 3% (2/69) of trials, respectively."
+    },
+    {
+      "t": "h3",
+      "pl": "Ryzyko błędu systematycznego",
+      "en": "Risk of bias"
+    },
+    {
+      "t": "p",
+      "pl": "Większość z 69 badań oceniono jako obarczone **wysokim ryzykiem błędu** (34/59 badań w ocenie złamań i 23/48 w ocenie upadków) lub budzące pewne zastrzeżenia (12/59 i 11/48) (ryc. uzupełniająca S2). Szczegółową ocenę poszczególnych badań przedstawia tabela uzupełniająca S6.",
+      "en": "Of the 69 trials, most were assessed as having high risk of bias (34/59 trials for fracture assessment and 23/48 trials for fall assessment) or raising some concerns (12/59 trials for fracture assessment and 11/48 for fall assessment) (see supplementary figure S2). Supplementary table S6 presents the detailed risk of bias assessment for individual studies."
+    },
+    {
+      "t": "p",
+      "pl": "Większość badań (70%, 48/69) podawała wyłącznie finansowanie spoza przemysłu, ale w wielu z nich (54%, 26/48) leki dostarczał przemysł. Tylko 26% (18/69) badań podało finansowanie przemysłowe. 40 badań (58%) miało niejasne lub potencjalne konflikty interesów. Pełne dane o źródłach finansowania i konfliktach interesów zawiera tabela uzupełniająca S7.",
+      "en": "Most trials (70%, 48/69) reported only non-industry funding, but with drugs supplied by industry in many cases (54%, 26/48). Only 26% (18/69) of trials reported industry funding. Additionally, 40 (58%) trials had unclear or potential conflicts of interests. Supplementary table S7 provides full details on funding sources and conflicts of interest statements."
+    },
+    {
+      "t": "h3",
+      "pl": "Ocena GRADE i błąd publikacji",
+      "en": "GRADE assessment, and publication bias"
+    },
+    {
+      "t": "p",
+      "pl": "Ocenę GRADE zebrano w jednej tabeli podsumowania wyników (tabela 2) i trzech dodatkowych (tabele uzupełniające S8–S10). Ogółem pewność danych była umiarkowana lub wysoka dla **88% (16/18)** wyników.",
+      "en": "The GRADE assessment is synthesised in one summary of findings table (table 2) and three additional tables (see supplementary tables S8-S10). Overall, the certainty of evidence was moderate to high for 88% (16/18) of findings."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 2. Podsumowanie wyników (GRADE) – wartości w %, chyba że podano inaczej",
+      "head": [
+        "Punkt końcowy",
+        "Ryzyko: kontrola* → leczenie (95% CI)†",
+        "Różnica bezwzględna; efekt względny (95% CI)",
+        "Chorzy (badania); pewność – wniosek"
+      ],
+      "rows": [
+        [
+          "**Wapń vs placebo/brak leczenia** – jakiekolwiek złamanie",
+          "10,9 → 9,9 (8,8–11,0)",
+          "−1,0 (−2,1 do 0,1); RR 0,91 (0,81–1,01)",
+          "9067 (11); umiarkowana‡ – prawdopodobnie niewielki lub żaden efekt"
+        ],
+        [
+          "Wapń – złamanie biodra",
+          "1,6 → 2,6 (1,4–4,8)",
+          "1,0 (−0,2 do 3,2); RR 1,63 (0,86–3,03)",
+          "6703 (6); bardzo niska§ – efekt bardzo niepewny"
+        ],
+        [
+          "Wapń – złamanie pozakręgowe",
+          "12,5 → 11,9 (9,9–14,3)",
+          "−0,6 (−2,6 do 1,8); RR 0,95 (0,79–1,14)",
+          "3204 (4); umiarkowana¶ – prawdopodobnie niewielki lub żaden"
+        ],
+        [
+          "Wapń – złamanie kręgu",
+          "4,2 → 3,4 (2,7–4,4)",
+          "−1,0 (−1,5 do 0,2); RR 0,82 (0,65–1,04)",
+          "6576 (10); umiarkowana‡ – prawdopodobnie niewielki lub żaden"
+        ],
+        [
+          "Wapń – ryzyko upadku",
+          "17,2 → 15,7 (13,4–18,2)",
+          "−1,5 (−3,8 do 1,0); RR 0,91 (0,78–1,06)",
+          "2966 (2); umiarkowana¶ – prawdopodobnie niewielki lub żaden"
+        ],
+        [
+          "Wapń – liczba upadków",
+          "59 → 60 na 100 pacjento-lat (57–64)",
+          "1,0 (−2,0 do 3,0); IRR 1,02 (0,96–1,09)",
+          "1794 (2); umiarkowana‡ – prawdopodobnie niewielki lub żaden"
+        ],
+        [
+          "**Witamina D vs placebo/brak leczenia** – jakiekolwiek złamanie",
+          "6,5 → 6,5 (6,2–6,9)",
+          "0,0 (−0,3 do 0,4); RR 1,00 (0,95–1,06)",
+          "92 415 (36); wysoka – niewielki lub żaden"
+        ],
+        [
+          "Witamina D – złamanie biodra",
+          "1,3 → 1,4 (1,3–1,8)",
+          "0,1 (0 do 0,5); RR 1,13 (1,00–1,27)",
+          "74 344 (15); wysoka – niewielki lub żaden"
+        ],
+        [
+          "Witamina D – złamanie pozakręgowe",
+          "6,4 → 6,4 (6,1–6,8)",
+          "0,5 (−0,3 do 0,4); RR 1,01 (0,95–1,06)",
+          "77 329 (20); wysoka – niewielki lub żaden"
+        ],
+        [
+          "Witamina D – złamanie kręgu",
+          "1,4 → 1,4 (0,9–2,3)",
+          "0,0 (−0,5 do 0,9); RR 1,04 (0,66–1,65)",
+          "11 803 (7); wysoka – niewielki lub żaden"
+        ],
+        [
+          "Witamina D – ryzyko upadku",
+          "25,3 → 25,3 (24,8–26,3)",
+          "0,0 (−0,5 do 1,0); RR 1,01 (0,98–1,04)",
+          "65 234 (32); wysoka – niewielki lub żaden"
+        ],
+        [
+          "Witamina D – liczba upadków",
+          "73 → 73 na 100 pacjento-lat (69–77)",
+          "0,0 (−4,0 do 4,0); IRR 1,00 (0,95–1,06)",
+          "68 022 (12); wysoka – niewielki lub żaden"
+        ],
+        [
+          "**Witamina D + wapń vs placebo/brak leczenia** – jakiekolwiek złamanie",
+          "11,3 → 10,3 (9,5–11,2)",
+          "−1,0 (−1,8 do −0,1); RR 0,91 (0,84–0,99)",
+          "51 126 (15); wysoka – niewielki lub żaden"
+        ],
+        [
+          "Witamina D + wapń – złamanie biodra",
+          "1,8 → 1,5 (1,3–1,7)",
+          "−0,3 (−0,5 do −0,1); RR 0,84 (0,74–0,96)",
+          "49 909 (9); wysoka – niewielki lub żaden"
+        ],
+        [
+          "Witamina D + wapń – złamanie pozakręgowe",
+          "12,4 → 10,8 (9,7–11,9)",
+          "−1,6 (−2,7 do −0,5); RR 0,87 (0,78–0,96)",
+          "10 324 (7); umiarkowana¶ – prawdopodobnie niewielki lub żaden"
+        ],
+        [
+          "Witamina D + wapń – złamanie kręgu",
+          "1,0 → 0,9 (0,7–1,1)",
+          "−0,1 (−0,3 do 0,1); RR 0,90 (0,74–1,09)",
+          "42 185 (4); wysoka – niewielki lub żaden"
+        ],
+        [
+          "Witamina D + wapń – ryzyko upadku",
+          "33,7 → 31,0 (28,3–33,7)",
+          "−2,7 (−5,4 do 0,0); RR 0,92 (0,84–1,00)",
+          "11 068 (10); umiarkowana¶ – prawdopodobnie niewielki lub żaden"
+        ],
+        [
+          "Witamina D + wapń – liczba upadków",
+          "40 → 38 na 100 pacjento-lat (35–41)",
+          "−2,0 (−5,0 do 1,0); IRR 0,95 (0,88–1,03)",
+          "7532 (4); niska** – może mieć niewielki lub żaden"
+        ]
+      ],
+      "note": "CI – przedział ufności; GRADE – system oceny pewności danych; IRR – iloraz częstości zdarzeń; RR – ryzyko względne. * Ryzyko w grupie kontrolnej: średnia częstość zdarzeń w grupach kontrolnych ważona liczebnością (suma zdarzeń w grupach kontrolnych podzielona przez sumę ich uczestników we wszystkich badaniach danej metaanalizy). † Ryzyko w grupie leczonej (i jego 95% CI) wyliczone z zakładanego ryzyka w grupie porównawczej i efektu względnego (z 95% CI). ‡ Obniżona za ryzyko błędu. § Obniżona za ryzyko błędu, nieprecyzyjność i niespójność. ¶ Obniżona za nieprecyzyjność. ** Obniżona za ryzyko błędu i nieprecyzyjność."
+    },
+    {
+      "t": "p",
+      "pl": "Ocena wzrokowa wykresów lejkowych oraz testy Begga i Eggera nie wskazały na istotny błąd publikacji (ryciny uzupełniające S3–S5).",
+      "en": "Visual inspection of funnel plots, along with Begg’s and Egger’s tests, did not indicate important publication bias (see supplementary figures S3-S5)."
+    },
+    {
+      "t": "h",
+      "pl": "Efekty interwencji",
+      "en": "Effects of the interventions"
+    },
+    {
+      "t": "h3",
+      "pl": "Monoterapia wapniem",
+      "en": "Calcium monotherapy"
+    },
+    {
+      "t": "p",
+      "pl": "Piętnaście badań (9435 uczestników) oceniało suplementację wapnia przy średniej obserwacji 2,8 roku (ryc. 2 i ryc. uzupełniająca S6).",
+      "en": "Fifteen trials (9435 participants) studied the effect of calcium supplementation over a mean follow-up of 2.8 years (fig 2 and supplementary figure S6)."
+    },
+    {
+      "t": "p",
+      "pl": "Ryc. 2. Łączny efekt suplementacji wapnia vs placebo lub brak leczenia na ryzyko jakiegokolwiek złamania (wykres typu _forest plot_; wyniki dla innych złamań i upadków – ryc. uzupełniająca S6).",
+      "en": "Fig 2 Pooled effect of calcium supplementation versus placebo or no treatment for risk of any fracture (results for other fracture types and falls are shown in supplementary figure S6). CI=confidence interval; df=degrees of freedom"
+    },
+    {
+      "t": "p",
+      "pl": "Suplementacja wapnia **prawdopodobnie ma niewielki lub żaden wpływ** na ryzyko jakiegokolwiek złamania (11 badań, 9067 uczestników; RR 0,91; 95% CI 0,81–1,01; umiarkowana pewność; ryc. 2). Ryc. uzupełniająca S6 pokazuje łączne efekty dla innych złamań i upadków. Wpływ wapnia na ryzyko złamania biodra jest bardzo niepewny (6 badań, 6703 uczestników; 1,63; 0,86–3,03; bardzo niska pewność). Wapń prawdopodobnie ma niewielki lub żaden wpływ na ryzyko złamania pozakręgowego (4 badania, 3204 uczestników; 0,95; 0,79–1,14; umiarkowana pewność), złamania kręgu (10 badań, 6576 uczestników; 0,82; 0,65–1,04; umiarkowana), upadku (2 badania, 2966 uczestników; 0,91; 0,78–1,06; umiarkowana) i całkowitą liczbę upadków (2 badania, 1794 uczestników; IRR 1,02; 95% CI 0,96–1,09; umiarkowana pewność).",
+      "en": "Calcium supplementation likely has little to no effect on the risk of any fracture (11 trials, 9067 participants; risk ratio 0.91, 95% CI 0.81 to 1.01; moderate certainty of evidence; fig 2). Supplementary figure S6 shows the pooled effects for other fracture types and falls. The effect of calcium on the risk of hip fracture is very uncertain (6 trials, 6703 participants; 1.63, 0.86 to 3.03; very low certainty). Calcium likely has little to no effect on the risk of non-vertebral fracture (4 trials, 3204 participants; 0.95, 0.79 to 1.14; moderate certainty), risk of vertebral fracture (10 trials, 6576 participants; 0.82, 0.65 to 1.04; moderate certainty), risk of falling (2 trials, 2966 participants; 0.91, 0.78 to 1.06; moderate certainty), and total number of falls (2 trials, 1794 participants; incidence rate ratio 1.02, 95% CI 0.96 to 1.09; moderate certainty)."
+    },
+    {
+      "t": "p",
+      "pl": "Nie stwierdzono wiarygodnych efektów w podgrupach (tabela uzupełniająca S11). W głównej analizie podgrup efekt wapnia nie różnił się między populacjami dużego ryzyka i bez dużego ryzyka. Wyniki były trwałe w analizach wrażliwości (tabela uzupełniająca S12).",
+      "en": "We did not identify any credible subgroup effects (see supplementary table S11). In the primary subgroup analyses, we did not find any difference in the treatment effects of calcium in high risk compared with not at high risk populations. Results remained robust after conducting the sensitivity analyses (see supplementary table S12)."
+    },
+    {
+      "t": "h3",
+      "pl": "Monoterapia witaminą D",
+      "en": "Vitamin D monotherapy"
+    },
+    {
+      "t": "p",
+      "pl": "Czterdzieści sześć badań (96 296 uczestników) oceniało suplementację witaminy D przy średniej obserwacji 2,0 lata (ryc. 3 i ryc. uzupełniająca S7).",
+      "en": "Forty six trials (96 296 participants) studied the effect of vitamin D supplementation over a mean follow-up of 2.0 years (fig 3 and supplementary figure S7)"
+    },
+    {
+      "t": "p",
+      "pl": "Ryc. 3. Łączny efekt suplementacji witaminy D vs placebo lub brak leczenia na ryzyko jakiegokolwiek złamania (wyniki dla innych złamań i upadków – ryc. uzupełniająca S7).",
+      "en": "Fig 3 Pooled effect of vitamin D supplementation versus placebo or no treatment for risk of any fracture (results for other fracture types and falls are shown in supplementary figure S7). CI=confidence interval; df=degrees of freedom"
+    },
+    {
+      "t": "p",
+      "pl": "Suplementacja witaminy D **ma niewielki lub żaden wpływ** na ryzyko jakiegokolwiek złamania (36 badań, 92 415 uczestników; RR 1,00; 95% CI 0,95–1,06; wysoka pewność). Ryc. uzupełniająca S7 pokazuje łączne efekty dla innych złamań i upadków. Witamina D ma niewielki lub żaden wpływ na ryzyko złamania biodra (15 badań, 72 344 uczestników; 1,13; 1,00–1,27; wysoka pewność), złamania pozakręgowego (20 badań, 77 329 uczestników; 1,01; 0,95–1,06; wysoka), złamania kręgu (7 badań, 11 803 uczestników; 1,04; 0,66–1,65; wysoka), ryzyko upadku (32 badania, 65 234 uczestników; 1,01; 0,98–1,04; wysoka) i całkowitą liczbę upadków (12 badań, 68 022 uczestników; IRR 1,00; 95% CI 0,95–1,06; wysoka pewność).",
+      "en": "Vitamin D supplementation has little to no effect on the risk of any fracture (36 trials, 92 415 participants; risk ratio 1.00, 95% CI 0.95 to 1.06; high certainty of evidence). Supplementary figure S7 shows the pooled effects for other fracture types and falls. Vitamin D has little to no effect on the risk of hip fracture (15 trials; 72 344 participants; 1.13, 1.00 to 1.27; high certainty), risk of non-vertebral fracture (20 trials, 77 329 participants; 1.01, 0.95 to 1.06; high certainty), vertebral fracture (7 trials, 11 803 participants; 1.04, 0.66 to 1.65; high certainty), risk of falling (32 trials, 65 234 participants; 1.01, 0.98 to 1.04; high certainty), and total number of falls (12 trials, 68 022 participants; incidence rate ratio 1.00, 95% CI 0.95 to 1.06; high certainty)."
+    },
+    {
+      "t": "p",
+      "pl": "Nie stwierdzono wiarygodnych efektów w podgrupach (tabela uzupełniająca S13). W głównej analizie podgrup efekt witaminy D nie różnił się między populacjami dużego ryzyka i bez dużego ryzyka. Metaregresja _post hoc_ nie wykazała istotnego związku stężenia witaminy D z efektem leczenia (ryc. uzupełniająca S8). Wyniki były trwałe w analizach wrażliwości (tabela uzupełniająca S14).",
+      "en": "We did not identify any credible subgroup effects (see supplementary table S13). In the primary subgroup analyses, we did not find any difference in the treatment effects of vitamin D supplementation in high risk compared with not at high risk populations. The post hoc meta-regression models showed no significant association between vitamin D levels and treatment effects (see supplementary figure S8). Results remained robust after conducting the sensitivity analyses (see supplementary table S14)."
+    },
+    {
+      "t": "h3",
+      "pl": "Wapń i witamina D łącznie",
+      "en": "Calcium and vitamin D combined"
+    },
+    {
+      "t": "p",
+      "pl": "Szesnaście badań (51 172 uczestników) oceniało łączną suplementację wapnia i witaminy D przy średniej obserwacji 2,3 roku (ryc. 4 i ryc. uzupełniająca S9).",
+      "en": "Sixteen trials (51 172 participants) studied the effect of combined calcium and vitamin D supplementation over a mean follow-up of 2.3 years (fig 4 and supplementary figure S9)"
+    },
+    {
+      "t": "p",
+      "pl": "Ryc. 4. Łączny efekt suplementacji wapnia z witaminą D vs placebo lub brak leczenia na ryzyko jakiegokolwiek złamania (wyniki dla innych złamań i upadków – ryc. uzupełniająca S9).",
+      "en": "Fig 4 Pooled effect of combined calcium and vitamin D supplementation versus placebo or no treatment for risk of any fracture (results for other fracture types and falls are shown in supplementary figure S9). CI=confidence interval; df=degrees of freedom"
+    },
+    {
+      "t": "p",
+      "pl": "Suplementacja łączna **ma niewielki lub żaden wpływ** na ryzyko jakiegokolwiek złamania (15 badań, 51 126 uczestników; RR 0,91; 95% CI 0,84–0,99; wysoka pewność). Ryc. uzupełniająca S9 pokazuje łączne efekty dla innych złamań i upadków. Suplementacja łączna ma też niewielki lub żaden wpływ na ryzyko złamania biodra (9 badań, 49 909 uczestników; 0,84; 0,74–0,96; wysoka pewność) i złamania kręgu (4 badania, 42 185 uczestników; 0,90; 0,74–1,09; wysoka). Prawdopodobnie ma niewielki lub żaden wpływ na ryzyko złamania pozakręgowego (7 badań, 10 324 uczestników; 0,87; 0,78–0,96; umiarkowana pewność) i upadku (10 badań, 11 068 uczestników; 0,92; 0,84–1,00; umiarkowana), a może mieć niewielki lub żaden wpływ na całkowitą liczbę upadków (4 badania, 7532 uczestników; IRR 0,95; 95% CI 0,88–1,03; niska pewność). Choć trzy metaanalizy wykazały różnice **istotne statystycznie**, różnice bezwzględne nie osiągnęły progów uznanych za istotne klinicznie – dlatego uznano, że suplementacja łączna daje niewielką korzyść lub żadną.",
+      "en": "Combined supplementation has little to no effect on the risk of any fracture (15 trials, 51 126 participants; risk ratio 0.91, 95% CI 0.84 to 0.99; high certainty of evidence). Supplementary figure S9 shows the pooled effects for other fracture types and falls. Combined supplementation also has little to no effect on the risk of hip fracture (9 trials, 49 909 participants; 0.84, 0.74 to 0.96; high certainty) and vertebral fracture (4 trials, 42 185 participants; 0.90, 0.74 to 1.09; high certainty). Combined supplementation likely has little to no effect on the risk of non-vertebral fracture (7 trials, 10 324 participants; 0.87, 0.78 to 0.96; moderate certainty) and risk of falling (10 trials, 11 068 participants; 0.92, 0.84 to 1.00; moderate certainty) and may have little to no effect on the total number of falls (4 trials, 7532 participants; incidence rate ratio 0.95, 95% CI 0.88 to 1.03; low certainty). Although three meta-analyses showed statistically significant differences, the absolute differences did not reach thresholds considered clinically meaningful; therefore, combined supplementation was judged to provide little to no benefit."
+    },
+    {
+      "t": "p",
+      "pl": "Nie stwierdzono wiarygodnych efektów w podgrupach (tabela uzupełniająca S15). W głównej analizie podgrup efekt witaminy D z wapniem nie różnił się między populacjami dużego ryzyka i bez dużego ryzyka. Analizy wrażliwości wykazały, że **jedno badanie** miało nieproporcjonalnie duży wpływ na wynik ogólny (tabela uzupełniająca S16). W metodzie „pomiń jedno” wykluczenie tego badania nieco osłabiło efekt i trzy wyniki przestały być istotne statystycznie. Ryzyko względne dla jakiegokolwiek złamania zmieniło się z 0,91 (95% CI 0,84–0,99) na 0,96 (0,91–1,01), dla złamania biodra z 0,84 (0,74–0,96) na 0,88 (0,75–1,05), a dla złamania pozakręgowego z 0,87 (0,78–0,96) na 0,90 (0,78–1,05).",
+      "en": "We did not identify any credible subgroup effects (see supplementary table S15). In the primary subgroup analyses, we did not find any difference in the treatment effects of vitamin D combined with calcium in high risk populations compared with those not at high risk. Sensitivity analyses indicated that one study had a disproportionate influence on the overall findings (see supplementary table S16). Using a leave-one-out approach, exclusion of this trial slightly attenuated the treatment effect and resulted in a loss of statistical significance for three outcomes. The relative risk for any fracture changed from 0.91 (95% CI 0.84 to 0.99) to 0.96 (0.91 to 1.01), for hip fracture from 0.84 (0.74 to 0.96) to 0.88 (0.75 to 1.05), and for non-vertebral fracture from 0.87 (0.78 to 0.96) to 0.90 (0.78 to 1.05)."
+    },
+    {
+      "t": "h3",
+      "pl": "Analizy wrażliwości post hoc",
+      "en": "Post hoc sensitivity analyses"
+    },
+    {
+      "t": "p",
+      "pl": "Wyniki były trwałe także w analizach wrażliwości _post hoc_ (tabela uzupełniająca S17).",
+      "en": "Results remained robust after conducting the post hoc sensitivity analyses (see supplementary table S17)."
+    },
+    {
+      "t": "h",
+      "pl": "Dyskusja",
+      "en": "Discussion"
+    },
+    {
+      "t": "p",
+      "pl": "Ten przegląd systematyczny 69 badań ze 153 902 uczestnikami wykazał, że suplementacja wapnia, witaminy D lub obu łącznie **ma niewielki lub żaden wpływ na zapobieganie złamaniom i upadkom**, głównie na podstawie danych o umiarkowanej i wysokiej pewności. Monoterapia wapniem i monoterapia witaminą D nie zmniejszyły istotnie żadnego punktu końcowego – ani statystycznie, ani klinicznie. Nieoczekiwanie zaobserwowano tendencję do możliwego **zwiększenia liczby złamań biodra** przy monoterapii wapniem, ale wynik ten był nieprecyzyjny, niepewny i biologicznie mało prawdopodobny.",
+      "en": "This systematic review of 69 trials involving 153 902 participants found that calcium, vitamin D, or combined supplementation has little to no effect on fracture and fall prevention, based largely on moderate to high certainty of evidence. Calcium and vitamin D monotherapy did not significantly reduce any outcome, either statistically or clinically. We unexpectedly observed a trend towards a possible increase in hip fractures with calcium monotherapy, but this finding was imprecise and uncertain and biologically implausible."
+    },
+    {
+      "t": "p",
+      "pl": "Trzy metaanalizy łącznej suplementacji wapnia i witaminy D wykazały efekty istotne statystycznie. Bezwzględne korzyści w zapobieganiu złamaniom były jednak mniejsze od ustalonych minimalnych istotnych różnic: o **1%** mniej złamań w dowolnym miejscu (liczba potrzebnych do leczenia, **NNT 100**), o **0,3%** mniej złamań biodra (**NNT 333**) i o **1,6%** mniej złamań pozakręgowych (**NNT 63**). Analizy wrażliwości wskazały, że te bezwzględne zmniejszenia ryzyka wynikały w dużej mierze z jednego badania w populacji bardzo dużego ryzyka – w populacji ogólnej różnice byłyby więc zapewne jeszcze mniejsze.",
+      "en": "Three meta-analyses evaluating combined calcium and vitamin D supplementation reported statistically significant treatment effects. The absolute benefits for fracture prevention were, however, lower than the minimal clinically important differences established: 1% fewer fractures at any site (number needed to treat of 100), 0.3% fewer hip fractures (number needed to treat of 333), and 1.6% fewer non-vertebral fractures (number needed to treat of 63). Sensitivity analyses indicated that these absolute risk reductions were largely explained by one trial conducted in a very high risk population, suggesting that the observed differences would likely be even smaller in the general population."
+    },
+    {
+      "t": "p",
+      "pl": "W licznych analizach podgrup nie znaleziono spójnych dowodów na różne efekty leczenia. Dla osób dużego ryzyka lub wymagających opieki instytucjonalnej dane były jednak ograniczone dla wielu punktów końcowych monoterapii wapniem i suplementacji łącznej. Choć analizy obejmowały populacje dużego ryzyka, efekty bezwzględne, na których opierają się wnioski, mogą w pewnym stopniu niedoszacowywać korzyści w tych populacjach, zwłaszcza dla suplementacji łącznej – trzeba to brać pod uwagę, stosując wyniki w tych grupach.",
+      "en": "Across the numerous subgroup analyses, we found no consistent evidence of different treatment effects. Evidence for those at high risk or requiring residential care, however, was limited for many outcomes for calcium monotherapy and combined supplementation. Although our analyses included high risk populations, the absolute effects used for our conclusions may somewhat underestimate benefits for such populations, particularly for combined supplementation, and this should be considered when applying the findings to these populations."
+    },
+    {
+      "t": "h3",
+      "pl": "Mocne i słabe strony przeglądu",
+      "en": "Strengths and weaknesses of this systematic review"
+    },
+    {
+      "t": "p",
+      "pl": "Mocne strony przeglądu to szerokie kryteria włączenia, kompleksowe wyszukiwanie oraz niezależna praca par recenzentów przy wyborze badań, wyodrębnianiu danych i ocenie ryzyka błędu (RoB 2) i pewności danych (GRADE). Włączenie niedawnych dużych badań witaminy D zwiększyło moc statystyczną i precyzję oszacowań. Wpływ kluczowych zmiennych klinicznych zbadano w wielu analizach podgrup, w tym porównując badania w populacjach dużego ryzyka i bez niego.",
+      "en": "Strengths of this systematic review include the broad eligibility criteria, a comprehensive search, and pairs of reviewers independently screening studies, extracting data, and assessing risk of bias (ROB 2) and certainty of the evidence (GRADE). Incorporation of recent large scale trials on vitamin D increased statistical power and precision of treatment effects. We also explored the effect of key clinical variables through multiple subgroup analyses, including comparisons of trials that enrolled high risk populations versus those not at high risk."
+    },
+    {
+      "t": "p",
+      "pl": "Kluczowym ograniczeniem jest to, że niektóre analizy podgrup obejmowały niewiele badań i uczestników, dlatego ich wyniki trzeba interpretować ostrożnie. Nie wykonano też analiz podgrup wewnątrz badań, uważanych za najbardziej rygorystyczny sposób badania różnic między cechami populacji. Również interpretacja minimalnych istotnych różnic ma ważne ograniczenia. Nieprecyzyjność efektów bezwzględnych oceniano podejściem minimalnie kontekstualizowanym wg metodologii GRADE. Nie angażowano jednak pacjentów do ustalania minimalnych istotnych różnic ani nie znaleziono jasnych progów do oceny znaczenia klinicznego wyników. Dlatego konsensusem przyjęto **arbitralne progi** efektów bezwzględnych, ze świadomością, że inne zespoły czy lekarze mogą inaczej definiować, co jest istotne klinicznie. Wreszcie, ważnym ograniczeniem jest to, że wyników **nie można odnosić do osób leczonych lekami na osteoporozę**. Niemal wszystkie badania z randomizacją leków na osteoporozę podają wapń lub witaminę D (albo oba) jako leczenie podstawowe – to główny powód, dla którego obecne wytyczne zalecają te suplementy jako leczenie towarzyszące u takich chorych.",
+      "en": "A key limitation of our review is that several of the subgroup analyses included only a small number of trials and participants, and therefore these findings should be interpreted with caution. In addition, we did not perform within trial subgroup analyses, which are considered the most rigorous approach for examining differences across population characteristics. Our interpretation of minimally important differences also has important limitations. To rate the imprecision of absolute effects, we adopted a minimally contextualised approach based on GRADE methodology. We did not, however, involve patient partners in establishing minimally important differences, nor did we identify any clear thresholds to judge the clinical significance of the findings. Accordingly, by consensus, we defined arbitrary absolute effect thresholds for what constitutes important effects, recognising that different teams or clinicians may have alternative definitions of what is clinically meaningful. Finally, another important limitation is the non-generalisability of our findings to people using osteoporosis drugs. Nearly all randomised controlled trials of osteoporosis drugs provide calcium or vitamin D, or both, as background treatment, which is a major reason current clinical guidelines recommend these supplements as co-interventions for such patients."
+    },
+    {
+      "t": "p",
+      "pl": "Część ograniczeń wynika z ograniczeń włączonych badań. W wielu z nich stosowano małe dawki witaminy D i włączano osoby bez dużego ryzyka złamań lub upadków, często z prawidłowym wyjściowym stężeniem witaminy D. Krótki czas trwania i małe próby wielu badań mogły też utrudnić wykrycie różnic istotnych klinicznie. Efekty były jednak spójne w analizach podgrup, co zmniejsza te obawy. Co ważne, nie można wykluczyć, że wyniki częściowo tłumaczy **przyjmowanie wapnia i witaminy D na własną rękę w grupach kontrolnych**, co mogło przesuwać wyniki w stronę braku efektu. Niemal wszystkie badania pozwalały uczestnikom na suplementy spoza badania albo nie opisywały jasno zaleceń, by ich unikać.",
+      "en": "Some limitations of our systematic review reflect inherent limitations of the included trials. Many trials prescribed low doses of vitamin D and enrolled participants not at high risk of fractures or falls, often with normal baseline vitamin D levels. The short duration and small sample sizes of many trials may also have limited the possibility to detect clinically meaningful differences. Nonetheless, treatment effects remained consistent across subgroup analyses, which helps reduce concerns about these important limitations. Importantly, we could not exclude that our findings may be partly explained by personal intake of calcium and vitamin D supplements in control groups, potentially biasing results towards the null. Almost all studies either allowed participants to take non-trial supplements or did not clearly report instructions for avoiding non-trial supplementation."
+    },
+    {
+      "t": "h3",
+      "pl": "Wyniki na tle innych danych",
+      "en": "Results in context"
+    },
+    {
+      "t": "p",
+      "pl": "Pierwsze duże badanie witaminy D (z wapniem), opublikowane na początku lat 90., wykazało względne zmniejszenie złamań pozakręgowych o **17%** (bezwzględne o 3,2%) i złamań biodra o **23%** (bezwzględne o 2,5%) w ciągu 3 lat. Badanie to obejmowało jednak **starsze kobiety (średnio 84 lata) w placówkach opieki** z dużym ryzykiem złamania biodra (11% w ciągu 3 lat), małym wyjściowym stężeniem witaminy D (średnio 20 nmol/l we współczesnych oznaczeniach) i małym spożyciem wapnia (średnio 513 mg/d) – wiele z nich mogło mieć nierozpoznaną osteomalację. Tych wyników, uzyskanych w populacji dużego ryzyka, nie można więc uogólniać na inne populacje. Mimo to badanie wzbudziło zainteresowanie korzyściami wapnia i witaminy D dla układu ruchu, choć kolejne badania nie potwierdziły jego wyników.",
+      "en": "The first major trial investigating vitamin D (with calcium), published in the early 1990s, reported a 17% relative reduction in non-vertebral fractures (absolute reduction of 3.2%) and a 23% relative reduction in hip fractures (absolute reduction of 2.5%) over three years. However, this trial enrolled old women (mean age of 84 years) requiring residential care with high risk of hip fracture (11% over three years), low baseline vitamin D levels (mean 20 nmol/L using modern assays), and low dietary calcium intake (mean 513 mg/day), many of whom may have had unrecognised osteomalacia. As such, these findings, obtained in a high risk population, may not be generalisable to other populations. Nevertheless, this trial generated interest for the musculoskeletal benefits of calcium and vitamin D, although its findings were not replicated in subsequent trials."
+    },
+    {
+      "t": "p",
+      "pl": "Zgodnie z tym kilka przeglądów systematycznych z początku lat 2000. sugerowało, że witamina D, z wapniem lub bez, może zmniejszać ryzyko złamań i upadków. Wnioski opierały się jednak często na niewielu badaniach, konkretnych schematach dawkowania lub analizach podgrup albo na efektach o niepewnym klinicznie zmniejszeniu ryzyka bezwzględnego. Na wczesne metaanalizy mogły też silnie wpłynąć dwa badania z wątpliwościami co do rzetelności publikacji – jedno z nich zostało już **wycofane**. Niespójności w wyodrębnianiu i analizie danych mogły dodatkowo sprzyjać pozytywnym wynikom niektórych metaanaliz.",
+      "en": "In line with these findings, several systematic reviews published in the early 2000s suggested that vitamin D, with or without calcium, might reduce the risk of fractures and falling. Conclusions, however, often relied on a small number of trials, specific dosing regimens or subgroup analyses, or treatment effects with clinically uncertain absolute risk reductions. Early meta-analyses might also have been heavily influenced by two trials with concerns about publication integrity, one of which has since been retracted. Inconsistencies in how trial data were extracted and analysed may have further contributed to positive findings in some meta-analyses."
+    },
+    {
+      "t": "p",
+      "pl": "Najnowsze przeglądy systematyczne dają odmienny obraz korzyści witaminy D dla układu ruchu. Przegląd parasolowy skuteczności witaminy D w zapobieganiu złamaniom objął 25 przeglądów systematycznych i nie wykazał istotnych efektów monoterapii, a efekty witaminy D z wapniem uznał za niepewne. Niedawne przeglądy wpływu witaminy D (z wapniem lub bez) na upadki dały sprzeczne wyniki.",
+      "en": "Most recent systematic reviews provide a contrasting view of the musculoskeletal benefits of vitamin D. An umbrella review evaluating the efficacy of vitamin D for fracture prevention identified 25 systematic reviews and concluded no significant effects with monotherapy and uncertain effects with vitamin D combined with calcium. Recent systematic reviews exploring the effect of vitamin D, with or without calcium, on falls reported conflicting findings."
+    },
+    {
+      "t": "p",
+      "pl": "Mimo tych danych wytyczne kliniczne nadal promują suplementację witaminy D. Niedawny przegląd systematyczny 34 wytycznych z lat 2010–2020 wykazał, że **70%** zalecało lub sugerowało suplementy witaminy D w zapobieganiu złamaniom lub dla ogólnego zdrowia. W efekcie liczba recept na witaminę D szybko rośnie w wielu krajach. W samej Wielkiej Brytanii koszty recept wzrosły z 13 mln £ (18 mln $; 15 mln €) w 2001 r. do 111 mln £ w 2021 r. Niedawna analiza kosztów i korzyści oszacowała, że podawanie wapnia i witaminy D wszystkim dorosłym ≥ 50 lat z osteoporozą w USA i Unii Europejskiej kosztowałoby ok. 2 mld $ rocznie. Obciążenie mogłoby być jeszcze większe po rozszerzeniu na inne kraje lub populacje bez osteoporozy.",
+      "en": "Despite this body of evidence, clinical guidelines continue to promote vitamin D supplementation. A recent systematic review of 34 guidelines published between 2010 and 2020 found that 70% recommended or suggested vitamin D supplements for fracture prevention or general health. Consequently, vitamin D prescriptions have rapidly increased in many countries. In the UK alone, prescription costs have increased from ₤13m ($18m; €15m) in 2001 to ₤111m in 2021. A recent cost-benefit analysis estimated that providing calcium and vitamin D supplements to all adults aged 50 years and older with osteoporosis in the US and European Union would cost about $2bn annually. The economic burden could be even higher if extended to other countries or populations without osteoporosis."
+    },
+    {
+      "t": "p",
+      "pl": "Niektórzy mogą twierdzić, że suplementy witaminy D i wapnia są na ogół dobrze tolerowane i mogą dawać korzyści na poziomie populacji. To uzasadnienie nie dotyczy jednak monoterapii witaminą D, bo wyniki jasno wykazały brak korzyści. Ponadto suplementy wapnia są często trudne do połknięcia i źle tolerowane przez starszych dorosłych – często powodują **działania niepożądane ze strony przewodu pokarmowego** (zaparcia, wzdęcia, ból brzucha, kurcze). Jedno badanie sugerowało możliwy wzrost hospitalizacji z przyczyn żołądkowo-jelitowych przy suplementach wapnia, choć bezwzględny wzrost ryzyka jest niejasny. W badaniu Women’s Health Initiative suplementacja wapnia i witaminy D wiązała się z większą częstością **kamicy nerkowej**, ale przy małym wzroście ryzyka bezwzględnego (0,05%). Niektóre dane sugerują względny wzrost ryzyka **zawału serca** o 10–20% (bezwzględny o 0,5–1%) przy suplementach wapnia, ale metaanalizy dały sprzeczne wyniki.",
+      "en": "Some may argue that vitamin D and calcium supplements are generally well tolerated and might provide population level benefits. This rationale does not apply to vitamin D monotherapy, however, as our findings clearly demonstrated no benefit. Furthermore, calcium supplements are often difficult to swallow and poorly tolerated in older adults, commonly causing gastrointestinal adverse effects such as constipation, bloating, abdominal pain, or cramps. One study suggested a possible increase in gastrointestinal related hospital admissions associated with calcium supplements, although the absolute risk increase remains unclear. In the Women’s Health Initiative trial, calcium and vitamin D supplementation was linked to a higher incidence of kidney calculi, but with a low absolute risk increase (0.05%). Some data suggest a 10-20% relative increase (0.5-1% absolute increase) in myocardial infarction associated with calcium supplement intake, but meta-analyses reported conflicting results."
+    },
+    {
+      "t": "h3",
+      "pl": "Znaczenie i przyszłe badania",
+      "en": "Implications and future research"
+    },
+    {
+      "t": "p",
+      "pl": "Poza **ćwiczeniami fizycznymi** i **lekami na osteoporozę** niewiele interwencji z danymi o umiarkowanej lub wysokiej pewności konsekwentnie zmniejsza ryzyko złamań. Niedawne przeglądy Cochrane strategii zapobiegania upadkom wykazały ograniczone lub niepewne korzyści większości pojedynczych interwencji, choć ćwiczenia i modyfikacje otoczenia wydają się obiecujące.",
+      "en": "Apart from exercise and drug treatments for osteoporosis, few interventions with moderate or high certainty evidence have been consistently shown to reduce the risk of fractures. Recent Cochrane reviews of fall prevention strategies found limited or uncertain benefits for most single interventions, although exercise and environmental modifications appear promising."
+    },
+    {
+      "t": "p",
+      "pl": "Przyszłe badania mogą oceniać inne niż wapń i witamina D interwencje zapobiegające złamaniom i upadkom: strategie dietetyczne, przegląd leków, podejścia edukacyjne i behawioralne, interwencje wieloskładnikowe i narzędzia cyfrowe do zapobiegania upadkom.",
+      "en": "Future trials may evaluate interventions other than calcium, vitamin D, or combined supplementation to prevent fractures and falls. Potential areas of investigation include dietary strategies, drug review, educational or behavioural approaches, multicomponent interventions, and digital tools for fall prevention."
+    },
+    {
+      "t": "h",
+      "pl": "Wnioski",
+      "en": "Conclusion"
+    },
+    {
+      "t": "p",
+      "pl": "Przegląd wykazał, że wapń w połączeniu z witaminą D był jedyną interwencją związaną z istotnym statystycznie zmniejszeniem ryzyka złamań, a żadna interwencja nie zmniejszyła istotnie statystycznie liczby upadków. Biorąc pod uwagę bezwzględne zmniejszenie ryzyka i progi uznane za istotne klinicznie, suplementy wapnia, witaminy D lub obu łącznie dają **niewielką korzyść lub żadną** w zapobieganiu złamaniom i upadkom. Wyniki **nie uzasadniają rutynowej suplementacji** wapnia, witaminy D ani obu łącznie w celu zapobiegania złamaniom lub upadkom. Mogą jednak nie dotyczyć osób ze swoistymi chorobami kości, leczonych lekami na osteoporozę lub długotrwale przyjmujących glikokortykosteroidy. Lekarze, zespoły tworzące wytyczne i agencje regulacyjne powinni ponownie ocenić ogólne zalecenia suplementacji wapnia i witaminy D w świetle obecnych danych.",
+      "en": "Our systematic review found that calcium combined with vitamin D was the only intervention associated with a statistically significant reduction in risk of fractures, while no intervention showed a statistically significant reduction in falls. Based on absolute risk reductions and thresholds considered clinically meaningful, this review found little to no benefits with calcium, vitamin D, or combined supplements on fracture and fall prevention. These findings do not support routine supplementation with calcium, vitamin D, or combined supplementation to prevent fractures or falls. However, the results may not be generalisable to individuals with specific bone disorders or to those receiving drug treatment for osteoporosis or using long term corticosteroids. Clinicians, guideline panels, and regulatory agencies should re-evaluate their general recommendations for calcium and vitamin D supplementation in light of current evidence."
+    },
+    {
+      "t": "h3",
+      "pl": "Co już wiadomo",
+      "en": "What is already known on this topic"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "Wcześniejsze przeglądy systematyczne nie wykazały zmniejszenia liczby złamań przy monoterapii wapniem lub witaminą D, a wyniki leczenia łącznego były niespójne; wpływ witaminy D na upadki różnił się między przeglądami.",
+        "Mimo to wielu lekarzy, wytyczne i agencje regulacyjne zalecają suplementację witaminy D (z wapniem lub bez) dla zdrowia układu ruchu.",
+        "Liczba recept na wapń i witaminę D znacznie wzrosła od początku lat 2000."
+      ],
+      "en": [
+        "Previous systematic reviews have found no reduction in fractures with calcium or vitamin D monotherapy and inconsistent results with their combined use, and the effect of vitamin D on falls is inconsistent across systematic reviews",
+        "Despite these results, many clinicians, guidelines, and regulatory agencies recommend vitamin D supplementation (with or without calcium) for musculoskeletal health",
+        "Prescriptions for calcium and vitamin D have increased substantially since the early 2000s"
+      ]
+    },
+    {
+      "t": "h3",
+      "pl": "Co wnosi ten przegląd",
+      "en": "What this study adds"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "W tym przeglądzie systematycznym i metaanalizie badań z randomizacją suplementacja wapnia, witaminy D lub obu łącznie daje niewielką korzyść lub żadną w zapobieganiu złamaniom i upadkom.",
+        "Wyniki były trwałe po szerokim zbadaniu niejednorodności w licznych analizach podgrup.",
+        "Wyniki nie uzasadniają rutynowej suplementacji wapnia, witaminy D ani obu łącznie w celu zapobiegania złamaniom i upadkom."
+      ],
+      "en": [
+        "In this systematic review and meta-analysis of evidence from randomised controlled trials, calcium, vitamin D, or combined supplementation offers little to no benefit on fracture and fall prevention",
+        "These findings remained robust after an extensive exploration of heterogeneity across multiple subgroup analyses",
+        "The results do not support routine supplementation with calcium or vitamin D, or combined supplementation to prevent fractures and falls"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "69 badań z randomizacją, 153 902 uczestników (głównie ≥ 65 lat, mieszkający w domu, bez dużego ryzyka); suplementy vs placebo/brak leczenia.",
+    "Wapń: jakiekolwiek złamanie RR 0,91 (0,81–1,01) – prawdopodobnie bez efektu; złamanie biodra RR 1,63 (0,86–3,03) – bardzo niepewne.",
+    "Witamina D: jakiekolwiek złamanie RR 1,00 (0,95–1,06), upadki RR 1,01 – brak efektu, wysoka pewność danych.",
+    "Wapń + witamina D: złamania RR 0,91 (0,84–0,99), biodro 0,84 – istotne statystycznie, ale bezwzględnie małe: NNT 100 (złamania), 333 (biodro), 63 (pozakręgowe).",
+    "Pozytywny wynik leczenia łącznego zależy głównie od jednego badania u kobiet z domów opieki (ok. 84 lat, niedobór witaminy D, mało wapnia w diecie).",
+    "Wnioski nie dotyczą osób leczonych lekami na osteoporozę ani długotrwale glikokortykosteroidami – tam wapń i witamina D są leczeniem towarzyszącym."
+  ],
+  "practice": [
+    "Nie zalecaj rutynowo wapnia ani witaminy D zdrowym starszym osobom mieszkającym w domu tylko „na złamania i upadki”.",
+    "U chorych leczonych bisfosfonianem, denosumabem itp. utrzymuj wapń i witaminę D zgodnie z wytycznymi – tam to leczenie podstawowe.",
+    "Zapobieganie upadkom to przede wszystkim ćwiczenia (równowaga, siła), modyfikacja otoczenia i przegląd leków (np. leki nasenne, hipotensyjne).",
+    "Zapobieganie złamaniom: ocena ryzyka (np. FRAX), rozpoznanie i leczenie osteoporozy – a nie same suplementy."
+  ],
+  "safety": [
+    "Suplementy wapnia często powodują zaparcia, wzdęcia i ból brzucha; mogą zwiększać ryzyko kamicy nerkowej (WHI: +0,05%).",
+    "Niektóre dane sugerują wzrost ryzyka zawału serca przy suplementach wapnia (względnie 10–20%) – metaanalizy są niespójne.",
+    "Nie odstawiaj wapnia i witaminy D chorym z osteoporozą leczonym farmakologicznie ani z udokumentowanym niedoborem lub osteomalacją."
+  ],
+  "quiz": [
+    {
+      "q": "Jaki był wpływ monoterapii witaminą D na ryzyko jakiegokolwiek złamania w metaanalizie z BMJ (2026)?",
+      "options": [
+        "RR 0,91 – mała korzyść przy umiarkowanej pewności danych",
+        "RR 0,84 – korzyść dotycząca głównie złamań biodra",
+        "RR 1,13 – istotny wzrost ryzyka przy wysokiej pewności",
+        "RR 1,00 – brak efektu przy wysokiej pewności danych"
+      ],
+      "correct": 3,
+      "explain": "Witamina D: 36 badań, RR 1,00 (95% CI 0,95–1,06), wysoka pewność. RR 1,13 (1,00–1,27) dotyczył złamania biodra i również oceniono go jako brak efektu; 0,91 i 0,84 to wyniki wapnia z witaminą D."
+    },
+    {
+      "q": "Wapń z witaminą D zmniejszył ryzyko jakiegokolwiek złamania z 11,3% do 10,3% (RR 0,91; 95% CI 0,84–0,99). Jak autorzy ocenili ten wynik?",
+      "options": [
+        "Istotny statystycznie, ale poniżej progu istotności klinicznej",
+        "Istotny statystycznie i klinicznie, przy NNT równym 10",
+        "Nieistotny statystycznie, ale istotny klinicznie u starszych",
+        "Nieistotny ani statystycznie, ani klinicznie, przy NNT 333"
+      ],
+      "correct": 0,
+      "explain": "Bezwzględne zmniejszenie o 1% (NNT 100) było mniejsze od przyjętego progu 2% – dlatego uznano, że korzyść jest niewielka lub żadna. NNT 333 dotyczy złamań biodra."
+    },
+    {
+      "q": "Na czym w dużej mierze opierał się pozytywny wynik łącznej suplementacji wapnia i witaminy D?",
+      "options": [
+        "Na dużym badaniu u młodych kobiet po menopauzie w Ameryce",
+        "Na kilku badaniach z dużymi jednorazowymi dawkami witaminy D",
+        "Na jednym badaniu u kobiet ok. 84 lat w placówkach opieki",
+        "Na badaniach osób leczonych równocześnie bisfosfonianami"
+      ],
+      "correct": 2,
+      "explain": "Wykluczenie jednego badania (kobiety średnio 84 lata, placówki opieki, stężenie witaminy D ok. 20 nmol/l, wapń w diecie ok. 513 mg/d) osłabiło efekt i trzy wyniki przestały być istotne. Badania leków na osteoporozę wykluczano."
+    },
+    {
+      "q": "Do której grupy wnioski tej metaanalizy NIE odnoszą się według autorów?",
+      "options": [
+        "Osób ≥ 65 lat mieszkających samodzielnie w domu",
+        "Chorych leczonych lekami na osteoporozę",
+        "Kobiet po menopauzie bez przebytych złamań",
+        "Osób z prawidłowym stężeniem witaminy D"
+      ],
+      "correct": 1,
+      "explain": "Wykluczono badania leków na osteoporozę i glikokortykosteroidów; w badaniach leków przeciwosteoporotycznych wapń i witamina D są leczeniem podstawowym i wytyczne zalecają je jako leczenie towarzyszące."
+    },
+    {
+      "q": "Które działanie niepożądane łącznej suplementacji wapnia i witaminy D opisano w badaniu Women’s Health Initiative?",
+      "options": [
+        "Częstsza hiperkalcemia wymagająca hospitalizacji",
+        "Częstsze zakrzepice żył głębokich kończyn dolnych",
+        "Częstsze napady dny moczanowej u starszych kobiet",
+        "Częstsza kamica nerkowa przy małym wzroście ryzyka"
+      ],
+      "correct": 3,
+      "explain": "W WHI suplementacja wapnia i witaminy D wiązała się z częstszą kamicą nerkową, ale bezwzględny wzrost ryzyka był mały (0,05%). Pozostałe działania nie są opisane w pracy."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Metaanaliza BMJ 2026 – ile badań i uczestników?",
+      "back": "69 badań z randomizacją, 153 902 uczestników; mediana wieku 71,2 roku, 87% badań – osoby mieszkające w domu."
+    },
+    {
+      "front": "Witamina D w monoterapii a złamania i upadki?",
+      "back": "Brak efektu (wysoka pewność): złamania RR 1,00 (0,95–1,06), upadki RR 1,01 (0,98–1,04), liczba upadków IRR 1,00."
+    },
+    {
+      "front": "Wapń w monoterapii a złamania?",
+      "back": "Prawdopodobnie bez efektu: RR 0,91 (0,81–1,01); złamanie biodra RR 1,63 (0,86–3,03) – bardzo niepewne."
+    },
+    {
+      "front": "Wapń + witamina D – NNT dla złamań?",
+      "back": "Jakiekolwiek złamanie: −1% (NNT 100); biodro: −0,3% (NNT 333); pozakręgowe: −1,6% (NNT 63) – poniżej progów istotności klinicznej."
+    },
+    {
+      "front": "Progi istotności klinicznej przyjęte w metaanalizie?",
+      "back": "Bezwzględnie: biodro 0,7%; złamania jakiekolwiek, pozakręgowe i kręgów 2%; ryzyko upadku 3%; 5 upadków na 100 osobolat."
+    },
+    {
+      "front": "Kto był w pierwszym dużym badaniu wapnia z witaminą D (lata 90.)?",
+      "back": "Kobiety ok. 84 lat w placówkach opieki, witamina D ok. 20 nmol/l, wapń w diecie ok. 513 mg/d; −23% złamań biodra, −17% pozakręgowych."
+    },
+    {
+      "front": "Co zmniejsza ryzyko złamań i upadków poza suplementami?",
+      "back": "Ćwiczenia fizyczne i leki na osteoporozę; przy upadkach – też modyfikacje otoczenia."
+    },
+    {
+      "front": "Działania niepożądane suplementów wapnia?",
+      "back": "Zaparcia, wzdęcia, ból brzucha, kurcze; kamica nerkowa (WHI +0,05%); możliwy wzrost ryzyka zawału (dane niespójne)."
+    }
+  ],
+  "gloss": {
+    "NNT": "liczba chorych, których trzeba leczyć, by u jednego zapobiec zdarzeniu",
+    "IRR": "iloraz częstości zdarzeń (ang. incidence rate ratio)",
+    "GRADE": "system oceny pewności danych naukowych",
+    "RoB 2": "narzędzie Cochrane do oceny ryzyka błędu w badaniach z randomizacją",
+    "PRISMA": "standard raportowania przeglądów systematycznych",
+    "WHI": "Women’s Health Initiative – duże badanie u kobiet po menopauzie"
+  }
+}

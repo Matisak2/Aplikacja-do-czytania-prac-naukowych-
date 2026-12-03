@@ -1,0 +1,711 @@
+{
+  "id": "2026-12-11-endometrioza-progestageny-vs-tabletki-pre-empt",
+  "date": "2026-12-11",
+  "kind": "nowosci",
+  "domain": "ginekologia",
+  "minutes": 24,
+  "long": false,
+  "lek": true,
+  "title": "Endometrioza po operacji: długo działający progestagen czy tabletka antykoncepcyjna? Badanie PRE-EMPT",
+  "titleOrig": "Long acting progestogens versus combined oral contraceptive pill for preventing recurrence of endometriosis related pain: the PRE-EMPT pragmatic, parallel group, open label, randomised controlled trial",
+  "why": "Endometrioza dotyczy nawet 1 na 10 kobiet, a po laparoskopii **ból często wraca** – 62% kobiet ma kolejną operację. PRE-EMPT (BMJ 2024, 405 kobiet, 34 szpitale) to największe badanie z randomizacją, które przez **3 lata** porównało dwie najczęstsze strategie po operacji: **DMPA lub wkładkę z lewonorgestrelem** vs **złożoną tabletkę antykoncepcyjną**. Wynik przyda się przy każdej rozmowie z pacjentką w POZ i na ginekologii.",
+  "scope": {
+    "full": true,
+    "text": "Pełne tłumaczenie całej pracy (bez bibliografii i streszczenia, którego treść powtarza wyniki), z Tabelami 1–2 i opisem rycin. Materiały uzupełniające (tabele i ryciny uzupełniające) nie były dostępne w tekście – zostały tylko odwołania do nich."
+  },
+  "readerNotes": [
+    "Skala VAS: w metodach opisana jako 0–100, a w przypisie Tabeli 2 jako 0–10 (wyniki w tabeli rzeczywiście ok. 5–8). Przypis podaje też „0 = najlepszy wynik” – czyli brak bólu. Traktuj wyniki VAS jako skalę 0–10.",
+    "Data początku rekrutacji w ostatecznym układzie: „23 listopada 2015” w metodach, ale „23 października 2015” w opisie analizy – drobna niezgodność w oryginale.",
+    "Badanie **otwarte**, z **małą adherencją** (po 3 latach pierwotnie przydzielone leczenie bez zmian stosowało tylko 26% vs 24%) – to porównanie strategii przepisywania, a nie samych leków. Brak grupy bez leczenia: nie wiadomo, ile daje sama operacja.",
+    "Wynik dla niepowodzenia leczenia (HR 0,67; 95% CI 0,44–1,00) jest **na granicy istotności** – górna granica przedziału to 1,00. Przy włączeniu powrotu bólu do definicji różnica znika (HR 0,89; 0,66–1,19). To raczej sygnał niż mocny dowód.",
+    "Populacja: 91% białych kobiet, głównie endometrioza otrzewnowa stopnia I–II; wykluczono endometriozę głęboką, torbiele endometrialne i niepłodność – wyniki nie dotyczą tych grup.",
+    "Brak porównania z **dienogestem** (2 mg/d), często stosowanym w Polsce jako leczenie pierwszego wyboru bólu w endometriozie, ani z antagonistami GnRH (np. relugoliks z terapią add-back). Wytyczne ESHRE 2022 zalecają COCP lub progestageny bez wskazania jednego – PRE-EMPT to potwierdza.",
+    "**DMPA** długotrwale może zmniejszać gęstość mineralną kości (ostrzeżenie w ChPL przy stosowaniu > 2 lat) i opóźniać powrót płodności o kilka–kilkanaście miesięcy – w badaniu tego nie oceniano; to ważne przy wyborze u młodych kobiet planujących ciążę.",
+    "W Polsce LNG-IUS 20 µg/d (52 mg) jest zarejestrowany m.in. w antykoncepcji i krwawieniach; stosowanie w bólu endometriozy bywa poza wskazaniami rejestracyjnymi – sprawdź aktualną ChPL."
+  ],
+  "source": {
+    "authors": "Kevin G Cooper, Siladitya Bhattacharya, Jane P Daniels, Andrew W Horne, T Justin Clark, Ertan Saridogan, Versha Cheed, Danielle Pirie, Melyda Melyda, Mark Monahan, Tracy E Roberts, Emma Cox, Clive Stubbs, Lee J Middleton; PRE-EMPT Collaborative Group",
+    "journal": "BMJ",
+    "year": 2024,
+    "doi": "10.1136/bmj-2023-079006",
+    "pmid": "38749550",
+    "pmcid": "PMC11094611",
+    "citation": "Cooper KG, Bhattacharya S, Daniels JP, et al. Long acting progestogens versus combined oral contraceptive pill for preventing recurrence of endometriosis related pain: the PRE-EMPT pragmatic, parallel group, open label, randomised controlled trial. BMJ. 2024;385:e079006. doi:10.1136/bmj-2023-079006"
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Zmiany: tłumaczenie na język polski; tabele przetłumaczone i uporządkowane (kilka wierszy połączono); ryciny opisane słownie; pominięcie streszczenia, bibliografii i numerów odnośników; dodanie podsumowania, uwag dla czytelnika, pytań i fiszek."
+  },
+  "blocks": [
+    {
+      "t": "h",
+      "pl": "Wprowadzenie",
+      "en": "Introduction"
+    },
+    {
+      "t": "p",
+      "pl": "Endometrioza to choroba zależna od estrogenów, dotycząca nawet **1 na 10 kobiet** w wieku rozrodczym. Polega na wzroście tkanki podobnej do endometrium poza macicą i może powodować silny ból miednicy i niepłodność, co poważnie pogarsza jakość życia. Do pewnego rozpoznania potrzebna jest laparoskopia, podczas której często od razu wycina się lub niszczy (ablacja) zmienioną tkankę.",
+      "en": "Endometriosis is an oestrogen dependent condition that affects up to one in 10 women of reproductive age. Characterised by the growth of endometrial-like tissue outside the uterus, it can cause severe pelvic pain and infertility that can have a serious impact on quality of life. The condition requires a laparoscopy for definitive diagnosis and is frequently treated by excision or ablation of affected tissue at the same time."
+    },
+    {
+      "t": "p",
+      "pl": "Nawrót endometriozy po operacji jest częsty i stanowi duże wyzwanie. Dane populacyjne ze Szkocji pokazują, że po pierwszej operacji z powodu endometriozy **62%** kobiet ma co najmniej jedną kolejną operację, 45% – dwie lub więcej, a prawie 25% wymaga usunięcia jajników, często razem z histerektomią.",
+      "en": "Recurrence of endometriosis after surgery is common and poses a major challenge to its successful management. Population based data from Scotland shows that, after initial surgery for endometriosis, 62% of treated women have at least one repeat operation, 45% have two or more, and nearly 25% need surgical removal of their ovaries, often combined with a hysterectomy."
+    },
+    {
+      "t": "p",
+      "pl": "Brytyjski NICE i Europejskie Towarzystwo Rozrodu Człowieka i Embriologii (ESHRE) zalecają w leczeniu bólu związanego z endometriozą preparaty hormonalne, w tym **złożoną doustną antykoncepcję** (ang. _combined oral contraceptive pill_, COCP) i **progestageny**. Nie wiadomo, który z tych dwóch schematów lepiej zapobiega nawrotowi bólu po leczeniu operacyjnym. Ponadto **długo działające progestageny** (ang. _long acting progestogens_, LAP) mogą poprawiać kontynuację i przestrzeganie leczenia, bo nie trzeba przyjmować leków codziennie.",
+      "en": "The UK National Institute for Health and Care Excellence and the European Society of Human Reproduction and Embryology recommend the use of hormonal preparations including the combined oral contraceptive pill (COCP) and progestogens to treat endometriosis related pain. It is unclear as to which of these two treatment regimens is better at preventing the recurrence of endometriosis related pain after surgical treatment. Additionally, continuation rates and adherence to treatment might be improved by use of long acting progestogens (LAPs) as there is no need to take drugs on a daily basis."
+    },
+    {
+      "t": "p",
+      "pl": "Celem badania była ocena, czy LAP czy COCP skuteczniej zapobiegają nawrotowi bólu u kobiet po zachowawczej operacji endometriozy. Wyniki równoległej analizy opłacalności zostaną przedstawione w osobnej publikacji.",
+      "en": "Our aim was to evaluate whether LAPs or COCP were more effective in preventing the recurrence of pain in women undergoing conservative surgery for endometriosis. The economic results from a parallel cost effectiveness evaluation will be presented in a separate paper."
+    },
+    {
+      "t": "h",
+      "pl": "Metody",
+      "en": "Methods"
+    },
+    {
+      "t": "h3",
+      "pl": "Uczestniczki",
+      "en": "Participant selection"
+    },
+    {
+      "t": "p",
+      "pl": "Rekrutacja w ostatecznym układzie trwała od 23 listopada 2015 r. do 25 marca 2019 r.; w fazie pilotażowej (marzec 2014 – listopad 2015) włączono 92 uczestniczki. Kwalifikowały się kobiety w wieku **16–45 lat** z objawami sugerującymi endometriozę, zaplanowane do diagnostycznej laparoskopii z jednoczesnym leczeniem endometriozy (jeśli się potwierdzi) lub z wcześniejszym rozpoznaniem laparoskopowym i zaplanowaną operacją zachowawczą. Kryteria wykluczenia: niepłodność, plany zajścia w ciążę w najbliższym czasie, planowana operacja endometriozy głębokiej lub torbieli endometrialnej (endometrioma), przeciwwskazania do leczenia hormonalnego i podejrzenie nowotworu w laparoskopii. Wcześniejsze stosowanie badanych leków nie wykluczało udziału; kobiety stosujące analogi gonadoliberyny (GnRH) wymagały 4-tygodniowej przerwy przed laparoskopią. Kwalifikację potwierdzało śródoperacyjne rozpoznanie leczalnej endometriozy otrzewnowej.",
+      "en": "Recruitment under the definitive design was from 23 November 2015 to 25 March 2019, with 92 participants recruited in the internal pilot phase (from March 2014 to November 2015). Women aged 16-45 years, with symptoms suggestive of endometriosis and scheduled for diagnostic laparoscopy with concurrent surgery for endometriosis (if confirmed), or with a previous laparoscopic diagnosis and scheduled for conservative surgery, were potentially eligible. Exclusion criteria were infertility, immediate plans to conceive, plans for elective endometriosis surgery for deep disease or endometrioma, contraindications to use of hormonal treatment, and suspicion of malignancy at laparoscopy. Previous use of any trial interventions did not preclude participation, while a four week washout period was required before laparoscopy for women using gonadotrophin releasing hormone analogues. An intraoperative diagnosis of treatable peritoneal endometriosis confirmed eligibility."
+    },
+    {
+      "t": "h3",
+      "pl": "Randomizacja i leczenie",
+      "en": "Randomisation and interventions"
+    },
+    {
+      "t": "p",
+      "pl": "Kwalifikujące się uczestniczki, które wyraziły zgodę, losowo przydzielano 1:1 do LAP lub COCP. W grupie LAP opcjami były: **DMPA 150 mg** w zawiesinie wodnej domięśniowo **co 3 miesiące** albo **LNG-IUS** uwalniający **20 µg lewonorgestrelu na dobę przez 5 lat**. Grupa COCP otrzymywała preparat z **30 µg etynyloestradiolu i 150 µg lewonorgestrelu**, przyjmowany cyklicznie co miesiąc, w sposób ciągły lub w schemacie trzycyklowym. Ani uczestniczek, ani badaczy nie zaślepiono, ze względu na zasadnicze różnice postaci i dróg podania.",
+      "en": "Eligible consenting participants were randomised 1:1 to receive a LAP or COCP. In the LAP group, the options were DMPA, administered at a dose of 150 mg in an aqueous suspension by intramuscular injection every three months, or LNG-IUS that delivers a daily dose of 20 µg of levonorgestrel for five years. Those randomised to COCP were prescribed a formulation containing 30 μg ethinylestradiol and 150 μg levonorgestrel, taken cyclically each month, continuously or in a tricycle regimen. Participants and investigators were not blinded to treatment allocation owing to the substantial differences in formulations and their routes of delivery."
+    },
+    {
+      "t": "h3",
+      "pl": "Punkty końcowe",
+      "en": "Outcome measures"
+    },
+    {
+      "t": "p",
+      "pl": "Pierwszorzędowym punktem końcowym był nawrót objawów oceniany domeną bólu kwestionariusza **Endometriosis Health Profile-30 (EHP-30**; 0 – najlepszy wynik, 100 – najgorszy) **3 lata po randomizacji**. EHP-30 to zwalidowane, swoiste dla choroby narzędzie oceny wpływu endometriozy na jakość życia.",
+      "en": "The primary outcome was the recurrence of symptoms as evaluated by the pain domain of the Endometriosis Health Profile-30 (EHP-30, where 0 is best score and 100 is worst score) three years after randomisation. The EHP-30 is a validated condition specific tool to assess impact on quality of life by endometriosis."
+    },
+    {
+      "t": "h3",
+      "pl": "Układ badania",
+      "en": "Trial design"
+    },
+    {
+      "t": "p",
+      "pl": "PRE-EMPT (ang. _preventing recurrence of endometriosis_) było wieloośrodkowym, pragmatycznym badaniem z randomizacją w grupach równoległych, otwartym, typu _superiority_. Ponieważ klinicyści i pacjentki sygnalizowali, że preferencje dotyczące leczenia mogą uniemożliwić randomizację do wieloramiennego badania, zaplanowano je prospektywnie jako adaptacyjne, zależnie od wykonalności rekrutacji (pełne metody opublikowano wcześniej). W wewnętrznej fazie pilotażowej pacjentki mogły wejść do badania, jeśli zgadzały się na losowy przydział do co najmniej jednej postaci LAP (medroksyprogesteronu octan w postaci depot – DMPA – lub system wewnątrzmaciczny uwalniający lewonorgestrel – LNG-IUS) i co najmniej jednej interwencji niebędącej LAP (COCP lub brak leczenia). Po fazie pilotażowej komitet sterujący i komitet monitorowania danych otrzymali raport o częstości wybieranych opcji randomizacji, by uzgodnić wykonalny układ z najczęściej wybieranymi opcjami. Przeprowadzono też ocenę jakościową, której wyniki uwzględniono w decyzjach o układzie badania. Opisane niżej leczenie odpowiada zmienionemu układowi, porównującemu LAP jako klasę (DMPA lub LNG-IUS) z COCP.",
+      "en": "The PRE-EMPT (preventing recurrence of endometriosis) trial was a multicentre, pragmatic, parallel group, open label, superiority randomised controlled trial. In response to clinician and patient feedback that treatment preferences might prevent randomisation to a multiarm trial, the study was designed prospectively to be adaptive, based on feasibility of recruitment; the full methods have been detailed previously. In brief, during an internal pilot phase, patients could enter the study provided they were willing to be randomised to at least one form of LAP (depot medroxyprogesterone acetate—DMPA, or the levonorgestrel releasing intrauterine system—LNG-IUS) and at least one intervention that was not a LAP (COCP or no treatment). At the end of this pilot phase, a report was provided to a joint trial steering committee and data monitoring committee describing the frequency of randomisation options chosen so that a feasible design including the most commonly chosen options could be agreed for the remainder of the study. A qualitative assessment was also conducted during this time, the results of which fed into any decisions about trial design. The treatment options described below reflect the revised design that compares LAP as a class of treatments (DMPA or LNG-IUS) versus COCP."
+    },
+    {
+      "t": "p",
+      "pl": "Protokół (materiał uzupełniający 1) uzyskał zgodę na badanie kliniczne (EudraCT 2013-001984-21) brytyjskiej agencji MHRA i pozytywną opinię Komisji Etycznej Wschodniej Szkocji (14/ES1004). Badanie zarejestrowano prospektywnie w rejestrze ISRCTN (ISRCTN97865475). Przygotowano plan analizy statystycznej (materiał uzupełniający 2), a wszystkie uczestniczki wyraziły pisemną świadomą zgodę. Raport przygotowano zgodnie z listą CONSORT.",
+      "en": "The protocol (supplementary material 1) received clinical trial authorisation (EudraCT 2013-001984-21) from the Medicines and Healthcare products Regulatory Authority and a favourable ethical opinion from the East of Scotland Ethics Committee (14/ES1004). The trial was prospectively registered in the ISRCTN Registry (ISRCTN97865475; https://www.isrctn.com/ISRCTN97865475). A statistical analysis plan was generated for the clinical trial (supplementary material 2), and all participants provided written informed consent. We used the CONSORT (Consolidated Standards of Reporting Trials) checklist when writing this report."
+    },
+    {
+      "t": "p",
+      "pl": "Randomizacja odbywała się w trakcie operacji lub bezpośrednio po niej, za pomocą centralnego internetowego systemu Birmingham Clinical Trials Unit. Zmienne minimalizacji: stopień endometriozy (wg klasyfikacji ASRM: I–II vs III–IV), zakres wycięcia lub ablacji (całkowite vs niecałkowite, w ocenie operatora), wiek (< 35 vs ≥ 35 lat), ośrodek, planowany LAP (jeśli przydzielono LAP) i powód wyboru LAP (preferencja pacjentki, rada lekarza, brak preferencji). Jeśli uczestniczka nie miała preferencji co do LAP, przydzielano go losowo przed randomizacją LAP vs COCP, z użyciem losowej listy blokowej (o zmiennej długości) w algorytmie komputerowym. Wybór LAP przed randomizacją dawał pacjentce pewną kontrolę nad tym, jaki LAP otrzyma, jeśli trafi do tej grupy.",
+      "en": "Randomisation occurred intraoperatively or immediately postoperatively using a central internet randomisation service provided by the Birmingham Clinical Trials Unit. Minimisation variables were stage of endometriosis (using the American Society for Reproductive Medicine classification, stage I or II v stage III or IV); extent of excision or ablation of endometriosis (complete v incomplete, as judged by the surgeon at the time of conservative surgery); age in years (<35 years v ≥35 years); randomising centre; intended LAP (if randomised to LAP); reason for selection of LAP (patient preference, clinician advice, or no preference). If the participant had no preference for a particular LAP, the LAP was randomly allocated before LAP versus COCP randomisation using a random blocked list (variable length) incorporated into the computer based algorithm. Patient choice of LAP before randomisation gave them some control over which LAP they would be treated with if randomised to this class of treatment."
+    },
+    {
+      "t": "p",
+      "pl": "Drugorzędowe kliniczne punkty końcowe obejmowały pozostałe domeny podstawowe EHP-30 (kontrola i bezsilność, samopoczucie emocjonalne, wsparcie społeczne, obraz siebie) oraz opcjonalne domeny modułowe (praca, relacje z dziećmi, współżycie, stosunek do lekarzy, leczenie, niepłodność). Inne drugorzędowe punkty końcowe to ból w czasie miesiączki, podczas stosunku i w innym czasie (wizualna skala analogowa, VAS: 0 – brak bólu, 100 – najgorszy wyobrażalny ból), 4-stopniowa porządkowa ocena globalnej zmiany bólu, regularność miesiączek (4-stopniowa skala), skala nasilenia zmęczenia (Fatigue Severity Score), ogólna jakość życia (EQ-5D-5L) i możliwości (ICECAP-A); wyniki ICECAP zostaną omówione w pracy ekonomicznej. Kolejną operację (laparoskopia z powodu nawrotu bólu, leczenie endometriozy lub histerektomia) lub zastosowanie analogów GnRH traktowano jako wskaźnik niepowodzenia leczenia; jako dodatkowy punkt końcowy dodano powrót wyniku EHP-30 do wartości sprzed operacji. Zmianę lub przerwanie przydzielonego leczenia (bez wycofania z badania) klasyfikowano jako przerwanie. Ciężkie zdarzenia to te wymagające hospitalizacji lub prowadzące do zgonu lub niepełnosprawności; dzielono je na oczekiwane/nieoczekiwane i związane/niezwiązane z leczeniem.",
+      "en": "Secondary clinical outcome measures included the remaining EHP-30 core domains (control and powerlessness, emotional wellbeing, social support, self-image) and optional modular domains (work, relationship with children, sexual relationship, feelings about the medical profession, treatment, and infertility). Other secondary outcomes were pain during periods, during intercourse, and at any other time (measured by a visual analogue scale, where 0 was no pain and 100 was worst imaginable pain), a four point ordinal global impression of change in pain, menstrual regularity on a four point ordinal scale, the Fatigue Severity Score, generic quality of life (measured by EQ-5D-5L), and capabilities (ICECAP-A—ICEpop CAPability measure for Adults). The results of ICECAP will be presented and discussed in a separate economics paper. Further surgery (laparoscopy to investigate recurrent pain, to treat endometriosis, or hysterectomy) or the use of gonadotrophin releasing hormone analogues were used as a proxy for treatment failure, with a return to preoperative EHP-30 scores also added to these as a further outcome. Change or cessation of randomised treatment, which did not necessitate withdrawal from the trial, were classed as discontinuation. Serious events were classed as those requiring hospital admission or resulting in death or disability, and were categorised as expected or unexpected, and related or unrelated to trial treatment."
+    },
+    {
+      "t": "p",
+      "pl": "Wyniki zbierano w kwestionariuszu wypełnianym przez uczestniczki na początku oraz po 6 miesiącach, 1, 2 i 3 latach. Do uczestniczek, które nie odesłały kwestionariusza, dzwoniono, by zebrać pierwszorzędowe punkty końcowe (kliniczne i ekonomiczne) i informacje o dalszym leczeniu lub ciąży. Pozostałych drugorzędowych punktów końcowych nie zbierano w skróconej wersji telefonicznej. Dane o kolejnych operacjach i leczeniu drugiego rzutu uzyskiwano od uczestniczek oraz z dokumentacji szpitalnej osób, które nie odpowiedziały.",
+      "en": "Outcomes were collated in a participant completed questionnaire booklet at baseline and then at six months, one, two, and three years. Participants who did not return questionnaires were contacted by telephone to collect the primary outcomes (clinical and economic) and information on further treatment or pregnancy. Other secondary outcomes were not obtained for the telephone completed shortened questionnaire. Data on further surgical procedures and second line medical treatments for endometriosis were obtained directly from participants and also the hospital records of non-responders."
+    },
+    {
+      "t": "h3",
+      "pl": "Liczebność próby",
+      "en": "Sample size"
+    },
+    {
+      "t": "p",
+      "pl": "Ostateczne obliczenie liczebności próby uwzględniało zmiany układu po fazie pilotażowej. Pierwotne obliczenie zakładało ostrożnie, że wszystkie opcje leczenia zostaną zachowane i wykonanych zostanie do sześciu porównań, co wymagałoby rozległych korekt na wielokrotne porównania. Ponieważ zachowano tylko jedno główne porównanie, ostateczny układ wymagał mniejszej próby. Zrewidowane odchylenie standardowe wzięto z łącznych danych wyjściowych na koniec fazy pilotażowej. Zmiany zatwierdziły komitet sterujący i komitet monitorowania danych bez wglądu w gromadzone dane z obserwacji.",
+      "en": "The final sample size calculation reflected the changes to the trial design at the end of the internal pilot phase. The original sample size conservatively assumed the possibility that all treatment options would be taken forward and up to six comparisons would be made; this would require extensive multiplicity adjustments. Because only one main comparison was taken forward, a smaller sample size was needed in the final design. The revised estimate of the standard deviation was taken from pooled baseline data at the end of this pilot phase. These changes were approved by the trial steering committee and data monitoring committee and were made blind to any accruing follow-up data."
+    },
+    {
+      "t": "p",
+      "pl": "Do wykrycia różnicy **8 punktów** w domenie bólu EHP-30 z mocą 90% (p = 0,05), przy odchyleniu standardowym 22 punkty, potrzeba było 160 uczestniczek w grupie (łącznie 320). Uwzględniając 20% utraty z obserwacji, cel zwiększono do 400. Docelową różnicę (0,36 odchylenia standardowego) uznano za małą (0,2 SD) do umiarkowanej (0,5 SD). Taka próba dawała też 80% mocy do wykrycia różnicy 10 punktów w dwóch analizach warstwowych LNG-IUS vs COCP i DMPA vs COCP, pod warunkiem podobnej liczby uczestniczek w grupach DMPA i LNG-IUS.",
+      "en": "To detect an eight point difference on the EHP-30 pain domain with 90% power (P=0.05) and assuming a standard deviation of 22 points required 160 participants per group, 320 in total. To account for a 20% loss to follow-up, this target was inflated to 400. The size of difference targeted (0.36 standard deviation) was considered to be small (0.2 standard deviation) to moderate (0.5 standard deviation). This sample size would also provide 80% power to detect a 10-point difference in the two stratified analyses of LNG-IUS versus COCP, and DMPA versus COCP provided similar numbers were recruited to the DMPA and LNG-IUS groups."
+    },
+    {
+      "t": "h3",
+      "pl": "Analiza statystyczna",
+      "en": "Statistical analysis"
+    },
+    {
+      "t": "p",
+      "pl": "Plan analizy statystycznej przygotowano i zatwierdzono przez komitet sterujący i komitet monitorowania danych przed jakąkolwiek analizą. Uczestniczki analizowano w grupie, do której je przydzielono (analiza zgodna z zamiarem leczenia), niezależnie od przestrzegania protokołu. Do analizy końcowej włączono wszystkie uczestniczki rekrutowane od 23 października 2015 r. oraz 92 z fazy pilotażowej, randomizowane do kombinacji obejmujących wyłącznie LAP i COCP.",
+      "en": "The statistical analysis plan was generated and reviewed by the trial steering committee and data monitoring committee before any analyses were undertaken. Participants were analysed in the treatment group to which they were randomised (intention to treat), irrespective of adherence to the treatment protocol. All participants recruited from 23 October 2015 were included in the final analysis population, along with 92 from the internal pilot phase who were randomised to combinations of treatments that only included LAPs and COCP."
+    },
+    {
+      "t": "p",
+      "pl": "Dla pierwszorzędowego punktu końcowego (EHP-30 ból po 3 latach) model regresji liniowej z efektami mieszanymi dla pomiarów powtarzanych obliczał skorygowaną różnicę średnich z 95% przedziałami ufności. Uwzględniono uczestniczkę, grupę, czas, interakcję czas × leczenie, wyjściowy wynik bólu (zmienna ciągła) i zmienne minimalizacji; ośrodek jako efekt losowy. Drugorzędowe punkty końcowe ciągłe analizowano podobnie, a pozostałe – odpowiednimi modelami regresji. Wszystkie różnice podano z dwustronnymi 95% CI.",
+      "en": "For the primary outcome (EHP-30 pain scores at three years), a mixed effects linear regression model for repeated measures calculated the adjusted difference between group means, along with 95% confidence intervals (CIs). Parameters for participant, treatment group, time, time by treatment, baseline pain score (as a continuous variable), and the minimisation variables were included; centre was included as a random effect. Secondary outcomes measured on a continuous scale were analysed in a similar manner and other variables using appropriate regression models, dependent on the data type. All estimates of differences between groups were presented with two sided 95% CIs."
+    },
+    {
+      "t": "p",
+      "pl": "Zaplanowane analizy podgrup dla pierwszorzędowego punktu końcowego dotyczyły zmiennych minimalizacji, w tym wyboru LAP (LNG-IUS lub DMPA) przed randomizacją; oceniano je, dodając do modelu interakcję podgrupa × leczenie. Analiza wrażliwości sprawdzała założenie, że braki danych są losowe – z wielokrotną imputacją metodą „delta”, zakładającą braki nielosowe.",
+      "en": "Preplanned subgroup analyses on the primary outcome were completed on the minimisation variables, including the selection of LAP (LNG-IUS or DMPA) before randomisation. The effects of these subgroups were examined by adding the subgroup by treatment group interaction parameters to the linear model described above. Sensitivity analysis was performed on the primary outcome to investigate the assumption that missing data were missing at random; this incorporated a delta based multiple imputation approach, which assumes missing data are missing not at random."
+    },
+    {
+      "t": "p",
+      "pl": "Analizy pośrednie skuteczności i bezpieczeństwa wykonywano dla komitetu monitorowania danych mniej więcej co rok w okresie rekrutacji, zgodnie z zasadą Haybittle’a-Peto – dlatego nie korygowano końcowych wartości p.",
+      "en": "Interim analyses of effectiveness and safety endpoints were performed on behalf of the data monitoring committee approximately every year during the period of recruitment. These analyses were conducted using the Haybittle-Peto principle; therefore, no adjustment was made in the final P values to determine significance."
+    },
+    {
+      "t": "h3",
+      "pl": "Udział pacjentek i społeczeństwa",
+      "en": "Patient and public involvement"
+    },
+    {
+      "t": "p",
+      "pl": "Udział pacjentek i społeczeństwa był kluczowy w kształtowaniu fazy pilotażowej i głównego badania oraz w wyborze punktów końcowych. Na etapie projektowania dzięki niemu włączono skalę zmęczenia. Główna przedstawicielka pacjentek, jako współwnioskodawczyni, wnosiła perspektywę pacjentki do wszystkich dyskusji i decyzji o rekrutacji, obserwacji i języku dokumentów dla uczestniczek.",
+      "en": "Input from patients and the public was crucial in shaping the design of the internal pilot and the main trial, and in the choice of the primary and secondary outcomes. Patient and public involvement (PPI) at the design stage of the trial led to the inclusion of the fatigue scale as an outcome measure. As coapplicant, our lead PPI representative provided a patient centred perspective to all discussions and decisions on recruitment, follow-up, and the use of language within documents aimed at participants."
+    },
+    {
+      "t": "p",
+      "pl": "Przedstawiciele pacjentów wpłynęli też na strategię rekrutacji i obserwacji, zwłaszcza na decyzję o kontakcie telefonicznym po dwóch nieudanych próbach kontaktu listownego. Ich wkład był bezcenny w interpretacji wyników. Organizacje pacjentów, w tym Endometriosis UK, wsparły różne drogi komunikacji, by najważniejsze wnioski dotarły do wszystkich osób z endometriozą, ich rodzin i opiekunów.",
+      "en": "PPI colleagues also influenced our recruitment and follow-up strategies, especially the decision to opt for telephone follow-up for participants after two unsuccessful attempts to contact them by mail. Finally, input from PPI colleagues has been invaluable in interpreting trial results. PPI groups including Endometriosis UK supported the use of several complementary routes of communication to engage with patients from all backgrounds and ensure that the key messages from this trial were available to all those with endometriosis, their families, and all those who care for them."
+    },
+    {
+      "t": "h",
+      "pl": "Wyniki",
+      "en": "Results"
+    },
+    {
+      "t": "p",
+      "pl": "W 34 brytyjskich poradniach ginekologicznych oceniono 2858 kobiet, a **405 zrandomizowano** (ryc. 1). Przyczyny niezakwalifikowania podaje tabela uzupełniająca 1. Obserwację pierwszorzędowego punktu końcowego po 3 latach uzyskano u 337 z 405 (83%); 381 z 405 (94%) podało wynik bólu EHP-30 w co najmniej jednym punkcie czasowym. Ostatnie dane zebrano w lipcu 2022 r.",
+      "en": "Across 34 UK gynaecology clinics, 2858 women were screened for eligibility and 405 were randomised (fig 1). Supplementary table 1 lists reasons for ineligibility. The follow-up rate for the primary outcome was 337 of 405 (83%) at three years; 381 of 405 (94%) provided an EHP-30 pain score for at least one of the follow-up time points. Final follow-up data were obtained in July 2022."
+    },
+    {
+      "t": "p",
+      "pl": "Ryc. 1. Schemat badania wg CONSORT. Wynik bólu EHP-30 w dowolnym punkcie czasowym: LAP n = 195; COCP n = 186.",
+      "en": "Fig 1 CONSORT (Consolidated Standards of Reporting Trials) trial profile. Completed EHP-30 pain score at any assessment time: LAP, n=195; COCP, n=186. COCP=combined oral contraceptive pill; EHP-30=Endometriosis Health Profile 30; LAP=long acting progestogen"
+    },
+    {
+      "t": "p",
+      "pl": "Średni wiek uczestniczek wynosił **29 lat** (odchylenie standardowe 6,6), a większość (91%, 369 z 405) określiła swoje pochodzenie jako białe (tabela 1). Chirurg ocenił endometriozę jako stopień I lub II (minimalna lub łagodna wg ASRM) u **79%** (319 z 405), a całkowite wycięcie zmian u 91% (369 z 405). Algorytm minimalizacji zapewnił równowagę grup pod względem wieku, zakresu wycięcia, stopnia endometriozy, wyboru LAP i ośrodka; pozostałe cechy wyjściowe również były dobrze zrównoważone.",
+      "en": "Participants had a mean age of 29 years (standard deviation 6.6) and most (91%, 369 of 405) described their ethnicity as white (table 1). Endometriosis was graded by the surgeon as stage I or stage II (American Society for Reproductive Medicine classification of minimal or mild) in 79% (319 of 405) of participants and endometrial tissue was deemed to have been completely excised at operation in 91% (369 of 405). The minimisation algorithm ensured balance between groups in terms of age, extent of excision as judged by surgeon, stage of endometriosis, LAP selection, and centre; the groups were also well balanced for the other baseline characteristics."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 1. Charakterystyka wyjściowa uczestniczek wg grup",
+      "head": [
+        "Cecha",
+        "LAP (n = 205)",
+        "COCP (n = 200)"
+      ],
+      "rows": [
+        [
+          "Wiek < 35 lat",
+          "161 (79)",
+          "158 (79)"
+        ],
+        [
+          "Wiek ≥ 35 lat",
+          "44 (21)",
+          "42 (21)"
+        ],
+        [
+          "Wiek, średnia (SD)",
+          "29,6 (6,7)",
+          "29,3 (6,6)"
+        ],
+        [
+          "BMI, średnia (SD); brak danych",
+          "27,0 (10,6); 12",
+          "26,3 (5,5); 12"
+        ],
+        [
+          "Kiedykolwiek paliła: tak / nie; brak danych",
+          "38 (26) / 110 (74); 57",
+          "39 (26) / 112 (74); 49"
+        ],
+        [
+          "Zakres wycięcia wg chirurga*: całkowite / niecałkowite",
+          "188 (92) / 17 (8)",
+          "181 (90) / 19 (10)"
+        ],
+        [
+          "Stopień endometriozy*: I / II / III / IV",
+          "88 (43) / 73 (36) / 25 (12) / 19 (9)",
+          "82 (41) / 76 (38) / 23 (12) / 19 (10)"
+        ],
+        [
+          "Pochodzenie: białe / mieszane / azjatyckie / czarne",
+          "186 (91) / 3 (1) / 5 (2) / 2 (1)",
+          "183 (92) / 2 (1) / 3 (1) / 3 (1)"
+        ],
+        [
+          "Pochodzenie: inne / nie podano; brak danych",
+          "0 (–) / 0 (–); 9",
+          "1 (< 1) / 0 (–); 8"
+        ],
+        [
+          "Rodność: 0 / 1 / 2 / ≥ 3; brak danych",
+          "103 (50) / 46 (22) / 27 (13) / 16 (8); 13",
+          "120 (60) / 34 (17) / 24 (12) / 11 (7); 11"
+        ],
+        [
+          "Wybór LAP – faza pilotażowa (n = 92): LNG-IUS / DMPA / LNG-IUS lub DMPA",
+          "17 (35) / 21 (44) / 10 (21)",
+          "16 (36) / 23 (52) / 5 (12)"
+        ],
+        [
+          "Wybór LAP – faza główna (n = 313)*: LNG-IUS / DMPA / przydział losowy",
+          "59 (38) / 77 (49) / 21 (13)",
+          "55 (35) / 81 (52) / 20 (13)"
+        ],
+        [
+          "Sposób wyboru LAP† (faza główna)*: preferencja pacjentki / rada lekarza / żadne",
+          "126 (80) / 10 (6) / 21 (13)",
+          "128 (82) / 8 (5) / 20 (13)"
+        ],
+        [
+          "Wcześniejsze leczenie‡: LNG-IUS / DMPA / COCP",
+          "27 (7) / 31 (8) / 48 (12)",
+          "21 (5) / 28 (7) / 44 (11)"
+        ]
+      ],
+      "note": "Dane to liczba (%) uczestniczek, chyba że podano inaczej. * Zmienna minimalizacji. † Wybór przed randomizacją. ‡ Suma może przekraczać liczbę zrandomizowanych – leczenie mogło być wielorakie. COCP – złożona doustna antykoncepcja; DMPA – octan medroksyprogesteronu depot; LAP – długo działający progestagen; LNG-IUS – system wewnątrzmaciczny z lewonorgestrelem; SD – odchylenie standardowe."
+    },
+    {
+      "t": "p",
+      "pl": "Spośród 205 kobiet przydzielonych do LAP nieco więcej otrzymało propozycję DMPA niż LNG-IUS (114 [56%] vs 91 [44%]). Ok. cztery piąte (81%, 254 z 313; tabela 1) tych wyborów wynikało z preferencji pacjentki. Po roku LAP nadal stosowało ok. **65%** przydzielonych, a po 3 latach – **37%**. W grupie COCP odsetki były mniejsze: 53% i 25% (ryc. uzupełniająca 1A). Częste były też zmiany jednego LAP na drugi (LNG-IUS na DMPA lub odwrotnie) lub dołączenie (pokrewnego) leku spoza badania. Przestrzeganie pierwotnie przydzielonego leczenia (bez żadnej zmiany) wynosiło po roku 56% i 48%, a po 3 latach 26% i 24% odpowiednio w grupach LAP i COCP (ryc. uzupełniająca 1B; dane osobno dla LNG-IUS i DMPA – ryc. uzupełniająca 2). Przyczyny nieprzestrzegania podają tabele uzupełniające 2 i 3.",
+      "en": "Of the 205 women randomised to LAP, a few more were offered treatment with DMPA compared with LNG-IUS (114 (56%) v 91 (44%)). Approximately four-fifths (81%, 254 of 313; table 1) of these treatment options were driven by patient preference. Approximately 65% of participants allocated a LAP were still using a LAP at one year, reducing to 37% by three years. The equivalent figures in the COCP group were lower at 53% and 25%, respectively (supplementary figure 1, panel A). Switching from one LAP treatment to another (ie, from LNG-IUS to DMPA or vice versa) or supplementation of a (related) non-trial drug was also a relatively common occurrence. Adherence to the initially allocated treatment (without any treatment change at all) occurred in 56% and 48% of participants at one year and 26% and 24% at three years in the LAP and COCP groups, respectively (supplementary figure 1, panel B; data are provided for LNG-IUS and DMPA separately in supplementary figure 2). Supplementary tables 2 and 3 summarise reasons for non-adherence."
+    },
+    {
+      "t": "h3",
+      "pl": "Pierwszorzędowy punkt końcowy",
+      "en": "Primary outcome measure"
+    },
+    {
+      "t": "p",
+      "pl": "Po 3 latach od randomizacji **nie stwierdzono istotnej różnicy wyników bólu** między grupami (skorygowana różnica średnich −0,8; 95% CI −5,7 do 4,2; p = 0,76); w obu grupach ból zmniejszył się podobnie – o ok. **40%** (średnio o 24 punkty w grupie LAP i 23 w grupie COCP) w porównaniu z wartościami sprzed operacji (tabela 2). Średnio obie grupy utrzymały poprawę bólu we wszystkich punktach czasowych (tabela uzupełniająca 4; ryc. 2). Nie stwierdzono różnicy efektu w żadnej z zaplanowanych podgrup (tabela uzupełniająca 5). Analiza wrażliwości dotycząca braków danych nie zmieniła interpretacji (tabela uzupełniająca 6).",
+      "en": "Three years after randomisation, no evidence was found of a statistically significant difference in pain scores between groups (adjusted mean difference −0.8, 95% CI −5.7 to 4.2; P=0.76), with both groups showing a similar reduction of around 40% (on average, 24 points for LAP group and 23 points for COCP group) compared with preoperative values (table 2). On average, both groups maintained improved pain scores at all follow-up intervals compared with their preoperative scores (supplementary table 4; fig 2). We did not find any differential effect in any of the prespecified subgroups relating to the primary outcome (supplementary table 5). Sensitivity analysis conducted to investigate missing data assumptions did not alter the initial interpretation (supplementary table 6)."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 2. Wyniki pierwszo- i drugorzędowych punktów końcowych po 3 latach",
+      "head": [
+        "Punkt końcowy",
+        "LAP*",
+        "COCP*",
+        "Skorygowana różnica (95% CI)"
+      ],
+      "rows": [
+        [
+          "**EHP-30 ból† (pierwszorzędowy)** – wyjściowo",
+          "56,6 (17,3), 197",
+          "55,8 (19,9), 192",
+          "—"
+        ],
+        [
+          "EHP-30 ból – 3 lata",
+          "32,9 (25,0), 173",
+          "32,9 (27,6), 164",
+          "−0,8 (−5,7 do 4,2)‡"
+        ],
+        [
+          "Kontrola i bezsilność – wyjściowo / 3 lata",
+          "69,1 (19,7), 198 / 40,9 (28,5), 103",
+          "66,6 (23,4), 193 / 45,4 (34,2), 99",
+          "−2,4 (−10,0 do 5,2)"
+        ],
+        [
+          "Wsparcie społeczne – wyjściowo / 3 lata",
+          "56,8 (23,5), 198 / 40,7 (31,5), 102",
+          "56,5 (26,5), 193 / 48,4 (36,1), 99",
+          "−5,1 (−12,6 do 2,5)"
+        ],
+        [
+          "Samopoczucie emocjonalne – wyjściowo / 3 lata",
+          "53,0 (20,3), 198 / 35,6 (26,6), 103",
+          "52,4 (23,2), 193 / 38,6 (31,1), 99",
+          "−1,8 (−8,2 do 4,7)"
+        ],
+        [
+          "Obraz siebie – wyjściowo / 3 lata",
+          "54,3 (28,4), 198 / 43,7 (34,4), 103",
+          "52,6 (29,0), 194 / 48,1 (36,7), 99",
+          "−1,7 (−9,6 do 6,2)"
+        ],
+        [
+          "Praca – wyjściowo / 3 lata",
+          "51,2 (25,9), 165 / 23,5 (25,4), 94",
+          "50,2 (28,0), 168 / 23,2 (27,4), 79",
+          "−0,7 (−8,5 do 7,1)"
+        ],
+        [
+          "Relacje z dziećmi – wyjściowo / 3 lata",
+          "40,5 (29,9), 107 / 19,9 (25,8), 47",
+          "33,5 (26,6), 87 / 19,3 (28,7), 42",
+          "−4,2 (−14,7 do 6,4)"
+        ],
+        [
+          "Współżycie – wyjściowo / 3 lata",
+          "68,4 (26,0), 173 / 53,4 (31,7), 87",
+          "69,6 (24,3), 169 / 55,9 (32,5), 87",
+          "−0,0 (−8,4 do 8,4)"
+        ],
+        [
+          "Stosunek do lekarzy – wyjściowo / 3 lata",
+          "36,0 (29,0), 169 / 41,3 (33,0), 53",
+          "31,2 (27,9), 162 / 43,1 (34,1), 58",
+          "−3,4 (−15,0 do 8,1)"
+        ],
+        [
+          "Stosunek do leczenia – wyjściowo / 3 lata",
+          "48,3 (26,1), 121 / 40,4 (27,2), 65",
+          "46,4 (27,5), 115 / 39,1 (32,7), 67",
+          "2,5 (−8,7 do 13,7)"
+        ],
+        [
+          "Niepłodność – wyjściowo / 3 lata",
+          "49,9 (32,5), 110 / 55,9 (31,2), 35",
+          "48,5 (33,7), 110 / 44,9 (36,3), 45",
+          "4,3 (−9,8 do 18,4)"
+        ],
+        [
+          "VAS§: ból w czasie miesiączki – wyjściowo / 3 lata",
+          "7,8 (1,4), 158 / 7,0 (1,7), 44",
+          "7,9 (1,5), 152 / 7,0 (2,1), 53",
+          "−0,4 (−1,2 do 0,4)"
+        ],
+        [
+          "VAS: ból podczas stosunku – wyjściowo / 3 lata",
+          "6,4 (2,4), 150 / 5,4 (3,0), 63",
+          "6,4 (2,6), 159 / 5,6 (2,8), 74",
+          "0,2 (−0,6 do 1,1)"
+        ],
+        [
+          "VAS: ból w innym czasie – wyjściowo / 3 lata",
+          "6,4 (2,0), 180 / 5,3 (2,3), 81",
+          "5,8 (2,1), 175 / 5,4 (2,5), 78",
+          "0,3 (−0,4 do 1,0)"
+        ],
+        [
+          "Fatigue Severity Score¶ – wyjściowo / 3 lata",
+          "43,6 (14,1), 197 / 43,0 (15,1), 102",
+          "42,3 (13,4), 191 / 42,0 (17,1), 98",
+          "1,5 (−2,0 do 5,1)"
+        ],
+        [
+          "EQ-5D-5L** – wyjściowo / 3 lata",
+          "0,63 (0,24), 198 / 0,69 (0,27), 176",
+          "0,63 (0,24), 190 / 0,69 (0,29), 167",
+          "−0,01 (−0,06 do 0,04)"
+        ],
+        [
+          "Zmiana bólu miednicy (Likert)††: znacznie lepiej / trochę lepiej",
+          "5 (6) / 4 (5)",
+          "5 (6) / 6 (8)",
+          "OR 0,83 (0,44 do 1,57)‡‡"
+        ],
+        [
+          "Likert: niewiele się zmienił / pogorszył się (razem)",
+          "42 (50) / 33 (39) (84)",
+          "38 (48) / 30 (38) (79)",
+          ""
+        ],
+        [
+          "Nadal miesiączkuje: tak / nie (razem), n (%)",
+          "51 (51) / 50 (50) (101)",
+          "62 (63) / 36 (37) (98)",
+          ""
+        ],
+        [
+          "Regularność cykli: regularne / dość regularne",
+          "12 (25) / 15 (31)",
+          "13 (21) / 16 (26)",
+          "OR 1,43 (0,63 do 3,24)‡‡,§§"
+        ],
+        [
+          "Regularność: nieregularne / plamienia z przerwami (razem)",
+          "15 (31) / 6 (13) (48)",
+          "24 (39) / 8 (13) (61)",
+          ""
+        ]
+      ],
+      "note": "* Dane: średnia (odchylenie standardowe), liczba. † Domena bólu EHP-30: 0 (bez wpływu) do 100 (największy wpływ); tak samo pozostałe domeny EHP-30. ‡ Różnice < 0 przemawiają za LAP. § VAS: wg przypisu tabeli 0 (najlepszy wynik) do 10 (najgorszy) – w metodach 0–100, zob. „Czytaj krytycznie”; wartości < 0 przemawiają za LAP. ¶ Skala zmęczenia 9–63 (więcej = większe zmęczenie); < 0 przemawia za LAP. ** EQ-5D-5L od −0,59 (najgorzej) do 1,00 (najlepiej); > 0 przemawia za LAP. †† Iloraz szans z modelu proporcjonalnych szans; < 1 przemawia za LAP. ‡‡ Skorygowany iloraz szans (95% CI). §§ Ośrodek usunięty z modelu z powodu braku zbieżności."
+    },
+    {
+      "t": "p",
+      "pl": "Ryc. 2. Wyniki bólu EHP-30 we wszystkich punktach czasowych – w obu grupach podobny spadek po operacji, utrzymany do 3 lat.",
+      "en": "Fig 2 EHP-30 pain scores over all time points. COCP=combined oral contraceptive pill; EHP-30=Endometriosis Health Profile 30; LAP=long acting progestogen"
+    },
+    {
+      "t": "h3",
+      "pl": "Drugorzędowe punkty końcowe",
+      "en": "Secondary outcomes"
+    },
+    {
+      "t": "p",
+      "pl": "Większość domen EHP-30 poprawiła się w obu grupach we wszystkich punktach czasowych w porównaniu z wartościami sprzed operacji, ale nie było spójnych dowodów różnicy między grupami (tabela 2 – wyniki po 3 latach; inne punkty czasowe – tabela uzupełniająca 7). Ból mierzony VAS nieznacznie się zmniejszył we wszystkich punktach czasowych, a w skali Likerta odpowiedzi były spójne przez cały czas – większość kobiet zgłaszała, że ból miednicy w ostatnim miesiącu niewiele się zmienił lub się nasilił. Brak było spójnych różnic między grupami (tabela uzupełniająca 8).",
+      "en": "Most of the domains of the EHP-30 were improved in both groups at all time points compared with preoperative scores, but there was no consistent evidence of any difference between groups (table 2 for results at three years; supplementary table 7 other time points). Pain scores as measured by a visual analogue scale marginally improved at all time points compared with preoperative scores, and when pain was measured by a Likert scale, responses appeared consistent throughout, with most women reporting that their pelvic pain had not changed much or had become worse over the past month. There was no evidence of consistent differences between the groups (supplementary table 8)."
+    },
+    {
+      "t": "p",
+      "pl": "Wyniki skali zmęczenia (tabela uzupełniająca 9) przez cały czas były podobne do wyjściowych w obu grupach, a ogólna jakość życia nieznacznie się poprawiła względem wartości sprzed operacji (tabela uzupełniająca 10). Odsetek kobiet miesiączkujących był względnie stały i mniejszy w grupie LAP niż COCP (54% [87/161] po 6 miesiącach i 51% [51/101] po 3 latach vs 76% [116/152] i 63% [62/98]; tabela uzupełniająca 11); we wczesnej obserwacji miesiączki były mniej regularne w grupie LAP (tabela uzupełniająca 12), ale po 3 latach porównywalne (tabela 2). Odnotowano 17 ciąż w grupie LAP i 24 w grupie COCP (tabela uzupełniająca 13).",
+      "en": "The Fatigue Severity Scale results (supplementary table 9) were similar to baseline scores throughout in both groups, while generic quality of life scores showed marginal improvement compared with preoperative values (supplementary table 10). The numbers of participants reporting menstrual periods remained relatively consistent throughout and were lower in the LAP group than the COCP group (54% (87/161) at six months, 51% (51/101) at three years v 76% (116/152) at six months, 63% (62/98) at three years, respectively; supplementary table 11); these periods appeared to be less regular in the LAP group during the early stages of follow-up (supplementary table 12), but were comparable at three years (table 2). The number of recorded pregnancies was 17 in the LAP group and 24 in the COCP group (supplementary table 13)."
+    },
+    {
+      "t": "p",
+      "pl": "Mniej kobiet w grupie LAP wymagało dalszego leczenia (**73 vs 97 zdarzeń**, u 50 vs 61 kobiet, bo część miała kilka interwencji; tabela uzupełniająca 14), co oznacza o 33% dłuższy czas do niepowodzenia leczenia (ryc. 3; **HR 0,67; 95% CI 0,44–1,00**). Po włączeniu do definicji niepowodzenia powrotu wyniku bólu EHP-30 do wartości sprzed randomizacji w grupie LAP było o 11% mniej niepowodzeń niż w grupie COCP (ryc. uzupełniająca 3; HR 0,89; 95% CI 0,66–1,19).",
+      "en": "Fewer women required additional treatment in the LAP group compared with the COCP group (73 v 97 events, occurring in 50 v 61 women because of several repeat interventions in some participants; supplementary table 14), translating to a 33% reduction in time to treatment failure (fig 3; hazard ratio 0.67, 95% CI 0.44 to 1.00). Inclusion of return to prerandomisation EHP-30 pain score into the definition of treatment failure showed 11% fewer failures in the LAP group than in the COCP group (supplementary figure 3, hazard ratio 0.89, 95% CI 0.66 to 1.19)."
+    },
+    {
+      "t": "p",
+      "pl": "Ryc. 3. Krzywe Kaplana-Meiera czasu bez kolejnej operacji leczniczej lub leczenia drugiego rzutu – krzywa LAP przebiega wyżej (mniej niepowodzeń) niż COCP.",
+      "en": "Fig 3 Kaplan-Meier plot of time without further therapeutic surgery or second line treatment. CI=confidence interval; COCP=combined oral contraceptive pill; LAP=long acting progestogen"
+    },
+    {
+      "t": "p",
+      "pl": "W grupie LAP wystąpiło 21 ciężkich zdarzeń niepożądanych u 14 kobiet, a w grupie COCP 17 u 15 kobiet (p = 0,79); żadne nie było bezpośrednio związane z leczeniem. Siedem zgłoszeń (4 LAP, 3 COCP) dotyczyło planowanej ciąży i porodu, osiem (po 4) – nawrotu bólu, siedem (4 LAP, 3 COCP) – operacji endometriozy włączającej do badania. Pozostałe to przypadkowe hospitalizacje.",
+      "en": "There were 21 serious adverse events in 14 women in the LAP group and 17 events in 15 women in the COCP group (P=0.79), none directly related to the trial treatment. Seven reports (four in LAP group, three in COCP group) were linked to planned pregnancy and birth, eight (four in each group) associated with recurrent pain, and seven (four LAP, three COCP) were associated with the index endometriosis surgery. The remainder were incidental hospital admissions."
+    },
+    {
+      "t": "h",
+      "pl": "Dyskusja",
+      "en": "Discussion"
+    },
+    {
+      "t": "h3",
+      "pl": "Główne wyniki",
+      "en": "Statement of principal findings"
+    },
+    {
+      "t": "p",
+      "pl": "Strategia przepisywania LAP lub COCP po operacji endometriozy dała **podobny poziom bólu po 3 latach**, z poprawą o prawie 40% względem wartości przed leczeniem w obu grupach. Wybór konkretnego LAP (LNG-IUS lub DMPA) przed randomizacją nie zmieniał wyników. **LAP zmniejszały ryzyko leczenia drugiego rzutu i kolejnych operacji.**",
+      "en": "A strategy of prescribing LAP or COCP after surgery for endometriosis resulted in similar levels of pain at three years, with both groups reporting an improvement of almost 40% from pretreatment levels on average. Choice of a particular LAP (LNG-IUS or DMPA) before randomisation did not alter these findings. Use of LAPs reduced the risk of second line medical treatments and further surgery."
+    },
+    {
+      "t": "h3",
+      "pl": "Mocne i słabe strony",
+      "en": "Strengths and weaknesses of the study"
+    },
+    {
+      "t": "p",
+      "pl": "To duże badanie z randomizacją oceniało leczenie hormonalne bólu w endometriozie z długą, 3-letnią obserwacją i obejmowało ocenę ekonomiczną (wyniki w osobnej pracy). Poza ścisłą randomizacją i elastycznością interwencji główne zalety to nacisk na wyniki ważne dla pacjentek i dane pierwszorzędowego punktu końcowego od ponad 80% (337/405) uczestniczek. Pragmatyczny charakter zwiększa uogólnialność, choć przewaga białych kobiet ogranicza przenoszenie wyników na inne grupy etniczne.",
+      "en": "This large randomised trial evaluated hormonal treatments for endometriosis related pain with a long follow-up at three years, and also included an economic evaluation of postoperative use of LAP or COCP (the results will be reported in a separate paper). In addition to strict randomisation and flexibility in the interventions, the major strengths of this trial include its focus on patient centred outcomes, and the availability of primary outcome data on more than 80% (337/405) of participants. The pragmatic nature of the trial is more likely to enhance the generalisability of our findings, although the predominance of white women in the recruited sample limits our confidence about extrapolating the results to women from other ethnic groups."
+    },
+    {
+      "t": "p",
+      "pl": "Trzyletnia obserwacja i pragmatyczny układ sprawiły, że stosunkowo niewiele kobiet kontynuowało pierwotnie przydzielony lek – zmieniały lub przerywały leczenie zależnie od okoliczności, w tym zmian planów rozrodczych. Zakładana lepsza kontynuacja niż przy COCP (25%) była niewielka dla DMPA (30%), ale wyraźna dla LNG-IUS (46%), co może oznaczać lepszą tolerancję tej drogi podania, ale równie dobrze – konieczność usunięcia wkładki w placówce medycznej. Mała adherencja zmniejszyła zdolność wykrycia istotnej różnicy skuteczności, ale nie podważa głównego celu badania pragmatycznego: porównania strategii przepisywania COCP lub LAP po operacji przez 3 lata.",
+      "en": "The three year follow-up period and the pragmatic design meant that relatively few women continued on their initially allocated drug, changing or stopping their treatments depending on their circumstances, including changes in reproductive plans. The assumed improved continuation rate over COCP (25%) was marginal for DMPA (30%) but was evident for LNG-IUS (46%), which might mean the delivery method was better tolerated, but could equally represent the need to have the LNG-IUS removed at a medical facility. While these low adherence rates will have decreased the ability of the trial to detect a meaningful difference in efficacy between the two interventions, they do not necessarily detract from our ability to address the main aim of this pragmatic trial, which was to compare a policy of prescribing COCP or LAP after surgery for endometriosis over a three year time period."
+    },
+    {
+      "t": "p",
+      "pl": "PRE-EMPT dostarcza danych tylko o dwóch z trzech objawowych punktów końcowych z podstawowego zestawu wyników dla endometriozy (opublikowanego po rozpoczęciu badania). Precyzja porównań drugorzędowych była mniejsza z powodu braków danych – priorytetem było zebranie pierwszorzędowego punktu końcowego.",
+      "en": "PRE-EMPT provides data on only two of the three symptom outcomes in the core outcome set for endometriosis, which were published after the trial started. The precision of comparison of secondary outcomes was decreased by missing data owing to the prioritisation of methods designed to capture the primary outcome."
+    },
+    {
+      "t": "p",
+      "pl": "Traktowanie dwóch LAP jako jednej interwencji zakłada podobny mechanizm działania i wpływ na objawy. Oba działają progestagenowo, ale mogą działać też inaczej: LNG-IUS działa miejscowo w macicy, a DMPA – ogólnoustrojowo, hamując czynność jajników. Zrównoważona analiza podgrup nie wykazała różnic dla pierwszorzędowego punktu końcowego. Układ ogranicza jednak moc porównań LNG-IUS lub DMPA osobno z COCP. Utrudnia to wnioskowanie o skuteczności samych leków, ale wyniki dobrze pokazują średnioterminową wartość przepisywania każdej z tych klas po operacji endometriozy.",
+      "en": "Treating the two LAP preparations as a single intervention assumes a comparable mechanism of action and potential impact on symptoms. Both treatments cause progestogenic effects, but there might be other modes of action: LNG-IUS acts locally in the uterus while DMPA is systemic and results in ovarian suppression. Balanced subgroup analysis did not show any differential effect on primary outcome measures. The current design also limits power for meaningful comparisons between LNG-IUS or DMPA individually with COCP. While these factors make it difficult to comment on the efficacy of LAPs and COCP, the results of this trial allow a clear understanding of the medium term value of prescribing either class of drug after endometriosis surgery."
+    },
+    {
+      "t": "h3",
+      "pl": "Na tle innych badań",
+      "en": "Strengths and weaknesses in relation to other studies"
+    },
+    {
+      "t": "p",
+      "pl": "Ponieważ badanie trwało długo (rekrutacja od 2014 r.), pojawiły się nowsze leki hormonalne: doustny progestagen IV generacji **dienogest** i doustni **antagoniści GnRH** z terapią _add-back_. LAP i COCP są jednak powszechnie stosowanymi środkami antykoncepcyjnymi – tanimi, łatwo dostępnymi, o dobrze znanym profilu działań niepożądanych i bezpieczeństwa. Choć obserwacja jest najdłuższa spośród porównywalnych badań, dowody dotyczą tylko 3 lat po operacji, a choroba może trwać do menopauzy i często wymaga wielokrotnego leczenia.",
+      "en": "The prolonged duration of this trial, which started recruitment in 2014, means that newer hormonal treatment options for endometriosis have become available, including the fourth generation synthetic oral progestogen dienogest and oral gonadotrophin releasing hormone antagonists containing add-back hormone replacement. Importantly, however, LAPs and COCP are commonly used hormonal contraceptives worldwide; they are cheap, easily accessed, and have a well known side effect and safety profile. Although the follow-up period is the longest of any comparable trial, the evidence provided by this trial is only relevant for the three years after surgery in a condition that can persist until menopause and often requires several episodes of further treatment."
+    },
+    {
+      "t": "p",
+      "pl": "Brak grupy bez leczenia uniemożliwił ocenę samej operacji, choć przegląd systematyczny 17 badań różnych leków hormonalnych w różnych postaciach endometriozy wykazał mniejsze ryzyko nawrotu przy ich stosowaniu. Badanie zakłada też korzyść z samej operacji, która nie została jednoznacznie wykazana; największy spadek bólu następuje jednak w pierwszych 6 miesiącach po operacji. Trwające badanie ESPRIT 2 ocenia krótkoterminowy efekt niszczenia powierzchownych ognisk w porównaniu z samą laparoskopią, ale wybór leczenia hormonalnego należy tam do uczestniczek, więc LAP i COCP nie będą porównywane. Rekrutację zakończono przed pandemią COVID-19, ale ograniczenia operacji planowych w 2020 r. i długie kolejki mogły zmniejszyć liczbę ponownych zabiegów.",
+      "en": "The absence of a no treatment option prevented exploration of the impact of surgery alone, although a systematic review involving 17 studies of various hormonal treatments for different endometriosis subtypes showed a decreased risk of recurrence associated with their use. Our trial also assumes an inherent benefit from surgery, which has not been conclusively shown. However, the first six months after surgery does reveal the biggest reduction in self-reported pain scores. An ongoing trial, ESPRIT 2 (https://www.ed.ac.uk/centre-reproductive-health/esprit2), aims to assess the short term impact of destruction of superficial endometriosis lesions compared with laparoscopy alone, but as choice of postoperative hormones will be determined by participants, LAPs and COCP will not be compared. Although recruitment was completed before the covid-19 pandemic, the restrictions on elective surgeries in 2020 and the length of subsequent surgical waiting lists might have reduced the number of repeat procedures."
+    },
+    {
+      "t": "h3",
+      "pl": "Znaczenie badania",
+      "en": "Meaning of the study"
+    },
+    {
+      "t": "p",
+      "pl": "Wyniki pokazują, że przepisanie LAP lub COCP jest **równie skuteczne w zmniejszaniu bólu 3 lata po operacji endometriozy** i potwierdzają obecne zalecenia rutynowego leczenia hormonalnego po operacji. Kobiety poddawane laparoskopii można poinformować, że każda z tych klas leków zmniejsza ból przez 3 lata, a LAP mogą zmniejszać ryzyko kolejnej operacji. Lekarze powinni wiedzieć, że LAP zmniejszają potrzebę leczenia drugiego rzutu.",
+      "en": "The results of this trial show that prescribing a LAP or COCP is equally effective in reducing pain three years after endometriosis surgery, and reinforce current guidance recommending routine postsurgical hormonal treatment in this context. Women undergoing laparoscopic surgery can be informed that either class of hormonal drug reduces pain over a three year period and that LAPs could lower the risk of further surgery. Healthcare providers can note that prescribing LAPs reduces the need for further second line treatments."
+    },
+    {
+      "t": "h3",
+      "pl": "Pytania bez odpowiedzi i przyszłe badania",
+      "en": "Unanswered questions and future research"
+    },
+    {
+      "t": "p",
+      "pl": "Inne leki hormonalne, w tym dienogest i antagoniści GnRH z terapią _add-back_, należy porównać z LAP i COCP pod względem skuteczności w zapobieganiu nawrotom bólu i kosztów. Ogromną korzyścią byłyby nieinwazyjne metody rozpoznawania endometriozy (obrazowe lub wiarygodne biomarkery krwi i moczu), pozwalające uniknąć pierwszej i kolejnych laparoskopii. Przyszłe badania powinny więc skupić się na wczesnym, nieinwazyjnym rozpoznaniu i skutecznym leczeniu endometriozy, by zapewnić długotrwałą ulgę w bólu i lepszą jakość życia.",
+      "en": "Other hormonal drugs, including dienogest and combination gonadotrophin releasing hormone antagonists with add-back hormone preparations, should be compared against LAPs and the COCP to determine relative effectiveness in preventing recurrence of pain, and their costs. The identification of non-invasive methods to diagnose endometriosis (radiological or by reliable blood and urinary biomarkers) to avoid the need for initial and repeat laparoscopy would be hugely beneficial. Therefore, future research should focus on early, non-invasive diagnosis and effective treatment of endometriosis to ensure long term alleviation of pain and improved quality of life."
+    },
+    {
+      "t": "h3",
+      "pl": "Co już wiadomo",
+      "en": "What is already known on this topic"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "Laparoskopowe wycięcie lub ablacja endometriozy zmniejsza ból, ale nawroty po operacji są częste.",
+        "Złożona doustna antykoncepcja (COCP) i progestageny są powszechnie stosowane w leczeniu bólu w endometriozie; długo działające progestageny (LAP) mają tę zaletę, że podaje się je rzadziej.",
+        "Nie wiadomo, która opcja hormonalna (COCP czy LAP) lepiej zapobiega nawrotom bólu po operacji endometriozy."
+      ],
+      "en": [
+        "Laparoscopic excisional or ablative surgery for endometriosis has been shown to improve symptoms of pain, but postoperative recurrence is common",
+        "The combined oral contraceptive pill (COCP) and progestogens are widely used to treat endometriosis related pain; long acting progestogens (LAPs) have the advantage of requiring less frequent administration",
+        "Uncertainty exists about which hormonal option (COCP or LAPs) is better for preventing recurrence of pain after surgery to remove endometriosis"
+      ]
+    },
+    {
+      "t": "h3",
+      "pl": "Co wnosi to badanie",
+      "en": "What this study adds"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "Przepisanie COCP lub LAP po operacji endometriozy zmniejszyło ból o 40% w obu grupach po 3 latach.",
+        "Kobiety w grupie LAP rzadziej potrzebowały leczenia drugiego rzutu i kolejnych operacji."
+      ],
+      "en": [
+        "Prescribing the COCP or LAPs after surgery for endometriosis resulted in a 40% reduction in pain scores in both treatment groups at three years",
+        "Women in the LAP treatment group were less likely to need second line medical treatments and further surgery"
+      ]
+    }
+  ],
+  "keyPoints": [
+    "PRE-EMPT: 405 kobiet (16–45 lat) po laparoskopowym leczeniu endometriozy otrzewnowej, 34 szpitale w Wielkiej Brytanii, obserwacja 3 lata.",
+    "LAP (DMPA 150 mg i.m. co 3 miesiące lub LNG-IUS 20 µg/d) vs COCP (30 µg etynyloestradiolu + 150 µg lewonorgestrelu).",
+    "Ból (EHP-30) po 3 latach – bez różnicy (−0,8; 95% CI −5,7 do 4,2); w obu grupach poprawa o ok. 40% (24 i 23 punkty).",
+    "LAP – mniej kolejnych operacji i leczenia drugiego rzutu: 73 vs 97 zdarzeń, HR 0,67 (0,44–1,00).",
+    "Kontynuacja po 3 latach: LNG-IUS 46%, DMPA 30%, COCP 25% – większość kobiet zmienia lub przerywa leczenie.",
+    "Ciężkie zdarzenia niepożądane podobne (21 vs 17; p = 0,79), żadne bezpośrednio związane z leczeniem."
+  ],
+  "practice": [
+    "Po operacji endometriozy zaproponuj leczenie hormonalne – zarówno COCP, jak i LAP podobnie zmniejszają ból przez 3 lata.",
+    "Wybór dopasuj do pacjentki: LAP (zwłaszcza LNG-IUS) nie wymaga codziennej tabletki i może zmniejszać ryzyko kolejnej operacji.",
+    "Pytaj o plany rozrodcze – to częsty powód zmiany lub przerwania leczenia; po DMPA płodność wraca z opóźnieniem.",
+    "Uprzedź, że ok. 4 na 10 kobiet ma nadal ból na podobnym poziomie lub większy – i że można zmienić preparat zamiast od razu operować ponownie."
+  ],
+  "safety": [
+    "COCP: sprawdź przeciwwskazania do estrogenów (migrena z aurą, palenie > 35 lat, przebyta ŻChZZ, nadciśnienie, wczesny okres poporodowy).",
+    "DMPA: ryzyko zmniejszenia gęstości kości przy długim stosowaniu; nieregularne krwawienia i przyrost masy ciała to częste powody przerwania.",
+    "LNG-IUS: zakładanie i usuwanie w gabinecie; w pierwszych miesiącach plamienia."
+  ],
+  "quiz": [
+    {
+      "q": "Jaki był wynik pierwszorzędowego punktu końcowego (ból w EHP-30) po 3 latach w badaniu PRE-EMPT?",
+      "options": [
+        "Mniejszy ból w grupie LAP – różnica ok. 8 punktów EHP-30",
+        "Mniejszy ból w grupie COCP – różnica ok. 5 punktów",
+        "Brak różnicy między grupami, poprawa o ok. 40% w obu",
+        "Brak różnicy, ból wrócił do wartości sprzed operacji"
+      ],
+      "correct": 2,
+      "explain": "Skorygowana różnica −0,8 (95% CI −5,7 do 4,2; p = 0,76); w obu grupach ból zmniejszył się o ok. 40% (24 i 23 punkty) względem wartości sprzed operacji. 8 punktów to różnica zakładana w obliczeniu liczebności próby."
+    },
+    {
+      "q": "Jak podawano DMPA w grupie LAP w badaniu PRE-EMPT?",
+      "options": [
+        "150 mg domięśniowo co 3 miesiące",
+        "104 mg podskórnie co 3 miesiące",
+        "150 mg domięśniowo co miesiąc",
+        "300 mg domięśniowo co 6 miesięcy"
+      ],
+      "correct": 0,
+      "explain": "DMPA 150 mg w zawiesinie wodnej domięśniowo co 3 miesiące; alternatywą w grupie LAP był LNG-IUS uwalniający 20 µg lewonorgestrelu na dobę przez 5 lat."
+    },
+    {
+      "q": "Który wynik w PRE-EMPT przemawiał na korzyść długo działających progestagenów?",
+      "options": [
+        "Mniejszy ból podczas miesiączki w skali VAS",
+        "Lepsza ogólna jakość życia w EQ-5D-5L",
+        "Mniejsze zmęczenie w skali Fatigue Severity",
+        "Rzadsza kolejna operacja lub leczenie drugiego rzutu"
+      ],
+      "correct": 3,
+      "explain": "Niepowodzenie leczenia (kolejna operacja lub analog GnRH): 73 vs 97 zdarzeń, HR 0,67 (95% CI 0,44–1,00). Ból w VAS, zmęczenie i EQ-5D-5L nie różniły się między grupami."
+    },
+    {
+      "q": "Który preparat najczęściej był nadal stosowany po 3 latach w badaniu PRE-EMPT?",
+      "options": [
+        "Złożona tabletka antykoncepcyjna",
+        "System wewnątrzmaciczny z lewonorgestrelem",
+        "Octan medroksyprogesteronu depot",
+        "Wszystkie w podobnym odsetku"
+      ],
+      "correct": 1,
+      "explain": "Kontynuacja po 3 latach: LNG-IUS 46%, DMPA 30%, COCP 25%. Lepszy wynik wkładki może oznaczać lepszą tolerancję, ale też to, że jej usunięcie wymaga wizyty."
+    },
+    {
+      "q": "Którą z tych kobiet wykluczono z badania PRE-EMPT?",
+      "options": [
+        "Kobietę wcześniej leczoną DMPA, bez obecnego leczenia",
+        "Kobietę w wieku 40 lat z bólem miednicy i endometriozą I stopnia",
+        "Kobietę z planowaną operacją torbieli endometrialnej jajnika",
+        "Kobietę z endometriozą otrzewnową IV stopnia wg ASRM"
+      ],
+      "correct": 2,
+      "explain": "Wykluczano m.in. planowaną operację endometriozy głębokiej lub torbieli endometrialnej, niepłodność i plany ciąży. Wcześniejsze leczenie badanymi lekami nie wykluczało, a stopnie III–IV były uwzględnione w minimalizacji."
+    }
+  ],
+  "cards": [
+    {
+      "front": "PRE-EMPT – kogo i co porównano?",
+      "back": "405 kobiet po laparoskopii z powodu endometriozy otrzewnowej: LAP (DMPA lub LNG-IUS) vs COCP, obserwacja 3 lata."
+    },
+    {
+      "front": "PRE-EMPT – ból po 3 latach?",
+      "back": "Bez różnicy (−0,8; 95% CI −5,7 do 4,2); w obu grupach poprawa o ok. 40% względem stanu sprzed operacji."
+    },
+    {
+      "front": "PRE-EMPT – niepowodzenie leczenia (kolejna operacja, analog GnRH)?",
+      "back": "Rzadziej po LAP: 73 vs 97 zdarzeń, HR 0,67 (0,44–1,00) – granica istotności."
+    },
+    {
+      "front": "Dawki w PRE-EMPT",
+      "back": "DMPA 150 mg i.m. co 3 miesiące; LNG-IUS 20 µg/d przez 5 lat; COCP 30 µg etynyloestradiolu + 150 µg lewonorgestrelu."
+    },
+    {
+      "front": "Jak często po pierwszej operacji endometriozy jest kolejna (dane szkockie)?",
+      "back": "62% – co najmniej jedna kolejna operacja, 45% – dwie lub więcej, prawie 25% – usunięcie jajników."
+    },
+    {
+      "front": "Kontynuacja leczenia po 3 latach w PRE-EMPT?",
+      "back": "LNG-IUS 46%, DMPA 30%, COCP 25%."
+    },
+    {
+      "front": "Czym różni się działanie LNG-IUS i DMPA?",
+      "back": "LNG-IUS działa miejscowo w macicy; DMPA ogólnoustrojowo – hamuje czynność jajników."
+    },
+    {
+      "front": "EHP-30 – co to?",
+      "back": "Endometriosis Health Profile-30: swoisty kwestionariusz jakości życia w endometriozie; domena bólu 0 (najlepiej) – 100 (najgorzej)."
+    }
+  ],
+  "gloss": {
+    "LAP": "długo działający progestagen (ang. long acting progestogen)",
+    "COCP": "złożona doustna tabletka antykoncepcyjna",
+    "DMPA": "octan medroksyprogesteronu w postaci depot",
+    "LNG-IUS": "system wewnątrzmaciczny uwalniający lewonorgestrel",
+    "EHP-30": "Endometriosis Health Profile-30 – kwestionariusz jakości życia w endometriozie",
+    "ASRM": "American Society for Reproductive Medicine"
+  }
+}

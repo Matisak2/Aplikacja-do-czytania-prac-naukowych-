@@ -1,6 +1,78 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-03",
  "articles": [
+  {
+   "id": "2026-12-12-wapn-witamina-d-zlamania-upadki",
+   "date": "2026-12-12",
+   "kind": "nowosci",
+   "domain": "geriatria",
+   "minutes": 31,
+   "long": false,
+   "lek": true,
+   "title": "Wapń, witamina D czy oba – czy suplementy zapobiegają złamaniom i upadkom? Przegląd systematyczny i metaanaliza 69 badań",
+   "titleOrig": "Calcium, vitamin D, or combined supplementation to prevent fractures and falls: systematic review and meta-analysis",
+   "why": "Witamina D i wapń to jedne z najczęściej zalecanych „na wszelki wypadek” preparatów u starszych pacjentów. Ta metaanaliza z BMJ (2026, **69 badań, ponad 150 tys. osób**) sprawdza, czy rzeczywiście zmniejszają ryzyko złamań i upadków – z oceną pewności danych GRADE i progami istotności klinicznej. Wnioski są ważne dla codziennej praktyki w POZ i geriatrii – i dobrze uczą, czym różni się **istotność statystyczna od klinicznej** (NNT)."
+  },
+  {
+   "id": "2026-12-11-endometrioza-progestageny-vs-tabletki-pre-empt",
+   "date": "2026-12-11",
+   "kind": "nowosci",
+   "domain": "ginekologia",
+   "minutes": 24,
+   "long": false,
+   "lek": true,
+   "title": "Endometrioza po operacji: długo działający progestagen czy tabletka antykoncepcyjna? Badanie PRE-EMPT",
+   "titleOrig": "Long acting progestogens versus combined oral contraceptive pill for preventing recurrence of endometriosis related pain: the PRE-EMPT pragmatic, parallel group, open label, randomised controlled trial",
+   "why": "Endometrioza dotyczy nawet 1 na 10 kobiet, a po laparoskopii **ból często wraca** – 62% kobiet ma kolejną operację. PRE-EMPT (BMJ 2024, 405 kobiet, 34 szpitale) to największe badanie z randomizacją, które przez **3 lata** porównało dwie najczęstsze strategie po operacji: **DMPA lub wkładkę z lewonorgestrelem** vs **złożoną tabletkę antykoncepcyjną**. Wynik przyda się przy każdej rozmowie z pacjentką w POZ i na ginekologii."
+  },
+  {
+   "id": "2026-12-10-cukrzyca-a-zakazenia",
+   "date": "2026-12-10",
+   "kind": "podstawy",
+   "domain": "zakazne",
+   "minutes": 33,
+   "long": false,
+   "lek": true,
+   "title": "Cukrzyca a zakażenia – od bakteriurii po mukormykozę: co rozpoznać, jak leczyć, jak zapobiegać",
+   "titleOrig": "Diabetes Mellitus and Infectious Diseases: Current Evidence and Clinical Implications",
+   "why": "Co drugi pacjent na internie czy chirurgii ma cukrzycę – a zakażenia są u niego częstsze, cięższe i bywają **nietypowe** (rozedmowe odmiedniczkowe zapalenie nerek, złośliwe zapalenie ucha, mukormykoza, ropień wątroby z Klebsiella). Przegląd zbiera je w jednym miejscu razem z praktycznymi zasadami: **stopa cukrzycowa** (klasyfikacja i antybiotyki), **glikemia na OIT**, **bezobjawowa bakteriuria** i **szczepienia**."
+  },
+  {
+   "id": "2026-12-09-ostre-zapalenie-pecherzyka-wses",
+   "date": "2026-12-09",
+   "kind": "podstawy",
+   "domain": "chirurgia",
+   "minutes": 32,
+   "long": false,
+   "lek": true,
+   "title": "Ostre kamicze zapalenie pęcherzyka żółciowego – wytyczne WSES 2020 (rozpoznanie, kamica przewodowa, czas operacji, chorzy dużego ryzyka)",
+   "titleOrig": "2020 World Society of Emergency Surgery updated guidelines for the diagnosis and treatment of acute calculus cholecystitis",
+   "why": "Ostre zapalenie pęcherzyka to jedna z najczęstszych przyczyn ostrego brzucha na dyżurze. Wytyczne WSES odpowiadają na praktyczne pytania: **jakie badania**, **kiedy szukać kamicy przewodowej** (i kiedy ECPW, a kiedy MRCP/EUS), **kiedy operować** (do 7 dni od przyjęcia i 10 dni od objawów), co z **osobami > 80 lat, ciężarnymi i marskością**, kiedy **drenaż** i czy dawać **antybiotyki po operacji**."
+  },
+  {
+   "id": "2026-12-08-rsv-u-dzieci",
+   "date": "2026-12-08",
+   "kind": "podstawy",
+   "domain": "pediatria",
+   "minutes": 28,
+   "long": false,
+   "lek": true,
+   "title": "Zakażenia RSV u dzieci – epidemiologia, rozpoznanie, leczenie i nowa profilaktyka (nirsewimab, szczepienie w ciąży)",
+   "titleOrig": "Respiratory Syncytial Virus: A Narrative Review of Updates and Recent Advances in Epidemiology, Pathogenesis, Diagnosis, Management and Prevention",
+   "why": "Grudzień to szczyt sezonu RSV – zapalenie oskrzelików to najczęstszy powód hospitalizacji niemowląt. Przegląd porządkuje **czynniki ryzyka ciężkiego przebiegu**, **czułość testów** (antygen vs RT-PCR), zasady **leczenia podtrzymującego** i – co najnowsze – **nirsewimab** oraz **szczepienie kobiet w ciąży** (MATISSE). Uwaga: to praca z wydawnictwa MDPI o przeciętnej jakości – przeczytaj ramkę „Czytaj krytycznie”."
+  },
+  {
+   "id": "2026-12-07-sglt2-glp1-cukrzycowa-choroba-nerek",
+   "date": "2026-12-07",
+   "kind": "podstawy",
+   "domain": "diabetologia",
+   "minutes": 28,
+   "long": false,
+   "lek": true,
+   "title": "Inhibitory SGLT2 i agoniści GLP-1 w cukrzycowej chorobie nerek – kiedy który i czy razem",
+   "titleOrig": "SGLT2 Inhibitors and GLP-1 Receptor Agonists in Diabetic Kidney Disease: Evolving Evidence and Clinical Application",
+   "why": "Około 40% chorych na cukrzycę ma chorobę nerek, a w POZ i na internie codziennie decydujesz o flozynie albo „-glutydzie”. Ten zwięzły przegląd zbiera **CREDENCE, DAPA-CKD, EMPA-KIDNEY i FLOW** w jednej tabeli (HR, NNT, eGFR, UACR), tłumaczy **mechanizmy** (hiperfiltracja vs zapalenie) i podpowiada, **komu który lek** – oraz czy łączyć. Klasyka na LEK i do praktyki."
+  },
   {
    "id": "2026-12-05-ostre-nadcisnienie-wewnatrzczaszkowe",
    "date": "2026-12-05",

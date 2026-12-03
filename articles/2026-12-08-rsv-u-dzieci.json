@@ -1,0 +1,779 @@
+{
+  "id": "2026-12-08-rsv-u-dzieci",
+  "date": "2026-12-08",
+  "kind": "podstawy",
+  "domain": "pediatria",
+  "minutes": 28,
+  "minutesFull": 34,
+  "long": false,
+  "lek": true,
+  "title": "Zakażenia RSV u dzieci – epidemiologia, rozpoznanie, leczenie i nowa profilaktyka (nirsewimab, szczepienie w ciąży)",
+  "titleOrig": "Respiratory Syncytial Virus: A Narrative Review of Updates and Recent Advances in Epidemiology, Pathogenesis, Diagnosis, Management and Prevention",
+  "why": "Grudzień to szczyt sezonu RSV – zapalenie oskrzelików to najczęstszy powód hospitalizacji niemowląt. Przegląd porządkuje **czynniki ryzyka ciężkiego przebiegu**, **czułość testów** (antygen vs RT-PCR), zasady **leczenia podtrzymującego** i – co najnowsze – **nirsewimab** oraz **szczepienie kobiet w ciąży** (MATISSE). Uwaga: to praca z wydawnictwa MDPI o przeciętnej jakości – przeczytaj ramkę „Czytaj krytycznie”.",
+  "scope": {
+    "full": true,
+    "text": "Pełne tłumaczenie całej pracy (bez bibliografii). Metody przeglądu i historia RSV, patogeneza oraz kierunki badań i luki w wiedzy mają skondensowane omówienie, a pełne tłumaczenie pod przyciskiem. Ryc. 1 (oś czasu) opisana słownie."
+  },
+  "readerNotes": [
+    "**Czasopismo i jakość:** Journal of Clinical Medicine (MDPI) – wydawnictwo masowe z szybką recenzją. To przegląd narracyjny (nie systematyczny), z kilkoma błędami merytorycznymi – traktuj jako wprowadzenie, a postępowanie opieraj na wytycznych (AAP 2014, NICE NG9, PTP).",
+    "Praca **prawie nie omawia leczenia zapalenia oskrzelików**: wg wytycznych (AAP, NICE) **nie stosuje się rutynowo** salbutamolu, adrenaliny, glikokortykosteroidów, antybiotyków ani fizjoterapii klatki piersiowej; ważne są odsysanie nosa, karmienie/nawodnienie (zgłębnik), tlen. Próg tlenoterapii w NICE: SpO₂ < 92%; w AAP < 90%. Kaniula nosowa o wysokim przepływie (HFNC) i CPAP – przy narastającej niewydolności.",
+    "**Klezrowimab nie jest przeciwciałem „antyidiotypowym”** – to długo działające przeciwciało monoklonalne przeciw białku F (z wydłużonym okresem półtrwania), zatwierdzone przez FDA w 2025 r. Stwierdzenie o jego większej skuteczności i niższej cenie nie jest poparte badaniami porównawczymi.",
+    "**Paliwizumab nie jest długo działający** (podaje się go co miesiąc) – w zakończeniu oryginału oba przeciwciała nazwano „długo działającymi”; w tłumaczeniu doprecyzowano.",
+    "Liczby obciążenia różnią się w pracy: we wstępie 3,6 mln hospitalizacji i ok. 100 000 zgonów (szacunek z 2019 r.), w rozdziale o rokowaniu 3,2 mln i 59 600 zgonów szpitalnych (szacunek z 2015 r.) – to różne źródła i lata.",
+    "MATISSE: w publikacji pierwotnej skuteczność wobec ciężkiej choroby wynosiła 81,8% (90 dni) i 69,4% (180 dni); autor podaje 82% i 70,9% – drobna rozbieżność. Abrysvo w UE zarejestrowano do szczepienia w 24.–36. tygodniu ciąży (w USA 32.–36.).",
+    "Przegląd opisuje sytuację w Arabii Saudyjskiej (autor stamtąd). W Polsce zasady profilaktyki RSV (paliwizumab, nirsewimab, szczepienie w ciąży) sprawdź w aktualnym Programie Szczepień Ochronnych i komunikatach GIS/MZ.",
+    "Zdanie z wniosków „postępy … są wciąż niewielkie” przeczy wcześniejszym akapitom o „szybkim postępie” – to niekonsekwencja oryginału."
+  ],
+  "source": {
+    "authors": "Ali Alsuheel Asseri",
+    "journal": "Journal of Clinical Medicine",
+    "year": 2025,
+    "doi": "10.3390/jcm14113880",
+    "pmid": "40507642",
+    "pmcid": "PMC12156131",
+    "citation": "Asseri AA. Respiratory Syncytial Virus: A Narrative Review of Updates and Recent Advances in Epidemiology, Pathogenesis, Diagnosis, Management and Prevention. J Clin Med. 2025;14(11):3880. doi:10.3390/jcm14113880"
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Zmiany: tłumaczenie na język polski; skondensowane omówienia wybranych rozdziałów (pełne tłumaczenie obok); doprecyzowanie, że paliwizumab nie jest długo działający; rycina opisana słownie; pominięcie bibliografii i numerów odnośników; dodanie podsumowania, uwag dla czytelnika, pytań i fiszek."
+  },
+  "blocks": [
+    {
+      "t": "h",
+      "pl": "Wprowadzenie",
+      "en": "Introduction"
+    },
+    {
+      "t": "p",
+      "pl": "Wirus RS (ang. _respiratory syncytial virus_, RSV) jest na świecie wiodącą przyczyną ostrych zakażeń dolnych dróg oddechowych (ZDDO) u dzieci i ważną przyczyną chorobowości i zgonów w pediatrii. Szacuje się, że odpowiada rocznie za ok. **33 mln ZDDO**, ok. **3,6 mln hospitalizacji** i prawie **100 000 zgonów** dzieci poniżej 5. roku życia, głównie w krajach o niskim i średnim dochodzie (LMIC). Największe obciążenie dotyczy niemowląt **poniżej 6. miesiąca życia** oraz grup dużego ryzyka – wcześniaków i niemowląt z chorobami serca i płuc lub niedoborami odporności. Zakażenia RSV są więc dużym obciążeniem zdrowotnym i ekonomicznym, bo prowadzą do hospitalizacji i leczenia na oddziałach intensywnej terapii.",
+      "en": "Respiratory syncytial virus (RSV) is a leading cause of acute lower respiratory tract infections (LRTIs) in children worldwide and also a major cause of pediatric morbidity and mortality. Specifically, it is globally reported to be responsible for about 33 million LRTIs annually, resulting in about 3.6 million hospitalizations and nearly 100,000 deaths among children less than five years old, especially in low- and middle-income countries (LMICs). The substantial burden is on young infants under six months of age and high-risk populations such as preterm infants or infants with known cardiopulmonary disease or immunodeficiency status. All told, RSV infections are considered a substantial source of healthcare and economic burden, as they lead to the need for hospitalization and intensive care and, hence, to significant use of health systems worldwide."
+    },
+    {
+      "t": "p",
+      "pl": "Zakażenie RSV ma szerokie spektrum objawów: od łagodnych objawów górnych dróg oddechowych po ciężkie zapalenie oskrzelików i zapalenie płuc wymagające leczenia podtrzymującego, a w ciężkich przypadkach – wentylacji mechanicznej. Fenotyp kliniczny zależy od miana wirusa, zmienności szczepów (RSV-A i RSV-B) oraz czynników gospodarza: wieku, niedojrzałości układu odpornościowego i predyspozycji genetycznych. Niepełna odporność po zakażeniu prowadzi do **powtarzających się zakażeń** i dużego obciążenia chorobą, w tym nawracającego świszczącego oddechu i możliwej astmy. RSV ma wyraźną sezonowość – zimą w klimacie umiarkowanym i w porze deszczowej w tropikach – jednak przedłużone działania sanitarne (maseczki, izolacja, zamknięcie szkół) zaburzyły ten rytm.",
+      "en": "RSV infection presents with a range of clinical manifestations, from mild upper respiratory tract symptoms to severe bronchiolitis and pneumonia requiring supportive care; in severe cases, mechanical ventilation is recommended. It has been concluded that disease clinical phenotype is affected by viral load, strain variability (RSV-A and RSV-B), and host-related factors, including age, immune immaturity, and genetic predisposition. Incomplete immunity to RSV results in repeated infections and, thereby, causes a heavy disease burden, including recurrent wheezing and possible asthma. RSV shows strong seasonal epidemiologic patterns, occurring during the winter in temperate regions and during the rainy season in tropical climates. However, prolonged public health measures such as mask wearing, isolation, and school closures have proven to distort this seasonality."
+    },
+    {
+      "t": "p",
+      "pl": "Patogeneza RSV jest złożona: obejmuje inwazję komórek nabłonka i replikację wirusa, a następnie nadmierną odpowiedź zapalną układu odpornościowego, prowadzącą do obturacji dróg oddechowych i ciężkiego przebiegu. Leczenie jest głównie **podtrzymujące** (tlenoterapia, nawodnienie). Z powodu kosztów i schematu dawkowania profilaktykę **paliwizumabem** (Synagis, AstraZeneca) stosuje się tylko u niemowląt dużego ryzyka. Ostatnio pojawiły się jednak obiecujące postępy: szczepionki podawane matkom zapewniają niemowlętom odporność bierną, a długo działające przeciwciało monoklonalne **nirsewimab** (Beyfortus, Sanofi), neutralizujące oba typy RSV (A i B), okazało się skuteczne w badaniach klinicznych.",
+      "en": "RSV pathogenesis is complex, consisting of epithelial cell invasion and viral replication followed by an exaggerated immune-mediated inflammatory reaction that results in airway obstruction and severe disease. The management of RSV infection predominately employs supportive care, including oxygen therapy and hydration. Due to cost and dosing constraints, prophylaxis with palivizumab (Synagis™–AstraZeneca) is applied only in high-risk infants. However, promising advances in RSV prevention and management have recently been reported. Maternal vaccines directed against serotypes that commonly affect infants are effective at providing passive immunity to infants, and the long-acting monoclonal antibody nirsevimab (Beyfortus, Sanofi, Paris, France), which neutralizes the two serotypes of RSV (A and B), has also demonstrated efficacy in clinical trials."
+    },
+    {
+      "t": "p",
+      "pl": "Ze względu na znaczenie RSV i postęp badań ten przegląd narracyjny podsumowuje aktualną wiedzę o epidemiologii, patogenezie, obrazie klinicznym, diagnostyce, leczeniu, profilaktyce i odległych skutkach zakażenia RSV u dzieci. Uwzględnia wyniki badań z różnych regionów świata i podkreśla wpływ pandemii COVID-19 na epidemiologię i obraz kliniczny RSV.",
+      "en": "In light of the importance of RSV and related research developments, this narrative review summarizes the recent epidemiology, pathogenesis, clinical presentation, diagnosis, treatment, prevention, and long-term consequences of RSV infection in children. It also includes some results of global studies and emphasizes the effects of the COVID-19 pandemic on RSV epidemiological and clinical patterns."
+    },
+    {
+      "t": "more",
+      "title": "Metody przeglądu i historia RSV",
+      "sum": "Autor przeszukał PubMed, Web of Science i Scopus (publikacje z lat 1956–2025; słowa kluczowe: RSV, epidemiologia, patogeneza, leczenie, profilaktyka). Włączał recenzowane prace w języku angielskim dotyczące ludzi z danymi oryginalnymi; wykluczał prace spoza tego okresu, w innych językach, niedotyczące ludzi oraz artykuły redakcyjne, komentarze i opinie (to przegląd narracyjny, nie systematyczny).\n\nRSV wyizolowano w **1956 r.** od szympansów z nieżytem nosa („czynnik katarowy szympansów”); nazwę zawdzięcza tworzeniu **syncytiów** – wielojądrowych komórek. W latach 60. szczepionka inaktywowana formaliną dawała niepełną odporność i **nasilała chorobę** przy naturalnym zakażeniu zaszczepionych dzieci, co zahamowało prace nad szczepionkami. W latach 90. zarejestrowano **paliwizumab** dla niemowląt dużego ryzyka (drogi, więc tylko dla najbardziej zagrożonych). Niedawno zarejestrowano **nirsewimab** – jedno wstrzyknięcie domięśniowe chroni przez cały sezon. W 2023 r. zatwierdzono pierwsze szczepionki: Arexvy (GSK) i Abrysvo (Pfizer) – dla starszych dorosłych, a Abrysvo także dla kobiet w ciąży (ochrona niemowląt). Ryc. 1 w oryginale przedstawia oś czasu tych wydarzeń.",
+      "min": 3,
+      "blocks": [
+        {
+          "t": "h3",
+          "pl": "Strategia wyszukiwania",
+          "en": "Search Strategy"
+        },
+        {
+          "t": "p",
+          "pl": "Aby uzyskać pełną syntezę piśmiennictwa, przeszukano kilka elektronicznych baz danych – PubMed, Web of Science i Scopus – obejmując wszystkie rodzaje publikacji z lat 1956–2025. Użyto słów kluczowych „Respiratory Syncytial Virus”, „epidemiology”, „pathogenesis”, „treatment”, „prevention” i terminów pokrewnych. Aby zawęzić wyszukiwanie, uwzględniono wyłącznie recenzowane artykuły w języku angielskim dotyczące badań u ludzi. Dodatkowe filtry rodzaju artykułu, typu badania i przydatności pozwoliły wybrać najistotniejsze prace.",
+          "en": "To obtain a complete synthesis of the literature, the search was carried out in multiple electronic databases, including PubMed, Web of Science, and Scopus, and included all forms of publications from 1956 to 2025. The search was conducted using the keywords “Respiratory Syncytial Virus”, “epidemiology”, “pathogenesis”, “treatment”, “prevention”, and associated terms. To narrow the search, only peer-reviewed articles written in English with human studies were included. Additional filters on article type, study design, and relevance were applied to refine the results to the most pertinent studies."
+        },
+        {
+          "t": "h3",
+          "pl": "Kryteria włączenia",
+          "en": "Selection Criteria"
+        },
+        {
+          "t": "p",
+          "pl": "Kryteria włączenia zaprojektowano tak, by objąć szeroki zakres badań istotnych dla celów przeglądu: dane oryginalne – dotyczące epidemiologii, obrazu klinicznego, leczenia, patogenezy i profilaktyki – opublikowane w recenzowanych artykułach.",
+          "en": "The inclusion criteria were specifically designed to capture a wide array of studies pertinent to the research objectives. These criteria comprised original data, including epidemiology, clinical presentations, management, pathogenesis, and prevention, disseminated in a peer-reviewed article."
+        },
+        {
+          "t": "h3",
+          "pl": "Kryteria wykluczenia",
+          "en": "Exclusion Criteria"
+        },
+        {
+          "t": "p",
+          "pl": "Wykluczono artykuły opublikowane w czasopismach bez recenzji, spoza okresu 1956–2025, w językach innych niż angielski oraz niedotyczące ludzi. Aby skupić się na danych empirycznych, wykluczono także artykuły redakcyjne, komentarze i opinie.",
+          "en": "Articles published in non-peer-reviewed journals outside the 1956–2025 timeframe, not written in English, and not involving human subjects were excluded. In an effort to keep our focus on empirical evidence, we also excluded editorials, commentaries, and opinions."
+        },
+        {
+          "t": "h3",
+          "pl": "Historia RSV",
+          "en": "History of RSV"
+        },
+        {
+          "t": "p",
+          "pl": "RSV po raz pierwszy zidentyfikowano w 1956 r., gdy badacze wyizolowali wirus od szympansów z objawami ze strony górnych dróg oddechowych. Początkowo nazywano go „czynnikiem katarowym szympansów” (ang. _chimpanzee coryza agent_), a nazwę RSV nadano z powodu efektu cytopatycznego – tworzenia syncytiów, czyli komórek wielojądrowych, w zakażonych komórkach. Wkrótce potem okazało się, że RSV jest główną przyczyną zakażeń oddechowych u ludzi, zwłaszcza niemowląt i małych dzieci.",
+          "en": "RSV was first identified in 1956 when researchers isolated a virus from chimpanzees with upper respiratory manifestations. This virus was originally called the ‘chimpanzee coryza agent’ before being renamed RSV because of the syncytial cytopathic effect it produces in infected cells, forming multinucleated cells. Shortly after, RSV was determined to be a major cause of respiratory infections in humans, especially infants and young children."
+        },
+        {
+          "t": "p",
+          "pl": "W latach 60. RSV był przedmiotem badań nad szczepionkami. We wczesnych badaniach stosowano szczepionkę inaktywowaną formaliną, która dawała tylko częściową odporność i nieoczekiwanie prowadziła do nasilonej choroby układu oddechowego podczas naturalnego zakażenia u zaszczepionych dzieci. Zjawisko to zahamowało dalsze prace nad szczepionkami i pokazało złożoność odporności przeciw RSV. W latach 90. postęp w terapiach opartych na przeciwciałach doprowadził do zarejestrowania paliwizumabu do zapobiegania chorobie u niemowląt dużego ryzyka. Paliwizumab zmniejsza liczbę hospitalizacji z powodu RSV, ale wysoki koszt sprawia, że stosuje się go tylko u niemowląt bardzo dużego ryzyka. Niedawna rejestracja nirsewimabu – długo działającego przeciwciała monoklonalnego, wymagającego tylko jednego wstrzyknięcia domięśniowego dla ochrony przez cały sezon – to istotny postęp w immunoprofilaktyce RSV.",
+          "en": "RSV was a focus of vaccine research in the 1960s. Early trials used a formalin-inactivated vaccine, but this vaccine resulted in partial immunity and unexpectedly led to enhanced respiratory disease during natural infections in vaccinated children, a phenomenon that impeded further vaccine development and demonstrated the intricacy of RSV immunity. In the 1990s, advancements in antibody-based therapies resulted in the approval of palivizumab for disease prevention in high-risk infants. While palivizumab reduces RSV-related hospitalizations, its high cost has led to it being used only in very-high-risk infants. The recent approval of nirsevimab, a long-acting monoclonal antibody requiring only a single intramuscular injection for season-long protection, represents a significant advance in RSV immunoprophylaxis."
+        },
+        {
+          "t": "p",
+          "pl": "W ostatnich latach rozwinęła się też technologia szczepionek, co przyspieszyło profilaktykę RSV. Pierwsze szczepionki przeciw RSV, zatwierdzone w 2023 r. – Arexvy (GSK) i Abrysvo (Pfizer) – są przeznaczone dla starszych dorosłych oraz (przez szczepienie matek) dla niemowląt, zmniejszając chorobowość i śmiertelność związaną z RSV w wielu grupach wiekowych. Ryc. 1 przedstawia skróconą oś czasu najważniejszych wydarzeń w badaniach nad RSV i jego profilaktyce od czasu odkrycia wirusa.",
+          "en": "Vaccine technology has also advanced in recent years, spurring action in the prevention of RSV. The first RSV vaccines, approved in 2023 and developed by Arexvy (GSK) and Abrysvo (Pfizer), target both older adults and infants through maternal immunization and thereby reduce morbidities and mortalities associated with RSV across many age groups. Figure 1 provides a summarized timeline of the major developments in RSV research and preventative strategies since its discovery."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Epidemiologia",
+      "en": "Epidemiology"
+    },
+    {
+      "t": "h3",
+      "pl": "Częstość na świecie i w regionach",
+      "en": "Global and Regional Prevalence"
+    },
+    {
+      "t": "p",
+      "pl": "RSV pozostaje ważną i wiodącą przyczyną zgonów i chorobowości dzieci na świecie, zwłaszcza poniżej 5. roku życia. Według niedawnego raportu globalne obciążenie RSV to ok. 33 mln ZDDO rocznie, 3,6 mln przyjęć do szpitala i prawie 100 000 zgonów dzieci < 5 lat. **Ponad 90%** zgonów występuje w LMIC, gdzie dostęp do leczenia wspomagającego i profilaktyki jest ograniczony. Obciążenie zakażeniami RSV jest duże w Arabii Saudyjskiej – modelowanie Alharbiego i wsp. (2024) wykazało wysoki wskaźnik hospitalizacji niemowląt. Szacowane zużycie zasobów związane z RSV jest również znaczne, co skłania do tworzenia programów immunoprofilaktyki w tym kraju.",
+      "en": "RSV remains a significant and leading cause of mortality and morbidity in children worldwide, especially children younger than 5 years. A recent report estimated that the global burden of RSV is approximately 33 million LRTIs per year, with 3.6 million hospital admissions and nearly 100,000 deaths in children < 5 years old. Although most RSV-related deaths occur as a result of the disease burden, over 90% were seen in LMICs, where access to adjunctive medical care and prophylactic measures is limited. The burden of RSV infectivity is significant in Saudi Arabia, with high infant hospitalization rates, as modelled by Alharbi et al. in 2024. The estimated RSV-related resource utilization is also substantial, resulting in a call for developing immunoprophylaxis programmes in the Kingdom."
+    },
+    {
+      "t": "p",
+      "pl": "Nawet w regionach rozwiniętych, takich jak Ameryka Północna i Europa, RSV pozostaje **najczęstszą przyczyną hospitalizacji dzieci**. W Stanach Zjednoczonych **57–72%** hospitalizacji z powodu zapalenia oskrzelików u niemowląt < 1. roku życia przypisuje się RSV, a najwięcej zachorowań występuje między **2. a 6. miesiącem życia**. Dane europejskie również wskazują, że RSV jest najczęstszą przyczyną hospitalizacji niemowląt, z roczną zapadalnością **20–40 na 1000** niemowląt poniżej 1. roku życia.",
+      "en": "Even in developed regions such as North America and Europe, RSV continues to be the most common cause of pediatric hospitalizations. In the United States, 57–72% of bronchiolitis hospitalizations in infants younger than one year are attributed to RSV, with the highest incidence occurring among those between 2 and 6 months of age. European data, likewise, suggest that RSV is the most common cause of hospitalization in infants, with a reported annual incidence rate of 20–40 cases per 1000 infants under one year old."
+    },
+    {
+      "t": "p",
+      "pl": "Kilka badań regionalnych, zwłaszcza z obszarów tropikalnych i Afryki Subsaharyjskiej, wykazało duże obciążenie zdrowotne zakażeniami RSV. Na przykład kraje afrykańskie raportują ciężkie hospitalizacje z powodu RSV na poziomie ponad 40 na 1000 zakażonych niemowląt rocznie, nieproporcjonalnie wysoką śmiertelność przy opóźnionym rozpoznaniu i ograniczony dostęp do opieki. Podobnie w Azji Południowo-Wschodniej szczyty zachorowań w sezonowych falach wiążą się z czynnikami środowiskowymi nasilającymi przenoszenie i ciężkość RSV, takimi jak wilgotność i przeludnienie.",
+      "en": "Additionally, several region-specific studies, particularly in tropical and sub-Saharan regions, have revealed a significant health burden from RSV infections. For instance, African countries report serious RSV hospitalization rates of over 40 per 1000 infants infected annually, disproportionately high mortality rates in cases of delayed diagnosis, and limited access to healthcare. Likewise, in Southeast Asia, morbidity due to RSV spikes during seasonal outbreaks has been associated with environmental factors that enhance RSV transmission and severity, such as humidity and overcrowding."
+    },
+    {
+      "t": "p",
+      "pl": "Ogólnie dane globalne o epidemiologii RSV są dostępne, ale danych z LMIC wciąż jest mało. Ponieważ większość danych z LMIC pochodzi ze szpitali, wyniki te należy interpretować ostrożnie.",
+      "en": "Overall, while global epidemiological data about RSV are available, data from LMICs are still scarce. Given that most RSV epidemiological data from LMICs are hospital based, these results, therefore, need to be interpreted with caution."
+    },
+    {
+      "t": "h3",
+      "pl": "Sezonowość",
+      "en": "Seasonal Variations"
+    },
+    {
+      "t": "p",
+      "pl": "Czas i regularność aktywności RSV różnią się w zależności od regionu i zależą od lokalnego klimatu i środowiska. W klimacie umiarkowanym zachorowania mają charakter sezonowy, ze szczytem **od listopada do lutego na półkuli północnej** i od maja do sierpnia na półkuli południowej. Wynika to prawdopodobnie z większego zatłoczenia w pomieszczeniach, gorszej wentylacji i niższej temperatury wewnątrz, co sprzyja przeżyciu i szerzeniu się wirusa. W Arabii Saudyjskiej szczyt przypada na chłodniejsze miesiące, podobnie jak w klimacie umiarkowanym. W tropikach fale RSV występują w porze deszczowej, gdy częste przebywanie w pomieszczeniach i wilgotność także sprzyjają przenoszeniu. Badania z Afryki Subsaharyjskiej i Azji Południowo-Wschodniej pokazały wzrosty zachorowań w miesiącach o największych opadach.",
+      "en": "The timing and regularity of RSV activity vary by region, dictated by local climatologic and environmental factors. In temperate climates, RSV cases exhibit seasonal patterns, peaking in November to February in the Northern Hemisphere and May to August in the Southern Hemisphere. However, this pattern can probably be attributed to seasonally higher levels of indoor crowding, lower levels of ventilation, and lower indoor temperatures, which would allow the virus to survive and spread. In Saudi Arabia, RSV cases peak during cooler months, a seasonality similar to temperate climates. Meanwhile, in tropical areas, RSV waves occur during the rainy season, with frequent indoor confinement and humid conditions again promoting viral transmission. For example, studies in sub-Saharan Africa and Southeast Asia have shown RSV surges aligning with the months with the highest rainfall."
+    },
+    {
+      "t": "p",
+      "pl": "Typowa sezonowość RSV została wyraźnie zaburzona w czasie pandemii COVID-19: w 2020 r. i na początku 2021 r. liczba zakażeń RSV spadła na całym świecie z powodu powszechnych działań niefarmakologicznych – maseczek, zamknięcia szkół, dystansu społecznego i ograniczeń podróży. Na przykład w Australii zimą 2020 r. zakażeń RSV było o **98% mniej** niż w poprzednich latach. Po zniesieniu ograniczeń RSV powrócił z nietypową epidemiologią i zmienioną sezonowością. Opóźnione szczyty i nasilone ogniska przybierały czasem postać bezprecedensowych **letnich epidemii** w Australii, USA i części Europy. Dane te pokazują złożoną zależność między dynamiką przenoszenia wirusa a działaniami kontrolnymi.",
+      "en": "Traditional RSV seasonality was markedly perturbed during the COVID-19 pandemic; in particular, during 2020 and early 2021, the number of RSV cases decreased globally as a result of the implementation of widespread non-pharmaceutical interventions, such as masking, school closures, social distancing, and travel restrictions. For example, in Australia, the number of RSV infections during winter 2020 decreased by 98 percent compared to previous years. However, when restrictions were lifted, RSV returned with atypical epidemiology and different seasonality patterns. These delayed seasonal peaks and intensified outbreaks sometimes amount to unprecedented summer RSV outbreaks in Australia, the US, and parts of Europe. These data can provide a window into the intricate interrelationship between viral transmission dynamics and control strategies."
+    },
+    {
+      "t": "p",
+      "pl": "Niedawne dane podłużne z czterech sezonów zimowych z obszaru metropolitalnego Vancouver (Kanada) dotyczące pracownic ochrony zdrowia i szkół w wieku rozrodczym wykazały, że po nawrocie RSV – po okresie słabego krążenia wirusa z powodu obostrzeń – kluczowe wskaźniki odporności (miana przeciwciał neutralizujących, IgM i IgG swoiste dla białka pre-F oraz fagocytoza komórkowa zależna od przeciwciał) wróciły do poziomu sprzed pandemii w ciągu dwóch sezonów. Awidność IgG przeciw pre-F pozostawała stabilna przez cały okres badania. Wskazuje to, że **powtarzana ekspozycja i ponowne zakażenia** odgrywają kluczową rolę w utrzymaniu silnych i funkcjonalnych przeciwciał przeciw RSV u dorosłych.",
+      "en": "More recently, longitudinal data including four winter seasons from the Vancouver metropolitan region (BC, Canada) revealed a significant trend in female healthcare and school workers of childbearing age; following a resurgence of RSV in their metropolitan region after a period of low circulation due to pandemic measures, key indicators of RSV immunity, including viral neutralization titers, pre-F-specific IgM and IgG levels, and antibody-dependent cellular phagocytosis, gradually returned to pre-pandemic levels within two winter seasons. Notably, pre-F IgG avidity remained stable throughout the study period. These temporal dynamics suggest that repeated exposure to the virus, and subsequent reinfections, plays a crucial role in maintaining robust and functional RSV antibody levels within the adult population."
+    },
+    {
+      "t": "h3",
+      "pl": "Czynniki ryzyka ciężkiego zakażenia RSV",
+      "en": "Risk Factors for Severe RSV Infection"
+    },
+    {
+      "t": "p",
+      "pl": "Na ciężkość zakażenia RSV wpływają czynniki demograficzne, kliniczne, środowiskowe i genetyczne.",
+      "en": "Demographic, clinical, environmental, and genetic factors play specific roles in the severity of RSV infection."
+    },
+    {
+      "t": "p",
+      "pl": "**1. Wiek.** RSV może zakazić osobę w każdym wieku, ale największe ryzyko ciężkiej choroby mają **niemowlęta < 6. miesiąca życia** – z powodu niedojrzałego układu odpornościowego i wąskich dróg oddechowych. Najbardziej narażone są noworodki, zwłaszcza urodzone przedwcześnie. Kilka niedawnych badań wykazało też ciężki przebieg u **osób starszych (≥ 60 lat)**, szczególnie z chorobami serca i płuc; jako mechanizm proponuje się zmienioną wrodzoną i nabytą odpowiedź na zakażenia wirusowe.",
+      "en": "1. Age: While RSV can infect any age group, infants younger than 6 months old are at the highest risk of severe disease since their immune systems are not yet fully developed and their airways are smaller. Neonates, especially those that are premature, are most vulnerable to severe RSV infection. Recently, several studies have reported that older adults (≥60 years) develop severe RSV, particularly those with cardiopulmonary comorbidity. The proposed mechanisms of severe RSV among older adults include altered innate and adaptive immune response to viral infections."
+    },
+    {
+      "t": "p",
+      "pl": "**2. Wcześniactwo i inne choroby.** Wcześniaki z zakażeniem RSV **2–3 razy częściej** wymagają hospitalizacji na oddziale intensywnej terapii. Wcześniaki, zwłaszcza urodzone **< 35. tygodnia ciąży**, mają upośledzone wytwarzanie surfaktantu z powodu niedojrzałości płuc, a przekazywanie przeciwciał od matki jest mniej wydajne. Gorsze wyniki (dłuższa hospitalizacja, większa śmiertelność) mają też dzieci z **wrodzonymi wadami serca**, przewlekłymi chorobami płuc, np. **dysplazją oskrzelowo-płucną**, i z **niedoborami odporności**.",
+      "en": "2. Prematurity and other conditions: Preterm infants with RSV are 2–3-times more likely to be hospitalized to the critical care. Premature infants, especially those of gestational age < 35 weeks, have compromised surfactant production due to the underdevelopment of their lungs; in addition, maternal antibody transfer is less efficient. RSV outcomes, e.g., prolonged hospital stays and mortality, are also significantly elevated in children with congenital heart disease, chronic lung diseases such as bronchopulmonary dysplasia, or immunodeficiencies."
+    },
+    {
+      "t": "p",
+      "pl": "**3. Czynniki środowiskowe.** Ciężkość choroby dodatkowo nasilają czynniki środowiskowe, zwłaszcza w LMIC. Znany związek z ciężkością RSV mają: ekspozycja na **dym tytoniowy** (zaburzenia zapalne dróg oddechowych i upośledzenie funkcji rzęsek) oraz **zatłoczenie** w domu i w żłobku, które sprzyja przenoszeniu wirusa.",
+      "en": "3. Environmental factors: RSV disease severity is further exacerbated by environmental contributors, especially in LMICs. The following factors have known associations with RSV severity: Exposure to tobacco smoke resulting in impaired airway inflammation and ciliary function. Crowding in living conditions and daycare facilities, which promotes viral transmission."
+    },
+    {
+      "t": "p",
+      "pl": "**4. Miano wirusa.** Związek miana RSV z ciężkością choroby nie jest dobrze poznany. El Saleeby i wsp. wykazali istotną korelację miana z czasem hospitalizacji oraz potrzebą intensywnej terapii i wentylacji mechanicznej. W innym badaniu, po uwzględnieniu wieku, wieku ciążowego, płci, chorób współistniejących, podgrupy RSV i czasu od początku objawów do pobrania próbki, niemowlęta z gorączkowym zakażeniem RSV miały istotnie wyższe szczytowe miano niż niemowlęta bez gorączki (7,1 [SD 1,2] vs 6,6 [SD 1,4] log10 kopii/ml; p = 0,042). Jeszcze inne badanie nie wykazało związku miana z ciężkością. Te sprzeczne wyniki wynikają prawdopodobnie z braku narzędzi jasno oceniających ciężkość RSV, różnic w czasie oznaczania miana i złożonej odpowiedzi immunologicznej gospodarza. Miano RSV wiązano też z późniejszymi epizodami świszczącego oddechu; badania podłużne po 3. roku życia jeszcze trwają.",
+      "en": "4. Viral load: The association between RSV viral load and the disease severity of RSV is not well understood. El Saleeby et al. reported a significant correlation between RSV viral load and the duration of hospitalization, as well as the need for intensive care and mechanical ventilation. Furthermore, in another study, after adjusting for potential confounders, including age, gestational age, sex, comorbidity, RSV subgroup, and the interval between symptom onset and sample acquisition, infants presenting with febrile RSV infection exhibited a significantly higher peak viral load compared to those with afebrile RSV infection (7.1 [SD 1.2] vs. 6.6 [SD 1.4] log10 copies/mL; p = 0.042). In contrast, another study did not show any association between viral load and RSV disease severity. These contrasting results of association between RSV viral load and disease severity are likely due to the lack of tools that clearly assess RSV severity, variability in the timing of viral load quantification, and the complex interplay of host immune responses. In addition, the RSV viral load has also been associated with post-RSV wheezy episodes; however, longitudinal data beyond 3 years of age about this observation are ongoing."
+    },
+    {
+      "t": "p",
+      "pl": "**5. Podatność genetyczna i odporność wrodzona.** Polimorfizmy genów związanych z odpornością mogą wpływać na ciężkość RSV – np. warianty IL-8 wiążą się z silniejszą odpowiedzią zapalną i częstszym świszczącym oddechem po ciężkim zapaleniu oskrzelików RSV, niezależnie od atopii. Badania pokazują też, że odporność wrodzona uczestniczy w postępie zakażenia i odgrywa kluczową rolę w jego przebiegu klinicznym.",
+      "en": "5. Genetic susceptibility and innate immune system: Polymorphisms in immune-related genes have been suggested to influence RSV disease severity; for example, variations in IL-8 are related to more prominent inflammatory responses and the increased prevalence of wheezing following severe RSV bronchiolitis, independent of atopy. Additionally, studies have shown that the innate immune system is involved in RSV progression and plays a critical role in the clinical course of RSV infections."
+    },
+    {
+      "t": "p",
+      "pl": "Oprócz znanych czynników epidemiologicznych i klinicznych kilka badań genetycznych powiązało cechy gospodarza z podatnością na ciężką chorobę oddechową wywołaną przez RSV. W badaniu z sekwencjonowaniem całego egzomu u 54 hospitalizowanych dzieci z ciężkim zapaleniem oskrzelików RSV znaleziono warianty – zwłaszcza w genach receptorów węchowych i smakowych – związane z podatnością na ciężki przebieg. Jako istotny wariant wskazano SNP rs199665292 w genie receptora węchowego OR13C5 (p = 1,16 × 10⁻¹²; OR = 5,56). Badanie wskazało też geny HLA (HLA-DQA1, HLA-DPB1) i MUC4 jako potencjalne loci podatności. Sugeruje to, że czynniki genetyczne – zwłaszcza receptory węchowe i smakowe – mogą wpływać na przebieg RSV.",
+      "en": "In addition to established epidemiological and clinical risk factors of severe RSV infection, several genetic studies have correlated host genetic factors with susceptibility to RSV-induced severe respiratory disease. A study involving whole-exome sequencing of 54 hospitalized patients with severe RSV bronchiolitis identified genetic variants, notably in olfactory and taste receptor genes, associated with susceptibility to severe RSV bronchiolitis. They identified SNP rs199665292 in the OR13C5 olfactory receptor gene as a significant candidate variant (p-value = 1.16 × 10⁻¹²; OR = 5.56). The study also highlighted HLA genes (HLA-DQA1, HLA-DPB1) and MUC4 as potential susceptibility loci. These findings indicate that genetic factors could influence RSV infection, notably implicating olfactory and taste receptors."
+    },
+    {
+      "t": "h3",
+      "pl": "Drogi przenoszenia",
+      "en": "Mode of Transmission"
+    },
+    {
+      "t": "p",
+      "pl": "Najczęściej RSV przenosi się **poziomo**: przez bezpośredni kontakt z błoną śluzową nosogardła lub spojówek zakażonej osoby albo pośrednio przez **skażone powierzchnie i przedmioty**. RSV przenosi się też drogą kropelkową; kropelki dzieli się według wielkości na duże i małe (< 5 µm). Małe kropelki, czyli aerozol, mogą przenosić się drogą powietrzną, docierając nawet do pęcherzyków płucnych i nasilając chorobę. Nie ma zgody co do progu wielkości cząstek oddzielającego kropelki od aerozolu; obecnie WHO i CDC definiują przenoszenie przez cząstki > 5 µm jako kropelkowe, a przez cząstki ≤ 5 µm – jako aerozolowe.",
+      "en": "The most common mode of RSV transmission is horizontal, occurring via direct contact of the nasopharyngeal or conjunctival mucosa of infected patients, or indirectly through fomite transmission, involving contaminated surfaces or objects. Furthermore, RSV can be transmitted via respiratory droplets, which are categorized by size into large and fine (smaller than 5 µm). Fine respiratory droplets, commonly known as aerosol droplets, have the capacity for airborne transmission, potentially enabling viral deposition in the distal alveoli and contributing to more severe disease pathogenesis. The exact particle size threshold used to differentiate between droplets and aerosols has yet to be agreed upon. While a definitive particle size threshold distinguishing between droplets and aerosols remains a subject of ongoing research, the World Health Organization (WHO) and the Centers for Disease Control and Prevention (CDC) currently define transmission through particles greater than 5 µm as droplet transmission and transmission through particles 5 µm or less as aerosol transmission."
+    },
+    {
+      "t": "p",
+      "pl": "Kilka badań doświadczalnych i klinicznych wykazało obecność przeciwciał przeciw RSV u niemowląt matek z wysokim mianem przeciwciał lub z potwierdzonym zakażeniem RSV w III trymestrze. Sugeruje to, że RSV mógłby przenosić się **pionowo** i wywoływać chorobę płucną i pozapłucną. Przed potwierdzeniem tej drogi potrzebne są dalsze badania, a następnie odpowiednie środki ostrożności.",
+      "en": "Several experimental and clinical studies proved the RSV seropositivity among infants born to women with an elevated titer of antibodies against RSV or had proved RSV infection in the third trimester. These data suggest that RSV could be transmitted vertically and may cause pulmonary and extrapulmonary disease. Further research needs to be conducted before proving this mode of RSV transmission, and further precautions should be implemented thereafter."
+    },
+    {
+      "t": "more",
+      "title": "Patogeneza RSV",
+      "sum": "RSV to otoczkowy wirus RNA o ujemnej polarności, z jednoniciowym, niesegmentowanym genomem (rodzina _Pneumoviridae_, rodzaj _Orthopneumovirus_). Zakaża głównie **urzęsione komórki nabłonka** dróg oddechowych: glikoproteina **G** odpowiada za przyczepienie, a glikoproteina **F** – za fuzję błon i wnikanie; fuzja tworzy **syncytia**, które nasilają obturację i uszkodzenie tkanek oraz ułatwiają szerzenie się wirusa z komórki do komórki.\n\nOdporność wrodzona (receptory rozpoznające wzorce → interferony i cytokiny) przy nadmiernej aktywacji uszkadza tkanki; eliminacja wirusa zależy od **limfocytów T**. Pamięć immunologiczna bywa niewystarczająca, więc **ponowne zakażenia są częste**. Białka niestrukturalne **NS1 i NS2** hamują sygnalizację interferonu (NS1 blokuje przemieszczenie STAT1 do jądra w szlaku JAK/STAT).\n\nCiężkość zależy od równowagi między replikacją wirusa a odpowiedzią gospodarza – zapalenie, śluz, złuszczanie nabłonka i obturacja wynikają głównie z nadmiernej aktywacji odporności; niemowlęta są szczególnie podatne. Zmienne białko G umożliwia unikanie odporności, co utrudnia stworzenie szczepionki. RSV może dawać objawy **pozapłucne**: neurologiczne (drgawki, encefalopatia noworodków, zaburzenia połykania – zwłaszcza przy zakażeniu pionowym) i sercowe (zapalenie mięśnia sercowego, niewydolność serca, częstoskurcze nadkomorowe i komorowe).",
+      "min": 3,
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "RSV jest wiodącą przyczyną ostrych ZDDO u dzieci, a jego patogeneza jest wieloczynnikowa: obejmuje wnikanie wirusa, replikację, odpowiedź immunologiczną gospodarza i możliwe odległe skutki oddechowe.",
+          "en": "RSV is a leading cause of pediatric acute LRTIs, with a multifaceted pathogenesis involving viral entry, replication, host immune responses, and potential long-term respiratory consequences."
+        },
+        {
+          "t": "h3",
+          "pl": "Budowa wirusa i wnikanie do komórki",
+          "en": "Viral Structure and Entry"
+        },
+        {
+          "t": "p",
+          "pl": "RSV jest wirusem otoczkowym z jednoniciowym, niesegmentowanym genomem RNA o ujemnej polarności. Należy do rodziny _Pneumoviridae_, podrodziny _Pneumovirinae_ i rodzaju _Orthopneumovirus_. Zakaża głównie urzęsione komórki nabłonka dróg oddechowych. Wykorzystanie komórki gospodarza zależy od glikoproteiny G, która umożliwia przyczepienie wirusa do błony komórkowej, oraz od glikoproteiny F, która pośredniczy w fuzji błon i pozwala RNA wirusa wniknąć do cytoplazmy. Fuzja prowadzi do tworzenia syncytiów – wielojądrowych komórek olbrzymich, które przyczyniają się do obturacji dróg oddechowych i uszkodzenia tkanek.",
+          "en": "RSV is an enveloped virus with a negative-sense, single-stranded, non-segmented RNA genome. It belongs to the family Pneumoviridae, subfamily Pneumovirinae, and genus Orthopneumovirus. The virus mainly invades the ciliated epithelial cells of the respiratory tract. The viral use of host cells depends on the attachment of G glycoprotein for viral adherence to the cellular membrane and on the fusion of F glycoprotein, which mediates membrane fusion to allow viral RNA entry into the host cell cytoplasm. This fusion process results in the formation of syncytia, multinucleated giant cells that contribute to airway obstruction and tissue damage."
+        },
+        {
+          "t": "h3",
+          "pl": "Replikacja i szerzenie się wirusa",
+          "en": "Viral Replication and Spread"
+        },
+        {
+          "t": "p",
+          "pl": "Po wniknięciu do komórki RSV namnaża się w cytoplazmie, wytwarzając RNA i białka wirusowe, które składają się w nowe wiriony. Tworzenie syncytiów umożliwia bezpośrednie przechodzenie wirusa z komórki do komórki, co ułatwia szybkie szerzenie się w nabłonku oddechowym i nasila uszkodzenie tkanek.",
+          "en": "Once inside the host cell, RSV replicates within the cytoplasm, producing viral RNA and proteins that assemble into new virions. The formation of syncytia enables direct cell-to-cell spread of the virus, facilitating rapid dissemination within the respiratory epithelium and exacerbating tissue damage."
+        },
+        {
+          "t": "h3",
+          "pl": "Odpowiedź immunologiczna gospodarza",
+          "en": "Host Immune Response"
+        },
+        {
+          "t": "p",
+          "pl": "Odpowiedź gospodarza na RSV obejmuje odporność wrodzoną i nabytą. W odporności wrodzonej wirus jest wykrywany przez receptory rozpoznające wzorce, które po aktywacji wytwarzają interferony i cytokiny prozapalne. Nadmierna aktywacja tej odpowiedzi ściąga komórki odpornościowe do miejsca zakażenia, ale może też uszkadzać tkanki. Eliminacja zakażenia zależy jednak przede wszystkim od limfocytów T – ważnego elementu odporności nabytej. RSV może wpływać na odpowiedź immunologiczną tak, że pamięć immunologiczna jest niewystarczająca i bardzo łatwo dochodzi do ponownego zakażenia. Badania wskazują na konkretne szlaki sygnałowe odpowiedzi na RSV, m.in. rolę interferonu typu I (IFN), subpopulacji limfocytów T i komórek dendrytycznych. W przypadku IFN RSV hamuje odporność wrodzoną przez białka niestrukturalne NS1 i NS2, skutecznie blokujące sygnalizację IFN. RSV-NS1 zaburza szlak IFN-α JAK/STAT (kinazy Janusowe / przekaźniki sygnału i aktywatory transkrypcji), blokując przemieszczanie do jądra białka STAT1 – kluczowego dla odpowiedzi przeciwwirusowej. Choć odporność wrodzona jest ważna w obronie przed RSV, wirus wykształcił skuteczne sposoby manipulowania nią za pomocą NS1 i NS2.",
+          "en": "The host’s immune response to RSV involves both innate and adaptive components. As per innate immunity, the virus is detected by pattern recognition receptors, which, upon activation, produce interferons and pro-inflammatory cytokines. When activated in excess, this response recruits immune cells to the site of infection but can also result in tissue damage. However, the clearance of RSV infection depends critically on T cells, which are an important element of the adaptive immune response. Notably, RSV may influence the immune response in such a way that immunological memory may be insufficient, and it is very possible for reinfection to occur. Several studies highlight the specific signalling pathways involved in host immune responses to RSV, such as the role of type I interferon (IFN), T-cell subsets, and dendritic cells. With regard to the IFN, RSV suppresses the host’s innate immune response through non-structural proteins (NS), NS1 and NS2, which are effective at inhibiting IFN signaling. Specifically, RSV-NS1 interferes with the IFN-α Janus Kinase/Signal Transducers and Activators of Transcription (JAK/STAT) pathway by blocking STAT1 nuclear translocation, a key protein in the JAK-STAT signaling pathway, which is crucial for antiviral responses. While the innate immune response plays an important role in defense against RSV infection, RSV has developed effective strategies to manipulate the host’s innate immune responses through NS1 and NS2."
+        },
+        {
+          "t": "h3",
+          "pl": "Immunopatogeneza",
+          "en": "Immunopathogenesis"
+        },
+        {
+          "t": "p",
+          "pl": "Ciężkość zakażenia RSV zależy od równowagi między replikacją wirusa a reakcją immunologiczną gospodarza. Zapalenie dróg oddechowych, wytwarzanie śluzu, niszczenie komórek nabłonka, obturacja dróg oddechowych i upośledzona wymiana gazowa mogą wynikać z nadmiernej aktywacji układu odpornościowego. Niemowlęta, z niedojrzałym układem odpornościowym, są bardziej podatne na ciężki przebieg.",
+          "en": "RSV infection severity is governed by the balance between viral replication and host immune reactions. Airway passage inflammation, mucus production, epithelial cell destruction, airway obstruction, and impaired gas exchange can all be attributed to excessive immune activation. Infants, being immunologically immature, are known to be more susceptible to severe RSV disease."
+        },
+        {
+          "t": "h3",
+          "pl": "Zmienność genetyczna i unikanie odporności",
+          "en": "Genetic Variability and Immune Evasion"
+        },
+        {
+          "t": "p",
+          "pl": "Białko G RSV jest – jak potwierdziło wiele badań – genetycznie zmiennym elementem wirusa i w dużej mierze odpowiada za unikanie odpowiedzi immunologicznej gospodarza. Duża różnorodność antygenowa utrudnia opracowanie szczepionki, a ponowne zakażenia mogą się powtarzać przez całe życie.",
+          "en": "The G protein of RSV has been confirmed as a genetically variable element in many studies and is largely responsible for RSV evasion from host immune responses. The significant amount of antigenic diversity has led to difficulty in developing a vaccine against RSV infection; furthermore, reinfection can occur repeatedly over the course of one’s life."
+        },
+        {
+          "t": "h3",
+          "pl": "Działania plejotropowe",
+          "en": "Pleiotropic Effects"
+        },
+        {
+          "t": "p",
+          "pl": "Poza głównymi, ostrymi objawami ze strony górnych i dolnych dróg oddechowych kilka badań wykazało przewlekłe zajęcie dróg oddechowych i objawy pozapłucne, określane jako działania plejotropowe. Niedawny przegląd podsumował neurologiczne skutki zakażenia RSV, zwłaszcza przeniesionego pionowo – m.in. drgawki, encefalopatie noworodków i zaburzenia połykania. Eisenhut i wsp. wykazali w przeglądzie systematycznym, że RSV może zajmować serce, powodując zapalenie mięśnia sercowego, niewydolność serca i zaburzenia rytmu, w tym częstoskurcz nadkomorowy i komorowy. Przeglądy te jasno wskazują, że RSV ma istotne objawy pozapłucne, które należy brać pod uwagę w leczeniu.",
+          "en": "Beyond the primary acute respiratory manifestations of RSV, affecting both the upper and lower respiratory tracts, several studies have demonstrated chronic airway involvement and extrapulmonary manifestations, which are known as pleiotropic effects. A recently published review article summarized the neurological effect of RSV infection, particularly vertically transmitted infection, which includes a spectrum of neurological manifestations such as seizures, neonatal encephalopathies, and dysphagia. Furthermore, Eisenhut et al. showed, in a systematic review, that RSV infection can involve cardiac tissues, manifesting as myocarditis, heart failure, and cardiac arrhythmias, including supraventricular and ventricular tachycardia. Overall, these reviews clearly indicate that there are significant extrapulmonary manifestations of RSV and should be considered in treating patients with RSV infection."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Rozpoznanie",
+      "en": "Diagnosis"
+    },
+    {
+      "t": "p",
+      "pl": "Szybkie i trafne rozpoznanie zakażenia RSV u dzieci jest ważne klinicznie i kluczowe dla skutecznej kontroli zakażeń. Ocena kliniczna i różne metody laboratoryjne to racjonalne i praktyczne podejścia, każde z zaletami i ograniczeniami. Choć wytyczne krajowe i międzynarodowe zgodnie uznają, że rozpoznanie zakażenia RSV jest **przede wszystkim kliniczne**, potwierdzenie etiologii pozostaje ważne. Częstą praktyką jest nieuzasadnione eskalowanie antybiotykoterapii bez jednoznacznego testu na RSV. Ponadto wdrażanie profilaktyki RSV wymaga powszechnego testowania, by rzetelnie ocenić skuteczność przeciwciał monoklonalnych i ustalić optymalny moment ich podawania. Potrzebne są dalsze badania uwzględniające różnice w zasobach opieki zdrowotnej na świecie.",
+      "en": "The timely and accurate diagnosis of RSV infection in children is clinically imperative and critically important for effective infection control. Clinical evaluations and various laboratory techniques constitute rational and practical diagnostic approaches, each with its own advantages and limitations. Although national and international guidelines concur that the diagnosis of RSV infection is primarily clinical, the etiological confirmation through viral isolation remains crucial. The unwarranted escalation of antimicrobial therapy in the absence of definitive RSV testing represents a prevalent clinical practice. Furthermore, the mandated implementation of RSV prophylaxis necessitates widespread diagnostic testing to accurately evaluate the effectiveness of monoclonal antibodies and to determine the optimal timing for their initiation. Further studies, which take variability in healthcare resources worldwide into account, will need to be undertaken."
+    },
+    {
+      "t": "h3",
+      "pl": "Ocena kliniczna",
+      "en": "Clinical Assessment"
+    },
+    {
+      "t": "p",
+      "pl": "Zakażenie RSV typowo daje niecharakterystyczne objawy oddechowe – **wodnisty katar, kaszel, świszczący oddech** – które w cięższych przypadkach mogą przejść w zapalenie oskrzelików lub zapalenie płuc. Objawy te pokrywają się z obrazem innych wirusowych zakażeń oddechowych, co utrudnia rozpoznanie kliniczne; dlatego do pewnego rozpoznania często potrzebne jest potwierdzenie laboratoryjne. Ostre zapalenie oskrzelików wywołane przez RSV – częste ZDDO u niemowląt i małych dzieci – wymaga obiektywnej oceny klinicznej, by właściwie dobrać leczenie. Opracowano kilka skal standaryzujących ocenę ciężkości, obejmujących m.in. częstość oddechów, wysycenie krwi tlenem, świsty, zaciąganie i ogólny wygląd dziecka. Najczęściej stosuje się skalę Wanga (WBSS), skalę Kristjanssona (KRS) i globalną skalę ciężkości oddechowej (GRSS). Różnią się ocenianymi parametrami, kryteriami punktacji i przedziałem wieku: WBSS skupia się na widocznych objawach, jak zaciąganie i słyszalne świsty; KRS uwzględnia stopień niewydolności oddechowej; GRSS obejmuje też wysycenie tlenem i apatię. Porównanie tych skal pomaga ocenić ich podobieństwa, różnice i przydatność w różnych warunkach.",
+      "en": "RSV infection is classically characterized by nonspecific respiratory symptoms such as rhinorrhea, cough, and wheezing, which sometimes progresses to bronchiolitis or pneumonia in more protracted cases. However, these manifestations can overlap with the clinical presentations of other respiratory viral infections, making clinical diagnosis even more difficult. Consequently, while clinical assessment is vital, confirmation in the laboratory is frequently required for a definitive diagnosis. RSV-induced acute bronchiolitis, a common lower respiratory tract infection in infants and young children, frequently requires objective clinical assessment to guide appropriate therapeutic interventions. Several scoring systems have been developed to standardize the assessment of bronchiolitis severity, incorporating clinical parameters, such as respiratory rate, oxygen saturation, wheezing, retractions, and overall appearance. Among the most widely utilized tools are the Wang Bronchiolitis Severity Score (WBSS), Kristjansson Respiratory Score (KRS), and Global Respiratory Severity Score (GRSS). Each system differs slightly in the parameters assessed, the scoring criteria, and the age range it is designed for. For example, while the WBSS focuses on observable symptoms like retractions and audible wheezing, the KRS incorporates the degree of respiratory compromise, and the GRSS extends the evaluation to include oxygen saturation and lethargy. By comparing these scoring systems, clinicians can gain insight into their similarities, differences, and applicability in various clinical settings."
+    },
+    {
+      "t": "h3",
+      "pl": "Metody laboratoryjne",
+      "en": "Laboratory Diagnostic Methods"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "Potwierdzenie zakażenia RSV umożliwia kilka metod laboratoryjnych:",
+        "**Szybkie testy antygenowe (RADT)** – wykrywają antygeny RSV w materiale z dróg oddechowych i dają szybki wynik o natychmiastowej wartości klinicznej. Ich czułość zależy od czynników praktycznych; jest większa u **małych dzieci**, które wydalają więcej wirusa, a mniejsza u starszych dzieci i dorosłych.",
+        "**Testy amplifikacji kwasów nukleinowych (NAAT)** – bardzo czułe i swoiste w wykrywaniu RNA RSV, np. odwrotna transkrypcja i reakcja łańcuchowa polimerazy (RT-PCR). Są przydatne w każdym wieku i wykrywają nawet małe miano wirusa, zarówno w praktyce, jak i w badaniach.",
+        "**Hodowla wirusa** – izolacja w hodowli komórkowej, dawniej uznawana za złoty standard, jest czasochłonna i dziś rzadziej stosowana rutynowo."
+      ],
+      "en": [
+        "Several laboratory techniques have been employed to confirm RSV infections:",
+        "Rapid Antigen Detection Tests (RADTs): These tests detect RSV antigens in respiratory specimens and provide rapid results that may be of immediate clinical value. However, the sensitivity of these tests differs depending on several practical and logistic factors. Specifically, RADTs have demonstrated greater sensitivity in young children, who typically shed more virus, and less sensitivity in older children and adults.",
+        "Nucleic Acid Amplification Tests (NAATs): These tests are described as highly sensitive and specific for the detection of RSV RNA. A number of RNA detection techniques have been employed, e.g., reverse transcription–polymerase chain reaction (RT-PCR). NAATs are recognized as useful across the age spectrum of patients and can detect low viral load counts in both clinical and research settings.",
+        "Virus culture: The cell culture isolation of RSV, although previously considered the gold standard for identifying the virus, is now recognized as time-consuming and, hence, is less commonly used as a routine diagnostic method."
+      ]
+    },
+    {
+      "t": "p",
+      "pl": "Onwuchekwa i wsp. (2023) porównali w przeglądzie systematycznym z metaanalizą skuteczność różnych metod diagnostyki RSV u dzieci. W porównaniu z **RT-PCR (złoty standard)** czułość bezpośredniej immunofluorescencji wynosiła **87%**, hodowli wirusa **76%**, a szybkich testów antygenowych **74%**. Łączna swoistość tych testów wynosiła **≥ 98%**, co wskazuje na dużą trafność w potwierdzaniu RSV.",
+      "en": "Onwuchekwa et al. (2023) conducted a systematic review and meta-analysis comparing the performance of multiple RSV diagnostic modalities in children. Compared to RT-PCR, the gold-standard diagnostic tool, they concluded that direct fluorescent antibody tests, viral culture, and RADTs had respective sensitivities of 87%, 76%, and 74%. The pooled specificity of these tests was ≥98%, indicative of high accuracy in RSV confirmation."
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "Na czułość wykrywania RSV istotnie wpływa też rodzaj materiału. Najczęściej stosuje się:",
+        "**Wymaz z nosogardła** – powszechny, bo łatwy do pobrania; zwykle daje dobrą czułość.",
+        "**Aspirat z nosogardła** – czulszy niż wymaz, ale bardziej inwazyjny; uznawany za złoty standard wykrywania RSV.",
+        "**Wymaz z nosa** – mniej inwazyjny i wygodniejszy, przydatny w opiece ambulatoryjnej."
+      ],
+      "en": [
+        "The sensitivity of RSV detection has also been proven to be significantly affected by the choice of specimen. Specimens commonly used for RSV confirmation include the following:",
+        "Nasopharyngeal swabs: Widely used due to the ease of collection and they mostly yield good sensitivity results.",
+        "Nasopharyngeal aspirates: More sensitive than swabs but also more invasive; considered the gold standard for RSV detection.",
+        "Nasal swabs: Less invasive and more comfortable, useful in outpatient settings."
+      ]
+    },
+    {
+      "t": "p",
+      "pl": "Według tego samego przeglądu dodanie innych rodzajów materiału do RT-PCR z wymazu (NPS) lub aspiratu (NPA) z nosogardła zwiększa wykrywalność RSV tylko nieznacznie (średnio o 1–10%). Rutynowe badanie **jednej próbki NPS lub NPA** u dziecka z ZDDO raczej nie przeoczy istotnej części zakażeń RSV.",
+      "en": "Findings from the same systematic review by Onwuchekwa et al. (2023) indicate that the addition of other specimen types to NPS/NPA RT-PCR testing yields only a marginal increase in RSV detection rates (1–10% on average). This suggests that routine testing using a single NPS or NPA specimen in children presenting with lower respiratory tract infection is unlikely to miss a substantial proportion of RSV cases."
+    },
+    {
+      "t": "h3",
+      "pl": "Rozpoznanie różnicowe",
+      "en": "Differential Diagnosis"
+    },
+    {
+      "t": "p",
+      "pl": "Trzeba odróżnić RSV od innych patogenów oddechowych – **grypa, paragrypa i SARS-CoV-2** mogą dawać podobny obraz. Doświadczenia z wielu ośrodków wskazują, że rozróżnienie tych zakażeń wymaga szerokich paneli diagnostycznych i starannej oceny klinicznej lub typowania molekularnego.",
+      "en": "Differentiating RSV from other respiratory pathogens is necessary, as influenza, parainfluenza, and SARS-CoV-2 may also produce similar clinical features. Experiences in many clinical settings worldwide indicate that differentiating between infections with these viruses requires comprehensive diagnostic panels and careful clinical evaluations or molecular typing."
+    },
+    {
+      "t": "h3",
+      "pl": "Nowe metody diagnostyki",
+      "en": "Advances in RSV Diagnostic Approaches"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "Kilka nowych rozwiązań zwiększyło szybkość i trafność rozpoznawania RSV:",
+        "**Molekularne testy przyłóżkowe (POC)** – szybkie i trafne wykrywanie RSV przy łóżku chorego, ułatwiające szybkie decyzje kliniczne.",
+        "**Panele multipleks PCR** – jednocześnie wykrywają wiele patogenów oddechowych, w tym RSV, co pozwala rozpoznać koinfekcje i ukierunkować leczenie.",
+        "**Biomarkery** – mogą pomóc odróżnić RSV od innych zakażeń wirusowych, a także przewidywać ciężkość i kierować leczeniem."
+      ],
+      "en": [
+        "Several recent advancements have enhanced the rapidity and accuracy of RSV diagnosis:",
+        "Point-of-Care Molecular Assays: The rapid and accurate detection of RSV at one’s bedside using these assays has shown great potential to provide timely clinical decision making and appropriate patient management.",
+        "Multiplex PCR Panels: These panels can simultaneously detect multiple respiratory pathogens, including RSV, thereby facilitating the identification of co-infections and offering guidance for targeted therapies.",
+        "Biomarkers: Biomarker research may not only help differentiate RSV from other viral infections but also predict severity and guide treatment strategies."
+      ]
+    },
+    {
+      "t": "p",
+      "pl": "Włączenie tych zaawansowanych metod do praktyki może poprawić wyniki leczenia RSV u dzieci.",
+      "en": "Incorporating these sophisticated diagnostic devices into clinical practice may lead to better management outcomes for RSV in children."
+    },
+    {
+      "t": "h",
+      "pl": "Leczenie",
+      "en": "Management"
+    },
+    {
+      "t": "p",
+      "pl": "Zakażenie RSV u dzieci leczy się postępowaniem podtrzymującym, farmakologicznie i przez profilaktykę. Wybór zależy od ciężkości choroby, wieku i ogólnego stanu zdrowia dziecka.",
+      "en": "RSV infection in children is managed through supportive care, pharmacological interventions, and prevention. The approach used depends on the severity of the disease, the age of the patient, and their general health."
+    },
+    {
+      "t": "h3",
+      "pl": "Leczenie podtrzymujące",
+      "en": "Supportive Care"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "Leczenie zakażenia RSV pozostaje głównie **podtrzymujące**: łagodzenie objawów oraz utrzymanie odpowiedniego utlenowania i nawodnienia. Jego kluczowe elementy to:",
+        "**Tlenoterapia** – u dzieci z hipoksemią (**wysycenie krwi tlenem < 90%**).",
+        "**Nawodnienie** – odpowiednia podaż płynów zapobiegająca odwodnieniu; w ciężkich przypadkach czasem płyny dożylne.",
+        "**Wsparcie żywieniowe** – szczególnie ważne u niemowląt, które mają trudności z karmieniem z powodu duszności."
+      ],
+      "en": [
+        "RSV infection treatment continues to be primarily supportive in nature, involving treating symptoms and maintaining adequate oxygenation and hydration. Key components of such care include the following:",
+        "Oxygen therapy: This is given to children with hypoxemia (who have an oxygen saturation of less than 90%).",
+        "Hydration: Sufficient fluid intake must be maintained to prevent dehydration, which may sometimes require intravenous fluids in severe cases.",
+        "Nutritional support: Ensuring adequate nutrition is crucial, especially for infants experiencing feeding difficulties because of respiratory distress."
+      ]
+    },
+    {
+      "t": "p",
+      "pl": "Szczegóły tych klasycznych działań podtrzymujących opisano wyczerpująco w wielu wcześniejszych publikacjach. W leczeniu łagodnych i umiarkowanych zakażeń RSV i zapobieganiu przejściu w ciężką postać wszystkie te działania wydają się niezbędne.",
+      "en": "The details of these classic supportive care measures for RSV infections have been adequately summarized in several previously published articles. For managing mild to moderate RSV infections and preventing progression to severe disease, all of these measures appear to be imperative and crucial."
+    },
+    {
+      "t": "h3",
+      "pl": "Leczenie farmakologiczne",
+      "en": "Pharmacological Interventions"
+    },
+    {
+      "t": "p",
+      "pl": "Możliwości leczenia farmakologicznego są ograniczone. **Leki przeciwwirusowe:** wiele badań potwierdziło, że **rybawiryna** przynosi niewielkie korzyści; z powodu działań niepożądanych zaleca się ją wyłącznie w przypadkach ciężkich i u chorych dużego ryzyka. Wobec braku innych skutecznych leków przeciwwirusowych uznaje się ją jednak za rozsądną opcję u chorych z nowotworami hematologicznymi lub po przeszczepieniu krwiotwórczych komórek macierzystych. Opracowanie skutecznych leków przeciw RSV należy więc uznać za jeden z najważniejszych priorytetów zdrowia publicznego.",
+      "en": "The pharmacological treatments for RSV are limited, with current options including the following: Antiviral agents: Many clinical trials have confirmed that the antiviral drug ribavirin has limited benefits; moreover, it is recommended for use solely in high-risk and severe cases because of the associated adverse effects. However, in the absence of other effective antiviral agents, it is also considered a reasonable option for treating RSV patients with hematologic malignancy or who are recipients of haematopoietic stem cell transplants. Therefore, addressing the urgent need for effective therapeutics targeting RSV must be recognized as a top global public health priority."
+    },
+    {
+      "t": "h",
+      "pl": "Profilaktyka",
+      "en": "Prevention"
+    },
+    {
+      "t": "p",
+      "pl": "Zapobieganie zakażeniom RSV jest kluczowe, bo pozwala uniknąć chorobowości, zgonów i dużych kosztów. Największe ryzyko ciężkiej choroby mają niemowlęta, zwłaszcza < 6. miesiąca życia, oraz dzieci z chorobami przewlekłymi. W zapobieganiu stosuje się nowoczesną immunoprofilaktykę, szczepienie matek i działania zdrowia publicznego. Pilnym problemem pozostają jednak bariery dostępu, koszty i wyszczepialność w grupach wrażliwych. Ponadto z powodu częstych ponownych zakażeń i braku trwałej ochrony pilnie potrzebne są skuteczne szczepionki dla dzieci.",
+      "en": "The prevention of RSV infections is crucial, as it will preclude the resultant morbidity, mortality, and substantial economic burden. The highest risk of severe disease is found among infants, especially those younger than 6 months, and among children with pre-existing health conditions. Innovative immunoprophylaxis, maternal vaccination, and public health strategies have been used to prevent RSV infections. Nevertheless, addressing barriers of access, cost, and coverage in vulnerable populations remains an urgent concern. Moreover, due to the high prevalence of RSV reinfection as well as the lack of long-lasting RSV protection, further effective pediatric vaccines are urgently needed."
+    },
+    {
+      "t": "h3",
+      "pl": "Immunoprofilaktyka",
+      "en": "Immunoprophylaxis"
+    },
+    {
+      "t": "p",
+      "pl": "Immunoprofilaktyka przeciwciałami monoklonalnymi jest podstawą zapobiegania RSV i daje natychmiastową odporność bierną niemowlętom dużego ryzyka. Niedawno wprowadzone długo działające przeciwciało monoklonalne zapowiada jednak dużą zmianę strategii profilaktyki.",
+      "en": "Immunoprophylaxis using monoclonal antibodies has been a cornerstone in preventing RSV and provides immediate passive immunity to high-risk infants. However, a recently introduced long-acting monoclonal antibody promises to greatly change RSV prevention strategies."
+    },
+    {
+      "t": "p",
+      "pl": "**Paliwizumab.** To przeciwciało monoklonalne skierowane przeciw białku F RSV wykazało dużą skuteczność w zmniejszaniu liczby hospitalizacji z powodu RSV u niemowląt dużego ryzyka, w tym wcześniaków i dzieci z wrodzonymi chorobami serca i płuc. Comiesięczne wstrzyknięcia domięśniowe przez cały sezon są jednak uciążliwe, a w krajach o małych zasobach – zbyt kosztowne. Paliwizumab jest więc realną opcją w krajach bogatych, ale potrzebne są tańsze alternatywy.",
+      "en": "The monoclonal antibody palivizumab, which targets the F protein of RSV, has demonstrated great efficacy in reducing the rate of hospitalization due to RSV in high-risk infants, including those born premature or those with congenital heart and lung diseases. However, the monthly intramuscular administration of this antibody throughout the RSV season is deemed impractical, and its use in low-resource settings is not financially tolerable. Thus, while palivizumab represents a viable option in high-income countries, cost-effective alternatives are still needed."
+    },
+    {
+      "t": "p",
+      "pl": "**Nirsewimab.** Niedawno zarejestrowany nirsewimab to duży krok naprzód. Jest długo działającym przeciwciałem monoklonalnym – **jedno wstrzyknięcie domięśniowe** zapewnia ochronę przez cały sezon. W badaniach klinicznych u zdrowych niemowląt urodzonych późno przedwcześnie i o czasie zmniejszał ryzyko ZDDO wywołanych RSV wymagających pomocy medycznej o **74,5%**, a ryzyko hospitalizacji o **62,1%**. Skuteczność jednej dawki i lepsza dostępność cenowa czynią go bardzo obiecującym kandydatem do szerokiego stosowania w krajach o wysokim i niskim dochodzie. Jego rejestracja w wielu krajach Europy i w USA to zmiana paradygmatu profilaktyki RSV.",
+      "en": "The recently approved nirsevimab represents a major step forward in RSV immunoprophylaxis. It is a long-acting monoclonal antibody, for which only one intramuscular injection is needed to offer season-long protection. Based on results from clinical trials, nirsevimab reduces the risk of medically attended RSV-associated LRTIs by 74.5% and the risk of hospitalization by 62.1% in healthy late-preterm and term infants. The efficacy of single-dose nirsevimab and its improved affordability make it a highly promising candidate for increased implementation in both high- and low-income countries. Its approval in many European countries and the United States represents a paradigm shift in RSV prevention, with promise for global impact and the achievement of equitable access."
+    },
+    {
+      "t": "p",
+      "pl": "**Klezrowimab i przeciwciała nowej generacji.** Trwają badania nad kolejnymi przeciwciałami monoklonalnymi. Klezrowimab – opisany w oryginale jako „przeciwciało antyidiotypowe” wiążące białko F RSV – został niedawno wprowadzony i według autora jest skuteczniejszy, trwalszy i tańszy od wcześniejszych przeciwciał. Przeciwciała nowej generacji celują w konserwatywne epitopy białka F, by zmniejszyć ryzyko oporności i poszerzyć ochronę; inżynieria wydłużająca okres półtrwania może dodatkowo uprościć profilaktykę.",
+      "en": "Ongoing research into next-generation monoclonal antibodies is progressing toward new and promising immunoprophylactic agents. Clesrovimab, an anti-idiotypic monoclonal antibody designed to bind to the RSV F protein, was recently released and has been demonstrated to be more efficacious, durable, and affordable compared to previously applied antibodies. Collectively, next-generation RSV antibodies are directed to target conserved epitopes on the F protein to minimize resistance development and maximize the breadth of protection. Innovations in antibody engineering aimed at extending half-life have the potential to further simplify RSV prevention."
+    },
+    {
+      "t": "h3",
+      "pl": "Szczepienia",
+      "en": "Vaccination"
+    },
+    {
+      "t": "p",
+      "pl": "Szczepienia pozostają ostatecznym celem profilaktyki RSV. Czynne uodpornienie ma dać długotrwałą odporność, zmniejszając ciężkość choroby i powikłania. Rozwój szczepionek dla kobiet w ciąży i dorosłych istotnie zmienia strategie zapobiegania RSV.",
+      "en": "Vaccination remains the ultimate goal in RSV prevention. Active immunization strategies seek to engender long-term immunity to RSV, thereby reducing disease severity and complications. Maternal and adult vaccine development is driving significant evolution in RSV prevention strategies."
+    },
+    {
+      "t": "p",
+      "pl": "**Szczepienie kobiet w ciąży.** Szczepienie w ciąży potwierdzono jako ważną strategię ochrony noworodków – grupy największego ryzyka ciężkiego RSV. FDA zatwierdziła dwie szczepionki dla dorosłych > 60 lat: **Abrysvo** (Pfizer) i **Arexvy** (GSK). Abrysvo zatwierdzono także dla kobiet w ciąży między **32. a 36. tygodniem**. Szczepionka RSVpreF (Pfizer), skierowana przeciw białku F, dała obiecujące wyniki: w badaniu **MATISSE** szczepienie matek zmniejszyło częstość ciężkiej choroby RSV u niemowląt **o 82% w pierwszych 3 miesiącach** życia i **o 70,9% do 6. miesiąca**.",
+      "en": "Maternal immunization during pregnancy has been confirmed as an important strategy to protect newborns, who are at the highest risk of severe RSV disease. Recent advancements in RSV prevention include the approval of two vaccines by the US Food and Drug Administration for use in adults over 60: Abrysvo (Pfizer) and Arexvy (GSK). Notably, Abrysvo has also received FDA approval for administration to pregnant individuals between 32 and 36 weeks of gestation. Pfizer’s RSVpreF vaccine, which targets the viral F protein, has demonstrated promising results in clinical trials. Specifically, the MATISSE trial reported that maternal vaccination significantly reduced the incidence of severe RSV disease in infants, by up to 82% within the first 3 months of life and by 70.9% through the first 6 months."
+    },
+    {
+      "t": "p",
+      "pl": "Szczepienie matek jest korzystne zarówno w krajach bogatych, jak i tam, gdzie dostęp do opieki jest ograniczony – daje odporność bierną w krytycznych pierwszych miesiącach życia i istotnie zmniejsza śmiertelność noworodków i niemowląt.",
+      "en": "Maternal vaccination is beneficial in high-income country and low-resource settings, where access to healthcare is limited, providing passive immunity during the early critical months of life and substantially reducing mortality among newborns and infants."
+    },
+    {
+      "t": "p",
+      "pl": "**Szczepienie dzieci.** Pierwszą szczepionkę przeciw RSV wyprodukowano w latach 60. metodą inaktywacji formaliną. Zaszczepieni mieli dobrą odpowiedź przeciwciał, ale później wystąpiła u nich **nasilona przez szczepionkę choroba układu oddechowego (ERD)** wymagająca hospitalizacji; dwoje niemowląt zmarło (w wieku 14 i 16 miesięcy). Jako mechanizm wskazuje się wysokie miano słabo neutralizujących przeciwciał i nieprawidłową odpowiedź z przewagą limfocytów Th2. Od tego czasu opracowano kilka szczepionek w zaawansowanej fazie badań do podawania niemowlętom i małym dzieciom; większość celuje w **przedfuzyjną konformację białka F**. We wczesnych danych są one immunogenne i bezpieczne; dalsze badania oceniają długoterminową skuteczność i optymalne schematy. Rośnie zainteresowanie donosowymi szczepionkami żywymi atenuowanymi, wywołującymi odporność układową i śluzówkową, a także szczepionkami podjednostkowymi i nanocząsteczkowymi dla dzieci z niedojrzałym układem odpornościowym. Rozważa się też szczepionki mRNA. Obecnie rozwijane są **24 szczepionki** przeciw RSV dla dzieci i osób starszych, a 2 są dopuszczone do obrotu.",
+      "en": "Using a formalin-inactivated vaccine technique, the first RSV vaccine was made in the 1960s. The vaccine recipients had good a antibody response but were later observed to have vaccine-enhanced respiratory disease (ERD) and needed hospitalization. Two infants developed fatal pulmonary disease, one at age 14 months, the other at age 16 months. The proposed mechanisms of the ERD were a high level of antibodies but poorly neutralizing and the abnormal immune response by the vaccine that led to a T-helper 2-biased response. Since then, several RSV vaccines in late-stage development have been designed for direct administration to infants and young children. The majority of these vaccines primarily target the pre-fusion conformation of the F glycoprotein, which is involved in viral attachment and fusion to the host cell. These vaccines have demonstrated strong immunogenicity and safety profiles in early clinical data, and more exploratory studies have investigated long-term efficacy and optimal vaccination schedules. Interest is also increasing in the intranasal administration of live attenuated vaccines to exaggerate the positive characteristics of human immunity and induce both systemic and mucosal immunity. Meanwhile, subunit vaccines and nanoparticle-based vaccines show promise to potentially enhance immunogenicity in children with immature immune systems. A mRNA vaccine, which is assumed to represent a more successful and effective preventive technology, has also been discussed and attempted. To date, 24 vaccines are under development against RSV for pediatric and old adult populations, and 2 of them are licensed for market use."
+    },
+    {
+      "t": "h",
+      "pl": "Rokowanie i odległe skutki",
+      "en": "Prognosis and Long-Term Outcomes"
+    },
+    {
+      "t": "p",
+      "pl": "Skutki zakażenia RSV u dzieci wahają się od łagodnych objawów górnych dróg oddechowych po ciężkie ZDDO wymagające hospitalizacji i intensywnej terapii. Choć większość dzieci zdrowieje bez powikłań, coraz więcej uwagi trzeba poświęcać skutkom ciężkich zakażeń dla jakości życia, zdrowia układu oddechowego i sytuacji społeczno-ekonomicznej. Rosnąca liczba danych podkreśla znaczenie długoterminowej obserwacji i wczesnej interwencji u dzieci z grup ryzyka.",
+      "en": "The effects of RSV infection in children vary from mild upper respiratory symptoms to severe LRTIs requiring hospitalization and intensive care. Although most children recover uneventfully, increasing recognition should be given to the repercussions of severe infections in relation to childhood quality of life, respiratory health, and socioeconomic outcomes. The importance of long-term follow-up and early intervention strategies for at-risk children is highlighted by a growing body of evidence."
+    },
+    {
+      "t": "h3",
+      "pl": "Przebieg ostry i krytyczny",
+      "en": "Acute and Critical Infection Outcomes"
+    },
+    {
+      "t": "p",
+      "pl": "RSV pozostaje najczęstszą przyczyną ZDDO u dzieci < 5 lat i wiąże się z dużą chorobowością i śmiertelnością. W 2015 r. ZDDO wywołane przez RSV oszacowano na **33,1 mln** epizodów, **3,2 mln** hospitalizacji i **59 600 zgonów szpitalnych** dzieci < 5 lat na świecie. Obciążenie jest największe u niemowląt < 6. miesiąca życia; wcześniaki i dzieci z wrodzonymi wadami serca, przewlekłą chorobą płuc lub niedoborem odporności mają większe ryzyko ciężkiej choroby wymagającej intensywnego leczenia.",
+      "en": "RSV continues to be the most common cause of LRTIs in children under 5 years of age and is associated with substantial morbidity and mortality. In 2015, RSV-associated LRTIs were estimated to have caused 33.1 million episodes of infection, 3.2 million hospitalizations, and 59,600 in-hospital deaths in children <5 years worldwide. The burden of this disease is greatest in infants less than 6 months of age, with preterm infants and those having underlying conditions such as congenital heart disease, chronic lung disease, or immunodeficiency at higher risk of severe disease, requiring intensive medical support."
+    },
+    {
+      "t": "p",
+      "pl": "W przebiegu klinicznym zakażenie RSV wiąże się z zapaleniem oskrzelików i płuc, często z hipoksją, niewydolnością oddechową i długą hospitalizacją. Wczesna śmiertelność i krótkoterminowa chorobowość zależą więc w dużej mierze od przewidywania i szybkiego rozpoznawania powikłań.",
+      "en": "In the clinical course, RSV infection is linked to bronchiolitis and pneumonia and is often associated with hypoxia, respiratory failure, and prolonged hospitalization. Accordingly, early mortality and short-term morbidity are crucially dependent on the anticipation and prompt recognition of complications."
+    },
+    {
+      "t": "h3",
+      "pl": "Odległe powikłania oddechowe",
+      "en": "Long-Term Respiratory Complications"
+    },
+    {
+      "t": "p",
+      "pl": "Niemowlęta, które wymagały wentylacji mechanicznej z powodu RSV, zwykle mają przewlekłe powikłania oddechowe, utrzymujące się czasem w dzieciństwie, a nawet w okresie dojrzewania. Ciężkie zakażenia RSV u niemowląt wiążą się z dłuższą hospitalizacją i większym ryzykiem przewlekłych chorób układu oddechowego, takich jak **astma i nawracający świszczący oddech**.",
+      "en": "Infants who required mechanical ventilation for RSV infections typically have chronic respiratory complications that persist, sometimes into childhood and even into adolescence. Severe RSV infections among infants are associated with extended hospital stays and a higher risk of chronic respiratory disorders, such as asthma and recurrent wheezing."
+    },
+    {
+      "t": "p",
+      "pl": "**Nawracający świszczący oddech i astma.** Niemowlęta po ostrym zapaleniu oskrzelików RSV znacznie częściej mają nawracające świsty i astmę. Przegląd systematyczny Fauroux i wsp. (2017) wykazał, że przebycie zapalenia oskrzelików RSV przed 5. rokiem życia zwiększa ryzyko świszczącego oddechu w kolejnym roku. U dzieci genetycznie podatnych zapalenie dróg oddechowych wywołane przez RSV może prowadzić do utrwalonej nadreaktywności oskrzeli – są dowody na długotrwałą przebudowę ich struktury. Zapalenie oskrzelików RSV może wywoływać odpowiedź z przewagą Th2, prowadzącą do eozynofilii dróg oddechowych i większej podatności na astmę. Nowe dane wskazują też, że zaburzenia odporności wywołane przez RSV w połączeniu z ekspozycją na dym tytoniowy i zanieczyszczenia powietrza zwiększają prawdopodobieństwo przewlekłych następstw oddechowych.",
+      "en": "Infants who have acute RSV bronchiolitis are much more likely to develop recurrent wheezing and asthma. A comprehensive systematic review by Fauroux et al. (2017) found that having RSV bronchiolitis before the age of 5 increased the risk of wheezing in the following year of life. In addition, genetically susceptible children who experience RSV-induced airway inflammation may experience persistent hyperreactivity in the airways, as there is evidence of the long-term remodelling of airway structures. RSV bronchiolitis may trigger a Th2-skewed immune response, leading to airway eosinophilia and increased susceptibility to asthma. New research outcomes also suggest that RSV-mediated immune dysregulation and its association with environmental exposures such as tobacco smoke and air pollutants make chronic respiratory sequelae more likely to occur."
+    },
+    {
+      "t": "p",
+      "pl": "**Upośledzona czynność płuc.** Kilka badań podłużnych potwierdziło, że dzieci po cięższych zakażeniach RSV mają gorsze parametry czynności płuc (natężona objętość wydechowa) niż zdrowi rówieśnicy. RSV może trwale zmieniać strukturę i funkcję rozwijających się dróg oddechowych, co często ujawnia się w okresie dojrzewania lub wczesnej dorosłości. Jeszcze wyraźniejsze zaburzenia obserwowano u niemowląt wentylowanych mechanicznie z powodu zapalenia oskrzelików RSV.",
+      "en": "Several longitudinal studies have confirmed that children who experienced more severe RSV infections tend to have lower lung function parameters, measured as forced expiratory volume, compared to age-matched healthy controls. This is because RSV infection may result in persistent structural and functional effects on developing airways, thus impacting lung function, which often becomes evident in adolescence or early adulthood. Even more pronounced pulmonary dysfunction has been observed in infants mechanically ventilated due to RSV bronchiolitis."
+    },
+    {
+      "t": "h",
+      "pl": "Znaczenie dla praktyki klinicznej",
+      "en": "Implications for Clinical Practice"
+    },
+    {
+      "t": "p",
+      "pl": "Ze względu na poważne skutki ciężkich zakażeń RSV dzieci po przebytej chorobie wymagają aktywnej, wielodyscyplinarnej opieki. Wczesne wykrycie przewlekłych następstw oddechowych jest kluczowe, bo wczesna interwencja zapobiega dalszej chorobowości. Dzieci dużego ryzyka powinny mieć regularnie wykonywane **badania czynności płuc**, przesiewowo oceniane objawy astmy, a przy fenotypie astmatycznym – leczenie wziewnymi glikokortykosteroidami i lekami rozszerzającymi oskrzela.",
+      "en": "Because of the devastating consequences of severe RSV infections, children who recover need active and multidisciplinary management by healthcare providers. The early identification of chronic respiratory sequelae is critical, as early intervention can prevent further morbidity. Children at high risk should regularly undergo pulmonary function testing, be screened for asthma symptoms, and follow a regimen that includes inhaled corticosteroids and bronchodilator therapy for those with the asthma phenotype."
+    },
+    {
+      "t": "p",
+      "pl": "**Szczepienie kobiet w ciąży i profilaktykę przeciwciałami monoklonalnymi**, w tym nirsewimabem, trzeba włączyć do praktyki, by zapobiegać ciężkiej chorobie niemowląt. Systemy opieki powinny też skupiać się na opiece zorientowanej na rodzinę, uwzględniającej psychospołeczne i finansowe trudności opiekunów.",
+      "en": "Maternal RSV vaccination and monoclonal antibody prophylaxis, including nirsevimab, must be integrated into clinical practice to prevent severe disease in infants. Furthermore, healthcare systems should focus on family-centred care to deal with the psychosocial and financial challenges faced by caregivers."
+    },
+    {
+      "t": "more",
+      "title": "Kierunki badań i luki w wiedzy",
+      "sum": "Przyszłe badania powinny wyjaśnić związek ciężkiego RSV z **astmą i gorszą czynnością płuc**, znaleźć biomarkery pozwalające wcześnie wskazać dzieci zagrożone i rozwijać leczenie celowane; trwają badania leków przeciwwirusowych i immunomodulujących. Potrzebna jest współpraca międzynarodowa i lepszy dostęp do szczepionek, przeciwciał i opieki w krajach o małych zasobach.\n\n**Epidemiologia:** pandemia COVID-19 zmieniła sezonowość, wywołała fale po zniesieniu obostrzeń i zmieniła rozkład wieku chorych – potrzebny jest lepszy nadzór (zwłaszcza w LMIC, gdzie zakażenia są niedoszacowane) i nadzór w czasie rzeczywistym; autor wskazuje też potrzebę badań w Arabii Saudyjskiej. **Profilaktyka:** brakuje danych o długoterminowej skuteczności, bezpieczeństwie i opłacalności szczepionki RSVpreF i nirsewimabu w różnych populacjach i o włączeniu ich do programów szczepień. **Leczenie:** nadal brak skutecznych leków; rybawiryna jest rzadko stosowana (mała skuteczność, toksyczność) – trzeba przyspieszyć badania nowych leków i określić dawkowanie, oporność i skuteczność przeciwciał w praktyce. **Nowe technologie:** modele matematyczne sezonowości i wpływu szczepień, medycyna spersonalizowana (dane genomowe i immunologiczne), biomarkery ciężkości i odpowiedzi na leczenie, duże międzynarodowe badania i wymiana danych.",
+      "min": 4,
+      "blocks": [
+        {
+          "t": "h3",
+          "pl": "Kierunki przyszłych badań",
+          "en": "Future Directions"
+        },
+        {
+          "t": "p",
+          "pl": "Przyszłe badania nad RSV powinny w dużej mierze skupić się na zrozumieniu mechanizmów łączących zakażenie RSV z odległymi skutkami oddechowymi, zwłaszcza rozwojem astmy i upośledzeniem czynności płuc. Wysokiej chorobowości związanej z ciężkim RSV i jego przewlekłymi następstwami można zapobiegać przez wczesne wykrywanie dzieci zagrożonych dzięki postępom w badaniach biomarkerów i rozwój leczenia celowanego. Trwające badania leków przeciwwirusowych i immunomodulujących mogą również łagodzić ciężkość ostrej choroby i ograniczać długotrwałe uszkodzenie układu oddechowego.",
+          "en": "Much of the future research concerning RSV should focus on understanding the mechanistic links between RSV infection and long-term respiratory outcomes, especially the development of asthma and impaired lung function. The high morbidity rates associated with severe RSV and chronic sequelae may be prevented by the early detection of at-risk children through advances in biomarkers and the development of targeted therapies. Ongoing antiviral agent and immunomodulator trials also have the potential to ameliorate acute disease severity and limit long-term respiratory damage."
+        },
+        {
+          "t": "p",
+          "pl": "Ponadto zmniejszenie nierówności w opiece nad chorymi z RSV wymaga współpracy międzynarodowej. Zmniejszenie globalnej śmiertelności i odległej chorobowości związanej z RSV zależy od poprawy dostępu do szczepionek, przystępnych cenowo przeciwciał monoklonalnych i sprawnej infrastruktury ochrony zdrowia w krajach o ograniczonych zasobach.",
+          "en": "In addition, addressing disparities related to RSV care necessitates global collaboration. Reducing global RSV-related mortality and long-term morbidity depends on improving access to vaccines, affordable monoclonal antibodies, and robust healthcare infrastructure in resource-limited settings."
+        },
+        {
+          "t": "h3",
+          "pl": "Luki w wiedzy i kierunki badań",
+          "en": "Research Gaps and Future Directions"
+        },
+        {
+          "t": "p",
+          "pl": "Zakażenia RSV można leczyć, ale istotne luki w wiedzy wymagają bardziej ukierunkowanych badań. Lepsza znajomość epidemiologii RSV, opracowanie skutecznych i dostępnych metod zapobiegania, poprawa możliwości leczenia i badanie odległych skutków zdrowotnych u dzieci pozwolą skuteczniej mierzyć się z tym wirusem.",
+          "en": "RSV infections are manageable, but significant gaps in our understanding require more focused research. Improving knowledge of RSV epidemiology, developing effective and accessible preventive strategies, improving disease therapy options, and investigating long-term health outcomes for children affected by RSV will provide avenues for better addressing this challenging virus."
+        },
+        {
+          "t": "h3",
+          "pl": "Luki w epidemiologii RSV",
+          "en": "Gaps in RSV Epidemiology"
+        },
+        {
+          "t": "p",
+          "pl": "Historycznie RSV miał cykl sezonowy, ale pandemia COVID-19 go zaburzyła, co rodzi pilną potrzebę zrozumienia zmian w dynamice przenoszenia. Ważne luki w wiedzy o epidemiologii po pandemii uwidaczniają przesunięcia sezonowości, wzrosty zakażeń po zniesieniu obostrzeń i zmiany rozkładu wieku chorych. Do monitorowania trendów i kierowania działaniami zdrowia publicznego potrzebne są lepsze globalne systemy nadzoru, szczególnie w LMIC. Wiele z tych krajów nie raportuje wszystkich przypadków i słabo zna rzeczywiste obciążenie RSV z powodu niewystarczającej infrastruktury nadzoru. Nadzór w czasie rzeczywistym może poprawić wczesne wykrywanie, przyspieszyć reakcję na ogniska i ułatwić szersze stosowanie szczepionek. W Arabii Saudyjskiej pilnie potrzebne są kompleksowe badania epidemiologiczne i kliniczne nad zakażeniami RSV, oceniające skuteczność metod zapobiegania – w tym szczepienia matek i przeciwciał monoklonalnych – w warunkach tamtejszej opieki zdrowotnej.",
+          "en": "Historically, RSV typically follows a seasonal cycle, but the COVID-19 pandemic has disrupted those patterns, creating an urgent need to comprehend the changes in RSV transmission dynamics. Important gaps in our understanding of post-pandemic RSV epidemiology are highlighted by shifts in seasonality, surges in infections following public health restrictions, and changes in the age distribution of RSV cases. To monitor RSV trends and guide public health interventions, enhanced global surveillance systems are needed, particularly in LMICs. Many LMICs underreport and have a limited understanding of the true burden of RSV in their countries due to insufficient surveillance infrastructure. The use of real-time RSV surveillance can lead to improved early detection, more rapid responses to outbreaks, and the wider deployment of vaccines worldwide. In Saudi Arabia, there is an urgent need for comprehensive epidemiological studies and clinical trials focusing on RSV infections. Research should aim to evaluate the effectiveness of preventive strategies, including maternal vaccination and monoclonal antibodies, tailored to the region’s specific healthcare context."
+        },
+        {
+          "t": "h3",
+          "pl": "Luki w rozwoju szczepionek i profilaktyki",
+          "en": "Gaps in RSV Vaccine Development and Preventive Strategies"
+        },
+        {
+          "t": "p",
+          "pl": "Szczepionki dla kobiet w ciąży, takie jak niedawno zatwierdzona RSVpreF, i przeciwciała monoklonalne, takie jak nirsewimab, poprawiły ostatnio profilaktykę RSV, ale wciąż brakuje wiedzy o ich długoterminowym działaniu w różnych populacjach – skuteczności, bezpieczeństwie i opłacalności. Potrzeba więcej badań, by w pełni ocenić ich działanie tam, gdzie zapadalność na RSV jest największa, zwłaszcza w LMIC. Należy też zbadać możliwość włączenia szczepionek przeciw RSV do istniejących programów szczepień, by zwiększyć dostępność i wyszczepialność. Kluczowe priorytety to opłacalne strategie szczepień dzieci oraz – przede wszystkim – terapie przeciwciałami monoklonalnymi, np. przeciwciała jednodawkowe dla niemowląt dużego ryzyka.",
+          "en": "Maternal RSV vaccines, such as the recently approved RSVpreF and monoclonal antibodies like nirsevimab, provided recent improvements in RSV prevention, but gaps remain in our knowledge of how these interventions work in the long term for diverse populations, including efficacy, safety, and cost-effectiveness. More research is needed to fully understand their performance in areas where RSV incidence is highest, particularly in LMICs. Furthermore, the feasibility of integrating RSV vaccines into existing immunization programmes and thereby enhancing population access and coverage should be studied. Key priorities include the development of cost-effective vaccination strategies for pediatric populations and, most importantly, monoclonal antibody therapies, such as single-dose monoclonal antibodies for high-risk infants."
+        },
+        {
+          "t": "h3",
+          "pl": "Luki w możliwościach leczenia",
+          "en": "Gaps in Treatment Options"
+        },
+        {
+          "t": "p",
+          "pl": "Obecnie skutecznych metod leczenia RSV jest bardzo niewiele, nawet w ciężkiej chorobie. Leczenie podtrzymujące pozostaje postępowaniem z wyboru i pilnie potrzebne są bezpieczne i skuteczne leki przeciwwirusowe ograniczające chorobowość. Dostępne opcje, takie jak rybawiryna, są rzadko stosowane z powodu ograniczonej skuteczności i możliwej toksyczności. Trzeba przyspieszyć badania kliniczne nowych kandydatów na leki przeciwwirusowe i immunoterapie, oceniające bezpieczeństwo i skuteczność u dzieci z ciężkim zakażeniem RSV. Potrzebne są też badania nad schematami dawkowania, wzorcami oporności i rzeczywistą skutecznością przeciwciał monoklonalnych w zapobieganiu ciężkiemu RSV w grupach dużego ryzyka.",
+          "en": "There are currently very few effective therapeutic interventions for RSV, even for cases of severe disease. Supportive care has been the treatment of choice, and there remains an urgent need for the development of safe and effective antivirals to limit RSV-related morbidity. Existing options, such as ribavirin, are not commonly used due to their limited effectiveness and potential toxicity. The current emerging research into novel antiviral candidates and immunotherapies, which can be evaluated for safety and efficacy on children with severe RSV infection, needs to be accelerated through clinical trials. Furthermore, studies are needed to elucidate dosing schedules, resistance patterns, and the real-world effectiveness of monoclonal antibodies for preventing severe RSV in high-risk groups."
+        },
+        {
+          "t": "h3",
+          "pl": "Kierunki przyszłości i nowe technologie",
+          "en": "Future Directions and Emerging Technologies"
+        },
+        {
+          "t": "p",
+          "pl": "Kilka nowych technologii daje nadzieję na lepsze zapobieganie RSV i leczenie. Modelowanie matematyczne może pomóc przewidywać sezonowość RSV i szacować potencjalny wpływ programów szczepień i immunoprofilaktyki na poziomie populacji. Medycyna spersonalizowana oparta na danych genomowych i immunologicznych może pozwolić wskazać dzieci o większym ryzyku ciężkiej choroby do ukierunkowanych interwencji. Biomarkery ciężkości choroby i odpowiedzi na leczenie mogą zmienić postępowanie kliniczne i poprawić wyniki u dzieci zakażonych RSV. Przede wszystkim jednak kluczowym elementem pokonywania wyzwań związanych z RSV jest współpraca badaczy, rządów i organizacji ochrony zdrowia na poziomie globalnym. Partnerstwa międzynarodowe mogą wspierać duże badania kliniczne, wymianę danych i wdrażanie interwencji opartych na dowodach, dostosowanych do populacji. Ostatecznie zamknięcie tych luk pozwoli lepiej zmniejszać obciążenie dzieci chorobą RSV, poprawić ich zdrowie w długim okresie i zmniejszyć nierówności zdrowotne na świecie.",
+          "en": "A number of new technologies hold promise for improving RSV prevention and management. Mathematical modelling can help predict RSV seasonality and estimate the potential impact of vaccination and immunoprophylaxis programmes at the population level. Personalized medicine approaches based on genomic and immunologic data may be able to identify children at higher risk of severe disease for targeted interventions. The identification of biomarkers indicative of disease severity and treatment response could change clinical management and lead to better outcomes for RSV-infected children. Most of all, an important aspect of overcoming RSV challenges worldwide is collaboration between researchers and governmental and healthcare organizations at the global level. Large-scale clinical trials, data sharing, and the adoption of evidence-based interventions that take populations into account can all be supported by international partnerships. Ultimately, closing these gaps will help us better address the burden of RSV on children, improve children’s long-term health, and narrow global health disparities."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Wnioski",
+      "en": "Conclusions"
+    },
+    {
+      "t": "p",
+      "pl": "RSV jest jednym z najważniejszych patogenów wywołujących ostre ZDDO u niemowląt i małych dzieci na całym świecie. Większość zakażeń przebiega łagodnie, ale ciężka choroba w grupach wrażliwych – u wcześniaków, dzieci z chorobami przewlekłymi i w krajach o ograniczonych zasobach – nadal odpowiada za dużą chorobowość, liczne hospitalizacje i zgony. Zaburzenia sezonowości po pandemii COVID-19 i zmieniająca się epidemiologia RSV podkreślają znaczenie sprawnego nadzoru i działań zdrowia publicznego.",
+      "en": "RSV is one of the most important pathogens causing acute LRTIs in infants and young children throughout the world. Most RSV infections are mild, but severe disease among vulnerable populations, including premature infants, children with chronic comorbidities, and resource-limited settings, remains responsible for substantial morbidity, hospitalizations, and mortality worldwide. Disruptions in RSV seasonality resulting from the COVID-19 pandemic, recent epidemiological evolution of the RSV, and its emerging epidemiology all highlight the importance of a robust surveillance system and associated public health strategies."
+    },
+    {
+      "t": "p",
+      "pl": "W profilaktyce RSV dokonał się szybki postęp, w tym opracowanie szczepionek dla kobiet w ciąży, takich jak RSVpreF, i przeciwciał monoklonalnych, takich jak paliwizumab i (długo działający) nirsewimab, które mogą znacząco zmniejszyć obciążenie chorobą. Równy dostęp do tych interwencji pozostaje jednak trudny, a luki utrzymują się głównie w LMIC, gdzie obciążenie jest największe. Wobec braku skutecznych leków przeciwwirusowych pilnie potrzebne są dalsze inwestycje w nowe terapie i badania kliniczne nad ich stosowaniem u dzieci.",
+      "en": "Rapid progress has been made in the area of RSV prevention, including the development of maternal vaccines such as RSVpreF and long-acting monoclonal antibodies like palivizumab and nirsevimab, which promise to significantly reduce the disease burden. However, equitable access to these interventions remains challenging, with gaps persisting, largely in LMICs with the highest burden. Given the limited availability of effective antiviral therapies, continued investment in both novel treatments and clinical research to optimize their use in pediatric populations is urgently needed."
+    },
+    {
+      "t": "p",
+      "pl": "Odległe następstwa oddechowe – nawracający świszczący oddech, astma i gorsza czynność płuc – wiążą się z ciężkim zakażeniem RSV w pierwszym roku życia. Ograniczenie globalnych skutków RSV wymaga nie tylko edukacji, lepszego dostępu do opieki i dopasowanych działań zdrowia publicznego, ale też zmniejszenia nierówności środowiskowych i społeczno-ekonomicznych.",
+      "en": "Long-term respiratory sequelae, including recurrent wheezing, asthma, and impaired lung function, have been linked to severe RSV infection in the first year of life. Mitigating the global impact of RSV necessitates not only enhancing education, improving access to healthcare, and implementing tailored public health initiatives but also addressing environmental and socioeconomic disparities."
+    },
+    {
+      "t": "p",
+      "pl": "Wreszcie – postępy w rozumieniu, zapobieganiu i leczeniu zakażeń RSV są wciąż niewielkie i potrzeba więcej, by wypełnić istniejące luki. Lepsze systemy nadzoru, równiejszy dostęp do szczepionek i leków oraz badania nad patogenezą i odległymi skutkami RSV będą kluczowe dla zmniejszenia chorobowości i śmiertelności. Skupienie się na tych strategiach pozwoli zmniejszyć obciążenie RSV na świecie, poprawić wyniki leczenia i zbliżyć się do wyeliminowania RSV jako poważnego zagrożenia zdrowia publicznego.",
+      "en": "Finally, minimal advances have been made in understanding, preventing, and managing RSV infections, with more needed to bridge extant research gaps. Enhancing surveillance systems, increasing equitable access to vaccines and therapeutics, and conducting scientific research to elucidate RSV pathogenesis and long-term outcomes will all be important for reducing RSV-related morbidity and mortality. Focusing on these strategies will enable us to reduce the RSV burden worldwide, improve patient outcomes, and move closer to eliminating RSV as a major public health threat."
+    }
+  ],
+  "keyPoints": [
+    "RSV: ok. 33 mln ZDDO, 3,6 mln hospitalizacji i ~100 000 zgonów rocznie u dzieci < 5 lat; > 90% zgonów w krajach o niskim i średnim dochodzie.",
+    "W USA RSV odpowiada za 57–72% hospitalizacji z powodu zapalenia oskrzelików < 1. r.ż.; szczyt zachorowań 2.–6. miesiąc; Europa: 20–40/1000 niemowląt rocznie.",
+    "Sezon na półkuli północnej: listopad–luty; po pandemii COVID-19 – przesunięte i letnie epidemie.",
+    "Ryzyko ciężkiego przebiegu: wiek < 6 mies., wcześniactwo (< 35. tc.), wady serca, dysplazja oskrzelowo-płucna, niedobory odporności, dym tytoniowy, zatłoczenie.",
+    "Rozpoznanie głównie kliniczne; RT-PCR = złoty standard; czułość: immunofluorescencja 87%, hodowla 76%, test antygenowy 74%; swoistość ≥ 98%.",
+    "Leczenie podtrzymujące: tlen przy SpO₂ < 90%, nawodnienie, żywienie; rybawiryna tylko w ciężkich przypadkach u chorych dużego ryzyka.",
+    "Profilaktyka: paliwizumab co miesiąc (dużego ryzyka); nirsewimab 1 dawka na sezon (−74,5% ZDDO, −62,1% hospitalizacji); szczepienie w ciąży RSVpreF (MATISSE −82% w 3 mies.)."
+  ],
+  "practice": [
+    "Niemowlę z katarem, kaszlem, świstami i trzeszczeniami w sezonie RSV – rozpoznanie jest kliniczne; test (RT-PCR/antygen) głównie dla kohortowania i uniknięcia zbędnych antybiotyków.",
+    "Oceń ryzyko: wiek < 6 mies. (zwłaszcza < 3 mies.), wcześniactwo, wada serca, BPD, bezdechy, odwodnienie, SpO₂ – to wskazania do obserwacji w szpitalu.",
+    "Leczenie: odsysanie nosa, małe porcje karmienia lub zgłębnik, tlen przy niskiej SpO₂. Bez rutynowego salbutamolu, sterydów i antybiotyków.",
+    "Ciężarnej w odpowiednim tygodniu ciąży i rodzicom noworodka urodzonego przed sezonem przypomnij o możliwości ochrony przed RSV (szczepienie w ciąży lub przeciwciało u dziecka) – zgodnie z aktualnym PSO.",
+    "Po ciężkim RSV w niemowlęctwie obserwuj w kierunku nawracających świstów i astmy."
+  ],
+  "safety": [
+    "Bezdechy mogą być pierwszym objawem RSV u noworodków i wcześniaków – nawet bez nasilonej duszności.",
+    "Rybawiryna – działania niepożądane i teratogenność (ostrożność personelu w ciąży); tylko w wyjątkowych sytuacjach.",
+    "Szczepionka inaktywowana formaliną z lat 60. nasilała chorobę – dlatego nowe szczepionki dla niemowląt bada się bardzo ostrożnie."
+  ],
+  "quiz": [
+    {
+      "q": "Które dziecko ma największe ryzyko ciężkiego przebiegu zakażenia RSV?",
+      "options": [
+        "Dwulatek uczęszczający do żłobka, wcześniej zdrowy",
+        "Trzymiesięczny wcześniak z dysplazją oskrzelowo-płucną",
+        "Pięciolatek z alergicznym nieżytem nosa",
+        "Roczne dziecko po przebytym zapaleniu ucha środkowego"
+      ],
+      "correct": 1,
+      "explain": "Największe ryzyko mają niemowlęta < 6. miesiąca życia, zwłaszcza wcześniaki i dzieci z przewlekłą chorobą płuc (dysplazja oskrzelowo-płucna), wadami serca lub niedoborami odporności."
+    },
+    {
+      "q": "Jaka była czułość szybkich testów antygenowych na RSV w porównaniu z RT-PCR w metaanalizie Onwuchekwy i wsp.?",
+      "options": [
+        "Około 87%",
+        "Około 98%",
+        "Około 74%",
+        "Około 76%"
+      ],
+      "correct": 2,
+      "explain": "Szybkie testy antygenowe – 74%, hodowla – 76%, bezpośrednia immunofluorescencja – 87%; swoistość wszystkich ≥ 98%. Ujemny test antygenowy nie wyklucza więc RSV."
+    },
+    {
+      "q": "Czym nirsewimab różni się od paliwizumabu?",
+      "options": [
+        "Działa przeciw białku G zamiast białka F",
+        "Jest szczepionką podawaną kobietom w ciąży",
+        "Jest lekiem przeciwwirusowym podawanym w trakcie zakażenia",
+        "Wystarczy jedna dawka na cały sezon"
+      ],
+      "correct": 3,
+      "explain": "Nirsewimab to długo działające przeciwciało monoklonalne – jedno wstrzyknięcie domięśniowe chroni przez sezon. Paliwizumab (też przeciw białku F) wymaga wstrzyknięć co miesiąc."
+    },
+    {
+      "q": "W którym tygodniu ciąży FDA dopuściła szczepienie szczepionką RSVpreF (Abrysvo), według przeglądu?",
+      "options": [
+        "32.–36. tydzień",
+        "12.–16. tydzień",
+        "20.–24. tydzień",
+        "37.–40. tydzień"
+      ],
+      "correct": 0,
+      "explain": "FDA: 32.–36. tydzień ciąży (w UE 24.–36.). Przeciwciała matki przechodzą przez łożysko i chronią noworodka w pierwszych miesiącach."
+    },
+    {
+      "q": "Przy jakim wysyceniu krwi tlenem przegląd zaleca tlenoterapię u dziecka z RSV?",
+      "options": [
+        "Poniżej 94%",
+        "Poniżej 90%",
+        "Poniżej 85%",
+        "Poniżej 92%"
+      ],
+      "correct": 1,
+      "explain": "Przegląd podaje próg SpO₂ < 90% (jak AAP). Brytyjskie NICE stosuje próg < 92% – warto znać oba."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Roczne globalne obciążenie RSV u dzieci < 5 lat?",
+      "back": "Ok. 33 mln ZDDO, 3,6 mln hospitalizacji, prawie 100 000 zgonów; > 90% zgonów w LMIC."
+    },
+    {
+      "front": "Kiedy szczyt sezonu RSV na półkuli północnej i jaki wiek najczęściej hospitalizowany?",
+      "back": "Listopad–luty; 2.–6. miesiąc życia."
+    },
+    {
+      "front": "Czynniki ryzyka ciężkiego RSV?",
+      "back": "Wiek < 6 mies., wcześniactwo (< 35. tc.), wrodzone wady serca, przewlekła choroba płuc (BPD), niedobory odporności, dym tytoniowy, zatłoczenie; u dorosłych ≥ 60 lat z chorobami serca i płuc."
+    },
+    {
+      "front": "Złoty standard diagnostyki RSV i czułość innych metod?",
+      "back": "RT-PCR (najlepiej aspirat lub wymaz z nosogardła). Immunofluorescencja 87%, hodowla 76%, test antygenowy 74%; swoistość ≥ 98%."
+    },
+    {
+      "front": "Białka RSV: G i F – za co odpowiadają?",
+      "back": "G – przyczepienie (zmienne, unikanie odporności); F – fuzja i syncytia; cel paliwizumabu, nirsewimabu i szczepionek (konformacja pre-F)."
+    },
+    {
+      "front": "Skuteczność nirsewimabu w badaniach?",
+      "back": "−74,5% ZDDO wywołanych RSV wymagających pomocy medycznej, −62,1% hospitalizacji (zdrowe niemowlęta urodzone o czasie i późne wcześniaki); 1 dawka na sezon."
+    },
+    {
+      "front": "Wynik badania MATISSE (szczepienie RSVpreF w ciąży)?",
+      "back": "Ciężka choroba RSV u niemowląt mniejsza o ok. 82% w pierwszych 3 miesiącach i o ok. 70% do 6. miesiąca życia."
+    },
+    {
+      "front": "Odległe skutki ciężkiego RSV w niemowlęctwie?",
+      "back": "Nawracające świsty, astma (odpowiedź Th2, przebudowa dróg oddechowych), gorsza czynność płuc (FEV) – zwłaszcza po wentylacji mechanicznej."
+    }
+  ]
+}

@@ -1,0 +1,682 @@
+{
+  "id": "2026-12-07-sglt2-glp1-cukrzycowa-choroba-nerek",
+  "date": "2026-12-07",
+  "kind": "podstawy",
+  "domain": "diabetologia",
+  "minutes": 28,
+  "long": false,
+  "lek": true,
+  "title": "Inhibitory SGLT2 i agoniści GLP-1 w cukrzycowej chorobie nerek – kiedy który i czy razem",
+  "titleOrig": "SGLT2 Inhibitors and GLP-1 Receptor Agonists in Diabetic Kidney Disease: Evolving Evidence and Clinical Application",
+  "why": "Około 40% chorych na cukrzycę ma chorobę nerek, a w POZ i na internie codziennie decydujesz o flozynie albo „-glutydzie”. Ten zwięzły przegląd zbiera **CREDENCE, DAPA-CKD, EMPA-KIDNEY i FLOW** w jednej tabeli (HR, NNT, eGFR, UACR), tłumaczy **mechanizmy** (hiperfiltracja vs zapalenie) i podpowiada, **komu który lek** – oraz czy łączyć. Klasyka na LEK i do praktyki.",
+  "scope": {
+    "full": true,
+    "text": "Pełne tłumaczenie całego tekstu z obiema tabelami; ryciny opisane słownie (ryc. 1 w tekście patofizjologii, ryc. 2 na końcu); pominięto bibliografię, numery odnośników i ilustrację tytułową (KEY FIGURE)."
+  },
+  "readerNotes": [
+    "Przegląd napisany przez **jednego autora** (Seul) – rzetelny, ale bez metodyki systematycznej; liczby z badań warto porównać z wytycznymi KDIGO 2024 i PTD.",
+    "W tekście „HR 0,70” oznacza zmniejszenie ryzyka o 30% (1 − 0,70) – tak przeliczono procenty w opisie badań.",
+    "W Polsce ACR podaje się często w **mg/g** albo **mg/mmol** (30 mg/g ≈ 3 mg/mmol; 300 mg/g ≈ 30 mg/mmol). Kategorie KDIGO: A1 < 30, A2 30–300, A3 > 300 mg/g.",
+    "KDIGO 2022/2024 i PTD: inhibitor SGLT2 u chorych z cukrzycą typu 2 i PChN przy **eGFR ≥ 20 ml/min/1,73 m²**, kontynuacja do dializy; agonista GLP-1 z udowodnioną korzyścią, gdy cel glikemii nie jest osiągnięty lub potrzebna jest redukcja masy ciała.",
+    "Zdanie, że „agoniści GLP-1 są preferowani przy … leczeniu PChN” (za wytycznymi cytowanymi przez autora, po badaniu FLOW) – w KDIGO podstawą nefroprotekcji pozostają ACEI/ARB + inhibitor SGLT2 (+ finerenon przy albuminurii).",
+    "Oryginał zawiera drobne literówki („dose not”, „may persisted”) – nie zmieniają sensu.",
+    "Część danych (np. przewaga inhibitorów SGLT2 o 21%) pochodzi z **porównań pośrednich** – brak badań bezpośrednich."
+  ],
+  "source": {
+    "authors": "Jae Hyun Bae",
+    "journal": "Diabetes & Metabolism Journal",
+    "year": 2025,
+    "doi": "10.4093/dmj.2025.0220",
+    "pmid": "40367988",
+    "pmcid": "PMC12086580",
+    "citation": "Bae JH. SGLT2 Inhibitors and GLP-1 Receptor Agonists in Diabetic Kidney Disease: Evolving Evidence and Clinical Application. Diabetes Metab J. 2025;49(3):386-402. doi:10.4093/dmj.2025.0220"
+  },
+  "license": {
+    "name": "CC BY-NC 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "changes": "Zmiany: tłumaczenie na język polski; ryciny opisane słownie; pominięcie bibliografii, numerów odnośników i ilustracji tytułowej; dodanie podsumowania, uwag dla czytelnika, pytań kontrolnych i fiszek. Użytek niekomercyjny."
+  },
+  "blocks": [
+    {
+      "t": "h",
+      "pl": "Najważniejsze tezy",
+      "en": "Highlights"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "Inhibitory SGLT2 i agoniści receptora GLP-1 zapewniają odmienną ochronę serca i nerek.",
+        "Inhibitory SGLT2 spowalniają postęp DKD głównie przez zmniejszenie hiperfiltracji kłębuszkowej.",
+        "Agoniści receptora GLP-1 zmniejszają albuminurię i ryzyko ASCVD dzięki działaniu przeciwzapalnemu.",
+        "Najnowsze badania potwierdzają uzupełniającą się ochronę nerek przez obie grupy leków.",
+        "Łączne stosowanie obu grup leków może poprawić wyniki leczenia w DKD."
+      ],
+      "en": [
+        "SGLT2 inhibitors and GLP-1 receptor agonists provide distinct cardiorenal protection.",
+        "SGLT2 inhibitors slow DKD progression mainly by reducing glomerular hyperfiltration.",
+        "GLP-1 receptor agonists lower albuminuria and ASCVD risk via anti-inflammatory effects.",
+        "Recent trials confirm complementary kidney protection by both drug classes.",
+        "Combined use of the two drug classes may enhance clinical outcomes in DKD."
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Wprowadzenie",
+      "en": "Introduction"
+    },
+    {
+      "t": "p",
+      "pl": "Cukrzycowa choroba nerek (ang. _diabetic kidney disease_, DKD) to jedno z najczęstszych i najbardziej wyniszczających powikłań cukrzycy: dotyczy ok. **40% osób z cukrzycą** i jest na świecie **główną przyczyną schyłkowej choroby nerek** (ang. _end-stage kidney disease_, ESKD). Według badania Global Burden of Disease zarówno cukrzyca typu 1, jak i typu 2 w istotnym stopniu przyczyniają się do lat życia skorygowanych niepełnosprawnością (DALY) związanych z przewlekłą chorobą nerek (PChN). Spośród przyczyn PChN tylko cukrzyca typu 2 wykazała istotny wzrost standaryzowanych względem wieku wskaźników DALY w latach 1990–2017 i odpowiada za jedną trzecią DALY przypisywanych PChN. Trend ten widać zwłaszcza w starzejących się społeczeństwach, m.in. w Korei, gdzie DKD ma co czwarta osoba z cukrzycą, a częstość ESKD u osób starszych wciąż rośnie.",
+      "en": "Diabetic kidney disease (DKD) is one of the most common and debilitating complications of diabetes mellitus, affecting approximately 40% of people with diabetes mellitus and representing the leading global cause of end-stage kidney disease (ESKD). According to the Global Burden of Disease Study, both type 1 and type 2 diabetes mellitus substantially contribute to chronic kidney disease (CKD)-related disability-adjusted life-years (DALYs). Among CKD causes, type 2 diabetes mellitus is notably the only condition demonstrating a significant increase in age-standardized DALY rates between 1990 and 2017, accounting for one-third of CKD-attributable DALYs. This trend has been observed particularly in aging populations, including Korea, where one in four people with diabetes mellitus is affected by DKD, and the prevalence of ESKD continues to rise in older adults."
+    },
+    {
+      "t": "p",
+      "pl": "Poza dużą częstością i obciążeniem chorobą DKD wyraźnie zwiększa ryzyko chorób sercowo-naczyniowych (ChSN) i śmiertelność. Osoby z PChN w stadiach 1–3 mają istotnie większe ryzyko sercowo-naczyniowe niż populacja ogólna, a prawie połowa chorych w stadiach 4–5 ma ChSN. W tych zaawansowanych stadiach zgony sercowo-naczyniowe – głównie z powodu miażdżycowej choroby sercowo-naczyniowej (ang. _atherosclerotic cardiovascular disease_, ASCVD), niewydolności serca (NS) i zaburzeń rytmu – stanowią ok. **40–50% wszystkich zgonów**.",
+      "en": "Beyond its high prevalence and disease burden, DKD markedly increases cardiovascular disease (CVD) risk and mortality. People with CKD stages 1–3 have significantly elevated cardiovascular risks compared to the general population, while nearly half of those with CKD stages 4–5 experience CVD. In these advanced stages, cardiovascular mortality—primarily due to atherosclerotic cardiovascular disease (ASCVD), heart failure (HF), and arrhythmias—accounts for approximately 40% to 50% of deaths."
+    },
+    {
+      "t": "p",
+      "pl": "Konwencjonalne leczenie ukierunkowane na klasyczne czynniki ryzyka – nadciśnienie, cukrzycę i dyslipidemię – chroni tylko częściowo: nie zatrzymuje całkowicie postępu DKD ani dostatecznie nie zmniejsza związanego z nią ryzyka sercowo-naczyniowego. Przez ostatnie trzy dekady inhibitory konwertazy angiotensyny (ACEI) i sartany (ARB) uczyniły blokadę układu renina–angiotensyna–aldosteron (RAA) podstawą leczenia DKD. Inhibitory RAA spowalniają spadek szacowanego współczynnika przesączania kłębuszkowego (eGFR) i zmniejszają względne ryzyko niewydolności nerek o ok. **20%**, ale **ryzyko resztkowe pozostaje duże**. Badano wiele innych strategii: inhibitory kinazy białkowej C β, darbepoetynę alfa, antagonistów receptora endoteliny (ERA), bezpośrednie inhibitory reniny, aktywatory czynnika jądrowego erytroidalnego 2 (Nrf2) oraz łączenie ACEI z ARB. Żadna z nich nie przyniosła klinicznie istotnej poprawy sercowo-nerkowej. Na przykład atrasentan (ERA) zmniejszał ryzyko zdarzeń nerkowych o 35%, ale wiązał się też z nieistotnym statystycznie wzrostem liczby hospitalizacji z powodu NS. Inne terapie wiązały się z większą liczbą działań niepożądanych, takich jak udar, hiperkaliemia, hipotensja, ostre uszkodzenie nerek (AKI) i poważne niepożądane zdarzenia sercowo-naczyniowe (MACE).",
+      "en": "Conventional therapies targeting classical risk factors, such as hypertension, diabetes mellitus, and dyslipidemia, confer partial protective effects but do not completely halt DKD progression or sufficiently mitigate its associated cardiovascular risk. Over the past three decades, angiotensin-converting enzyme (ACE) inhibitors and angiotensin receptor blockers (ARBs) established renin-angiotensin-aldosterone system (RAAS) blockade as the cornerstone of DKD management. Although RAAS inhibitors slows estimated glomerular filtration rate (eGFR) decline and reduces the relative risk of kidney failure by approximately 20%, substantial residual risk remains. Several alternative therapeutic strategies have been investigated, including protein kinase C β inhibitors, darbepoetin alfa, endothelin receptor antagonists (ERAs), direct renin inhibitors, nuclear factor erythroid 2-related factor 2 activators, and combination of ACE inhibitor and ARB. However, none have demonstrated clinically meaningful cardiorenal improvements. For instance, atrasentan, an ERA, reduced kidney outcome risk by 35% but was also associated with a non-significant increase in hospitalization for HF. Other therapies were linked to increased adverse events such as stroke, hyperkalemia, hypotension, acute kidney injury (AKI), and major adverse cardiovascular events (MACE)."
+    },
+    {
+      "t": "p",
+      "pl": "W ostatnich latach pojawiły się dwie nowe grupy leków: **inhibitory kotransportera sodowo-glukozowego 2 (SGLT2)** i **agoniści receptora glukagonopodobnego peptydu 1 (GLP-1)**. Opracowane początkowo jako leki obniżające glikemię, obie grupy wykazały imponujące działanie ochronne na serce i nerki. Mimo częściowo wspólnych korzyści coraz więcej danych wskazuje, że mają one w praktyce odrębne i wzajemnie uzupełniające się role. Ten przegląd podsumowuje aktualne dane o inhibitorach SGLT2 i agonistach receptora GLP-1 w DKD, omawia mechanizmy działania i wyniki kliniczne oraz wskazuje kierunki dalszych badań.",
+      "en": "Recently, two novel therapeutic classes have emerged: sodium-glucose cotransporter 2 (SGLT2) inhibitors and glucagon-like peptide-1 (GLP-1) receptor agonists. Initially developed as glucose-lowering therapies, both classes have shown impressive cardiovascular and kidney-protective effects. Despite overlapping benefits, growing evidence suggests that these agents have distinct and complementary roles in clinical practice. This review synthesizes current evidence regarding SGLT2 inhibitors and GLP-1 receptor agonists in DKD, examines their mechanisms and clinical outcomes, and highlights future research directions to address ongoing therapeutic needs."
+    },
+    {
+      "t": "h",
+      "pl": "Patofizjologia DKD",
+      "en": "Pathophysiology of DKD"
+    },
+    {
+      "t": "p",
+      "pl": "DKD wynika ze złożonego współdziałania zaburzeń metabolicznych, zapalnych i hemodynamicznych, a jej obraz wyraźnie różni się w cukrzycy typu 1 i typu 2. W **cukrzycy typu 1** DKD ma zwykle postać cukrzycowej glomerulopatii: pogrubienia błony podstawnej kłębuszków, poszerzenia macierzy mezangium i szkliwienia (hialinozy) tętniczek doprowadzających i odprowadzających. Zmiany te wynikają głównie z przewlekłej hiperglikemii i mają dość przewidywalny przebieg. **W cukrzycy typu 2** obraz histopatologiczny jest bardziej niejednorodny: część chorych ma klasyczne zmiany kłębuszkowe, inni – zmiany nietypowe, np. nasilone uszkodzenie cewkowo-śródmiąższowe, zmiany naczyniowe lub współistniejącą chorobę nerek innego pochodzenia. Ta zmienność odzwierciedla prawdopodobnie dodatkowe czynniki – wiek, otyłość, nadciśnienie i dyslipidemię – które nasilają uszkodzenie nerek i przyspieszają jego postęp.",
+      "en": "DKD arises from a complex interplay of metabolic, inflammatory, and hemodynamic disturbances, differing notably between type 1 and type 2 diabetes mellitus. In type 1 diabetes mellitus, DKD typically manifests as diabetic glomerulopathy, characterized by thickening of the glomerular basement membrane, mesangial matrix expansion, and hyalinosis affecting both afferent and efferent arterioles. These structural alterations result primarily from chronic hyperglycemia and follow a relatively predictable course. Conversely, DKD in type 2 diabetes mellitus shows greater pathological heterogeneity, with some people developing classical glomerular lesions, while others present with atypical features such as prominent tubulointerstitial damage, vascular abnormalities, or coexisting non-DKD pathology. Such variability likely reflects additional factors, including aging, obesity, hypertension, and dyslipidemia, that compound kidney injury and accelerate its progression."
+    },
+    {
+      "t": "p",
+      "pl": "Na poziomie komórkowym przewlekła hiperglikemia uruchamia kilka mechanizmów patogenetycznych. Niekontrolowany wychwyt glukozy prowadzi do nadmiernego wytwarzania reaktywnych form tlenu. Wynikający z tego stres oksydacyjny uszkadza DNA i organella komórkowe, a uruchomione procesy naprawcze mimowolnie kierują metabolizm glukozy na szkodliwe szlaki. Te alternatywne drogi metaboliczne prowadzą do gromadzenia toksycznych produktów pośrednich i końcowych produktów zaawansowanej glikacji (AGE), co sprzyja zapaleniu, dysfunkcji komórek, apoptozie i włóknieniu nerek.",
+      "en": "At the cellular level, chronic hyperglycemia initiates several pathogenic mechanisms. Unregulated glucose uptake results in excess reactive oxygen species production. Subsequent oxidative stress damages cellular DNA and organelles, activating repair processes that inadvertently divert glucose metabolism toward harmful pathways. These alternate metabolic routes lead to accumulation of toxic intermediates and advanced glycation end products, promoting inflammation, cellular dysfunction, apoptosis, and fibrosis within kidney tissues."
+    },
+    {
+      "t": "p",
+      "pl": "Zaburzenia hemodynamiczne odgrywają centralną rolę w postępie DKD. Wysokie stężenie glukozy aktywuje układ RAA, co obkurcza **tętniczki odprowadzające** i zwiększa ciśnienie wewnątrzkłębuszkowe. Ta **hiperfiltracja** jest początkowo odpowiedzią przystosowawczą, kompensującą zmniejszającą się liczbę nefronów, ale z czasem nasila uszkodzenie kłębuszków. Wczesne uszkodzenie podocytów – zatarcie ich wypustek i odklejanie się – narusza barierę filtracyjną i przyczynia się do albuminurii, a następnie stwardnienia kłębuszków. Ponadto zwiększone wchłanianie zwrotne glukozy w cewce bliższej zaburza prawidłowe **sprzężenie cewkowo-kłębuszkowe**, dodatkowo zwiększając ciśnienie wewnątrzkłębuszkowe.",
+      "en": "Hemodynamic disturbances play a central role in DKD progression. Elevated glucose concentrations activate the RAAS, constricting efferent arterioles and thereby increasing intraglomerular pressure. Initially adaptive, this hyperfiltration response compensates for declining nephron mass but eventually exacerbates glomerular damage. Early podocyte injury, characterized by their effacement and detachment, compromises the filtration barrier integrity and contributes to albuminuria and subsequent glomerulosclerosis. Moreover, increased proximal tubular glucose reabsorption disrupts normal tubuloglomerular feedback, further amplifying intraglomerular pressures."
+    },
+    {
+      "t": "p",
+      "pl": "Łącznie te powiązane procesy metaboliczne, zapalne i hemodynamiczne leżą u podstaw rozwoju i postępu DKD (ryc. 1 – schemat: hiperglikemia, zapalenie, aktywacja RAA i układu współczulnego prowadzą do hiperfiltracji, albuminurii i włóknienia; inhibitory SGLT2 działają głównie na hemodynamikę kłębuszka, agoniści GLP-1 – na zapalenie, masę ciała, ASCVD i stłuszczenie wątroby). Dobre zrozumienie tych szlaków jest niezbędne do planowania leczenia celowanego.",
+      "en": "Collectively, these intertwined metabolic, inflammatory, and hemodynamic processes underpin the development and progression of DKD (Fig. 1). A comprehensive understanding of these pathways is essential to inform targeted therapeutic strategies."
+    },
+    {
+      "t": "h",
+      "pl": "Inhibitory SGLT2 w DKD",
+      "en": "SGLT2 inhibitors in DKD"
+    },
+    {
+      "t": "h3",
+      "pl": "Mechanizmy działania",
+      "en": "Mechanisms of action"
+    },
+    {
+      "t": "p",
+      "pl": "Inhibitory SGLT2 działają przede wszystkim przez blokowanie SGLT2 w błonie luminalnej **cewek bliższych (segmenty S1 i S2)**. Zmniejsza to wchłanianie zwrotne przesączonej glukozy i sodu, wywołując cukromocz i natriurezę. Cukromocz bezpośrednio poprawia kontrolę glikemii, a większy dopływ sodu do dalszych odcinków nefronu przywraca prawidłowe sprzężenie cewkowo-kłębuszkowe i w ten sposób **obniża ciśnienie wewnątrzkłębuszkowe** – to kluczowy mechanizm spowalniania postępu DKD. Leki te korzystnie wpływają też na czynniki ryzyka sercowo-naczyniowego, m.in. obniżają ciśnienie tętnicze i masę ciała, co dodatkowo chroni nerki.",
+      "en": "SGLT2 inhibitors primarily act by blocking SGLT2 located on the luminal membranes of proximal renal tubules (S1 and S2 segments). This inhibition reduces reabsorption of filtered glucose and sodium, promoting glycosuria and natriuresis. Glycosuria contributes directly to improved glycemic control, while increased distal sodium delivery restores normal tubuloglomerular feedback, thereby lowering intraglomerular pressure, which is a key mechanism in slowing DKD progression. Additionally, these agents favorably impact cardiovascular risk factors, including reductions in blood pressure and body weight, further enhancing kidney protection."
+    },
+    {
+      "t": "p",
+      "pl": "Najnowsze dane przedkliniczne wskazują na dodatkowe szlaki molekularne ochrony nerek przez inhibitory SGLT2. Leki te aktywują sygnalizację kinazy białkowej aktywowanej AMP (AMPK), co hamuje aktywność kompleksu 1 ssaczego celu rapamycyny (mTORC1) i zmniejsza ekspresję cytokin prozapalnych oraz cząsteczek adhezyjnych. Pomaga to ograniczać stres oksydacyjny, zapalenie i wynikające z nich włóknienie nerek. Inhibitory SGLT2 mogą też osłabiać nadmierną aktywność układu współczulnego – częstą u osób z cukrzycą typu 2 i PChN – prawdopodobnie przez zmniejszenie stresu oksydacyjnego i zapalenia. Wskazuje to, że działanie inhibitorów SGLT2 wykracza poza poprawę hemodynamiki i obejmuje bezpośredni wpływ na wewnątrzkomórkowe szlaki uszkodzenia nerek.",
+      "en": "Recent preclinical data have illuminated additional molecular pathways underlying SGLT2 inhibitor-induced kidney protection. These agents activate AMP-activated protein kinase signaling, leading to suppression of mammalian target of rapamycin complex 1 activity and reduced expression of pro-inflammatory cytokines and adhesion molecules. Such effects help mitigate oxidative stress, inflammation, and subsequent kidney fibrosis. Furthermore, SGLT2 inhibitors may attenuate sympathetic nervous system hyperactivity, a common feature in people with type 2 diabetes mellitus and CKD, potentially through decreasing oxidative stress and inflammation. These findings suggest that the effects of SGLT2 inhibitors extend beyond hemodynamic improvements, involving direct modulation of intracellular pathways implicated in kidney injury."
+    },
+    {
+      "t": "p",
+      "pl": "Co ciekawe, choć cukromocz i natriureza się utrzymują, diureza osmotyczna zwykle słabnie w trakcie dalszego leczenia. U osób z NS towarzyszy temu przestawienie metabolizmu na oszczędzanie wody i energii – podobne do **estywacji**, czyli przystosowania obserwowanego u zwierząt w okresach długotrwałego niedoboru pożywienia i wody. To „przeprogramowanie” może odpowiadać za trwałe korzyści nerkowe tych leków.",
+      "en": "Interestingly, while glycosuria and natriuresis persist, osmotic diuresis typically diminishes with continued SGLT2 inhibitor treatment. In people with HF, this is accompanied by a metabolic shift toward water and energy conservation, resembling estivation, a physiological adaptation observed in animals during prolonged nutrient and water scarcity. This reprogramming may underlie the sustained kidney benefits associated with these agents."
+    },
+    {
+      "t": "h3",
+      "pl": "Dane kliniczne: kluczowe badania i wyniki",
+      "en": "Clinical evidence: key trials and outcomes"
+    },
+    {
+      "t": "p",
+      "pl": "Potencjał nefroprotekcyjny inhibitorów SGLT2 dostrzeżono najpierw w badaniach wyników sercowo-naczyniowych: **EMPA-REG OUTCOME** (empagliflozyna), **CANVAS** (kanagliflozyna) i **DECLARE–TIMI 58** (dapagliflozyna). Choć obejmowały one głównie osoby o stosunkowo małym ryzyku DKD i nie zaprojektowano ich do oceny punktów końcowych nerkowych, analizy eksploracyjne zgodnie wskazywały na wolniejszy postęp choroby nerek w szerokim zakresie eGFR i albuminurii.",
+      "en": "The kidney-protective potential of SGLT2 inhibitors was first identified in cardiovascular outcome trials, including Empagliflozin Cardiovascular Outcome Event Trial in Type 2 Diabetes Mellitus Patients–Removing Excess Glucose (EMPA-REG OUTCOME), Canagliflozin Cardiovascular Assessment Study (CANVAS), and Dapagliflozin Effect on Cardiovascular Events–Thrombolysis in Myocardial Infarction 58 (DECLARE–TIMI 58). Although these trials primarily enrolled individuals with relatively low DKD risk and were not designed to evaluate kidney outcomes specifically, exploratory analyses consistently indicated slower kidney disease progression across diverse eGFR and albuminuria levels."
+    },
+    {
+      "t": "p",
+      "pl": "Późniejsza metaanaliza sześciu dużych badań sercowo-naczyniowych i nerkowych potwierdziła te obserwacje: złożony nerkowy punkt końcowy był rzadszy o **36%**, niezależnie od wyjściowej ASCVD. Badanie **CREDENCE** – pierwsze badanie z nerkowym pierwszorzędowym punktem końcowym, oceniające kanagliflozynę u osób z cukrzycą typu 2 i PChN – wykazało znaczne zmniejszenie ryzyka zdarzeń nerkowych. Podobnie badania **DAPA-CKD** i **EMPA-KIDNEY** objęły także osoby bez cukrzycy i pokazały, że dapagliflozyna i empagliflozyna istotnie zmniejszają ryzyko zdarzeń nerkowych, ze spójną korzyścią w szerokim zakresie eGFR i albuminurii.",
+      "en": "A subsequent meta-analysis involving six major cardiovascular and kidney outcome trials confirmed these early observations, showing a 36% reduction in composite kidney outcomes regardless of baseline ASCVD status. Notably, the Canagliflozin and Renal Events in Diabetes with Established Nephropathy Clinical Evaluation (CREDENCE) trial, the first dedicated kidney outcome trial evaluating canagliflozin in people with type 2 diabetes mellitus and CKD, demonstrated a substantial reduction in the risk of kidney events. Similarly, the Dapagliflozin and Prevention of Adverse Outcomes in Chronic Kidney Disease (DAPA-CKD) and the Study of Heart and Kidney Protection with Empagliflozin (EMPA-KIDNEY) trials expanded inclusion beyond diabetes mellitus, showing that dapagliflozin and empagliflozin significantly reduced the risk of kidney outcomes, with consistent benefits across a wide range of eGFR and albuminuria."
+    },
+    {
+      "t": "h3",
+      "pl": "CREDENCE",
+      "en": "CREDENCE"
+    },
+    {
+      "t": "p",
+      "pl": "Do badania CREDENCE włączono **4401 osób z cukrzycą typu 2 i PChN**, ze średnim eGFR 56,2 ml/min/1,73 m² i medianą wskaźnika albumina/kreatynina w moczu (ang. _urinary albumin-to-creatinine ratio_, UACR) 927 mg/g (tab. 1). Kanagliflozyna zmniejszyła ryzyko złożonego pierwszorzędowego punktu końcowego (ESKD, podwojenie stężenia kreatyniny w surowicy albo zgon z przyczyn nerkowych lub sercowo-naczyniowych) o **30%** w porównaniu z placebo, ze spójnym efektem we wszystkich zaplanowanych podgrupach. Istotne zmniejszenie ryzyka dotyczyło też kluczowych drugorzędowych punktów końcowych (ESKD, podwojenie kreatyniny lub zgon z przyczyn nerkowych) i eksploracyjnych (dializy, przeszczepienie nerki lub zgon z przyczyn nerkowych). Zbiorcze analizy CANVAS i CREDENCE potwierdziły ochronę nerek przez kanagliflozynę w DKD niezależnie od czasu trwania cukrzycy i wskaźnika masy ciała.",
+      "en": "The CREDENCE trial enrolled 4,401 participants with type 2 diabetes mellitus and CKD, with a mean eGFR of 56.2 mL/min/1.73 m² and a median urinary albumin-to-creatinine ratio (UACR) of 927 mg/g (Table 1, Fig. 2). Canagliflozin reduced the risk of the primary composite outcome (ESKD, doubling of serum creatinine, or renal or cardiovascular death) by 30% compared to placebo, with consistent effects across all prespecified subgroups. Significant risk reductions were also observed for key secondary outcomes (ESKD, doubling of serum creatinine, or renal death) and exploratory outcomes (dialysis, kidney transplantation, or renal death). Furthermore, pooled analyses from CANVAS and CREDENCE reinforced the kidney protection of canagliflozin in DKD, irrespective of diabetes duration or body mass index."
+    },
+    {
+      "t": "h3",
+      "pl": "DAPA-CKD i EMPA-KIDNEY",
+      "en": "DAPA-CKD and EMPA-KIDNEY"
+    },
+    {
+      "t": "p",
+      "pl": "Ponieważ nefroprotekcyjne działanie inhibitorów SGLT2 **nie zależy od obniżenia glikemii**, do badań DAPA-CKD i EMPA-KIDNEY włączano osoby zarówno z cukrzycą, jak i bez niej (tab. 1).",
+      "en": "Given that the kidney-protective effects of SGLT2 inhibitors are independent of glucose lowering, DAPA-CKD and EMPA-KIDNEY have included participants both with and without diabetes mellitus (Table 1, Fig. 2)."
+    },
+    {
+      "t": "p",
+      "pl": "W DAPA-CKD wśród 4304 uczestników (67,5% z cukrzycą typu 2 i 15,3% ze stanem przedcukrzycowym na początku) średni eGFR wynosił 43,1 ml/min/1,73 m², a mediana UACR 949 mg/g. Dapagliflozyna zmniejszyła ryzyko złożonego pierwszorzędowego punktu końcowego (utrzymujący się spadek eGFR o ≥ 50%, ESKD albo zgon z przyczyn nerkowych lub sercowo-naczyniowych) o **39%** w porównaniu z placebo. Zmniejszyła też drugorzędowy złożony nerkowy punkt końcowy (utrzymujący się spadek eGFR o ≥ 50%, ESKD lub zgon z przyczyn nerkowych) o 44%. Korzyści były spójne niezależnie od wyjściowej obecności cukrzycy i stanu glikemii. Co istotne, spowolnienie spadku eGFR (nachylenie krzywej eGFR) i zmniejszenie UACR były wyraźniejsze u osób z cukrzycą typu 2, co sugeruje dodatkowe mechanizmy ochrony nerek poza poprawą hemodynamiki i zmniejszeniem albuminurii. Zaplanowane i post hoc analizy potwierdziły spójny efekt dapagliflozyny we wszystkich kategoriach ryzyka KDIGO.",
+      "en": "In DAPA-CKD, among 4,304 participants (67.5% with type 2 diabetes mellitus and 15.3% with prediabetes at baseline), the mean eGFR was 43.1 mL/min/1.73 m² and the median UACR was 949 mg/g. Dapagliflozin reduced the primary composite outcome (sustained ≥50% eGFR decline, ESKD, or death from renal or cardiovascular causes) by 39% compared to placebo. It also reduced a secondary kidney composite outcome (sustained ≥50% eGFR decline, ESKD, or renal death) by 44%. These benefits were consistent regardless of baseline diabetes or glycemic status. Notably, reductions in eGFR slope and UACR were more pronounced in people with type 2 diabetes mellitus, suggesting additional kidney-protective mechanisms beyond hemodynamic improvements and albuminuria reduction. Prespecified and post hoc analyses confirmed the consistent effects of dapagliflozin across kidney disease: improving global outcomes (KDIGO) risk categories."
+    },
+    {
+      "t": "p",
+      "pl": "EMPA-KIDNEY objęło większy odsetek osób bez cukrzycy oraz chorych z niższym średnim eGFR (37,3 ml/min/1,73 m²) i niższą medianą UACR (329 mg/g) niż DAPA-CKD. Wśród 6609 uczestników 46% miało cukrzycę (96,4% z nich – typu 2), a ok. 31% – DKD. Empagliflozyna zmniejszyła ryzyko pierwszorzędowego punktu końcowego (progresja choroby nerek lub zgon sercowo-naczyniowy) o **28%** w porównaniu z placebo. Podobne korzyści dotyczyły samej progresji choroby nerek oraz złożonego punktu ESKD lub zgonu sercowo-naczyniowego. Efekty były spójne niezależnie od obecności cukrzycy, przyczyny choroby nerek i wyjściowego eGFR. Ważne, że empagliflozyna spowalniała postęp choroby nerek także u osób z minimalną albuminurią.",
+      "en": "The EMPA-KIDNEY trial enrolled a larger proportion of participants without diabetes mellitus and included individuals with lower mean eGFR (37.3 mL/min/1.73 m²) and median UACR (329 mg/g) compared to DAPA-CKD. Among 6,609 participants, 46% had diabetes (96.4% with type 2 diabetes mellitus), and approximately 31% had DKD. Empagliflozin reduced the primary outcome (kidney disease progression or cardiovascular death) by 28% compared with placebo. Similar benefits were observed for kidney disease progression alone and for a composite of ESKD and cardiovascular death. These effects were consistent regardless of diabetes status, underlying kidney disease, or baseline eGFR. Importantly, empagliflozin also slowed kidney disease progression in participants with minimal albuminuria."
+    },
+    {
+      "t": "p",
+      "pl": "Zarówno DAPA-CKD, jak i EMPA-KIDNEY wykazały znaczną ochronę nerek niezależnie od obecności cukrzycy. Wielkość długoterminowego zachowania eGFR i bezwzględne zmniejszenie ryzyka zdarzeń nerkowych wydawały się jednak **większe u osób z cukrzycą**. W EMPA-KIDNEY zaplanowana analiza podgrup wykazała mniejsze względne zmniejszenie ryzyka u osób z mniejszą wyjściową albuminurią – prawdopodobnie z powodu mniejszej liczby zdarzeń. Jest to zgodne z wynikami CANVAS, CREDENCE i DAPA-CKD, w których bezwzględne zachowanie eGFR było większe u osób z większą wyjściową albuminurią. Mimo to empagliflozyna konsekwentnie spowalniała spadek eGFR w porównaniu z placebo we wszystkich podgrupach. Potrzebne są dalsze badania, czy inhibitory SGLT2 mogą istotnie opóźniać postęp choroby nerek u osób z DKD bez albuminurii lub bez białkomoczu.",
+      "en": "Both DAPA-CKD and EMPA-KIDNEY demonstrated substantial kidney protection irrespective of diabetes status. However, the magnitude of long-term eGFR preservation and absolute risk reduction in kidney outcomes appeared greater in individuals with diabetes mellitus. In EMPA-KIDNEY, a prespecified subgroup analysis showed smaller relative risk reductions among participants with lower baseline albuminuria, likely due to a lower event rate. This pattern aligns with findings from CANVAS, CREDENCE, and DAPA-CKD, in which greater absolute eGFR preservation was noted in participants with higher baseline albuminuria. Nevertheless, empagliflozin consistently slowed eGFR decline compared with placebo across all subgroups. Additional studies are needed to determine whether SGLT2 inhibitors can meaningfully delay kidney disease progression in people with non-albuminuric or non-proteinuric DKD."
+    },
+    {
+      "t": "h",
+      "pl": "Agoniści receptora GLP-1 w DKD",
+      "en": "GLP-1 receptor agonists in DKD"
+    },
+    {
+      "t": "h3",
+      "pl": "Mechanizmy działania",
+      "en": "Mechanisms of action"
+    },
+    {
+      "t": "p",
+      "pl": "Agoniści receptora GLP-1 obniżają glikemię głównie przez pobudzanie wydzielania insuliny i somatostatyny oraz hamowanie wydzielania glukagonu w wyspach trzustki. Ponadto sprzyjają utracie masy ciała, obniżają ciśnienie tętnicze i poprawiają poposiłkowy profil lipidowy.",
+      "en": "GLP-1 receptor agonists lower blood glucose levels primarily by stimulating insulin and somatostatin secretion and suppressing glucagon release from pancreatic islets, thereby improving glycemic control. In addition, they promote weight loss, reduce blood pressure, and improve postprandial lipid profiles."
+    },
+    {
+      "t": "p",
+      "pl": "W nerce receptory GLP-1 występują głównie na komórkach mięśni gładkich **tętniczki doprowadzającej**. Ich pobudzenie doraźnie zwiększa przepływ nerkowy i przesączanie kłębuszkowe przez rozszerzenie naczyń zależne od tlenku azotu. Co ciekawe, u osób z cukrzycą typu 2, które często mają hiperfiltrację kłębuszkową, agoniści GLP-1 stabilizują lub nieznacznie zmniejszają eGFR – efekt przypominający początkowy spadek obserwowany przy inhibitorach RAA i SGLT2. Nie zmieniają jednak istotnie długoterminowej trajektorii eGFR. Leki krótko działające mogą wywoływać przemijającą natriurezę, która słabnie przy dalszym stosowaniu.",
+      "en": "In the kidney, GLP-1 receptors are predominantly expressed on vascular smooth muscle cells of the afferent arteriole. Their activation acutely increases renal blood flow and glomerular filtration rate via nitric oxide-mediated vasodilation. Interestingly, in people with type 2 diabetes mellitus, who often exhibit glomerular hyperfiltration, GLP-1 receptor agonists stabilize or modestly reduce eGFR, an effect reminiscent of the initial declines observed with RAAS and SGLT2 inhibitors. However, they dose not substantially alter long-term eGFR trajectories. Short-acting agents may induce transient natriuresis, though this effect diminishes with continued use."
+    },
+    {
+      "t": "p",
+      "pl": "Agoniści GLP-1 działają też przeciwutleniająco, przeciwzapalnie i przeciwwłóknieniowo – hamują szlaki prozapalne (np. czynnik jądrowy κB), cytokiny (np. transformujący czynnik wzrostu β) i proliferację limfocytów T. Badania przedkliniczne sugerują, że te właściwości łagodzą zapalenie i włóknienie nerek, opóźniając narastanie albuminurii. Pojawiające się dane kliniczne to potwierdzają, choć mechanizmy nie są w pełni wyjaśnione.",
+      "en": "GLP-1 receptor agonists also exert antioxidant, anti-inflammatory, and antifibrotic effects by downregulating pro-inflammatory pathways (e.g., nuclear factor-κB), cytokines (e.g., transforming growth factor β), and T-cell proliferation. Preclinical studies suggest that these properties attenuate kidney inflammation and fibrosis, thus delaying the progression of albuminuria. Emerging clinical evidence supports these findings, although the underlying mechanisms remain to be fully elucidated."
+    },
+    {
+      "t": "h3",
+      "pl": "Dane kliniczne: kluczowe badania i wyniki",
+      "en": "Clinical evidence: key trials and outcomes"
+    },
+    {
+      "t": "p",
+      "pl": "Agoniści receptora GLP-1 wykazali korzyści nerkowe w badaniach bezpieczeństwa sercowo-naczyniowego, głównie przez **zmniejszenie pojawiania się i narastania albuminurii**. Analizy post hoc badań **LEADER** (liraglutyd) i **SUSTAIN-6** (semaglutyd) pokazały, że oba leki istotnie zmniejszały albuminurię i spowalniały spadek eGFR u osób z cukrzycą typu 2, zwłaszcza przy wyjściowym eGFR < 60 ml/min/1,73 m² lub istniejącej albuminurii. Analizy mediacji sugerowały, że efekty te częściowo wynikały z poprawy hemoglobiny glikowanej (HbA1c; 25–26%) i skurczowego ciśnienia tętniczego (9–22%), co przemawia za bezpośrednimi i pośrednimi mechanizmami ochrony nerek. Eksploracyjna analiza badania **REWIND** (dulaglutyd) wykazała zmniejszenie o 15% złożonego nerkowego punktu końcowego (nowa makroalbuminuria, utrzymujący się spadek eGFR o ≥ 30% lub przewlekłe leczenie nerkozastępcze), głównie dzięki rzadszej makroalbuminurii.",
+      "en": "GLP-1 receptor agonists have shown kidney benefits in cardiovascular safety trials, primarily by reducing the onset and progression of albuminuria. Post hoc analyses from the Liraglutide Effect and Action in Diabetes: Evaluation of Cardiovascular Outcome Results (LEADER) and Trial to Evaluate Cardiovascular and Other Long-Term Outcomes With Semaglutide in Subjects With Type 2 Diabetes (SUSTAIN-6) trials demonstrated that liraglutide and semaglutide significantly reduced albuminuria and slowed eGFR decline in people with type 2 diabetes mellitus, especially those with baseline eGFR <60 mL/min/1.73 m² or preexisting albuminuria. Mediation analyses suggested that these effects were partly attributable to improvements in glycosylated hemoglobin (HbA1c; 25%–26%) and systolic blood pressure (9%–22%), supporting both direct and indirect mechanisms of kidney protection. In addition, an exploratory analysis from the Researching Cardiovascular Events With a Weekly Incretin in Diabetes (REWIND) trial showed a 15% reduction in a composite kidney outcome (new-onset macroalbuminuria, sustained ≥30% eGFR decline, or chronic renal replacement therapy [RRT]), predominantly driven by reductions in macroalbuminuria."
+    },
+    {
+      "t": "p",
+      "pl": "Badanie **AMPLITUDE-O** oceniało efpeglenatyd u osób z cukrzycą typu 2 oraz ChSN lub PChN. Wykazało zmniejszenie o 32% drugorzędowego złożonego nerkowego punktu końcowego, obejmującego nową makroalbuminurię, wzrost UACR o > 30%, utrzymujący się spadek eGFR o > 40%, utrzymujący się eGFR < 15 ml/min/1,73 m² lub konieczność leczenia nerkozastępczego trwającego > 30 dni. Spośród 4076 uczestników 80% otrzymywało ACEI, ARB lub inhibitory receptora angiotensyny i neprylizyny, a 15,2% – inhibitory SGLT2. Działanie nefroprotekcyjne i zmniejszenie UACR obserwowano **niezależnie od jednoczesnego stosowania inhibitora SGLT2**. Najnowsza metaanaliza badań z randomizacją (RCT), obejmująca AMPLITUDE-O i sześciu agonistów GLP-1 (liksysenatyd, liraglutyd, semaglutyd podskórny, eksenatyd, dulaglutyd i efpeglenatyd), wykazała zmniejszenie o **21%** złożonego nerkowego punktu końcowego (makroalbuminuria, podwojenie kreatyniny lub spadek eGFR o ≥ 40%, leczenie nerkozastępcze lub zgon z powodu choroby nerek), co odpowiada liczbie chorych, których trzeba leczyć (NNT), równej **47**.",
+      "en": "The Cardiovascular and Renal Outcomes With Efpeglenatide in Type 2 Diabetes (AMPLITUDE-O) trial evaluated efpeglenatide in people with type 2 diabetes mellitus and either CVD or CKD. The study demonstrated a 32% reduction in a secondary composite kidney outcome, which included incident macroalbuminuria, >30% increase in UACR, sustained >40% decline in eGFR, sustained eGFR <15 mL/min/1.73 m², or the need for RRT lasting >30 days. Among the 4,076 participants, 80% were receiving ACE inhibitors, ARBs, or angiotensin receptor-neprilysin inhibitors, and 15.2% were on SGLT2 inhibitors. Notably, kidney-protective effects and reductions in UACR were observed regardless of concomitant SGLT2 inhibitor use. A recent meta-analysis of randomized controlled trials (RCTs), including AMPLITUDE-O, examining six GLP-1 receptor agonists (lixisenatide, liraglutide, subcutaneous semaglutide, exenatide, dulaglutide, and efpeglenatide) reported a 21% reduction in a composite kidney outcome (macroalbuminuria, doubling of serum creatinine or ≥40% eGFR decline, RRT, or death from kidney disease), corresponding to a number needed to treat of 47."
+    },
+    {
+      "t": "h3",
+      "pl": "FLOW",
+      "en": "FLOW"
+    },
+    {
+      "t": "p",
+      "pl": "Badanie **FLOW** to pierwsze badanie z nerkowym pierwszorzędowym punktem końcowym zaprojektowane specjalnie do oceny agonisty receptora GLP-1 (semaglutyd podskórnie raz w tygodniu) u osób z cukrzycą typu 2 i PChN o dużym ryzyku progresji (tab. 1). Kryterium PChN był eGFR 50–75 ml/min/1,73 m² z UACR 300–5000 mg/g albo eGFR od 25 do < 50 ml/min/1,73 m² z UACR 100–5000 mg/g. Na początku 75,3% z 3533 uczestników przyjmowało ACEI lub ARB, a 15,6% – inhibitory SGLT2. W ciągu mediany obserwacji 3,4 roku semaglutyd zmniejszył ryzyko pierwszorzędowego punktu końcowego (niewydolność nerek [rozpoczęcie przewlekłego leczenia nerkozastępczego, przeszczepienie nerki lub utrzymujący się GFR < 15 ml/min/1,73 m²], utrzymujący się spadek eGFR o ≥ 50% albo zgon z przyczyn nerkowych lub sercowo-naczyniowych) o **24%** w porównaniu z placebo. Korzyści były spójne w zaplanowanych podgrupach, także u osób przyjmujących jednocześnie inhibitory SGLT2 (p dla interakcji = 0,109). Semaglutyd istotnie zmniejszył też nerkową składową pierwszorzędowego punktu końcowego i spowolnił roczne tempo spadku eGFR.",
+      "en": "The Evaluate Renal Function With Semaglutide Once Weekly (FLOW) trial is the first dedicated kidney outcome study specifically designed to assess the effect of a GLP-1 receptor agonist (once-weekly subcutaneous semaglutide) in people with type 2 diabetes mellitus and CKD at high-risk of progression (Table 1, Fig. 2). Eligible participants had CKD defined as either an eGFR of 50–75 mL/min/1.73 m² with UACR 300–5,000 mg/g, or an eGFR of 25 to <50 mL/min/1.73 m² with UACR 100–5,000 mg/g. At baseline, 75.3% of the 3,533 participants were receiving ACE inhibitors or ARBs, and 15.6% were using SGLT2 inhibitors. Over a median follow-up of 3.4 years, semaglutide reduced the risk of the primary outcome (kidney failure [initiation of chronic RRT, kidney transplantation, or sustained GFR <15 mL/min/1.73 m²], sustained ≥50% eGFR decline, or kidney-related or cardiovascular death) by 24% compared to placebo. These benefits were consistent across prespecified subgroups, including participants on concurrent SGLT2 inhibitors (P for interaction=0.109). Semaglutide also significantly reduced the kidney-specific component of the primary outcome and slowed the annual rate of eGFR decline."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 1. Badania z nerkowymi punktami końcowymi: inhibitory SGLT2 i agonista receptora GLP-1 u osób z PChN i cukrzycą",
+      "head": [
+        "",
+        "CREDENCE (2019)",
+        "DAPA-CKD (2020)",
+        "EMPA-KIDNEY (2022)",
+        "FLOW (2024)"
+      ],
+      "rows": [
+        [
+          "Lek",
+          "Kanagliflozyna",
+          "Dapagliflozyna",
+          "Empagliflozyna",
+          "Semaglutyd"
+        ],
+        [
+          "Mechanizm",
+          "Inhibitor SGLT2",
+          "Inhibitor SGLT2",
+          "Inhibitor SGLT2",
+          "Agonista receptora GLP-1"
+        ],
+        [
+          "Liczba uczestników",
+          "4401",
+          "4304",
+          "6609",
+          "3533"
+        ],
+        [
+          "Kobiety",
+          "1494 (33,9)",
+          "1425 (33,1)",
+          "2192 (33,2)",
+          "1069 (30,3)"
+        ],
+        [
+          "Wiek, lata",
+          "63,0 ± 9,2",
+          "61,8 ± 12,1",
+          "63,8 ± 13,9",
+          "66,6 ± 9,0"
+        ],
+        [
+          "Główne kryteria włączenia",
+          "Cukrzyca typu 2 (HbA1c 6,5–12,0%); eGFR 30–< 90 i UACR > 300–5000",
+          "eGFR 25–75 i UACR 200–5000",
+          "eGFR 45–< 90 i UACR ≥ 200 albo eGFR 20–< 45",
+          "Cukrzyca typu 2 (HbA1c ≤ 10%); eGFR 50–75 i UACR > 300–< 5000 albo eGFR 25–< 50 i UACR > 100–< 5000"
+        ],
+        [
+          "Cukrzyca",
+          "4401 (100)",
+          "2906 (67,5)",
+          "3040 (46,0)",
+          "3533 (100)"
+        ],
+        [
+          "HbA1c, %",
+          "8,3 ± 1,3",
+          "7,1 ± 1,7",
+          "6,3 ± 1,2",
+          "7,8 ± 1,3"
+        ],
+        [
+          "BMI, kg/m²",
+          "31,3 ± 6,2",
+          "29,5 ± 6,2",
+          "29,7 ± 6,8",
+          "32,0 ± 6,3"
+        ],
+        [
+          "eGFR, ml/min/1,73 m²",
+          "56,2 ± 18,2",
+          "43,1 ± 12,4",
+          "37,3 ± 14,5",
+          "47,0 ± 15,2"
+        ],
+        [
+          "UACR (mg/g), mediana",
+          "927",
+          "949",
+          "329",
+          "568"
+        ],
+        [
+          "Inhibitor RAA",
+          "4395 (99,9)",
+          "4224 (98,1)",
+          "5628 (85,2)",
+          "3367 (95,3)"
+        ],
+        [
+          "Czas leczenia, lata",
+          "2,6",
+          "2,4",
+          "2,0",
+          "3,4"
+        ],
+        [
+          "Pierwszorzędowy punkt końcowy",
+          "ESKD, podwojenie kreatyniny lub zgon nerkowy albo sercowo-naczyniowy",
+          "Utrzymujący się spadek eGFR o ≥ 50%, ESKD lub zgon nerkowy albo sercowo-naczyniowy",
+          "Progresja choroby nerek (ESKD, utrzymujący się eGFR < 10, utrzymujący się spadek eGFR o ≥ 40% lub zgon nerkowy) albo zgon sercowo-naczyniowy",
+          "Niewydolność nerek, utrzymujący się spadek eGFR o ≥ 50% lub zgon nerkowy albo sercowo-naczyniowy"
+        ],
+        [
+          "Wynik, HR (95% PU)",
+          "0,70 (0,59–0,82)",
+          "0,61 (0,51–0,72)",
+          "0,72 (0,64–0,82)",
+          "0,76 (0,66–0,88)"
+        ],
+        [
+          "NNT (95% PU)",
+          "22 (15–38)",
+          "19 (15–27)",
+          "28 (19–53)",
+          "20 (14–40)"
+        ],
+        [
+          "Różnica nachylenia eGFR, ml/min/1,73 m²/rok (95% PU)ᵃ",
+          "1,52 (1,11–1,93)",
+          "0,93 (0,61–1,25)",
+          "0,75 (0,54–0,96)",
+          "1,16 (0,86–1,47)"
+        ],
+        [
+          "Różnica zmniejszenia UACR, % (95% PU)ᵃ",
+          "31 (26–35)",
+          "29 (25–33)",
+          "19 (15–23)",
+          "32 (25–38)"
+        ]
+      ],
+      "note": "Wartości: liczba (%), średnia ± odchylenie standardowe lub oszacowanie (95% PU). eGFR w ml/min/1,73 m², UACR w mg/g. ᵃ Na korzyść inhibitora SGLT2 lub agonisty receptora GLP-1 względem placebo. HR – hazard względny; PU – przedział ufności; NNT – liczba chorych, których trzeba leczyć."
+    },
+    {
+      "t": "h",
+      "pl": "Skuteczność porównawcza w DKD",
+      "en": "Comparative effectiveness in DKD"
+    },
+    {
+      "t": "h3",
+      "pl": "Sieciowe metaanalizy RCT",
+      "en": "Network meta-analyses of RCTs"
+    },
+    {
+      "t": "p",
+      "pl": "Obecnie **nie ma RCT bezpośrednio porównujących** inhibitory SGLT2 z agonistami receptora GLP-1 pod względem punktów końcowych nerkowych w DKD. Kilka sieciowych metaanaliz dostarczyło jednak porównań pośrednich u osób z cukrzycą typu 2 o różnym profilu ryzyka sercowo-naczyniowego i nerkowego.",
+      "en": "Currently, no RCTs have directly compared SGLT2 inhibitors with GLP-1 receptor agonists for kidney outcomes in DKD. However, several network meta-analyses have provided indirect comparisons in people with type 2 diabetes mellitus across a range of cardiovascular and kidney risk profiles."
+    },
+    {
+      "t": "p",
+      "pl": "Obszerna sieciowa metaanaliza 31 badań z udziałem 98 234 osób z cukrzycą typu 2, otrzymujących różne leki przeciwcukrzycowe, wykazała, że obie grupy istotnie zmniejszają ryzyko niewydolności nerek (eGFR < 15 ml/min/1,73 m² lub leczenie nerkozastępcze) w porównaniu z placebo, bez istotnych różnic między inhibitorami SGLT2 a agonistami GLP-1 w bezwzględnym zmniejszeniu ryzyka. Natomiast odrębna analiza 32 949 osób z cukrzycą typu 2 i PChN, ograniczona do badań z placebo dotyczących jednej z tych grup, wykazała o **21% większe** zmniejszenie złożonego nerkowego punktu końcowego (ESKD, pogorszenie czynności nerek, albuminuria oraz zgon nerkowy lub sercowo-naczyniowy) przy inhibitorach SGLT2 niż przy agonistach GLP-1. Kolejna sieciowa metaanaliza również wskazywała na przewagę inhibitorów SGLT2 nad agonistami GLP-1 w punktach nerkowych, niezależnie od wyjściowej albuminurii.",
+      "en": "A comprehensive network meta-analysis of 31 trials involving 98,234 participants with type 2 diabetes mellitus receiving various glucose-lowering therapies showed that both drug classes significantly reduced the risk of kidney failure (eGFR <15 mL/min/1.73 m² or RRT) compared to placebo. However, no significant differences were observed between SGLT2 inhibitors and GLP-1 receptor agonists in absolute risk reductions for kidney failure. In contrast, a separate analysis involving 32,949 individuals with type 2 diabetes mellitus and CKD, restricted to placebo-controlled trials of either SGLT2 inhibitors or GLP-1 receptor agonists, reported a 21% greater reduction in a composite kidney outcome (ESKD, decline in kidney function, albuminuria, and renal or cardiovascular death) with SGLT2 inhibitors compared to GLP-1 receptor agonists. Another network meta-analysis also suggested the superiority of SGLT2 inhibitors over GLP-1 receptor agonists for kidney outcomes, independent of baseline albuminuria status."
+    },
+    {
+      "t": "h3",
+      "pl": "Badania obserwacyjne",
+      "en": "Observational studies"
+    },
+    {
+      "t": "p",
+      "pl": "Badania obserwacyjne dały niejednoznaczne wyniki. W dużej kohorcie PCORnet inhibitory SGLT2 i agoniści GLP-1 były porównywalnie skuteczne wobec złożonego nerkowego punktu końcowego (utrzymujący się spadek eGFR o ≥ 40%, ESKD lub zgon). Podobnie emulacja badania docelowego (ang. _target trial emulation_) na amerykańskich bazach danych nie wykazała istotnej różnicy między grupami w złożonym punkcie: spadek eGFR o > 50%, ESKD lub zgon z dowolnej przyczyny. Wyjściowe eGFR i UACR w tych badaniach wskazują, że uczestnicy w większości nie mieli dużego ryzyka progresji PChN. Natomiast wieloośrodkowe retrospektywne badanie kohortowe w populacji o większym ryzyku (23% z PChN) wykazało wolniejszy spadek eGFR oraz mniejsze ryzyko progresji PChN i podwojenia kreatyniny u stosujących inhibitory SGLT2 niż u stosujących agonistów GLP-1 – bez istotnej różnicy w albuminurii.",
+      "en": "Observational studies have produced mixed results. In a large PCORnet cohort study, SGLT2 inhibitors and GLP-1 receptor agonists showed comparable effectiveness for a composite kidney outcome, including sustained ≥40% eGFR decline, ESKD, or mortality. Similarly, a target trial emulation using U.S. healthcare databases found no significant difference between the two classes in a composite kidney outcome of >50% eGFR decline, ESKD, or all-cause mortality. Baseline eGFR and UACR values in these studies suggest that participants were not predominantly at high-risk for CKD progression. In contrast, a multicenter retrospective cohort study, including a higher-risk population (23% with CKD) reported slower eGFR decline and lower risks of CKD progression and doubling of serum creatinine among SGLT2 inhibitor users compared with GLP-1 receptor agonist users. Notably, no significant difference in albuminuria was observed."
+    },
+    {
+      "t": "p",
+      "pl": "Ogólnie porównania pośrednie sugerują, że inhibitory SGLT2 mogą **lepiej chronić eGFR** niż agoniści GLP-1 w szerszej populacji osób z cukrzycą typu 2 i PChN. Potwierdzenie tego w różnych sytuacjach klinicznych wymaga jednak badań bezpośrednio porównujących oba leki.",
+      "en": "Overall, indirect comparisons suggest that SGLT2 inhibitors may offer greater preservation of eGFR than GLP-1 receptor agonists in a broader population of people with type 2 diabetes mellitus and CKD. However, direct head-to-head trials are needed to confirm these findings across diverse clinical settings."
+    },
+    {
+      "t": "h",
+      "pl": "Wskazówki dla praktyki klinicznej",
+      "en": "Clinical practice considerations"
+    },
+    {
+      "t": "h3",
+      "pl": "Profil sercowo-nerkowo-metaboliczny",
+      "en": "Cardiovascular-kidney-metabolic traits"
+    },
+    {
+      "t": "p",
+      "pl": "Wybór między inhibitorem SGLT2 a agonistą receptora GLP-1 w DKD powinien opierać się na całościowej ocenie zdrowia sercowo-nerkowo-metabolicznego (ang. _cardiovascular-kidney-metabolic_, CKM). Aktualne wytyczne zalecają **każdą z tych grup** u osób z cukrzycą typu 2 i rozpoznaną ASCVD, dużym ryzykiem sercowo-naczyniowym, NS lub PChN. O wyborze mogą jednak decydować konkretne sytuacje: **inhibitory SGLT2 są preferowane przy NS lub dużym ryzyku NS**, a **agoniści GLP-1 – gdy potrzebna jest znaczna utrata masy ciała, zmniejszenie ryzyka ASCVD, leczenie PChN** albo gdy priorytetem jest ograniczenie stłuszczeniowej choroby wątroby związanej z dysfunkcją metaboliczną (MASLD) lub stłuszczeniowego zapalenia wątroby.",
+      "en": "The choice between SGLT2 inhibitors and GLP-1 receptor agonists for managing DKD should be guided by a comprehensive assessment of an individual’s cardiovascular-kidney-metabolic (CKM) health. Current guidelines recommend either class for people with type 2 diabetes mellitus and established ASCVD, high cardiovascular risk, HF, or CKD. However, specific clinical contexts may inform treatment selection. SGLT2 inhibitors are preferred in people with HF or at high-risk for HF, whereas GLP-1 receptor agonists are favored for those requiring significant weight loss, ASCVD risk reduction, CKD management, or in whom mitigation of metabolic dysfunction-associated steatotic liver disease (MASLD) or steatohepatitis is a clinical priority."
+    },
+    {
+      "t": "p",
+      "pl": "Inhibitory SGLT2 przynoszą duże korzyści osobom z cukrzycą typu 2 i rozpoznaną NS lub zwiększonym ryzykiem NS. PChN i NS często współistnieją i wzajemnie się nasilają: PChN zwiększa ryzyko NS, a NS przyspiesza pogarszanie czynności nerek. Inhibitory SGLT2 łagodzą też **niedokrwistość** i **hiperkaliemię** – częste powikłania PChN i NS. W niedawnym RCT ertugliflozyna poprawiła globalne odkształcenie podłużne lewej komory u osób z cukrzycą typu 2 i stanem przed-NS (ang. _pre-HF_), co wiązało się ze zwiększeniem stężenia ACE2 i angiotensyny (1–7) – to możliwy mechanizm. Na tej podstawie leczenie zgodne z wytycznymi zaleca obecnie inhibitory SGLT2 u osób z cukrzycą typu 2 zagrożonych NS, ze stanem przed-NS lub z rozpoznaną NS.",
+      "en": "SGLT2 inhibitors provide substantial benefits for people with type 2 diabetes mellitus and either established HF or elevated HF risk. CKD and HF commonly coexist and exacerbate each other, as CKD increases the risk of HF, while HF accelerates kidney function decline. Notably, SGLT2 inhibitors improve anemia and hyperkalemia, both prevalent complications in CKD and HF. In a recent RCT, ertugliflozin improved left ventricular global longitudinal strain in people with type 2 diabetes mellitus and pre-HF, effects associated with increased ACE2 and angiotensin (1–7) levels, suggesting a potential underlying mechanisms. Based on such findings, guideline-directed medical therapy currently recommends SGLT2 inhibitors for people with type 2 diabetes mellitus who are at risk for HF, have pre-HF, or have established HF."
+    },
+    {
+      "t": "p",
+      "pl": "Agoniści receptora GLP-1 są szczególnie korzystni u osób, które potrzebują znacznej utraty masy ciała i poprawy metabolicznej. Badanie **STEP-HFpEF DM** wykazało, że semaglutyd istotnie zmniejszał masę ciała oraz łagodził objawy i ograniczenia fizyczne związane z NS u osób z otyłością, NS z zachowaną frakcją wyrzutową (HFpEF) i cukrzycą typu 2. Korzyści nie zależały od wyjściowej HbA1c i nie wiązały się ze zwiększonym ryzykiem hipoglikemii. Mechanizmy nie są w pełni poznane; wśród możliwych wymienia się zmniejszenie stężenia N-końcowego fragmentu propeptydu natriuretycznego typu B (NT-proBNP), korzystną przebudowę serca i działanie przeciwzapalne. Agoniści GLP-1 są też obiecujący u osób z MASLD – częstą przewlekłą chorobą wątroby, zwiększającą ryzyko cukrzycy typu 2, PChN i innych powikłań kardiometabolicznych. Trwające badania oceniają ich korzyści u osób z cukrzycą typu 2 oraz PChN lub MASLD.",
+      "en": "GLP-1 receptor agonists are particularly beneficial for individuals requiring significant weight loss and metabolic improvements. The Semaglutide Treatment Effect in People with Obesity and Heart Failure with Preserved Ejection Fraction and Diabetes Mellitus (STEP-HFpEF DM) trial demonstrated that semaglutide significantly reduced body weight and improved HF-related symptoms and physical limitations in people with obesity-related HF with preserved ejection fraction and type 2 diabetes mellitus. These benefits were independent of baseline HbA1c and occurred without an increased risk of hypoglycemia. Although the underlying mechanisms are not fully understood, proposed contributors include reductions in N-terminal pro–B-type natriuretic peptide levels, improvements in cardiac remodeling, and anti-inflammatory effects. GLP-1 receptors also hold promise for people with MASLD, a common chronic liver disease linked to increased risk of type 2 diabetes mellitus, CKD, or other cardiometabolic complications. Ongoing trials are evaluating their potential benefits in populations with type 2 diabetes mellitus and either CKD or MASLD."
+    },
+    {
+      "t": "h3",
+      "pl": "Bezpieczeństwo i ograniczenia",
+      "en": "Safety and limitations"
+    },
+    {
+      "t": "p",
+      "pl": "Inhibitory SGLT2 są zwykle dobrze tolerowane, ale zwiększają ryzyko **zakażeń narządów płciowych** i – rzadko – **euglikemicznej kwasicy ketonowej**. Po rozpoczęciu leczenia często występuje **początkowy spadek eGFR**, który zwykle stabilizuje się z czasem i przyczynia się do długoterminowego zachowania czynności nerek. Metaanaliza RCT i badań kohortowych wykazała, że inhibitory SGLT2 **zmniejszają ryzyko AKI** w różnych profilach ryzyka sercowo-naczyniowego, a w ostrej chorobie nerek wiążą się z mniejszą śmiertelnością, rzadszymi poważnymi niepożądanymi zdarzeniami nerkowymi i MACE. Co ważne, choć ich działanie hipoglikemizujące słabnie w zaawansowanej PChN, **korzyści sercowo-naczyniowe i nerkowe pozostają**. Konieczny jest jednak staranny dobór chorych i stałe monitorowanie, by ograniczyć możliwe ryzyko.",
+      "en": "SGLT2 inhibitors are generally well tolerated but are associated with an increased risk of genital infections and, rarely, euglycemic diabetic ketoacidosis. An initial decline in eGFR is common after treatment initiation but typically stabilizes over time, contributing to long-term preservation of kidney function. A meta-analysis of RCTs and cohort studies showed that SGLT2 inhibitors reduce the risk of AKI across diverse cardiovascular risk profiles, and are associated with lower mortality, major adverse kidney events, and MACE in acute kidney disease. Importantly, although their glucose-lowering efficacy diminishes in advanced CKD, cardiovascular and kidney benefits remain preserved. Nevertheless, careful patient selection and ongoing monitoring are essential to mitigate potential risks."
+    },
+    {
+      "t": "p",
+      "pl": "Agoniści receptora GLP-1 często wywołują **działania niepożądane ze strony przewodu pokarmowego**, które u części osób mogą prowadzić do odwodnienia. Analiza post hoc badań semaglutydu nie wykazała jednak większego ryzyka nerkowych zdarzeń niepożądanych niż przy lekach porównawczych. Badanie FLOW pokazało ponadto, że semaglutyd zmniejszał ryzyko sercowo-naczyniowe niezależnie od wyjściowego zaawansowania PChN. Względy praktyczne to koszt i droga podania – większość preparatów podaje się we wstrzyknięciach, choć pojawiają się postacie doustne. W amerykańskim badaniu kohortowym **64,1%** osób z cukrzycą typu 2 przerwało leczenie agonistą GLP-1 w ciągu 2 lat; sprzyjały temu starszy wiek, niski dochód, działania niepożądane z przewodu pokarmowego i niewystarczająca utrata masy ciała. Korzyści metaboliczne często słabną po odstawieniu leku, co podkreśla znaczenie długoterminowego planowania leczenia.",
+      "en": "GLP-1 receptor agonists are commonly associated with gastrointestinal adverse events, which may lead to dehydration in some people. However, a post hoc analysis of semaglutide trials found no increased risk of kidney-related adverse events compared with active comparators. The FLOW trial further demonstrated that semaglutide reduced cardiovascular risk regardless of baseline CKD severity. Practical considerations include cost and route of administration, as most formulations are injectable, although oral preparations are emerging. In a U.S. cohort study, the 2-year discontinuation rate for GLP-1 receptor agonists was 64.1% among people with type 2 diabetes mellitus, driven by factors such as older age, low income, gastrointestinal adverse events, and insufficient weight loss. Notably, metabolic benefits often diminish after treatment discontinuation, underscoring the importance of long-term planning in therapeutic decision-making."
+    },
+    {
+      "t": "h",
+      "pl": "Perspektywy",
+      "en": "Future perspectives"
+    },
+    {
+      "t": "h3",
+      "pl": "Wyniki odległe",
+      "en": "Long-term outcomes"
+    },
+    {
+      "t": "p",
+      "pl": "Choć mocne dane potwierdzają nefroprotekcyjne działanie inhibitorów SGLT2 i agonistów GLP-1, **trwałość tych korzyści w długim okresie pozostaje niepewna** (tab. 2). Większość dużych badań miała stosunkowo krótką obserwację (zwykle 2–4 lata), a utrzymanie skuteczności po tym okresie nie zostało w pełni potwierdzone.",
+      "en": "While strong evidence supports the kidney-protective effects of both SGLT2 inhibitors and GLP-1 receptor agonists, the long-term durability of these benefits remains uncertain (Table 2). Most large-scale trials have had relatively short follow-up periods (typically 2 to 4 years), and the sustained efficacy of these therapies beyond this timeframe has not been fully established."
+    },
+    {
+      "t": "p",
+      "pl": "Dane z obserwacji po zakończeniu EMPA-KIDNEY sugerują, że korzyści sercowo-nerkowe mogą utrzymywać się **do 1 roku po odstawieniu** leku, co podkreśla znaczenie kontynuacji leczenia dla długoterminowej skuteczności. Na podstawie wyników FLOW najnowsze wytyczne podniosły agonistów GLP-1 do tego samego poziomu zaleceń co inhibitory SGLT2 u osób z PChN. Badań z nerkowymi punktami końcowymi dla agonistów GLP-1 jest jednak nadal mało i potrzeba dłuższych obserwacji, by lepiej określić ich miejsce w leczeniu PChN.",
+      "en": "Post-trial follow-up data from EMPA-KIDNEY suggest that cardiorenal benefits may persisted for up to 1 year after treatment cessation, highlighting the importance of continued therapy for long-term effectiveness. Based on findings from the FLOW trial, recent guidelines have elevated GLP-1 receptor agonists to the same level of recommendation as SGLT2 inhibitors for people with CKD. However, dedicated kidney outcome trials for GLP-1 receptor agonists remain limited, and further long-term studies are needed to better define their role in CKD management."
+    },
+    {
+      "t": "h3",
+      "pl": "Leczenie skojarzone",
+      "en": "Combination therapies"
+    },
+    {
+      "t": "p",
+      "pl": "Leczenie skojarzone inhibitorem SGLT2 i agonistą GLP-1 to obiecujący sposób na wzmocnienie ochrony serca i nerek u osób z cukrzycą typu 2, zwłaszcza dużego ryzyka. Leki te działają przez odrębne, ale uzupełniające się mechanizmy, celując w kluczowe szlaki rozwoju i postępu DKD (ryc. 1). Dane z RCT pokazują, że korzyści z każdego z leków utrzymują się niezależnie od jednoczesnego stosowania drugiego, bez istotnego wzrostu ryzyka hipoglikemii ani AKI.",
+      "en": "Combination therapy with SGLT2 inhibitors and GLP-1 receptor agonists offers a promising approach to enhance cardiovascular and kidney protection in people with type 2 diabetes mellitus, particularly those at high risk. These agents exert their effects through distinct yet complementary mechanisms that target key pathways involved in the development and progression of DKD (Fig. 1). Evidence from RCTs has shown that the benefits of each agent are maintained regardless of concomitant use, without a significant increase in the risk of hypoglycemia or AKI."
+    },
+    {
+      "t": "p",
+      "pl": "Badania mechanistyczne dodatkowo uzasadniają skojarzenie. Łączne podawanie prowadzi do większego zmniejszenia albuminurii i wyraźniejszego początkowego spadku eGFR, co świadczy o obniżeniu ciśnienia wewnątrzkłębuszkowego. Badania obrazowe i transkryptomika pojedynczych komórek pokazują, że inhibitory SGLT2 poprawiają utlenowanie, a agoniści GLP-1 – perfuzję tkanki nerkowej, i że działają na różne typy komórek nerki, co stanowi biologiczną podstawę efektu addytywnego lub synergistycznego.",
+      "en": "Mechanistic studies further support the rationale for combination therapy. Co-administration leads to greater reductions in albuminuria and more pronounced initial declines in eGFR, indicative of reduced intraglomerular pressure. Imaging and single-cell transcriptomic analyses demonstrate that SGLT2 inhibitors and GLP-1 receptor agonists improve kidney tissue oxygenation and perfusion, respectively, and act on distinct kidney cell types, reinforcing a biological basis for additive or synergistic effects."
+    },
+    {
+      "t": "p",
+      "pl": "Skojarzenie to także praktyczny sposób zmniejszania resztkowego ryzyka kardiometabolicznego. Stratyfikacja według profilu CKM może pomóc wskazać osoby, które odniosą największą korzyść. W praktyce **zwykle zaczyna się od inhibitora SGLT2** (podanie doustne, szersza refundacja), a agonistę GLP-1 dodaje się później z powodu utrzymującej się hiperglikemii, nadmiernej masy ciała lub resztkowej albuminurii. Wczesne leczenie skojarzone może zwiększać początkowe koszty, ale potencjalnie zmniejsza długoterminowe wydatki dzięki rzadszym interwencjom i hospitalizacjom. Potrzebne są dalsze analizy ekonomiczne, by wspierać trwałe wdrażanie.",
+      "en": "This combination also provides a practical strategy for reducing residual cardiometabolic risk. Stratification based on CKM profiles may help identify individuals most likely to benefit. In clinical practice, SGLT2 inhibitors are often initiated first due to their oral administration and broader reimbursement, with GLP-1 receptor agonists subsequently added to address persistent hyperglycemia, excess body weight, or residual albuminuria. Although early combination therapy may increase initial costs, it has the potential to reduce long-term healthcare expenditures by lowering the need for interventions and hospitalizations. Further economic analyses are warranted to support sustainable implementation."
+    },
+    {
+      "t": "p",
+      "pl": "Poza inhibitorami SGLT2 i agonistami GLP-1 istotne działanie ochronne na serce i nerki u osób z cukrzycą typu 2 i PChN lub NS wykazał **finerenon** – niesteroidowy antagonista receptora mineralokortykoidowego. Razem z inhibitorami RAA leki te są coraz częściej uznawane za **filary leczenia DKD**. Trwające badania oceniają optymalną kolejność i skojarzenia tych leków (ryc. 2).",
+      "en": "In addition to SGLT2 inhibitors and GLP-1 receptor agonists, finerenone, a nonsteroidal mineralocorticoid receptor antagonist, has demonstrated significant cardiovascular and kidney-protective effects in people with type 2 diabetes mellitus and CKD or HF. Along with RAAS inhibitors, these therapies are increasingly regarded as foundational components of DKD management. Ongoing trials are evaluating the optimal sequencing and combination of these agents to further improve outcomes (Fig. 2)."
+    },
+    {
+      "t": "h3",
+      "pl": "Luki w wiedzy",
+      "en": "Research gaps"
+    },
+    {
+      "t": "p",
+      "pl": "Mimo znacznego postępu pozostają ważne luki: wyjaśnienie mechanizmów, znalezienie wiarygodnych czynników prognozujących odpowiedź na leczenie i określenie korzyści w populacjach niedostatecznie reprezentowanych lub wykluczanych z badań klinicznych. Ich wypełnienie ułatwi medycynę spersonalizowaną – leczenie dopasowane do indywidualnego profilu – i ostatecznie poprawi wyniki (tab. 2).",
+      "en": "Despite considerable progress, important research gaps remain. These include elucidating underlying mechanisms, identifying reliable predictors of therapeutic response, and defining benefits in populations underrepresented or excluded from clinical trials. Addressing these gaps will facilitate precision medicine by enabling treatment strategies tailored to individual profiles, ultimately improving clinical outcomes (Table 2)."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 2. Luki w wiedzy i kierunki badań nad inhibitorami SGLT2 i agonistami receptora GLP-1 w DKD",
+      "head": [
+        "Temat",
+        "Obecna luka",
+        "Kierunki badań"
+      ],
+      "rows": [
+        [
+          "Mechanizmy",
+          "Niepełne zrozumienie mechanistycznych, metabolicznych i molekularnych podstaw korzyści sercowo-nerkowych poza kontrolą glikemii",
+          "Badania przedkliniczne i kliniczne wyjaśniające mechanizmy, w tym wpływ na bioenergetykę nerek i szlaki swoiste tkankowo"
+        ],
+        [
+          "Czynniki prognozujące odpowiedź",
+          "Brak zweryfikowanych czynników (biomarkerów lub cech klinicznych) wskazujących, kto odpowie na leczenie",
+          "Opracowanie i walidacja narzędzi precyzyjnych opartych na danych genomowych, metabolicznych i biomarkerach"
+        ],
+        [
+          "Populacje dużego ryzyka",
+          "Mało danych w grupach dużego ryzyka lub słabo reprezentowanych (zaawansowana PChN, dializy, przeszczep nerki, wielochorobowość)",
+          "Dedykowane, włączające badania skuteczności i bezpieczeństwa w tych grupach"
+        ],
+        [
+          "Wyniki odległe",
+          "Za mało danych o trwałości efektu, długoterminowym bezpieczeństwie i skutkach odstawienia",
+          "Długoterminowe rejestry i obserwacje oceniające wyniki i utrzymanie leczenia"
+        ],
+        [
+          "Strategie leczenia",
+          "Niepewność co do optymalnego stosowania i łączenia z dotychczasowym leczeniem, w tym schematów skojarzonych",
+          "Opracowanie opartych na dowodach sposobów łączenia nowych leków ze standardowym leczeniem"
+        ],
+        [
+          "Wdrożenie kliniczne",
+          "Rozdźwięk między dowodami a praktyką – zbyt rzadkie stosowanie",
+          "Badania wdrożeniowe i działania poprawy jakości zwiększające stosowanie i zgodność z wytycznymi"
+        ],
+        [
+          "Ekonomia i prewencja",
+          "Brak danych uzasadniających stosowanie zapobiegawcze we wczesnej PChN lub w grupach dużego ryzyka",
+          "Ocena ekonomiczna i badania wczesnej interwencji w prewencji nerkowej i sercowo-naczyniowej"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Wnioski",
+      "en": "Conclusions"
+    },
+    {
+      "t": "p",
+      "pl": "Pojawienie się inhibitorów SGLT2 i agonistów receptora GLP-1 to **duży postęp w leczeniu DKD**. Obie grupy konsekwentnie spowalniają pogarszanie czynności nerek, zmniejszają liczbę zdarzeń sercowo-naczyniowych i poprawiają wyniki leczenia osób z cukrzycą typu 2. Wybór leku powinien uwzględniać mechanizm działania, profil bezpieczeństwa i cechy konkretnej osoby. Leczenie skojarzone może dawać efekt addytywny lub synergistyczny, dodatkowo wzmacniając ochronę serca i nerek. Otwarte pozostają pytania o trwałość korzyści, o to, w jakim stopniu ochrona nerek jest niezależna od wpływu na glikemię i masę ciała, oraz o optymalne włączenie tych leków do codziennej praktyki. W miarę napływu danych z trwających badań i z praktyki klinicznej przyszłe wytyczne będą zmierzać ku bardziej spersonalizowanym i kompleksowym strategiom leczenia DKD.",
+      "en": "The emergence of SGLT2 inhibitors and GLP-1 receptor agonists represents a major advancement in the management of DKD. These drug classes have consistently demonstrated substantial benefits in slowing kidney function decline, reducing cardiovascular events, and improving clinical outcomes in people with type 2 diabetes mellitus. Treatment selection should be guided by their mechanisms of action, safety profiles, and person-specific characteristics. Combination therapy may offer additive or synergistic effects, further enhancing cardiovascular and kidney protection. Despite these advances, important questions remain regarding the long-term durability of benefits, the degree of kidney protection independent of glycemic and weight effects, and the optimal integration of these therapies into routine care. As evidence from ongoing clinical trials and real-world studies accumulates, future guidelines are expected to evolve toward more personalized and comprehensive strategies for DKD management."
+    },
+    {
+      "t": "p",
+      "pl": "_Ryc. 2 (opis słowny): zestawienie badań z randomizacją z nerkowymi punktami końcowymi – zakończonych (CREDENCE, DAPA-CKD, EMPA-KIDNEY, FLOW) i trwających: REMODEL (mechanizm działania semaglutydu w nerkach), CONFIDENCE (finerenon + empagliflozyna, punkt końcowy UACR), TREASURE-CKD (tirzepatyd u osób z nadwagą/otyłością i PChN), Renal Lifecycle (dapagliflozyna w ciężkiej PChN), TRIUMPH-Outcomes (retatrutyd) i PRECIDENTD (prewencja chorób sercowo-naczyniowych i DKD w cukrzycy typu 2), a także badania 2. fazy nad agonistami GIP/GLP-1 i podwójnymi agonistami receptorów amyliny i kalcytoniny (DACRA)._",
+      "en": "_Fig. 2. Randomized clinical trials evaluating kidney outcomes of SGLT2 inhibitors and GLP-1 receptor agonists in people with chronic kidney disease and diabetes mellitus (completed: CREDENCE, DAPA-CKD, EMPA-KIDNEY, FLOW; ongoing: REMODEL, CONFIDENCE, TREASURE-CKD, Renal Lifecycle, TRIUMPH-Outcomes, PRECIDENTD; phase 2 trials of GIP/GLP-1 and DACRA agents)._"
+    }
+  ],
+  "keyPoints": [
+    "DKD: ok. 40% chorych na cukrzycę, główna przyczyna ESKD; w PChN 4–5 zgony sercowo-naczyniowe to 40–50% zgonów.",
+    "Blokada RAA zmniejsza ryzyko niewydolności nerek tylko o ok. 20% – zostaje duże ryzyko resztkowe.",
+    "Inhibitory SGLT2: blokada w cewce bliższej (S1–S2) → natriureza → przywrócone sprzężenie cewkowo-kłębuszkowe → niższe ciśnienie w kłębuszku.",
+    "CREDENCE HR 0,70 (NNT 22), DAPA-CKD HR 0,61 (NNT 19), EMPA-KIDNEY HR 0,72 (NNT 28) – korzyść także bez cukrzycy.",
+    "Agoniści GLP-1: działają na tętniczkę doprowadzającą, przeciwzapalnie; głównie zmniejszają albuminurię. FLOW (semaglutyd): HR 0,76, NNT 20.",
+    "Pośrednio inhibitory SGLT2 lepiej chronią eGFR; brak badań bezpośrednich. Efekty obu grup sumują się, bez więcej hipoglikemii i AKI.",
+    "Wybór: NS lub ryzyko NS → SGLT2; potrzeba redukcji masy ciała, ASCVD, MASLD → GLP-1. Filary DKD: RAA + SGLT2 + GLP-1 + finerenon."
+  ],
+  "practice": [
+    "Pacjent z cukrzycą typu 2 i PChN (eGFR ≥ 20, zwłaszcza z albuminurią) – oprócz ACEI/ARB dołącz **inhibitor SGLT2**, niezależnie od HbA1c.",
+    "Spadek eGFR w pierwszych tygodniach po flozynie to zwykle efekt hemodynamiczny (niższe ciśnienie w kłębuszku) – nie odstawiaj pochopnie.",
+    "Otyłość, ASCVD, MASLD lub niewystarczająca kontrola glikemii mimo flozyny → **dołóż agonistę GLP-1** (np. semaglutyd); nie zastępuj.",
+    "Pacjent z NS lub dużym ryzykiem NS – priorytetem jest inhibitor SGLT2.",
+    "Zawsze oznaczaj **UACR** (nie tylko kreatyninę) – albuminuria wskazuje ryzyko i największą korzyść z leczenia.",
+    "Uprzedź o działaniach niepożądanych: flozyny – higiena okolic intymnych, „dni choroby” (odstawić przy wymiotach, odwodnieniu, przed zabiegiem); GLP-1 – nudności, ryzyko odwodnienia."
+  ],
+  "safety": [
+    "Inhibitory SGLT2: euglikemiczna kwasica ketonowa (glikemia może być prawidłowa!) – przy złym samopoczuciu, wymiotach, głodzeniu, przed operacją sprawdź ketony i rozważ czasowe odstawienie.",
+    "Agoniści GLP-1: wymioty i biegunka mogą prowadzić do odwodnienia i przednerkowego AKI, zwłaszcza z diuretykiem i ACEI/ARB.",
+    "Dawki i progi eGFR sprawdzaj w ChPL – zmieniały się w ostatnich latach."
+  ],
+  "quiz": [
+    {
+      "q": "Jaki jest główny mechanizm, dzięki któremu inhibitory SGLT2 spowalniają postęp DKD?",
+      "options": [
+        "Rozszerzenie tętniczki doprowadzającej przez tlenek azotu",
+        "Obniżenie ciśnienia w kłębuszku przez przywrócenie sprzężenia cewkowo-kłębuszkowego",
+        "Blokada receptora mineralokortykoidowego w cewce zbiorczej",
+        "Zahamowanie konwertazy angiotensyny w śródbłonku kłębuszka"
+      ],
+      "correct": 1,
+      "explain": "Więcej sodu dociera do plamki gęstej, sprzężenie cewkowo-kłębuszkowe obkurcza tętniczkę doprowadzającą i obniża ciśnienie wewnątrzkłębuszkowe (mniejsza hiperfiltracja). Rozszerzenie tętniczki doprowadzającej opisano przy agonistach GLP-1."
+    },
+    {
+      "q": "Które badanie jako pierwsze miało nerkowy pierwszorzędowy punkt końcowy dla agonisty receptora GLP-1 u chorych z cukrzycą typu 2 i PChN?",
+      "options": [
+        "LEADER",
+        "AMPLITUDE-O",
+        "REWIND",
+        "FLOW"
+      ],
+      "correct": 3,
+      "explain": "FLOW (semaglutyd raz w tygodniu) to pierwsze dedykowane badanie nerkowe agonisty GLP-1 – HR 0,76, NNT 20. LEADER, REWIND i AMPLITUDE-O były badaniami sercowo-naczyniowymi z nerkowymi punktami drugorzędowymi lub eksploracyjnymi."
+    },
+    {
+      "q": "U 67-latka z cukrzycą typu 2, PChN (eGFR 45 ml/min/1,73 m², UACR 600 mg/g) i niewydolnością serca leczonego ACEI który lek jest preferowany według przeglądu?",
+      "options": [
+        "Agonista receptora GLP-1",
+        "Inhibitor DPP-4",
+        "Inhibitor SGLT2",
+        "Pochodna sulfonylomocznika"
+      ],
+      "correct": 2,
+      "explain": "Przy NS lub dużym ryzyku NS preferowane są inhibitory SGLT2 – chronią nerki i serce, łagodzą też niedokrwistość i hiperkaliemię. Agonistę GLP-1 można dołączyć później."
+    },
+    {
+      "q": "O ile procent dapagliflozyna zmniejszyła ryzyko pierwszorzędowego punktu końcowego w badaniu DAPA-CKD?",
+      "options": [
+        "O 39%",
+        "O 28%",
+        "O 30%",
+        "O 24%"
+      ],
+      "correct": 0,
+      "explain": "DAPA-CKD: HR 0,61, czyli zmniejszenie o 39%. 30% to CREDENCE (kanagliflozyna), 28% – EMPA-KIDNEY, 24% – FLOW (semaglutyd)."
+    },
+    {
+      "q": "Co wiadomo o łączeniu inhibitora SGLT2 z agonistą receptora GLP-1 w DKD?",
+      "options": [
+        "Skojarzenie zwiększa istotnie ryzyko hipoglikemii i AKI",
+        "Korzyść agonisty GLP-1 zanika u osób już leczonych flozyną",
+        "Korzyści obu leków utrzymują się niezależnie od siebie",
+        "Skojarzenie zalecane jest wyłącznie u chorych dializowanych"
+      ],
+      "correct": 2,
+      "explain": "W RCT (np. AMPLITUDE-O, FLOW) korzyść każdego leku była zachowana niezależnie od drugiego, bez istotnego wzrostu ryzyka hipoglikemii czy AKI; skojarzenie daje większe zmniejszenie albuminurii."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Jaki odsetek chorych na cukrzycę ma DKD i jakie jest jej znaczenie?",
+      "back": "Ok. 40%; główna przyczyna ESKD na świecie; w PChN 4–5 zgony sercowo-naczyniowe to 40–50% zgonów."
+    },
+    {
+      "front": "Gdzie działają inhibitory SGLT2 i co dają poza glikemią?",
+      "back": "Błona luminalna cewki bliższej (S1–S2): cukromocz, natriureza → przywrócone sprzężenie cewkowo-kłębuszkowe → niższe ciśnienie w kłębuszku; też ↓ RR, ↓ masy ciała, ↓ niedokrwistości i hiperkaliemii."
+    },
+    {
+      "front": "Wyniki (HR, NNT) CREDENCE, DAPA-CKD, EMPA-KIDNEY, FLOW?",
+      "back": "CREDENCE 0,70 (22); DAPA-CKD 0,61 (19); EMPA-KIDNEY 0,72 (28); FLOW 0,76 (20)."
+    },
+    {
+      "front": "Gdzie w nerce działają agoniści GLP-1 i na co głównie wpływają?",
+      "back": "Mięśnie gładkie tętniczki doprowadzającej (rozszerzenie przez NO); działanie przeciwzapalne i przeciwwłóknieniowe – głównie ↓ albuminurii."
+    },
+    {
+      "front": "Kiedy preferować inhibitor SGLT2, a kiedy agonistę GLP-1 w DKD?",
+      "back": "SGLT2: NS lub duże ryzyko NS. GLP-1: potrzeba dużej redukcji masy ciała, ↓ ryzyka ASCVD, MASLD/MASH."
+    },
+    {
+      "front": "Najważniejsze działania niepożądane inhibitorów SGLT2?",
+      "back": "Zakażenia narządów płciowych, rzadko euglikemiczna kwasica ketonowa; przemijający początkowy spadek eGFR (zmniejszają ryzyko AKI)."
+    },
+    {
+      "front": "Ile osób przerywa leczenie agonistą GLP-1 w ciągu 2 lat (kohorta USA)?",
+      "back": "64,1% – częściej starsi, o niskim dochodzie, z objawami z przewodu pokarmowego, z małą utratą masy ciała."
+    },
+    {
+      "front": "Cztery filary leczenia DKD według przeglądu?",
+      "back": "Inhibitor RAA (ACEI/ARB), inhibitor SGLT2, agonista GLP-1, finerenon."
+    }
+  ]
+}
