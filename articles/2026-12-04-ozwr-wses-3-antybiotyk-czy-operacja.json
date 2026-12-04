@@ -1,0 +1,392 @@
+{
+  "id": "2026-12-04-ozwr-wses-3-antybiotyk-czy-operacja",
+  "date": "2026-12-04",
+  "kind": "podstawy",
+  "domain": "chirurgia",
+  "extra": "ostry-brzuch",
+  "minutes": 17,
+  "long": false,
+  "lek": true,
+  "title": "OZWR – wytyczne WSES 2020, cz. 3/5: antybiotyk zamiast operacji? Kiedy operować (24 h, 8 h)",
+  "titleOrig": "Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines (Topic 2: Non-operative management; Topic 3: Timing of appendectomy and in-hospital delay)",
+  "why": "Najważniejsza decyzja: **operować czy leczyć zachowawczo** i **jak szybko**. Ta część mówi, komu można zaproponować antybiotyk zamiast appendektomii (niepowikłane OZWR **bez kamienia kałowego**), ile wynosi ryzyko nawrotu (**39% po 5 latach**), dlaczego nie w ciąży, jakie antybiotyki i dlaczego operację planujemy **w ciągu 24 h**, a u dziecka z postacią powikłaną – **w ciągu 8 h**.",
+  "scope": {
+    "full": true,
+    "text": "Część 3 z 5 pełnego tłumaczenia wytycznych WSES 2020 (bez bibliografii): zagadnienie 2 – leczenie nieoperacyjne niepowikłanego OZWR (pytania 2.1–2.3) i zagadnienie 3 – czas appendektomii i opóźnienie w szpitalu (3.1–3.2)."
+  },
+  "readerNotes": [
+    "**Nowsza wersja (2025):** w 2026 r. ukazała się kolejna aktualizacja wytycznych WSES (Podda M i wsp., JAMA Surgery 2026;161(3):283–295; licencja nie pozwala jej tu przetłumaczyć). Z jej streszczenia: 35 zaleceń; leczenie nieoperacyjne jest bezpieczne u wybranych chorych z niepowikłanym OZWR, a appendektomię można odroczyć do 24 h – czyli kierunek tej części się utrzymał. Od 2020 r. opublikowano m.in. wyniki badania APPAC II i amerykańskiego CODA (APPAC II i III są tu opisane jako „trwające”) – ich wyników nie ma w tym tekście.",
+    "**Błąd w oryginale:** „CRP < 60 g/l” – chodzi o **mg/l** (60 g/l to stężenie białka całkowitego, nie CRP). Zostawiliśmy zapis oryginału.",
+    "**Dawkowanie antybiotyków** przepisano z wytycznych WSES 2017 dokładnie jak w oryginale (przy moksyfloksacynie brak jednostki – „400 [mg]”). W Polsce amoksycylinę z klawulanianem dożylnie podaje się zwykle 1,2 g co 8 h; zawsze sprawdź ChPL, lokalną receptariuszową listę i oporność.",
+    "Cefdinir (z badania Talana) nie jest w Polsce dostępny; ertapenem i tygecyklinę rezerwuje się na zakażenia ESBL.",
+    "W ust. 154 oryginału to samo zdanie o powikłanym OZWR powtórzono dwa razy – w tłumaczeniu podajemy je raz.",
+    "„8 h” dla powikłanego OZWR u dzieci to zalecenie słabe (2C), oparte na danych niskiej jakości."
+  ],
+  "source": {
+    "authors": "Salomone Di Saverio, Mauro Podda, Belinda De Simone, Marco Ceresoli, Goran Augustin, Alice Gori, Marja Boermeester, Massimo Sartelli, Federico Coccolini, Antonio Tarasconi, Nicola De’ Angelis, Dieter G. Weber, Matti Tolonen, Arianna Birindelli, Walter Biffl, Ernest E. Moore, Michael Kelly, Kjetil Soreide, Jeffry Kashuk, Richard Ten Broek, Carlos Augusto Gomes, Michael Sugrue, Richard Justin Davies, Dimitrios Damaskos, Ari Leppäniemi, Andrew Kirkpatrick, Andrew B. Peitzman, Gustavo P. Fraga, Ronald V. Maier, Raul Coimbra, Massimo Chiarugi, Gabriele Sganga, Adolfo Pisanu, Gian Luigi De’ Angelis, Edward Tan, Harry Van Goor, Francesco Pata, Isidoro Di Carlo, Osvaldo Chiara, Andrey Litvin, Fabio C. Campanile, Boris Sakakushev, Gia Tomadze, Zaza Demetrashvili, Rifat Latifi, Fakri Abu-Zidan, Oreste Romeo, Helmut Segovia-Lohse, Gianluca Baiocchi, David Costa, Sandro Rizoli, Zsolt J. Balogh, Cino Bendinelli, Thomas Scalea, Rao Ivatury, George Velmahos, Roland Andersson, Yoram Kluger, Luca Ansaloni, Fausto Catena",
+    "journal": "World Journal of Emergency Surgery",
+    "year": 2020,
+    "doi": "10.1186/s13017-020-00306-3",
+    "pmid": "32295644",
+    "pmcid": "PMC7386163",
+    "citation": "Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg. 2020;15(1):27."
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Tłumaczenie na język polski (część 3 z 5); pominięte bibliografia i numery odnośników; powtórzone zdanie w ust. 154 podane raz (z adnotacją); dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, quiz i fiszki."
+  },
+  "blocks": [
+    {
+      "t": "h",
+      "pl": "Zagadnienie 2. Leczenie nieoperacyjne niepowikłanego OZWR",
+      "en": "Topic 2: Non-operative management of uncomplicated acute appendicitis"
+    },
+    {
+      "t": "h3",
+      "pl": "P.2.1. Czy leczenie nieoperacyjne (z antybiotykami lub bez) jest bezpieczne i skuteczne u dorosłych z niepowikłanym OZWR?",
+      "en": "Q.2.1: Is non-operative management with or without antibiotics a safe and effective treatment option for adult patients with uncomplicated acute appendicitis?"
+    },
+    {
+      "t": "p",
+      "pl": "Niedawne przeglądy systematyczne i metaanalizy RCT wykazały, że większość chorych z niepowikłanym OZWR można leczyć strategią „najpierw antybiotyk” (ang. _antibiotic-first_).",
+      "en": "Recent systematic reviews and meta-analyses of RCTs have concluded that the majority of patients with uncomplicated AA can be treated with an antibiotic-first approach."
+    },
+    {
+      "t": "p",
+      "pl": "W niedawnej metaanalizie Harnossa i wsp. odsetek nawrotu objawów w ciągu roku po leczeniu antybiotykiem wyniósł 27,4%. Jeśli uwzględnić wszystkie powikłania po leczeniu (w tym jego niepowodzenie), odsetek skutecznego leczenia bez powikłań był po antybiotykoterapii istotnie mniejszy niż po operacji (68,4% vs 89,8%). Są też dane, że leczenie nieoperacyjne niepowikłanego OZWR nie zwiększa istotnie statystycznie odsetka perforacji u dorosłych leczonych antybiotykami. Leczenie nieoperacyjne antybiotykami może zawieść w trakcie pierwszej hospitalizacji w ok. 8% przypadków, a kolejne 20% chorych może wymagać ponownej hospitalizacji z powodu nawrotu OZWR w ciągu roku od pierwszego przyjęcia.",
+      "en": "The recent meta-analysis by Harnoss et al. reported a recurrence rate of symptoms within 1 year of 27.4% following antibiotic-first treatment. Taking into consideration any kind of post-interventional complication (including treatment failure), the complication-free treatment success rate of antibiotic therapy was significantly inferior to the rate after surgery (68.4 vs 89.8%). There is also evidence that NOM for uncomplicated AA does not statistically increase the perforation rate in adult patients receiving antibiotic treatment. NOM with antibiotics may fail during the primary hospitalization in about 8% of cases, and an additional 20% of patients might need a second hospitalization for recurrent AA within 1 year from the index admission."
+    },
+    {
+      "t": "p",
+      "pl": "Powodzenie leczenia nieoperacyjnego wymaga starannego doboru chorych i wykluczenia chorych ze zgorzelinowym OZWR, ropniami i rozlanym zapaleniem otrzewnej. Hansson i wsp. w badaniu 581 chorych z OZWR opublikowanym w 2014 r. stwierdzili, że chorzy z przypuszczalnym OZWR spełniający wszystkie kryteria – CRP < 60 g/l, leukocyty < 12 × 10⁹/l i wiek < 60 lat – mieli 89% szans na wyleczenie antybiotykami bez operacji. W innym niedawnym badaniu większe szanse powodzenia leczenia nieoperacyjnego mieli chorzy z dłuższym czasem trwania objawów przed przyjęciem (> 24 h). Innymi niezależnymi czynnikami powodzenia były niższa temperatura, niepowikłane OZWR potwierdzone w badaniu obrazowym z niższym wynikiem zmodyfikowanej skali Alvarado (< 4) i mniejsza średnica wyrostka.",
+      "en": "The success of the non-operative approach requires careful patient selection and exclusion of patients with gangrenous AA, abscesses, and diffuse peritonitis. Hansson et al. in their study on 581 patients with AA published in 2014 found that patients with assumed AA who fulfilled all criteria with CRP < 60 g/L, WBC < 12 × 10^9^/L, and age < 60 years had an 89% of chance of recovery with antibiotics without surgery. In another recent study, patients with a longer duration of symptoms prior to admission (> 24 h) were more likely to have successful NOM. Other independent predictors of NOM success included lower temperature, imaging-confirmed uncomplicated AA with lower modified Alvarado score (< 4), and smaller diameter of the appendix."
+    },
+    {
+      "t": "p",
+      "pl": "W badaniu z randomizacją **APPAC** appendektomia dała początkowy odsetek powodzenia 99,6%. W grupie antybiotyku 27,3% chorych przeszło appendektomię w ciągu roku od pierwszego epizodu OZWR. Spośród 256 chorych z grupy antybiotyku dostępnych w obserwacji 72,7% nie wymagało operacji. Spośród 70 chorych przydzielonych do antybiotyku, których później operowano, 82,9% miało niepowikłane OZWR, 10,0% powikłane, a 7,1% nie miało OZWR, ale przeszło appendektomię z powodu podejrzenia nawrotu. U chorych z grupy antybiotyku odroczona appendektomia nie wiązała się z ropniami wewnątrzbrzusznymi ani innymi poważnymi powikłaniami.",
+      "en": "In the APPAC randomized trial appendectomy resulted in an initial success rate of 99.6%. In the antibiotic group, 27.3% of patients underwent appendectomy within 1 year of initial presentation for AA. Of the 256 patients available for follow-up in the antibiotic group, 72.7% did not require surgery. Of the 70 patients randomized to antibiotic treatment who subsequently underwent appendectomy, 82.9% had uncomplicated AA, 10.0% had complicated AA, and 7.1% did not have AA but received appendectomy for suspected recurrence. There were no intra-abdominal abscesses or other major complications associated with delayed appendectomy in patients randomized to antibiotic treatment."
+    },
+    {
+      "t": "p",
+      "pl": "Wyniki 5-letniej obserwacji w badaniu APPAC wykazały, że wśród chorych leczonych początkowo antybiotykami prawdopodobieństwo późnego nawrotu wynosiło **39,1%**. Tylko u 2,3% chorych operowanych z powodu nawrotu rozpoznano postać powikłaną. Ogólny odsetek powikłań był w grupie antybiotyku istotnie mniejszy niż w grupie appendektomii (6,5% vs 24,4%). Ta długa obserwacja potwierdza, że leczenie nieoperacyjne antybiotykami jest możliwą alternatywą operacji w niepowikłanym OZWR. Ponadto koszty leczenia antybiotykami są mniejsze niż operacji.",
+      "en": "The 5-year follow-up results of the APPAC trial reported that, among patients who were initially treated with antibiotics, the likelihood of late recurrence was 39.1%. Only 2.3% of patients who had surgery for recurrent AA were diagnosed with complicated forms of the disease. The overall complication rate was significantly reduced in the antibiotic group compared to the appendectomy group (6.5% vs 24.4%). This long-term follow-up supports the feasibility of NOM with antibiotics as an alternative to surgery for uncomplicated AA. Furthermore, patients receiving antibiotic therapy incur lower costs than those who had surgery."
+    },
+    {
+      "t": "p",
+      "pl": "**Kamień kałowy w wyrostku** (ang. _appendicolith_) okazał się niezależnym czynnikiem ryzyka niepowodzenia leczenia nieoperacyjnego niepowikłanego OZWR. Współistniejący z OZWR kamień kałowy wiąże się z większym ryzykiem perforacji. Niedawne badanie Mällinena i wsp. dodatkowo potwierdza wcześniejszą hipotezę kliniczną, wykazując, że kamień kałowy jest niezależnym czynnikiem predykcyjnym zarówno perforacji, jak i niepowodzenia leczenia nieoperacyjnego niepowikłanego OZWR.",
+      "en": "The presence of an appendicolith has been identified as an independent prognostic risk factor for treatment failure in NOM of uncomplicated AA. When presenting together with AA, the presence of appendicoliths is associated with increased perforation risk. The recently published study by Mällinen et al. further corroborates the previous clinical hypothesis showing that the presence of an appendicolith is an independent predictive factor for both perforation and the failure of NOM of uncomplicated AA."
+    },
+    {
+      "t": "p",
+      "pl": "Opisy przypadków wskazują, że niepowikłane OZWR w ciąży można leczyć nieoperacyjnie (ostatecznie lub jako leczenie pomostowe). Istnieje jedno badanie, w którym 25% ciężarnych z niepowikłanym OZWR leczono zachowawczo. Odsetek niepowodzeń wyniósł 15%, a nawrotów w tej samej ciąży – 12%. W nielicznych opublikowanych przypadkach stosowano różne schematy – różne antybiotyki lub ich połączenia, różny czas początkowego leczenia dożylnego i różny czas kontynuacji doustnej (łącznie 3–7 dni).",
+      "en": "Case reports show that it may be possible to manage uncomplicated AA non-operatively (definitively or as a bridge therapy) during pregnancy. There is a single study, with 25% of pregnant patients with uncomplicated AA treated conservatively. The failure rate was 15%. Recurrence rate during the same pregnancy was 12%. A small number of published cases had different antibiotic regimens which include different antibiotics or their combinations and different durations of initial intravenous administration with different duration of antibiotic continuation in the form of oral administration (3–7 days in total)."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 2.1.** Strategię „najpierw antybiotyk” można uznać za bezpieczną i skuteczną u wybranych chorych z niepowikłanym OZWR. Chorzy, którzy chcą uniknąć operacji, muszą wiedzieć o ryzyku nawrotu sięgającym 39% po 5 latach. Najnowsze dane z metaanaliz RCT wykazały, że leczenie nieoperacyjne antybiotykami daje po 5 latach istotnie mniej powikłań ogółem i krótsze zwolnienie lekarskie niż operacja. **Zalecenie 2.1.1.** Zalecamy omówienie leczenia nieoperacyjnego antybiotykami jako bezpiecznej alternatywy operacji u wybranych chorych z niepowikłanym OZWR **bez kamienia kałowego**, z informacją o możliwości niepowodzenia i przeoczenia postaci powikłanej [QoE: wysoka; siła zalecenia: silna; 1A]. **Zalecenie 2.1.2.** Sugerujemy, by do czasu uzyskania danych wysokiej jakości **nie leczyć OZWR nieoperacyjnie w ciąży** [QoE: bardzo niska; siła zalecenia: słaba; 2C].",
+      "en": "Statement 2.1 The antibiotic-first strategy can be considered safe and effective in selected patients with uncomplicated acute appendicitis. Patients who wish to avoid surgery must be aware of a risk of recurrence of up to 39% after 5 years. Most recent data from meta-analyses of RCTs showed that NOM with antibiotics achieves a significantly lower overall complication rate at 5 years and shorter sick leave compared to surgery. Recommendation 2.1.1 We recommend discussing NOM with antibiotics as a safe alternative to surgery in selected patients with uncomplicated acute appendicitis and absence of appendicolith, advising of the possibility of failure and misdiagnosing complicated appendicitis [QoE: High; Strength of Recommendation: Strong; 1A]. Recommendation 2.1.2 We suggest against treating acute appendicitis non-operatively during pregnancy until further high-level evidence is available [QoE: Very Low; Strength of Recommendation: Weak; 2C]."
+    },
+    {
+      "t": "h3",
+      "pl": "P.2.2. Czy leczenie nieoperacyjne jest bezpieczne i skuteczne u dzieci z niepowikłanym OZWR?",
+      "en": "Q.2.2: Is non-operative management with or without antibiotics a safe and effective treatment option for pediatric patients with uncomplicated acute appendicitis?"
+    },
+    {
+      "t": "p",
+      "pl": "Mniej niż 19% dzieci ma powikłane OZWR, dlatego większość dzieci z niepowikłanym OZWR można rozważyć do leczenia nieoperacyjnego albo operacyjnego.",
+      "en": "Less than 19% of children have a complicated acute appendicitis; hence, the majority of children with uncomplicated AA may be considered for either a non-operative or an operative management."
+    },
+    {
+      "t": "p",
+      "pl": "Strategia „najpierw antybiotyk” wydaje się skuteczna jako leczenie wstępne u 97% dzieci z niepowikłanym OZWR (odsetek nawrotów 14%), a leczenie nieoperacyjne wiąże się też z mniejszą chorobowością, mniejszą liczbą dni niesprawności i niższymi kosztami niż operacja.",
+      "en": "The antibiotic-first strategy appears effective as an initial treatment in 97% of children with uncomplicated AA (recurrence rate 14%), with NOM also leading to less morbidity, fewer disability days, and lower costs than surgery."
+    },
+    {
+      "t": "p",
+      "pl": "Przegląd systematyczny wszystkich dostępnych danych porównujących appendektomię z leczeniem nieoperacyjnym niepowikłanego OZWR u dzieci objął 13 badań: 4 retrospektywne, 4 prospektywne kohortowe, 4 prospektywne nierandomizowane badania porównawcze i 1 RCT. Początkowa skuteczność w grupach leczenia nieoperacyjnego wynosiła 58–100%, z nawrotami w ciągu roku w 0,1–31,8%.",
+      "en": "A systematic review of all evidence available comparing appendectomy to NOM for uncomplicated AA in children included 13 studies, 4 of which were retrospective studies, 4 prospective cohort studies, 4 prospective non-randomized comparative trials, and 1 RCT. The initial success of the NOM groups ranged from 58 to 100%, with 0.1–31.8% recurrence at 1 year."
+    },
+    {
+      "t": "p",
+      "pl": "Metaanaliza Huanga i wsp. wykazała, że antybiotyki jako leczenie wstępne u dzieci z niepowikłanym OZWR mogą być wykonalne i skuteczne bez zwiększania ryzyka powikłań. Jednak przy niepowikłanym OZWR z kamieniem kałowym preferowana jest operacja, bo odsetek niepowodzeń jest wtedy duży.",
+      "en": "The meta-analysis by Huang et al. showed that antibiotics as the initial treatment for pediatric patients with uncomplicated AA may be feasible and effective without increasing the risk of complications. However, surgery is preferred for uncomplicated AA with the presence of an appendicolith as the failure rate in such cases is high."
+    },
+    {
+      "t": "p",
+      "pl": "W prospektywnym badaniu Mahidy i wsp. odsetek niepowodzeń leczenia antybiotykami u dzieci z niepowikłanym OZWR i kamieniem kałowym był duży (60%) przy medianie obserwacji krótszej niż 5 miesięcy. Kamień kałowy wiązał się z dużym odsetkiem niepowodzeń także w pracach Tanaki i wsp. (47%), Svenssona i wsp. (60%) i Lee i wsp., którzy stwierdzili, że chorzy z kamieniem kałowym w badaniu obrazowym mieli ponad dwukrotnie większy odsetek wczesnych niepowodzeń leczenia nieoperacyjnego niż chorzy bez kamienia.",
+      "en": "The prospective trial by Mahida et al. reported that the failure rate of NOM with antibiotics in children affected by uncomplicated AA with appendicolith was high (60%) at a median follow-up of less than 5 months. The presence of an appendicolith has also been associated with high failure rates in the reports published by Tanaka et al. (failure rate, 47%), Svensson et al. (failure rate, 60%), and Lee et al., concluding that patients with evidence of an appendicolith on imaging had an initial NOM failure rate of more than twice that of patients without an appendicolith."
+    },
+    {
+      "t": "p",
+      "pl": "Gorter i wsp. w przeglądzie systematycznym ocenili ryzyko powikłań po leczeniu nieoperacyjnym i appendektomii w niepowikłanym OZWR. Przeanalizowano 5 badań (RCT i kohortowe) – 147 dzieci leczonych nieoperacyjnie i 173 po appendektomii, z roczną obserwacją. Powikłania wystąpiły u 0–13% dzieci po leczeniu nieoperacyjnym i 0–17% po appendektomii. Leczenie nieoperacyjne pozwoliło uniknąć appendektomii u 62–81% dzieci po roku. Autorzy wnioskowali, że leczenie nieoperacyjne pozwala uniknąć appendektomii u znacznej większości dzieci w ciągu roku, ale dane nie wystarczają, by proponować je wszystkim dzieciom z niepowikłanym OZWR.",
+      "en": "Gorter et al. investigated the risk of complications following NOM and appendectomy for uncomplicated AA in a systematic review. Five studies (RCT and cohort studies) were analyzed, including 147 children (NOM) and 173 children (appendectomy) with 1-year follow-up. The percentage of children experiencing complications ranged from 0 to 13% for NOM versus 0–17% for appendectomy. NOM avoided an appendectomy in 62–81% of children after 1-year follow-up. The authors concluded that NOM can avoid an appendectomy in a large majority of children after 1-year follow-up but evidence was insufficient to suggest NOM in all children with uncomplicated AA."
+    },
+    {
+      "t": "p",
+      "pl": "W metaanalizie Kesslera i wsp. leczenie nieoperacyjne miało mniejszą skuteczność (ryzyko względne 0,77; 95% CI 0,71–0,84) i większy odsetek ponownych przyjęć (ryzyko względne 6,98; 95% CI 2,07–23,6) przy porównywalnej częstości powikłań (ryzyko względne 1,07; 95% CI 0,26–4,46). Wykluczenie chorych z kamieniem kałowym poprawiło skuteczność leczenia zachowawczego. Autorzy wnioskowali, że leczenie nieoperacyjne wiąże się z większym odsetkiem ponownych przyjęć.",
+      "en": "In the meta-analysis by Kessler et al. NOM showed a reduced treatment efficacy (relative risk 0.77, 95% CI 0.71–0.84) and an increased readmission rate (relative risk 6.98, 95% CI 2.07–23.6), with a comparable rate of complications (relative risk 1.07, 95% CI 0.26–4.46). Exclusion of patients with appendicoliths improved treatment efficacy in conservatively treated patients. The authors concluded that NOM was associated with a higher readmission rate."
+    },
+    {
+      "t": "p",
+      "pl": "Wobec tych wyników leczenie nieoperacyjne można proponować tylko wybranym dzieciom z niepowikłanym OZWR.",
+      "en": "Considering these results, NOM can be suggested only for selected pediatric patients presenting with uncomplicated AA."
+    },
+    {
+      "t": "p",
+      "pl": "Minneci i wsp. w prospektywnym badaniu kohortowym z wyborem leczenia przez chorego (102 chorych w wieku 7–17 lat) wykazali, że powikłane OZWR wystąpiło u 2,7% w grupie leczenia nieoperacyjnego i 12,3% w grupie appendektomii. Po roku dzieci leczone nieoperacyjnie miały mniej dni niesprawności i niższe koszty opieki związane z OZWR niż dzieci po appendektomii.",
+      "en": "Minneci et al. conducted a prospective patient choice cohort study enrolling 102 patients aged 7 to 17 years and showed that the incidence of complicated AA was 2.7% in the NOM group and 12.3% in the appendectomy group. After 1 year, children managed nonoperatively had fewer disability days and lower appendicitis-related health care costs compared with those who underwent appendectomy."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 2.2.** Leczenie nieoperacyjne niepowikłanego OZWR u dzieci jest wykonalne, bezpieczne i skuteczne jako leczenie wstępne. Odsetek niepowodzeń rośnie jednak przy kamieniu kałowym i wtedy zaleca się operację. **Zalecenie 2.2.** Sugerujemy omówienie leczenia nieoperacyjnego antybiotykami jako bezpiecznej i skutecznej alternatywy operacji u dzieci z niepowikłanym OZWR bez kamienia kałowego, z informacją o możliwości niepowodzenia i przeoczenia postaci powikłanej [QoE: umiarkowana; siła zalecenia: słaba; 2B].",
+      "en": "Statement 2.2 NOM for uncomplicated acute appendicitis in children is feasible, safe, and effective as initial treatment. However, the failure rate increases in the presence of appendicolith, and surgery is recommended in such cases. Recommendation 2.2 We suggest discussing NOM with antibiotics as a safe and effective alternative to surgery in children with uncomplicated acute appendicitis in the absence of an appendicolith, advising of the possibility of failure and misdiagnosing complicated appendicitis [QoE: Moderate; Strength of recommendation: Weak; 2B]."
+    },
+    {
+      "t": "h3",
+      "pl": "P.2.3. Jakie jest najlepsze leczenie nieoperacyjne niepowikłanego OZWR?",
+      "en": "Q.2.3: What is the best non-operative management of patients with uncomplicated acute appendicitis?"
+    },
+    {
+      "t": "p",
+      "pl": "Wdrożenie protokołów leczenia i obserwacji opartych na ambulatoryjnej antybiotykoterapii oraz nowe dane o bezpieczeństwie i wykonalności appendektomii laparoskopowej w trybie jednodniowym w niepowikłanym OZWR mogą w przyszłości zoptymalizować wykorzystanie zasobów, zmniejszając liczbę hospitalizacji i koszty zarówno leczenia nieoperacyjnego, jak i operacyjnego. Choć pilotażowe badanie Talana i wsp. oceniło wykonalność strategii „najpierw antybiotyk” z leczeniem ambulatoryjnym (ertapenem dożylnie przez co najmniej 48 h oraz cefdinir i metronidazol doustnie), większość dotychczasowych RCT obejmowała co najmniej 48 h antybiotyku dożylnie w szpitalu, a następnie antybiotyki doustne – łącznie przez 7–10 dni.",
+      "en": "The implementation of treatment and follow-up protocols based on outpatient antibiotic management and new evidence indicating safety and feasibility of same-day laparoscopic appendectomy for uncomplicated AA may result in optimization of the resource used by reducing inpatient admissions and hospital costs for both NOM and surgical treatment in the future. Although the pilot trial by Talan et al. assessed the feasibility of antibiotics-first strategy including outpatient management (intravenous ertapenem greater than or equal to 48 h and oral cefdinir and metronidazole), the majority of RCTs published to date included 48 h minimum of inpatient administration of intravenous antibiotics, followed by oral antibiotics for a total length of 7–10 days."
+    },
+    {
+      "t": "p",
+      "pl": "Empiryczne schematy antybiotykoterapii u chorych niebędących w stanie krytycznym z pozaszpitalnymi zakażeniami wewnątrzbrzusznymi wg wytycznych WSES z 2017 r.: amoksycylina z klawulanianem 1,2–2,2 g co 6 h albo ceftriakson 2 g co 24 h + metronidazol 500 mg co 6 h, albo cefotaksym 2 g co 8 h + metronidazol 500 mg co 6 h.",
+      "en": "The empiric antibiotic regimens for non-critically ill patients with community-acquired intra-abdominal infections as advised by the 2017 WSES guidelines are the following: Amoxicillin/clavulanate 1.2–2.2 g 6-hourly or ceftriazone 2 g 24-hourly + metronidazole 500 mg 6-hourly or cefotaxime 2 g 8-hourly + metronidazole 500 mg 6-hourly."
+    },
+    {
+      "t": "p",
+      "pl": "U chorych z alergią na beta-laktamy: cyprofloksacyna 400 mg co 8 h + metronidazol 500 mg co 6 h albo moksyfloksacyna 400 [mg] co 24 h. U chorych z ryzykiem zakażenia pozaszpitalnymi pałeczkami Enterobacteriaceae wytwarzającymi ESBL: ertapenem 1 g co 24 h albo tygecyklina 100 mg w dawce początkowej, następnie 50 mg co 12 h.",
+      "en": "In patients with beta-lactam allergy: Ciprofloxacin 400 mg 8-hourly + metronidazole 500 mg 6-hourly or moxifloxacin 400 24-hourly. In patients at risk for infection with community-acquired ESBL-producing Enterobacteriacea: Ertapenem 1 g 24-hourly or tigecycline 100 mg initial dose, then 50 mg 12-hourly."
+    },
+    {
+      "t": "p",
+      "pl": "Obecnie trwa badanie **APPAC II**, oceniające bezpieczeństwo i wykonalność doustnej monoterapii antybiotykiem w porównaniu z antybiotykiem dożylnym kontynuowanym doustnie w leczeniu niepowikłanego OZWR. Wstępne wyniki miały zostać opublikowane w 2020 r.",
+      "en": "Currently, the APPAC II trial is running, with the aim to assess the safety and feasibility of per-oral antibiotic monotherapy compared with intravenous antibiotic therapy continued by per oral antibiotics in the treatment of uncomplicated AA. Early results of the APPAC II are expected to be published in 2020."
+    },
+    {
+      "t": "p",
+      "pl": "Wyniki RCT Parka i wsp. podważyły potrzebę antybiotykoterapii w niepowikłanym OZWR i dały obiecujące wyniki dotyczące możliwości samoistnego ustąpienia niepowikłanego OZWR przy samym leczeniu wspomagającym. Analiza głównego punktu końcowego wykazała, że u chorych z niepowikłanym OZWR potwierdzonym w TK odsetek niepowodzeń był podobny przy leczeniu wspomagającym bez antybiotyku i z 4-dniowym kursem antybiotyku, bez różnicy w odsetku perforacji. Nadal nie wiadomo, czy wyzdrowienie z niepowikłanego OZWR jest skutkiem antybiotykoterapii, czy naturalnej remisji, a więc czy antybiotyki przewyższają samo leczenie wspomagające.",
+      "en": "The results of the RCT by Park et al. challenged the need for antibiotic therapy in uncomplicated AA and reported promising results regarding possible spontaneous resolution of uncomplicated AA with supportive care only. Analysis of the primary outcome measure indicated that treatment failure rates in patients presenting with CT-confirmed uncomplicated AA were similar among those receiving supportive care with either a non-antibiotic regimen or a 4-day course of antibiotics, with no difference in the rates of perforated AA between the two groups reported. Whether recovery from uncomplicated AA is the result of antibiotic therapy or natural clinical remission, and so whether antibiotics are superior to simple supportive care remains to be established."
+    },
+    {
+      "t": "p",
+      "pl": "Wieloośrodkowe, podwójnie zaślepione RCT **APPAC III** z kontrolą placebo, badające wyższość antybiotyku nad placebo w niepowikłanym OZWR potwierdzonym w TK, jest obecnie w fazie rekrutacji. Ma ono ocenić rolę antybiotyków w ustępowaniu niepowikłanego OZWR rozpoznanego w TK przez porównanie antybiotykoterapii z placebo.",
+      "en": "The APPAC III multicenter, double-blind, placebo-controlled, superiority RCT comparing antibiotic therapy with placebo in the treatment of CT scan-confirmed uncomplicated AA is now in its enrollment phase. This new RCT aims to evaluate the role of antibiotics in the resolution of CT-diagnosed uncomplicated AA by comparing antibiotic therapy with placebo to evaluate the role of antibiotic therapy in the resolution of the disease."
+    },
+    {
+      "t": "p",
+      "pl": "Jeśli przyszłe badania wykażą, że antybiotyki nie dają przewagi nad samą obserwacją w niepowikłanym OZWR, mogłoby to istotnie ograniczyć zużycie leków przeciwdrobnoustrojowych – zwłaszcza w dobie narastającej na świecie oporności.",
+      "en": "If future research demonstrates that antibiotics do not provide any advantage over observation alone in uncomplicated AA, this could have a major impact on reducing the use of antimicrobial agents, especially in this era of increasing antimicrobial resistance worldwide."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 2.3.** Obecne dane – do czasu wyników trwających RCT – przemawiają za początkowym antybiotykiem dożylnym z późniejszą zamianą na doustny. **Zalecenie 2.3.** W razie leczenia nieoperacyjnego zalecamy początkowo antybiotyki dożylne z późniejszą zamianą na doustne zależnie od stanu klinicznego chorego [QoE: umiarkowana; siła zalecenia: silna; 1B].",
+      "en": "Statement 2.3 Current evidence supports initial intravenous antibiotics with subsequent conversion to oral antibiotics until further evidence from ongoing RCT is available. Recommendation 2.3 In the case of NOM, we recommend initial intravenous antibiotics with a subsequent switch to oral antibiotics based on patient's clinical conditions [QoE: Moderate; Strength of recommendation: Strong; 1B]."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 2.4.** Niepowikłane OZWR może bezpiecznie ustąpić samoistnie, z podobnym odsetkiem niepowodzeń oraz krótszym pobytem i niższymi kosztami niż przy antybiotykach. Dane są jednak nadal zbyt ograniczone, by panel wypowiedział się za lub przeciw leczeniu objawowemu bez antybiotyków [QoE: umiarkowana; bez zalecenia].",
+      "en": "Statement 2.4 Uncomplicated acute appendicitis may safely resolve spontaneously with similar treatment failure rates and shorter length of stay and costs compared with antibiotics. However, there is still limited data for the panel to express in favor of or against the symptomatic treatment without antibiotics [QoE: Moderate; No recommendation]."
+    },
+    {
+      "t": "h",
+      "pl": "Zagadnienie 3. Czas wykonania appendektomii i opóźnienie w szpitalu",
+      "en": "Topic 3: Timing of appendectomy and in-hospital delay"
+    },
+    {
+      "t": "h3",
+      "pl": "P.3.1. Czy opóźnienie w szpitalu zwiększa odsetek powikłań lub perforacji u dorosłych z niepowikłanym OZWR?",
+      "en": "Q.3.1: Does in-hospital delay increase the rate of complications or perforation for adult patients with uncomplicated acute appendicitis?"
+    },
+    {
+      "t": "p",
+      "pl": "Hipotezę, że OZWR z perforacją może być odrębną jednostką chorobową, a nie naturalnym następstwem postaci niepowikłanej, wspiera niedawna metaanaliza van Dijka i wsp.: opóźnienie appendektomii **do 24 h od przyjęcia** nie wydaje się czynnikiem ryzyka powikłanego OZWR, powikłań pooperacyjnych ani zakażenia miejsca operowanego. Łączne skorygowane OR nie wykazały istotnie większego ryzyka powikłanego OZWR przy opóźnieniu appendektomii o 7–12 lub 13–24 h, a metaanaliza danych nieskorygowanych potwierdziła te wyniki – opóźnienie o 24–48 h nie zwiększało ryzyka powikłanego OZWR ani powikłań pooperacyjnych.",
+      "en": "The theory hypothesizing that perforated AA might be a different disease entity from uncomplicated AA, rather than being the natural evolution of the disease, has some support in the recent meta-analysis by van Dijk et al., demonstrating that delaying appendectomy for up to 24 h after admission does not appear to be a risk factor for complicated AA, postoperative morbidity, or surgical-site infection. Pooled adjusted ORs revealed no significantly higher risk for complicated AA when appendicectomy was delayed for 7–12 or 13–24 h, and meta-analysis of unadjusted data supported these findings by yielding no increased risk for complicated AA or postoperative complications with a delay of 24–48 h."
+    },
+    {
+      "t": "p",
+      "pl": "Dane z rejestru NSQIP Amerykańskiego Kolegium Chirurgów wykazały podobne wyniki appendektomii wykonanej w 1. lub 2. dniu hospitalizacji. Natomiast appendektomie w 3. dniu hospitalizacji miały istotnie gorsze wyniki: większą śmiertelność 30-dniową (0,6%) i częstość wszystkich poważnych powikłań pooperacyjnych (8%) w porównaniu z operacjami w 1. dniu (0,1%; 3,4%) i 2. dniu (0,1%; 3,6%). Najgorsze wyniki przy operacji odroczonej do 3. dnia mieli chorzy z gorszym wyjściowym stanem ogólnym wg klasyfikacji ASA (śmiertelność 1,5%; poważne powikłania 14%). W regresji logistycznej jedynymi czynnikami predykcyjnymi poważnych powikłań były jednak wyższa klasa ASA i operacja otwarta.",
+      "en": "Data from the American College of Surgeons NSQIP demonstrated similar outcomes of appendectomy for AA when the operation was performed on hospital day 1 or 2. Conversely, appendectomies performed on hospital day 3 had significantly worse outcomes, as demonstrated by increased 30-day mortality (0.6%) and all major postoperative complications (8%) in comparison with operations taking place on hospital day 1 (0.1%; 3.4%) or 2 (0.1%; 3.6%). Patients with decreased baseline physical status assessed by the ASA Physical Status class had the worst outcomes (1.5% mortality; 14% major complications) when an operation was delayed to hospital day 3. However, logistic regression revealed higher ASA Physical Status class and open operations as the only predictors of major complications."
+    },
+    {
+      "t": "p",
+      "pl": "W badaniu Elniela i wsp. prawdopodobieństwo OZWR z perforacją istotnie rosło po **72 h trwania objawów** w porównaniu z 60–72 h. Autorzy uznali, że rozsądne może być nadawanie pierwszeństwa operacji chorym, u których objawy trwają już blisko 72 h.",
+      "en": "In the study by Elniel et al., a significant increase in the likelihood of perforated AA occurred after 72 h of symptoms, when compared to 60–72 h. The authors argued that it may be reasonable to prioritize patients approaching 72 h of symptoms for operative management."
+    },
+    {
+      "t": "p",
+      "pl": "W dużej retrospektywnej serii ciężarnych z podejrzeniem OZWR (75,9% z niepowikłanym OZWR, 6,5% z powikłanym i 17,6% z prawidłowym wyrostkiem) wstępne USG było rozstrzygające u 57,9% chorych, a 55,8% miało odroczone powtórne badanie. W tej kohorcie odroczone powtórne USG w czasie obserwacji u chorych, u których obraz pozostawał niejednoznaczny, zwiększyło wydajność diagnostyczną USG, a opóźnienie operacji nie wpłynęło na bezpieczeństwo matki i płodu. Taki algorytm zwiększył wydajność diagnostyczną bez wzrostu wskaźników chorobowości matczynej i płodowej. U chorych operowanych z opóźnieniem nie było więcej perforacji. Odsetek negatywnych appendektomii wynosił jednak 17,7%.",
+      "en": "In a large retrospective series of pregnant women with suspected AA (75.9% with uncomplicated AA, 6.5% with complicated AA, and 17.6% with normal appendix), initial US was diagnostic in 57.9% of patients, whereas 55.8% of patients underwent a delayed repeat study. In this cohort, performing a delayed repeat US during a period of observation in those patients who remained otherwise equivocal increased the diagnostic yield of the US, whereas delaying surgery did not affect maternal or fetal safety. Such algorithm increased the diagnostic yield without increasing the proxies of maternal or fetal morbidity. There was no increased rate of perforated appendices in patients with delayed surgery. Still, the negative appendectomy rate was 17.7%."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 3.1.** Krótkie, wewnątrzszpitalne opóźnienie operacji do 24 h jest bezpieczne w niepowikłanym OZWR i nie zwiększa u dorosłych odsetka powikłań ani perforacji. Operację niepowikłanego OZWR można zaplanować na najbliższą dostępną listę operacyjną, w miarę możliwości minimalizując opóźnienie (większy komfort chorego itd.). U ciężarnych z niejednoznacznym obrazem krótkie opóźnienie w szpitalu z obserwacją i powtarzanym przezbrzusznym USG jest akceptowalne i nie wydaje się zwiększać ryzyka niekorzystnych zdarzeń u matki i płodu. **Zalecenie 3.1.** W niepowikłanym OZWR zalecamy zaplanowanie appendektomii laparoskopowej na najbliższą dostępną listę operacyjną **w ciągu 24 h**, w miarę możliwości minimalizując opóźnienie [QoE: umiarkowana; siła zalecenia: silna; 1B].",
+      "en": "Statement 3.1 Short, in-hospital surgical delay up to 24 h is safe in uncomplicated acute appendicitis and does not increase complications and/or perforation rate in adults. Surgery for uncomplicated acute appendicitis can be planned for the next available list minimizing delay wherever possible (better patient comfort, etc.). Short, in-hospital delay with observation and repeated trans-abdominal US in pregnant patients with equivocal appendicitis is acceptable and does not seem to increase the risk of maternal and fetal adverse outcomes. Recommendation 3.1 We recommend planning laparoscopic appendectomy for the next available operating list within 24 h in case of uncomplicated acute appendicitis, minimizing the delay wherever possible [QoE: Moderate; Strength of recommendation: Strong; 1B]."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 3.2.** Opóźnienie appendektomii w niepowikłanym OZWR do 24 h od przyjęcia nie wydaje się czynnikiem ryzyka powikłanego OZWR, pooperacyjnego zakażenia miejsca operowanego ani chorobowości. Natomiast appendektomie wykonywane później niż 24 h od przyjęcia wiążą się z większym ryzykiem niekorzystnych wyników. **Zalecenie 3.2.** Zalecamy, by **nie opóźniać** appendektomii u chorych z OZWR wymagających operacji **ponad 24 h od przyjęcia** [QoE: umiarkowana; siła zalecenia: silna; 1B].",
+      "en": "Statement 3.2 Delaying appendectomy for uncomplicated acute appendicitis for up to 24 h after admission does not appear to be a risk factor for complicated appendicitis, postoperative surgical site infection, or morbidity. Conversely, appendectomies performed after 24 h from admission are related to increased risk of adverse outcomes. Recommendation 3.2 We recommend against delaying appendectomy for acute appendicitis needing surgery beyond 24 h from the admission [QoE: Moderate; Strength of recommendation: Strong; 1B]."
+    },
+    {
+      "t": "h3",
+      "pl": "P.3.2. Czy opóźnienie w szpitalu zwiększa odsetek powikłań lub perforacji u dzieci z niepowikłanym OZWR?",
+      "en": "Q.3.2: Does in-hospital delay increase the rate of complications or perforation for pediatric patients with uncomplicated acute appendicitis?"
+    },
+    {
+      "t": "p",
+      "pl": "U dzieci appendektomia w ciągu pierwszych 24 h od zgłoszenia nie wiąże się z większym ryzykiem perforacji ani niekorzystnych wyników. Podobnie w analizie wieloczynnikowej regresji logistycznej Almströma i wsp. dłuższy czas do operacji nie wiązał się z większym ryzykiem perforacji w badaniu histopatologicznym i nie było związku między czasem operacji a zakażeniem rany, ropniem wewnątrzbrzusznym, reoperacją czy ponownym przyjęciem.",
+      "en": "In children appendectomy performed within the first 24 h from presentation is not associated with an increased risk of perforation or adverse outcomes. Similarly, in the multivariate logistic regression analysis by Almstrom et al., increased time to surgery was not associated with increased risk of histopathologic perforation, and there was no association between the timing of surgery and postoperative wound infection, intra-abdominal abscess, reoperation, or readmission."
+    },
+    {
+      "t": "p",
+      "pl": "Dane z NSQIP-Pediatrics wykazały, że opóźnienie appendektomii o 16 h od zgłoszenia na SOR lub o 12 h od przyjęcia do szpitala nie wiązało się z większym ryzykiem zakażenia miejsca operowanego (ang. _surgical site infection_, SSI). Dzieci, u których wystąpiło SSI, miały podobny czas od segregacji na SOR do appendektomii jak dzieci bez SSI (11,5 h vs 9,7 h; p = 0,36) i podobny czas od przyjęcia do appendektomii (5,5 h vs 4,3 h; p = 0,36). Niezależnymi czynnikami ryzyka SSI były powikłane OZWR, dłuższy czas trwania objawów oraz sepsa/wstrząs septyczny.",
+      "en": "Data from NSQIP-Pediatrics demonstrated that a 16-h delay from emergency department presentation or a 12-h delay from hospital admission to appendectomy was not associated with an increased risk of SSI. Compared with patients who did not develop an SSI, patients who developed an SSI had similar times between emergency department triage and appendectomy (11.5 h vs 9.7 h, P = 0.36) and similar times from admission to appendectomy (5.5 h vs 4.3 h, P = 0.36). Independent risk factors for SSI were complicated AA, longer symptom duration, and presence of sepsis/septic shock."
+    },
+    {
+      "t": "p",
+      "pl": "Gurien i wsp. retrospektywnie przeanalizowali dane 484 dzieci, u których appendektomię wykonano w 6, 8 i 12 h od przyjęcia z powodu OZWR; średni czas od przyjęcia do sali operacyjnej wynosił 394 min. Zakażenia miejsca operowanego, perforacje wyrostka i niedrożność jelita cienkiego występowały podobnie w grupach wczesnej i odroczonej operacji; nie stwierdzono istotnych różnic w SSI między grupą odroczoną a natychmiastową u chorych bez perforacji. Czas od przyjęcia do operacji nie przewidywał perforacji, natomiast liczba leukocytów przy przyjęciu była istotnym czynnikiem predykcyjnym perforacji (OR 1,08; p < 0,001).",
+      "en": "Gurien et al. retrospectively analyzed data from 484 children who underwent appendectomy at 6, 8, and 12 h from admission for AA and reported a mean elapsed time from admission to theatre of 394 min. SSIs, appendiceal perforations, and small bowel obstructions were similar between early and delayed groups, and no statistically significant differences were found for SSIs in the non-perforated delayed versus immediate groups. Time from admission to theatre did not predict perforation, whereas WBC count at the time of admission was a significant predictor of perforation (OR 1.08; P < 0.001)."
+    },
+    {
+      "t": "p",
+      "pl": "Niedawno Komitet ds. Wyników i Praktyki Opartej na Dowodach Amerykańskiego Towarzystwa Chirurgii Dziecięcej opracował zalecenia dotyczące czasu do appendektomii w OZWR u dzieci na podstawie przeglądu systematycznego prac opublikowanych od 1 stycznia 1970 r. do 3 listopada 2016 r. Komitet stwierdził, że appendektomia w ciągu pierwszych 24 h od zgłoszenia nie wiąże się z większym ryzykiem perforacji ani niekorzystnych wyników.",
+      "en": "Recently, the American Pediatric Surgical Association Outcomes and Evidence-Based Practice Committee developed recommendations regarding time to appendectomy for AA in children by a systematic review of the published articles between January 1, 1970, and November 3, 2016. The committee stated that appendectomy performed within the first 24 h from presentation is not associated with an increased risk of perforation or adverse outcomes."
+    },
+    {
+      "t": "p",
+      "pl": "W powikłanym OZWR niektórzy autorzy popierają początkowe leczenie antybiotykami z odroczoną operacją, a inni – natychmiastową operację. [Zdanie to w oryginale powtórzono dwukrotnie.] Badanie populacyjne z roczną obserwacją wykazało, że dzieci operowane późno częściej miały powikłania niż operowane wcześnie. Dane te wskazują, że wczesna appendektomia jest najlepszym postępowaniem w powikłanym OZWR.",
+      "en": "Regarding complicated AA, some authors support initial antibiotics with delayed operation whereas others support immediate operation. Regarding complicated appendicitis, some authors support initial antibiotics with delayed operation whereas others support immediate operation. A population-level study with a 1-year follow-up period found that children undergoing late appendectomy were more likely to have a complication than those undergoing early appendectomy. These data support that early appendectomy is the best management in complicated AA."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 3.3.** Appendektomia w ciągu pierwszych 24 h od zgłoszenia w niepowikłanym OZWR nie wiąże się z większym ryzykiem perforacji ani niekorzystnych wyników. Wczesna appendektomia jest najlepszym postępowaniem w powikłanym OZWR. **Zalecenie 3.3.** U dzieci z niepowikłanym OZWR wymagającym operacji sugerujemy, by nie opóźniać appendektomii ponad 24 h od przyjęcia. W powikłanym OZWR należy wykonać wczesną appendektomię **w ciągu 8 h** [QoE: niska; siła zalecenia: słaba; 2C].",
+      "en": "Statement 3.3 Appendectomy performed within the first 24 h from presentation in the case of uncomplicated appendicitis is not associated with an increased risk of perforation or adverse outcomes. Early appendectomy is the best management in complicated appendicitis. Recommendation 3.3 We suggest against delaying appendectomy for pediatric patients with uncomplicated acute appendicitis needing surgery beyond 24 h from the admission. Early appendectomy within 8 h should be performed in case of complicated appendicitis [QoE: Low; Strength of Recommendation: Weak; 2C]."
+    }
+  ],
+  "keyPoints": [
+    "Antybiotyk zamiast operacji – do **omówienia** z wybranym chorym z niepowikłanym OZWR **bez kamienia kałowego** (1A); trzeba uprzedzić o niepowodzeniu i nawrocie.",
+    "APPAC: po roku 72,7% leczonych antybiotykiem bez operacji; po 5 latach nawrót 39,1%, ale mniej powikłań ogółem (6,5% vs 24,4%).",
+    "Kamień kałowy = niezależny czynnik perforacji i niepowodzenia leczenia nieoperacyjnego (u dzieci niepowodzenie do 60%).",
+    "W ciąży – nie leczyć OZWR nieoperacyjnie (2C).",
+    "Leczenie nieoperacyjne: najpierw antybiotyk dożylnie, potem doustnie (1B); w RCT ≥ 48 h dożylnie, łącznie 7–10 dni.",
+    "Niepowikłane OZWR: appendektomia laparoskopowa na najbliższej liście, **w ciągu 24 h** (1B); nie odraczaj ponad 24 h od przyjęcia (1B).",
+    "Dzieci: niepowikłane – do 24 h; powikłane – wczesna appendektomia **w ciągu 8 h** (2C)."
+  ],
+  "practice": [
+    "Chory z niepowikłanym OZWR w TK lub USG, bez kamienia kałowego, ropnia i rozlanego zapalenia otrzewnej – możesz z nim omówić antybiotykoterapię jako opcję; zapisz w dokumentacji, że wie o ok. 39% ryzyku nawrotu w 5 lat.",
+    "Kamień kałowy w obrazowaniu, ciąża, podejrzenie zgorzeli/perforacji – kwalifikacja do operacji.",
+    "Schemat empiryczny (WSES 2017): ceftriakson 2 g co 24 h + metronidazol lub amoksycylina z klawulanianem; przy alergii na beta-laktamy – cyprofloksacyna + metronidazol.",
+    "Nocą chory stabilny z niepowikłanym OZWR może poczekać na poranną listę – ale nie dłużej niż 24 h od przyjęcia.",
+    "Objawy trwające blisko 72 h – większe ryzyko perforacji; takiego chorego operuj w pierwszej kolejności."
+  ],
+  "safety": [
+    "Leczenie nieoperacyjne zawodzi w ok. 8% już w czasie pierwszej hospitalizacji – chory wymaga obserwacji i ponownej oceny.",
+    "Operacja w 3. dniu hospitalizacji: śmiertelność 0,6% vs 0,1% w 1.–2. dniu, poważne powikłania 8% vs 3,4–3,6%; najgorzej przy ASA wysokim.",
+    "Antybiotyk ≠ leczenie objawowe: brak zalecenia za lub przeciw leczeniu bez antybiotyku – nie stosuj go poza badaniami."
+  ],
+  "quiz": [
+    {
+      "q": "Mężczyzna, 32 lata, niepowikłane OZWR w TK, w świetle wyrostka widoczny kamień kałowy. Co wynika z wytycznych WSES 2020?",
+      "options": [
+        "Antybiotyk doustny i kontrola w poradni za 7 dni",
+        "Kwalifikacja do appendektomii zamiast leczenia antybiotykiem",
+        "Leczenie objawowe bez antybiotyku przez 48 h",
+        "Antybiotyk dożylnie i appendektomia odroczona po 6 tyg."
+      ],
+      "correct": 1,
+      "explain": "Zalecenie 2.1.1 (1A) dotyczy chorych bez kamienia kałowego. Kamień kałowy jest niezależnym czynnikiem perforacji i niepowodzenia leczenia nieoperacyjnego, więc wskazana jest operacja."
+    },
+    {
+      "q": "Jakie było prawdopodobieństwo późnego nawrotu OZWR po 5 latach u chorych leczonych początkowo antybiotykami w badaniu APPAC?",
+      "options": [
+        "ok. 12%",
+        "ok. 27%",
+        "ok. 51%",
+        "ok. 39%"
+      ],
+      "correct": 3,
+      "explain": "W 5-letniej obserwacji APPAC nawrót wystąpił u 39,1%; po roku 27,3% przeszło appendektomię. Mimo to powikłań ogółem było mniej (6,5% vs 24,4%)."
+    },
+    {
+      "q": "Chory z niepowikłanym OZWR przyjęty o 23:00, stabilny. Kiedy wg WSES 2020 zaplanować appendektomię laparoskopową?",
+      "options": [
+        "Na najbliższą listę operacyjną, w ciągu 24 h",
+        "Natychmiast, najpóźniej w ciągu 2 h",
+        "Po 48–72 h antybiotykoterapii dożylnej",
+        "Planowo po 6–8 tygodniach"
+      ],
+      "correct": 0,
+      "explain": "Zalecenie 3.1 (1B): najbliższa dostępna lista operacyjna w ciągu 24 h; opóźnienie do 24 h nie zwiększa ryzyka perforacji ani powikłań. Zalecenie 3.2 (1B): nie opóźniać ponad 24 h od przyjęcia."
+    },
+    {
+      "q": "Dziewczynka, 9 lat, powikłane OZWR. W jakim czasie wytyczne WSES 2020 sugerują appendektomię?",
+      "options": [
+        "w ciągu 24 h od przyjęcia",
+        "w ciągu 48 h od przyjęcia",
+        "w ciągu 8 h",
+        "w ciągu 72 h od początku objawów"
+      ],
+      "correct": 2,
+      "explain": "Zalecenie 3.3 (2C): u dzieci z niepowikłanym OZWR nie opóźniać ponad 24 h, a w powikłanym – wczesna appendektomia w ciągu 8 h."
+    },
+    {
+      "q": "Kobieta w 20. tygodniu ciąży z niepowikłanym OZWR prosi o leczenie antybiotykiem zamiast operacji. Co sugerują wytyczne WSES 2020?",
+      "options": [
+        "Antybiotyk dożylnie, potem doustnie, łącznie 7–10 dni",
+        "Antybiotyk doustny w monoterapii w domu",
+        "Leczenie objawowe i powtórne USG za 24 h",
+        "Nieleczenie OZWR nieoperacyjnie w ciąży"
+      ],
+      "correct": 3,
+      "explain": "Zalecenie 2.1.2 (2C): do czasu danych wysokiej jakości nie leczyć OZWR nieoperacyjnie w ciąży. W jedynym badaniu niepowodzenie wyniosło 15%, a nawrót w tej samej ciąży 12%."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Komu WSES 2020 każe omówić antybiotyk zamiast appendektomii?",
+      "back": "Wybranym chorym z niepowikłanym OZWR bez kamienia kałowego (1A), z informacją o niepowodzeniu i ryzyku przeoczenia postaci powikłanej. Dzieci – podobnie (2B). Nie w ciąży (2C)."
+    },
+    {
+      "front": "APPAC – wyniki po roku i po 5 latach?",
+      "back": "Rok: 27,3% operowanych (72,7% bez operacji), bez ropni po odroczonej appendektomii. 5 lat: nawrót 39,1%, postać powikłana tylko 2,3%; powikłania 6,5% vs 24,4% po appendektomii."
+    },
+    {
+      "front": "Kryteria Hanssona – duża szansa wyleczenia antybiotykiem (89%)?",
+      "back": "CRP < 60 [mg/l], leukocyty < 12 × 10⁹/l, wiek < 60 lat."
+    },
+    {
+      "front": "Kamień kałowy w OZWR – znaczenie?",
+      "back": "Niezależny czynnik perforacji i niepowodzenia leczenia nieoperacyjnego (u dzieci niepowodzenie 47–60%) → operacja."
+    },
+    {
+      "front": "Jak prowadzić antybiotykoterapię w leczeniu nieoperacyjnym OZWR?",
+      "back": "Najpierw dożylnie, potem doustnie wg stanu chorego (1B); w RCT ≥ 48 h dożylnie, łącznie 7–10 dni. Np. ceftriakson 2 g co 24 h + metronidazol 500 mg."
+    },
+    {
+      "front": "Czas appendektomii u dorosłych z niepowikłanym OZWR?",
+      "back": "Najbliższa lista w ciągu 24 h (1B); nie ponad 24 h od przyjęcia (1B). Operacja w 3. dniu – śmiertelność 0,6% vs 0,1%."
+    },
+    {
+      "front": "Czas appendektomii u dzieci?",
+      "back": "Niepowikłane – nie ponad 24 h od przyjęcia; powikłane – wczesna appendektomia w ciągu 8 h (2C)."
+    },
+    {
+      "front": "Po ilu godzinach objawów istotnie rośnie ryzyko perforacji (Elniel)?",
+      "back": "Po 72 h (w porównaniu z 60–72 h) – chorych blisko 72 h objawów operuj w pierwszej kolejności."
+    }
+  ],
+  "gloss": {
+    "AAS": "Adult Appendicitis Score – skala ryzyka OZWR u dorosłych (≥ 16 pkt – duże, 11–15 – pośrednie, < 11 – małe).",
+    "QoE": "Jakość danych naukowych w systemie GRADE (wysoka, umiarkowana, niska, bardzo niska).",
+    "SoR": "Siła zalecenia w systemie GRADE (silna lub słaba).",
+    "APPAC": "Fińskie badania z randomizacją: antybiotyki vs appendektomia w niepowikłanym OZWR (APPAC, APPAC II, APPAC III).",
+    "NSQIP": "Amerykański rejestr jakości chirurgii (National Surgical Quality Improvement Program).",
+    "SSI": "Zakażenie miejsca operowanego (ang. surgical site infection).",
+    "ASA": "Klasyfikacja stanu ogólnego chorego przed znieczuleniem (American Society of Anesthesiologists), I–VI."
+  }
+}

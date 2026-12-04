@@ -57,6 +57,8 @@ eq('nie dubluje fiszek', Object.keys(addArticle({...cards}, 'x', 2)).length, 2);
 const all = [{id: 'c', date: '2026-11-28'}, {id: 'b', date: '2026-11-27'}, {id: 'a', date: '2026-11-26'}, {id: 'n', date: '2026-11-29'}];
 const p = plan(all, {b: {at: '2026-11-27'}}, '2026-11-28');
 eq('plan dnia', [p.main.id, p.dated, p.backlog.map(x => x.id), p.next.id], ['c', true, ['a'], 'n']);
+const px = plan([...all, {id: 'x', date: '2026-11-28', extra: 'p'}, {id: 'y', date: '2026-11-25', extra: 'p'}], {b: {at: '2026-11-27'}}, '2026-11-28');
+eq('📚 dodatkowe poza planem dnia', [px.main.id, px.backlog.map(x => x.id)], ['c', ['a']]);
 
 /* notifications: when and what (scripts/when.mjs) – 2026-11-30 is a Monday, 2026-11-29 a Sunday */
 const {slots, message, minutesOf} = await import('../scripts/when.mjs');

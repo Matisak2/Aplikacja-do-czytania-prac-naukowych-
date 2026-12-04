@@ -1,0 +1,705 @@
+{
+  "id": "2026-12-04-ozwr-rozpoznanie-powiklane-bom",
+  "date": "2026-12-04",
+  "kind": "podstawy",
+  "domain": "chirurgia",
+  "extra": "ostry-brzuch",
+  "minutes": 28,
+  "long": false,
+  "lek": true,
+  "title": "Rozpoznawanie OZWR niepowikłanego i powikłanego u dorosłych – skale, badania i obrazowanie",
+  "titleOrig": "Diagnosis of Uncomplicated and Complicated Appendicitis in Adults",
+  "why": "Krótki, bardzo praktyczny przegląd zespołu z Amsterdamu i Turku (autorzy badań APPAC i holenderskich wytycznych). Uczy **myślenia diagnostycznego**: kiedy test ma **potwierdzić**, a kiedy **wykluczyć** OZWR, dlaczego sama klinika myli się u ponad 40% chorych, ile naprawdę dają skale Alvarado, AIRS i AAS (pełne tabele punktacji) i jak **odróżnić postać powikłaną** (skale SAS i APSI, kamień kałowy) – od tego zależy, czy chory może dostać antybiotyk zamiast operacji.",
+  "scope": {
+    "full": true,
+    "text": "Pełne tłumaczenie przeglądu (bez bibliografii i numerów odnośników), ze streszczeniem. Ryciny 1 (tabela 2 × 2) i 2 (schemat dwuetapowej diagnostyki) opisano słownie; tabele 1 i 2 przetłumaczono."
+  },
+  "readerNotes": [
+    "Przegląd **narracyjny** (nie systematyczny) z 2021 r. – autorzy sami połączyli wyniki skal „dużego ryzyka” w modelu statystycznym; to ich własna analiza, nie opublikowana osobno metaanaliza. Część autorów (Salminen, Boermeester) prowadziła cytowane badania (APPAC, SNAPSHOT) – to eksperci, ale i strona sporu o rutynowe obrazowanie.",
+    "Autorzy opowiadają się za **obrazowaniem prawie u każdego** chorego (z wyjątkiem małego ryzyka), co różni się od zalecenia WSES 2020 1.9 (laparoskopia bez TK u młodych z wysokimi wynikami skal). W Polsce dostępność TK na SOR jest dobra, ale MR w trybie pilnym – ograniczona.",
+    "**Ust. 47 – sprzeczność w oryginale:** „po wykluczeniu podgrupy chorych bez kamienia kałowego” – z kontekstu wynika, że chodzi o wykluczenie chorych z kamieniem kałowym (to po ich wykluczeniu wyniki leczenia zachowawczego i operacji się wyrównywały).",
+    "**Tabela 1:** w AAS najwyższe stężenia CRP dają mniej punktów niż pośrednie – to nie błąd tłumaczenia, tak skonstruowano skalę (bardzo wysokie CRP sugeruje inną przyczynę lub postać powikłaną). W kolumnie Alvarado oryginał podaje 1 pkt za każdy stopień objawu otrzewnowego.",
+    "Ostatnie zdanie metod („preferujemy RCT i metaanalizy”) nie zmienia faktu, że wiele liczb pochodzi z pojedynczych kohort (np. 1024 chorych z badaniami laboratoryjnymi, SNAPSHOT).",
+    "Od 2021 r. ukazały się kolejne wyniki (np. długa obserwacja CODA, APPAC II i III) – ten tekst ich nie obejmuje."
+  ],
+  "source": {
+    "authors": "W. J. Bom, J. C. G. Scheijmans, P. Salminen, M. A. Boermeester",
+    "journal": "Scandinavian Journal of Surgery",
+    "year": 2021,
+    "doi": "10.1177/14574969211008330",
+    "pmid": "33851877",
+    "pmcid": "PMC8258714",
+    "citation": "Bom WJ, Scheijmans JCG, Salminen P, Boermeester MA. Diagnosis of Uncomplicated and Complicated Appendicitis in Adults. Scand J Surg. 2021;110(2):170-179."
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Tłumaczenie na język polski (całość, ze streszczeniem z PubMed); ryciny opisane słownie; tabele przetłumaczone (w tabeli 1 wiersze z kilkoma progami połączone w jeden); pominięte bibliografia i numery odnośników; dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, quiz i fiszki."
+  },
+  "blocks": [
+    {
+      "t": "h3",
+      "pl": "Streszczenie – tło",
+      "en": "Abstract – Background"
+    },
+    {
+      "t": "p",
+      "pl": "Diagnostyka OZWR nadal jest trudna. Część wytycznych zaleca stratyfikację ryzyka na podstawie parametrów klinicznych, inne – standardowe obrazowanie u wszystkich chorych. Ponieważ leczenie nieoperacyjne niepowikłanego OZWR okazało się wykonalne i bezpieczne, odróżnienie postaci niepowikłanej od powikłanej ma zasadnicze znaczenie. Przejrzeliśmy piśmiennictwo, by opisać optymalną strategię rozpoznawania OZWR.",
+      "en": "Diagnostic work-up of acute appendicitis remains challenging. While some guidelines advise to use a risk stratification based on clinical parameters, others use standard imaging in all patients. As non-operative management of uncomplicated appendicitis has been identified as feasible and safe, differentiation between uncomplicated and complicated appendicitis is of paramount importance. We reviewed the literature to describe the optimal strategy for diagnosis of acute appendicitis."
+    },
+    {
+      "t": "h3",
+      "pl": "Streszczenie – metody",
+      "en": "Abstract – Methods"
+    },
+    {
+      "t": "p",
+      "pl": "Przeprowadzono przegląd narracyjny dotyczący rozpoznawania OZWR u dorosłych. Analizowano zarówno strategie, jak i cele diagnostyki.",
+      "en": "A narrative review about the diagnosis of acute appendicitis in adult patients was conducted. Both diagnostic strategies and goals were analyzed."
+    },
+    {
+      "t": "h3",
+      "pl": "Streszczenie – wyniki",
+      "en": "Abstract – Results"
+    },
+    {
+      "t": "p",
+      "pl": "W rozpoznawaniu OZWR ważne jest zarówno potwierdzanie, jak i wykluczanie choroby. Pojedyncze objawy kliniczne i wyniki laboratoryjne nie wystarczają, ale połączone w skalę diagnostyczną pozwalają lepiej przewidzieć ryzyko OZWR. Do trafnego rozpoznania obrazowanie wydaje się jednak obowiązkowe u chorych z podejrzeniem OZWR. Skale łączące cechy kliniczne i obrazowe mogą odróżniać postać niepowikłaną od powikłanej i pozwalać wykluczyć postać powikłaną. U chorych z niepowikłanym OZWR leczonych zachowawczo trzeba określić czynniki przewidujące brak odpowiedzi na antybiotyk i nawrót, by zoptymalizować wyniki leczenia.",
+      "en": "For diagnosing acute appendicitis, both ruling in and ruling out the disease are important. Clinical and laboratory findings individually do not suffice, but when combined in a diagnostic score, a better risk prediction can be made for having acute appendicitis. However, for accurate diagnosis imaging seems obligatory in patients suspected for acute appendicitis. Scoring systems combining clinical and imaging features may differentiate between uncomplicated and complicated appendicitis and may enable ruling out complicated appendicitis. Within conservatively treated patients with uncomplicated appendicitis, predictive factors for non-responsiveness to antibiotics and recurrence of appendicitis need to be defined in order to optimize treatment outcomes."
+    },
+    {
+      "t": "h3",
+      "pl": "Streszczenie – wnioski",
+      "en": "Abstract – Conclusion"
+    },
+    {
+      "t": "p",
+      "pl": "Standardowe obrazowanie zwiększa moc diagnostyczną zarówno w potwierdzaniu, jak i wykluczaniu OZWR. Włączenie cech obrazowych do skal klinicznych może lepiej odróżniać postać niepowikłaną od powikłanej. Lepszy dobór chorych do antybiotykoterapii może zmniejszyć odsetek nawrotów i poprawić wyniki leczenia.",
+      "en": "Standard imaging increases the diagnostic power for both ruling in and ruling out acute appendicitis. Incorporating imaging features in clinical scoring models may provide better differentiation between uncomplicated and complicated appendicitis. Optimizing patient selection for antibiotic treatment of appendicitis may minimize recurrence rates, resulting in better treatment outcomes."
+    },
+    {
+      "t": "h",
+      "pl": "Ostre zapalenie wyrostka robaczkowego",
+      "en": "Acute Appendicitis"
+    },
+    {
+      "t": "p",
+      "pl": "Zapalenie wyrostka robaczkowego to najczęstsza choroba zakaźna w obrębie jamy brzusznej. Przy ryzyku w ciągu życia wynoszącym prawie 1 na 11 osób rozpoznano je u niezliczonej liczby chorych na świecie. Wciąż jednak wiele trzeba się nauczyć o podejściu diagnostycznym. Wytyczne różnią się w zaleceniach co do standardowej diagnostyki. W ostatnich dekadach opisano wiele klinicznych reguł predykcyjnych. Większość skal pozwala w pewnym stopniu ocenić ryzyko bez uwzględnienia cech obrazowych. Przy stosowaniu takich skal proponuje się wybiórcze obrazowanie: wynik w kategorii małego ryzyka może kończyć dalszą diagnostykę w kierunku OZWR, wynik pośredniego ryzyka prowadzić do obrazowania, a wynik dużego ryzyka – do bezpośredniej eksploracji chirurgicznej. Część wytycznych zaleca skale kliniczne, a inne – standardowe obrazowanie u wszystkich chorych z podejrzeniem OZWR.",
+      "en": "Appendicitis is the most common infectious disease in the abdomen. With a lifetime risk of almost 1 in 11 persons, appendicitis has been diagnosed in innumerable patients worldwide. Still, there is a lot to learn about the diagnostic approach. Guidelines vary in their advice for standard diagnostics. Multiple clinical prediction rules have been described during the past decades. Most scores provide some evidence for a risk stratification without including imaging features. For practicing such clinical scores, selective imaging has been proposed; a score result in the low-risk category may end further investigation for the diagnosis of acute appendicitis, an intermediate risk score may lead to imaging, and a high-risk score may result in direct surgical exploration. While some guidelines advise the use of clinical scoring systems, others recommend standard imaging in all patients with suspected appendicitis."
+    },
+    {
+      "t": "p",
+      "pl": "Poza wiarygodnym rozpoznaniem OZWR zamiast innych przyczyn bólu brzucha coraz ważniejsze staje się **odróżnienie postaci niepowikłanej od powikłanej**, bo przybywa danych o możliwości leczenia niepowikłanego OZWR antybiotykami zamiast operacji. To rozróżnienie opiera się na założeniu, że niepowikłane i powikłane OZWR to **dwie różne jednostki**. Proste, czyli niepowikłane OZWR definiuje się jako ropowicze (flegmoniczne) zapalenie wyrostka bez cech martwicy i perforacji, a złożone, czyli powikłane – jako ogniskową lub pełnościenną martwicę, która w końcu może doprowadzić do perforacji. Rozróżnienie jest ważne, bo niepowikłane OZWR można leczyć zachowawczo antybiotykami bez operacji, a nawet może ono ustąpić samoistnie bez antybiotyku. Natomiast chorzy z powikłanym OZWR wymagają pilnej appendektomii – z wyjątkiem chorych z ropniem okołowyrostkowym.",
+      "en": "Besides reliable diagnosis of acute appendicitis instead of alternative explanations of abdominal pain, discriminating uncomplicated from complicated appendicitis becomes more and more relevant as evidence is growing for the feasibility of treatment with antibiotics compared to surgery in uncomplicated appendicitis. This discrimination is based on the principle that uncomplicated and complicated appendicitis are two different entities. Simple or uncomplicated appendicitis is defined as a phlegmonous inflamed appendix without signs of necrosis or perforation, whereas complex or complicated appendicitis has focal or transmural necrosis, which eventually may lead to perforation. Differentiation between both entities is important, as uncomplicated appendicitis may be treated conservatively with antibiotics without the need for surgery, or may even resolve spontaneously without the need for antibiotic treatment. In contrast, patients with complicated appendicitis require emergency appendectomy with the exception of patients presenting with a periappendicular abscess."
+    },
+    {
+      "t": "p",
+      "pl": "W tym przeglądzie narracyjnym omawiamy różne sposoby rozpoznawania OZWR, związane z nimi rozważania i szczegółowo – odróżnianie postaci niepowikłanej od powikłanej. Opieramy się na dostępnym piśmiennictwie, preferując badania z randomizacją i dobrze zaprojektowane metaanalizy zamiast pojedynczych badań kohortowych.",
+      "en": "In this narrative review, we will focus on the different ways of diagnosing acute appendicitis, discuss the considerations, and zoom in on the differentiation between uncomplicated and complicated appendicitis. We will base our view on available literature, preferring the use of randomized controlled trials or well-designed meta-analyses over single cohort studies."
+    },
+    {
+      "t": "h",
+      "pl": "Dokładność diagnostyczna: potwierdzić czy wykluczyć?",
+      "en": "Diagnostic Accuracy: To Rule In or to Rule Out?"
+    },
+    {
+      "t": "p",
+      "pl": "Przy rozpoznawaniu OZWR u chorego z bólem brzucha dokładność diagnostyczna opiera się, w uproszczeniu, na klasycznej tabeli czteropolowej (2 × 2) – zob. ryc. 1.",
+      "en": "When diagnosing acute appendicitis in a patient with abdominal pain, the diagnostic accuracy is, in a simplified way, based on the classical contingency or 2 × 2 table, see Fig. 1."
+    },
+    {
+      "t": "p",
+      "pl": "Ryc. 1. Standardowa tabela czteropolowa: wynik testu (dodatni/ujemny) vs rzeczywisty stan chorego wg „złotego standardu” (choroba obecna/nieobecna) – wyniki prawdziwie i fałszywie dodatnie oraz prawdziwie i fałszywie ujemne; z nich liczy się czułość, swoistość, PPV i NPV. [Opis słowny ryciny.]",
+      "en": "Fig. 1. Standard contingency table. *Status of person according to “Gold Standard.”"
+    },
+    {
+      "t": "p",
+      "pl": "Rzeczywista sytuacja diagnostyczna jest jednak bardziej złożona. Chorzy z bólem brzucha i podejrzeniem OZWR prezentują całe spektrum chorób, w tym dwa stopnie ciężkości OZWR. Trudne zadanie diagnostyczne polega na odróżnieniu co najmniej czterech kategorii:",
+      "en": "However, the actual diagnostic situation is more complex. Patients with abdominal pain and suspicion of appendicitis present with a spectrum of diseases, including the two levels of appendicitis severity. The difficult diagnostic task is to differentiate between at least four different categories:"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "1. Chorzy z bólem brzucha bez OZWR i bez innej choroby wymagającej leczenia (tradycyjnie: niecharakterystyczny ból brzucha, ang. _non-specific abdominal pain_, NSAP), których nie trzeba diagnozować ani leczyć.",
+        "2. Chorzy z OZWR:",
+        "(a) chorzy z niepowikłanym OZWR, którzy nie wymagają pilnego leczenia operacyjnego albo w ogóle leczenia operacyjnego;",
+        "(b) chorzy z powikłanym OZWR wymagający pilnego leczenia operacyjnego.",
+        "3. Chorzy z innymi chorobami wymagającymi dalszej diagnostyki lub leczenia."
+      ],
+      "en": [
+        "1. Patients with abdominal pain without appendicitis and with no other condition needing treatment (traditionally called non-specific abdominal pain (NSAP)) and therefore do not need to be diagnosed or treated.",
+        "2. Patients with acute appendicitis:",
+        "(a) Patients with uncomplicated appendicitis who do not need urgent surgical treatment or surgical treatment at all.",
+        "(b) Patients with complicated appendicitis in need of urgent surgical treatment.",
+        "3. Patients with other conditions who need further diagnostic work-up or treatment."
+      ]
+    },
+    {
+      "t": "p",
+      "pl": "Do prawidłowego rozpoznania OZWR proponuje się podejście **dwuetapowe** (ryc. 2). W pierwszym etapie trzeba postawić rozpoznanie „OZWR”. U chorych bez OZWR trzeba znaleźć właściwą inną przyczynę dolegliwości, bo niektóre choroby jamy brzusznej wymagają pilnego leczenia. Po potwierdzeniu OZWR w drugim etapie odróżnia się postać niepowikłaną od powikłanej, bo w tych różnych chorobach można rozważyć różne leczenie.",
+      "en": "To diagnose acute appendicitis correctly, a “two-stage” approach is suggested, see Fig. 2. In the first stage, the diagnosis “acute appendicitis” needs to be made. For patients without acute appendicitis, a correct other cause of their complaints needs to be found, as some abdominal pathologies require urgent treatment. After confirming the diagnosis of acute appendicitis, a distinction will be made between uncomplicated and complicated appendicitis in the second stage, as different treatment options can be considered for these different diseases."
+    },
+    {
+      "t": "p",
+      "pl": "Ryc. 2. Dwuetapowe podejście diagnostyczne. Etap 1 (SOR): OZWR czy nie? – bez OZWR: niecharakterystyczny ból brzucha (NSAP) albo inna choroba wymagająca diagnostyki/leczenia. Etap 2: OZWR niepowikłane (możliwe leczenie antybiotykiem) czy powikłane (pilna operacja*). *Z wyjątkiem chorych z ropniem wewnątrzbrzusznym. [Opis słowny ryciny na podstawie tekstu i podpisu.]",
+      "en": "Fig. 2. “Two-stage” diagnostic approach. ED: emergency department; NSAP: non-specific abdominal pain. *Except for patients with an intra-abdominal abscess."
+    },
+    {
+      "t": "p",
+      "pl": "Istnieje kilka strategii rozpoznawania różnych kategorii chorób jamy brzusznej w etapie 1. Aby wybrać właściwą, trzeba określić cel diagnostyczny: **potwierdzenie** (ang. _rule in_) czy **wykluczenie** (ang. _rule out_) choroby. Do potwierdzenia potrzebne są duża swoistość i duża wartość predykcyjna dodatnia (PPV), a do wykluczenia – duża czułość i duża wartość predykcyjna ujemna (NPV). Przy większej czułości swoistość może być mniejsza i odwrotnie. Wybierając test, trzeba brać pod uwagę jego właściwości diagnostyczne.",
+      "en": "There are several strategies to diagnose the different categories of abdominal pathology in stage 1. For selecting the right diagnostic approach, it is important to clarify the diagnostic goal: ruling in or ruling out a disease. To rule in a disease, both specificity and positive predictive value (PPV) need to be high, while for ruling out, sensitivity and negative predictive value (NPV) should both be high. At higher sensitivity, specificity may be lower, and vice versa. Diagnostic characteristics need to be considered when selecting a diagnostic test."
+    },
+    {
+      "t": "p",
+      "pl": "Przy rozpoznawaniu OZWR w pierwszym etapie mała czułość lub mała NPV mogą prowadzić do wypisania z SOR chorych, którzy w rzeczywistości mają OZWR. Przeoczone rozpoznania opóźniają leczenie. W niepowikłanym OZWR opóźnienie co najmniej do 24 h nie wydaje się zwiększać odsetka powikłań pooperacyjnych. Natomiast w powikłanym OZWR opóźnienie appendektomii prowadzi do większej liczby powikłań. Z kolei mała swoistość lub mała PPV mogą prowadzić do nadrozpoznawania, a więc dużego odsetka negatywnych appendektomii (ang. _negative appendectomy rate_, NAR). Dlatego ważne jest zarówno potwierdzanie, jak i wykluczanie OZWR.",
+      "en": "In case of diagnosing acute appendicitis in the first diagnostic stage, low sensitivity or low NPV may lead to discharge from the emergency room (ER) of patients who actually have appendicitis. Missed diagnoses lead to treatment delay. In patients with uncomplicated appendicitis, a delay for up to at least 24 h does not appear to increase the postoperative complication rate. However, in complicated appendicitis, delaying appendectomy leads to more complications. In contrast, low specificity or low PPV may lead to overdiagnosis, causing high negative appendectomy rates (NARs). Therefore, both ruling in and ruling out acute appendicitis are important."
+    },
+    {
+      "t": "p",
+      "pl": "Przy odróżnianiu postaci niepowikłanej od powikłanej w drugim etapie ważniejsze wydaje się **wykluczenie** powikłanego OZWR niż jego potwierdzenie. Jeśli rozważa się antybiotykoterapię, trzeba wykluczyć postać powikłaną – czułość i NPV dla powikłanego OZWR muszą więc być duże. Potwierdzenie postaci powikłanej jest mniej ważne, bo chorzy z fałszywie dodatnim wynikiem (w rzeczywistości z niepowikłanym OZWR) zostaną zoperowani, co obecnie jest standardowym leczeniem każdego OZWR.",
+      "en": "For discrimination between uncomplicated and complicated appendicitis in the second diagnostic stage, ruling out complicated appendicitis seems more important than ruling in. If antibiotic treatment is considered, complicated appendicitis should be ruled out. Therefore, sensitivity and NPV for complicated appendicitis must be high. Ruling in complicated appendicitis is less important, as patients with a false positive test for complicated appendicitis—actually having uncomplicated appendicitis—will undergo surgery, which is at the moment the standard therapy for any acute appendicitis."
+    },
+    {
+      "t": "h",
+      "pl": "Diagnostyka OZWR",
+      "en": "Diagnostic Work-Up for Acute Appendicitis"
+    },
+    {
+      "t": "p",
+      "pl": "Kilka wytycznych międzynarodowych i krajowych podaje zalecenia dotyczące diagnostyki przy podejrzeniu OZWR. Diagnostyka różni się między krajami, co wyraźnie przekłada się na różnice w NAR. Niektóre wytyczne stosują skale, inne tylko ocenę kliniczną lekarza prowadzącego, a jeszcze inne standardowe obrazowanie do rozpoznawania OZWR u wszystkich lub u wybranej grupy chorych.",
+      "en": "Several guidelines, international and national, give advice about the diagnostic work-up for suspected acute appendicitis. The diagnostic work-up differs per country, which leads explicitly to differences in NARs. Some guidelines use scoring systems, some only use clinical assessment of the treating physicians, and some guidelines use standardized imaging to diagnose acute appendicitis in all patients or in a selected group of patients."
+    },
+    {
+      "t": "h3",
+      "pl": "Ocena kliniczna",
+      "en": "Clinical View"
+    },
+    {
+      "t": "p",
+      "pl": "Tradycyjnie rozpoznanie stawia się na podstawie oceny klinicznej. Wywiad i badanie przedmiotowe wraz z wynikami badań laboratoryjnych nadal uchodzą za podstawę rozpoznania OZWR, ale cechuje je duża zmienność oceny i daleka od doskonałości dokładność. Na podstawie wywiadu, badania przedmiotowego i rutynowych badań laboratoryjnych, bez obrazowania, prawidłowe rozpoznanie kliniczne u chorych z ostrym bólem brzucha nie powiodło się u 44% chorych w przypadku chirurgów w trakcie szkolenia i u 43% w przypadku specjalistów. W rozpoznawaniu OZWR dokładność rezydentów i specjalistów jest porównywalna: czułość 76–85%, swoistość 82–87%. Oznacza to, że jeśli rozpoznanie u chorych z podejrzeniem OZWR opiera się tylko na ocenie klinicznej chirurga lub rezydenta, przeoczy się 15–24% chorych z OZWR, a NAR wyniesie 13–18% – znacznie powyżej idealnej górnej granicy 5%. Dlatego na podstawie samej oceny klinicznej nie można trafnie potwierdzić ani wykluczyć OZWR.",
+      "en": "The traditional way of setting a diagnosis is based on clinical assessment. History taking and physical examination combined with laboratory findings are still seen as the cornerstone of diagnosing acute appendicitis, but have a high intra-observer variability and a far from perfect accuracy. The correct clinical diagnosis of both surgical trainees and surgeons failed in 44% and 43% of patients with acute abdominal pain, respectively, when based on medical history, physical examination findings, and routine laboratory tests, but no imaging. For the diagnosis of acute appendicitis, diagnostic accuracy of trainees and surgeons is comparable; sensitivity and specificity vary from 76% to 85% and 82% to 87%, respectively. These data mean that if only the clinical assessment of the surgeon or surgical trainee is used to set a diagnosis in patients with suspected appendicitis, 15%–24% of patients with acute appendicitis are missed and an NAR of 13%–18% will be seen, which is much higher than the ideal upper limit of 5%. Therefore, patients cannot be accurately ruled in or ruled out based on clinical assessment only."
+    },
+    {
+      "t": "h3",
+      "pl": "Badania laboratoryjne",
+      "en": "Laboratory Tests"
+    },
+    {
+      "t": "p",
+      "pl": "Oprócz badania klinicznego jako kolejny krok w rozpoznawaniu OZWR powszechnie stosuje się badania laboratoryjne, takie jak liczba leukocytów (WBC) czy białko C-reaktywne (CRP). Pojedynczo te markery zapalne słabo różnicują, ale łącznie lepiej odróżniają OZWR od jego braku. Wg prospektywnych danych 1024 chorych z klinicznym podejrzeniem OZWR to połączenie nie pozwala jednak wystarczająco potwierdzić ani wykluczyć OZWR. Badając różne punkty odcięcia WBC i CRP, można osiągnąć maksymalną NPV 88% w wykluczaniu OZWR. Choć ta wartość wydaje się duża, dotyczy tylko małej podgrupy (9,9% kohorty) typowych chorych z WBC < 10 × 10⁹/l lub CRP < 10 mg/l. Ponieważ w innych kategoriach chorych NPV jest gorsza, wykluczanie OZWR wyłącznie na podstawie badań laboratoryjnych nie jest dobrą strategią. Przy potwierdzaniu OZWR na podstawie samych markerów zapalnych PPV sięga 74,2%; maksimum to dotyczy chorych z WBC > 20 × 10⁹/l, stanowiących tylko 6,1% z 1024 chorych. Potwierdzanie OZWR na podstawie samych badań laboratoryjnych jest więc jeszcze trudniejsze niż wykluczanie. Nie dziwi to, bo CRP i WBC to ogólne, nieswoiste markery zapalenia, mało pomocne w konkretnym rozpoznaniu. Pomocne mogą być modele ustrukturyzowane, np. skale kliniczne uwzględniające badania laboratoryjne.",
+      "en": "In addition to clinical examination, laboratory tests such as white blood cell (WBC) count or C-reactive protein (CRP) are widely used as a next step in diagnosing acute appendicitis. Individually, these inflammatory markers are weak discriminators, but when combined they achieve a higher discriminatory power in diagnosing acute appendicitis versus no appendicitis. Nevertheless, according to a study of prospective data, including 1024 patients presenting with clinical suspicion of acute appendicitis, this combination is not able to sufficiently rule in or rule out appendicitis. By exploration of different cut-off values for WBCs and CRP, a maximal NPV of 88% can be reached for ruling out appendicitis. Although this maximal NPV seems high, it is found only in a small subgroup (9.9% of the total cohort) consisting of typical patients having WBC <10 × 10⁹/L or CRP <10 mg/L. Since the NPV is less optimal in other patient categories, ruling out appendicitis based only on laboratory tests is not a good strategy. For ruling in appendicitis based on inflammatory markers only, a PPV up to 74.2% is found; this maximum is seen in patients with WBC >20 × 10⁹/L who comprise only 6.1% of the 1024 patients in the cohort. Therefore, ruling in appendicitis based only on laboratory tests is even more troublesome than ruling out. This is not surprising as CRP and WBC are general and non-specific inflammatory markers, and thereby less helpful for a specific diagnosis. Structured models, such as clinical scoring systems including laboratory tests, may be helpful."
+    },
+    {
+      "t": "h3",
+      "pl": "Skale kliniczne",
+      "en": "Clinical Scoring Systems"
+    },
+    {
+      "t": "p",
+      "pl": "Aby uniknąć subiektywnej interpretacji objawów i wyników badań, opracowano standardowe kliniczne skale ryzyka. Pierwotnie najlepiej znaną skalą opartą na parametrach klinicznych była skala Alvarado. Standardy przesunęły się jednak w stronę nowszych modeli. Aktualizacja wytycznych jerozolimskich WSES z 2020 r. zaleca jako skale diagnostyczne OZWR skalę AIRS (ang. _Appendicitis Inflammatory Response Score_) i AAS (ang. _Adult Appendicitis Score_) – zob. tabela 1.",
+      "en": "To overcome subjective interpretation of clinical signs and lab tests, standardized clinical risk scores have been composed. Originally, the Alvarado score is the best-known scoring system based on clinical parameters for the diagnosis of acute appendicitis. However, standards have changed to more recent scoring models. The 2020 update of WSES Jerusalem guidelines for diagnosis and treatment of acute appendicitis recommend the use of the Appendicitis Inflammatory Response Score (AIRS) and the Adult Appendicitis Score (AAS) as diagnostic scores of acute appendicitis, see Table 1."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 1. Kliniczne skale diagnostyczne: Alvarado, AIRS i AAS (punkty)",
+      "head": [
+        "Cecha",
+        "Alvarado",
+        "AIRS",
+        "AAS"
+      ],
+      "rows": [
+        [
+          "Przemieszczenie bólu",
+          "1",
+          "–",
+          "2"
+        ],
+        [
+          "Brak łaknienia",
+          "1",
+          "–",
+          "–"
+        ],
+        [
+          "Nudności/wymioty",
+          "1",
+          "–",
+          "–"
+        ],
+        [
+          "Wymioty",
+          "–",
+          "1",
+          "–"
+        ],
+        [
+          "Ból w prawym dole biodrowym / prawym dolnym kwadrancie",
+          "2",
+          "1",
+          "2"
+        ],
+        [
+          "Objaw otrzewnowy (ból przy zwolnieniu ucisku) – łagodny",
+          "1",
+          "1",
+          "–"
+        ],
+        [
+          "Objaw otrzewnowy – umiarkowany",
+          "1",
+          "2",
+          "–"
+        ],
+        [
+          "Objaw otrzewnowy – silny",
+          "1",
+          "3",
+          "–"
+        ],
+        [
+          "Obrona mięśniowa – łagodna",
+          "–",
+          "–",
+          "2"
+        ],
+        [
+          "Obrona mięśniowa – umiarkowana/silna",
+          "–",
+          "–",
+          "4"
+        ],
+        [
+          "Tkliwość w prawym dolnym kwadrancie – kobiety 16–49 lat",
+          "–",
+          "–",
+          "1"
+        ],
+        [
+          "Tkliwość w prawym dolnym kwadrancie – pozostali chorzy",
+          "–",
+          "–",
+          "3"
+        ],
+        [
+          "Podwyższona temperatura",
+          "1 (> 37,5°C)",
+          "1 (> 38,5°C)",
+          "–"
+        ],
+        [
+          "WBC (× 10⁹/l) 7,2–10",
+          "–",
+          "–",
+          "1"
+        ],
+        [
+          "WBC 10–10,9",
+          "2",
+          "1",
+          "1"
+        ],
+        [
+          "WBC 10,9–14",
+          "2",
+          "1",
+          "2"
+        ],
+        [
+          "WBC 14–15",
+          "2",
+          "1",
+          "3"
+        ],
+        [
+          "WBC ≥ 15",
+          "2",
+          "2",
+          "3"
+        ],
+        [
+          "Przesunięcie w lewo (> 75% neutrofilów)",
+          "1",
+          "–",
+          "–"
+        ],
+        [
+          "Granulocyty wielojądrzaste",
+          "–",
+          "0 (< 70%); 1 (70–84%); 2 (≥ 85%)",
+          "2 (62–75%); 3 (75–83%); 4 (≥ 83%)"
+        ],
+        [
+          "CRP (mg/l), objawy < 24 h",
+          "–",
+          "0 (< 10); 1 (10–49); 2 (≥ 50)",
+          "2 (4–11); 3 (11–25); 5 (25–83); 1 (≥ 83)"
+        ],
+        [
+          "CRP (mg/l), objawy > 24 h",
+          "–",
+          "0 (< 10); 1 (10–49); 2 (≥ 50)",
+          "0 (< 12); 2 (12–152); 1 (≥ 152)"
+        ]
+      ],
+      "note": "AAS – Adult Appendicitis Score; AIRS – Appendicitis Inflammatory Response Score; CRP – białko C-reaktywne; WBC – liczba leukocytów. Tak w oryginale: w AAS wyższe CRP (≥ 83 lub ≥ 152 mg/l) daje mniej punktów niż wartości pośrednie, a w Alvarado nie ma punktów za WBC 7,2–10."
+    },
+    {
+      "t": "h3",
+      "pl": "Małe ryzyko OZWR (wykluczenie)",
+      "en": "Low-risk for appendicitis (rule out)"
+    },
+    {
+      "t": "p",
+      "pl": "Skala diagnostyczna może zakwalifikować podgrupę chorych jako „małe ryzyko OZWR”, co służy do wykluczenia OZWR. Niedawne badanie zwalidowało 15 skal do wskazywania takich chorych w kohorcie z ostrym bólem w prawym dole biodrowym w Wielkiej Brytanii. Wg przyjętych tam standardów idealna skala ma dużą swoistość przy odsetku niepowodzeń (1 − NPV) poniżej 5%. Innymi słowy idealna skala OZWR powinna (1) prawidłowo klasyfikować chorych bez OZWR jako „bez OZWR”, czyli trafnie wykluczać OZWR (przy maksymalnym akceptowalnym odsetku niepowodzeń 5%), oraz (2) prawidłowo klasyfikować chorych z OZWR jako „OZWR”, z najlepszą możliwą swoistością. Po znalezieniu najlepszego modelu skale zwalidowano zewnętrznie na danych z innych krajów europejskich. W brytyjskiej kohorcie 3613 kobiet najlepiej sprawdziła się AAS: przy punkcie odcięcia ≤ 8 swoistość wynosiła 63,1%, a odsetek niepowodzeń tylko 3,7%. Oznacza to, że wśród 1856 chorych z małym ryzykiem wg AAS tylko 69 miało OZWR. Jednak walidacja zewnętrzna w innych krajach dała odsetek niepowodzeń do 17,5%. U 1732 brytyjskich mężczyzn najlepiej sprawdziła się nie AAS, lecz AIRS: odsetek niepowodzeń 2,4% przy swoistości 24,7% i punkcie odcięcia ≤ 2. W walidacji w kohortach z innych krajów odsetek niepowodzeń jednak rósł – aż do 32%. Grupa badawcza RIFT stwierdza, że jej wyniki „należy ostrożnie przenosić na warunki poza Wielką Brytanią”. Rzeczywiście, choć wyniki RIFT wydają się obiecujące w kohorcie brytyjskiej, wykluczanie OZWR wyłącznie skalą kliniczną nie sprawdza się w innych kohortach i nie pozwala też odróżnić postaci powikłanej od niepowikłanej.",
+      "en": "A diagnostic score may be able to classify a subgroup of patients as “low-risk for acute appendicitis,” which is used to rule out acute appendicitis. A recent study has validated 15 scoring systems for the identification of these low-risk patients in a cohort of patients presenting with acute right iliac fossa (RIF) pain in the United Kingdom. According to their standards, the ideal scoring system has a high specificity, while maintaining a failure rate (1-NPV) of less than 5%. In other words, an ideal appendicitis score should be able to correctly classify patients without appendicitis as “no appendicitis” or rule out acute appendicitis accurately (in terms of a maximum acceptable failure rate of 5%) and correctly classify patients with appendicitis as “appendicitis” in terms of the best achievable specificity. After finding the best model, the scoring systems have been externally validated in data sets from other European countries. In the British cohort of 3613 women, the AAS performs best. Using a cut-off score of 8 or less, a specificity of 63.1% is found, associated with a failure rate of only 3.7%. This means that based on the AAS, only 69 out of 1856 patients who score a low-risk of acute appendicitis do have an appendicitis. However, external validation in other countries has resulted in a failure rate up to 17.5%. In 1732 male British patients, not the AAS but the AIRS has performed best; the failure rate was 2.4% with a specificity of 24.7% at a cut-off score of 2 or less. This failure rate, however, increases during validation in cohorts from other countries, and is as high as 32%. The RIFT study group states that their study results “should be extrapolated cautiously to settings outside the UK”. Indeed, although the results of the RIFT study group seem promising in a cohort of UK patients, ruling out appendicitis based on a mere clinical scoring system does not perform well in other cohorts and will also not enable differentiation between complicated and uncomplicated appendicitis."
+    },
+    {
+      "t": "h3",
+      "pl": "Duże ryzyko OZWR (potwierdzenie)",
+      "en": "High-risk for appendicitis (rule in)"
+    },
+    {
+      "t": "p",
+      "pl": "Potwierdzanie OZWR to inna historia – chodzi o chorych z grupy „dużego ryzyka OZWR”. Wytyczne WSES sugerują, że u chorych poniżej 40 lat z wynikiem skali wskazującym na duże ryzyko można pominąć obrazowanie przekrojowe i przejść do laparoskopii (diagnostycznej). Za chorych dużego ryzyka uważa się chorych z wynikiem AIR lub Alvarado ≥ 9 albo AAS ≥ 16. Brakuje jednak metaanaliz dotyczących potwierdzania OZWR skalami klinicznymi. W kilku badaniach walidowano skale do wskazywania chorych dużego ryzyka: cztery – skalę Alvarado, pięć – AIRS, dwa – AAS, ale wyniki są bardzo niejednorodne. Na potrzeby tego przeglądu połączyliśmy wyniki tych badań w dwuwymiarowym modelu efektów losowych logit-normalnym: czułość i swoistość wynosiły dla skali Alvarado 24% i 97%, dla AIRS 22% i 97%, a dla AAS 53% i 93%. Przy medianie częstości OZWR 37% daje to PPV 82% dla Alvarado, 81% dla AIRS i 82% dla AAS. Choć swoistość jest duża, takie PPV oznaczają duży NAR (18–19%), jeśli ostateczne rozpoznanie OZWR stawia się tylko na podstawie jednej z tych reguł. Standardowe obrazowanie zmniejsza liczbę negatywnych appendektomii, a więc i możliwe do uniknięcia ryzyko dla chorego.",
+      "en": "Ruling in appendicitis is a different story; these patients are classified as “high-risk for acute appendicitis.” The WSES guideline suggests that cross-sectional imaging may be avoided in patients younger than 40 years with a high-risk for appendicitis score result and one can proceed to (diagnostic) laparoscopy. High-risk patients are defined as patients with an AIR or Alvarado score of 9 and higher, or an AAS of 16 and higher. However, meta-analysis data on ruling in acute appendicitis based on clinical risk scores are lacking. Several studies have validated scoring models for the identification of patients at high-risk for appendicitis. Four studies have validated the Alvarado score, five the AIRS, and two the AAS, but results are very heterogeneous. We used a bivariate logit-normal random-effect model to pool results of the included studies for present review; the reported sensitivity and specificity for the Alvarado score were 24% and 97%, for the AIRS 22% and 97%, and for the AAS 53% and 93%, respectively. With a median prevalence of acute appendicitis of 37%, this would lead to a PPV of 82% for the Alvarado score, 81% for AIRS, and 82% for AAS. Although a high specificity is reached, these PPVs will lead to high NARs (18%–19%) when the final diagnosis of acute appendicitis is made only based on one of these clinical diagnostic rules. Standard use of imaging leads to less negative appendectomies and therefore lower avoidable risks for the patient."
+    },
+    {
+      "t": "h3",
+      "pl": "Koncepcja trzech stref testu (małe, pośrednie i duże ryzyko)",
+      "en": "The three test zone concept (low-, intermediate-, and high-risk scores)"
+    },
+    {
+      "t": "p",
+      "pl": "Koncepcja trzech stref testu z dwoma punktami odcięcia skali, wyznaczających potrzebę obrazowania, wydaje się obiecująca. Potrzeba jednak więcej powtarzalnych danych z różnych kohort, pokazujących stabilne działanie takich stref, zanim taka reguła decyzyjna będzie mogła zastąpić obrazowanie. Nawet jeśli chorych można wskazać jako „dużego ryzyka” OZWR trójstrefową skalą, niskodawkowa TK (lub etapowa, warunkowa TK po wstępnym USG) wydaje się mniej szkodliwa niż standardowa „diagnostyczna” operacja. Operacja bez obrazowania wiąże się z większym NAR niż znane odsetki przy standardowym obrazowaniu. Ilustruje to porównanie dwóch prospektywnych krajowych audytów SNAPSHOT. Standardowe obrazowanie metodą stopniową – USG, a w razie potrzeby TK lub MR – u 1934 chorych w Holandii (99,5% z obrazowaniem przed operacją) dało NAR 3,2%. W populacji 3326 chorych w Wielkiej Brytanii tylko 32,8% miało obrazowanie przed operacją, co dało NAR 20,6%.",
+      "en": "The concept of three test zones with two cut-off points for appendicitis scores to determine the need for imaging to diagnose appendicitis seems promising. However, we need more reproducible data in different cohorts, showing a stable performance of such test zones, before such a clinical decision rule can be used to bypass imaging. Even if patients can be pointed out being at “high risk” of having acute appendicitis based on a three-zone clinical score, a low-dose computed tomography (CT) scan (or step-wise conditional CT after initial ultrasound (US)) seems less harmful than standard “diagnostic” surgery. Surgery without imaging is accompanied by higher NARs compared to the known rates after a standard imaging approach. This argument is illustrated by comparing two prospective national SNAPSHOT audits. Standard imaging, by means of the step-up approach of US with additional CT or magnetic resonance imaging (MRI) if needed, in 1934 Dutch patients of whom 99.5% underwent preoperative imaging, resulted in an NAR of 3.2%. Within a population of 3326 British patients, only 32.8% underwent preoperative imaging, which resulted in a NAR of 20.6%."
+    },
+    {
+      "t": "h3",
+      "pl": "Obrazowanie",
+      "en": "Imaging"
+    },
+    {
+      "t": "p",
+      "pl": "Aby rozpoznawać OZWR z dużą dokładnością, ważną rolę odgrywa standardowe obrazowanie. Do rozpoznania OZWR można stosować USG, TK i MR. Standardowym aparatem USG wyrostek uwidacznia się techniką stopniowanego ucisku. TK jamy brzusznej z kontrastem można wykonać w fazie wrotnej. Badania pokazują, że niskodawkowa TK z kontrastem dożylnym ma dokładność porównywalną z TK w dawce standardowej i dlatego powinna być preferowana. Protokoły TK opierają się głównie na tomografach spiralnych jedno- lub wielorzędowych, z grubością warstwy 3–5 mm i odstępem 3–10 mm. Alternatywnie można wykonać MR. Standardem jest aparat 1,5 T z sekwencjami HASTE (ang. _half-Fourier-acquisition single-shot turbo spin-echo_) i połączeniem obrazów T1, T2 i T2 z saturacją tłuszczu. W MR można podać kontrast dożylnie, ale nie jest to standard.",
+      "en": "To diagnose acute appendicitis with high accuracy, standardized imaging plays an important role. US, CT scanning, and MRI can all be used to diagnose acute appendicitis. With standard US equipment, the appendix can be visualized using a graded compression technique. Contrast-enhanced abdominal CT can be performed in the portal-venous phase. Studies show that intravenous contrast enhanced low-dose CT has comparable accuracy to normal-dose CT and should therefore be preferred. CT protocols are mainly based on helical scanners with a single detector or multidetector and slice thickness of 3–5 mm with an interval of 3–10 mm. Alternatively, MRI can be performed. Standard is the use of a 1.5T MRI with half-Fourier-acquisition single-shot turbo spin-echo (HASTE) sequences and a combination of T1, T2, and T2 fat suppression. Intravenous contrast can be used in MRI, but is not standard."
+    },
+    {
+      "t": "p",
+      "pl": "USG jest zwykle tanie i szybkie i nie obciąża promieniowaniem jonizującym, ale TK i MR dają lepsze wyniki diagnostyczne. Wg metaanalizy Giljacy i wsp. samo USG ma czułość i swoistość w OZWR odpowiednio 69% i 81%. Metaanalizy Van Randena i wsp. oraz Duke’a i wsp. pokazują, że TK i MR lepiej wykrywają OZWR niż USG – łączna czułość i swoistość 91% i 90% dla TK oraz 97% i 96% dla MR. Mediana częstości OZWR w przeglądach USG, TK i MR wynosiła odpowiednio 76%, 50% i 58%. Ponieważ wstępna selekcja prawdopodobnie zwiększyła częstość OZWR, wyników tych badań obrazowych nie można bezpośrednio porównywać z wynikami skal klinicznych. Dla praktycznych właściwości testu, jak PPV i NPV, częstość choroby ma zasadnicze znaczenie. Na przykład test bardzo swoisty zastosowany w nieselekcjonowanej populacji z małą częstością OZWR da małą PPV, ale dużą NPV. Z kolei w wyselekcjonowanej grupie dużego ryzyka można uzyskać małą NPV i dużą PPV. Po uwzględnieniu podanych częstości PPV i NPV wynosiły dla USG 92% i 45%, dla TK 90% i 91%, a dla MR 97% i 96%. Gdyby wspomniane skale kliniczne zastosować w populacji chorych z podejrzeniem OZWR o częstości 50% (jak w badaniach TK), PPV i NPV wyniosłyby 89% i 56% dla skali Alvarado, 88% i 55% dla AIRS oraz 88% i 66% dla AAS. Właściwości diagnostyczne TK i MR są więc znacznie lepsze niż trzech skal klinicznych.",
+      "en": "While US usually is low-priced, quick, and has no burden on ionizing radiation, CT and MRI reach better diagnostic results. According to a meta-analysis by Giljaca et al., US alone has a sensitivity and specificity for acute appendicitis of 69% and 81%, respectively. Meta-analyses of Van Randen et al. and Duke et al. demonstrate that CT and MRI are better in detecting acute appendicitis than US with a summary sensitivity and specificity for acute appendicitis of 91% and 90% for CT, and 97% and 96% for MRI. The median prevalence of US, CT, and MRI, as reported in the reviews, is 76%, 50%, and 58%, respectively. Since a pre-selection probably resulted in higher prevalence of acute appendicitis, results of these imaging studies cannot directly be compared to those of the clinical diagnostic scores. For practicable test characteristics as PPV and NPV, this prevalence is essential. For instance, suppose that a highly specific test is applied in an unselected population with low prevalence of appendicitis. This results in low PPV, but high NPV. Conversely, within a selected high-risk group of patients, a low NPV and a high PPV could be found. When incorporating the mentioned prevalences into the calculations, PPV and NPV for US were 92% and 45%, respectively, for CT 90% and 91%, and for MRI 97% and 96%. If the before mentioned clinical scores would be applied to a population of patients suspected for appendicitis with an appendicitis prevalence of 50%, similar to the prevalence in the CT study population, this would result in a PPV and NPV of 89% and 56% for the Alvarado score, 88% and 55% for the AIRS, and 88% and 66% for the AAS. The diagnostic characteristics of CT and MRI are therefore much better than achieved by the three clinical diagnostic scores."
+    },
+    {
+      "t": "p",
+      "pl": "Bardziej pragmatyczne niż jedna metoda obrazowa może być podejście, w którym wykonuje się wstępne USG, a przy wyniku niejednoznacznym lub ujemnym – warunkowo TK lub MR. Leeuwenburgh i wsp. wykazali, że połączenie USG i TK daje czułość i swoistość w rozpoznaniu OZWR 97% i 91%. Przy częstości OZWR w badaniu 51% strategia warunkowej TK miała PPV 92% i NPV 97%. Dla USG z warunkowym MR czułość, swoistość, PPV i NPV wynoszą 98%, 88%, 88% i 98%. Są jednak ograniczenia. USG cechuje duża zmienność między badającymi, przez co dokładność różni się między radiologami. TK wiąże się z promieniowaniem i kontrastem dożylnym – zwłaszcza u kobiet w wieku rozrodczym, dzieci i młodych dorosłych należy tego w miarę możliwości unikać. Niskodawkowa TK ma jednak porównywalną dokładność, wyraźnie zmniejszając ryzyko nowotworu popromiennego. Alergia na kontrast i nefropatia pokontrastowa są rzadkie. Doświadczenie w ocenie MR jest wśród radiologów rzadsze i część z nich może potrzebować dodatkowego szkolenia. Szkolenie z bezpośrednią informacją zwrotną poprawia jednak dokładność zarówno radiologów, jak i rezydentów już po ocenie 100 przypadków – czułość i swoistość w rozpoznaniu OZWR sięgają wtedy 92% i 88%. Ponadto MR trwa dłużej, jest trudny logistycznie i może nie być dostępny całą dobę. Ważne są też koszty diagnostyki. Choć obrazowanie ma wyższe koszty początkowe, standardowe obrazowanie okazało się opłacalne i zmniejsza NAR.",
+      "en": "A more pragmatic approach instead of using only one imaging modality, may be using a diagnostic work-up in which an initial US is performed, followed by a conditional CT or MRI in case of an inconclusive or negative US. Leeuwenburgh et al. have demonstrated that the combination of US and CT leads to a sensitivity and specificity of 97% and 91% for the diagnosis of appendicitis. At the published study prevalence of 51%, a PPV of 92% and an NPV of 97% were found for conditional CT strategy. For US with conditional MRI, sensitivity, specificity, PPV, and NPV are 98%, 88%, 88%, and 98%, respectively. However, there are some limitations. US has high inter-observer variability, which leads to a diagnostic accuracy that varies between different radiologists. For CT, radiation and intravenous contrast are used. Especially in fertile females, children and young adults, this should be avoided if possible. However, low-dose CT has comparable accuracy, markedly reducing the possibility of radiation-induced cancer. Contrast allergy and contrast-induced nephropathy are infrequent. Experience in reading an MRI is less common among radiologists and some may need additional training. However, training with direct feedback improves the accuracy of both radiologists and residents even after evaluating only 100 cases, with sensitivity and specificity reaching 92% and 88%, respectively, for the diagnosis of appendicitis. In addition, MRI has a longer in-room time, is logistically challenging, and may not be available 24/7. Costs of diagnostics are also important. Although imaging has higher initial costs, standard imaging has shown to be cost-effective as well as reducing the NAR."
+    },
+    {
+      "t": "h",
+      "pl": "Odróżnianie powikłanego OZWR od niepowikłanego",
+      "en": "Discriminating Complicated from Uncomplicated Appendicitis"
+    },
+    {
+      "t": "p",
+      "pl": "Wytyczne nie mówią jasno, jak odróżniać niepowikłane OZWR od powikłanego. Jednocześnie te same wytyczne stwierdzają, że powikłane OZWR należy leczyć pilniej, a niepowikłane można leczyć samymi antybiotykami. Z powodu tych różnych strategii rozróżnienie stało się ważniejsze. Aby dostosować leczenie do ciężkości OZWR, trzeba ustalić jednolite kryteria cech sugerujących postać powikłaną i określić czynniki przewidujące niepowodzenie leczenia zachowawczego u chorych z początkowo rozpoznanym niepowikłanym OZWR. Jak wspomniano wcześniej, głównym celem jest **wykluczenie** postaci powikłanej.",
+      "en": "Guidelines do not clearly advise how to differentiate between uncomplicated and complicated appendicitis. Nevertheless, the same guidelines state that complicated appendicitis should be treated within higher urgency, and that uncomplicated appendicitis may be treated with antibiotics only. Due to these different strategies, differentiation between uncomplicated and complicated appendicitis has become more relevant. In order to differentiate treatment according to severity of appendicitis, we need to establish uniform criteria for findings suggestive of complicated appendicitis and determine factors that are predictive for failure of conservative treatment in patients who were initially diagnosed with uncomplicated appendicitis. As mentioned in a previous section, the main purpose is ruling out complicated appendicitis."
+    },
+    {
+      "t": "p",
+      "pl": "Choć wiele badań analizowało samo rozpoznawanie OZWR, tylko nieliczne próbowały odróżnić postać niepowikłaną od powikłanej. Kilka badań opisało zdolność skal AIRS i Alvarado do takiego rozróżnienia. Żadne nie podało miar dokładności diagnostycznej, więc nie można obliczyć czułości i swoistości. Dwa inne badania opisały konstrukcję skali z cechami klinicznymi i biochemicznymi; żadne nie podało miar dokładności. Obrazowanie wydaje się niezbędnym krokiem w odróżnianiu postaci niepowikłanej od powikłanej. Niedawna metaanaliza wskazała cechy w TK związane z powikłanym OZWR: ropień, powietrze poza światłem jelita, kamień kałowy w świetle i poza światłem wyrostka oraz płyn wokół wyrostka. Choć osiągają dużą swoistość, wszystkie mają za małą czułość, więc nie pozwalają wiarygodnie wykluczyć postaci powikłanej. Kamień kałowy w obrazowaniu jako czynnik ryzyka powikłanego OZWR omówiono niżej.",
+      "en": "While many studies have analyzed the diagnosis of acute appendicitis itself, only a few have tried to distinguish between uncomplicated and complicated appendicitis. Several studies have described the capability of the AIRS and Alvarado score to discriminate uncomplicated from complicated appendicitis. None of these studies mentioned diagnostic accuracy measures, and therefore sensitivity and specificity cannot be calculated. Two other studies reported the design of a scoring system including clinical and biochemical features; neither reported diagnostic accuracy measures. Imaging seems to be an essential step in differentiating uncomplicated from complicated appendicitis. A recent meta-analysis identifies CT features such as abscess, extraluminal air, intra- and extraluminal appendicolith, and periappendicular fluid to be associated with complicated acute appendicitis. Although high specificity is reached, all parameters fall short in sensitivity, and are therefore not able to reliably rule out complicated appendicitis. Appendicolith on imaging as risk factor for complicated appendicitis is discussed below."
+    },
+    {
+      "t": "p",
+      "pl": "Tylko dwa badania opisały skalę łączącą cechy kliniczne i obrazowe do odróżniania postaci niepowikłanej od powikłanej (tabela 2). Atema i wsp. opracowali dwie skale ciężkości OZWR (ang. _Scoring systems for Appendicitis Severity_, SAS) łączące obrazowanie z cechami klinicznymi i biochemicznymi: jedną z cechami USG (SAS-US), drugą z cechami TK (SAS-CT). Czułość, swoistość, PPV i NPV dla SAS-US wynoszą 97%, 46%, 42% i 97%. Dla SAS-CT: czułość 90%, swoistość 70%, PPV 55% i NPV 95%. Skale SAS mają doskonałe właściwości (duża czułość i NPV) do **wykluczania** powikłanego OZWR, ale słabo go potwierdzają. Avanesov i wsp. również opracowali skalę – APSI (ang. _APpendicitis Severity Index_) – łączącą cechy kliniczne i biochemiczne z cechami TK. Czułość, swoistość, PPV i NPV wynosiły 82%, 93%, 92% i 83%. Skala ta ma właściwości (duża swoistość i PPV) potrzebne do trafnego **potwierdzania** powikłanego OZWR. Główna wada tych trzech skal to brak walidacji zewnętrznej w badaniach prospektywnych.",
+      "en": "Only two studies have described a scoring system combining clinical and imaging features to distinguish between uncomplicated and complicated appendicitis, see Table 2. Atema et al. have developed two Scoring systems for Appendicitis Severity (SAS) that combine imaging with clinical and biochemical features: one using US features (SAS-US) and the other using CT features (SAS-CT). Sensitivity, specificity, PPV, and NPV for US-SAS are 97%, 46%, 42%, and 97%, respectively. For the scoring system with CT features, SAS-CT, these test features are 90% sensitivity, 70% specificity, 55% PPV, and 95% NPV. The SAS scoring systems provide excellent diagnostic characteristics (high sensitivity and NPV) to rule out complicated appendicitis, but do not perform well in ruling in complicated appendicitis. Avanesov et al. have also developed a scoring system, the APpendicitis Severity Index (APSI), that combines with clinical and biochemical features with CT features. Sensitivity, specificity, PPV, and NPV were 82%, 93%, 92%, and 83%. That scoring system provides diagnostic characteristics (high specificity and PPV) needed for accurate ruling in of complicated appendicitis. The major drawback of these three scoring systems is that none have been validated externally in prospective studies yet."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 2. Skale ciężkości OZWR (punkty)",
+      "head": [
+        "Cecha",
+        "SAS-US",
+        "SAS-CT",
+        "APSI"
+      ],
+      "rows": [
+        [
+          "Wiek < 45 lat",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Wiek ≥ 45 lat",
+          "2",
+          "2",
+          "0"
+        ],
+        [
+          "Wiek ≥ 52 lata",
+          "2",
+          "2",
+          "1"
+        ],
+        [
+          "Temperatura ≤ 37,0°C",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Temperatura 37,1–37,4°C",
+          "2",
+          "2",
+          "0"
+        ],
+        [
+          "Temperatura 37,5–37,9°C",
+          "2",
+          "2",
+          "1"
+        ],
+        [
+          "Temperatura ≥ 38,0°C",
+          "4",
+          "4",
+          "1"
+        ],
+        [
+          "Objawy ≥ 48 h",
+          "2",
+          "2",
+          "1"
+        ],
+        [
+          "WBC > 13 × 10⁹/l",
+          "2",
+          "2",
+          "–"
+        ],
+        [
+          "CRP ≤ 50 mg/l",
+          "0",
+          "0",
+          "–"
+        ],
+        [
+          "CRP 50–100 mg/l",
+          "4",
+          "2",
+          ""
+        ],
+        [
+          "CRP > 100 mg/l",
+          "5",
+          "3",
+          ""
+        ],
+        [
+          "Obrazowanie (USG dla SAS-US, TK dla SAS-CT i APSI): średnica wyrostka ≥ 14 mm",
+          "–",
+          "–",
+          "1"
+        ],
+        [
+          "Płyn wokół wyrostka",
+          "2",
+          "2",
+          "2"
+        ],
+        [
+          "Powietrze poza światłem jelita",
+          "–",
+          "5",
+          "1"
+        ],
+        [
+          "Kamień kałowy",
+          "2",
+          "2",
+          "–"
+        ],
+        [
+          "Ropień",
+          "–",
+          "–",
+          "3"
+        ]
+      ],
+      "note": "APSI – APpendicitis Severity Index; SAS – skale ciężkości OZWR (Scoring systems for Appendicitis Severity); TK – tomografia komputerowa; USG – ultrasonografia; WBC – liczba leukocytów. Puste pola – tak w oryginale."
+    },
+    {
+      "t": "p",
+      "pl": "Niedawny przegląd systematyczny z metaanalizą naszej grupy porównał wszystkie dostępne badania metod obrazowych odróżniających postać niepowikłaną od powikłanej. Znaleziono jedenaście badań TK. Łączne oszacowania wynosiły: czułość 78%, swoistość 91%, co dawało PPV 74% i NPV 93% dla rozpoznania powikłanego OZWR. Wyniki były bardzo niejednorodne – czułość od 28% do 95%. Jedno badanie opisało zdolność różnicującą strategii z wstępnym USG i warunkową TK lub MR przy wyniku niejednoznacznym lub ujemnym: czułość 48%, swoistość 93%, PPV 68% i NPV 84% dla rozpoznania postaci powikłanej.",
+      "en": "A recent systematic review and meta-analysis from our group compared all available studies on imaging modalities differentiating between uncomplicated and complicated appendicitis. Eleven studies using CT were found. Summary estimates were 78% for sensitivity and 91% for specificity, resulting in a PPV of 74% and an NPV of 93% for diagnosis of complicated appendicitis. Results were highly heterogeneous, with sensitivities ranging from 28% to 95%. One study has described the discriminatory capability when an initial US is performed followed by a conditional CT or MRI in case of an inconclusive or negative US. A sensitivity of 48%, specificity of 93%, PPV of 68%, and NPV of 84% are found for the diagnosis of complicated appendicitis."
+    },
+    {
+      "t": "p",
+      "pl": "Badania z randomizacją porównujące leczenie zachowawcze i operacyjne niepowikłanego OZWR bardzo różniły się liczbą omyłkowo włączonych chorych z postacią powikłaną. Dwa duże RCT stosowały standardową TK, by włączać tylko chorych z niepowikłanym OZWR. Choć w obu stosowano protokół TK ze standardowym kontrastem dożylnym, Vons i wsp. stwierdzili powikłane OZWR u 18% chorych przydzielonych do operacji, a Salminen i wsp. – tylko u 1,5% w grupie operacyjnej. Różnicę może tłumaczyć to, że Salminen i wsp. wykluczali przed randomizacją chorych z **kamieniem kałowym**. Analizy post hoc badania Vonsa wykazały istotny związek kamienia kałowego z rozpoznaniem powikłanego OZWR. Po wykluczeniu podgrupy chorych bez kamienia kałowego [tak w oryginale] nie było różnicy w częstości zapalenia otrzewnej w ciągu 30 dni po leczeniu między chorymi operowanymi i leczonymi zachowawczo. Badanie APPAC (ang. _appendicitis acuta_) wykluczało przed randomizacją chorych z kamieniem kałowym, co mogło doprowadzić do znacznie mniejszego odsetka omyłkowo włączonych chorych z powikłanym OZWR. Kamień kałowy opisywano wcześniej jako istotny czynnik predykcyjny konieczności operacji po niepowodzeniu leczenia zachowawczego OZWR, być może z powodu związku z postacią powikłaną. Najnowsze RCT w tej dziedzinie – **CODA** (ang. _Comparison of Outcomes of antibiotic Drugs and Appendectomy_) – również wykazało związek kamienia kałowego z większym ryzykiem powikłanego OZWR u włączonych chorych z przypuszczalnie niepowikłanym OZWR. Ponadto u chorych z kamieniem kałowym istotnie częściej trzeba było wykonać appendektomię po początkowej antybiotykoterapii. Atema i wsp. uwzględnili kamień kałowy w skali SAS do odróżniania postaci niepowikłanej od powikłanej.",
+      "en": "Randomized trials comparing conservative and surgical treatment of uncomplicated appendicitis have found remarkable differences in number of erroneously included patients with complicated appendicitis. Two large randomized control trials (RCTs) have used standardized CT in their diagnostic approach to select only patients with uncomplicated appendicitis for study inclusion. While both trials used a CT protocol with standard intravenous contrast, Vons et al. found complicated appendicitis in 18% of patients randomized for surgery versus only 1.5% in the surgery group of Salminen et al.. This difference may be explained by the fact that Salminen et al. exclude patients presenting with an appendicolith before randomization. Post hoc analyses of Vons et al. show a significant association between the presence of an appendicolith and the diagnosis of complicated appendicitis. In fact, when excluding the subgroup of patients without the presence of an appendicolith, there is no difference in 30-day post-intervention peritonitis between operated and conservatively treated patients. The appendicitis acuta (APPAC) trial has excluded patients with an appendicolith before randomization, which may have led to the substantial lower percentage of unintentional included complicated appendicitis patients. The presence of an appendicolith has previously been described as a significant predictor of the need for surgery after failed conservative treatment in acute appendicitis, and this may be because of an association with complicated appendicitis. The most recent RCT on this subject, the Comparison of Outcomes of antibiotic Drugs and Appendectomy (CODA) trial, also demonstrates this association between the presence of an appendicolith and higher risk of complicated appendicitis in the included patients with an assumed uncomplicated appendicitis. In addition, a significant higher risk for appendectomy after initial antibiotic treatment is seen in patients with an appendicolith. Atema et al. incorporated the presence of an appendicolith in their SAS scoring system to differentiate between uncomplicated and complicated appendicitis."
+    },
+    {
+      "t": "p",
+      "pl": "Wspomniana metaanaliza Kima i wsp. wykazała łączną czułość i swoistość obecności kamienia kałowego w świetle wyrostka dla powikłanego OZWR 43% i 74%, a kamień kałowy daje 2 punkty zarówno w SAS-CT, jak i SAS-US. Wobec tych liczb kamień kałowy nie wydaje się rozstrzygający w odróżnianiu postaci niepowikłanej od powikłanej. Mimo to wykluczenie chorych z kamieniem kałowym przy kwalifikacji do antybiotykoterapii wydaje się istotnie wpływać na wyniki i częstość nawrotów w dużych RCT, a więc ma znaczenie kliniczne i w dalszych badaniach trzeba lepiej określić jego rolę.",
+      "en": "The previously mentioned meta-analysis by Kim et al. found a pooled sensitivity and specificity of 43% and 74% of the presence of an intraluminal appendicolith for complicated appendicitis, and the presence of an appendicolith results in 2 points in both the SAS-CT and the SAS-US. Considering these numbers, an appendicolith does not seem to be decisive for differentiation between uncomplicated and complicated appendicitis. Nonetheless, the effect of excluding patients with an appendicolith in selection for antibiotic treatment appears to be significant on outcomes and appendicitis recurrence rates in large RCTs, and therefore, it does have clinical impact and in further studies, better defining the role of appendicoliths is needed."
+    },
+    {
+      "t": "h",
+      "pl": "Wnioski",
+      "en": "Conclusion"
+    },
+    {
+      "t": "p",
+      "pl": "Choć diagnostyka OZWR nie jest nowym tematem, szczelna ścieżka trafnego rozpoznawania OZWR pozostaje wyzwaniem. Potrzebna jest dwuetapowa diagnostyka z odpowiednią dokładnością na obu etapach. W pierwszym etapie trzeba odróżnić OZWR od innych pilnych i niepilnych chorób jamy brzusznej. W drugim etapie, u chorych z rozpoznanym OZWR, trzeba odróżnić postać powikłaną od niepowikłanej.",
+      "en": "Although the subject of appendicitis diagnostics is not new, a watertight work-up to accurately diagnose acute appendicitis remains challenging. A two-stage diagnostic work-up with adequate accuracy in both steps is needed. In the first diagnostic stage, acute appendicitis must be distinguished from other urgent or non-urgent abdominal disease diagnoses. In the second diagnostic stage of patients diagnosed with acute appendicitis, a differentiation between complicated and uncomplicated appendicitis is needed."
+    },
+    {
+      "t": "p",
+      "pl": "Ponieważ żadne badanie kliniczne ani laboratoryjne nie ma jednocześnie dużej czułości i swoistości, poleganie wyłącznie na nich oznacza ważenie ryzyka opóźnienia leczenia powikłanego OZWR (niewystarczająca czułość dla postaci powikłanej) i ryzyka negatywnych eksploracji (niewystarczająca swoistość). Standardowe obrazowanie zwiększa moc diagnostyczną zarówno w potwierdzaniu, jak i wykluczaniu OZWR. Obrazowanie można łączyć ze skalami albo wręcz w nie włączać. Ponadto obrazowanie odgrywa ważną rolę w odróżnianiu OZWR od innych chorób jamy brzusznej u chorych z bólem brzucha, którego przyczyna może wymagać leczenia. Nawet jeśli skala kliniczna pozwoliłaby wykluczyć OZWR, w większości przypadków obrazowanie i tak jest potrzebne, by trafnie rozpoznać przyczynę bólu brzucha u danego chorego. A w przypadku OZWR obrazowanie jest nadal potrzebne do odróżnienia postaci powikłanej od niepowikłanej.",
+      "en": "As no clinical or laboratory test has both high sensitivity and high specificity, relying only on such parameters means balancing the tradeoffs between the risk of delaying treatment of complicated appendicitis (inadequate sensitivity for complicated appendicitis) and the risk of negative surgical explorations (inadequate specificity for complicated appendicitis). Standard imaging increases the diagnostic power for both ruling in and ruling out appendicitis. Imaging can be combined with or even incorporated in scoring systems. Moreover, imaging plays an important role in differentiating between appendicitis and other abdominal pathology, for those patients with abdominal pain suspected of a cause in need of treatment. Even if a clinical scoring model would be able to rule out acute appendicitis, imaging is still needed in most cases to correctly diagnose the cause of the abdominal pain for that particular patient. And in case of appendicitis, imaging is still needed for a differentiation between complicated and uncomplicated appendicitis."
+    },
+    {
+      "t": "p",
+      "pl": "Dziś najrozsądniejszym sposobem wykorzystania skal klinicznych przy podejrzeniu OZWR jest prawdopodobnie wybór chorych do natychmiastowego obrazowania (wynik pośredniego i dużego ryzyka) albo ponownej oceny następnego dnia (wynik małego ryzyka). Jeśli model kliniczny wskazuje małe ryzyko OZWR, ponowna ocena następnego dnia w trybie ambulatoryjnym lub wypis pod opiekę lekarza rodzinnego wydaje się lepsza niż obserwacja w szpitalu z punktu widzenia wykorzystania zasobów. Co ważne, jeśli wszyscy chorzy z dużym ryzykiem OZWR wg skal klinicznych będą mieli obrazowanie, NAR spadnie do akceptowalnego poziomu.",
+      "en": "Today, probably the most sensible way to use clinical scoring systems for suspected appendicitis is to select patients for immediate imaging (intermediate and high-risk scores) or reassessment the next day (low-risk scores). If a clinical diagnostic model stratifies a patient at low-risk of having acute appendicitis, reassessment the next day in outpatient setting or discharge to family physician care seems preferable over inpatient observation for adequate use of resources. Importantly, if all patients with a high-risk score for appendicitis based on clinical scoring systems undergo imaging, the NAR will be minimized to an acceptable level."
+    },
+    {
+      "t": "p",
+      "pl": "Ponieważ leczenie nieoperacyjne niepowikłanego OZWR okazało się możliwe i bezpieczne, obrazowanie przekrojowe jest obowiązkowe do odróżnienia postaci niepowikłanej od powikłanej w drugim etapie diagnostyki. Obrazowanie przekrojowe może do pewnego stopnia wykluczyć postać powikłaną, ale gdy cechy TK połączy się z cechami klinicznymi i laboratoryjnymi w skali SAS, zaprojektowanej do odróżniania tych postaci, NPV dla postaci powikłanej może sięgać 95%. Wdrożenie standardowych protokołów niskodawkowej TK w diagnostyce OZWR ma zasadnicze znaczenie, by uniknąć niepotrzebnego promieniowania. Ponadto ustalenie jednolitych predyktorów powikłanego OZWR lub nawrotu po leczeniu zachowawczym jest niezbędne, by właściwie wykluczać postać powikłaną i optymalnie dobierać chorych do antybiotykoterapii niepowikłanego OZWR.",
+      "en": "As non-operative management of uncomplicated appendicitis has been identified as a feasible and safe treatment option, cross-sectional imaging is obligatory to distinguish between uncomplicated and complicated appendicitis in the second stage of diagnosing acute appendicitis. Cross-sectional imaging can rule out complicated appendicitis to a certain extent, but when CT features are combined with clinical and laboratory features in the SAS scoring system, specifically designed to differentiate between uncomplicated and complicated disease among patients with acute appendicitis, NPV for complicated disease can be as high as 95%. Implementing standardized low-dose CT protocols for appendicitis diagnosis is of paramount importance to avoid unnecessary radiation in patients with suspected acute appendicitis. In addition, determination of uniform diagnostic predictors for complicated acute appendicitis or recurrent appendicitis after conservative treatment is essential in order to both adequately rule out complicated appendicitis and optimize patient selection for antibiotic treatment of uncomplicated appendicitis."
+    },
+    {
+      "t": "p",
+      "pl": "Określenie czynników przewidujących brak odpowiedzi na antybiotyk po trafnym rozpoznaniu i nawrót po antybiotykoterapii zmniejszyłoby liczbę nawrotów i poprawiło wyniki leczenia. Ponieważ chorych z niepowikłanym OZWR, którzy nie odpowiadają na antybiotyk lub mają nawrót, jest dość mało, potrzebna jest współpraca międzynarodowa łącząca duże prospektywne bazy danych, by te czynniki zidentyfikować. Przyszłe badania powinny sprawdzić, czy optymalny dobór chorych z niepowikłanym OZWR może jeszcze poprawić wyniki antybiotykoterapii.",
+      "en": "Identifying predictive factors for both non-responsiveness to antibiotic treatment after accurate diagnosis and recurrence after antibiotic treatment would lead to less appendicitis recurrences optimizing treatment outcomes. As the number of patients with uncomplicated acute appendicitis either not responding to antibiotic treatment or encountering appendicitis recurrence is quite low, we need international scientific collaboration combining large prospective patient databases to be able to identify these factors. Future trials need to investigate the potential further improvement of antibiotic treatment results with achieving optimal selection of patients with uncomplicated appendicitis."
+    },
+    {
+      "t": "p",
+      "pl": "Standardowe obrazowanie z niskim progiem jego zlecania odgrywa ważną rolę w trafnym rozpoznawaniu OZWR. Zmniejsza ryzyko przeoczenia innej przyczyny bólu brzucha wymagającej (pilnego) leczenia. Minimalizuje NAR i może pomóc odróżnić postać niepowikłaną od powikłanej, co ma znaczenie, bo może prowadzić do innego leczenia. Ponadto dzięki innowacjom w obrazowaniu i aparatach TK szybko poprawia się realizacja zasady możliwie najmniejszej dawki promieniowania bez utraty dokładności. Przy obecnych i wciąż rosnących możliwościach TK, zwłaszcza niskodawkowej, trudno wyobrazić sobie diagnostykę OZWR, która nie korzysta z nowoczesnego obrazowania. Pomijanie cech obrazowych w skalach może więc nie mieć przyszłości. Ocena kliniczna chirurga jest i zawsze będzie potrzebna, bo interpretacja wyników i działanie na ich podstawie pozostają umiejętnością, ale chirurg powinien korzystać z nowoczesnego obrazowania – przynajmniej w krajach o średnim i wysokim dochodzie. Obrazowanie przekrojowe nie jest potrzebne u chorych z bólem brzucha i małym ryzykiem OZWR lub innej choroby wymagającej leczenia.",
+      "en": "Standardized and low threshold imaging plays an important role for accurate diagnosis of acute appendicitis. It reduces the risk that another diagnosis is missed as cause of abdominal pain in need of (urgent) treatment. It minimizes NARs and it may help to differentiate between uncomplicated and complicated appendicitis, which is important because this may lead to different management strategies. In addition, with innovations in diagnostic imaging modalities and CT equipment, the as-low-as-possible radiation principle without compromising diagnostic accuracy is improving rapidly. With the current and ever increasing improvements in CT techniques, especially so for the low-dose CT modalities, it is hard to imagine a diagnostic paradigm in acute appendicitis not taking advantage of modern imaging. In this respect, leaving out imaging features in scoring systems may have no promising future. A surgeon’s clinical assessment is and will always be needed as interpretation of results and act upon it remains a skill, but a surgeon needs to have the benefit from modern imaging, at least in middle- and high-income countries. Cross-sectional imaging is not needed in patients with abdominal pain at low-risk of appendicitis or any other disease requiring treatment."
+    }
+  ],
+  "keyPoints": [
+    "Diagnostyka OZWR jest **dwuetapowa**: 1) OZWR czy inna przyczyna (lub niecharakterystyczny ból), 2) OZWR niepowikłane czy powikłane.",
+    "Do **wykluczenia** potrzebne są duża czułość i NPV, do **potwierdzenia** – duża swoistość i PPV; w etapie 2 najważniejsze jest wykluczenie postaci powikłanej.",
+    "Sama ocena kliniczna: czułość 76–85%, swoistość 82–87% → przeoczenie 15–24% OZWR i NAR 13–18% (cel ≤ 5%).",
+    "CRP i WBC same nie potwierdzają ani nie wykluczają OZWR (maks. NPV 88%, maks. PPV 74,2% – w małych podgrupach).",
+    "Skale „dużego ryzyka” (Alvarado, AIRS ≥ 9, AAS ≥ 16) mają swoistość 93–97%, ale PPV ok. 81–82% → bez obrazowania NAR 18–19%.",
+    "Obrazowanie: USG + warunkowa TK – czułość 97%, swoistość 91%; Holandia (99,5% z obrazowaniem) NAR 3,2% vs Wielka Brytania (32,8%) NAR 20,6%.",
+    "Postać powikłaną najlepiej **wyklucza** skala SAS-CT (NPV 95%) lub SAS-US (NPV 97%), a **potwierdza** APSI (PPV 92%); sama TK – czułość 78%.",
+    "Kamień kałowy: słaby test (czułość 43%), ale jego wykluczenie wyraźnie poprawia wyniki antybiotykoterapii w RCT (CODA, APPAC)."
+  ],
+  "practice": [
+    "Przy podejrzeniu OZWR zadaj sobie pytanie: chcę je wykluczyć czy potwierdzić? Od tego zależy, czy wystarczy skala, czy potrzebne jest obrazowanie.",
+    "Małe ryzyko w skali → wypis z kontrolą następnego dnia (ambulatoryjnie lub u lekarza rodzinnego) zamiast obserwacji w szpitalu.",
+    "Pośrednie i duże ryzyko → obrazowanie (USG, przy niejednoznacznym – niskodawkowa TK lub MR).",
+    "Jeśli rozważasz antybiotyk zamiast operacji, opis TK powinien jasno mówić o płynie, powietrzu poza jelitem, ropniu i kamieniu kałowym – to cechy postaci powikłanej.",
+    "Bardzo wysokie CRP (> 100 mg/l), gorączka ≥ 38°C, objawy ≥ 48 h i wiek ≥ 45 lat zwiększają ryzyko postaci powikłanej (skala SAS)."
+  ],
+  "safety": [
+    "Przeoczone powikłane OZWR i odroczona operacja to więcej powikłań; przeoczone niepowikłane – opóźnienie do 24 h zwykle nie szkodzi.",
+    "Obrazowanie szuka też innych przyczyn bólu wymagających leczenia – nie kończ diagnostyki na „to nie wyrostek”.",
+    "TK u kobiet w wieku rozrodczym, dzieci i młodych dorosłych – preferuj protokół niskodawkowy lub USG/MR."
+  ],
+  "quiz": [
+    {
+      "q": "Jaki cel diagnostyczny jest najważniejszy w drugim etapie diagnostyki OZWR, gdy rozważa się antybiotyk zamiast operacji?",
+      "options": [
+        "Potwierdzenie postaci powikłanej z dużą swoistością",
+        "Wykluczenie postaci powikłanej z dużą czułością i NPV",
+        "Potwierdzenie OZWR z dużą wartością PPV",
+        "Wykluczenie innych przyczyn bólu brzucha"
+      ],
+      "correct": 1,
+      "explain": "Jeśli rozważa się antybiotykoterapię, trzeba wykluczyć powikłane OZWR – potrzebne są duża czułość i NPV. Fałszywie dodatni wynik oznacza tylko operację, czyli obecny standard."
+    },
+    {
+      "q": "Jaki odsetek negatywnych appendektomii stwierdzono w audycie SNAPSHOT w Holandii, gdzie 99,5% chorych miało obrazowanie przed operacją?",
+      "options": [
+        "20,6%",
+        "13,0%",
+        "3,2%",
+        "8,5%"
+      ],
+      "correct": 2,
+      "explain": "W Holandii (stopniowe obrazowanie USG → TK/MR) NAR wynosił 3,2%, a w Wielkiej Brytanii, gdzie obrazowanie miało 32,8% chorych – 20,6%."
+    },
+    {
+      "q": "Która skala opisana w przeglądzie ma właściwości potrzebne do **potwierdzania** powikłanego OZWR (swoistość 93%, PPV 92%)?",
+      "options": [
+        "SAS-US",
+        "SAS-CT",
+        "AIRS",
+        "APSI"
+      ],
+      "correct": 3,
+      "explain": "APSI (czułość 82%, swoistość 93%, PPV 92%, NPV 83%) służy do potwierdzania. Skale SAS mają dużą czułość i NPV (SAS-US NPV 97%, SAS-CT NPV 95%) – do wykluczania postaci powikłanej."
+    },
+    {
+      "q": "Jaka jest czułość i swoistość samej oceny klinicznej chirurga w rozpoznawaniu OZWR (bez obrazowania)?",
+      "options": [
+        "76–85% i 82–87%",
+        "91% i 90%",
+        "69% i 81%",
+        "97% i 91%"
+      ],
+      "correct": 0,
+      "explain": "Ocena kliniczna: czułość 76–85%, swoistość 82–87% – przeoczenie 15–24% OZWR i NAR 13–18%. 91%/90% to TK, 69%/81% – samo USG, 97%/91% – USG z warunkową TK."
+    },
+    {
+      "q": "Dlaczego w RCT Vonsa i wsp. aż 18% chorych operowanych miało powikłane OZWR, a w APPAC tylko 1,5%?",
+      "options": [
+        "Vons stosował TK bez kontrastu dożylnego",
+        "APPAC wykluczał chorych z kamieniem kałowym",
+        "APPAC włączał tylko chorych poniżej 40 lat",
+        "Vons rozpoznawał OZWR wyłącznie w USG"
+      ],
+      "correct": 1,
+      "explain": "Oba badania stosowały TK z kontrastem dożylnym; różnicę tłumaczy wykluczenie chorych z kamieniem kałowym w APPAC. Kamień kałowy wiązał się z postacią powikłaną także w CODA."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Dwuetapowa diagnostyka OZWR (Bom i wsp.)?",
+      "back": "Etap 1: OZWR czy nie (inna choroba, niecharakterystyczny ból). Etap 2: niepowikłane (można rozważyć antybiotyk) czy powikłane (pilna operacja, poza ropniem)."
+    },
+    {
+      "front": "Rule in vs rule out – jakie parametry testu?",
+      "back": "Potwierdzenie: duża swoistość i PPV. Wykluczenie: duża czułość i NPV."
+    },
+    {
+      "front": "Trafność samej oceny klinicznej w OZWR?",
+      "back": "Czułość 76–85%, swoistość 82–87%; przeoczenie 15–24%, NAR 13–18% (cel ≤ 5%)."
+    },
+    {
+      "front": "Skale „dużego ryzyka” OZWR – PPV i skutek bez obrazowania?",
+      "back": "Alvarado 24%/97%, AIRS 22%/97%, AAS 53%/93% (czułość/swoistość); PPV ok. 81–82% → NAR 18–19% bez obrazowania."
+    },
+    {
+      "front": "Dokładność obrazowania OZWR (metaanalizy)?",
+      "back": "USG 69%/81%, TK 91%/90%, MR 97%/96%; USG + warunkowa TK 97%/91%; USG + warunkowy MR 98%/88%."
+    },
+    {
+      "front": "Skale ciężkości OZWR: SAS i APSI?",
+      "back": "SAS-US: NPV 97%, SAS-CT: NPV 95% → wykluczanie postaci powikłanej. APSI: PPV 92%, swoistość 93% → potwierdzanie. Brak walidacji zewnętrznej."
+    },
+    {
+      "front": "Cechy TK powikłanego OZWR?",
+      "back": "Ropień, powietrze poza światłem jelita, kamień kałowy (w i poza wyrostkiem), płyn wokół wyrostka – swoiste, ale mało czułe (TK ogółem: czułość 78%, swoistość 91%)."
+    }
+  ],
+  "gloss": {
+    "AIRS": "Appendicitis Inflammatory Response Score (to samo co skala AIR).",
+    "AAS": "Adult Appendicitis Score – skala ryzyka OZWR u dorosłych.",
+    "NAR": "Odsetek negatywnych appendektomii (ang. negative appendectomy rate) – usunięty wyrostek bez zapalenia.",
+    "NSAP": "Niecharakterystyczny ból brzucha (ang. non-specific abdominal pain).",
+    "SAS": "Scoring systems for Appendicitis Severity – skale ciężkości OZWR (Atema i wsp.).",
+    "APSI": "APpendicitis Severity Index – skala ciężkości OZWR oparta na TK (Avanesov i wsp.).",
+    "RIFT": "Brytyjskie badanie kohortowe chorych z bólem w prawym dole biodrowym.",
+    "CODA": "Amerykańskie RCT: antybiotyki vs appendektomia w OZWR (Comparison of Outcomes of antibiotic Drugs and Appendectomy).",
+    "APPAC": "Fińskie RCT: antybiotyki vs appendektomia w niepowikłanym OZWR.",
+    "HASTE": "Szybka sekwencja MR (half-Fourier single-shot turbo spin-echo).",
+    "SNAPSHOT": "Prospektywne krajowe audyty leczenia OZWR (Holandia, Wielka Brytania)."
+  }
+}

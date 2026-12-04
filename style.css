@@ -54,8 +54,8 @@ main{max-width:720px;margin:0 auto;padding-block:14px;display:flex;flex-directio
 
 /* bottom tabs */
 .tabs{position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--surface);border-top:1px solid var(--line);display:grid;
-  grid-template-columns:repeat(4,1fr);padding-bottom:env(safe-area-inset-bottom,0px)}
-.tabs a{display:flex;flex-direction:column;align-items:center;gap:1px;padding:8px 0 9px;font-size:12px;font-weight:800;color:var(--muted);text-decoration:none}
+  grid-template-columns:repeat(5,1fr);padding-bottom:env(safe-area-inset-bottom,0px)}
+.tabs a{display:flex;flex-direction:column;align-items:center;gap:1px;padding:8px 0 9px;font-size:11.5px;font-weight:800;color:var(--muted);text-decoration:none}
 .tabs a span{font-size:21px;line-height:1.15;filter:saturate(.85)}
 .tabs a[aria-current=page]{color:var(--acc-ink)}
 .tabs a[aria-current=page] span{transform:translateY(-1px)}
@@ -238,7 +238,7 @@ body[data-theme=dark] .week i.on{background:linear-gradient(150deg,#14532d,#134e
 /* tabs: active tab gets a soft pill */
 .tabs{background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 .tabs a{position:relative;padding-top:7px}
-.tabs a span{width:52px;height:30px;display:flex;align-items:center;justify-content:center;border-radius:999px;transition:background .2s}
+.tabs a span{width:48px;height:30px;display:flex;align-items:center;justify-content:center;border-radius:999px;transition:background .2s}
 .tabs a[aria-current=page] span{background:var(--acc-soft);transform:none}
 
 /* article */

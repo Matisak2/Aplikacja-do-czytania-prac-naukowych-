@@ -1,0 +1,736 @@
+{
+  "id": "2026-12-04-kamica-bezobjawowa-obserwacja-czy-operacja",
+  "date": "2026-12-04",
+  "kind": "podstawy",
+  "domain": "chirurgia",
+  "extra": "ostry-brzuch",
+  "minutes": 24,
+  "minutesFull": 27,
+  "long": false,
+  "lek": true,
+  "title": "Bezobjawowa kamica pęcherzyka: obserwacja czy cholecystektomia? (przegląd systematyczny)",
+  "titleOrig": "Asymptomatic cholelithiasis: expectant or cholecystectomy. A systematic review",
+  "why": "Kamica w USG „przy okazji” to jedno z najczęstszych pytań w POZ i na chirurgii: **operować czy obserwować?** Przegląd zbiera dane o naturalnym przebiegu (1–4% rocznie objawów, powikłanie prawie zawsze poprzedzone kolką), o ryzyku samej operacji (powikłania 10,8%, zespół po cholecystektomii do 40%) i o **wyjątkach** – przeszczepienie serca, mikrokamica, błotko, polipy, marskość, gastrektomia i operacje bariatryczne.",
+  "scope": {
+    "full": true,
+    "text": "Pełne tłumaczenie przeglądu (bez bibliografii i numerów odnośników), ze streszczeniem. Tabele 1, 2 i 4 przetłumaczone (tabela 4 przekształcona w wiersze dla czytelności), tabela 3 (lista PRISMA) w rozwijanym omówieniu, rycina 1 opisana słownie."
+  },
+  "readerNotes": [
+    "Przegląd przeszukał **tylko jedną bazę (PubMed)**, bez rejestracji protokołu i bez oceny ryzyka błędu poszczególnych badań (w liście PRISMA – „nie dotyczy”); włączono 18 badań o różnej jakości, część zaleceń opiera się na pojedynczych pracach (np. marskość – praca z 2005 r., poziom VD). Czasopismo (ABCD, Brazylia) jest regionalnym czasopismem chirurgicznym.",
+    "**Literówka w oryginale:** „profilaktycznej cholecystolitiazy” w akapicie o polipach – oczywiście chodzi o cholecystektomię. W tabeli 4 mikrokamica w idiopatycznym zapaleniu trzustki to 74%, a w tekście 75% – przetłumaczono jak w oryginale.",
+    "Postępowanie z **polipami pęcherzyka** opisano tu skrótowo; w 2022 r. ukazały się osobne europejskie wytyczne (ESGAR/EAES/EFISDS/ESGE) – szczegóły sprawdzaj w nich. „USG co 3–6 miesięcy” przy polipach i kamicy to propozycja autorów (IIIB).",
+    "Twierdzenie o możliwym **większym ryzyku raka jelita grubego** po cholecystektomii autorzy sami opisują jako oparte na sprzecznych wynikach.",
+    "Profilaktyczna cholecystektomia **po przeszczepieniu serca** opiera się na danych z modelowania (QALY, IIIA) – nie na RCT. Kwota „U$ 17,779” podana w oryginale bez roku odniesienia.",
+    "Klasyfikacja Oxford używa poziomów 1A–5 (cyfry arabskie), a w tekście autorzy piszą IB, IIB, IIIA, IVC, VD (cyfry rzymskie + litera zalecenia) – to ten sam system zapisany inaczej."
+  ],
+  "source": {
+    "authors": "Jose Roberto Alves, Diurlhane Mainara Klock, Filipe Gonçalves Ronzani, Sheyne Luiz Dos Santos, Enio Campos Amico",
+    "journal": "Arquivos Brasileiros de Cirurgia Digestiva (ABCD)",
+    "year": 2023,
+    "doi": "10.1590/0102-672020230029e1747",
+    "pmid": "37466567",
+    "pmcid": "PMC10355999",
+    "citation": "Alves JR, Klock DM, Ronzani FG, Santos SLD, Amico EC. Asymptomatic cholelithiasis: expectant or cholecystectomy. A systematic review. Arq Bras Cir Dig. 2023;36:e1747."
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Tłumaczenie na język polski (całość, bez bibliografii i numerów odnośników), streszczenie przetłumaczone z PubMed, tabela 4 przekształcona w wiersze, rycina 1 opisana słownie, omówienie listy PRISMA, dodane komentarze („Dlaczego warto”, „Czytaj krytycznie”, wnioski, praktyka, quiz, fiszki)."
+  },
+  "blocks": [
+    {
+      "t": "h3",
+      "pl": "Streszczenie",
+      "en": "Abstract"
+    },
+    {
+      "t": "p",
+      "pl": "**Tło:** Bezobjawowa kamica pęcherzyka żółciowego jest bardzo częsta i stała się bardziej widoczna dzięki obecnie łatwiejszemu dostępowi do badań obrazowych. Coraz bardziej potrzebna jest więc analiza ryzyka i korzyści profilaktycznej cholecystektomii.",
+      "en": "**Background:** Asymptomatic cholelithiasis is a highly prevalent disease, and became more evident after the currently greater access to imaging tests. Therefore, it is increasingly necessary to analyse the risks and benefits of performing a prophylactic cholecystectomy."
+    },
+    {
+      "t": "p",
+      "pl": "**Cele:** Znalezienie najlepszych danych, by wskazać profilaktyczną cholecystektomię lub leczenie zachowawcze (obserwację kliniczną) u chorych z bezobjawową kamicą.",
+      "en": "**Aims:** To seek the best evidence in order to indicate prophylactic cholecystectomy or conservative treatment (clinical follow-up) in patients with asymptomatic cholelithiasis."
+    },
+    {
+      "t": "p",
+      "pl": "**Metody:** Przegląd systematyczny w bazie PubMed/Medline zgodnie z wytycznymi PRISMA. Objął badania opublikowane od 26 kwietnia 2001 r. do 7 stycznia 2022 r., dotyczące osób powyżej 18 lat. Do standaryzacji wyszukiwania użyto terminów/operatorów: (asymptomatic OR silent) AND (gallstones OR cholelithiasis).",
+      "en": "**Methods:** A systematic review was performed using the PubMed/Medline database, according to PRISMA protocol guidelines. The review was based on studies published between April 26, 2001 and January 07, 2022, related to individuals older than 18 years. The following terms/operators were used for search standardization: (asymptomatic OR silent) AND (gallstones OR cholelithiasis)."
+    },
+    {
+      "t": "p",
+      "pl": "**Wyniki:** Po zastosowaniu kryteriów włączenia i wyłączenia wybrano 18 badań. Dodatkowo włączono wytyczne tokijskie (2018), by wyjaśnić tematy słabo lub wcale nieomówione w tych badaniach.",
+      "en": "**Results:** We selected 18 studies eligible for inference production after applying the inclusion and exclusion criteria. Also, the Tokyo Guideline (2018) was included for better clarification of some topics less or not addressed in these studies."
+    },
+    {
+      "t": "p",
+      "pl": "**Wnioski:** Większość danych wskazuje na bezpieczeństwo i wykonalność leczenia zachowawczego (obserwacji klinicznej) bezobjawowej kamicy. U chorych po przeszczepieniu serca i z mikrokamicą żółciową przy małym ryzyku operacyjnym zalecana jest jednak profilaktyczna cholecystektomia. Do ugruntowania tych zaleceń potrzeba więcej badań o wyższym poziomie danych.",
+      "en": "**Conclusions:** Most evidence point to the safety and feasibility of conservative treatment (clinical follow-up) of asymptomatic cholelithiasis. However, in post-cardiac transplant patients and those with biliary microlithiasis with low preoperative surgical risk, a prophylactic cholecystectomy is recommended. To establish these recommendations, more studies with better levels of evidence must be conducted."
+    },
+    {
+      "t": "h",
+      "pl": "Wprowadzenie",
+      "en": "INTRODUCTION"
+    },
+    {
+      "t": "p",
+      "pl": "Kamica pęcherzyka żółciowego (cholecystolitiaza) to bardzo częsta choroba, dotycząca do 15% dorosłej populacji świata. Jej częstość zależy jednak od wieku, płci, pochodzenia etnicznego, diety, geografii, warunków socjoekonomicznych, chorób współistniejących i innych stanów klinicznych. W niektórych szczególnych sytuacjach częstość jest większa – sięga 53% po operacjach bariatrycznych i 54% u chorych z marskością. Obecnie kamicę często rozpoznaje się przypadkowo, bo USG jamy brzusznej jest coraz łatwiej dostępne i częściej zlecane w diagnostyce różnych dolegliwości.",
+      "en": "Cholelithiasis or calculous cholecystopathy is a highly prevalent disease that affects up to 15% of the adult world population. However, its incidence varies according to age, gender, ethnicity, diet, geography, socioeconomic conditions, comorbidities, and other coexisting clinical conditions. In some special situations, the incidence rates are higher, reaching 53% in post-bariatric surgery and 54% in cirrhotic patients. Nowadays, the diagnosis of cholelithiasis frequently occurs incidentally, given the increased accessibility and higher number of requests for ultrasonographic examination of the abdomen, during the investigation of several causes."
+    },
+    {
+      "t": "p",
+      "pl": "Ok. 1–4% przypadków bezobjawowej kamicy pęcherzyka (ang. _asymptomatic cholelithiasis_, AC) staje się co roku objawowa, co daje ryzyko ok. 20% w ciągu 20 lat obserwacji. Możliwe powikłania to ból pochodzenia żółciowego (kolka żółciowa), ostre zapalenie pęcherzyka, ropniak pęcherzyka, zapalenie dróg żółciowych i ostre zapalenie trzustki. Warto opisać, że ból pochodzenia żółciowego ma charakter kolkowego bólu brzucha w nadbrzuszu lub prawym podżebrzu (albo w obu), trwającego zwykle ponad 30 minut; może, ale nie musi, zaczynać się po tłustym posiłku, nie ustępuje po lekach zobojętniających i może promieniować do okolicy grzbietu po tej samej stronie, dolnego kąta łopatki, prawego barku lub kilku z tych miejsc; zwykle towarzyszą mu nudności, a czasem wymioty. W ostrym zapaleniu pęcherzyka ból jest typowo zlokalizowany w prawym podżebrzu, trwa dłużej i towarzyszą mu dodatni objaw Murphy’ego i gorączka. Chorzy mogą też mieć objawy cholestazy (jak w kamicy przewodowej i zapaleniu dróg żółciowych), silniejszy ból w nadbrzuszu (zwłaszcza w zapaleniu trzustki) lub posocznicę.",
+      "en": "About 1 to 4% of asymptomatic cholelithiasis (AC) cases become symptomatic each year, with a consequent risk of about 20% over 20 years of follow-up. Among the potential complications are pain of biliary origin (biliary colic), acute cholecystitis, gallbladder empyema, cholangitis, acute pancreatitis. It is valid to describe that pain of biliary origin has characteristics of colicky abdominal pain, located in the epigastric or right hypochondrium or both, in general, lasting more than 30 minutes; it may or may not start after a fatty meal and does not relieve with antacids, with the possibility to irradiate to the ipsilateral dorsal region, the inferior portion of the scapula, right shoulder, or a combination of them, associated, in general, with nausea and, occasionally, vomiting. However, when acute cholecystitis is present, the pain is typically localized in the right hypochondrium, with a longer duration, associated with positive Murphy's sign and fever. Patients may also present with signs of cholestasis (as in cases of choledocholithiasis and cholangitis), more intense epigastralgia (particularly in cases of pancreatitis), or sepsis."
+    },
+    {
+      "t": "p",
+      "pl": "Niektóre choroby zwiększają szansę, że bezobjawowa kamica stanie się kiedyś objawowa – np. choroba wieńcowa, zespół metaboliczny, niedokrwistość sierpowatokrwinkowa, otyłość i zbyt szybka utrata masy ciała.",
+      "en": "Some pathologies increase the chance of AC carriers becoming symptomatic at some point, for example, in those patients with coronary artery disease, metabolic syndrome, sickle cell anemia, obesity, and patients who have lost weight too quickly."
+    },
+    {
+      "t": "p",
+      "pl": "Poza chorymi z dużym ryzykiem operacyjnym, w objawowej kamicy lub przy powikłaniu kamicy najwłaściwszym leczeniem jest cholecystektomia laparoskopowa. Nadal nie ma jednak formalnego konsensusu co do wskazań do profilaktycznej cholecystektomii w przypadkach bezobjawowych. Klasycznie skłania się do niej u młodszych chorych z bezobjawową kamicą, z większymi kamieniami (> 2,5–3 cm), polipami pęcherzyka > 1 cm, mikrokamicą żółciową, niedokrwistością sierpowatokrwinkową, pęcherzykiem dysfunkcyjnym lub ze zwapniałą ścianą (pęcherzyk porcelanowy). Należy ją też rozważyć zwłaszcza wtedy, gdy stanom tym towarzyszą czynniki ryzyka raka pęcherzyka (wiek ≥ 65 lat, żółtaczka, płeć żeńska, podwyższona fosfataza zasadowa, ogniskowe pogrubienie ściany pęcherzyka ≥ 5 mm, nieprawidłowe połączenie przewodów żółciowego i trzustkowego oraz poszerzony przewód żółciowy).",
+      "en": "Except for high surgical risk, patients with symptomatic cholelithiasis or who present some complication related to gallstones have laparoscopic cholecystectomy as their most appropriate therapeutic option. However, there is still no formal consensus on the indication of prophylactic cholecystectomy in asymptomatic cases. Classically, there is a tendency to indicate prophylactic cholecystectomy in younger patients with AC, carriers of larger stones (>2.5–3 cm), gallbladder polyps >1 cm, biliary microlithiasis, sickle cell anemia, dysfunctional gallbladder or with calcified walls (porcelain gallbladder). It should also be considered, especially if these conditions are associated with potential risk factors for gallbladder cancer (age ≥65 years, jaundice, women, raised alkaline phosphatase, focal gallbladder wall thickening ≥5 mm, biliopancreatic maljunction, and a dilated bile duct)."
+    },
+    {
+      "t": "p",
+      "pl": "Gdy wskazana jest profilaktyczna cholecystektomia, trzeba wziąć pod uwagę możliwe powikłania zabiegu chirurgicznego i znieczulenia oraz powikłania po cholecystektomii. Wiadomo też, że u znacznego odsetka chorych po cholecystektomii mogą pojawić się lub utrzymywać bóle brzucha albo objawy ze strony przewodu pokarmowego.",
+      "en": "When prophylactic cholecystectomy is indicated, it is crucial to consider the possible complications inherent to the surgical and anesthetic procedure and post-cholecystectomy complications. It is also known that the onset or persistence of abdominal pain or gastrointestinal symptoms may occur in a considerable percentage of post-cholecystectomy patients."
+    },
+    {
+      "t": "p",
+      "pl": "Cholecystektomia u chorych bezobjawowych pozostaje więc zagadnieniem spornym. Biorąc to pod uwagę, na podstawie przeglądu systematycznego obejmującego badania z ostatnich 21 lat, postanowiliśmy przedstawić najwłaściwsze wskazania do profilaktycznej cholecystektomii u chorych z bezobjawową kamicą i lepiej ocenić możliwe konsekwencje decyzji o tym zabiegu.",
+      "en": "Thus, cholecystectomy in asymptomatic patients remains a controversial issue. Considering this and based on a systematic review, which includes studies from the last 21 years, we aimed to present the most appropriate indications for prophylactic cholecystectomy in patients with AC and also to better evaluate the potential consequences of the indication for this procedure."
+    },
+    {
+      "t": "h",
+      "pl": "Metody",
+      "en": "METHODS"
+    },
+    {
+      "t": "p",
+      "pl": "Przegląd systematyczny przeprowadzono w bazie PubMed/Medline od 26 kwietnia 2001 r. do 7 stycznia 2022 r., zgodnie z zaleceniami PRISMA (ang. _Preferred Reporting Items for Systematic Reviews and Meta-Analysis_). Wyszukiwanie obejmowało prace po angielsku i portugalsku: badania kliniczne, próby kliniczne, protokoły prób klinicznych, badania IV fazy, badania porównawcze, kontrolowane próby kliniczne, metaanalizy, badania wieloośrodkowe i RCT. Użyto strategii wyszukiwania (terminy/operatory logiczne): (asymptomatic OR silent) AND (gallstones OR cholelithiasis). Wykluczono prace o ograniczonym dostępie i dotyczące chorych poniżej 18 lat.",
+      "en": "A systematic review was carried out utilizing the PubMed/Medline, from April 26, 2001 to January 07, 2022, according to the recommendations of the PRISMA protocol (Preferred Reporting Items for Systematic Reviews and Meta-Analysis). This search included studies published in English and Portuguese on clinical studies, clinical trials, clinical trial protocols, clinical trials in phase IV, comparative studies, controlled clinical trials, meta-analysis, multicenter studies, and randomized controlled trials. The following search strategy (selection of terms/Boolean operators) was used: (asymptomatic OR silent) AND (gallstones OR cholelithiasis). Studies with limited access and those involving patients younger than 18 years old were excluded."
+    },
+    {
+      "t": "p",
+      "pl": "Wyniki z PubMed/Medline przeniesiono na platformę Rayyan, by ułatwić wybór kwalifikujących się badań i wykluczyć publikacje zdublowane/potrojone. Co najmniej dwóch niezależnych autorów przeczytało wszystkie streszczenia i zastosowało kryteria włączenia i wyłączenia. Następnie przeczytali wybrane prace w całości, by sformułować przedstawione niżej wnioski. Wybrane badania sklasyfikowano wg poziomu danych (I–V) i stopnia zalecenia (A–D) według Oxford Centre for Evidence-Based Medicine (tabela 1).",
+      "en": "The search results from PubMed/Medline were transferred to the Rayyan platform to facilitate the selection of eligible studies and to exclude duplicate/triplicate publications. At least, two independent authors read all abstracts and applied the inclusion and exclusion criteria. Afterwards, they read the selected studies in their entirety, in order to produce the inferences presented below. The selected studies were classified according to the level of evidence from I to V and the degree of recommendation from A to D, according to the Oxford Centre for Evidence-Based Medicine (Table 1)."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 1. Poziom danych i stopień zalecenia wg Oxford Centre for Evidence-Based Medicine",
+      "head": [
+        "Poziom",
+        "Rodzaj badań"
+      ],
+      "rows": [
+        [
+          "1A",
+          "Przegląd systematyczny RCT; przegląd systematyczny prospektywnych kohort; kryteria prognostyczne zwalidowane w kilku populacjach; przegląd systematyczny badań diagnostycznych 1. poziomu."
+        ],
+        [
+          "1B",
+          "RCT z wąskim przedziałem ufności; kohorta od początku choroby z utratą < 20%; kryteria prognostyczne zwalidowane w jednej populacji; zwalidowana kohorta z dobrym punktem wyjścia."
+        ],
+        [
+          "1C",
+          "Wyniki leczenia typu „wszystko albo nic”."
+        ],
+        [
+          "2A",
+          "Przegląd systematyczny badań kohortowych; przegląd systematyczny retrospektywnych kohort lub obserwacji nieleczonych chorych z grupy kontrolnej RCT; przegląd systematyczny badań diagnostycznych poziomu > 2."
+        ],
+        [
+          "2B",
+          "Badanie kohortowe (w tym RCT niższej jakości, np. obserwacja < 80%); retrospektywne badanie kohortowe lub obserwacja nieleczonych chorych z grup kontrolnych RCT."
+        ],
+        [
+          "2C",
+          "Obserwacja wyników leczenia (badania wyników, ang. _outcomes research_); badanie ekologiczne."
+        ],
+        [
+          "3A",
+          "Przegląd systematyczny badań kliniczno-kontrolnych; przegląd systematyczny badań diagnostycznych poziomu > 3B."
+        ],
+        [
+          "3B",
+          "Badanie kliniczno-kontrolne; badanie bez kolejnych chorych lub bez konsekwentnie stosowanych wzorców; niekolejne badanie kohortowe lub bardzo ograniczona populacja."
+        ],
+        [
+          "4",
+          "Opis przypadku; seria przypadków; badania kohortowe i kliniczno-kontrolne niskiej jakości."
+        ],
+        [
+          "5",
+          "Opinia ekspertów bez jawnej oceny krytycznej albo oparta na fizjologii, badaniach laboratoryjnych lub „pierwszych zasadach”."
+        ]
+      ]
+    },
+    {
+      "t": "p",
+      "pl": "Dla badań klinicznych zastosowano też skalę Jadada, by lepiej wyrazić jakość metodologiczną każdego z nich (tabela 2).",
+      "en": "For the clinical trials, the Jadad scale was also applied to better express the methodological quality of each one of them (Table 2)."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 2. Ocena badań klinicznych w skali Jadada",
+      "head": [
+        "Badanie",
+        "Randomizacja",
+        "Właściwa metoda randomizacji",
+        "Podwójnie ślepa próba",
+        "Właściwa metoda zaślepienia",
+        "Opis utraty chorych",
+        "Razem"
+      ],
+      "rows": [
+        [
+          "Ahmed i wsp.",
+          "+1",
+          "+1",
+          "0",
+          "0",
+          "+1",
+          "+3"
+        ],
+        [
+          "Bencini i wsp.",
+          "+1",
+          "+1",
+          "+1",
+          "+1",
+          "+1",
+          "+5"
+        ],
+        [
+          "Habeeb i wsp.",
+          "+1",
+          "0",
+          "0",
+          "0",
+          "+1",
+          "+2"
+        ],
+        [
+          "Hyun i wsp.",
+          "0",
+          "0",
+          "0",
+          "0",
+          "+1",
+          "+1"
+        ]
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Wyniki",
+      "en": "RESULTS"
+    },
+    {
+      "t": "p",
+      "pl": "W wyszukiwaniu w PubMed/Medline wg ustalonych kryteriów włączenia znaleziono początkowo 70 badań i przeniesiono je na platformę Rayyan. Nie było publikacji zdublowanych/potrojonych; po zastosowaniu kryteriów wyłączenia odrzucono 47 badań z powodu populacji (n = 26) lub punktów końcowych (n = 21) spoza zakresu przeglądu.",
+      "en": "After searching the Pubmed/Medline database according to the predefined inclusion criteria, 70 studies were initially identified and sent to the Rayyan platform. No duplicate/triplicate studies were found, and after applying the exclusion criteria, 47 studies were excluded due to study population (n=26) or study outcome (n=21) outside the area of interest of this review."
+    },
+    {
+      "t": "p",
+      "pl": "Uzyskano więc 23 badania, które autorzy ocenili, czytając je w całości; następnie wykluczono kolejne pięć.",
+      "en": "Thus, 23 studies were obtained and evaluated by the authors through a complete reading of their content, and subsequently five other studies were excluded."
+    },
+    {
+      "t": "p",
+      "pl": "Ostatecznie do przeglądu wybrano 18 badań (rycina 1). Dodatkowo włączono wytyczne tokijskie (2018), by wyjaśnić kwestie słabo lub wcale nieomówione w kwalifikujących się badaniach. Zgodność z PRISMA potwierdzono listą kontrolną (tabela 3).",
+      "en": "Finally, 18 studies were selected for this review (Figure 1). In addition, the Tokyo Guideline (2018) was included to better clarify the minor or not addressed points in these eligible studies. The PRISMA protocol was confirmed through the checklist illustrated in Table 3."
+    },
+    {
+      "t": "p",
+      "pl": "Rycina 1 (opis słowny): schemat doboru badań – 70 prac znalezionych w PubMed/Medline → 0 duplikatów → 47 wykluczonych (populacja n = 26, punkty końcowe n = 21) → 23 przeczytane w całości → 5 wykluczonych → 18 włączonych (+ wytyczne tokijskie 2018).",
+      "en": "Figure 1 Flowchart demonstrating the systematization and selection of eligible studies for inference production."
+    },
+    {
+      "t": "more",
+      "title": "Lista kontrolna PRISMA (tabela 3)",
+      "sum": "Autorzy potwierdzili zgodność z PRISMA listą 27 punktów. Większość punktów spełniono (tytuł, streszczenie, uzasadnienie, cele, kryteria, źródła, strategia wyszukiwania, wybór badań, zbieranie danych, miary, synteza, schemat wyboru, ocena ryzyka błędu w badaniach, dyskusja, ograniczenia, wnioski, finansowanie). Jako „nie dotyczy” oznaczono m.in.: rejestrację protokołu, ocenę ryzyka błędu (metody i między badaniami), analizy dodatkowe, charakterystykę i wyniki poszczególnych badań oraz syntezę metaanalityczną – przegląd nie ma protokołu ani metaanalizy.",
+      "blocks": [
+        {
+          "t": "table",
+          "cap": "Tabela 3. Lista kontrolna PRISMA",
+          "head": [
+            "Część",
+            "Temat",
+            "Punkt listy",
+            "Strona"
+          ],
+          "rows": [
+            [
+              "TYTUŁ",
+              "Tytuł",
+              "Określ raport jako przegląd systematyczny, metaanalizę lub oba.",
+              "1"
+            ],
+            [
+              "STRESZCZENIE",
+              "Streszczenie strukturalne",
+              "Podaj streszczenie strukturalne obejmujące, w miarę potrzeby: tło; cele; źródła danych; kryteria kwalifikacji badań, uczestników i interwencje; metody oceny i syntezy badań; wyniki; ograniczenia; wnioski i znaczenie głównych wyników; numer rejestracji przeglądu.",
+              "1"
+            ],
+            [
+              "WPROWADZENIE",
+              "Uzasadnienie",
+              "Opisz uzasadnienie przeglądu w kontekście tego, co już wiadomo.",
+              "1–2"
+            ],
+            [
+              "WPROWADZENIE",
+              "Cele",
+              "Podaj wyraźnie badane pytania w odniesieniu do PICOS.",
+              "2"
+            ],
+            [
+              "METODY",
+              "Protokół i rejestracja",
+              "Wskaż, czy istnieje protokół przeglądu, czy i gdzie jest dostępny (np. adres internetowy) oraz – jeśli dostępne – dane rejestracji z numerem.",
+              "nd."
+            ],
+            [
+              "METODY",
+              "Kryteria kwalifikacji",
+              "Określ cechy badań (np. PICOS, czas obserwacji) i raportów (np. lata, język, status publikacji) użyte jako kryteria kwalifikacji, z uzasadnieniem.",
+              "3"
+            ],
+            [
+              "METODY",
+              "Źródła informacji",
+              "Opisz wszystkie źródła informacji (np. bazy z zakresem dat, kontakt z autorami badań w celu znalezienia dodatkowych prac) i datę ostatniego wyszukiwania.",
+              "3"
+            ],
+            [
+              "METODY",
+              "Wyszukiwanie",
+              "Przedstaw pełną strategię wyszukiwania elektronicznego dla co najmniej jednej bazy, z ograniczeniami, tak by można ją powtórzyć.",
+              "3"
+            ],
+            [
+              "METODY",
+              "Wybór badań",
+              "Opisz proces wyboru badań (tj. przesiew, kwalifikację, włączenie do przeglądu i ewentualnie do metaanalizy).",
+              "3"
+            ],
+            [
+              "METODY",
+              "Zbieranie danych",
+              "Opisz metodę pozyskiwania danych z raportów (np. pilotowane formularze, niezależnie, podwójnie) i procesy uzyskiwania i potwierdzania danych od badaczy.",
+              "3"
+            ],
+            [
+              "METODY",
+              "Zmienne",
+              "Wymień i zdefiniuj wszystkie zmienne, dla których szukano danych (np. PICOS, źródła finansowania), oraz przyjęte założenia i uproszczenia.",
+              "nd."
+            ],
+            [
+              "METODY",
+              "Ryzyko błędu w poszczególnych badaniach",
+              "Opisz metody oceny ryzyka błędu poszczególnych badań (z określeniem, czy na poziomie badania, czy wyniku) i sposób użycia tej informacji w syntezie danych.",
+              "nd."
+            ],
+            [
+              "METODY",
+              "Miary podsumowujące",
+              "Podaj główne miary podsumowujące (np. ryzyko względne, różnica średnich).",
+              "2–3"
+            ],
+            [
+              "METODY",
+              "Synteza wyników",
+              "Opisz metody postępowania z danymi i łączenia wyników badań, jeśli wykonano, z miarami spójności (np. I²) dla każdej metaanalizy.",
+              "3"
+            ],
+            [
+              "METODY",
+              "Ryzyko błędu między badaniami",
+              "Określ ocenę ryzyka błędu, który może wpływać na łączne dane (np. błąd publikacji, selektywne raportowanie w badaniach).",
+              "nd."
+            ],
+            [
+              "METODY",
+              "Analizy dodatkowe",
+              "Opisz metody analiz dodatkowych (np. analizy wrażliwości lub podgrup, metaregresja), jeśli wykonano, z zaznaczeniem, które zaplanowano z góry.",
+              "nd."
+            ],
+            [
+              "WYNIKI",
+              "Wybór badań",
+              "Podaj liczbę badań przesianych, ocenionych pod kątem kwalifikacji i włączonych do przeglądu, z przyczynami wykluczeń na każdym etapie, najlepiej na schemacie.",
+              "3"
+            ],
+            [
+              "WYNIKI",
+              "Charakterystyka badań",
+              "Dla każdego badania przedstaw cechy, dla których pozyskano dane (np. liczebność, PICOS, czas obserwacji), i podaj cytowania.",
+              "nd."
+            ],
+            [
+              "WYNIKI",
+              "Ryzyko błędu w badaniach",
+              "Przedstaw dane o ryzyku błędu każdego badania i – jeśli dostępna – ocenę na poziomie wyniku (zob. punkt 12).",
+              "3–8"
+            ],
+            [
+              "WYNIKI",
+              "Wyniki poszczególnych badań",
+              "Dla wszystkich ocenianych wyników (korzyści lub szkód) przedstaw dla każdego badania: (a) proste dane podsumowujące dla każdej grupy interwencji, (b) oszacowania efektu i przedziały ufności, najlepiej na wykresie drzewkowym.",
+              "nd."
+            ],
+            [
+              "WYNIKI",
+              "Synteza wyników",
+              "Przedstaw wyniki każdej wykonanej metaanalizy, z przedziałami ufności i miarami spójności.",
+              "nd."
+            ],
+            [
+              "WYNIKI",
+              "Ryzyko błędu między badaniami",
+              "Przedstaw wyniki oceny ryzyka błędu między badaniami (zob. punkt 15).",
+              "nd."
+            ],
+            [
+              "WYNIKI",
+              "Analizy dodatkowe",
+              "Podaj wyniki analiz dodatkowych, jeśli wykonano (np. analizy wrażliwości lub podgrup, metaregresja [zob. punkt 16]).",
+              "nd."
+            ],
+            [
+              "DYSKUSJA",
+              "Podsumowanie danych",
+              "Podsumuj główne wyniki z siłą danych dla każdego głównego punktu końcowego; rozważ ich znaczenie dla kluczowych grup (np. lekarzy, użytkowników, decydentów).",
+              "3–8"
+            ],
+            [
+              "DYSKUSJA",
+              "Ograniczenia",
+              "Omów ograniczenia na poziomie badań i wyników (np. ryzyko błędu) oraz przeglądu (np. niepełne odnalezienie badań, błąd raportowania).",
+              "3–8"
+            ],
+            [
+              "DYSKUSJA",
+              "Wnioski",
+              "Przedstaw ogólną interpretację wyników w kontekście innych danych i znaczenie dla przyszłych badań.",
+              "3–8"
+            ],
+            [
+              "FINANSOWANIE",
+              "Finansowanie",
+              "Opisz źródła finansowania przeglądu i inne wsparcie (np. dostarczenie danych) oraz rolę sponsorów.",
+              "8"
+            ]
+          ],
+          "note": "PICOS – uczestnicy, interwencje, porównania, wyniki i typ badania (ang. participants, interventions, comparisons, outcomes, study design); nd. – nie dotyczy (w oryginale N/A)."
+        }
+      ],
+      "min": 4
+    },
+    {
+      "t": "h",
+      "pl": "Dyskusja",
+      "en": "DISCUSSION"
+    },
+    {
+      "t": "p",
+      "pl": "U chorych z bezobjawową kamicą obserwacja kliniczna wykazuje łagodny przebieg (poziom danych IB). Ogólnie chorzy z bezobjawową kamicą mają roczne ryzyko wystąpienia objawu lub powikłania związanego z kamicą 1–4% w dłuższej obserwacji (średnio 8,7 roku) (IB). Trzeba jednak wiedzieć, że każde powikłanie bezobjawowej kamicy (ostre zapalenie pęcherzyka, zapalenie dróg żółciowych, ostre zapalenie trzustki) prawie zawsze poprzedza ból żółciowy lub inna, łagodniejsza manifestacja kliniczna (IIB). Ponadto ponad połowa przypadków, które stają się objawowe, nie będzie mieć więcej niż jednego epizodu, a ciężkość choroby z czasem nie narasta. Co więcej, nawet jeśli chory z bezobjawową kamicą ma epizod objawowy, szansa, że objaw nie powróci w długiej obserwacji (średnio 8,7 roku), wynosi 58,5% w przypadkach łagodnych i 52,1% w umiarkowanych (IIB). W badaniu z 10-letnią obserwacją nieoperowanych chorych z bezobjawową kamicą tylko u 22% wystąpiły objawy lub powikłania związane z kamieniami. Wreszcie trzeba uwzględnić, że starzenie się może wiązać się z większym ryzykiem objawów (IIB).",
+      "en": "In patients with AC, clinical follow-up shows a benign clinical course (level of evidence: IB). Overall, patients with AC have an annual chance of developing some related symptom or complication in 1–4% of cases at longer follow-up (mean 8.7 years) (IB). However, it is important to be aware that before any AC-related complication (acute cholecystitis, cholangitis, and acute pancreatitis) occurs, it will almost always be preceded by biliary pain or some milder related clinical manifestation (IIB). In addition, more than half of cases that become symptomatic will not have more than one clinical episode, and the severity of the disease will not increase over time. Furthermore, even if the patient with AC has a symptomatic episode, there is a 58.5% chance in mild cases and a 52.1% in moderate cases that this symptom will not appear again in a long follow-up period (mean of 8.7 years) (IIB). In a study with a 10-year follow-up of non-operated cases of AC, only 22% developed clinical manifestations or complications related to the presence of gallstones. Finally, we must consider that aging may be associated with a higher risk of symptoms (IIB)."
+    },
+    {
+      "t": "p",
+      "pl": "Ponadto należy wiedzieć, że postępowanie zachowawcze, oparte wyłącznie na obserwacji klinicznej, jest dla publicznej ochrony zdrowia tańsze niż profilaktyczna cholecystektomia u chorych z bezobjawową kamicą. To istotny czynnik, bo kamica pęcherzyka jest obecnie uważana za chorobę przewodu pokarmowego generującą najwyższe koszty szpitalne (IB).",
+      "en": "Furthermore, it should be known that the conservative therapeutic plan, based on clinical follow-up only, is a lower cost option for public health when compared to prophylactic cholecystectomy performed in patients with AC, which is an essential factor to be considered since calculous cholecystopathy is currently considered the digestive tract disease related to the highest hospital costs involving inpatient medical services (IB)."
+    },
+    {
+      "t": "p",
+      "pl": "Inny wyraźnie udokumentowany czynnik to ryzyko rozwoju raka u chorych z kamicą – poniżej 0,01%, czyli mniej niż śmiertelność związana z cholecystektomią. Decydując o cholecystektomii, trzeba też – mimo sprzecznych wyników – uwzględnić możliwe większe ryzyko raka jelita grubego w długiej obserwacji po cholecystektomii.",
+      "en": "Another factor worth noting, which is clearly documented, is that the risk of developing cancer in patients with gallstones is less than 0.01%, i.e., less than the mortality associated with performing a cholecystectomy. In addition, when deciding to perform cholecystectomy, despite conflicting results, one should take into account and recognize a possible higher risk of developing colon cancer at long-term follow-up after cholecystectomy."
+    },
+    {
+      "t": "p",
+      "pl": "Postępowanie zachowawcze może przynosić korzyści nawet w niektórych stanach klinicznych z częstszą niż w populacji ogólnej kamicą. Na przykład kamica może rozwinąć się u do 25% chorych po gastrektomii (z powodu uszkodzenia gałęzi nerwu błędnego i zmian anatomicznych związanych z operacją). U tych chorych profilaktyczna cholecystektomia wykonana razem z gastrektomią (z powodu nowotworu złośliwego) zmniejsza częstość późniejszych nieprawidłowości pęcherzyka i nie wydłuża istotnie zabiegu, ale nie wpływa istotnie na dalszy przebieg kliniczny. Profilaktyczne usunięcie pęcherzyka u tych chorych nie jest więc obecnie uzasadnione, jeśli jedyną obawą jest późne pojawienie się objawów i powikłań kamicy (IB). Potrzeba jednak dalszych badań, by ustalić, czy ten wniosek dotyczy wszystkich chorych po gastrektomii, czy tylko operowanych z powodu raka żołądka.",
+      "en": "Still, conservative management may present benefits even in certain clinical conditions with an increased incidence of cholelithiasis compared to the general population. For example, up to 25% of patients undergoing gastrectomy may develop cholelithiasis (due to injury to the vagus nerve branches and anatomical changes inherent to the surgery). In these patients, although prophylactic cholecystectomy performed concomitantly with gastrectomy (for malignant neoplasms) reduces the incidence of future gallbladder abnormalities and does not generate considerable additional intraoperative time, there is no significant impact on the clinical follow-up of these patients. Thus, prophylactic gallbladder removal in these patients is not warranted at this time if the only concern is a late development of cholelithiasis (IB)-related symptoms and complications. Further studies are needed, however, to ascertain whether this inference applies to all patients who undergo gastrectomy or whether it is restricted only to those who have had surgery to treat gastric cancers."
+    },
+    {
+      "t": "p",
+      "pl": "Inny przykład to chorzy z marskością wątroby. Wiadomo, że mają oni 1,2–3 razy większe prawdopodobieństwo kamicy niż populacja ogólna, a kamica jest przypadkowym znaleziskiem w USG jamy brzusznej u do 54% z nich. Im cięższa choroba wątroby (poziom danych VD), tym kamica częstsza. Obserwuje się, że bezobjawową kamicę u chorych z marskością można właściwie prowadzić zachowawczo, pod warunkiem ścisłej i rygorystycznej obserwacji w celu wczesnego wykrycia objawów i powikłań (VD). To jednak słabe dane, bo pochodzą ze starej publikacji (2005), i do ostatecznego ustalenia tego zalecenia potrzeba lepiej zaprojektowanych badań (podwójnie zaślepionych, z randomizacją). Nieodłączną wadą leczenia zachowawczego jest to, że jeśli kamica u tych chorych z przewlekłą chorobą wątroby przestanie być bezobjawowa, chorobowość i śmiertelność cholecystektomii będą większe niż u chorych bez marskości (VD). Z drugiej strony operacja i znieczulenie ogólne są w tej populacji uważane za ryzykowne. Cholecystektomia laparoskopowa wiąże się z ogólną chorobowością 21% u chorych z marskością wobec 8% u chorych bez marskości. Wobec powyższego i dotychczasowych danych ogólnie zaleca się, by chorych z bezobjawową kamicą i marskością prowadzić zachowawczo, ale pod ścisłą kontrolą lekarską, w celu wczesnego wykrycia zmian klinicznych (VD).",
+      "en": "Another example is patients with liver cirrhosis. It is known that these patients are 1.2 to 3 times more likely to present cholelithiasis than the general population, appearing as an incidental finding on ultrasound abdomen examinations in up to 54% of cirrhotic patients. The more severe their existing liver disease (level of evidence VD) is, cholelithiasis is even more prevalent. It is observed that AC is adequately managed in a conservative form in cirrhotic patients, provided close and rigorous follow-up is performed to detect early possible symptoms and complications (VD). However, this is low evidence, once it is related to an old publication (2005), requiring other better-designed studies (double-blind, randomized) for the definitive establishment of this recommendation. An inherent disadvantage of conservative treatment is that if the cholelithiasis is no longer asymptomatic in these patients with chronic liver disease, then the morbidity and mortality related to cholecystectomy will be higher compared to non-cirrhotic patients (VD). However, surgery and general anesthesia are considered risky in this patient population. Performing a laparoscopic cholecystectomy involves an overall morbidity rate of 21% in cirrhotic patients compared to 8% morbidity in non-cirrhotic patients. Given the above and the existing evidence to date, it is generally recommended that patients with concomitant AC and liver cirrhosis can be managed conservatively but under close medical monitoring, aiming at early detection of possible clinical changes (VD)."
+    },
+    {
+      "t": "p",
+      "pl": "Kolejna grupa chorych, u których warto rozważyć profilaktyczną cholecystektomię, to kandydaci do przeszczepienia narządów. Przy przeszczepieniu wątroby cholecystektomia jest nieodłączną częścią zabiegu, bo usuwa się sąsiedni narząd. Przy przeszczepieniu nerki, trzustki i serca trzeba jednak ocenić inne czynniki. Po pierwsze, u chorych po przeszczepieniu nerki (IIB) lub trzustki (IIIA) częstość bezobjawowej kamicy, odsetek przechodzenia w postać objawową i częstość powikłań są takie same jak w populacji ogólnej. Choć cholecystektomia w trybie pilnym wiąże się z większą chorobowością i śmiertelnością, ryzyko obserwacji (postępowania zachowawczego) bezobjawowej kamicy nie wydaje się uzasadniać profilaktycznej cholecystektomii u chorych oczekujących na przeszczepienie nerki (IIB) lub trzustki (IIIA). U chorych po przeszczepieniu serca dane są jednak inne. Odsetek zgonów jest mniejszy u chorych po przeszczepieniu serca, u których po transplantacji wykonano profilaktyczną cholecystektomię (5:1000), niż przy obserwacji (44:1000) i przy profilaktycznej cholecystektomii przed transplantacją (80:1000) (IIIA). Ponadto w jednym badaniu profilaktyczna cholecystektomia po przeszczepieniu serca dała oszczędności ponad 17 779 USD w ocenie kwestionariuszem lat życia skorygowanych o jakość (QALY) (IIIA). Profilaktyczna cholecystektomia po transplantacji jest więc zalecaną strategią u chorych po przeszczepieniu serca z bezobjawową kamicą (IIIA), a chorych kwalifikowanych do przeszczepienia nerki (IIB) lub trzustki (IIIA) należy prowadzić jak populację ogólną.",
+      "en": "Another group of patients worth considering regarding the need to perform prophylactic cholecystectomy is those who will undergo organ transplants. In liver transplantation cases, cholecystectomy is an inherent part of the procedure due to the removal of the adjacent organ. However, in kidney, pancreatic, and heart transplants, there are other factors to be evaluated. First, it is identified that patients undergoing kidney transplantation (IIB) or pancreas transplantation (IIIA) have the same incidence of AC, the same rates of conversion of AC to symptomatic cases, and the occurrence of related complications as the general population. Therefore, similarly, although cholecystectomy in an emergency is associated with higher morbidity and mortality, the risks associated with the clinical follow-up (conservative) of AC do not seem to justify prophylactic cholecystectomy in patients waiting for kidney transplantation (IIB) or pancreatic transplantation (IIIA). In cardiac transplant patients, however, the current evidence is different. There are fewer proportional deaths in those heart transplant patients who undergo prophylactic cholecystectomy after transplantation (5:1000) compared to conservative follow-up (44:1000) and prophylactic cholecystectomy before transplantation (80:1000) (IIIA). In addition, a study reported that performing prophylactic cholecystectomy after heart transplantation resulted in cost savings of more than U$ 17,779 when evaluated by the quality-adjusted life-year questionnaire (IIIA). Thus, performing prophylactic cholecystectomy after transplantation is a recommended strategy in heart transplant patients with AC (IIIA), while those listed for kidney (IIB) and pancreatic (IIIA) transplantation should be conducted similarly to the general population."
+    },
+    {
+      "t": "p",
+      "pl": "Trzeba omówić jeszcze trzy kwestie, które mogą budzić kontrowersje. Pierwsza to wskazanie do profilaktycznej cholecystektomii u chorych z polipami pęcherzyka i jednocześnie bezobjawową kamicą. Choć obie nieprawidłowości są dość częste, rzadko współistnieją. Przypuszcza się, że wynika to z trudności w odróżnieniu ich w USG albo z możliwego niszczącego mechanicznego działania przemieszczających się kamieni na polipy (IIIB). Ponadto naturalny przebieg u chorych z polipami i bezobjawową kamicą nie różni się od przebiegu przy samych polipach, więc ostrożnie zaleca się, by bezobjawowi chorzy z polipami pęcherzyka i kamicą nie byli kandydatami do profilaktycznej cholecystolitiazy [tak w oryginale – chodzi o cholecystektomię], lecz byli ściśle obserwowani seryjnym USG jamy brzusznej co trzy do sześciu miesięcy (IIIB). Cholecystektomia jest wskazana tylko przy pośrednich cechach złośliwości polipów (pogrubiała, nieregularna ściana pęcherzyka, powiększanie się polipa w obserwacji, polipy > 1 cm).",
+      "en": "We must address three other issues that may generate some controversy. The first is the indication of prophylactic cholecystectomy in patients with gallbladder polyps concomitant with AC. Although both are relatively common gallbladder abnormalities, AC and gallbladder polyps rarely coexist. It is conjectured that this fact is justified due to the ultrasonographic difficulty in distinguishing these abnormalities or due to a possible destructive mechanical effect of stone movement on polyps (IIIB). Also, it is observed that the natural history of patients with gallbladder polyps concomitant with AC does not differ from those with polyps alone, so it is sparingly recommended that asymptomatic patients with gallbladder polyps and cholelithiasis should not be candidates for prophylactic cholelithiasis but should be followed, strictly, with serial abdominal ultrasound every three to six months (IIIB). Cholecystectomy is indicated only in indirect signs of malignancy related to these polyps (thickened, irregular gallbladder wall, increased polyp size during follow-up, polyps >1 cm)."
+    },
+    {
+      "t": "p",
+      "pl": "Druga kwestia dotyczy przypadkowo wykrytej mikrokamicy żółciowej (kamienie mniejsze niż 4 mm, zwykle niewidoczne w USG jamy brzusznej ani cholecystografii) jako wskazania do profilaktycznej cholecystektomii. Wiadomo, że mikrokamica może dawać wszystkie możliwe objawy i powikłania kamicy, zwłaszcza ostre zapalenie trzustki. W badaniu kliniczno-kontrolnym mikrokamicę stwierdzono u 75% chorych z idiopatycznym ostrym zapaleniem trzustki i u 83,3% z niewyjaśnionym bólem żółciowym (IVC). Opcje leczenia mikrokamicy, zależne głównie od przedoperacyjnego ryzyka chirurgicznego danego chorego, to cholecystektomia, endoskopowa sfinkterotomia i rozpuszczanie chemiczne kwasem ursodeoksycholowym (u starszych chorych i z dużym ryzykiem operacyjnym). W jednym badaniu przy tych metodach leczenia odsetek nawrotów epizodów zapalenia trzustki istotnie zmalał (< 10%) wobec ok. 66–75% u chorych nieleczonych żadną z nich. Tę informację trzeba jednak analizować ostrożnie, bo pochodzi z badania na małej grupie (n = 70) i z krótką obserwacją po wyborze leczenia; rozsądnie byłoby poczekać na kolejne badania o lepszej metodologii, które potwierdzą te wnioski.",
+      "en": "The second issue concerns the incidental presence of biliary microlithiasis (gallstones smaller than 4 mm, usually not visible on abdominal ultrasound or cholecystography) as to the indication of prophylactic cholecystectomy. It is known that microlithiasis can cause all possible manifestations and complications of cholelithiasis, particularly acute pancreatitis. In a case-control study, microlithiasis was identified in 75% of patients with idiopathic acute pancreatitis and 83.3% with unexplained biliary pain (IVC). Therapeutic options for microlithiasis, depending mainly on the preoperative surgical risk related to each patient, include cholecystectomy, endoscopic sphincterotomy, and chemical dissolution through ursodeoxycholic acid (in older patients and those with high surgical risk. A study stated that, with these therapies, there was a significant decrease in the recurrence rate (<10%) of ongoing pancreatitis episodes compared to recurrence rates of approximately 66–75% in those patients who have not undergone any of these therapies. However, this information should be carefully analyzed since it is derived from a study with a small sample size (n=70) and with a short follow-up time after the therapy choice; therefore, it would be prudent to wait for further studies with a more refined methodology to reaffirm these inferences."
+    },
+    {
+      "t": "p",
+      "pl": "Trzecia kwestia to błotko żółciowe (osad, ang. _biliary sludge_). Choć analizowane badania nie wskazywały konkretnego postępowania u chorych z błotkiem żółciowym z bezobjawową kamicą lub bez niej (stan ten był kryterium wyłączenia w większości z nich), stwierdzono, że obecność błotka – nawet przy zachowanej czynności pęcherzyka – uznawano za czynnik ryzyka ostrych zdarzeń żółciowych (kolki żółciowej, zapalenia pęcherzyka, zapalenia dróg żółciowych, zapalenia trzustki). W prospektywnym badaniu 169 kandydatów do operacji bariatrycznej ocenianych przed zabiegiem błotko żółciowe stwierdzono u 14,2%. Po operacji, po 12 miesiącach obserwacji, 79% z nich miało nadal tylko błotko, u 15,8% rozwinęła się bezobjawowa kamica, a u 5,2% – kamica objawowa. Warto też wspomnieć, że u 31 chorych (21,2%) bez nieprawidłowości pęcherzyka przed operacją po ponad 12 miesiącach od operacji bariatrycznej stwierdzono nowe nieprawidłowości dróg żółciowych (18 przypadków błotka, 11 bezobjawowej kamicy i 2 kamicy objawowej). Mimo niskiego poziomu danych i zalecenia można więc pośrednio wnioskować, że u chorych z małym ryzykiem operacyjnym postępowanie w błotku żółciowym może być podobne do rozumowania w mikrokamicy (IIIB).",
+      "en": "The third theme is biliary sludge. Although the studies analyzed in this review did not indicate specific management for patients with biliary sludge associated or not with AC (this condition was considered an exclusion criterion in most of these studies), it was found that biliary sludge presence, even if associated with preserved functionality of the gallbladder, was regarded as risk factor for the occurrence of acute biliary events (such as biliary colic, cholecystitis, cholangitis, pancreatitis). A prospective study of 169 patients candidates for bariatric surgery evaluated in the preoperative period showed a 14.2% incidence of biliary sludge. Subsequent to surgery, after 12 months of follow-up, it was found that 79% of these patients remained only with biliary sludge, 15.8% developed AC, and 5.2% developed symptomatic cholelithiasis. It is also valid to present that in 31 patients (21.2%) who in the preoperative period presented no abnormalities in the gallbladder, after a follow-up of more than 12 months following bariatric surgery, some new biliary abnormalities were evidenced (18 cases of biliary sludge; 11 cases of AC; and 2 cases of symptomatic cholelithiasis). Thus, despite the low level of recommendation and evidence, in scenarios of patients with low preoperative surgical risk, one might indirectly infer that the management of biliary sludge might be similar to the reasoning for cases of biliary microlithiasis (IIIB)."
+    },
+    {
+      "t": "p",
+      "pl": "Jak pokazano wyżej, chorzy po operacji bariatrycznej wymagają szczególnej uwagi. Klasycznie operację tę wykonuje się u chorych z otyłością III stopnia (wskaźnik masy ciała [BMI] > 39,9) lub II stopnia (BMI 35–39,9) z chorobami współistniejącymi; najczęstszym odległym powikłaniem jest kamica, prawdopodobnie z powodu dużej utraty masy ciała po operacji (zwłaszcza powyżej 1,5 kg na tydzień) i związanego z szybkim, znacznym chudnięciem większego wydzielania cholesterolu do żółci. Potwierdzając częstszą kamicę po operacjach bariatrycznych, wiadomo, że jedna trzecia chorych będzie mieć kamicę lub błotko żółciowe, zwykle w ciągu pierwszych 18 miesięcy po zabiegu (IVC). Częstość ta może sięgać 53%. W tym samym badaniu sama obserwacja kliniczna (bez profilaktycznej cholecystektomii) chorych, u których rozwinęła się bezobjawowa kamica, była bezpieczna, bo niewielu z nich (3,4%) miało objawy lub powikłania kamicy w ciągu 12 miesięcy obserwacji po operacji bariatrycznej (IVC). Warto też wiedzieć, że w prospektywnej kohorcie 959 chorych po operacji bariatrycznej (w 92% bajpas żołądkowy z laparoskopową rekonstrukcją Roux-en-Y) objawy po operacji wystąpiły u 8% całej grupy (z wcześniejszą bezobjawową kamicą lub bez niej) i u 15% (IIB) chorych z bezobjawową kamicą stwierdzoną przed operacją. Bezobjawowa kamica przed operacją bariatryczną jest więc czynnikiem ryzyka objawowej kamicy po operacji (IIB). Choć obserwowano, że profilaktyczne stosowanie statyn, samodzielnie lub z kwasem ursodeoksycholowym, może zmniejszać powstawanie kamieni i błotka po operacji bariatrycznej, te metody profilaktyki nie są jeszcze formalnie zalecane (IIB); co więcej, przy stosowaniu w celu leczniczym do rozpuszczania kamieni (kwas ursodeoksycholowy) uzyskano niezadowalające wyniki (rozpuszczenie kamieni u 2,2% badanej populacji bez otyłości) (IIB).",
+      "en": "As evidenced above, patients who undergo bariatric surgery should receive additional attention. Considering, classically, that this surgery is indicated for patients with obesity grade III (body mass index [BMI] >39.9) or grade II (BMI between 35 and 39.9) with comorbidities, the most frequent complication seen in the long term is the development of cholelithiasis, probably originated due to the significant weight loss that occurs during the postoperative period (especially those who lose more than 1.5 kilograms per week) associated with a higher excretion of cholesterol in the bile related to the rapid and important weight loss process. Reinforcing this higher prevalence of cholelithiasis in patients after bariatric surgery, it is known that one-third will present with cholelithiasis or biliary sludge, in general, in the first 18 months after the procedure (IVC). This incidence may reach up to 53% of cases. The same study observed that only the clinical follow-up (without prophylactic cholecystectomy) of patients who developed AC was safe since few of them became symptomatic (3.4%) or presented complications related to cholelithiasis in 12 months of follow-up after bariatric surgery (IVC). It is also valid to realize that in a prospective cohort of 959 patients who underwent bariatric surgery (92% were gastric bypass type with laparoscopic Roux-en-Y reconstruction), the rate of symptom development in the post-surgery period was 8% for the entire group (with or without prior AC) and 15% (IIB) for those with AC identified preoperatively. Thus, we realize that AC before bariatric surgery is a risk factor for developing symptomatic cholelithiasis in the postoperative period (IIB). Although it has been observed that the prophylactic use of statins, alone or in combination with ursodeoxycholic acid, could reduce the formation of gallstones and biliary sludge in the period post-bariatric surgery, these prophylactic measures are not yet formally recommended (IIB); moreover, when used for direct therapeutic purposes for gallstone dissolution (with ursodeoxycholic acid) unsatisfactory results were obtained (dissolution of stones in 2.2% of the non-obese population tested) (IIB)."
+    },
+    {
+      "t": "p",
+      "pl": "Z kolei RCT z udziałem 222 chorych zalecało jednoczasową profilaktyczną cholecystektomię podczas operacji bariatrycznej typu rękawowej resekcji żołądka (ang. _vertical/sleeve gastrectomy_), bo jest to bezpieczny zabieg, nawet jeśli czas operacji i hospitalizacji jest dłuższy (IIB). Wskazanie to zaproponowano z powodu dużej częstości przechodzenia w kamicę objawową po operacji bariatrycznej – ok. 55% grupy bez jednoczasowej cholecystektomii w czasie rękawowej resekcji żołądka miało objawy i wymagało późnej cholecystektomii (IIB). Ta duża częstość objawów była niezgodna z innymi badaniami obserwacji po operacjach bariatrycznych i należy ją traktować ostrożnie. Ponadto w tym badaniu odsetek utraty masy ciała i wywiad rodzinny były czynnikami ryzyka objawowej kamicy (IIB) – również inaczej niż w pozostałych pracach.",
+      "en": "In contrast, a randomized trial with 222 patients recommended the concomitant performance of prophylactic cholecystectomy during bariatric surgery of the vertical gastrectomy type since it is a safe surgical procedure, even if the intraoperative and hospitalization times are longer (IIB). This indication was suggested in this study due to the high frequency of conversion to symptomatic cholelithiasis after bariatric surgery – about 55% of the group who did not have concomitant vertical gastrectomy became symptomatic and required late cholecystectomy (IIB). This high occurrence rate of AC symptoms was discordant with other studies addressing clinical follow-up after bariatric surgery and should be viewed cautiously. In addition, this clinical trial also identified that weight loss percentage and family history were risk factors for developing symptomatic gallstones (IIB), likewise distinct from the other references."
+    },
+    {
+      "t": "p",
+      "pl": "Ponadto, choć cholecystektomia laparoskopowa jest uważana za bezpieczny zabieg, ze śmiertelnością poniżej 0,2% i chorobowością poniżej 5,0%, trzeba wziąć pod uwagę inne ryzyka. U 10,8% chorych po cholecystektomii w ciągu 30 dni wystąpiły powikłania; dwa najczęstsze to zbiornik płynu w jamie brzusznej i zakażenie rany operacyjnej (IB).",
+      "en": "Furthermore, although laparoscopic cholecystectomy is considered a safe procedure, being related to a mortality rate of less than 0.2% and morbidity of less than 5.0%, other intrinsic risks should be considered. It was identified that 10.8% of patients who underwent cholecystectomy presented complications within 30 days after surgery, the two most frequent being intra-abdominal collection formation and operative wound infection (IB)."
+    },
+    {
+      "t": "p",
+      "pl": "Niestety operacja może nie zagwarantować ustąpienia dolegliwości stwierdzonych przy pierwszej ocenie lekarskiej. U do 40% chorych po cholecystektomii utrzymuje się ból lub inne objawy brzuszne – zespół po cholecystektomii (ból brzucha, zaburzenia żołądkowo-jelitowe, dyspepsja, zgaga, nudności, wymioty, żółtaczka, wzdęcia, uporczywa biegunka lub zaparcie) (IB). Zwraca to uwagę, jak ważne jest ustalenie, u którego chorego z bólem ból wiąże się z kamicą – czyli u kogo jest typowy obraz bólu żółciowego lub doszło do konkretnego powikłania (kamicy przewodowej, zapalenia dróg żółciowych, zapalenia pęcherzyka i zapalenia trzustki).",
+      "en": "Unfortunately, surgery may not guarantee the resolution of the preoperative clinical manifestations identified in the initial medical evaluation. It has been reported that up to 40% of patients undergoing cholecystectomy have persistent pain or other abdominal symptoms – postcholecystectomy syndrome (abdominal pain, gastrointestinal disturbances, dyspepsia, heartburn, nausea, vomiting, jaundice, flatulence, persistent diarrhea or constipation) (IB) – drawing attention to the importance of identifying which patient with pain is associated with cholelithiasis, i.e., the one with a typical picture of biliary pain or the one that has evolved with a specific complication (choledocholithiasis, cholangitis, cholecystitis, and pancreatitis)."
+    },
+    {
+      "t": "p",
+      "pl": "Tabela 4 podsumowuje główne zalety i wady omówionego wyżej leczenia operacyjnego i zachowawczego (obserwacji klinicznej).",
+      "en": "Table 4 summarizes the main advantages and disadvantages of surgical or conservative treatment (clinical follow-up) discussed above."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 4. Zalety i wady leczenia operacyjnego (profilaktycznej cholecystektomii) i zachowawczego (obserwacji klinicznej) w bezobjawowej kamicy, wg poziomu danych",
+      "head": [
+        "Poziom",
+        "Strona",
+        "Dane"
+      ],
+      "rows": [
+        [
+          "IB",
+          "Operacja – zalety",
+          "Profilaktyczna cholecystektomia w czasie gastrektomii nie wydłużała istotnie operacji i wiązała się z minimalnym dodatkowym ryzykiem. Profilaktyczna cholecystektomia razem z gastrektomią onkologiczną nie wpływała istotnie na naturalny przebieg nowotworu."
+        ],
+        [
+          "IB",
+          "Operacja – wady",
+          "Odsetek powikłań do 30 dni po cholecystektomii wynosi 10,8%; dwa główne to zbiornik płynu i zakażenie rany operacyjnej."
+        ],
+        [
+          "IB",
+          "Obserwacja – zalety",
+          "Naturalny przebieg choroby jest łagodny, a śmiertelność w ciągu życia mała (mniej niż 1% osób umrze z przyczyn związanych z kamicą)."
+        ],
+        [
+          "IB",
+          "Obserwacja – wady",
+          "Ok. 20% bezobjawowych kamic stanie się objawowa w średnim czasie obserwacji 8,7 roku, dając ból lub powikłania (ostre zapalenie pęcherzyka, ropniak, kamicę przewodową, zapalenie dróg żółciowych i zapalenie trzustki)."
+        ],
+        [
+          "IIB",
+          "Operacja – zalety",
+          "Cholecystektomia laparoskopowa ma śmiertelność poniżej 0,2% i chorobowość poniżej 5,0%. Planowa profilaktyczna cholecystektomia wiąże się z mniejszą chorobowością i śmiertelnością niż operacja w trybie pilnym."
+        ],
+        [
+          "IIB",
+          "Operacja – wady",
+          "Po cholecystektomii laparoskopowej u 9% chorych bezobjawowych przed operacją pojawił się ból typu żółciowego; u 27,3% z łagodnymi objawami przed operacją objawy się utrzymały; u 14,1% z ciężkimi objawami objawy się utrzymały, choć u czterech z nich zmniejszyło się ich nasilenie."
+        ],
+        [
+          "IIB",
+          "Obserwacja – zalety",
+          "U 22% wcześniej bezobjawowych chorych w czasie obserwacji pojawiły się objawy, ale ustąpiły odpowiednio u 58% i 52% (przy łagodnych i nasilonych). 1–4% bezobjawowych kamic staje się co roku objawowa, do 20% w 20 lat, i prawie zawsze objawy poprzedzały powikłanie."
+        ],
+        [
+          "IIIA",
+          "Operacja – zalety",
+          "Profilaktyczna cholecystektomia po przeszczepieniu serca jest zalecana, bo zmniejsza śmiertelność i koszty w ocenie lat życia skorygowanych o jakość."
+        ],
+        [
+          "IIIA",
+          "Operacja – wady",
+          "Cholecystektomia w trybie pilnym u biorców przeszczepów wiąże się z istotnie większą chorobowością i śmiertelnością – odpowiednio 44% i 37% u biorców serca oraz 33% i 5,6% u biorców nerki."
+        ],
+        [
+          "IIIA",
+          "Obserwacja – zalety",
+          "Przy przeszczepieniu trzustki lub nerki zaleca się postępowanie zachowawcze w bezobjawowej kamicy, bo po przeszczepieniu nie stwierdzono wzrostu chorobowości związanej z kamicą."
+        ],
+        [
+          "IIIB",
+          "Obserwacja – wady",
+          "W ciągu życia u 25–33% chorych z bezobjawową kamicą pojawiają się objawy lub powikłania. Odsetek ostrego zapalenia pęcherzyka w 5-letniej obserwacji był istotnie większy u chorych z chorobą wieńcową (10,9%) niż bez niej (1,6%)."
+        ],
+        [
+          "IVC",
+          "Operacja – zalety",
+          "Bezobjawowa mikrokamica żółciowa występuje w 74% przypadków ostrego idiopatycznego zapalenia trzustki, a profilaktyczna cholecystektomia usunęłaby możliwość nawrotu zapalenia trzustki."
+        ],
+        [
+          "IVC",
+          "Operacja – wady",
+          "Cholecystektomia razem z operacją bariatryczną wiązała się z większą chorobowością i śmiertelnością (więcej zakażeń, powikłań płucnych i żołądkowo-jelitowych), większą liczbą reinterwencji i dłuższym pobytem niż operacja bariatryczna bez cholecystektomii."
+        ],
+        [
+          "IVC",
+          "Obserwacja – zalety",
+          "Niewielu chorych z bezobjawową kamicą po operacji bariatrycznej miało objawy w ciągu pierwszych 12 miesięcy. Ogólny odsetek cholecystektomii z powodu objawów lub powikłań w ciągu 12 miesięcy po operacji bariatrycznej wyniósł 3,4%."
+        ],
+        [
+          "VD",
+          "Operacja – wady",
+          "Chorzy z marskością mają większą śmiertelność przy operacji i znieczuleniu (ogólna śmiertelność 11,6%), a jeszcze większą przy niewydolności wątroby w klasie C wg Childa-Pugha (17%). Chorobowość po cholecystektomii laparoskopowej jest u nich większa (21%). Częściej wymagają konwersji z laparoskopii na operację otwartą."
+        ],
+        [
+          "VD",
+          "Obserwacja – wady",
+          "Gdy pojawią się objawy, chorobowość i śmiertelność są większe u chorych z marskością niż bez marskości."
+        ]
+      ],
+      "note": "AC (bezobjawowa kamica, ang. asymptomatic cholelithiasis). W oryginale tabela ma 5 kolumn (poziom danych × 4 strony); dla czytelności na telefonie każde pole jest osobnym wierszem, puste pola („–”) pominięto."
+    },
+    {
+      "t": "p",
+      "pl": "Mimo małej śmiertelności (< 0,2%) i chorobowości (5–10,8%) cholecystektomii laparoskopowej dane wskazują, że leczenie zachowawcze (obserwacja kliniczna) bezobjawowej kamicy jest wykonalne i bezpieczne. Znaczna część chorych może jednak z czasem mieć objawy (1–4% rocznie). Ryzyko zgonu z powodu przyszłych powikłań kamicy jest małe (< 1%), a powikłania te prawie zawsze poprzedza typowy ból żółciowy lub inna łagodniejsza manifestacja kliniczna; chcemy też uniknąć niezadowolenia chorych po cholecystektomii, u których objawy się utrzymują lub rozwija się zespół po cholecystektomii.",
+      "en": "Although the low mortality (<0.2%) and morbidity (5–10.8%), related to laparoscopic cholecystectomy, the evidence suggests that conservative treatment (clinical follow-up) for AC is feasible and safe. However, a significant portion of patients may become symptomatic over time (1–4% per year). Furthermore, the mortality risk associated with future gallstone-related complications is low (<1%), and these complications will almost always be preceded by typical biliary pain or other milder clinical manifestation; and we also aim to prevent the dissatisfaction of cholecystectomized patients who may persist with symptoms or develop a postcholecystectomy syndrome."
+    },
+    {
+      "t": "p",
+      "pl": "Wyjątek należy rozważyć u chorych po przeszczepieniu serca (gdzie wiąże się to z mniejszą śmiertelnością) oraz u chorych z mikrokamicą żółciową (kamienie < 4 mm) lub błotkiem żółciowym z małym ryzykiem operacyjnym, bez marskości albo z marskością z zachowaną czynnością wątroby. Mimo niższego poziomu danych (IIIB) możliwe wskazanie do operacji można dodatkowo wzmocnić zwłaszcza u chorych, którzy poza wymienionymi stanami mają chorobę wieńcową, bo częściej rozwija się u nich ostre zapalenie pęcherzyka w 5-letniej obserwacji.",
+      "en": "An exception should be considered for patients after heart transplantation (that it is associated with lower mortality) and in patients with biliary microlithiasis (stones <4 mm) or with biliary sludge of low surgical risk preoperatively, not cirrhotic, or cirrhotic with preserved liver function. Despite a lower level of evidence (IIIB), a possible surgical indication can still be reinforced, especially for those patients who present concomitantly with these conditions mentioned above, a coronary artery disease, since they have a greater chance of evolving with acute cholecystitis in 5 years of follow-up."
+    },
+    {
+      "t": "h",
+      "pl": "Wnioski",
+      "en": "CONCLUSIONS"
+    },
+    {
+      "t": "p",
+      "pl": "Większość danych wskazuje, że leczenie zachowawcze (obserwacja kliniczna) bezobjawowej kamicy jest bezpieczne i wykonalne. U chorych po przeszczepieniu serca i z mikrokamicą żółciową przy małym ryzyku operacyjnym zaleca się jednak profilaktyczną cholecystektomię. Potrzeba jednak więcej badań o wyższym poziomie danych, by potwierdzić lub obalić te wnioski, choćby z powodu małych grup i krótkiej obserwacji w większości analizowanych badań.",
+      "en": "Most evidence points to the safety and feasibility of conservative treatment (clinical follow-up) of AC. However, in post-cardiac transplant patients and those with biliary microlithiasis with low preoperative surgical risk, a prophylactic cholecystectomy is recommended. However, more studies with better levels of evidence are needed to reinforce or refute the conclusions above, even due to the small sample size and follow-up time related to most of the analyzed studies."
+    }
+  ],
+  "keyPoints": [
+    "Bezobjawowa kamica: 1–4% chorych rocznie ma objawy lub powikłania (ok. 20% w 20 lat); powikłanie prawie zawsze poprzedza kolka lub łagodniejszy objaw.",
+    "Domyślnie – obserwacja kliniczna: jest bezpieczna, tańsza, a ryzyko raka pęcherzyka przy kamicy < 0,01% (mniej niż śmiertelność cholecystektomii).",
+    "Cholecystektomia laparoskopowa: śmiertelność < 0,2%, chorobowość < 5% (powikłania do 30 dni 10,8%), a objawy po operacji utrzymują się nawet u 40% (zespół po cholecystektomii).",
+    "Zalecana profilaktyczna cholecystektomia: po przeszczepieniu serca oraz przy mikrokamicy (< 4 mm) lub błotku przy małym ryzyku operacyjnym.",
+    "Bez profilaktycznej operacji: przed przeszczepieniem nerki/trzustki, przy gastrektomii (tylko z powodu kamicy), w marskości (ścisła obserwacja), przy polipach z kamicą (USG co 3–6 mies.).",
+    "Klasyczne powody, by rozważyć operację: młody wiek, kamienie > 2,5–3 cm, polip > 1 cm, pęcherzyk porcelanowy, niedokrwistość sierpowatokrwinkowa, czynniki ryzyka raka."
+  ],
+  "practice": [
+    "Kamień w USG bez objawów: wytłumacz choremu, jak wygląda kolka żółciowa (> 30 min, nadbrzusze/prawe podżebrze, promieniowanie do łopatki) – przy takich objawach ma się zgłosić.",
+    "Zanim skierujesz na cholecystektomię z powodu „niestrawności”, upewnij się, że ból jest typowo żółciowy – inaczej objawy często zostają po operacji.",
+    "Idiopatyczne ostre zapalenie trzustki: pomyśl o mikrokamicy (u 75% takich chorych); przy małym ryzyku operacyjnym – cholecystektomia.",
+    "U chorego z marskością i bezobjawową kamicą – obserwacja, bo cholecystektomia ma chorobowość 21% (vs 8%), a w klasie C wg Childa-Pugha śmiertelność ok. 17%.",
+    "Choroba wieńcowa zwiększa 5-letnie ryzyko ostrego zapalenia pęcherzyka (10,9% vs 1,6%) – to argument za operacją, jeśli są inne wskazania."
+  ],
+  "safety": [
+    "Gorączka, ból w prawym podżebrzu z dodatnim objawem Murphy’ego, żółtaczka lub silny ból nadbrzusza = podejrzenie powikłania (zapalenie pęcherzyka, dróg żółciowych, trzustki) – pilna diagnostyka, nie „obserwacja”.",
+    "Pogrubiała, nieregularna ściana pęcherzyka, rosnący polip lub polip > 1 cm – podejrzenie nowotworu, wskazanie do cholecystektomii.",
+    "Po operacji bariatrycznej kamica jest częsta (do 53%); chorego trzeba uprzedzić o objawach."
+  ],
+  "gloss": {
+    "AC": "Bezobjawowa kamica pęcherzyka (ang. asymptomatic cholelithiasis).",
+    "PRISMA": "Standard raportowania przeglądów systematycznych i metaanaliz (ang. Preferred Reporting Items for Systematic Reviews and Meta-Analyses).",
+    "PICOS": "Uczestnicy, interwencje, porównania, wyniki, typ badania – schemat pytania badawczego.",
+    "QALY": "Lata życia skorygowane o jakość (ang. quality-adjusted life years)."
+  },
+  "quiz": [
+    {
+      "q": "Jakie jest roczne ryzyko pojawienia się objawów lub powikłań w bezobjawowej kamicy pęcherzyka wg przeglądu?",
+      "options": [
+        "0,1–0,5% rocznie",
+        "5–8% rocznie",
+        "1–4% rocznie",
+        "10–15% rocznie"
+      ],
+      "correct": 2,
+      "explain": "Ok. 1–4% przypadków bezobjawowej kamicy staje się co roku objawowa, co daje ok. 20% w ciągu 20 lat obserwacji."
+    },
+    {
+      "q": "U którego chorego z bezobjawową kamicą przegląd zaleca profilaktyczną cholecystektomię?",
+      "options": [
+        "Po przeszczepieniu serca",
+        "Przed przeszczepieniem nerki",
+        "Z wyrównaną marskością wątroby",
+        "Przed planowym przeszczepieniem trzustki"
+      ],
+      "correct": 0,
+      "explain": "Po przeszczepieniu serca profilaktyczna cholecystektomia wiązała się z mniejszą śmiertelnością (5:1000 vs 44:1000 przy obserwacji) i kosztami. U kandydatów do przeszczepienia nerki i trzustki oraz w marskości zalecana jest obserwacja."
+    },
+    {
+      "q": "Jaki odsetek chorych ma utrzymujące się bóle lub inne objawy brzuszne po cholecystektomii (zespół po cholecystektomii)?",
+      "options": [
+        "Do 5%",
+        "Do 15%",
+        "Do 25%",
+        "Do 40%"
+      ],
+      "correct": 3,
+      "explain": "Nawet do 40% chorych po cholecystektomii ma utrzymujący się ból lub inne objawy brzuszne – dlatego ważne jest, czy ból był typowo żółciowy."
+    },
+    {
+      "q": "Mikrokamicę żółciową stwierdzono w badaniu kliniczno-kontrolnym u jakiego odsetka chorych z idiopatycznym ostrym zapaleniem trzustki?",
+      "options": [
+        "Ok. 25%",
+        "Ok. 75%",
+        "Ok. 50%",
+        "Ok. 10%"
+      ],
+      "correct": 1,
+      "explain": "Mikrokamica (kamienie < 4 mm) była obecna u 75% chorych z idiopatycznym ostrym zapaleniem trzustki i u 83,3% z niewyjaśnionym bólem żółciowym."
+    },
+    {
+      "q": "Jak przegląd proponuje postępować u bezobjawowego chorego z polipem pęcherzyka < 1 cm i kamicą, bez cech złośliwości?",
+      "options": [
+        "Seryjne USG co 3–6 miesięcy",
+        "Cholecystektomia w ciągu miesiąca",
+        "Kwas ursodeoksycholowy do rozpuszczenia",
+        "Kontrolne USG raz na 5 lat"
+      ],
+      "correct": 0,
+      "explain": "Naturalny przebieg przy polipach z kamicą nie różni się od samych polipów, więc proponuje się ścisłą obserwację seryjnym USG co 3–6 miesięcy; operacja – przy cechach złośliwości (pogrubiała ściana, wzrost polipa, polip > 1 cm)."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Bezobjawowa kamica – naturalny przebieg",
+      "back": "1–4% rocznie objawy lub powikłania, ok. 20% w 20 lat; powikłanie prawie zawsze poprzedza ból żółciowy; po epizodzie łagodnym objawy nie wracają u 58,5%, umiarkowanym – u 52,1%."
+    },
+    {
+      "front": "Ból żółciowy (kolka) – cechy",
+      "back": "Nadbrzusze lub prawe podżebrze, zwykle > 30 min, czasem po tłustym posiłku, nie ustępuje po lekach zobojętniających, promieniuje do pleców, łopatki, prawego barku; z nudnościami, czasem wymiotami."
+    },
+    {
+      "front": "Kiedy rozważyć profilaktyczną cholecystektomię? (klasycznie)",
+      "back": "Młody wiek, kamienie > 2,5–3 cm, polip > 1 cm, mikrokamica, niedokrwistość sierpowatokrwinkowa, pęcherzyk dysfunkcyjny lub porcelanowy – zwłaszcza z czynnikami ryzyka raka."
+    },
+    {
+      "front": "Czynniki ryzyka raka pęcherzyka wg przeglądu",
+      "back": "Wiek ≥ 65 lat, żółtaczka, płeć żeńska, wysoka ALP, ogniskowe pogrubienie ściany ≥ 5 mm, nieprawidłowe połączenie przewodu żółciowego i trzustkowego, poszerzony przewód żółciowy."
+    },
+    {
+      "front": "Cholecystektomia laparoskopowa – ryzyko",
+      "back": "Śmiertelność < 0,2%, chorobowość < 5% (powikłania do 30 dni 10,8%: zbiornik płynu, zakażenie rany); w marskości chorobowość 21% vs 8%."
+    },
+    {
+      "front": "Mikrokamica – definicja i leczenie",
+      "back": "Kamienie < 4 mm, zwykle niewidoczne w USG; daje m.in. ostre zapalenie trzustki. Leczenie: cholecystektomia, sfinkterotomia endoskopowa lub UDCA (starsi, duże ryzyko operacyjne)."
+    },
+    {
+      "front": "Kamica po operacji bariatrycznej",
+      "back": "1/3 chorych ma kamicę lub błotko w 18 mies. (do 53%); szybka utrata masy > 1,5 kg/tydz. sprzyja; przy AC przed operacją objawy po niej u 15% (vs 8% ogółem)."
+    }
+  ]
+}

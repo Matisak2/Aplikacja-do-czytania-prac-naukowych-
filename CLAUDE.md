@@ -27,6 +27,8 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
   (same podsumowania), 🎯 wyniki w dziedzinach w Postępach (`progress.fieldScores` – ostatnia próba quizu + Tryb LEK; to samo liczy eksport
   `weakFields`), 📑 spis treści w artykule (≥ 3 rozdziały), limity fiszek `revMax`/`newMax` (`review.todayKeys`), motyw „Auto” (za telefonem),
   odpowiedzi w quizach i powtórkach zawsze w losowej kolejności (`quiz.order`), notatki z datą zmiany `store.noteTs` (przy łączeniu wygrywa nowsza),
+  📚 zakładka **Dodatkowe** `#/dodatkowe` – pakiety tematyczne z `articles/packs.json` (`{packs:[{id, icon, title, intro, groups:[{title, items:[id…]}]}]}`);
+  artykuły z polem `extra: "<id pakietu>"` są poza planem dnia, zaległościami i powiadomieniami, ale liczą się do serii dni, quizów, Trybu LEK i fiszek,
   `cloud.js` (Firebase, ładowany leniwie: logowanie e-mail/hasło, Firestore `users/<uid>` = ten sam obiekt co w `store.js`;
   po zalogowaniu kopia z telefonu i z chmury są **łączone** – nic przeczytanego, rozwiązanego ani zanotowanego nie ginie).
 - **Firebase**: projekt `aplikacja-do-czytania-prac` (osobny od Budżetu i Kalendarza), SDK z gstatic, wersja zamrożona 10.14.1.
@@ -64,7 +66,7 @@ Aplikacja i tak miesza kolejność odpowiedzi, a robot sprawdza: ta sama pozycja
 Rozdziały poza dziennym czasem: blok `{t:'more', title, sum, min, blocks:[…]}` – `sum` to skondensowane, ale **kompletne** omówienie
 (wszystkie liczby i wnioski rozdziału, akapity rozdziela `\n\n`), `blocks` – pełne tłumaczenie rozdziału (rozwijane przyciskiem); wtedy też `minutesFull`
 (cała praca), a `minutes` = główny tekst + omówienia.
-Opcjonalnie `gloss` (`{"SKRÓT": "wyjaśnienie"}`) – skróty spoza `js/glossary.js` (nowe, częste skróty lepiej dopisać od razu do `GLOSS`).
+Opcjonalnie `extra` (id pakietu z `articles/packs.json` – artykuł dodatkowy, data = dzień dodania; robot sprawdza, że jest w pakiecie). Opcjonalnie `gloss` (`{"SKRÓT": "wyjaśnienie"}`) – skróty spoza `js/glossary.js` (nowe, częste skróty lepiej dopisać od razu do `GLOSS`).
 Robot `node tests/articles.mjs` sprawdza wszystko powyżej.
 
 ## 🤖 Cotygodniowy automat (etap 4) – jak przygotować artykuły

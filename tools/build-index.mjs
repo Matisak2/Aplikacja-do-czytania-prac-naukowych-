@@ -5,8 +5,8 @@ const dir = new URL('../articles/', import.meta.url);
 const files = readdirSync(dir).filter(f => /^\d{4}-\d\d-\d\d-.+\.json$/.test(f));
 const list = files.map(f => {
   const a = JSON.parse(readFileSync(new URL(f, dir), 'utf8'));
-  const {id, date, kind, domain, minutes, long, lek, title, titleOrig, why} = a;
-  return {id, date, kind, domain, minutes, long: !!long, lek: !!lek, title, titleOrig, why};
+  const {id, date, kind, domain, minutes, long, lek, title, titleOrig, why, extra} = a;
+  return {id, date, kind, domain, minutes, long: !!long, lek: !!lek, title, titleOrig, why, ...(extra ? {extra} : {})};
 }).sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
 writeFileSync(new URL('index.json', dir), JSON.stringify({updated: new Date().toISOString().slice(0, 10), articles: list}, null, 1) + '\n');
 /* 🔎 articles/search.json: every distinct word of the Polish text (lower case, no Polish letters) – the archive searches in it */

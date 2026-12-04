@@ -1,8 +1,8 @@
-// Dawka Wiedzy – screens and navigation (hash router): #/ Dziś, #/a/<id> article, #/archiwum, #/postepy, #/ustawienia.
+// Dawka Wiedzy – screens and navigation (hash router): #/ Dziś, #/a/<id> article, #/archiwum, #/dodatkowe, #/postepy, #/ustawienia.
 import {$, $$, esc, rich, today, hourNow, plDate, monday, weekday, addDays, DAYS_SHORT, plural} from './util.js';
 import {DOMAINS, domain, kind} from './domains.js';
 import * as store from './store.js';
-import {list, article, plan, warm, weekMarks, study} from './articles.js';
+import {list, article, plan, warm, weekMarks, study, packs} from './articles.js';
 import {quizCard, order, L} from './quiz.js';
 import {streak, goals, counters, BADGES, earned, weekStats, lastWeeks, fieldScores} from './progress.js';
 import {GLOSS, annotate} from './glossary.js';
@@ -54,12 +54,12 @@ const chips = (a, extra = '') => {
   const k = kind(a.kind), d = domain(a.domain);
   return `<div class="chips"><span class="chip ${k.cls}">${k.icon} ${esc(k.name)}</span>`
     + `<span class="chip dom" style="--h:${d.hue}">${d.icon} ${esc(d.name)}</span><span class="chip">⏱️ ${a.minutes} min</span>`
-    + (a.long ? '<span class="chip long">⏳ Dłuższa lektura</span>' : '') + extra + '</div>';
+    + (a.long ? '<span class="chip long">⏳ Dłuższa lektura</span>' : '') + (a.extra ? '<span class="chip">📚 Dodatkowe</span>' : '') + extra + '</div>';
 };
 const rowOf = a => {
   const r = store.isRead(a.id), d = domain(a.domain);
   return `<a class="row" href="#/a/${encodeURIComponent(a.id)}"><span class="ic" style="--h:${d.hue}">${d.icon}</span><span class="tx"><b>${esc(a.title)}</b>`
-    + `<small>${esc(kind(a.kind).name)} · ${esc(d.name)} · ${a.minutes} min · ${esc(plDate(a.date, {day: 'numeric', month: 'short'}))}</small></span>`
+    + `<small>${esc(kind(a.kind).name)} · ${esc(d.name)} · ${a.minutes} min · ${a.extra ? '📚 dodatkowe' : esc(plDate(a.date, {day: 'numeric', month: 'short'}))}</small></span>`
     + `<span class="st${r ? ' ok' : ''}">${store.isFav(a.id) ? '⭐ ' : ''}${store.noteOf(a.id) ? '📝 ' : ''}${r ? '✓' : '›'}</span></a>`;
 };
 
@@ -422,6 +422,24 @@ async function viewArchive() {
     query = qi.value; clearTimeout(searchT);
     searchT = setTimeout(async () => { await viewArchive(); const n = $('#q'); n.focus(); n.setSelectionRange(n.value.length, n.value.length); }, 250);
   });
+}
+
+/* ---------- 📚 Dodatkowe: pakiety tematyczne (articles/packs.json), poza planem dnia ---------- */
+async function viewExtras() {
+  header({title: 'Dodatkowe'}); tab('extra');
+  const P = await packs(), idx = Object.fromEntries((await list()).map(a => [a.id, a]));
+  const ids = p => p.groups.flatMap(g => g.items).filter(id => idx[id]);
+  warm(P.flatMap(ids));
+  const one = p => {
+    const all = ids(p), done = all.filter(id => store.isRead(id)).length;
+    return `<div class="h2">${esc(p.icon)} ${esc(p.title)}</div><section class="card"><p>${rich(p.intro)}</p>`
+      + `<p class="mini"><b>Przeczytane: ${done}/${all.length}</b></p>${bar(done, all.length)}</section>`
+      + p.groups.map(g => `<section class="card"><div class="eyebrow">${esc(g.title)}</div>`
+        + g.items.filter(id => idx[id]).map(id => rowOf(idx[id])).join('') + '</section>').join('');
+  };
+  app.innerHTML = '<section class="hello"><h1>📚 Dodatkowe</h1><p>Pakiety tematyczne – czytasz, kiedy chcesz. Nie zmieniają planu dnia, '
+    + 'ale liczą się do serii dni, a pytania trafiają do quizów, Trybu LEK i powtórek.</p></section>'
+    + (P.length ? P.map(one).join('') : '<section class="card empty"><div class="big">📚</div><p>Na razie pusto.</p></section>');
 }
 
 /* ---------- Postępy ---------- */
@@ -898,6 +916,7 @@ async function route() {
     else { scrollTo(0, 0);
       if (h === '/archiwum') await viewArchive();
       else if (h === '/postepy') await viewProgress();
+      else if (h === '/dodatkowe') await viewExtras();
       else if (h === '/powtorki') await viewReview();
       else if (h === '/quiz-tygodnia') await viewWeekQuiz();
       else if (h.startsWith('/tydzien')) await viewWeek(h.slice(9));

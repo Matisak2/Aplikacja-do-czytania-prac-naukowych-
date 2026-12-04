@@ -1,0 +1,334 @@
+{
+  "id": "2026-12-04-kamica-rozpoznanie-i-leczenie-przeglad",
+  "date": "2026-12-04",
+  "kind": "podstawy",
+  "domain": "gastroenterologia",
+  "extra": "ostry-brzuch",
+  "minutes": 18,
+  "long": false,
+  "lek": true,
+  "title": "Kamica żółciowa: rozpoznawanie i leczenie – przegląd (z koreańskiego)",
+  "titleOrig": "Approach to the Diagnosis and Management of Gallstones (담석증에 대한 접근법)",
+  "why": "Zwięzłe kompendium „od kolki do decyzji”: jak naprawdę wygląda **kolka żółciowa** (ciągła, szczyt w 30–60 min, < 6 h), jaki jest **naturalny przebieg** kamicy (liczby z dużych kohort), **co widać w USG, TK, EUS**, kiedy szukać kamicy przewodowej wg **kryteriów ryzyka ASGE** (pytanie z LEK-u!) i kiedy ma sens **UDCA** – z dawkami.",
+  "scope": {
+    "full": true,
+    "text": "Pełne tłumaczenie z języka koreańskiego (bez bibliografii i numerów odnośników), ze streszczeniem przetłumaczonym z angielskiego streszczenia autora. Oryginał jest po koreańsku, dlatego przycisk EN jest tylko przy streszczeniu."
+  },
+  "readerNotes": [
+    "Artykuł przetłumaczono **bezpośrednio z koreańskiego** – przy tłumaczeniu z mniej znanego języka przy wątpliwościach sprawdź oryginał (DOI niżej) lub zapytaj. To przegląd **jednego autora** w krajowym czasopiśmie (Korean Journal of Gastroenterology), bez systematycznego przeszukania piśmiennictwa.",
+    "**Kryteria ryzyka kamicy przewodowej** podano wg ASGE w wersji z 2019 r. (bilirubina > 4 mg/dl + poszerzony przewód; wiek > 55 lat jako ryzyko pośrednie). Inne towarzystwa (np. europejskie ESGE) mają własne kryteria – sprawdzaj, wg których wytycznych pracuje Twój ośrodek. W Polsce bilirubinę podaje się często w μmol/l (4 mg/dl ≈ 68 μmol/l).",
+    "Liczby i populacja są **koreańskie** (częstość kamicy ok. 2–2,4%, badania UDCA u chorych po resekcji żołądka, preparat złożony UDCA+CDCA) – w Europie kamica jest znacznie częstsza (5,9–21,9%); dostępność preparatów CDCA w Polsce sprawdź przed zaleceniem.",
+    "Literówki w oryginale: „biliary coilic”, „후방음양” (zamiast „후방음영” – cień akustyczny), brak słowa „płyn” w zdaniu o ocenie okolicy pęcherzyka w USG, „먹을 수 있다” (zamiast „막을 수 있다” – może zapobiec) we wnioskach – przetłumaczono zgodnie z sensem i zaznaczono w tekście.",
+    "Zdanie o 7,6% objawów w 5 lat „czyli ok. 2–3% rocznie” – w oryginale obie liczby stoją obok siebie; 7,6% w 5 lat to ok. 1,5% rocznie, więc mogą pochodzić z różnych badań.",
+    "Profilaktyczną cholecystektomię przy **polipach pęcherzyka** autor wymienia ogólnie – szczegółowe progi (np. wielkość polipa) podają osobne wytyczne (m.in. europejskie z 2022 r.)."
+  ],
+  "source": {
+    "authors": "Kwang Hyun Chung",
+    "journal": "Korean Journal of Gastroenterology",
+    "year": 2023,
+    "doi": "10.4166/kjg.2023.044",
+    "pmid": "37226820",
+    "pmcid": "PMC12285291",
+    "citation": "Chung KH. [Approach to the Diagnosis and Management of Gallstones]. Korean J Gastroenterol. 2023;81(5):203-208."
+  },
+  "license": {
+    "name": "CC BY-NC 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "changes": "Tłumaczenie z języka koreańskiego na polski (całość, bez bibliografii i numerów odnośników), streszczenie przetłumaczone z angielskiego streszczenia autora, oznaczone poprawki literówek, dodane komentarze („Dlaczego warto”, „Czytaj krytycznie”, wnioski, praktyka, quiz, fiszki)."
+  },
+  "blocks": [
+    {
+      "t": "h3",
+      "pl": "Streszczenie (z angielskiego streszczenia autora)",
+      "en": "Abstract"
+    },
+    {
+      "t": "p",
+      "pl": "Kamica żółciowa jest dość częsta w populacji ogólnej; u większości chorych przebiega bezobjawowo lub łagodnie, np. z kolką żółciową lub niejasnymi objawami ze strony przewodu pokarmowego. Niekiedy jednak powoduje zagrażające życiu powikłania, takie jak zapalenie pęcherzyka i zapalenie trzustki. Bezobjawowa kamica nie wymaga specjalnego leczenia, ale cholecystektomia może być potrzebna, gdy chory ma duże ryzyko powikłań lub raka pęcherzyka. Najbardziej przydatnym badaniem w rozpoznawaniu kamicy jest USG jamy brzusznej, o dużej czułości i swoistości. EUS może pomóc, gdy objawy kamicy są typowe, a USG nie wykazuje kamieni. TK jamy brzusznej, MRCP lub ECPW pomagają rozpoznać powikłania lub inne choroby towarzyszące. Doustne leczenie rozpuszczające kwasem ursodeoksycholowym i chenodeoksycholowym można podjąć, gdy kamica jest potwierdzona, ale objawy są łagodne lub nietypowe, a chory nie może lub nie chce przejść cholecystektomii. Przy właściwym doborze chorych można uzyskać dużą skuteczność. Wady doustnego leczenia rozpuszczającego: niewielu odpowiednich kandydatów, konieczność długotrwałego leczenia i częste nawroty kamicy po jego przerwaniu.",
+      "en": "Gallstones are relatively common in the general population, and the clinical presentation is asymptomatic in most patients or has a benign course, such as biliary colic or vague gastrointestinal symptoms. On the other hand, it sometimes causes life-threatening complications, such as cholecystitis and pancreatitis. Asymptomatic gallstones do not require specific treatment, but a cholecystectomy may be necessary if the patient has a high risk of complications or gallbladder cancer. Abdominal ultrasonography is the most useful diagnostic tool for gallstones, which shows high sensitivity and specificity. In addition, endoscopic ultrasonography may be helpful when typical symptoms of gallstones are present, but gallstones are not identified with abdominal ultrasonography. Abdominal CT, MRCP, or ERCP help identify complications or other accompanying diseases caused by gallstones. Oral bile acid dissolution therapy can be attempted by administering ursodeoxycholic acid and chenodeoxycholic acid if gallstones are confirmed, but the related symptoms are mild or atypical, and the patient is unable/unwilling to undergo a cholecystectomy. A high success rate can be achieved when the treatment candidate is appropriately selected. The disadvantages of oral bile acid dissolution therapy are that there are few appropriate candidates, long-term treatment is required, and the gallstone frequently recurs when the treatment is discontinued."
+    },
+    {
+      "t": "h",
+      "pl": "Wstęp"
+    },
+    {
+      "t": "p",
+      "pl": "Kamienie żółciowe to nieprawidłowe złogi powstające przez stwardnienie mieszaniny tworzących żółć kryształów cholesterolu, śluzu, bilirubinianu wapnia i białek; to stara choroba, stwierdzana nawet u starożytnych egipskich mumii. Częstość kamicy pęcherzyka żółciowego w USA szacuje się na ok. 10%, a według niedawnego badania wzrosła ona w ciągu 30 lat mniej więcej dwukrotnie. W Europie częstość jest podobna – we wcześniejszym badaniu wynosiła, zależnie od kraju, 5,9–21,9%. W Azji Wschodniej jest nieco mniejsza: w Chinach podawano ok. 5–6%, a w Japonii ok. 3,2%. W Korei w badaniu dorosłych poddanych badaniom profilaktycznym kamienie w USG stwierdzono u ok. 2%, a badanie na próbie kohorty Narodowego Ubezpieczenia Zdrowotnego dało podobny wynik – 2,4%."
+    },
+    {
+      "t": "p",
+      "pl": "Kamica żółciowa oznacza zwykle kamienie pęcherzyka wywołujące objawy, a jej obraz kliniczny jest różnorodny – od niejasnych objawów dyspeptycznych po ciężkie zapalenie pęcherzyka i dróg żółciowych z posocznicą. Ponadto wiele kamieni pęcherzyka wykrywa się przypadkowo, w stanie bezobjawowym, a ich naturalny przebieg bywa różny, dlatego bardzo trudno oszacować rzeczywistą częstość kamicy pęcherzyka i przewidzieć długoterminowe rokowanie. W tym artykule omówiono zasady rozpoznawania, leczenia i obserwacji kamicy żółciowej oraz postępowanie w bezobjawowej kamicy pęcherzyka."
+    },
+    {
+      "t": "h",
+      "pl": "1. Obraz kliniczny i naturalny przebieg"
+    },
+    {
+      "t": "h3",
+      "pl": "1) Kolka żółciowa"
+    },
+    {
+      "t": "p",
+      "pl": "Większość osób z kamicą pęcherzyka nie ma objawów, a kamienie wykrywa się przypadkowo w badaniach obrazowych jamy brzusznej. Typowym objawem kamicy jest ból w prawym górnym kwadrancie brzucha lub w nadbrzuszu, tradycyjnie nazywany kolką żółciową (ang. _biliary colic_ [w oryginale literówka „coilic”]), promieniujący w kierunku prawej łopatki. Ból ten ma zwykle co najmniej umiarkowane nasilenie i – wbrew nazwie „kolka” – nie jest przerywany, lecz ciągły. Często towarzyszą mu nudności, wymioty i poty; rzadko występuje jako ból zamostkowy. Ponieważ spożycie tłuszczu wywołuje skurcz pęcherzyka, wielu chorych zgłasza ból po posiłku; częsty jest też ból brzucha w nocy. Zwykle nie nasila się przy ruchu i nie zmniejsza po oddaniu stolca ani gazów. Ból osiąga szczyt w ciągu 30 minut do 1 godziny, potem stopniowo słabnie, a cały epizod trwa w większości przypadków krócej niż 6 godzin; jeśli trwa dłużej, trzeba podejrzewać inną przyczynę."
+    },
+    {
+      "t": "p",
+      "pl": "Przy samej kolce żółciowej chory nie wygląda na ostro chorego, gorączka i tachykardia występują rzadko, a ból w większości przypadków nie jest na tyle silny, by skłonić do wizyty na SOR. Wyniki badań krwi są zwykle prawidłowe, a ponieważ pęcherzyk nie jest w stanie zapalnym, nie ma objawów otrzewnowych."
+    },
+    {
+      "t": "h3",
+      "pl": "2) Objawy nietypowe"
+    },
+    {
+      "t": "p",
+      "pl": "U chorych z kamicą pęcherzyka poza typową kolką żółciową mogą występować nietypowe bóle brzucha, bóle w klatce piersiowej, a także odbijanie, wczesne uczucie sytości, zarzucanie, nudności i wymioty. Nie wiadomo jednak, czy objawy te wiążą się z kamicą; nie są charakterystyczne, więc mają małą wartość diagnostyczną i trzeba poszukać innych możliwych przyczyn."
+    },
+    {
+      "t": "h3",
+      "pl": "3) Naturalny przebieg kamicy pęcherzyka"
+    },
+    {
+      "t": "p",
+      "pl": "Kamienie pęcherzyka w większości wykrywa się przypadkowo w badaniach obrazowych jamy brzusznej, np. w USG wykonanym w ramach badań profilaktycznych, a ponad 80% chorych nie ma objawów. W obserwacji objawy związane z kamieniami pojawiają się z częstością ok. 7,6% w ciągu pierwszych 5 lat, czyli ok. 2–3% rocznie, a powikłania, takie jak ostre zapalenie pęcherzyka, z częstością ok. 0,1–0,3% rocznie. Łącznie objawy lub powikłania pojawiają się u ok. 1–4% chorych rocznie. U 90% chorych, u których pojawiły się objawy, wracają one w ciągu 10 lat, w tym w 2/3 przypadków w ciągu 2 lat. Jeśli jednak przez 5 lat nie było objawów, prawdopodobieństwo późniejszych objawów lub powikłań spada do poziomu jak u bezobjawowych nosicieli kamieni. U chorych, którzy raz przebyli powikłanie (zapalenie pęcherzyka, trzustki, dróg żółciowych), ryzyko kolejnego powikłania jest dość duże – podaje się ok. 30% rocznie, a w obserwacji 10–15-letniej objawy lub powikłania pojawiały się u ok. 15–25%."
+    },
+    {
+      "t": "p",
+      "pl": "Co do nasilenia kolki: w dużym badaniu kohortowym 11 229 dorosłych, wśród 856 chorych z kamicą pęcherzyka w USG 73,1% nie miało objawów, 11,8% miało objawy łagodne, a 15,1% – ciężkie. W obserwacji przez 8,7 roku 78,1% chorych bezobjawowych pozostało bez objawów, 10,5% miało objawy łagodne, a 11,4% – ciężkie. Wśród chorych z łagodnymi objawami u 58,5% objawy ustąpiły, u 24,5% przeszły w ciężkie, a u 17% utrzymały się bez zmian. Wśród chorych z ciężkimi objawami u 52,1% objawy ustąpiły, u 16,8% zmalały do łagodnych, a u 31,1% utrzymały się bez zmian. W innym badaniu 421 chorych z kamicą pęcherzyka (123 bezobjawowych, 298 z łagodnymi objawami) obserwowanych do 25 lat poważne powikłania wystąpiły tylko u 7 (6%) chorych bezobjawowych, a przez cały czas obserwacji powikłania były u nich stale rzadsze niż u chorych objawowych."
+    },
+    {
+      "t": "p",
+      "pl": "Naturalny przebieg kamicy przewodowej jest słabiej poznany niż kamicy pęcherzyka; w porównaniu z objawową kamicą pęcherzyka powikłania są częstsze i cięższe, ale w badaniu chorych po cholecystektomii objawy wystąpiły u mniej niż 50% chorych z kamieniami w drogach żółciowych, a 20% kamieni samoistnie przeszło w ciągu 6 tygodni po operacji."
+    },
+    {
+      "t": "h",
+      "pl": "2. Postępowanie diagnostyczne"
+    },
+    {
+      "t": "p",
+      "pl": "Kamicę pęcherzyka można podejrzewać u chorego z charakterystyczną kolką żółciową; nawet wtedy, jeśli nie ma powikłań, badanie przedmiotowe i badania krwi są prawidłowe. U takiego chorego trzeba wykonać badanie obrazowe, by sprawdzić obecność kamieni; zaleca się przede wszystkim USG jamy brzusznej, bo jest nieinwazyjne i najczulsze. Kamienie pęcherzyka można stwierdzić w USG także u chorych z nietypowymi bólami brzucha, bólami w klatce piersiowej czy dyspepsją zamiast typowej kolki; ponieważ jednak bezobjawowa kamica jest dość częsta, a inne przyczyny dyspepsji – jeszcze częstsze, trzeba uważnie ocenić, czy objawy chorego wynikają z kamicy, czy z innej przyczyny."
+    },
+    {
+      "t": "h3",
+      "pl": "1) USG jamy brzusznej"
+    },
+    {
+      "t": "p",
+      "pl": "W USG kamienie pęcherzyka widać jako zmiany hiperechogeniczne z cieniem akustycznym (ang. _posterior acoustic shadowing_), opadające zgodnie z grawitacją – dlatego ich położenie i kształt mogą się zmieniać ze zmianą pozycji chorego. Mogą też układać się jak żwir, w skupiska wielu kamieni; błotko żółciowe (ang. _bile sludge_) jest hiperechogeniczne, ale może nie dawać cienia akustycznego. Ponadto błotko jest gęste i może nie opadać szybko przy zmianie pozycji jak zwykłe kamienie. W USG można też ocenić wielkość pęcherzyka, grubość jego ściany, obecność [płynu] wokół pęcherzyka, sugerującą ostre zapalenie [w oryginale brak słowa – z kontekstu chodzi o płyn okołopęcherzykowy], średnicę przewodu żółciowego wspólnego i przewodów wewnątrzwątrobowych oraz miąższ wątroby i trzustki. We wcześniejszej metaanalizie trafność USG w rozpoznawaniu kamicy pęcherzyka oszacowano na: czułość 84% (95% przedział ufności 76–99%), swoistość 99% (97–100%); dzięki postępowi sprzętu i techniki można wykryć nawet małe kamienie o średnicy 1,5–2 mm. Im mniejsze kamienie, tym jednak mniejsza czułość; jeśli klinicznie podejrzewa się kamicę, a USG jej nie wykazało, powtórzenie badania po kilku tygodniach może zwiększyć wykrywalność. Natomiast czułość USG w kamicy przewodowej jest bardzo mała – ok. 22–25%."
+    },
+    {
+      "t": "h3",
+      "pl": "2) Tomografia komputerowa (TK) jamy brzusznej"
+    },
+    {
+      "t": "p",
+      "pl": "TK jamy brzusznej ma w rozpoznawaniu kamicy pęcherzyka znacznie mniejszą czułość niż USG. Kamienie często nie są widoczne w TK, bo przepuszczają promieniowanie podobnie jak żółć; im więcej wapnia w kamieniu, tym słabiej przepuszcza promieniowanie i tym bardziej różni się od żółci. Tylko ok. 10% kamieni jest na tyle nieprzepuszczalnych dla promieni (ang. _radiopacity_), by były widoczne na zwykłym zdjęciu RTG, a czułość TK w kamicy pęcherzyka podaje się na ok. 80%. Ponadto, zależnie od odstępu między warstwami, TK łatwo przeoczy małe kamienie poniżej 5 mm. TK może być jednak przydatna do oceny powikłań – poszerzenia przewodu żółciowego wspólnego przez kamień, ostrego zapalenia pęcherzyka, żółciopochodnego zapalenia trzustki – i pomóc wykluczyć inne choroby, np. zmiany złośliwe."
+    },
+    {
+      "t": "h3",
+      "pl": "3) ECPW i MRCP"
+    },
+    {
+      "t": "p",
+      "pl": "Wiadomo, że ok. 15% chorych z kamicą pęcherzyka ma też kamienie w przewodzie żółciowym wspólnym lub przewodach wewnątrzwątrobowych. Nie zaleca się jednak rutynowego wykonywania ECPW lub MRCP, by to sprawdzić; należy je wykonywać wybiórczo, gdy prawdopodobieństwo kamieni w przewodzie wspólnym lub wewnątrzwątrobowych jest duże – np. przy nieprawidłowych próbach wątrobowych albo poszerzeniu dróg żółciowych w USG lub TK. Kamicę przewodową można podejrzewać, gdy chory zgłasza kolkę żółciową, a w badaniach krwi są nieprawidłowości wątrobowe o typie cholestazy (ang. _cholestatic pattern_); wtedy najpierw należy wykonać USG i jeśli widać kamień w drogach żółciowych lub ich poszerzenie – dalsze badania, np. cholangiografię."
+    },
+    {
+      "t": "p",
+      "pl": "Amerykańskie Towarzystwo Endoskopii Przewodu Pokarmowego (ASGE) na podstawie USG i badań krwi dzieli ryzyko kamicy przewodowej na duże, pośrednie i małe, zdefiniowane następująco:"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "**Duże ryzyko** – co najmniej jedno z trzech (ryzyko kamicy przewodowej ≥ 50%): kamień w przewodzie żółciowym wspólnym w USG lub w przekrojowym badaniu obrazowym jamy brzusznej; klinicznie podejrzewane ostre zapalenie dróg żółciowych; stężenie bilirubiny w surowicy > 4 mg/dl i poszerzenie przewodu żółciowego wspólnego w USG (średnica > 6 mm, a po cholecystektomii > 8 mm).",
+        "**Ryzyko pośrednie** – co najmniej jedno z trzech (ryzyko kamicy przewodowej 10–50%): nieprawidłowe próby wątrobowe; wiek chorego > 55 lat; poszerzenie przewodu żółciowego wspólnego w USG lub w przekrojowym badaniu obrazowym jamy brzusznej.",
+        "**Małe ryzyko** – brak jakiegokolwiek czynnika ryzyka."
+      ]
+    },
+    {
+      "t": "p",
+      "pl": "Przy pośrednim ryzyku kamicy przewodowej zaleca się EUS lub MRCP, a przy dużym ryzyku – ECPW w celu leczniczym."
+    },
+    {
+      "t": "h3",
+      "pl": "4) Ultrasonografia endoskopowa (EUS)"
+    },
+    {
+      "t": "p",
+      "pl": "EUS pozwala uwidocznić małe kamienie niewidoczne w USG przezbrzusznym i może być stosowana jako badanie uzupełniające po USG. W EUS głowicę można umieścić bliżej pęcherzyka niż w USG przezbrzusznym, więc pęcherzyk widać bez zakłóceń przez gazy jelitowe, tkankę podskórną czy wątrobę i uzyskuje się obraz o dużej rozdzielczości. W wielu badaniach EUS wykazała małe kamienie niewidoczne w USG przezbrzusznym; pomaga zwłaszcza u chorych otyłych lub z wariantami anatomicznymi utrudniającymi ocenę pęcherzyka w USG. W jednym badaniu EUS wykonano u 45 chorych z klinicznym podejrzeniem kamicy, u których co najmniej dwa USG nie wykazały kamieni: kamienie znaleziono u 26 (58%), a czułość i swoistość EUS wyniosły odpowiednio 96% i 86%. W innym badaniu wśród 89 chorych z ostrym zapaleniem trzustki u 14 z 18 chorych z ujemnymi standardowymi badaniami obrazowymi (w tym USG) znaleziono małe kamienie pęcherzyka (1–9 mm); u wszystkich potwierdzono je później w ECPW i cholecystektomii."
+    },
+    {
+      "t": "h",
+      "pl": "3. Leczenie i postępowanie"
+    },
+    {
+      "t": "h3",
+      "pl": "1) Kamica bezobjawowa"
+    },
+    {
+      "t": "p",
+      "pl": "Standardowym leczeniem usuwającym kamienie pęcherzyka jest cholecystektomia, ale większość chorych z bezobjawową kamicą nie wymaga specjalnego leczenia. Zwykle najpierw stosuje się obserwację, a cholecystektomię rozważa się, gdy w czasie obserwacji pojawią się objawy – bo prawdopodobieństwo, że kamica od razu da ciężkie, zagrażające życiu powikłanie, jest małe, a w większości przypadków najpierw pojawiają się łagodne objawy. Trzeba jednak z góry poinformować chorego, jak mogą wyglądać objawy kamicy, by zgłosił się do szpitala i był leczony, zanim dojdzie do ciężkich objawów lub powikłań."
+    },
+    {
+      "t": "p",
+      "pl": "Profilaktyczną cholecystektomię u chorych bezobjawowych można rozważyć w ograniczonych sytuacjach – u chorych z dużym ryzykiem raka pęcherzyka, takich jak nieprawidłowe połączenie przewodu trzustkowego i żółciowego, zwapniały (porcelanowy) pęcherzyk, polipy pęcherzyka czy kamienie ≥ 3 cm, jeśli stan ogólny jest dobry i leczenie operacyjne łatwe do przeprowadzenia."
+    },
+    {
+      "t": "p",
+      "pl": "Z kolei u chorych z chorobami hemolitycznymi, takimi jak niedokrwistość sierpowatokrwinkowa (ang. _sickle cell disease_) czy sferocytoza wrodzona (ang. _hereditary spherocytosis_), ryzyko kamieni barwnikowych jest duże, dlatego przy innej operacji brzusznej niekiedy jednocześnie wykonuje się cholecystektomię. Duże ryzyko kamicy mają też chorzy po operacji ominięcia żołądka (ang. _gastric bypass_) z powodu otyłości, a chorzy na cukrzycę – duże ryzyko kamicy i jej powikłań, ale profilaktyczna cholecystektomia u tych chorych nadal budzi kontrowersje."
+    },
+    {
+      "t": "h3",
+      "pl": "2) Kamica z kolką żółciową"
+    },
+    {
+      "t": "p",
+      "pl": "Typowa kolka żółciowa u chorego z kamicą pęcherzyka jest wskazaniem do cholecystektomii, która zapobiega kolejnym kolkom i powikłaniom. Kolkę żółciową bez powikłań można złagodzić niesteroidowymi lekami przeciwzapalnymi lub opioidami, a następnie zaplanować termin cholecystektomii. Obecnie większość cholecystektomii wykonuje się laparoskopowo; w porównaniu z operacją otwartą zmniejsza to ból pooperacyjny i skraca pobyt w szpitalu."
+    },
+    {
+      "t": "p",
+      "pl": "U chorych w złym stanie ogólnym lub z chorobami współistniejącymi, którzy nie mogą przejść cholecystektomii, można zamiast operacji wybrać obserwację; zwłaszcza gdy nie było powikłań, a objawy były przemijające, można – zgodnie z preferencją chorego – zrezygnować z operacji i obserwować. Takich chorych trzeba odpowiednio pouczyć o cechach kolki żółciowej oraz dobrze wyjaśnić ryzyko powikłań i postępowanie przy ich podejrzeniu, by w razie potrzeby zgłosili się do szpitala."
+    },
+    {
+      "t": "h3",
+      "pl": "3) Doustne leczenie rozpuszczające kamienie"
+    },
+    {
+      "t": "p",
+      "pl": "U części chorych z małymi, niezwapniałymi kamieniami i prawidłową czynnością pęcherzyka i przewodu pęcherzykowego, u których ryzyko operacji jest zbyt duże lub którzy nie chcą operacji, pomocne może być doustne leczenie rozpuszczające kamienie, hamujące przesycenie żółci cholesterolem. Doustne leki rozpuszczające kamienie można też zastosować u chorych z mikrokamicą lub nawracającym idiopatycznym zapaleniem trzustki."
+    },
+    {
+      "t": "p",
+      "pl": "Stosuje się dwa główne składniki doustnych leków rozpuszczających kamienie. Kwas chenodeoksycholowy (CDCA) działa przez hamowanie w wątrobie aktywności reduktazy HMG-CoA, potrzebnej do syntezy cholesterolu, i zmniejszanie wydzielania cholesterolu, a kwas ursodeoksycholowy (UDCA) – przez rozpuszczanie cholesterolu, głównego składnika kamieni pęcherzyka, i zmniejszanie wchłaniania cholesterolu w jelicie. Wiadomo, że UDCA zapobiega powstawaniu kamieni u chorych otyłych w czasie szybkiej utraty masy ciała, ale nie wiadomo, czy zapobiega objawom u chorych z objawową kamicą oczekujących na operację. W koreańskim badaniu wieloośrodkowym u chorych po resekcji żołądka podawanie UDCA 300 mg lub 600 mg na dobę przez 12 miesięcy istotnie zmniejszyło częstość kamicy pęcherzyka w porównaniu z placebo (OR 0,27 [95% CI 0,12–0,62; p = 0,002] w grupie 300 mg; OR 0,20 [95% CI 0,08–0,50; p < 0,001] w grupie 600 mg)."
+    },
+    {
+      "t": "p",
+      "pl": "W monoterapii UDCA podaje się w dawce 8–10 mg/kg na dobę w 2–3 dawkach podzielonych; CDCA w monoterapii często wywołuje biegunkę, dlatego stosuje się go głównie w skojarzeniu z UDCA – w dawkach UDCA 5 mg/kg/d i CDCA 5 mg/kg/d. Odsetek chorych, u których doustne leczenie rozpuściło kamienie, wynosił 44–82% po 6 miesiącach i 53–100% po 12 miesiącach. W metaanalizie z 1993 r. zarówno UDCA, jak i CDCA w dużych dawkach częściej rozpuszczały kamienie niż w małych, a największą skuteczność dawało połączenie obu leków. W koreańskim badaniu wieloośrodkowym z 2015 r. preparat złożony UDCA i CDCA podawany przy przepuszczalnych dla promieni kamieniach pęcherzyka < 15 mm dał po 6 miesiącach odsetek rozpuszczenia 45,1% i odsetek odpowiedzi 47,2%, a objawy zmniejszyły się niezależnie od rozpuszczenia kamieni."
+    },
+    {
+      "t": "p",
+      "pl": "O powodzeniu leczenia rozpuszczającego w dużej mierze decyduje dobór chorych: wiele małych kamieni rozpuszcza się szybciej niż jeden lub dwa duże, bo mają większą powierzchnię, a przy dobrym doborze chorych o idealnych cechach (prawidłowa czynność pęcherzyka, małe, niezwapniałe kamienie cholesterolowe) odsetek rozpuszczenia może przekraczać 90%. Takich chorych jest jednak mniej niż 10%, a rozpuszczanie trwa długo i może wymagać leczenia przez 2 lata lub dłużej. Po przerwaniu leczenia kamienie łatwo nawracają."
+    },
+    {
+      "t": "h",
+      "pl": "Wnioski"
+    },
+    {
+      "t": "p",
+      "pl": "Kamica żółciowa to dość częsta choroba; u większości chorych przebiega bezobjawowo lub łagodnie (np. z przemijającą kolką żółciową), ale niekiedy wywołuje zagrażające życiu powikłania, takie jak zapalenie pęcherzyka czy trzustki. Bezobjawowa kamica pęcherzyka nie wymaga specjalnego leczenia, ale należy wskazać chorych z dużym ryzykiem raka pęcherzyka lub powikłań kamicy i w razie potrzeby wykonać u nich cholecystektomię; u chorych z objawami kamicy wczesne potwierdzenie kamieni i właściwe leczenie, np. cholecystektomia laparoskopowa, może zapobiec [w oryginale literówka] przejściu w ciężkie powikłania. Najbardziej przydatnym badaniem w rozpoznawaniu kamicy jest USG jamy brzusznej, o dużej czułości i swoistości. Gdy objawy są typowe, a kamieni nie potwierdzono, pomocna może być EUS; TK jamy brzusznej, MRCP i ECPW pomagają wykryć powikłania kamicy i choroby współistniejące. Gdy kamica jest potwierdzona, ale objawy są nietypowe lub łagodne, można – zależnie od stanu ogólnego i preferencji chorego – zamiast cholecystektomii zastosować doustne leki rozpuszczające kamienie; przy dobrym doborze chorych skuteczność jest duża, ale wad jest kilka: odpowiednich chorych jest niewielu, leczenie trwa długo, a po jego przerwaniu kamienie łatwo nawracają. Główne badania, na których opiera się rozpoznawanie i leczenie kamicy, przeprowadzono dość dawno, więc do stosowania ich wyników w obecnych, zmienionych warunkach technicznych i organizacyjnych potrzebne są dalsze badania."
+    }
+  ],
+  "keyPoints": [
+    "Kolka żółciowa: ból w prawym podżebrzu/nadbrzuszu z promieniowaniem do prawej łopatki, ciągły (nie falujący), szczyt po 30–60 min, zwykle < 6 h; bez gorączki, objawów otrzewnowych i z prawidłowymi badaniami krwi.",
+    "Bezobjawowa kamica: objawy lub powikłania ok. 1–4% rocznie (powikłania 0,1–0,3% rocznie); po 5 latach bez objawów ryzyko jak u bezobjawowych; po przebytym powikłaniu nawrót ok. 30% rocznie.",
+    "USG – badanie z wyboru (czułość 84%, swoistość 99%), ale w kamicy przewodowej czułość tylko 22–25%; TK wykrywa kamienie pęcherzyka gorzej (ok. 80%), lepiej powikłania.",
+    "Ryzyko kamicy przewodowej wg ASGE: duże (kamień w obrazowaniu, zapalenie dróg żółciowych, bilirubina > 4 mg/dl + przewód > 6 mm) → ECPW; pośrednie (próby wątrobowe, wiek > 55, poszerzony przewód) → EUS lub MRCP.",
+    "EUS – gdy objawy są typowe, a USG ujemne (kamienie u 58% takich chorych; czułość 96%, swoistość 86%), m.in. w „idiopatycznym” zapaleniu trzustki.",
+    "Typowa kolka = wskazanie do cholecystektomii (laparoskopowej); UDCA 8–10 mg/kg/d tylko u wybranych (małe, niezwapniałe kamienie, czynny pęcherzyk) – rozpuszczenie 44–82% po 6 mies., częste nawroty."
+  ],
+  "practice": [
+    "Ból „żółciowy” trwający > 6 h, z gorączką lub objawem otrzewnowym to już nie zwykła kolka – szukaj zapalenia pęcherzyka, dróg żółciowych lub trzustki.",
+    "Przy kolce i cholestazie w badaniach krwi najpierw USG; o ECPW czy MRCP/EUS zdecyduj wg ryzyka kamicy przewodowej (ASGE).",
+    "Ujemne USG, a objawy typowe dla kolki – powtórz USG po kilku tygodniach lub rozważ EUS.",
+    "Kolkę bez powikłań lecz NLPZ (lub opioidem), a cholecystektomię zaplanuj; chorego, który nie chce lub nie może być operowany, naucz rozpoznawać objawy powikłań.",
+    "Dyspepsja i kamień w USG to często przypadek – oceń inne przyczyny dyspepsji, zanim przypiszesz objawy kamicy."
+  ],
+  "safety": [
+    "Gorączka, żółtaczka i ból w prawym podżebrzu (triada Charcota) – podejrzenie ostrego zapalenia dróg żółciowych: pilna diagnostyka i leczenie, ECPW przy dużym ryzyku kamicy przewodowej.",
+    "NLPZ w kolce – pamiętaj o przeciwwskazaniach (niewydolność nerek, choroba wrzodowa, antykoagulanty).",
+    "Doustne leczenie rozpuszczające nie nadaje się przy powikłaniach kamicy i przy niefunkcjonującym pęcherzyku."
+  ],
+  "gloss": {
+    "ASGE": "American Society for Gastrointestinal Endoscopy – Amerykańskie Towarzystwo Endoskopii Przewodu Pokarmowego.",
+    "CDCA": "Kwas chenodeoksycholowy (lek rozpuszczający kamienie).",
+    "UDCA": "Kwas ursodeoksycholowy (lek rozpuszczający kamienie).",
+    "MRCP": "Cholangiopankreatografia rezonansu magnetycznego.",
+    "ECPW": "Endoskopowa cholangiopankreatografia wsteczna (ang. ERCP).",
+    "HMG-CoA": "Reduktaza 3-hydroksy-3-metyloglutarylo-koenzymu A – enzym syntezy cholesterolu."
+  },
+  "quiz": [
+    {
+      "q": "Który opis najlepiej pasuje do niepowikłanej kolki żółciowej wg przeglądu?",
+      "options": [
+        "Ból falujący, ustępujący po oddaniu gazów, trwający do 30 minut",
+        "Ból ciągły ze szczytem po 30–60 min, trwający zwykle krócej niż 6 h",
+        "Ból ciągły ponad 24 h z gorączką i dodatnim objawem Murphy’ego",
+        "Ból kurczowy nasilający się przy ruchu, z objawami otrzewnowymi"
+      ],
+      "correct": 1,
+      "explain": "Kolka żółciowa – wbrew nazwie – jest bólem ciągłym, osiąga szczyt w ciągu 30 minut do 1 godziny i zwykle trwa krócej niż 6 godzin; nie nasila się przy ruchu i nie ustępuje po oddaniu stolca lub gazów. Gorączka i objawy otrzewnowe sugerują zapalenie."
+    },
+    {
+      "q": "Chory z kolką żółciową, bilirubina 5 mg/dl, przewód żółciowy wspólny 9 mm w USG. Co zaleca ASGE?",
+      "options": [
+        "MRCP przed decyzją",
+        "Powtórne USG za kilka tygodni",
+        "EUS przed decyzją",
+        "ECPW w celu leczniczym"
+      ],
+      "correct": 3,
+      "explain": "Bilirubina > 4 mg/dl z poszerzeniem przewodu (> 6 mm) to duże ryzyko kamicy przewodowej (≥ 50%) – zalecana ECPW w celu leczniczym. EUS lub MRCP – przy ryzyku pośrednim."
+    },
+    {
+      "q": "Jaka jest czułość USG przezbrzusznego w wykrywaniu kamieni w przewodzie żółciowym wspólnym wg przeglądu?",
+      "options": [
+        "Ok. 22–25%",
+        "Ok. 50–60%",
+        "Ok. 80%",
+        "Ok. 96%"
+      ],
+      "correct": 0,
+      "explain": "Czułość USG w kamicy przewodowej jest bardzo mała – ok. 22–25% – w przeciwieństwie do kamicy pęcherzyka (czułość 84%, swoistość 99%)."
+    },
+    {
+      "q": "Który czynnik według kryteriów ASGE oznacza pośrednie ryzyko kamicy przewodowej?",
+      "options": [
+        "Kamień w przewodzie widoczny w USG",
+        "Klinicznie podejrzewane zapalenie dróg żółciowych",
+        "Wiek chorego powyżej 55 lat",
+        "Bilirubina > 4 mg/dl z poszerzonym przewodem"
+      ],
+      "correct": 2,
+      "explain": "Ryzyko pośrednie (10–50%) to: nieprawidłowe próby wątrobowe, wiek > 55 lat lub poszerzony przewód w obrazowaniu. Pozostałe trzy cechy oznaczają duże ryzyko."
+    },
+    {
+      "q": "Jaką dawkę UDCA w monoterapii podaje przegląd w leczeniu rozpuszczającym kamienie?",
+      "options": [
+        "2–4 mg/kg/d w jednej dawce",
+        "15–20 mg/kg/d w jednej dawce",
+        "25–30 mg/kg/d w 3 dawkach",
+        "8–10 mg/kg/d w 2–3 dawkach"
+      ],
+      "correct": 3,
+      "explain": "UDCA w monoterapii: 8–10 mg/kg na dobę w 2–3 dawkach podzielonych; w skojarzeniu – UDCA 5 mg/kg/d i CDCA 5 mg/kg/d."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Kolka żółciowa – cechy bólu",
+      "back": "Prawe podżebrze/nadbrzusze, promieniuje do prawej łopatki; ciągły, szczyt po 30–60 min, zwykle < 6 h; często po posiłku i w nocy; nudności, wymioty, poty; bez gorączki i objawów otrzewnowych."
+    },
+    {
+      "front": "Naturalny przebieg bezobjawowej kamicy",
+      "back": "> 80% bez objawów; objawy 7,6% w 5 lat (ok. 2–3%/rok), powikłania 0,1–0,3%/rok; łącznie 1–4%/rok. Po epizodzie objawowym nawrót u 90% w 10 lat (2/3 w 2 lata)."
+    },
+    {
+      "front": "Kamienie w USG – obraz",
+      "back": "Hiperechogeniczne ogniska z cieniem akustycznym, przemieszczają się ze zmianą pozycji; błotko – hiperechogeniczne, bez cienia, wolno opada. Czułość 84%, swoistość 99%; wykrywa kamienie od 1,5–2 mm."
+    },
+    {
+      "front": "Ryzyko kamicy przewodowej wg ASGE – duże (≥ 50%)",
+      "back": "Kamień w przewodzie wspólnym w obrazowaniu LUB kliniczne zapalenie dróg żółciowych LUB bilirubina > 4 mg/dl + przewód > 6 mm (> 8 mm po cholecystektomii) → ECPW."
+    },
+    {
+      "front": "Ryzyko kamicy przewodowej wg ASGE – pośrednie (10–50%)",
+      "back": "Nieprawidłowe próby wątrobowe LUB wiek > 55 lat LUB poszerzony przewód w obrazowaniu → EUS lub MRCP."
+    },
+    {
+      "front": "Kiedy profilaktyczna cholecystektomia w bezobjawowej kamicy?",
+      "back": "Duże ryzyko raka pęcherzyka: nieprawidłowe połączenie przewodów trzustkowego i żółciowego, pęcherzyk porcelanowy, polipy, kamienie ≥ 3 cm – przy dobrym stanie ogólnym; rozważ przy hemolizie (sierpowatokrwinkowa, sferocytoza) przy innej operacji."
+    },
+    {
+      "front": "Leczenie rozpuszczające kamienie – kto i jak skutecznie?",
+      "back": "Małe, niezwapniałe kamienie cholesterolowe, czynny pęcherzyk (< 10% chorych); UDCA 8–10 mg/kg/d; rozpuszczenie 44–82% po 6 mies., 53–100% po 12 mies.; leczenie ≥ 2 lata, częste nawroty po odstawieniu."
+    }
+  ]
+}

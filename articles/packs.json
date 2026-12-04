@@ -1,0 +1,32 @@
+{
+  "packs": [
+    {
+      "id": "ostry-brzuch",
+      "icon": "🩺",
+      "title": "Ostry brzuch: wyrostek i kamica",
+      "intro": "Kiedy rozpoznajemy, jaki jest przebieg i **kiedy operować, a kiedy leczyć zachowawczo** – OZWR i kamica pęcherzyka żółciowego. Najpierw wytyczne WSES 2020 (5 części), potem przeglądy uzupełniające.",
+      "groups": [
+        {
+          "title": "Ostre zapalenie wyrostka robaczkowego (OZWR)",
+          "items": [
+            "2026-12-04-ozwr-wses-1-rozpoznanie",
+            "2026-12-04-ozwr-wses-2-obrazowanie",
+            "2026-12-04-ozwr-wses-3-antybiotyk-czy-operacja",
+            "2026-12-04-ozwr-wses-4-leczenie-operacyjne",
+            "2026-12-04-ozwr-wses-5-ropien-antybiotyki",
+            "2026-12-04-ozwr-rozpoznanie-powiklane-bom",
+            "2026-12-04-ozwr-leczenie-zachowawcze-coccolini"
+          ]
+        },
+        {
+          "title": "Kamica pęcherzyka żółciowego",
+          "items": [
+            "2026-12-04-kamica-rozpoznanie-i-leczenie-przeglad",
+            "2026-12-04-kamica-bezobjawowa-obserwacja-czy-operacja",
+            "2026-12-09-ostre-zapalenie-pecherzyka-wses"
+          ]
+        }
+      ]
+    }
+  ]
+}

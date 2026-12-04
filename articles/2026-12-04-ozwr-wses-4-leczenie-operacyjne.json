@@ -1,0 +1,503 @@
+{
+  "id": "2026-12-04-ozwr-wses-4-leczenie-operacyjne",
+  "date": "2026-12-04",
+  "kind": "podstawy",
+  "domain": "chirurgia",
+  "extra": "ostry-brzuch",
+  "minutes": 24,
+  "long": false,
+  "lek": true,
+  "title": "OZWR – wytyczne WSES 2020, cz. 4/5: leczenie operacyjne (laparoskopia, kikut, dreny, rana)",
+  "titleOrig": "Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines (Topic 4: Surgical treatment)",
+  "why": "Jak operować: dlaczego **laparoskopia** jest standardem (także u starszych, otyłych i w ciąży), czy płukać jamę otrzewnej, jak zamknąć kikut, czy zakładać **dren** i jak zamknąć ranę po operacji otwartej. To wiedza, której potrzebujesz, asystując na bloku i opiekując się chorym po zabiegu.",
+  "scope": {
+    "full": true,
+    "text": "Część 4 z 5 pełnego tłumaczenia wytycznych WSES 2020 (bez bibliografii): zagadnienie 4 – leczenie operacyjne (pytania 4.1–4.12)."
+  },
+  "readerNotes": [
+    "**Nowsza wersja (2025):** w 2026 r. ukazała się kolejna aktualizacja wytycznych WSES (Podda M i wsp., JAMA Surgery 2026;161(3):283–295; licencja nie pozwala jej tu przetłumaczyć). Z jej streszczenia: 35 zaleceń; laparoskopia pozostaje standardem leczenia operacyjnego.",
+    "**Niespójność w oryginale:** zalecenie 4.15 brzmi „zalecamy” (sformułowanie silnego zalecenia), ale ma siłę „słaba; 2B”. Podobnie stwierdzenie 4.3 mówi o częstszym zakażeniu rany po SILA u dorosłych, choć cytowana metaanaliza Aly’ego nie wykazała różnic w powikłaniach – dane o SSI dotyczą dzieci (Zhang).",
+    "W ust. 195 oryginał pisze, że LigaSure i nóż harmoniczny powodowały „more minimal thermal injury” – niejasne sformułowanie; przetłumaczyliśmy jako mniejsze uszkodzenie, co pasuje do kontekstu (dalej porównano już tylko te dwa urządzenia).",
+    "Nazwisko „Al-Termini” podano jak w oryginale (prawdopodobnie chodzi o Al-Temimi). Koszty w USD i EUR dotyczą innych systemów ochrony zdrowia.",
+    "Ciąża: dane o utracie płodu po laparoskopii pochodzą z badań kohortowych i zależą od jednego badania (OR 1,72 → 1,16 po jego usunięciu) – stąd słabe zalecenie 2B."
+  ],
+  "source": {
+    "authors": "Salomone Di Saverio, Mauro Podda, Belinda De Simone, Marco Ceresoli, Goran Augustin, Alice Gori, Marja Boermeester, Massimo Sartelli, Federico Coccolini, Antonio Tarasconi, Nicola De’ Angelis, Dieter G. Weber, Matti Tolonen, Arianna Birindelli, Walter Biffl, Ernest E. Moore, Michael Kelly, Kjetil Soreide, Jeffry Kashuk, Richard Ten Broek, Carlos Augusto Gomes, Michael Sugrue, Richard Justin Davies, Dimitrios Damaskos, Ari Leppäniemi, Andrew Kirkpatrick, Andrew B. Peitzman, Gustavo P. Fraga, Ronald V. Maier, Raul Coimbra, Massimo Chiarugi, Gabriele Sganga, Adolfo Pisanu, Gian Luigi De’ Angelis, Edward Tan, Harry Van Goor, Francesco Pata, Isidoro Di Carlo, Osvaldo Chiara, Andrey Litvin, Fabio C. Campanile, Boris Sakakushev, Gia Tomadze, Zaza Demetrashvili, Rifat Latifi, Fakri Abu-Zidan, Oreste Romeo, Helmut Segovia-Lohse, Gianluca Baiocchi, David Costa, Sandro Rizoli, Zsolt J. Balogh, Cino Bendinelli, Thomas Scalea, Rao Ivatury, George Velmahos, Roland Andersson, Yoram Kluger, Luca Ansaloni, Fausto Catena",
+    "journal": "World Journal of Emergency Surgery",
+    "year": 2020,
+    "doi": "10.1186/s13017-020-00306-3",
+    "pmid": "32295644",
+    "pmcid": "PMC7386163",
+    "citation": "Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg. 2020;15(1):27."
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Tłumaczenie na język polski (część 4 z 5); pominięte bibliografia i numery odnośników; dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, quiz i fiszki."
+  },
+  "blocks": [
+    {
+      "t": "h",
+      "pl": "Zagadnienie 4. Leczenie operacyjne",
+      "en": "Topic 4: Surgical treatment"
+    },
+    {
+      "t": "h3",
+      "pl": "P.4.1. Czy appendektomia laparoskopowa daje lepsze wyniki niż otwarta u dorosłych z OZWR?",
+      "en": "Q.4.1: Does laparoscopic appendectomy confer superior outcomes compared with open appendectomy for adult patients with acute appendicitis?"
+    },
+    {
+      "t": "p",
+      "pl": "Kilka przeglądów systematycznych RCT porównujących appendektomię laparoskopową (LA) z otwartą (OA) wykazało, że laparoskopia w OZWR często wiąże się z dłuższym czasem operacji i wyższymi kosztami zabiegu, ale daje mniejszy ból pooperacyjny, krótszą hospitalizację i szybszy powrót do pracy i aktywności fizycznej. LA zmniejsza łączne koszty szpitalne i społeczne, daje lepszy efekt kosmetyczny i istotnie zmniejsza częstość powikłań pooperacyjnych, zwłaszcza zakażenia miejsca operowanego (SSI).",
+      "en": "Several systematic reviews of RCTs comparing laparoscopic appendectomy (LA) versus open appendectomy (OA) have reported that the laparoscopic approach for AA is often associated with longer operative times and higher operative costs, but it leads to less postoperative pain, shorter length of stay, and earlier return to work and physical activity. LA lowers overall hospital and social costs, improves cosmesis, and significantly decreases postoperative complications, in particular SSI."
+    },
+    {
+      "t": "p",
+      "pl": "Zaktualizowany w 2018 r. przegląd Cochrane porównujący LA z OA wykazał, że – poza większą częstością ropnia wewnątrzbrzusznego (ang. _intra-abdominal abscess_, IAA) po LA u dorosłych – laparoskopia ma przewagę nad OA pod względem nasilenia bólu w 1. dobie, SSI, czasu hospitalizacji i czasu do powrotu do normalnej aktywności.",
+      "en": "The 2018 updated Cochrane review on LA versus OA showed that, except for a higher rate of IAA (intra-abdominal abscess) after LA in adults, laparoscopic demonstrates advantages over OA in pain intensity on day one, SSI, length of hospital stay, and time until return to normal activity."
+    },
+    {
+      "t": "p",
+      "pl": "W metaprzeglądzie Jaschinskiego i wsp., obejmującym dziewięć przeglądów systematycznych i metaanaliz (wszystkie umiarkowanej lub wysokiej jakości), łączny czas operacji był krótszy przy OA o 7,6–18,3 min. Nasilenie bólu w 1. dobie po operacji było mniejsze po LA w dwóch z trzech przeglądów. Ryzyko IAA było większe po LA w połowie z sześciu metaanaliz, natomiast częstość SSI we wszystkich przeglądach była mniejsza po LA. LA skracała hospitalizację o 0,16–1,13 dnia w siedmiu z ośmiu metaanaliz.",
+      "en": "In the meta-review by Jaschinski et al. including nine systematic reviews and meta-analyses (all moderate to high quality), the pooled duration of surgery was 7.6 to 18.3 min shorter with OA. Pain scores on the first postoperative day were lower after LA in two out of three reviews. The risk of IAA was higher for LA in half of six meta-analyses, whereas the occurrence of SSI pooled by all reviews was lower after LA. LA shortened hospital stay from 0.16 to 1.13 days in seven out of eight meta-analyses."
+    },
+    {
+      "t": "p",
+      "pl": "Dane o skuteczności LA vs OA pod względem pooperacyjnego IAA zmieniły się jednak w ostatniej dekadzie. Skumulowana metaanaliza Ukaia i wsp. wykazała, że spośród 51 badań dotyczących IAA badania opublikowane do 2001 r. włącznie wykazywały istotną statystycznie przewagę OA. Efekt na korzyść OA zaczął zanikać po 2001 r., prowadząc do nieistotnego wyniku – łączny skumulowany OR 1,32 (95% CI 0,84–2,10) dla LA vs OA.",
+      "en": "The evidence regarding treatment effectiveness of LA versus OA in terms of postoperative IAA, however, changed over the last decade. The cumulative meta-analysis by Ukai et al. demonstrated that, of the 51 trials addressing IAA, trials published up to and including 2001 showed statistical significance in favor of OA. The effect size in favor of OA began to disappear after 2001, leading to an insignificant result with an overall cumulative OR of 1.32 (95% CI 0.84–2.10) when LA was compared with OA."
+    },
+    {
+      "t": "p",
+      "pl": "LA wydaje się mieć istotne korzyści i mniejszą chorobowość niż OA także w powikłanym OZWR, co wykazała metaanaliza Athanasiou i wsp. W analizie łącznej LA wiązała się z istotnie rzadszym SSI, krótszym czasem do przyjmowania doustnego i krótszą hospitalizacją. Nie było istotnej różnicy w częstości IAA. Czas operacji był dłuższy przy LA, ale w podgrupie RCT różnica nie osiągnęła istotności statystycznej.",
+      "en": "LA appears to have significant benefits with improved morbidity compared to OA in complicated AA as well, as demonstrated in the meta-analysis by Athanasiou et al. In the pooled analysis, LA had significantly less SSI, with reduced time to oral intake, and length of hospitalization. There was no significant difference in IAA rates. Operative time was longer during LA but did not reach statistical significance in the RCT subgroup analysis."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 4.1.** Appendektomia laparoskopowa ma istotne zalety w porównaniu z otwartą: mniejszy ból, rzadsze zakażenie miejsca operowanego, krótszą hospitalizację, szybszy powrót do pracy, mniejsze koszty ogółem i lepszą jakość życia. **Zalecenie 4.1.** Zalecamy appendektomię laparoskopową jako preferowaną metodę zamiast otwartej – zarówno w niepowikłanym, jak i powikłanym OZWR – tam, gdzie dostępny jest sprzęt i doświadczenie laparoskopowe [QoE: wysoka; siła zalecenia: silna; 1A].",
+      "en": "Statement 4.1 Laparoscopic appendectomy offers significant advantages over open appendectomy in terms of less pain, lower incidence of surgical site infection, decreased length of hospital stay, earlier return to work, overall costs, and better quality of life scores. Recommendation 4.1 We recommend laparoscopic appendectomy as the preferred approach over open appendectomy for both uncomplicated and complicated acute appendicitis, where laparoscopic equipment and expertise are available [QoE: High; Strength of recommendation: Strong; 1A]."
+    },
+    {
+      "t": "h3",
+      "pl": "P.4.2. Czy appendektomia laparoskopowa daje lepsze wyniki niż otwarta u dzieci z OZWR?",
+      "en": "Q.4.2: Does laparoscopic appendectomy confer superior outcomes compared with open appendectomy for pediatric patients with acute appendicitis?"
+    },
+    {
+      "t": "p",
+      "pl": "Laparoskopia w OZWR wydaje się bezpieczna i skuteczna u dzieci.",
+      "en": "The laparoscopic approach to AA seems to be safe and effective in children."
+    },
+    {
+      "t": "p",
+      "pl": "Zhang i wsp. w metaanalizie dziewięciu badań porównujących wpływ różnych technik na OZWR z perforacją u dzieci stwierdzili, że LA wiązała się z rzadszym SSI i niedrożnością jelit, ale częstszym IAA niż OA.",
+      "en": "Zhang et al. conducted a meta-analysis of nine studies to compare the influence of different surgical procedures on perforated AA in the pediatric population and found that LA was associated with lower incidence of SSI and bowel obstruction, but the rate of IAA was higher than in OA."
+    },
+    {
+      "t": "p",
+      "pl": "Yu i wsp. w metaanalizie dwóch RCT i 14 retrospektywnych badań kohortowych wykazali, że LA w powikłanym OZWR zmniejsza częstość SSI (OR 0,28; 95% CI 0,25–0,31) bez zwiększania częstości pooperacyjnego IAA (OR 0,79; 95% CI 0,45–1,34). Czas operacji był w grupie LA dłuższy niż w grupie OA (ważona różnica średnich, WMD 13,78; 95% CI 8,99–18,57), a hospitalizacja istotnie krótsza (WMD −2,47; 95% CI −3,75 do −1,19); krótszy był też czas do przyjmowania doustnego (WMD −0,88; 95% CI −1,20 do −0,55).",
+      "en": "Yu et al. conducted a meta-analysis of two RCTs and 14 retrospective cohort studies, showing that LA for complicated AA reduces the rate of SSIs (OR 0.28; 95% CI 0.25–0.31) without increasing the rate of postoperative IAA (OR 0.79; 95% CI 0.45–1.34). The results showed that the operating time in the LA group was longer than that of the OA groups (WMD 13.78, 95% CI 8.99–18.57), whereas the length of hospital stay in the LA groups was significantly shorter (WMD − 2.47, 95% CI − 3.75 to − 1.19), and the time to oral intake was shorter in the LA group than in the OA group (WMD − 0.88, 95% CI − 1.20 to − 0.55)."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 4.2.** Appendektomia laparoskopowa wiąże się u dzieci z mniejszym bólem pooperacyjnym, rzadszym SSI i lepszą jakością życia. **Zalecenie 4.2.** Zalecamy, by u dzieci preferować appendektomię laparoskopową przed otwartą tam, gdzie dostępny jest sprzęt i doświadczenie laparoskopowe [QoE: umiarkowana; siła zalecenia: silna; 1B].",
+      "en": "Statement 4.2 Laparoscopic appendectomy is associated with lower postoperative pain, lower incidence of SSI, and higher quality of life in children. Recommendation 4.2 We recommend laparoscopic appendectomy should be preferred over open appendectomy in children where laparoscopic equipment and expertise are available [QoE: Moderate; Strength of recommendation: Strong; 1B]."
+    },
+    {
+      "t": "h3",
+      "pl": "P.4.3. Czy laparoskopia z pojedynczego cięcia ma przewagę nad techniką trzech trokarów u dorosłych?",
+      "en": "Q.4.3: Does laparoscopic single-incision surgery confer any advantage over the three-trocar technique in performing laparoscopic appendectomy for adult patients with acute appendicitis?"
+    },
+    {
+      "t": "p",
+      "pl": "Niedawne badania dostarczają danych poziomu 1a, że appendektomia laparoskopowa z pojedynczego cięcia (ang. _single-incision laparoscopic appendectomy_, SILA) jest tak samo wykonalna, skuteczna i bezpieczna jak klasyczna LA z trzech portów. Metaanalizy wysokiej jakości u dorosłych, choć nie wykazały istotnej różnicy w bezpieczeństwie SILA i LA z trzech portów, nie poparły stosowania SILA z powodu istotnie dłuższego czasu operacji i większych dawek leków przeciwbólowych. Metaanaliza Aly’ego i wsp. objęła łącznie 8 RCT opublikowanych w latach 2012–2014 z 995 chorymi. Nie stwierdzono istotnych różnic między SILA a klasyczną appendektomią laparoskopową z trzech portów (ang. _conventional laparoscopic appendectomy_, CLA) w częstości powikłań, niedrożności porażennej, czasie hospitalizacji, powrocie do pracy i bólu pooperacyjnym. CLA istotnie przewyższała SILA krótszym czasem operacji (różnica średnich 5,81 [2,01; 9,62]; p = 0,003) i rzadszymi konwersjami (OR 4,14 [1,93; 8,91]; p = 0,0003). Natomiast SILA dawała lepszy efekt kosmetyczny (różnica średnich 0,55 [0,33; 0,77]; p = 0,00001).",
+      "en": "Recent studies provide level 1a evidence that single-incision laparoscopic appendectomy (SILA) is as feasible, effective, and safe as the conventional three-port LA. High-level meta-analyses conducted in adults, although demonstrating no significant difference in the safety of SILA versus that of three-port LA, have not supported the application of SILA because of its significantly longer operative times and the higher doses of analgesia required compared with those for three-port LA. A total of 8 RCTs published between 2012 and 2014 with a total of 995 patients were included in the meta-analysis by Aly et al. No significant differences between SILA and conventional three-port laparoscopic appendectomy (CLA) was found in terms of complication rates, postoperative ileus, length of hospital stay, return to work, or postoperative pain. CLA was significantly superior to SILA with reduced operating time (mean difference 5.81 [2.01, 9.62], P = 0.003) and conversion rates (OR 4.14 [1.93, 8.91], P = 0.0003). Conversely, SILA surgery had better wound cosmesis (mean difference 0.55 [0.33, 0.77], P = 0.00001)."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 4.3.** Appendektomia laparoskopowa z pojedynczego cięcia jest zasadniczo wykonalna, bezpieczna i tak samo skuteczna jak klasyczna z trzech portów, ale trwa dłużej, wymaga większych dawek leków przeciwbólowych i wiąże się z częstszym zakażeniem rany. **Zalecenie 4.3.** Zalecamy klasyczną appendektomię laparoskopową z trzech portów zamiast z pojedynczego cięcia, bo wiąże się z krótszym czasem operacji, mniejszym bólem pooperacyjnym i rzadszym zakażeniem rany [QoE: wysoka; siła zalecenia: silna; 1A].",
+      "en": "Statement 4.3 Single-incision laparoscopic appendectomy is basically feasible, safe, and as effective as conventional three-port laparoscopic appendectomy, operative times are longer, requires higher doses of analgesia, and is associated with a higher incidence of wound infection. Recommendation 4.3 We recommend conventional three-port laparoscopic appendectomy over single-incision laparoscopic appendectomy, as the conventional laparoscopic approach is associated with shorter operative times, less postoperative pain, and lower incidence of wound infection [QoE: High; Strength of recommendation: Strong; 1A]."
+    },
+    {
+      "t": "h3",
+      "pl": "P.4.4. Czy laparoskopia z pojedynczego cięcia ma przewagę nad techniką trzech trokarów u dzieci?",
+      "en": "Q.4.4: Does laparoscopic single-incision surgery confer any advantage over the three-trocar technique in performing laparoscopic appendectomy for pediatric patients with acute appendicitis?"
+    },
+    {
+      "t": "p",
+      "pl": "U dzieci dwa niedawne RCT wykazały, że SILA jest wykonalna z akceptowalnym marginesem bezpieczeństwa, choć nie daje istotnej różnicy w zużyciu leków przeciwbólowych i czasie hospitalizacji, a wiąże się z dłuższym czasem operacji i większym urazem operacyjnym niż technika trzech portów (mierzonym stężeniem CRP i IL-6). W dużej metaanalizie Zhanga i wsp. nie stwierdzono istotnych różnic między SILA a CLA w częstości wszystkich powikłań pooperacyjnych, IAA, niedrożności porażennej, krwiaka rany, czasie hospitalizacji ani częstości stosowania dodatkowych leków przeciwbólowych. SILA wiązała się jednak z częstszym SSI niż LA z trzech portów i wymagała dłuższego czasu operacji.",
+      "en": "In children, two recent RCTs showed that SILA is feasible with an acceptable margin of safety, although it does not produce any significant difference in terms of analgesic use and length of hospital stay, and it is associated with longer operative times and more severe surgical trauma compared with the three-port technique, as measured by CRP and IL-6 levels. In the large meta-analysis by Zhang et al., no significant differences were observed between SILA and CLA with respect to the incidence of total postoperative complications, IAA, ileus, wound hematoma, length of hospital stay, or the frequency of use of additional analgesics. However, SILA was associated with a higher incidence of SSI compared with three-port LA and required a longer operative time."
+    },
+    {
+      "t": "p",
+      "pl": "Karam i wsp. w badaniu retrospektywnym porównali wyniki leczenia dzieci z OZWR operowanych przezpępkową appendektomią wspomaganą laparoskopowo (ang. _transumbilical laparoscopically assisted appendectomy_, TULAA) i CLA: TULAA miała krótszy czas operacji (mediana 40 vs 67 min; p < 0,001), krótszy pobyt (mediana 20 vs 23 h; p < 0,001) i niższe koszty (mediana 6266 vs 8927 USD; p < 0,001), choć odsetek SSI był nieco większy w grupie TULAA (6% vs 4%; p = 0,19).",
+      "en": "Karam et al. conducted a retrospective study with the aim to compare surgical outcomes of children with AA treated with the transumbilical laparoscopically assisted appendectomy (TULAA) versus the CLA and showed that TULAA had a shorter operative time (median, 40 vs 67 min; P < 0.001), a shorter length of stay (median, 20 vs 23 h; P < 0.001), and lower costs (median $6266 vs $8927; P < 0.001), even if SSI rate was slightly higher in the TULAA group (6% vs 4%; P = 0.19)."
+    },
+    {
+      "t": "p",
+      "pl": "Sekioka i wsp. podali, że średni czas operacji był istotnie krótszy przy TULAA niż CLA zarówno w niepowikłanym, jak i powikłanym OZWR. Ponadto w powikłanym OZWR odsetek powikłań był istotnie mniejszy przy TULAA niż CLA, a pooperacyjny pobyt w szpitalu – istotnie krótszy.",
+      "en": "Sekioka et al. reported that mean operative time was significantly shorter in TULAA than in CLA for both uncomplicated and complicated AA. In addition, complication rates in complicated AA were significantly lower in TULAA than in CLA. Moreover, the postoperative hospital stay was significantly shorter in TULAA than in CLA."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 4.4.** U dzieci z OZWR technika z pojedynczego cięcia/przezpępkowa zewnątrzustrojowa wspomagana laparoskopowo jest tak samo bezpieczna jak laparoskopia z trzech portów. **Zalecenie 4.4.** U dzieci z OZWR i korzystną anatomią sugerujemy appendektomię z pojedynczego cięcia/przezpępkową zewnątrzustrojową wspomaganą laparoskopowo albo tradycyjną appendektomię laparoskopową z trzech portów – zależnie od lokalnych umiejętności i doświadczenia [QoE: niska; siła zalecenia: słaba; 2C].",
+      "en": "Statement 4.4 In children with acute appendicitis, the single incision/transumbilical extracorporeal laparoscopic-assisted technique is as safe as the laparoscopic three-port technique. Recommendation 4.4 In pediatric patients with acute appendicitis and favorable anatomy, we suggest performing single-incision/transumbilical extracorporeal laparoscopic assisted appendectomy or traditional three-port laparoscopic appendectomy based on local skills and expertise [QoE: Low; Strength of recommendation: Weak; 2C]."
+    },
+    {
+      "t": "h3",
+      "pl": "P.4.5. Czy ambulatoryjna appendektomia laparoskopowa jest bezpieczna i wykonalna w niepowikłanym OZWR?",
+      "en": "Q.4.5: Is outpatient laparoscopic appendectomy safe and feasible for patients with uncomplicated acute appendicitis?"
+    },
+    {
+      "t": "p",
+      "pl": "W USA protokoły ambulatoryjnej LA stosuje się obecnie w wielu ośrodkach, by skrócić pobyt i zmniejszyć łączne koszty leczenia OZWR. Wyniki pokazują, że w OZWR bez perforacji ambulatoryjną LA można przeprowadzić z dużym odsetkiem powodzeń, małą chorobowością i rzadkimi ponownymi przyjęciami. W badaniu Frazee i wsp. 484 chorych z niepowikłanym OZWR leczono ambulatoryjnie. Tylko siedmioro (1,2%) przyjęto ponownie – z powodu przemijającej gorączki, nudności i wymiotów, migrenowego bólu głowy, zakażenia układu moczowego, częściowej niedrożności jelita cienkiego i zakrzepicy żył głębokich. Nie było zgonów ani reoperacji. Łącznie z ponownymi przyjęciami ogólny odsetek powodzenia leczenia ambulatoryjnego wynosił 85%. Niedawne RCT Trejo-Avili i wsp. wykazało, że wdrożenie protokołu ERAS w appendektomii wiąże się z istotnie krótszym pobytem, umożliwiając ambulatoryjne leczenie chorych z niepowikłanym OZWR. Autorzy uznali ambulatoryjną LA za bezpieczną i wykonalną, z podobną chorobowością i odsetkiem ponownych przyjęć jak przy standardowej opiece.",
+      "en": "In the USA, outpatient LA protocols are currently applied at multiple institutions with the aim to reduce the length of stay and decrease overall health care costs for AA. Results from these experiences demonstrate that outpatient LA can be performed with a high rate of success, low morbidity, and low readmission rate in the case of non-perforated AA. In the study by Frazee et al., 484 patients with uncomplicated AA were managed as outpatients. Only seven patients (1.2%) were readmitted after outpatient management for transient fever, nausea/vomiting, migraine headache, urinary tract infection, partial small bowel obstruction, and deep venous thrombosis. There were no mortalities or reoperations. Including the readmissions, overall success with outpatient management was 85%. The recent RCT by Trejo-Avila et al. stated that ERAS implementation for appendectomy is associated with a significantly shorter LOS, allowing for the ambulatory management of patients with uncomplicated AA. The authors concluded that ambulatory LA is safe and feasible with similar rates of morbidity and readmissions compared with conventional care."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 4.5.** Ambulatoryjna appendektomia laparoskopowa w niepowikłanym OZWR jest wykonalna i bezpieczna, bez różnic w chorobowości i ponownych przyjęciach. Wiąże się z potencjalnymi korzyściami: szybszym powrotem do zdrowia i niższymi kosztami szpitalnymi i społecznymi. **Zalecenie 4.5.** Sugerujemy wprowadzenie ambulatoryjnej appendektomii laparoskopowej w niepowikłanym OZWR, pod warunkiem że lokalnie istnieje ścieżka ambulatoryjna z dobrze określonymi protokołami ERAS oraz informowaniem chorego i jego zgodą [QoE: umiarkowana; siła zalecenia: słaba; 2B].",
+      "en": "Statement 4.5 Outpatient laparoscopic appendectomy for uncomplicated acute appendicitis is feasible and safe without any difference in morbidity and readmission rates. It is associated with potential benefits of earlier recovery after surgery and lower hospital and social costs. Recommendation 4.5 We suggest the adoption of outpatient laparoscopic appendectomy for uncomplicated appendicitis, provided that an ambulatory pathway with well-defined ERAS protocols and patient information/consent are locally established [QoE: Moderate; Strength of recommendation: Weak; 2B]."
+    },
+    {
+      "t": "h3",
+      "pl": "P.4.6. Czy w szczególnych grupach chorych appendektomia laparoskopowa jest wskazana zamiast otwartej?",
+      "en": "Q.4.6: Is laparoscopic appendectomy indicated over open appendectomy in specific patient groups?"
+    },
+    {
+      "t": "p",
+      "pl": "LA jest bezpieczną i skuteczną metodą leczenia OZWR w szczególnych grupach, np. u osób starszych i otyłych. LA można zalecać chorym z powikłanym OZWR, także z wyższych kategorii ryzyka. W retrospektywnym badaniu kohortowym Werkgartnera i wsp. dotyczącym korzyści LA u chorych z dużym ryzykiem około- i pooperacyjnym (ASA 3 i 4) LA wiązała się z nieco dłuższym czasem operacji i krótszą hospitalizacją. Powikłania ogółem (wg klasyfikacji Claviena–Dindo) były nieco częstsze po LA, a ciężkie powikłania – częstsze po OA. U chorych dużego ryzyka LA okazała się bezpieczna i wykonalna oraz wiązała się z mniejszą śmiertelnością, chorobowością pooperacyjną i krótszą hospitalizacją.",
+      "en": "LA is a safe and effective method to treat AA in specific settings such as the elderly and the obese. LA can be recommended for patients with complicated AA even with higher risk categories. In the retrospective cohort study by Werkgartner et al. investigating the benefits of LA in patients with high peri- and postoperative risk factors (ASA 3 and 4), LA was associated with slightly longer operative times and shorter hospital stay. Overall complications, graded according to the Clavien-Dindo classification, were slightly more frequent in patients after LA, whereas severe complications occurred more frequently in patients after OA. For high-risk patients, LA has proven to be safe and feasible and was also associated with decreased rates of mortality, postoperative morbidity, and shorter hospitalization."
+    },
+    {
+      "t": "p",
+      "pl": "W niedawnej metaanalizie Wanga i wsp. przeanalizowano 12 badań: 126 237 starszych chorych w grupie LA i 213 201 w grupie OA. Po LA zmniejszyły się śmiertelność pooperacyjna, powikłania pooperacyjne i SSI. Częstość IAA była podobna. Operacja trwała dłużej przy LA, a hospitalizacja była krótsza.",
+      "en": "In the recent meta-analysis by Wang et al., 12 studies with 126,237 elderly patients in the LA group and 213,201 patients in the OA group were analyzed. Postoperative mortality, as well as postoperative complications and SSI were reduced following LA. IAA rate was similar between LA and OA. Duration of surgery was longer following LA, and the length of hospital stay was shorter following LA."
+    },
+    {
+      "t": "p",
+      "pl": "Dane z pediatrycznej bazy NSQIP Amerykańskiego Kolegium Chirurgów wykazały, że otyłość nie była niezależnym czynnikiem ryzyka powikłań pooperacyjnych po LA. Choć u otyłych dzieci operacja trwała dłużej, otyłość nie zwiększała prawdopodobieństwa powikłań w ciągu 30 dni.",
+      "en": "Results from the American College of Surgeons NSQIP (pediatric database) demonstrated that obesity was not found to be an independent risk factor for postoperative complications following LA. Although operative time was increased in obese children, obesity did not increase the likelihood of 30-day postoperative complications."
+    },
+    {
+      "t": "p",
+      "pl": "LA wydaje się bezpieczniejsza niż OA także u otyłych dorosłych. W przeglądzie systematycznym Dasariego i wsp. (siedem retrospektywnych badań kohortowych i jedno RCT) LA u otyłych wiązała się w porównaniu z OA z mniejszą śmiertelnością (RR 0,19), mniejszą chorobowością ogółem (RR 0,49), rzadszym powierzchownym SSI (RR 0,27) oraz krótszym czasem operacji i pobytu po operacji.",
+      "en": "LA also appears to be a safer alternative approach to OA in obese adult patients. In the systematic review by Dasari et al. including seven retrospective cohort studies and one randomized controlled trial, LA in obese patients was associated with reduced mortality (RR 0.19), reduced overall morbidity (RR 0.49), reduced superficial SSI (RR 0.27), and shorter operating times and postoperative length of hospital stay, compared to OA."
+    },
+    {
+      "t": "p",
+      "pl": "Choć w ostatnich 10 latach zwracano uwagę na bezpieczeństwo LA w ciąży z powodu możliwego wzrostu częstości utraty płodu, nowsze duże przeglądy systematyczne i metaanalizy badań porównawczych wykazały, że nie ma podstaw, by twierdzić, że LA u ciężarnych wiąże się z większym ryzykiem utraty płodu. Analiza łączna Lee i wsp. objęła 22 porównawcze badania kohortowe z 4694 kobietami, z których 905 przeszło LA, a 3789 OA. Utrata płodu była istotnie częstsza po LA niż po OA (łączny OR 1,72). Analiza wrażliwości wykazała jednak, że wielkość efektu zależała od jednego badania – po jego usunięciu ryzyko utraty płodu nie różniło się istotnie między LA i OA (OR 1,16). Nie było istotnej różnicy w częstości porodu przedwczesnego (OR 0,76), a chore po LA miały krótszy pobyt i mniejsze ryzyko SSI niż po OA.",
+      "en": "Despite concerns about the safety of LA during pregnancy being highlighted over the last 10 years due to a possible increase in fetal loss rate, more recent large systematic reviews and meta-analyses of comparative studies concluded that it is not reasonable to state that LA in pregnant women might be associated with a greater risk of fetal loss. Twenty-two comparative cohort studies were included in the pooled analysis by Lee et al., which involved 4694 women of whom 905 underwent LA and 3789 underwent OA. Fetal loss was significantly higher among those who underwent LA compared with those who underwent OA, with a pooled OR of 1.72. However, the sensitivity analysis showed that the effect size was influenced by one of the studies because its removal resulted in there being no significant difference between LA and OA with respect to the risk of fetal loss (OR 1.16). A significant difference was not evident between LA and OA with respect to preterm delivery (OR 0.76), and patients who underwent LA had shorter hospital stays and a lower SSI risk compared with those who underwent OA."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 4.6.** Appendektomia laparoskopowa wydaje się mieć istotne zalety w porównaniu z otwartą u otyłych dorosłych, osób starszych i chorych z chorobami współistniejącymi: mniejszą śmiertelność, mniejszą chorobowość ogółem, rzadsze powierzchowne zakażenia rany oraz krótszy czas operacji i pobytu po operacji. **Zalecenie 4.6.** Sugerujemy appendektomię laparoskopową u chorych otyłych, starszych i z dużym ryzykiem około- i pooperacyjnym [QoE: umiarkowana; siła zalecenia: słaba; 2B].",
+      "en": "Statement 4.6 Laparoscopic appendectomy seems to show relevant advantages compared to open appendectomy in obese adult patients, older patients, and patients with comorbidities. Laparoscopic appendectomy is associated with reduced mortality, reduced overall morbidity, reduced superficial wound infections, and shorter operating times and postoperative length of hospital stay in such patients. Recommendation 4.6 We suggest laparoscopic appendectomy in obese patients, older patients, and patients with high peri- and postoperative risk factors [QoE: Moderate; Strength of recommendation: Weak; 2B]."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 4.7.** Appendektomia laparoskopowa w ciąży jest bezpieczna pod względem ryzyka utraty płodu i porodu przedwczesnego i jest lepsza od operacji otwartej, bo wiąże się z krótszym pobytem i rzadszym zakażeniem miejsca operowanego. **Zalecenie 4.7.** Sugerujemy, by u ciężarnych, gdy operacja jest wskazana, preferować appendektomię laparoskopową przed otwartą. Laparoskopia w ciąży jest technicznie bezpieczna i wykonalna tam, gdzie jest doświadczenie laparoskopowe [QoE: umiarkowana; siła zalecenia: słaba; 2B].",
+      "en": "Statement 4.7 Laparoscopic appendectomy during pregnancy is safe in terms of risk of fetal loss and preterm delivery and it is preferable to open surgery as associated to shorter length of hospital stay and lower incidence of surgical site infection. Recommendation 4.7 We suggest laparoscopic appendectomy should be preferred to open appendectomy in pregnant patients when surgery is indicated. Laparoscopy is technically safe and feasible during pregnancy where expertise of laparoscopy is available [QoE: Moderate; Strength of recommendation: Weak; 2B]."
+    },
+    {
+      "t": "h3",
+      "pl": "P.4.7. Czy samo odsysanie ma przewagę nad płukaniem z odsysaniem w powikłanym OZWR?",
+      "en": "Q.4.7: Does aspiration alone confer clinical advantages over lavage and aspiration for patients with complicated acute appendicitis?"
+    },
+    {
+      "t": "p",
+      "pl": "Najlepsze dostępne dane wskazują, że płukanie jamy otrzewnej solą fizjologiczną w czasie LA nie daje dodatkowych korzyści w porównaniu z samym odsysaniem pod względem IAA, SSI i czasu hospitalizacji, a może wydłużać operację.",
+      "en": "The best available evidence suggests that peritoneal irrigation with normal saline during LA does not provide additional benefits compared with suction alone in terms of IAA, SSI, and length of stay, but it may prolong the operative time."
+    },
+    {
+      "t": "p",
+      "pl": "Niedawna metaanaliza Siotosa i wsp. (ponad 2500 chorych z pięciu badań) wykazała, że płukanie, choć wydłuża operację o 7 min, nie zmniejsza istotnie częstości IAA. Zarówno u dorosłych, jak i u dzieci płukanie wiązało się z nieistotnie mniejszą szansą IAA.",
+      "en": "The recent meta-analysis by Siotos et al., including more than 2500 patients from five studies, has shown that the use of irrigation, despite adding 7 min to the duration of the operation, overall did not demonstrate a significant decrease in IAA. Both for the adult and pediatric subpopulations, the use of irrigation was associated with a non-significant lower odd of IAA."
+    },
+    {
+      "t": "p",
+      "pl": "Podobnie duża metaanaliza Hajibandeha i wsp. (trzy RCT i dwa retrospektywne badania obserwacyjne) nie wykazała różnicy między płukaniem a samym odsysaniem w częstości IAA, SSI i czasie hospitalizacji. Wyniki były spójne w osobnych analizach RCT, dorosłych i dzieci. Jakość najlepszych dostępnych danych jest jednak umiarkowana, dlatego potrzebne są wysokiej jakości RCT o odpowiedniej mocy, by dać mocniejsze podstawy do ostatecznych wniosków.",
+      "en": "In the same way, the large meta-analysis by Hajibandeh et al. (three RCTs and two retrospective observational studies included) demonstrated that there was no difference between peritoneal irrigation and suction alone in terms of IAA rate, SSI, and length of stay. These results remained consistent when RCTs, adult patients, and pediatric patients were analyzed separately. However, the quality of the best available evidence on this point is moderate; therefore, high-quality, adequately powered randomized studies are required to provide a more robust basis for definite conclusions."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 4.8.** Płukanie jamy otrzewnej nie ma przewagi nad samym odsysaniem w powikłanym OZWR ani u dorosłych, ani u dzieci. Płukanie w czasie appendektomii laparoskopowej nie wydaje się zapobiegać IAA ani zakażeniom rany. **Zalecenie 4.8.** U chorych z powikłanym OZWR i zbiornikami płynu w jamie brzusznej operowanych laparoskopowo zalecamy **samo odsysanie** [QoE: umiarkowana; siła zalecenia: silna; 1B].",
+      "en": "Statement 4.8 Peritoneal irrigation does not have any advantage over suction alone in complicated appendicitis in both adults and children. The performance of irrigation during laparoscopic appendectomy does not seem to prevent the development of IAA and wound infections in neither adults nor pediatric patients. Recommendation 4.8 We recommend performing suction alone in complicated appendicitis patients with intra-abdominal collections undergoing laparoscopic appendectomy [QoE: Moderate; Strength of recommendation: Strong; 1B]."
+    },
+    {
+      "t": "h3",
+      "pl": "P.4.8. Czy technika preparowania krezki wyrostka (klipsy, pętle, elektrokoagulacja, nóż harmoniczny, LigaSure) wpływa na wyniki?",
+      "en": "Q.4.8: Does the type of mesoappendix dissection technique (endoclip, endoloop, electrocoagulation, Harmonic Scalpel, or LigaSure) produce different clinical outcomes for patients with acute appendicitis undergoing appendectomy?"
+    },
+    {
+      "t": "p",
+      "pl": "Opisano uproszczone i tańsze techniki LA. Wykorzystują one dwie pętle (ang. _endoloops_) zabezpieczające ukrwienie albo niewielką liczbę klipsów.",
+      "en": "Simplified and cost-effective techniques for LA have been described. They use either two endoloops, securing the blood supply, or a small number of endoclips."
+    },
+    {
+      "t": "p",
+      "pl": "Przy zapalnie zmienionej i obrzękniętej krezce wyrostka sugerowano, że korzystne może być użycie LigaSure™, zwłaszcza przy tkance zgorzelinowej. Mimo potencjalnych zalet LigaSure™ to opcja kosztowna i logiczne może być użycie klipsów, gdy krezka nie jest obrzęknięta. Diamantis i wsp. porównali LigaSure™ i nóż harmoniczny (Harmonic Scalpel) z elektrokoagulacją jednobiegunową i koagulacją dwubiegunową: dwie pierwsze metody powodowały mniejsze uszkodzenie termiczne otaczających tkanek niż pozostałe. [W oryginale: „more minimal thermal injury”.] Niedawno stwierdzono istotnie większe uszkodzenie termiczne krezki i podstawy wyrostka u chorych operowanych z użyciem LigaSure™ niż noża harmonicznego.",
+      "en": "In the case of an inflamed and edematous mesoappendix, it has been suggested that the use of LigaSure^TM^, especially in the presence of gangrenous tissue, may be advantageous. Despite the potential advantages, LigaSure ^TM^ represents a high-cost option and it may be logical using endoclips if the mesoappendix is not edematous. Diamantis et al. compared LigaSure^TM^ and Harmonic Scalpel with monopolar electrocoagulation and bipolar coagulation: the first two caused more minimal thermal injury of the surrounding tissue than other techniques. Recently, significantly higher thermal damage was found on the mesoappendix and appendiceal base in patients treated with LigaSure ^TM^ than in patients for whom Harmonic Scalpel was used during LA."
+    },
+    {
+      "t": "p",
+      "pl": "Elektrokoagulację jednobiegunową – bezpieczną, szybką i wiążącą się z bardzo małym odsetkiem powikłań i konwersji do OA – można uznać za najbardziej opłacalną metodę preparowania krezki wyrostka w LA. Niedawne retrospektywne badanie kohortowe Wrighta i wsp. zaproponowało przecięcie krezki i wyrostka jedną linią staplera jako bezpieczną i wydajną technikę, skracającą operację przy doskonałych wynikach.",
+      "en": "Monopolar electrocoagulation, being safe, quick, and related to very low rates of complications and conversion to OA, can be considered the most cost-effective method for mesoappendix dissection in LA. A recent retrospective cohort study by Wright et al. has proposed that the use of a single stapler line for transection of the mesoappendix and appendix as a safe and efficient technique that results in reduced operative duration with excellent surgical outcomes."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 4.9.** Nie ma różnic klinicznych w wynikach, czasie hospitalizacji i częstości powikłań między opisanymi technikami preparowania krezki (elektrokoagulacja jednobiegunowa, energia dwubiegunowa, klipsy metalowe, pętle, LigaSure, nóż harmoniczny itd.). **Zalecenie 4.9.** Sugerujemy elektrokoagulację jednobiegunową i energię dwubiegunową jako najbardziej opłacalne techniki; inne urządzenia energetyczne można stosować zależnie od śródoperacyjnej oceny chirurga i dostępnych zasobów [QoE: umiarkowana; siła zalecenia: słaba; 2B].",
+      "en": "Statement 4.9 There are no clinical differences in outcomes, length of hospital stay, and complication rates between the different techniques described for mesentery dissection (monopolar electrocoagulation, bipolar energy, metal clips, endoloops, LigaSure, Harmonic Scalpel, etc.). Recommendation 4.9 We suggest the use of monopolar electrocoagulation and bipolar energy as they are the most cost-effective techniques, whereas other energy devices can be used depending on the intra-operative judgment of the surgeon and resources available [QoE: Moderate; Strength of recommendation: Weak; 2B]."
+    },
+    {
+      "t": "h3",
+      "pl": "P.4.9. Czy sposób zamknięcia kikuta (stapler lub pętla, podwiązanie lub wgłobienie) wpływa na wyniki?",
+      "en": "Q.4.9: Does the type of stump closure technique (stapler or endoloop, ligation or invagination of the stump) produce different clinical outcomes for patients with acute appendicitis undergoing appendectomy?"
+    },
+    {
+      "t": "p",
+      "pl": "Sposób zamknięcia kikuta wyrostka bardzo różni się w praktyce, a związane z nim koszty mogą być znaczne. Choć wcześniejsze badania wskazywały korzyści z rutynowego stosowania staplerów endoskopowych pod względem powikłań i czasu operacji, nowsze badania wielokrotnie wykazały brak różnic w powikłaniach śród- i pooperacyjnych między zamknięciem kikuta staplerem a pętlami.",
+      "en": "The stump closure may vary widely in practice and the associated costs can be significant. While earlier studies initially reported advantages with routine use of endostaplers in terms of complication and operative times, more recent studies have repeatedly demonstrated no differences in intra- or postoperative complications between either endostapler or endoloops stump closure."
+    },
+    {
+      "t": "p",
+      "pl": "Nowe dane wskazują, że klipsy Hem-o-lok (HOL) są bezpieczne i zmniejszają koszt zabiegu w porównaniu z pętlami. W badaniu Al-Termini i wsp. stosowanie klipsów HOL wiązało się z mniejszym odsetkiem powikłań ogółem niż pętle. Minimalny koszt pętli na jedną appendektomię wynosił 273,13 USD, a klipsów HOL – 32,14 USD.",
+      "en": "Recent evidence shows that the use of Hem-O-Lok (HOL) clips is safe and reduced the costs of the procedure in comparison to the use of endoloops. In the study by Al-Termini et al., HOL clip use was associated with lower overall complications rate compared with endoloops. The minimum endoloop cost per single appendectomy was $273.13, while HOL clip cost was $32.14."
+    },
+    {
+      "t": "p",
+      "pl": "Wieloośrodkowe prospektywne badanie obserwacyjne Van Rossema i wsp. wykazało, że rodzaj zamknięcia kikuta (pętle vs stapler) nie wpływa na odsetek powikłań infekcyjnych. Mediana czasu operacji nie różniła się (42,0 vs 44,0 min) i nie stwierdzono istotnego wpływu rodzaju zamknięcia kikuta na żadne powikłanie infekcyjne ani IAA. W analizie wieloczynnikowej jedynym niezależnym czynnikiem ryzyka IAA było powikłane OZWR.",
+      "en": "The multicenter prospective observational study by Van Rossem et al. has demonstrated that the infectious complication rate is not influenced by the type of appendicular stump closure when comparing endoloops or an endostapler. Median operating time was not different between endoloop and endostapler use (42.0 vs 44.0 min) and no significant effect of stump closure type was observed for any infectious complication or IAA. In multivariable analysis, complicated AA was identified as the only independent risk factor for IAA."
+    },
+    {
+      "t": "p",
+      "pl": "Podobnie duży przegląd systematyczny z metaanalizą Ceresolego i wsp. wykazał, że w powikłanym OZWR technika zamknięcia kikuta nie wpływała na wyniki. Analiza objęła 5934 chorych z 14 badań. Stapler wiązał się z podobną częstością IAA, ale rzadszym SSI; czas pobytu oraz odsetki ponownych przyjęć i reoperacji były podobne.",
+      "en": "In the same way, the large systematic review and meta-analysis by Ceresoli et al. showed that in complicated AA, the stump closure technique did not affect outcomes. A total of 5934 patients from 14 studies were included in the analysis. Overall, endostapler use was associated with a similar IAA rate but a lower incidence of SSI, whereas the length of stay and readmission and reoperation rates were similar."
+    },
+    {
+      "t": "p",
+      "pl": "Najnowszy przegląd Cochrane porównujący mechaniczne zamknięcie kikuta (stapler, klipsy, urządzenia elektrotermiczne) z podwiązaniem (pętla, pętla Roedera, węzły wewnątrzustrojowe) w niepowikłanym OZWR objął osiem RCT z 850 uczestnikami. Pięć badań porównywało klipsy tytanowe z podwiązaniem, dwa – stapler z podwiązaniem, a jedno – stapler, klipsy tytanowe i podwiązanie. Nie stwierdzono różnic w powikłaniach ogółem, śródoperacyjnych ani pooperacyjnych między podwiązaniem a urządzeniami mechanicznymi. Analizy wyników drugorzędowych wykazały jednak, że urządzenia mechaniczne skracały całkowity czas operacji o ok. 9 min w porównaniu z podwiązaniem, choć nie przełożyło się to na klinicznie ani statystycznie istotne skrócenie hospitalizacji.",
+      "en": "The most recent Cochrane review comparing mechanical appendix stump closure (stapler, clips, or electrothermal devices) versus ligation (endoloop, Roeder loop, or intracorporeal knot techniques) for uncomplicated AA included eight RCTs encompassing 850 participants. Five studies compared titanium clips versus ligature, two studies compared an endoscopic stapler device versus ligature, and one study compared an endoscopic stapler device, titanium clips, and ligature. No differences in total complications, intra-operative complications, or postoperative complications between ligature and all types of mechanical devices were found. However, the analyses of secondary outcomes revealed that the use of mechanical devices saved approximately 9 min of the total operating time when compared with the use of a ligature, even though this result did not translate into a clinically or statistically significant reduction in inpatient hospital stay."
+    },
+    {
+      "t": "p",
+      "pl": "Niedawno w sieciowej metaanalizie Antoniou i wsp. przeanalizowano 43 RCT z ponad 5000 chorych. Autorzy wnioskowali, że podwiązanie wyrostka szwem w LA wydaje się lepsze od innych metod pod względem złożonego punktu końcowego: zakażenia narządowego/przestrzeni i powierzchownego zakażenia miejsca operowanego.",
+      "en": "Recently, 43 randomized controlled trials enrolling over 5,000 patients were analyzed in the network meta-analysis by Antoniou et al. The authors concluded that the use of suture ligation of the appendix in LA seems to be superior to other methods for the composite parameters of organ/space and superficial operative site infection."
+    },
+    {
+      "t": "p",
+      "pl": "Obecne dane wskazują, że klipsy polimerowe są skuteczną i opłacalną metodą zamknięcia kikuta w LA. W niedawnej metaanalizie Knighta i wsp. (ponad 700 chorych) klipsy polimerowe były najtańszą metodą (średnio 20,47 € na chorego) i miały najmniejszy odsetek powikłań (2,7%) w porównaniu z innymi często stosowanymi metodami zamknięcia. Czas operacji i pobytu był podobny w grupach.",
+      "en": "Current evidence suggests that polymeric clips are an effective and cost-efficient method for stump closure in LA for AA. In the recent meta-analysis by Knight et al. including over 700 patients, polymeric clips were found to be the cheapest method (€20.47 average per patient) and had the lowest rate of complications (2.7%) compared to other commonly used closure methods. Meanwhile, operative time and duration of in-patient stay were similar between groups."
+    },
+    {
+      "t": "p",
+      "pl": "Wiele badań porównywało proste podwiązanie z wgłobieniem kikuta i nie stwierdzono istotnej różnicy. Przegląd systematyczny z metaanalizą Qiana i wsp. objął jedenaście RCT (2634 chorych). Gorączka i zakażenia pooperacyjne występowały podobnie po prostym podwiązaniu i wgłobieniu kikuta, ale pierwsza grupa miała krótszy czas operacji, rzadszą pooperacyjną niedrożność porażenną i szybszy powrót do zdrowia. Wyniki kliniczne wykazały, że proste podwiązanie istotnie przewyższa wgłobienie kikuta.",
+      "en": "Many studies compared the simple ligation and the stump inversion and no significant difference was found. Eleven RCTs (2634 patients) were included in the systematic review and meta-analysis by Qian et al. Postoperative pyrexia and infections were similar between simple ligation and stump inversion groups, respectively, but the former group had a shorter operative time, less incidence of postoperative ileus, and quicker postoperative recovery. The clinical results revealed that simple ligation was significantly superior to stump inversion."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 4.10.** Stapler nie ma przewagi klinicznej nad pętlami w zamykaniu kikuta ani u dorosłych, ani u dzieci, w OZWR prostym i powikłanym – z wyjątkiem rzadszego zakażenia rany przy staplerze u dzieci z niepowikłanym OZWR. Klipsy polimerowe mogą być najtańszą i najprostszą metodą (z krótszym czasem operacji) zamknięcia kikuta w niepowikłanym OZWR. **Zalecenie 4.10.** Zalecamy pętle/podwiązanie szwem lub klipsy polimerowe do zamknięcia kikuta u dorosłych i dzieci w niepowikłanym i powikłanym OZWR; stapler można stosować w przypadkach powikłanych zależnie od śródoperacyjnej oceny chirurga i dostępnych zasobów [QoE: umiarkowana; siła zalecenia: silna; 1B].",
+      "en": "Statement 4.10 There are no clinical advantages in the use of endostaplers over endoloops for stump closure for both adults and children in either simple or complicated appendicitis, except for a lower incidence of wound infection when using endostaplers in children with uncomplicated appendicitis. Polymeric clips may be the cheapest and easiest method (with shorter operative times) for stump closure in uncomplicated appendicitis. Recommendation 4.10 We recommend the use of endoloops/suture ligation or polymeric clips for stump closure for both adults and children in either uncomplicated or complicated appendicitis, whereas endostaplers may be used when dealing with complicated cases depending on the intra-operative judgment of the surgeon and resources available [QoE: Moderate; Strength of recommendation: Strong; 1B]."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 4.11.** W operacji otwartej i laparoskopowej należy preferować proste podwiązanie przed wgłobieniem kikuta, bo poważna chorobowość i powikłania infekcyjne są podobne, a proste podwiązanie wiąże się z krótszym czasem operacji, rzadszą pooperacyjną niedrożnością porażenną i szybszym powrotem do zdrowia. **Zalecenie 4.11.** Zalecamy proste podwiązanie zamiast wgłobienia kikuta zarówno w appendektomii otwartej, jak i laparoskopowej [QoE: wysoka; siła zalecenia: silna; 1A].",
+      "en": "Statement 4.11 Simple ligation should be preferred to stump inversion, either in open or laparoscopic surgery, as the major morbidity and infectious complications are similar. Simple ligation is associated with shorter operative times, less postoperative ileus and quicker recovery. Recommendation 4.11 We recommend simple ligation over stump inversion either in open and laparoscopic appendectomy [QoE: High; Strength of recommendation: Strong; 1A]."
+    },
+    {
+      "t": "h3",
+      "pl": "P.4.10. Czy po appendektomii z powodu powikłanego OZWR u dorosłych zaleca się dreny?",
+      "en": "Q.4.10: Is the use of abdominal drains recommended after appendectomy for complicated acute appendicitis in adult patients?"
+    },
+    {
+      "t": "p",
+      "pl": "Zaktualizowany w 2019 r. przegląd Cochrane objął sześć RCT (521 uczestników) porównujących drenaż jamy brzusznej z jego brakiem u chorych operowanych pilnie metodą otwartą z powodu powikłanego OZWR. Autorzy stwierdzili, że dane nie wystarczają do określenia wpływu drenażu na ropień wewnątrzotrzewnowy ani na SSI po 14 dniach. Większe ryzyko powikłań ogółem w ciągu 30 dni w grupie z drenem oceniono jako dane bardzo niskiej jakości – podobnie jak dane, że dren wydłuża hospitalizację o 2,17 dnia. Nie ma więc dowodów na jakąkolwiek korzyść kliniczną z drenażu jamy brzusznej u chorych operowanych metodą otwartą z powodu powikłanego OZWR.",
+      "en": "The updated 2019 Cochrane review on the issue included six RCTs (521 participants), comparing abdominal drainage and no drainage in patients undergoing emergency OA for complicated AA. The authors found that there was insufficient evidence to determine the effects of abdominal drainage and no drainage on intra-peritoneal abscess or for SSI at 14 days. The increased risk of a 30-day overall complication rate in the drainage group was rated as very low-quality evidence, as well as the evidence that drainage increases hospital stay by 2.17 days compared to the no drainage group. Thus, there is no evidence for any clinical improvement by using abdominal drainage in patients undergoing OA for complicated AA."
+    },
+    {
+      "t": "p",
+      "pl": "Badania niskiej jakości wskazują, że rutynowy drenaż nie dowiódł swojej przydatności i wydaje się powodować więcej powikłań, dłuższą hospitalizację i dłuższy powrót pasażu jelitowego. W dużym retrospektywnym badaniu kohortowym Schlottmanna i wsp. dreny w jamie brzusznej w powikłanym OZWR nie zmniejszały częstości IAA, a nawet wydłużały hospitalizację.",
+      "en": "Low-quality studies have reported that routine drainage has not proven its utility and seems to cause more complications, higher length of hospital stay, and transit recovery time. In the large retrospective cohort study by Schlottmann et al. the placement of intra-abdominal drains in complicated AA did not present benefits in terms of reduced IAA and even lengthened hospital stay."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 4.12.** U dorosłych należy odradzać dreny po appendektomii z powodu OZWR z perforacją i ropnia/zapalenia otrzewnej. Dreny nie zapobiegają ropniom wewnątrzbrzusznym, wydłużają hospitalizację, a dane niskiej jakości wskazują też na większą chorobowość i śmiertelność 30-dniową w grupie z drenem. **Zalecenie 4.12.** Zalecamy, by **nie stosować drenów** po appendektomii z powodu powikłanego OZWR u dorosłych [QoE: umiarkowana; siła zalecenia: silna; 1B].",
+      "en": "Statement 4.12 In adult patients, the use of drains after appendectomy for perforated appendicitis and abscess/peritonitis should be discouraged. Drains are of no benefit in preventing intra-abdominal abscess and lead to longer length of hospitalization, and there is also low-quality evidence of increased 30-day morbidity and mortality rates in patients in the drain group. Recommendation 4.12 We recommend against the use of drains following appendectomy for complicated appendicitis in adult patients [QoE: Moderate; Strength of recommendation: Strong; 1B]."
+    },
+    {
+      "t": "h3",
+      "pl": "P.4.11. Czy po appendektomii z powodu powikłanego OZWR u dzieci zaleca się dreny?",
+      "en": "Q.4.11: Is the use of abdominal drains recommended after appendectomy for complicated acute appendicitis in pediatric patients?"
+    },
+    {
+      "t": "p",
+      "pl": "Profilaktyczny drenaż jamy brzusznej po LA z powodu OZWR z perforacją u dzieci nie zapobiega powikłaniom pooperacyjnym i może wiązać się z niekorzystnymi wynikami.",
+      "en": "The prophylactic use of abdominal drainage after LA for perforated AA in children does not prevent postoperative complications and may be associated with negative outcomes."
+    },
+    {
+      "t": "p",
+      "pl": "Aneiros Castro i wsp. retrospektywnie przeanalizowali 192 dzieci (średni wiek 7,77 ± 3,4 roku) po wczesnej LA z powodu OZWR z perforacją: nie było istotnych statystycznie różnic między grupami z drenem i bez drenu w częstości IAA, SSI i niedrożności jelit. Dreny wiązały się jednak istotnie z większym zapotrzebowaniem na antybiotyki i leki przeciwbólowe, dłuższym czasem głodzenia, dłuższą operacją i hospitalizacją.",
+      "en": "Aneiros Castro et al. retrospectively analyzed 192 pediatric patients (mean age of 7.77 ± 3.4 years) undergoing early LA for perforated AA and reported that there were no statistically significant differences between the drain and no drain groups in the rate of IAA, SSI, and bowel obstruction. However, drains were statistically associated with an increased requirement for antibiotic and analgesic medication, fasting time, operative time, and length of hospital stay."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 4.13.** Profilaktyczny drenaż jamy brzusznej po appendektomii laparoskopowej z powodu OZWR z perforacją u dzieci nie zapobiega powikłaniom i może wiązać się z niekorzystnymi wynikami. **Zalecenie 4.13.** Sugerujemy, by nie stosować profilaktycznego drenażu po appendektomii laparoskopowej z powodu powikłanego OZWR u dzieci [QoE: niska; siła zalecenia: słaba; 2C].",
+      "en": "Statement 4.13 The prophylactic use of abdominal drainage after laparoscopic appendectomy for perforated appendicitis in children does not prevent postoperative complications and may be associated with negative outcomes. Recommendation 4.13 We suggest against the prophylactic use of abdominal drainage after laparoscopic appendectomy for complicated appendicitis in children [QoE: Low; Strength of recommendation: Weak; 2C]."
+    },
+    {
+      "t": "h3",
+      "pl": "P.4.12. Jak najlepiej zmniejszyć ryzyko SSI w appendektomii otwartej z raną skażoną/brudną?",
+      "en": "Q.4.12: What are the best methods to reduce the risk of SSI in open appendectomies with contaminated/dirty wounds?"
+    },
+    {
+      "t": "p",
+      "pl": "Osłony brzegów rany istotnie zmniejszają częstość SSI w otwartej chirurgii jamy brzusznej. Przegląd systematyczny z metaanalizą Mihaljevica i wsp. (16 RCT, 3695 chorych, prace z lat 1972–2014) wykazał, że osłony brzegów rany istotnie zmniejszały częstość SSI (RR 0,65). Podobny efekt stwierdzono w podgrupie chorych operowanych w obrębie jelita grubego (RR 0,65). Spośród dwóch częstych typów osłon większy efekt ochronny miały urządzenia dwupierścieniowe (RR 0,29) niż jednopierścieniowe (RR 0,71).",
+      "en": "Wound edge protectors significantly reduce the rate of SSI in open abdominal surgery. The systematic review and meta-analysis by Mihaljevic et al. (16 randomized controlled trials including 3695 patients investigating wound edge protectors published between 1972 and 2014) showed that wound edge protectors significantly reduced the rate of SSI (RR 0.65). A similar effect size was found in the subgroup of patients undergoing colorectal surgery (RR 0.65). Of the two common types of wound protectors, double-ring devices were found to exhibit a greater protective effect (RR 0.29) than single-ring devices (RR 0.71)."
+    },
+    {
+      "t": "p",
+      "pl": "W metaanalizie Ahmeda i wsp. (cztery RCT, 939 chorych) retraktory pierścieniowe wykazały pewne dane o zmniejszeniu SSI (RR 0,44). W analizie podgrup retraktor pierścieniowy był skuteczniejszy przy większym nasileniu zapalenia wyrostka (grupa ran skażonych).",
+      "en": "The use of ring retractors showed some evidence of SSI reduction (RR 0.44) in the meta-analysis by Ahmed et al., which included four RCTs with 939 patients. On subgroup analysis, ring retractor was more effective in more severe degrees of appendiceal inflammation (contaminated group)."
+    },
+    {
+      "t": "p",
+      "pl": "Niedawne RCT porównujące pierwotne i odroczone pierwotne zamknięcie rany w powikłanym OZWR wykazało, że powierzchowne SSI występowało rzadziej po zamknięciu pierwotnym niż odroczonym (7,3% vs 10%), choć różnica ryzyka −2,7% nie była istotna statystycznie. Ból pooperacyjny, czas pobytu, czas powrotu do zdrowia i jakość życia nie różniły się istotnie (różnice ryzyka odpowiednio 0,3; −0,1; −0,2 i 0,02). Koszty pierwotnego zamknięcia rany były jednak niższe niż odroczonego.",
+      "en": "A recent RCT comparing primary and delayed primary wound closure in complicated AA showed that the superficial SSI rate was lower in patients who underwent primary wound closure than delayed primary wound closure (7.3% vs 10%), although the risk difference of − 2.7% was not statistically significant. Postoperative pain, length of stay, recovery times, and quality of life were nonsignificantly different with corresponding risk differences of 0.3, − 0.1, − 0.2, and 0.02, respectively. However, costs for primary wound closure were lower than delayed primary wound closure."
+    },
+    {
+      "t": "p",
+      "pl": "W RCT Andrade i wsp. porównującym zamknięcie skóry pojedynczym wchłanialnym szwem śródskórnym z techniką tradycyjną (niewchłanialne szwy pojedyncze) zamknięcie skóry w OA pierwszą metodą okazało się bezpieczne – z rzadszymi seroma i ropniami oraz podobną częstością rozejścia rany i powierzchownego SSI. Ryzyko względne powikłań przy tradycyjnym zamknięciu skóry było 2,91 razy większe niż przy nowej technice.",
+      "en": "In the RCT by Andrade et al. comparing skin closure with a unique absorbable intradermal stitch and traditional closure technique (non-absorbable separated stitches), OA skin closure with the former has shown to be safe, with a reduced seroma and abscess incidence and an equivalent dehiscence and superficial SSI incidence. Furthermore, the relative risk of complications with traditional skin closure was 2.91 higher, compared to this new technique."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 4.14.** Pierścieniowe osłony rany dają pewne dane o zmniejszeniu częstości zakażenia miejsca operowanego w appendektomii otwartej, zwłaszcza w powikłanym OZWR z raną skażoną/brudną. **Zalecenie 4.14.** Zalecamy pierścieniowe osłony rany w appendektomii otwartej w celu zmniejszenia ryzyka SSI [QoE: umiarkowana; siła zalecenia: silna; 1B].",
+      "en": "Statement 4.14 The use of wound ring protectors shows some evidence of surgical site infection reduction in open appendectomy, especially in case of complicated appendicitis with contaminated/dirty wounds. Recommendation 4.14 We recommend wound ring protectors in open appendectomy to decrease the risk of SSI [QoE: Moderate; Strength of recommendation: Strong; 1B]."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 4.15.** Odroczone pierwotne zamknięcie skóry wydłuża hospitalizację i zwiększa koszty ogółem w appendektomii otwartej z raną skażoną/brudną i nie zmniejsza ryzyka SSI. Szew śródskórny wydaje się korzystniejszy w appendektomii otwartej, bo wiąże się z mniejszym ryzykiem powikłań (zakażenia miejsca operowanego/ropnia i seroma) i niższymi kosztami. **Zalecenie 4.15.** Zalecamy pierwotne zamknięcie skóry pojedynczym wchłanialnym szwem śródskórnym w ranach po appendektomii otwartej [QoE: umiarkowana; siła zalecenia: słaba; 2B].",
+      "en": "Statement 4.15 Delayed primary skin closure increases the length of hospital stay and overall costs in open appendectomies with contaminated/dirty wounds and does not reduce the risk of SSI. Subcuticular suture seems preferable in open appendectomy for acute appendicitis as it is associated with a lower risk of complications (surgical site infection/abscess and seroma) and lower costs. Recommendation 4.15 We recommend primary skin closure with a unique absorbable intradermal suture for open appendectomy wounds [QoE: Moderate; Strength of recommendation: Weak; 2B]."
+    }
+  ],
+  "keyPoints": [
+    "Appendektomia laparoskopowa – metoda z wyboru w niepowikłanym i powikłanym OZWR (1A), u dzieci (1B); mniej bólu i SSI, krótszy pobyt.",
+    "Laparoskopia preferowana także u otyłych, starszych, chorych dużego ryzyka (2B) i w ciąży (2B).",
+    "Klasyczne 3 porty zamiast pojedynczego cięcia u dorosłych (1A); u dzieci obie techniki wg doświadczenia (2C).",
+    "Powikłane OZWR ze zbiornikami płynu: samo odsysanie, bez płukania (1B).",
+    "Kikut: pętle/podwiązanie lub klipsy polimerowe (1B); proste podwiązanie zamiast wgłobienia (1A). Krezka: elektrokoagulacja mono-/bipolarna (2B).",
+    "Bez drenów po appendektomii z powodu powikłanego OZWR u dorosłych (1B) i dzieci (2C).",
+    "Operacja otwarta: pierścieniowa osłona rany (1B), pierwotne zamknięcie skóry szwem śródskórnym wchłanialnym (2B).",
+    "Ambulatoryjna appendektomia w niepowikłanym OZWR – możliwa przy protokole ERAS i zgodzie chorego (2B)."
+  ],
+  "practice": [
+    "Chory po appendektomii laparoskopowej z powodu niepowikłanego OZWR zwykle szybko wraca do jedzenia i chodzenia – planuj wczesny wypis.",
+    "Po operacji powikłanego OZWR nie oczekuj drenu; gorączka i ból po kilku dniach to sygnał do szukania ropnia (USG/TK), a nie „sprawdzania drenu”.",
+    "Ciężarna z OZWR – laparoskopia jest bezpieczna tam, gdzie zespół ma doświadczenie.",
+    "Starszy chory z obciążeniami (ASA 3–4) to nie przeciwwskazanie do laparoskopii – raczej wskazanie."
+  ],
+  "safety": [
+    "Powikłane OZWR jest jedynym niezależnym czynnikiem ryzyka ropnia wewnątrzbrzusznego – po takiej operacji obserwuj chorego uważniej.",
+    "Dreny po appendektomii nie zapobiegają ropniom, a wydłużają pobyt; u dorosłych dane niskiej jakości wskazują nawet na większą chorobowość i śmiertelność.",
+    "Rana skażona po operacji otwartej: zakażenie miejsca operowanego jest częste – osłona rany zmniejsza je o ok. 1/3 (RR 0,65)."
+  ],
+  "quiz": [
+    {
+      "q": "Mężczyzna, 45 lat, BMI 38, OZWR z perforacją. Jaką metodę operacji zalecają wytyczne WSES 2020?",
+      "options": [
+        "Otwartą z cięcia McBurneya",
+        "Laparoskopową z trzech portów",
+        "Laparoskopową z pojedynczego cięcia",
+        "Otwartą z laparotomii pośrodkowej"
+      ],
+      "correct": 1,
+      "explain": "Zalecenia 4.1 (1A) i 4.6 (2B): laparoskopia także w powikłanym OZWR i u otyłych (mniejsza śmiertelność RR 0,19, mniej SSI). Zalecenie 4.3 (1A): u dorosłych klasyczne 3 porty zamiast pojedynczego cięcia."
+    },
+    {
+      "q": "W czasie laparoskopii z powodu powikłanego OZWR stwierdzono ropną treść w miednicy. Co zalecają wytyczne WSES 2020?",
+      "options": [
+        "Płukanie 3 l soli fizjologicznej i odsysanie",
+        "Płukanie roztworem z antybiotykiem",
+        "Samo odsysanie treści, bez płukania",
+        "Płukanie i dren w zatoce Douglasa"
+      ],
+      "correct": 2,
+      "explain": "Zalecenie 4.8 (1B): samo odsysanie. Płukanie wydłuża operację o ok. 7 min i nie zmniejsza istotnie IAA ani SSI. Dreny – zalecenie 4.12 (1B): nie."
+    },
+    {
+      "q": "Którą metodę zamknięcia kikuta wyrostka wytyczne WSES 2020 zalecają **zamiast** wgłobienia kikuta?",
+      "options": [
+        "Proste podwiązanie",
+        "Szew kapciuchowy z wgłobieniem",
+        "Zawsze stapler endoskopowy",
+        "Pojedynczy klips tytanowy"
+      ],
+      "correct": 0,
+      "explain": "Zalecenie 4.11 (1A): proste podwiązanie zamiast wgłobienia – krótsza operacja, rzadsza niedrożność porażenna, szybszy powrót do zdrowia. Do zamknięcia kikuta zalecane są pętle/podwiązanie lub klipsy polimerowe (1B); stapler – opcjonalnie w powikłanym OZWR."
+    },
+    {
+      "q": "Po otwartej appendektomii z powodu zgorzelinowego OZWR rana jest skażona. Jak ją zamknąć wg WSES 2020?",
+      "options": [
+        "Zostawić otwartą do gojenia przez ziarninowanie",
+        "Zamknąć odroczonym szwem pierwotnym po 4–5 dniach",
+        "Zamknąć szwami pojedynczymi niewchłanialnymi",
+        "Zamknąć pierwotnie szwem śródskórnym wchłanialnym"
+      ],
+      "correct": 3,
+      "explain": "Zalecenie 4.15 (2B): pierwotne zamknięcie skóry pojedynczym wchłanialnym szwem śródskórnym. Odroczone zamknięcie nie zmniejsza SSI (7,3% vs 10%, różnica nieistotna) i zwiększa koszty; tradycyjne szwy – RR powikłań 2,91."
+    },
+    {
+      "q": "Kobieta w 2. trymestrze ciąży wymaga appendektomii. Co sugerują wytyczne WSES 2020?",
+      "options": [
+        "Operację otwartą, bo laparoskopia zwiększa utratę płodu",
+        "Leczenie antybiotykiem do porodu",
+        "Laparoskopię, gdy zespół ma doświadczenie",
+        "Odroczenie operacji do 3. trymestru"
+      ],
+      "correct": 2,
+      "explain": "Zalecenie 4.7 (2B): w ciąży preferować appendektomię laparoskopową. Po usunięciu jednego badania ryzyko utraty płodu nie różniło się (OR 1,16), a laparoskopia skraca pobyt i zmniejsza SSI. Leczenia nieoperacyjnego w ciąży WSES nie sugeruje (2C)."
+    }
+  ],
+  "cards": [
+    {
+      "front": "LA vs OA w OZWR – zalety i wady laparoskopii?",
+      "back": "Mniej bólu i SSI, krótszy pobyt, szybszy powrót do pracy, lepsza jakość życia; dłuższa operacja (o 7,6–18,3 min). Dawny nadmiar ropni po LA zanikł po 2001 r. Zalecenie 4.1 (1A)."
+    },
+    {
+      "front": "Laparoskopia w szczególnych grupach (WSES 2020)?",
+      "back": "Otyli (śmiertelność RR 0,19), starsi, ASA 3–4 (2B) i ciężarne (2B) – preferuj LA."
+    },
+    {
+      "front": "Płukanie czy odsysanie w powikłanym OZWR?",
+      "back": "Samo odsysanie (1B). Płukanie +7 min operacji, bez zmniejszenia IAA i SSI."
+    },
+    {
+      "front": "Zamknięcie kikuta wyrostka wg WSES 2020?",
+      "back": "Pętle/podwiązanie szwem lub klipsy polimerowe (1B); stapler – w powikłanym wg oceny chirurga. Proste podwiązanie zamiast wgłobienia (1A)."
+    },
+    {
+      "front": "Dreny po appendektomii z powodu powikłanego OZWR?",
+      "back": "Nie – u dorosłych (1B; dren wydłuża pobyt o ok. 2,17 dnia) i u dzieci (2C)."
+    },
+    {
+      "front": "Rana w appendektomii otwartej – jak zmniejszyć SSI?",
+      "back": "Pierścieniowa osłona rany (1B; RR 0,65, dwupierścieniowe RR 0,29); pierwotne zamknięcie skóry wchłanialnym szwem śródskórnym (2B)."
+    },
+    {
+      "front": "Preparowanie krezki wyrostka – zalecenie WSES 2020?",
+      "back": "Elektrokoagulacja jednobiegunowa i energia dwubiegunowa – najbardziej opłacalne (2B); inne urządzenia wg oceny chirurga."
+    }
+  ],
+  "gloss": {
+    "AAS": "Adult Appendicitis Score – skala ryzyka OZWR u dorosłych (≥ 16 pkt – duże, 11–15 – pośrednie, < 11 – małe).",
+    "QoE": "Jakość danych naukowych w systemie GRADE (wysoka, umiarkowana, niska, bardzo niska).",
+    "SoR": "Siła zalecenia w systemie GRADE (silna lub słaba).",
+    "IAA": "Ropień wewnątrzbrzuszny (ang. intra-abdominal abscess).",
+    "SSI": "Zakażenie miejsca operowanego (ang. surgical site infection).",
+    "SILA": "Appendektomia laparoskopowa z pojedynczego cięcia (ang. single-incision laparoscopic appendectomy).",
+    "CLA": "Klasyczna appendektomia laparoskopowa z trzech portów (ang. conventional laparoscopic appendectomy).",
+    "TULAA": "Przezpępkowa appendektomia wspomagana laparoskopowo – wyrostek wyciągany przez pępek i usuwany na zewnątrz.",
+    "ERAS": "Protokół szybkiego powrotu do zdrowia po operacji (ang. enhanced recovery after surgery).",
+    "WMD": "Ważona różnica średnich (ang. weighted mean difference).",
+    "HOL": "Klipsy polimerowe Hem-o-lok.",
+    "NSQIP": "Amerykański rejestr jakości chirurgii (National Surgical Quality Improvement Program).",
+    "ASA": "Klasyfikacja stanu ogólnego chorego przed znieczuleniem (American Society of Anesthesiologists), I–VI."
+  }
+}

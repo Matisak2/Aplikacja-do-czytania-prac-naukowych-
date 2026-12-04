@@ -1,0 +1,667 @@
+{
+  "id": "2026-12-04-ozwr-leczenie-zachowawcze-coccolini",
+  "date": "2026-12-04",
+  "kind": "podstawy",
+  "domain": "chirurgia",
+  "extra": "ostry-brzuch",
+  "minutes": 24,
+  "minutesFull": 41,
+  "long": false,
+  "lek": true,
+  "title": "Leczenie zachowawcze OZWR – niepowikłane, powikłane i u dzieci (przegląd)",
+  "titleOrig": "Conservative treatment of acute appendicitis",
+  "why": "Zebrane w jednym miejscu **wszystkie klasyczne badania** o antybiotyku zamiast operacji (Eriksson, Styrud, Hansson, Vons, metaanalizy, Cochrane) – z dawkami, odsetkami niepowodzeń i nawrotów. Do tego **powikłane OZWR** (ropień, naciek: metaanaliza Simillisa – leczenie zachowawcze z mniejszą liczbą powikłań) i **dzieci** (RCT Blakely’ego: przy perforacji bez ropnia lepsza wczesna appendektomia). Dobrze uzupełnia wytyczne WSES 2020 – pokazuje, skąd się wzięły ich zalecenia.",
+  "scope": {
+    "full": true,
+    "text": "Pełne tłumaczenie przeglądu (bez bibliografii i numerów odnośników), ze streszczeniem. W tekście głównym: powody leczenia zachowawczego, definicje, metaanalizy, kwestie wątpliwe, powikłane OZWR i dzieci. W rozwijanych omówieniach (z pełnym tłumaczeniem pod przyciskiem): historia, szczegółowe protokoły i wyniki 5 RCT u dorosłych, kohorta Di Saverio oraz protokoły badań APPAC i ASAA."
+  },
+  "readerNotes": [
+    "**Stan wiedzy z 2018 r.** Od tego czasu ukazały się m.in. wyniki APPAC (opisanego tu jako „w toku”), amerykańskiego badania CODA i wytyczne WSES 2020 (są w tym pakiecie). Liczby nawrotów i niepowodzeń z tego przeglądu to dane historyczne – aktualne zalecenia sprawdzaj w WSES.",
+    "**Badanie Malika i Bariego zostało wycofane** (autoplagiat), a mimo to wchodzi do metaanaliz Ansaloniego i Cochrane. Badanie Turhana też trudno uznać za RCT. Wnioski tych metaanaliz czytaj z tą poprawką.",
+    "**Liczby budzące wątpliwości w oryginale:** w przeglądzie Cochrane zwolnienie podano jako „OR 0,69 (95% CI −1,65 do 0,27)” – iloraz szans nie może mieć ujemnych granic przedziału, a przedział obejmuje wartość bez efektu, więc nie da się z tego wywnioskować „istotnie krótszego” zwolnienia. Podobnie „OR 6,72 (95% CI 0,08–12,99)” w metaanalizie Masona wygląda na błąd przepisania (przedział obejmuje 1, a p < 0,0001). „Krótsza hospitalizacja – OR 0,66 (0,44–0,87)” też jest raczej różnicą średnich niż ilorazem szans. Przetłumaczono dokładnie tak, jak w oryginale.",
+    "W metaanalizie Simillisa **OR < 1 oznacza mniej zdarzeń przy leczeniu zachowawczym** (np. powikłania OR 0,24) – tekst opisuje to poprawnie, ale łatwo pomylić kierunek. Wszystkie 17 włączonych badań było nierandomizowanych (16 retrospektywnych), więc grupy mogły różnić się ciężkością stanu.",
+    "Literówki i niejasności oryginału: „Hasson” (zamiast Hansson), „Kalingrad”, „Liu and Foggincluded”; w opisie Malika i Bariego urwane zdanie („cephalosporins and imidazole”); w opisie Liu i Fogga zdanie „u jednego chorego po appendektomii wystąpił nawrót” bez wyjaśnienia; protokół ASAA odsyła do części o populacji, której w przeglądzie nie ma. W akapicie o nawrotach „mniej niż 14%” autorzy podają 13,8% – to w praktyce ta sama wartość co w RCT.",
+    "Antybiotyki i dawki w badaniach (cefotaksym + tynidazol, ofloksacyna, ertapenem, lewofloksacyna) **nie są zaleceniami** – to protokoły badań. Empiryczne leczenie zakażeń wewnątrzbrzusznych dobiera się wg aktualnych rekomendacji i lokalnej oporności.",
+    "**Acta Biomedica** to mniejsze czasopismo włoskie, a numer był suplementem; przegląd jest narracyjny (bez systematycznego przeszukania i oceny jakości). Autorami są jednak znani chirurdzy urazowi i ratunkowi (m.in. współautorzy wytycznych WSES)."
+  ],
+  "source": {
+    "authors": "Federico Coccolini, Paola Fugazzola, Massimo Sartelli, Enrico Cicuttin, Maria Grazia Sibilla, Gioacchino Leandro, Gian Luigi De’ Angelis, Federica Gaiani, Francesco Di Mario, Matteo Tomasoni, Fausto Catena, Luca Ansaloni",
+    "journal": "Acta Biomedica",
+    "year": 2018,
+    "doi": "10.23750/abm.v89i9-S.7905",
+    "pmid": "30561405",
+    "pmcid": "PMC6502196",
+    "citation": "Coccolini F, Fugazzola P, Sartelli M, et al. Conservative treatment of acute appendicitis. Acta Biomed. 2018;89(9-S):119-134."
+  },
+  "license": {
+    "name": "CC BY-NC-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "changes": "Tłumaczenie na język polski (całość, bez bibliografii i numerów odnośników), streszczenie przetłumaczone z PubMed, skondensowane omówienia rozdziałów, dodane komentarze („Dlaczego warto”, „Czytaj krytycznie”, wnioski, praktyka, quiz, fiszki). Tłumaczenie udostępniane na tej samej licencji (CC BY-NC-SA 4.0)."
+  },
+  "blocks": [
+    {
+      "t": "h3",
+      "pl": "Streszczenie",
+      "en": "Abstract"
+    },
+    {
+      "t": "p",
+      "pl": "Chirurdzy od ponad 100 lat uważali OZWR za chorobę postępującą, prowadzącą do perforacji. W ostatnich dekadach teorie podważające tę koncepcję zyskały uwagę, zwłaszcza u dorosłych. Mimo to appendektomia z powodu OZWR pozostaje najczęstszym pilnym/nagłym zabiegiem chirurgicznym. Narasta liczba danych pokazujących zmianę praktyki klinicznej w kierunku leczenia nieoperacyjnego wielu przypadków OZWR – zarówno niepowikłanego, jak i powikłanego. Ten przegląd przedstawia wyniki piśmiennictwa dotyczące leczenia nieoperacyjnego OZWR niepowikłanego i powikłanego.",
+      "en": "Acute appendicitis has been considered by surgeons a progressive disease leading to perforation for more than 100 years. In the last decades the theories about this concept gained attention, especially in adults. However, appendectomy for acute appendicitis remains the most common urgent/emergent surgical procedure. At present, accumulating evidences are showing the changing in clinical practice towards the non-operative management of several cases of acute appendicitis either non-complicated or complicated. The present review aims to show the literature results regarding the non-operative management of acute appendicitis in non-complicated and in complicated cases."
+    },
+    {
+      "t": "more",
+      "title": "Historia: od Amyanda do leczenia zachowawczego",
+      "sum": "Pierwszy opis operacji OZWR: 1735 r., Claudius Amyand – wyrostek z perforacją w worku przepuklinowym 11-letniego chłopca (ropień otwarto, wypis po miesiącu, przepuklina nawróciła). Pierwsza appendektomia z powodu podejrzenia OZWR – Robert Lawson Tait, 1880 r.; McBurney – seria w 1889 r., 5 lat później opis cięcia (możliwe, że pierwszy był McArthur). Pierwsza appendektomia laparoskopowa – Karl Semm, 1980 r.; u dzieci – Ure i wsp., 1991 r. Wcześniej appendektomia otwarta była metodą z wyboru, a OZWR uważano za chorobę zawsze postępującą (w ostatniej dekadzie ten pogląd podważono, zwłaszcza u dorosłych).\n\nLeczenie zachowawcze: 1910 r. – mumia bizantyjska ze zrostami po przebytym pęknięciu wyrostka (Smith i Wood Jones); 1930 r. – algorytm Baileya; 1959 r. – Coldrey: 471 chorych na antybiotykach dożylnych, nawroty 48/470 (10,2%), 1 zgon, 9 drenaży ropnia, 48 późniejszych appendektomii. Seria chińska: 500 chorych, 425 leczonych zachowawczo (medycyna chińska, część z antybiotykiem), 7 nawrotów. Marynarka USA i radziecka flota rybacka: 252 chorych (1975–1987), 84,1% wyleczeń samym antybiotykiem; najlepiej przy leczeniu w ciągu 12 h (najlepiej 6 h) od objawów, z lekami przeciwhistaminowymi i rozkurczowymi. Wszystkie te prace opierały się na niepotwierdzonym rozpoznaniu i słabej obserwacji.",
+      "blocks": [
+        {
+          "t": "h",
+          "pl": "Historia",
+          "en": "Background"
+        },
+        {
+          "t": "p",
+          "pl": "Chirurdzy od ponad 100 lat uważali OZWR za chorobę postępującą, prowadzącą do perforacji. W ostatniej dekadzie teorie podważające tę koncepcję zyskały uwagę, zwłaszcza u dorosłych. Mimo to appendektomia z powodu OZWR pozostaje najczęstszym pilnym/nagłym zabiegiem chirurgicznym u dzieci. Pierwszy opis operacyjnego leczenia OZWR pochodzi z 1735 r., gdy Claudius Amyand leczył zapalnie zmieniony wyrostek w czasie operacji przepukliny u 11-letniego chłopca. Wyrostek z perforacją znajdował się w worku przepuklinowym. Ropień otwarto, chłopiec wyzdrowiał i został wypisany miesiąc po operacji. Niestety przepuklina nawróciła. Pierwszą opisaną appendektomię z powodu podejrzenia OZWR wykonał Szkot Robert Lawson Tait w 1880 r. Jego zabieg wyprzedził Charlesa McBurneya, który przedstawił pierwszą serię w 1889 r., oraz Abrahama Grovesa. Pięć lat później McBurney opublikował artykuł o zabiegu noszącym jego imię. Niektórzy autorzy sugerują jednak, że cięcie naprzemienne (ang. _grid-iron_) jako pierwszy wykonał Louis L. McArthur. Appendektomia otwarta z cięcia McBurneya pozostawała metodą z wyboru w leczeniu OZWR do 1980 r., gdy Karl Semm wykonał pierwszą appendektomię laparoskopową. Następnie Ure i wsp. opublikowali w 1991 r. pierwszą serię appendektomii laparoskopowych u dzieci.",
+          "en": "The acute appendicitis has been considered by surgeons a progressive disease leading to perforation for more than 100 years. In the last decade the theories challenging of this concept gained attention especially in adults. However appendectomy for acute appendicitis remains the most common urgent/emergent surgical procedure in children. The first report of operative treatment for AA has been reported in 1735 when Claudius Amyand treated an inflamed appendix during the course of a hernia operation in an 11-year-old boy. The perforated appendix was situated in the hernia sac. The abscess was opened, and the boy recovered and was discharged a month after the operation. Unfortunately, the hernia recurred. The first reported appendectomy for suspected AA was performed by the Scotsman Robert Lawson Tait in 1880. His intervention precedes Charles McBurney who presented his first series in 1889 and Abraham Groves. Five years later, McBurney published his article on the surgical procedure that bears his name. Some authors however suggested that the grid-iron incision was first performed by Louis L. McArthur. The open appendectomy through a McBurney incision remained the method of choice to treat AA until Karl Semm in 1980 performed the first laparoscopic appendectomy. Successively Ure et al. published in 1991 the first series of laparoscopic appendectomies in children."
+        },
+        {
+          "t": "h3",
+          "pl": "Leczenie zachowawcze OZWR na przestrzeni lat",
+          "en": "Conservative treatment of acute appendicitis during the years"
+        },
+        {
+          "t": "p",
+          "pl": "Szukając pierwszego przypadku nieoperacyjnego leczenia OZWR, można by powiedzieć, że jest ono tak stare jak człowiek. Pierwszy opis podejrzewanego samoistnego ustąpienia OZWR opublikowali w 1910 r. Smith i Wood Jones. Opisali młodą Nubijkę, u której wyrostek był przyczepiony grubym zrostem do lewej ściany miednicy, co sugerowało, że przeżyła pęknięcie wyrostka z wytworzeniem ropnia. Dziwaczne w tym opisie jest to, że w chwili rozpoznania była niewypatroszoną mumią z epoki bizantyjskiej. W 1930 r. Bailey zaproponował algorytm leczenia nieoperacyjnego, a w 1959 r. Coldrey jako pierwszy opisał dużą serię 471 chorych leczonych nieoperacyjnie antybiotykami dożylnymi. Odsetek nawrotów wyniósł 48/470 (10,2%); był 1 zgon, 9 chorych wymagało drenażu ropnia, a 48 – późniejszej appendektomii. Inna seria z Chin dotyczyła 500 chorych z klinicznym rozpoznaniem OZWR; 425 leczono zachowawczo tradycyjną medycyną chińską, a części podano antybiotyki. Opisano 7 nawrotów. Leczenie zachowawcze opisywali też lekarze służący na okrętach Marynarki Wojennej USA i na statkach radzieckiej floty rybackiej. Praca rosyjska to przegląd leczenia zachowawczego 252 chorych z OZWR na statkach kaliningradzkiego przemysłu rybnego w latach 1975–1987. Gurin i wsp. podali w tej serii odsetek wyleczeń 84,1% przy samych antybiotykach. Nie stwierdzili różnic wyników zależnie od objawów i wieku, ale sugerowali, że leczenie zachowawcze jest tym skuteczniejsze, im wcześniej się je zacznie – najskuteczniejsze było w ciągu 12 h od początku objawów, najlepiej w ciągu pierwszych 6 h. Najlepszy efekt uzyskiwano, łącząc wczesny antybiotyk z lekami przeciwhistaminowymi i rozkurczowymi. Wszystkie te badania dotyczyły jednak niepotwierdzonego rozpoznania i słabej obserwacji, dlatego nie zyskały większej uwagi.",
+          "en": "Searching for the first case of nonoperative treatment of AA, it could be suggested that it is as old as man itself. The first report of a suspected spontaneous resolution of AA was published in 1910 by Smith and Wood Jones. They described the case of a young Nubian woman where the appendix was found attached with a thick adhesive band to the left pelvic wall suggesting that she had survived appendiceal rupture with abscess formation. The bizarre aspect of the report is that at the time of diagnosis, she was an uneviscerated mummy from the Byzantine era. In 1930 Bailey proposed his non-operative treatment algorithm and in 1959 Coldrey described for the first time a large series of 471 patients treated non-operatively with intravenous antibiotics. The recurrence rate was 48/470 (10.2%) with 1 death, 9 patients requiring abscess drainage, and 48 cases requiring a subsequent appendectomy. Another series from China reported 500 patients with the clinical diagnosis of AA. Of these, 425 had conservative treatment with Chinese traditional medicine and antibiotics were given to some. 7 recurrences have been reported. Conservative treatment has also been reported from doctors in service aboard of the U.S. Navy and the Soviet fishing fleet ships. The Russian one is a review of conservative treatment in 252 patients with AA on vessels of the Kalingrad fishing industry from 1975 to 1987. In this series Gurin et al. reported a recovery rate of 84.1% with only the use of antibiotics. The authors found no difference in outcomes based on presenting symptoms or age, but they suggested that conservative treatment was as more effective as earlier it starts. In fact it showed to be most effective if administered within 12 h from symptom onset, ideally within the first 6 h. Moreover they reported the best effect when early intervention with antibiotics was combined with antihistamines and spasmolytics. All these aforementioned trials however dealed with a non-confirmed diagnosis, a poor follow-up. For these reasons these experiences did not receive much attention."
+        }
+      ],
+      "min": 3
+    },
+    {
+      "t": "h",
+      "pl": "Dlaczego leczyć OZWR zachowawczo?",
+      "en": "Reason for treating conservatively acute appendicitis"
+    },
+    {
+      "t": "p",
+      "pl": "Panuje opinia, że wyrostek robaczkowy nie pełni u człowieka istotnej funkcji. De Coppi i wsp. wykazali w 2006 r., że wyrostek potrafi wytwarzać mezenchymalne komórki macierzyste, które – zależnie od bodźca – różnicują się w osteoblasty, lipoblasty i mioblasty. Zasugerowali, że wyrostek może być rezerwuarem komórek macierzystych zdolnych do naprawy jelita przez całe życie. Z Karoliny Północnej ukazało się wiele prac na ten temat. Niektórzy autorzy sugerowali ponadto, że wyrostek może być rezerwuarem bakterii flory jelitowej, potrzebnym do ponownego zasiedlenia jelita po zakażeniach. Appendektomia – otwarta czy laparoskopowa – mimo postępów chirurgii i opieki nadal wiąże się z istotną chorobowością i śmiertelnością. Blomqvist i wsp. przeanalizowali szwedzką kohortę 117 424 chorych po appendektomii (1987–1996), oceniając śmiertelność 30-dniową. Stwierdzili 3,5-krotnie większą śmiertelność po operacji z powodu OZWR bez perforacji i 6,5-krotnie większą przy perforacji. U chorych wypisanych z rozpoznaniem niecharakterystycznego bólu brzucha śmiertelność po negatywnej appendektomii była zwiększona 9,1-krotnie. Tę śmiertelność tylko częściowo może tłumaczyć choroba podstawowa ukryta przez appendektomię. Również Flum i Koepsell stwierdzili trzykrotnie większą śmiertelność po negatywnej appendektomii niż po appendektomii z powodu OZWR. Różne badania opisują częstszą niedrożność jelita cienkiego (ang. _small bowel obstruction_, SBO) w latach po appendektomii. W 30-letniej obserwacji szwedzkiej SBO wystąpiła u 1,3% chorych po appendektomii wobec 0,2% w grupie kontrolnej. Inni podają częstość SBO po appendektomii 0,16–10,7%. Leung i wsp. podali niedawno częstość SBO po appendektomii 2,8%, a reoperacji z powodu SBO – 1,1% w 5-letniej obserwacji. Sakorafas i wsp. opisali niedawno mniejsze koszty, chorobowość i ból brzucha przy leczeniu nieoperacyjnym. Svensson i wsp. opisali, że ośrodki z restrykcyjnymi wskazaniami do eksploracji mają mniej chorych z OZWR bez perforacji niż ośrodki z aktywną postawą wobec eksploracji. Może to sugerować, że u wielu chorych OZWR potencjalnie ustąpiłoby samoistnie. Howie i wsp. opisali w 1964 r. szpital, w którym chorych z podejrzeniem OZWR przyjmowano na pięć oddziałów w ścisłej rotacji 24-godzinnej – trzy z postawą zachowawczą i dwa z aktywną postawą wobec eksploracji. Oddziały aktywne usuwały istotnie więcej zmienionych zapalnie wyrostków na oddział (72 vs 46; p < 0,0001), ale oddziały zachowawcze usuwały mniej prawidłowych wyrostków (16,7% wobec 34% na oddziałach radykalnych; p < 0,0001). Luckman w 1989 r. zasugerował, że OZWR z perforacją i bez perforacji mogą być dwiema odrębnymi jednostkami. Wreszcie metaanaliza Anderssona i wsp. wykazała, że częstość OZWR z perforacją nie korelowała z odsetkiem negatywnych appendektomii, natomiast częstość niepowikłanego OZWR korelowała wprost z odsetkiem negatywnych appendektomii i odwrotnie z trafnością diagnostyczną.",
+      "en": "It is general opinion that the appendix has no significant function in humans. De Coppi et al. in 2006 showed that the vermiform appendix was capable of producing mesenchymal stem cells. They found that appendix-derived mesenchymal stem cells are present in the vermiform appendix. These cells can differentiate into osteoblasts, lipoblasts, and myoblasts, depending on the stimulation. They suggested the possibility that vermiform appendix acts like a reservoir for stem cells capable of bowel repair trough life. From North Carolina many articles have been published on this topic. Some authors moreover suggested the possibility that appendix deserve as a reservoir for bacteria of the gut flora, and it is necessary to recolonize the bowel after bacterial infections. Appendectomy either open either laparoscopic is still associated with a significant morbidity and mortality despite advances in surgery and care. Blomqvist et al. analyzed a Swedish cohort of 117,424 patients who underwent appendectomy analyzing the 30-day postoperative mortality ratio. They reported a 3.5-fold excess mortality after surgical intervention for non-perforated appendicitis and a 6.5-fold excess mortality in perforated ones. In patients with a discharge diagnosis of nonspecific abdominal pain the mortality rate after negative appendectomy was increased by 9.1-fold. This mortality rate may only partially be explained by an underlying condition that was concealed by the appendectomy. Also Flum and Koepsell found a threefold increase in mortality after negative appendectomy compared with appendectomy for AA. Different studies reported an increased SBO (small bowel obstruction) rate in the years after appendectomy. During a 30-year follow a Swedish report showed that 1.3% of patients subjected to an appendectomy had a SBO compared with 0.2% of controls. Others have reported rates of SBO between 0.16 and 10.7% after appendectomy. Leung et al recently reported as the incidence of SBO after appendectomy at 2.8%, and the incidence of reoperation for SBO after appendectomy to be 1.1% during the 5-year follow-up. Sakorafas et al. recently reported reduced cost, morbidity, and abdominal pain associated with non-operative treatment. Svensson et al. described that centers with restrictive indications for exploration have fewer patients with non-perforated appendicitis, compared with centers with a more active attitude to exploration. This could suggest that many patients with AA would potentially have spontaneous resolution of their disease. The experience of a hospital in which patients with suspected appendicitis were admitted to five units on a strict 24-hours rotation, three with a conservative approach and two with an active approach to exploration by Howie et al. in 1964. On one hand the active units removed a significantly greater average number of inflamed appendices per unit (72 vs. 46, p<0.0001). On the other hand the conservative units removed fewer normal appendices (16.7 compared with 34% for the radical units, p<0.0001). Luckman in 1989 suggested that perforated and non-perforated appendicitis could be two separate entities. Lastly a meta-analysis by Andersson et al showed as the incidence of perforated appendicitis did not correlate with the rate of negative appendectomy and as a counterpart that the incidence of uncomplicated appendicitis correlated directly with the rate of negative appendectomy and inversely with diagnostic accuracy."
+    },
+    {
+      "t": "h",
+      "pl": "Niepowikłane OZWR",
+      "en": "Uncomplicated acute appendicitis"
+    },
+    {
+      "t": "h3",
+      "pl": "Definicja",
+      "en": "Definition:"
+    },
+    {
+      "t": "p",
+      "pl": "Niepowikłane OZWR definiuje się jako OZWR bez perforacji, ropnia okołowyrostkowego i guza zapalnego (nacieku).",
+      "en": "Uncomplicated appendicitis is defined as appendicitis without neither perforation nor appendiceal abscess nor mass formation."
+    },
+    {
+      "t": "h3",
+      "pl": "Dane z piśmiennictwa",
+      "en": "Literature evidence:"
+    },
+    {
+      "t": "p",
+      "pl": "Badania z randomizacją: na przestrzeni lat opublikowano wiele prospektywnych i retrospektywnych badań obserwacyjnych leczenia zachowawczego niepowikłanego OZWR. Ukazało się też kilka RCT, podnoszących poziom danych. Dlatego ten przegląd skupia się na danych wyższego poziomu.",
+      "en": "Randomized controlled trials: Many different prospective and retrospective observational trials comparing conservative treatment of uncomplicated AA have been published during the years. A few randomized controlled trials have also been published increasing the data level of evidence. For this reason the present review will focus on higher level of evidence data."
+    },
+    {
+      "t": "more",
+      "title": "Badania z randomizacją u dorosłych – protokoły i wyniki",
+      "sum": "**Eriksson i Granström (1995):** 40 chorych (OZWR w USG, wysokie WBC/CRP; 1 chory z antybiotyku wyłączony po operacji z powodu zapalenia otrzewnej). Antybiotyk: cefotaksym 2 g co 12 h + tynidazol 800 mg przez 2 dni, potem ofloksacyna 200 mg i tynidazol 500 mg 2 × dz. przez 8 dni. Wyniki: 1/20 niepowodzenie, 3/20 negatywne appendektomie, 7/19 nawrotów z operacją w ciągu roku; po antybiotyku szybszy spadek CRP, mniej morfiny i bólu. Mimo OZWR w USG u wszystkich – OZWR potwierdzone tylko u 17/20 operowanych.\n\n**Styrud i wsp.:** 252 mężczyzn 18–50 lat (CRP > 10 mg/l, bez cech perforacji; kobiet nie włączono z decyzji komisji etycznej), 128 antybiotyk / 124 appendektomia otwarta. Antybiotyk jak wyżej (doustnie przez 10 dni); bez poprawy w 24 h – operacja. Wyniki: 18/128 niepowodzeń, 4/124 negatywne appendektomie, 16/110 nawrotów w roku, 17 powikłań po operacji.\n\n**Hansson i wsp. (2009):** 369 chorych (202 antybiotyk / 167 operacja), ale zmiana grupy była dozwolona → zachowawczo 119, operacyjnie 250; przydział wg daty urodzenia. Cefotaksym 1 g 2 × dz. + metronidazol ≥ 24 h, potem cyprofloksacyna 500 mg 2 × dz. i metronidazol 400 mg 3 × dz. przez 10 dni. Wyniki: 11/119 wczesnych operacji, 27/250 negatywnych appendektomii, 15/108 nawrotów w roku; poważne powikłania 3 razy częstsze po operacji.\n\n**Vons i wsp. (2011):** 239 dorosłych z niepowikłanym OZWR w TK (120 antybiotyk / 119 operacja), otwarte RCT non-inferiority w 6 ośrodkach. Amoksycylina z klawulanianem 3 g/d (< 90 kg) lub 4 g/d (> 90 kg); brak poprawy po 48 h lub w 15. dniu – appendektomia. Główny punkt: zapalenie otrzewnej w 30 dni. Wyniki: 14 wczesnych niepowodzeń, 1/119 negatywna appendektomia; 30/120 operowanych w ciągu roku (26 z OZWR).\n\n**Malik i Bari:** 80 chorych (40/40) – artykuł **wycofany** w 2011 r. (duże części opublikowane wcześniej w innych badaniach). Podawane wyniki: wyleczenie bez poważnych powikłań w 2 tyg. 85,0% vs 92,5%, ból 23 h vs 21,3 h, pobyt 2,3 vs 1,2 dnia, 2/40 wczesnych niepowodzeń i 4/38 appendektomii w ciągu roku.",
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Pierwsze prospektywne badanie z randomizacją w OZWR przedstawiono w 1995 r.",
+          "en": "The first prospective randomized trial on acute appendicitis was presented in 1995."
+        },
+        {
+          "t": "p",
+          "pl": "**Eriksson i Granström** przydzielili losowo 40 chorych do operacji lub leczenia zachowawczego.",
+          "en": "Eriksson and Granström randomized 40 patients to either operation or conservative treatment."
+        },
+        {
+          "t": "p",
+          "pl": "Metody: randomizacja chorych przyjętych z wywiadem i objawami OZWR. USG i badania laboratoryjne – liczba leukocytów i CRP – do wskazania chorych z dużym prawdopodobieństwem OZWR.",
+          "en": "Methods: Randomization of patients admitted with history and clinical signs of acute appendicitis. Ultrasonography and laboratory tests: white blood cell count and C reactive protein to identify patients with a high probability for acute appendicitis."
+        },
+        {
+          "t": "p",
+          "pl": "Uczestnicy: chorzy z typowym wywiadem i objawami, dodatnim wynikiem USG oraz podwyższonymi leukocytami i CRP albo wysokim CRP lub leukocytozą w dwóch oznaczeniach w odstępie czterech godzin. Początkowo po 20 chorych w każdej grupie, ale u jednego chorego z grupy antybiotyku nasilił się ból brzucha i doszło do rozlanego zapalenia otrzewnej; został zoperowany, a jego dane pominięto.",
+          "en": "Participants: Patients with typical history and clinical signs, positive findings at ultrasound, and either increased white blood cell count and C reactive protein values or high C reactive protein or white blood cell count on two occasions within a four hour interval. Initial randomization of 20 patients in each group, but one patient from the antibiotic group developed increased abdominal pain and generalized peritonitis and had surgery, and subsequent data were discounted."
+        },
+        {
+          "t": "p",
+          "pl": "Interwencje: grupa zachowawcza otrzymywała cefotaksym 2 g co 12 h i tynidazol 800 mg przez dwa dni. Po dwóch dniach chorych wypisywano z doustnym ofloksacyną 200 mg dwa razy dziennie i tynidazolem 500 mg dwa razy dziennie przez osiem dni. W razie nasilenia bólu brzucha i rozlanego zapalenia otrzewnej chorych wyłączano z badania i operowano. W grupie operacyjnej antybiotyk przez 24 h podawano tylko przy perforacji jelita lub wylaniu treści do jamy brzusznej. Chorych wypisywano, gdy stan był zadowalający i/lub gdy chcieli wrócić do domu. Wszystkie preparaty zbadano histologicznie. Wszystkich chorych kontrolowano w 6., 10. i 30. dniu od przyjęcia: oznaczano leukocyty i CRP, oceniano i zapisywano ból i temperaturę. W 6. i 10. dniu badano brzuch i per rectum. W 30. dniu badano kał na toksynę _Clostridium difficile_. USG wykonywano w 10. i 30. dniu.",
+          "en": "Interventions: The conservative group underwent cefotaxime 2 g 12 hourly and tinidazole 800 mg for two days. Patients were discharged after two days with oral ofloxacin 200 mg twice daily and tinidazole 500 mg twice daily for eight days. Patients were excluded from the study in the event of increased abdominal pain and generalized peritonitis and this case they underwent surgical intervention. The surgery arm underwent antibiotics for 24 hours only in the event of bowel perforation or in cases of abdominal spillage. They were discharged when conditions were satisfactory and/or when patients wished to return home. Histology were obtained for all specimens. All patients were seen for a follow-up visit at 6th, 10th, and 30th day after admission and underwent blood tests for white blood cell count and C reactive protein, pain scores and temperature were evaluated and recorded. Abdominal and rectal examination were performed on days 6th and 10th. Stools were examined for Clostridium difficile toxin at day 30th. Ultrasonography was performed on days 10th and 30th."
+        },
+        {
+          "t": "p",
+          "pl": "Wyniki oceniane: ból (co sześć godzin w skali VAS), zużycie morfiny, leukocyty i temperatura, potwierdzenie rozpoznania w czasie operacji, czas hospitalizacji, zakażenie rany i nawrót OZWR.",
+          "en": "Outcomes: Pain scores (every six hours using a VAS), morphine consumption, white blood cell count and temperature, positive diagnosis at surgery, hospital stay, wound infection, and recurrent appendicitis were evaluated."
+        },
+        {
+          "t": "p",
+          "pl": "Wyniki: 1 z 20 chorych wymagał operacji z powodu niepowodzenia leczenia zachowawczego, 3 z 20 appendektomii były negatywne, a u 7 z 19 chorych leczonych zachowawczo w ciągu roku wystąpił nawrót objawów i operacja. Chorzy leczeni nieoperacyjnie mieli szybszy spadek CRP, mniejsze zużycie morfiny i mniejszy ból niż operowani od razu. Autorzy podają, że do badania włączono 40 z 45 kolejnych chorych (27 mężczyzn i 13 kobiet w wieku 18–75 lat), a tylko 5 odmówiło. W grupie operacyjnej dwoje miało zapalenie węzłów chłonnych krezki, a jeden – zapalenie jelit wywołane przez _Campylobacter_. Wszyscy chorzy mieli OZWR rozpoznane w USG, mimo to OZWR miało tylko 17 z 20 operowanych.",
+          "en": "Results: One out of 20 patients needed operation due to failure of conservative treatment, 3 out of 20 appendectomies were negative and 7 out of 19 patients treated conservatively had recurrence of symptoms and surgical intervention within 1 year. Non-operatively treated patients had a faster decrease of C-reactive protein, a lower morphine consumption, and a lower pain score compared with the patients who underwent initial operation. The authors state that 40 out of 45 consecutive patients (27 men and 13 women between 18 and 75 years of age) were included in the trial, and only 5 declined participation. In the surgery group, two had mesenteric lymphadenitis and one had Campylobacter enteritis. All patients in this trial had an ultrasound diagnosis of appendicitis but, despite this 17 out of 20 patients who underwent operation had AA."
+        },
+        {
+          "t": "p",
+          "pl": "**Styrud i wsp.** przydzielili losowo 252 mężczyzn: 128 do leczenia zachowawczego i 124 do appendektomii otwartej.",
+          "en": "Styrud et al. randomized 252 men: 128 to conservative treatment and 124 to open appendectomy."
+        },
+        {
+          "t": "p",
+          "pl": "Metody: losowy przydział do operacji lub antybiotyku. Chorych kontrolowano pod koniec 1. i 6. tygodnia oraz po roku.",
+          "en": "Methods: Patients were randomized to either surgery or antibiotic treatment. Patients were monitored at the end of the first and sixth week and of the first year."
+        },
+        {
+          "t": "p",
+          "pl": "Uczestnicy: mężczyźni w wieku 18–50 lat przyjęci do sześciu szpitali. Kobiet nie włączano z decyzji lokalnej komisji etycznej. Wszyscy chorzy z podejrzeniem OZWR, CRP > 10 mg/l i bez klinicznych cech perforacji.",
+          "en": "Participants: Male patients, between 18 and 50 years of age, admitted to six different hospitals. No women were enrolled by decision of the local ethics committee. All patients with suspected appendicitis with a C-reactive protein concentration >10 mg/L and with no clinical signs of perforation."
+        },
+        {
+          "t": "p",
+          "pl": "Interwencje: grupa antybiotyku otrzymywała dożylnie cefotaksym 2 g co 12 h i tynidazol 800 mg na dobę przez dwa dni. Po dwóch dniach chorych wypisywano z doustną ofloksacyną 200 mg i tynidazolem 500 mg dwa razy dziennie przez 10 dni. Jeśli objawy nie ustąpiły w ciągu pierwszych 24 h, wykonywano appendektomię. Wszystkich chorych leczonych zachowawczo z podejrzeniem nawrotu operowano. Chorych z grupy operacyjnej operowano metodą otwartą lub laparoskopową wg uznania chirurga. Wszystkie preparaty badano histologicznie.",
+          "en": "Interventions: The antibiotics arm underwent intravenous cefotaxime 2 g 12 hourly and tinidazole 800 mg daily for two days. Patients were discharged after two days with oral ofloxacin 200 mg and tinidazole 500 mg twice daily for 10 days. If symptoms didn’t improve within first the 24 hours, appendectomy was performed. All conservatively treated patients with a suspected recurrence of appendicitis underwent surgery. Patients randomized to surgery had open or laparoscopic operations at the surgeon’s discretion. All removed specimens were sent for histology."
+        },
+        {
+          "t": "p",
+          "pl": "Wyniki oceniane: czas hospitalizacji, zwolnienie lekarskie, rozpoznanie w czasie operacji, nawroty i powikłania.",
+          "en": "Outcomes: Hospital stay, sick leave, diagnosis at operation, recurrences, and complications were evaluated."
+        },
+        {
+          "t": "p",
+          "pl": "Wyniki: spośród 128 chorych leczonych nieoperacyjnie 18 wymagało operacji z powodu niepowodzenia antybiotykoterapii. Spośród 124 appendektomii 4 były negatywne. U 16 ze 110 chorych leczonych zachowawczo w ciągu roku wystąpił nawrót. W grupie appendektomii otwartej powikłania wystąpiły u 17 chorych.",
+          "en": "Results: Of the 128 patients treated non-operatively 18 required operation due to failure of antibiotic therapy. Of the 124 appendectomies, 4 were negative. 16 out of 110 conservatively treated patients had a recurrence within 1 year. 17 patients experienced complications in the open appendectomy group."
+        },
+        {
+          "t": "p",
+          "pl": "W 2009 r. **Hansson i wsp.** opublikowali duże badanie z randomizacją 369 chorych: 202 przydzielono do leczenia zachowawczego, a 167 do operacji. Protokół dopuszczał zmianę grupy po randomizacji, ale przed rozpoczęciem leczenia. Dlatego zachowawczo leczono 119 chorych, a operowano 250.",
+          "en": "In 2009, Hansson et al. in a large randomized trial published the results of 369 patients where 202 were randomized to conservative treatment and 167 to surgical intervention. The trial protocol accepted a crossover after randomization, but before initiation of treatment. For this reason 119 patients were treated conservatively and 250 were operated."
+        },
+        {
+          "t": "p",
+          "pl": "Metody: w badaniu uczestniczyły trzy ośrodki; jeden szpital włączał chorych do kohorty referencyjnej, a dwa pozostałe – do grup badanej i kontrolnej. Przydział odbywał się wg daty urodzenia. Po miesiącu i po 12 miesiącach do wszystkich chorych wysłano ankietę; z tymi, którzy nie odpowiedzieli, kontaktowano się telefonicznie.",
+          "en": "Methods: Three centers participated to the study; one hospital enrolled patients to be used as a reference cohort for comparison and the other two centers enrolled patients into the study and control arms. Allocation were done by date of birth. Questionnaire was sent to all patients after one and 12 months. All patients who didn’t answer to the questionnaire were contacted by telephone."
+        },
+        {
+          "t": "p",
+          "pl": "Uczestnicy: włączano chorych z dodatnim wywiadem, objawami klinicznymi, wynikami badań laboratoryjnych, a w części przypadków – USG, TK i badaniem ginekologicznym.",
+          "en": "Participants: Patients were enrolled if they had positive history, clinical signs, laboratory tests, and, in some cases, ultrasonography, computed tomography, and gynecological examination."
+        },
+        {
+          "t": "p",
+          "pl": "Interwencje: grupa zachowawcza otrzymywała dożylnie cefotaksym 1 g dwa razy dziennie i metronidazol przez co najmniej 24 h. Chorych z poprawą wypisywano 24 h później z doustną cyprofloksacyną 500 mg dwa razy dziennie i metronidazolem 400 mg trzy razy dziennie przez 10 dni. Bez poprawy przedłużano leczenie dożylne. Grupa operacyjna przechodziła appendektomię otwartą lub laparoskopową z jednorazową profilaktyką antybiotykową i antybiotykoterapią pooperacyjną, gdy wyrostek był zgorzelinowy lub z perforacją. Wszystkie preparaty badano histologicznie.",
+          "en": "Interventions: The conservative treatment arm underwent intravenous cefotaxime 1 g twice daily and metronidazole for at least 24 hours. Patients who improved were discharged 24 hours later with oral ciprofloxacin 500 mg twice a day and metronidazole 400 mg three times a day for 10 days. If there was no improvement the intravenous treatment was prolonged. The surgery arm underwent open or laparoscopic appendectomy with a single dose antibiotic prophylaxis, and postoperative antibiotic treatment when the appendix was gangrenous or perforated. All specimens were sent for histological examination."
+        },
+        {
+          "t": "p",
+          "pl": "Wyniki oceniane: skuteczność leczenia, powikłania, nawroty i reoperacje, czas antybiotykoterapii, ból brzucha po wypisie, czas hospitalizacji i zwolnienia. Ponadto analizowano całkowity koszt pierwszej hospitalizacji każdego chorego.",
+          "en": "Outcomes: Treatment efficacy, complications, recurrences and reoperations, length of antibiotic treatment, abdominal pain after discharge from hospital, length of hospital stay, and sick leave were evaluated. Moreover the total costs for the primary hospital stay were analyzed for each patient."
+        },
+        {
+          "t": "p",
+          "pl": "Wyniki: w analizie zgodnej z protokołem 11 ze 119 chorych z grupy zachowawczej wymagało wczesnej operacji, 27 z 250 appendektomii było negatywnych, a u 15 ze 108 chorych leczonych zachowawczo w ciągu roku wystąpił nawrót. Poważne powikłania były trzy razy częstsze w grupie operacyjnej.",
+          "en": "Results: Based on per-protocol analysis, 11 out of 119 patients in the conservative treatment arm needed early operation, 27 out of the 250 appendectomies were negative, and 15 out of the 108 conservatively treated patients had a recurrence within 1 year. Serious complications rate were three times more frequent in the surgery arm."
+        },
+        {
+          "t": "p",
+          "pl": "W 2011 r. **Vons i wsp.** opublikowali wyniki badania z randomizacją, w którym 239 dorosłych przydzielono losowo: 120 do leczenia zachowawczego i 119 do operacji.",
+          "en": "In 2011, a Vons et al. published the results of a randomized trial in which 239 adult patients were randomly assigned 120 to conservative treatment and 119 to surgical intervention."
+        },
+        {
+          "t": "p",
+          "pl": "Metody: otwarte RCT typu non-inferiority w sześciu ośrodkach akademickich. Chorych w obu grupach oceniano dwa razy dziennie po przyjęciu i wypisywano po ustąpieniu bólu, gorączki i objawów ze strony przewodu pokarmowego. Wszystkich chorych kontrolowano w 15., 30., 90., 180. i 360. dniu.",
+          "en": "Methods: The study is an open label, non-inferiority, randomized controlled trial to which participated six academic centers. Patients in both treatment groups were assessed twice a day after admission and were discharged after resolution of pain, fever, and any digestive symptoms. All patients were seen on days 15th, 30th, 90th, 180th, and 360th."
+        },
+        {
+          "t": "p",
+          "pl": "Uczestnicy: dorośli powyżej 18 lat z podejrzeniem OZWR i niepowikłanym OZWR rozpoznanym w tomografii komputerowej (TK), przydzielani losowo do appendektomii lub antybiotyku. Nie włączano chorych uczulonych na antybiotyki lub jod, przyjmujących antybiotyki przed przyjęciem, leczonych steroidami lub antykoagulantami, z nieswoistym zapaleniem jelit w wywiadzie, ciężarnych, z kreatyniną ≥ 200 μmol/l oraz niezdolnych do zrozumienia protokołu lub formularza zgody.",
+          "en": "Participants: All included patients were adults over 18 years with suspected AA, who had diagnosis of uncomplicated appendicitis by computed tomography (CT). Included patients were randomized to appendectomy or antibiotic treatment. Patients who were allergic to antibiotics or iodine, had been on antibiotics before admission, were receiving steroid or anticoagulants, had a history of inflammatory bowel disease, were pregnant, had blood creatinine of ≥200 μmol/L, or were unable to understand the protocol or consent form were not included into the study."
+        },
+        {
+          "t": "p",
+          "pl": "Interwencje: grupa antybiotyku otrzymywała dożylnie lub doustnie amoksycylinę z kwasem klawulanowym (3 g na dobę przy masie ciała < 90 kg lub 4 g przy > 90 kg) przez 48 h. Jeśli objawy nie ustąpiły po 48 h, wykonywano appendektomię. Chorych wypisywano z antybiotykiem i kontrolowano w 8. dniu, czy objawy ustąpiły. TK wykonywano przy utrzymującym się bólu lub gorączce albo podejrzeniu konieczności appendektomii; w przeciwnym razie antybiotyk kontynuowano przez kolejne 8 dni. Jeśli objawy utrzymywały się w 15. dniu, wykonywano appendektomię. Grupa operacyjna przechodziła appendektomię otwartą lub laparoskopową. Amoksycylinę z kwasem klawulanowym 2 g podawano przy indukcji znieczulenia ogólnego. Antybiotyki po operacji podawano tylko w powikłanym OZWR. Wszystkie preparaty badano histologicznie.",
+          "en": "Interventions: The patients included into the antibiotics arm underwent intravenous or oral amoxicillin plus clavulanic acid (3 g per day if <90 kg or 4 g for patients >90 kg) for 48 hours. If there was no resolution of symptoms after 48 hours patients underwent appendectomy. Patients were discharged with antibiotics and reviewed on day 8^th^ if there was resolution of the symptoms. CT was done in presence of persistent pain or fever or if there was a suspicion for the necessity of appendectomy. If not, antibiotics continued for another 8 days. If symptoms persisted on day 15th, appendectomy was done. Patients enrolled in the surgery arm underwent open or laparoscopic appendectomy. Amoxicillin plus clavulanic acid 2 g was administered at the time of induction of general anesthesia. Antibiotics were given postoperatively only if the appendicitis was complicated. Histology was obtained for all specimens."
+        },
+        {
+          "t": "p",
+          "pl": "Wyniki oceniane: głównym punktem końcowym było zapalenie otrzewnej w ciągu 30 dni od rozpoczęcia leczenia, rozpoznane w czasie appendektomii lub po operacji w TK. Drugorzędowe punkty końcowe: liczba dni z bólem ≥ 4 w skali VAS po leczeniu, czas pobytu, absencja w pracy, częstość powikłań innych niż zapalenie otrzewnej w ciągu roku oraz nawrót OZWR po antybiotykoterapii (appendektomia między 30. dniem a rokiem obserwacji z potwierdzonym OZWR).",
+          "en": "Outcomes: The primary endpoints was: occurrence of peritonitis within 30 days of initial treatment, diagnosed either at appendectomy or postoperatively by CT. The secondary endpoints were number of days with a post-intervention VAS pain score ≥4, length of stay, absence from work, incidence of complications other than peritonitis within one year, and recurrence of appendicitis after antibiotic treatment (considered as appendectomy done between 30 days and one year of follow-up, with a confirmed diagnosis of AA)."
+        },
+        {
+          "t": "p",
+          "pl": "Wyniki: 14 wczesnych niepowodzeń i tylko 1 negatywna appendektomia na 119. Spośród 120 chorych z grupy zachowawczej 30 operowano w ciągu pierwszego roku, a 26 z nich miało OZWR.",
+          "en": "Results: There were 14 early failures and only 1 out of 119 negative appendectomy. Of 120 patients enrolled into the conservative treatment group 30 had an operation within the first year and 26 had appendicitis."
+        },
+        {
+          "t": "p",
+          "pl": "**Malik i Bari** opublikowali badanie, w którym 80 chorych przydzielono losowo: 40 do leczenia zachowawczego i 40 do operacji. **Artykuł wycofano** z „Journal of Gastrointestinal Surgery” w 2011 r. Redakcja stwierdziła, że znaczne części artykułu opublikowano wcześniej w innych badaniach.",
+          "en": "Malik and Bari published a trial where 80 patients were randomized 40 to conservative treatment and 40 to surgical intervention. This article was retracted from the Journal of Gastrointestinal Surgery in 2011. The editors state that significant portions of the article were published earlier in other studies."
+        },
+        {
+          "t": "p",
+          "pl": "Metody: jednoośrodkowe RCT. W obserwacji chorych oceniano w 7., 12. i 30. dniu: pobierano krew (leukocyty i CRP), oceniano ból (VAS) i temperaturę w jamie ustnej. Chorych z nawrotem OZWR w ciągu roku przyjmowano ponownie.",
+          "en": "Methods: This is a monocentric randomized controlled trial. Patients were evaluated during the follow-up at the 7th, 12th, 30th day, blood sample (WBC and CRP levels), pain (VAS) and oral temperature was registered. Patient with recurrent appendicitis within one year were readmitted."
+        },
+        {
+          "t": "p",
+          "pl": "Interwencje: grupa zachowawcza otrzymywała dożylnie cyprofloksacynę 500 mg co 12 h i metronidazol 500 mg dożylnie co 8 h przez 2 dni. Po wypisie podawano przez 7 dni doustnie cyprofloksacynę 500 mg dwa razy dziennie i tynidazol 600 mg dwa razy dziennie. Grupa operacyjna otrzymywała przedoperacyjną profilaktykę cefalosporyną i tynidazolem, przedłużaną do 48 h przy perforacji jelita lub wylaniu treści do jamy brzusznej. [W oryginale tu urwany fragment: „cephalosporins and imidazole”.] U każdego chorego ból oceniano co 6 godzin w skali VAS, a temperaturę w jamie ustnej mierzono dwa razy dziennie. Wszystkie preparaty badano histologicznie. Chorych z obu grup wypisywano, gdy stan był zadowalający.",
+          "en": "Interventions: The patients enrolled to conservative treatment arm underwent intravenous ciprofloxacin 500 mg every 12 h and 500 mg of metronidazole administered intravenously every 8 h for a period of 2 days. After the discharge were administered a 7-day oral therapy with 500 mg of ciprofloxacin twice a day, and 600 mg of tinidazole twice a day. Patients randomized to the surgery arm received a preoperative antibiotic prophylaxis with cephalosporin and tinidazole that was protracted for 48 hours in the event of bowel perforation or abdominal spillage. cephalosporins and imidazole. For each patient the pain was registered every 6 hours using VAS and oral temperature was measured twice daily. Histology was obtained for all specimens. Patients from both groups were discharged once conditions were satisfactory."
+        },
+        {
+          "t": "p",
+          "pl": "Wyniki oceniane: czas hospitalizacji, powikłania, ból, zużycie leków przeciwbólowych, laboratoryjne wykładniki zapalenia i temperatura ciała.",
+          "en": "Outcomes: hospital stay, complications, pain, analgesic consumption, inflammatory laboratory tests, and body temperature were evaluated."
+        },
+        {
+          "t": "p",
+          "pl": "Wyniki: w ciągu dwóch tygodni bez poważnych powikłań wyleczono 85,0% chorych w grupie zachowawczej i 92,5% w grupie operacyjnej. Średni czas bólu wynosił 23 h w grupie antybiotyku i 21,3 h w grupie operacyjnej. Średni pobyt w szpitalu – 2,3 dnia w grupie antybiotyku i 1,2 dnia w grupie operacyjnej. U 2 z 40 chorych z grupy zachowawczej leczenie zawiodło i operowano ich w czasie pierwszej hospitalizacji, a 4 z pozostałych 38 przeszło appendektomię w ciągu pierwszego roku.",
+          "en": "Results: In the conservative treatment group the 85.0% and in the surgical treatment group 92.5% patients were successfully cured within two weeks without major complications. The mean duration of pain was 23 hours in antibiotic arm and 21.3 hours in surgery arm. The mean hospital stay was 2.3 days in antibiotic arm and 1.2 days in surgery arm. 2 out of 40 patients in the conservative treatment arm failed and undergone surgery during the first admission and 4 out of the remaining 38 undergone appendectomy during the first year."
+        }
+      ],
+      "min": 10
+    },
+    {
+      "t": "h3",
+      "pl": "Przeglądy systematyczne i metaanalizy",
+      "en": "Systematic reviews and meta-analyses:"
+    },
+    {
+      "t": "p",
+      "pl": "Opublikowano kilka przeglądów systematycznych z metaanalizą porównujących leczenie zachowawcze i operacyjne OZWR.",
+      "en": "There are several systematic reviews with meta-analysis published about the comparison between conservative and surgical treatment of AA."
+    },
+    {
+      "t": "p",
+      "pl": "**Varadhan i wsp.** przeanalizowali trzy badania. Wykazali tendencję do mniejszego ryzyka powikłań w grupie antybiotyku [RR (95% CI): 0,43 (0,16; 1,18); p = 0,10] bez wydłużenia hospitalizacji [różnica średnich (odwrotność wariancji, efekty losowe, 95% CI): 0,11 (−0,22; 0,43); p = 0,53]. W ich analizie do grupy antybiotyku przydzielono 350 chorych; 68% (238) wyleczono samym antybiotykiem, a 15% (38) przyjęto ponownie. Pozostałych 112 chorych (32%) przydzielonych do leczenia zachowawczego przeszło do grupy operacyjnej. Po roku 200 chorych z grupy zachowawczej pozostawało bez objawów. Autorzy wnioskowali, że „choć antybiotyki mogą być leczeniem pierwotnym u wybranych chorych z podejrzeniem niepowikłanego OZWR, obecnie raczej nie zastąpią appendektomii”.",
+      "en": "Varadhan et al analyzed three trials. Their analysis showed a trend toward a reduced risk of complications in the antibiotic-treated group [RR (95%CI): 0.43 (0.16, 1.18) p=0.10], without prolonging the length of hospital stay [mean difference (inverse variance, random, 95% CI): 0.11 (-0.22, 0.43) p=0.53]. In their analysis 350 patients were randomized to the antibiotic group, among them the 68% (238 patients) were treated successfully with antibiotics alone and the 15% (38 patients) were readmitted. The remaining 112 patients (32%) who were randomized to conservative treatment crossed over to surgery. At 1 year follow-up analysis, 200 patients in the conservative treatment group remained asymptomatic. Authors concluded that “that although antibiotics may be used as primary treatment for selected patients with suspected uncomplicated appendicitis, this is unlikely to supersede appendectomy at present”."
+    },
+    {
+      "t": "p",
+      "pl": "**Ansaloni i wsp.** włączyli cztery badania, w tym omówione badanie Malika i Bariego. Skuteczność była istotnie większa przy operacji (OR = 6,01; 95% CI 4,27–8,46). Nie stwierdzono różnic w liczbie wyrostków z perforacją (OR = 0,73; 95% CI 0,29–1,84) i chorych leczonych antybiotykami (OR = 0,04; 95% CI 0,00–3,27). Powikłania były istotnie częstsze przy operacji (OR = 1,92; 95% CI 1,30–2,85). Wnioskowali, że „choć podejście nieoperacyjne w OZWR może zmniejszyć odsetek powikłań, mniejsza skuteczność uniemożliwia uznanie antybiotykoterapii za realną alternatywę operacji”.",
+      "en": "Ansaloni et al. included four trials in their study, including the discussed Malik and Bari’s trial. Efficacy was significantly higher for surgery (OR=6.01, 95% CI=4.27-8.46). No differences were found in the numbers of perforated appendix (OR=0.73, 95% CI=0.29-1.84) and patients treated with antibiotics (OR=0.04, 95% CI=0.00-3.27). Complication rates were significantly higher for surgery (OR=1.92, 95% CI=1.30-2.85). They conclude that “although a nonsurgical approach in AA can reduce the complications rate, the lower efficacy prevents antibiotic treatment from being a viable alternative to surgery”."
+    },
+    {
+      "t": "p",
+      "pl": "**Liu i Fogg** włączyli do metaanalizy sześć badań. Stwierdzili odsetek niepowodzeń leczenia nieoperacyjnego 6,9% i nawrotów 14,2%. Wnioskowali, że leczenie OZWR antybiotykami wydaje się bezpieczne. U jednego chorego po appendektomii wystąpił nawrót [tak w oryginale]. Prawidłowy wyrostek stwierdzono u 7,3% chorych operowanych. Powikłania były rzadsze przy antybiotyku niż przy appendektomii (OR 0,31; 95% CI 0,19–0,49; p < 0,05).",
+      "en": "Liu and Foggincluded six trials in their meta-analysis. They found a non-operative management failure rate of 6.9% and a 14.2% recurrence rate. They conclude that appears to be safe to treat AA with antibiotics. One appendectomy patient had a recurrence. A normal appendix was found in 7.3% of patients at appendectomy. Complications rate was lower with antibiotic treatment than with appendectomy (OR 0.31; 95% CI 0.19-0.49, p<0.05)."
+    },
+    {
+      "t": "p",
+      "pl": "**Przegląd Cochrane** opublikowano w grudniu 2011 r. Autorzy włączyli pięć badań, wykluczając badanie Hanssona i wsp. jako niskiej jakości – głównie z powodu zmiany grup zależnej od preferencji chorego lub chirurga. Włączono badania Malika i Bariego oraz Turhana i wsp. Trzeba zaznaczyć, że badanie Turhana trudno uznać za prawdziwe badanie z randomizacją.",
+      "en": "The Cochrane collaboration published its review in December 2011. The authors included five trials excluding the Hansson et al. trial as it was considered a low quality trial. The primary reason was the cross-over between the groups driven by patient or surgeon preference. Malik and Bari and Turhan et al trials were included in the review. It should be mentioned that the Turhan et al trial is difficult to be considered a real randomized trial."
+    },
+    {
+      "t": "p",
+      "pl": "Autorzy stwierdzili, że w ciągu dwóch tygodni skutecznie wyleczono, bez poważnych powikłań (w tym nawrotu) w pierwszym roku, 73,4% (95% CI 62,7–81,9) chorych leczonych zachowawczo i 97,4% (95% CI 94,4–98,8) operowanych. Chorzy operowani mieli krótszą hospitalizację – OR 0,66 (95% CI 0,44–0,87). Natomiast zwolnienie lekarskie było istotnie krótsze u leczonych antybiotykami – OR 0,69 (95% CI −1,65 do 0,27). Autorzy wnioskowali, że appendektomia pozostaje złotym standardem, choć początkowa antybiotykoterapia nie była gorsza od operacji przy 20% marginesie non-inferiority.",
+      "en": "Authors found that the 73.4% (95% CI 62.7 and 81.9) of patients who underwent conservative treatment and the 97.4% (95% CI 94.4 and 98.8) of patients who underwent surgical intervention were successfully treated within two weeks and had no major complications (including recurrence) within the first year. Patients who undergone surgical intervention experienced a shorter hospital admission OR 0.66 (95% CI 0.44 to 0.87). However the duration of sick leave periods is significantly shorter in patients treated with antibiotics with an OR of 0,69 (95%CI -1.65 to 0.27). The authors concluded that appendectomy remains the gold standard, as a counterpart initial antibiotic therapy was not inferior to operation based on a 20% non-inferiority margin."
+    },
+    {
+      "t": "p",
+      "pl": "**Fitzmaurice i wsp.** opublikowali przegląd systematyczny, oceniający dane podważające początkową operację jako złoty standard leczenia OZWR u dorosłych. W piśmiennictwie znaleźli 13 badań (1999–2009), w większości niskiego poziomu. Włączyli cztery RCT. Nie znaleźli wystarczających danych, by podważyć początkową operację jako złoty standard u dorosłych.",
+      "en": "Fitzmaurice et al. published their systematic review with the aim to evaluate the evidence to challenge initial operation as the gold standard treatment for AA in adults. By searching in the literature they found 13 trials. Most of them were considered of low level of evidence. They included four randomized controlled trials. Fitzmaurice et al did not find enough evidence to challenge initial operation as the gold standard treatment for AA in adults."
+    },
+    {
+      "t": "p",
+      "pl": "**Mason i wsp.** opublikowali metaanalizę pięciu RCT. Już w 2008 r. Mason opublikował przegląd popierający leczenie zachowawcze OZWR, wskazujący, że wielu leczonych (do 70%) nie będzie wymagać operacji. Ta metaanaliza ponownie oceniła dane, uwzględniając konieczność zaślepionej oceny wyników. Autorzy uznali, że najważniejszym czynnikiem przy wyborze antybiotykoterapii OZWR jest bezpieczeństwo leczenia. Podkreślili mniejszy odsetek powikłań przy antybiotykach (OR 0,54; 95% CI 0,37–0,78; p = 0,001). Chorzy leczeni antybiotykami mieli krótsze zwolnienie/niezdolność (SMD −0,19; 95% CI −0,33 do −0,06; p = 0,005) i mniejsze zużycie leków przeciwbólowych (SMD −1,55; 95% CI −1,96 do −1,14; p < 0,0001). Odsetek niepowodzeń był większy przy leczeniu zachowawczym (OR 6,72; 95% CI 0,08–12,99; p < 0,0001). Autorzy wnioskowali, że „leczenie zachowawcze wiąże się z mniejszą liczbą powikłań, lepszą kontrolą bólu i krótszym zwolnieniem, ale ma mniejszą skuteczność z powodu dużego odsetka nawrotów”.",
+      "en": "Mason et al. published their meta-analysis of five randomized trials. In 2008 Mason has already published a review supporting the conservative treatment of AA showing as many of the treated patients (up to 70%) would not require surgical intervention. The aforementioned meta-analysis revaluate the evidence of the necessity of a blind assessment of the outcome. Authors proposed as the most important factor is the choice of treating AA with antibiotic is the safety of treatment. They focused on the lower complication rate of patients treated with antibiotics with an OR of 0.54 (95% CI 0.37-0.78, p=0.001). Patients treated with antibiotics experienced a reduction in sick leave/disability SMD -0.19 (95% CI -0.33, -0.06, p=0.005) and in pain medication utilization SMD -1.55 (95% CI -1.96, -1.14, p<0.0001). The failure rate is higher in conservative treatment with an OR of 6.72 (95% CI 0.08, 12.99, p<0.0001). Author conclude that “the conservative treatment is associated to fewer complication, better pain control and shorter sick leave disease, but has inferior efficacy because of the high rate of recurrence”."
+    },
+    {
+      "t": "p",
+      "pl": "**Varadhan i wsp.** opublikowali metaanalizę jako aktualizację wcześniejszego przeglądu. Wykluczyli badania Malika i Bariego oraz Turhana i wsp., a dane Hanssona [w oryginale „Hasson”] włączyli w analizie zgodnej z zamiarem leczenia, z pominięciem chorych zmieniających grupę. Wykazali, że leczenie nieoperacyjne wiązało się z istotnie mniejszą liczbą powikłań (RR 0,69; 95% CI 0,54–0,89; p = 0,004). Analiza drugorzędowa, wykluczająca chorych z badania Hanssona zmieniających grupę po randomizacji, potwierdziła zmniejszenie ryzyka względnego (RR 0,61; 95% CI 0,40–0,92; p = 0,02). Nie stwierdzono różnic w czasie hospitalizacji ani w częstości powikłanego OZWR. To jedyna z opublikowanych metaanaliz z wnioskiem: „Antybiotyki są skuteczne i bezpieczne jako leczenie pierwotne chorych z niepowikłanym OZWR. Początkowa antybiotykoterapia zasługuje na rozważenie jako pierwotna opcja leczenia wczesnego niepowikłanego OZWR”.",
+      "en": "Varadhan et al published their meta-analysis as an update to their previous review. They excluded the trial by Malik and Bari and Turhan et al included on an intention to treat basis data by Hasson et al. excluding the cross-over of patients. They showed as non operative management was associated with a significantly lower complication rate (RR 0.69; 95% CI 0.54-0.89; P=0.004). A secondary analysis, excluding the crossover of patients between the two interventions after randomization from Hasson et al, confirmed the relative risk reduction RR 0.61 95% CI 0.40-0.92; P=0.02). The authors found no differences neither in the duration of hospital stay nor in the incidence of complicated appendicitis. This is the only of the published meta-analysis concluding that: “Antibiotics are both effective and safe as primary treatment for patients with uncomplicated acute appendicitis. Initial antibiotic treatment merits consideration as a primary treatment option for early uncomplicated appendicitis”."
+    },
+    {
+      "t": "more",
+      "title": "Kohorta Di Saverio i wsp. – leczenie wg oceny klinicznej",
+      "sum": "Prospektywne badanie obserwacyjne bez randomizacji (NCT01096927): chorzy > 14 lat z bólem w prawym dole biodrowym i podejrzeniem OZWR potwierdzonym skalą Alvarado (5–6, 7–8 lub 9 pkt) i/lub AIR (3–4 lub 5–8 pkt), bez rozlanego zapalenia otrzewnej, alergii na penicylinę, wcześniejszej antybiotykoterapii i appendektomii, ciąży i nieswoistego zapalenia jelit. Ocena: morfologia z rozmazem, CRP, specjalista chirurg, w razie potrzeby USG i TK. Chorzy bez wskazań do pilnej operacji (rozlane zapalenie otrzewnej, posocznica brzuszna, ropień lub wolna perforacja) dostawali amoksycylinę z kwasem klawulanowym 1 g doustnie 3 × dz. przez 5–7 dni; kontrola po 5 dniach, przy braku poprawy – appendektomia. Punkty końcowe: wczesne niepowodzenie, nawroty i potrzeba operacji do 2 lat, bezpieczeństwo, ból, pobyt, kontrole, zwolnienie, koszty i czynniki predykcyjne.\n\nWyniki (2010, 159 chorych, średnio AIR 4,9 i Alvarado 5,2; obserwacja 2 lata): niepowodzenie w 7 dni 11,9% (wszyscy zoperowani w 7 dni), brak nawrotów do 15. dnia, nawroty po 2 latach 13,8% (22/159), z czego 14/22 wyleczono kolejnym kursem amoksycyliny z klawulanianem. Bez poważnych działań niepożądanych; mediana bólu 3 po 5 dniach i 2 po 7 dniach; pobyt średnio 0,4 dnia, zwolnienie 5,8 dnia; skuteczność długoterminowa 83% (118 bez nawrotu + 14 z nawrotem wyleczonym zachowawczo); koszt 316,20 € na chorego. Żaden pojedynczy element skal nie przewidywał niepowodzenia ani nawrotu; skale Alvarado i AIR jako całość przewidywały niepowodzenie, ale nie nawroty. Wniosek autorów: antybiotyk w podejrzeniu OZWR jest bezpieczny i skuteczny, a nawroty (< 14%) można leczyć kolejnym kursem.",
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Ciekawe prospektywne badanie bez randomizacji, opublikowane niedawno przez **Di Saverio i wsp.**, ocenia to zagadnienie z innej strony. Badania z randomizacją, przydzielające chorych z podejrzeniem OZWR do leczenia operacyjnego lub nieoperacyjnego, wykazują odsetek nawrotów ok. 14% po roku. Autorzy uznali, że warto określić odsetek nawrotów u chorych leczonych zgodnie z wynikami dokładnej oceny klinicznej – badania przedmiotowego i badań laboratoryjnych (wszystkich cech potrzebnych do skali Alvarado) – oraz oceny radiologicznej. U chorych z podejrzeniem OZWR rutynowo oceniano tylko objawy kliniczne i wyniki laboratoryjne wchodzące w skład skal Alvarado i AIR (ang. _Appendicitis Inflammatory Response_). Jeśli taka ocena kliniczna jest skuteczna, autorzy spodziewali się, że dobór chorych będzie lepszy niż przypadkowy, a odsetek nawrotów – niższy niż 14%. Zasugerowali, że po potwierdzeniu przydatności tej oceny będzie można zacząć wskazywać jej elementy o wartości predykcyjnej. Byłby to pierwszy krok do stworzenia trafnego algorytmu diagnostyczno-leczniczego, który mógłby pomóc uniknąć ryzyka i kosztów niepotrzebnych operacji. Autorzy sugerują też, że badania obserwacyjne mają swoje miejsce w ocenie korzyści i szkód interwencji medycznych. Badania z randomizacją nie odpowiedzą na wszystkie ważne pytania o daną interwencję. Na przykład badania obserwacyjne lepiej nadają się do wykrywania rzadkich lub późnych działań niepożądanych leczenia i lepiej pokazują, co osiąga się w codziennej praktyce. To jednokohortowe, prospektywne badanie obserwacyjne zarejestrowano w bazie ClinicalTrials.gov (identyfikator NCT01096927) i opublikowano jego protokół. Wszyscy chorzy zgłaszający się na SOR z bólem w prawym dole biodrowym (ang. _right iliac fossa_, RIF) i podejrzeniem OZWR mieli wykonaną morfologię krwi z rozmazem i CRP. Specjalista chirurg oceniał ból w prawym dolnym kwadrancie podejrzany o OZWR, by potwierdzić lub wykluczyć OZWR i potrzebę operacji; w razie potrzeby wykonywano dodatkowo USG jamy brzusznej, ewentualnie uzupełnione TK, jeśli zlecił je specjalista. Chorych niewymagających natychmiastowej operacji leczono przez 5–7 dni amoksycyliną z kwasem klawulanowym w dawce 1 g doustnie trzy razy dziennie.",
+          "en": "An interesting prospective non-randomized study recently published by Di Saverio et al. evaluate the question from a different point of view. Randomized trials that assign patients with suspected AA to either surgical or nonsurgical treatment group show a relapse rate of approximately 14% at 1 year. Authors suggested that would be useful to determine the relapse rate of patients treated according to the results of a thorough clinical evaluation, including physical examination and laboratory results (all characteristics used to determine the Alvarado score) and radiological evaluation. Only clinical signs and symptoms and laboratory values, as included in the Alvarado and Appendicitis Inflammatory Response (AIR) scores, were routinely evaluated in patients with suspected AA. If this clinical evaluation is effective, authors would expect patient selection to be better than chance and the relapse rate to be below 14%. Authors suggested that once established the utility of this evaluation, it would be possible to begin to identify those components that have predictive value. This would be a first step toward developing an accurate diagnostic-therapeutic algorithm, possibly functional for avoiding the risks and costs of needless surgery. Authors also suggest that observational studies have a role in research on the benefits and harms of medical interventions. Randomized trials cannot answer all important questions about a given intervention. For example, observational studies are more suitable for detecting rare or late adverse effects of treatments and are more likely to provide an indication of what is achieved in daily medical practice. This single-cohort, prospective, observational study has been registered on ClinicalTrials.gov database (identifier NCT01096927) and published in the protocol form. All patients presented to the emergency department with right iliac fossa (RIF) pain and suspected AA had the following tests: complete blood cell count with differential and C-reactive protein. An attending/consultant surgeon conducted an assessment of the right lower quadrant pain suspected of being appendicitis and rule out the presence of acute appendicitis and need for operation; they eventually underwent additional abdominal US and eventual completion with an abdominal CT scan if requested by the attending/consultant surgeon. Those patients not needing immediate surgery were treated with a 5- to 7-day course of amoxicillin and clavulanate at dosage of 1 g orally thrice daily."
+        },
+        {
+          "t": "p",
+          "pl": "Celem badania była ocena wyników chorych leczonych nieoperacyjnie antybiotykami oraz wiarygodności wstępnej oceny klinicznej w przewidywaniu, których z leczonych nieoperacyjnie należało leczyć operacyjnie. Pierwszorzędowe punkty końcowe: 1 – krótkoterminowa skuteczność antybiotyku, oceniana jako niepowodzenie leczenia nieoperacyjnego 7-dniową terapią amoksycyliną z kwasem klawulanowym, zdefiniowane jako ponowne przyjęcie z powodu braku poprawy klinicznej i/lub nasilenia bólu brzucha i/lub miejscowego/rozlanego zapalenia otrzewnej; 2 – długoterminowa skuteczność antybiotyku w bólu prawego dolnego kwadrantu podejrzanym o OZWR, zdefiniowana jako częstość nawrotów klinicznych epizodów OZWR do 2 lat obserwacji (po 7 dniach, 15 dniach, 6 miesiącach, 1 roku i 2 latach); 3 – długoterminowa skuteczność antybiotyku (bez potrzeby operacji), zdefiniowana jako wyraźna poprawa bez operacji do 2 lat obserwacji (po 7 dniach, 15 dniach, 6 miesiącach, 1 roku i 2 latach); 4 – bezpieczeństwo antybiotyku, zdefiniowane jako częstość poważnych działań niepożądanych/powikłań leku lub leczenia (np. alergii lub innych powikłań leczenia, takich jak wytworzenie ropnia).",
+          "en": "The aim of the study were to evaluate the outcome of patients treated non-operatively with antibiotics and to assess the reliability of the initial clinical evaluation in predicting which non-operatively treated patients should have been treated surgically. The primary outcomes were 1-Short-term efficacy of antibiotic treatment evaluated as failure of non-operative management with 7 days of amoxicillin and clavulanic acid therapy and defined as readmission due to lack of clinical improvement and/or worsening abdominal pain and/or localized/diffuse peritonitis. 2-Long term efficacy of antibiotic treatment defined as the efficacy of antibiotic therapy for right lower quadrant pain suspected of being AA defined as an incidence of recurrences of clinical episodes of appendicitis up to follow-up at 2 years (at 7 days, 15 days, 6 months, 1 year, and 2 years). 3-Long-term efficacy of antibiotic treatment (no need for surgery) defined as the efficacy of antibiotic therapy for right lower quadrant pain suspected of being AA defined as definite improvement without the need for surgery up to follow-up at 2 years (at 7 days, 15 days, 6 months, 1 year, and 2 years). 4-Safety of antibiotic treatment defined as the incidence of major side effects/drug-or treatment-related complications (i.e., allergy or other treatment related complications such as abscess formation)."
+        },
+        {
+          "t": "p",
+          "pl": "Drugorzędowe punkty końcowe:",
+          "en": "Secondary outcomes were as follows:"
+        },
+        {
+          "t": "p",
+          "pl": "1 – drobne powikłania; 2 – ból brzucha po wypisie, oceniany po 5, 7 i 15 dniach; 3 – czas hospitalizacji; 4 – kontrole w poradni, czyli liczba wyznaczonych wizyt kontrolnych; 5 – zwolnienie lekarskie; 6 – analiza kosztów. Dodatkowym celem było wskazanie cech klinicznych, laboratoryjnych i obrazowych przewidujących niepowodzenie leczenia nieoperacyjnego antybiotykiem i/lub nawrót OZWR i potrzebę appendektomii w ciągu 2 lat.",
+          "en": "1-Minor complications 2-Abdominal pain after discharge: assessed at 5, 7, and 15 days. 3-Length of hospital stay. 4-Outpatient clinic follow-up defined as the number of follow-up appointments scheduled in the outpatient clinic. 5-Sick leave. 6-Cost analysis. An additional objective was to identify clinical, laboratory, and imaging findings that were predictive of failure of non operative management with antibiotics and/or relapse of appendicitis and need for appendectomy within 2 years."
+        },
+        {
+          "t": "p",
+          "pl": "Kryteria włączenia: wiek powyżej 14 lat, ból w podbrzuszu / prawym dole biodrowym, kliniczne rozpoznanie lub podejrzenie OZWR postawione przez specjalistę chirurgii ogólnej, potwierdzone co najmniej 1 zwalidowaną skalą (Alvarado i/lub AIR):",
+          "en": "The inclusion criteria were as follows: age more than 14 years, lower abdominal pain/RIF pain, clinical diagnosis/suspicion made by an attending general surgeon, of AA, confirmed by at least 1 validated score (Alvarado and/or AIR scores):"
+        },
+        {
+          "t": "ul",
+          "pl": [
+            "skala Alvarado 5–6 pkt (OZWR niepewne),",
+            "skala Alvarado 7–8 pkt (OZWR prawdopodobne),",
+            "skala Alvarado 9 pkt (OZWR wysoce prawdopodobne),",
+            "skala AIR 3–4 pkt (małe prawdopodobieństwo),",
+            "skala AIR 5–8 pkt (grupa nieokreślona)."
+          ],
+          "en": [
+            "Alvarado score 5 to 6 (equivocal for AA)",
+            "Alvarado score 7 to 8 (probable AA)",
+            "Alvarado score 9 (highly probable AA)",
+            "AIR score 3 to 4 (low probability)",
+            "AIR score 5 to 8 (indeterminate group)"
+          ]
+        },
+        {
+          "t": "p",
+          "pl": "Kryteria wyłączenia: rozlane zapalenie otrzewnej, udokumentowana alergia na antybiotyk (penicylinę), trwająca lub wcześniej rozpoczęta antybiotykoterapia, przebyta appendektomia, dodatni test ciążowy, nieswoiste zapalenie jelit w wywiadzie lub podejrzenie jego zaostrzenia.",
+          "en": "Exclusion criteria: diffuse peritonitis, antibiotic (penicillin) documented allergy, ongoing/previously started antibiotic therapy, previous appendectomy, positive pregnancy test, inflammatory bowel disease history or suspicion of it recurrence."
+        },
+        {
+          "t": "p",
+          "pl": "Kliniczne rozpoznanie lub podejrzenie OZWR bez perforacji, niewymagającego natychmiastowej operacji, stawiał specjalista chirurg, a rozpoznanie było rygorystycznie oceniane i potwierdzane rutynowym użyciem skal klinicznych. Podejrzenie OZWR zdefiniowano jako ból w prawym dole biodrowym bez pewnego innego rozpoznania – choroby przewodu pokarmowego, dróg moczowych lub przyczyny położniczo-ginekologicznej. Za wymagających natychmiastowej operacji uznano chorych z rozlanym zapaleniem otrzewnej i/lub objawami ciężkiej posocznicy brzusznej, a także z kliniczno-radiologicznymi (USG lub TK) cechami zbiornika płynu/ropnia w jamie brzusznej lub wolnej perforacji. Posocznicę zdefiniowano jako zespół ogólnoustrojowej odpowiedzi zapalnej przy znanym lub silnie podejrzewanym zakażeniu/zbiorniku w jamie brzusznej lub wolnej perforacji. Chorych nieoperowanych badano ponownie po 5 dniach. Jeśli stan się nie poprawił lub pogorszył, przyjmowano ich do appendektomii. Badanie dało ciekawe wyniki. W 2010 r. włączono łącznie 159 chorych ze średnim wynikiem skali AIR 4,9 i średnim wynikiem skali Alvarado 5,2. Obserwacja trwała 2 lata. Odsetek krótkoterminowych (7 dni) niepowodzeń leczenia nieoperacyjnego wyniósł 11,9%. Wszystkich chorych z wczesnym niepowodzeniem zoperowano w ciągu 7 dni. Do 15. dnia nie odnotowano nawrotów. Po 2 latach ogólny odsetek nawrotów wyniósł 13,8% (22/159); 14 z 22 chorych skutecznie wyleczono kolejnym cyklem amoksycyliny z klawulanianem. Nie wystąpiły poważne działania niepożądane. Ból brzucha oceniany w skali numerycznej (NRS) i wzrokowo-analogowej (VAS) miał medianę 3 po 5 dniach i 2 po 7 dniach. Średni czas pobytu chorych leczonych nieoperacyjnie wynosił 0,4 dnia, a średnie zwolnienie lekarskie – 5,8 dnia. Długoterminowa skuteczność leczenia nieoperacyjnego wyniosła 83% (118 chorych bez nawrotu i 14 z nawrotem leczonym nieoperacyjnie). Żaden z pojedynczych elementów skal Alvarado i AIR nie był niezależnym czynnikiem predykcyjnym niepowodzenia leczenia nieoperacyjnego ani późnego nawrotu. W analizie wieloczynnikowej jedynymi niezależnymi czynnikami predykcyjnymi niepowodzenia leczenia nieoperacyjnego były skale Alvarado i AIR, ale żadna nie korelowała z nawrotami. Całkowity koszt leczenia nieoperacyjnego i antybiotyków wyniósł 316,20 € na chorego. Autorzy wnioskowali, że antybiotyki w podejrzeniu OZWR są bezpieczne i skuteczne i mogą pozwolić uniknąć niepotrzebnej appendektomii, zmniejszając liczbę operacji, ryzyko chirurgiczne i całkowite koszty. Po 2 latach obserwacji nawroty bólu prawego dolnego kwadrantu leczonego nieoperacyjnie stanowią mniej niż 14% i można je bezpiecznie i skutecznie leczyć kolejnym kursem antybiotyku.",
+          "en": "Clinical diagnosis or clinical suspicion of non perforated AA not requiring immediate surgery was made by an attending surgeon and rigorously assessed and validated on the basis of routine use of clinical scores. Suspected AA was defined as patient presenting with RIF pain and the absence of a definite alternative diagnosis of a gastrointestinal disease, urinary tract disease or an obstetric-gynecological cause. Patients needing immediate surgery were defined as those with diffuse peritonitis and/or signs of severe abdominal sepsis and also those with clinic-radiological (US or CT scan) evidence of an intra-abdominal collection/abscess or free perforation. Sepsis was defined by the presence of systemic inflammatory response syndrome in the presence of a known or strongly suspected intra-abdominal infection/collection or free perforation. Patients who did not undergo surgery were physically examined 5 days later. If their condition did not improve or worsened, they were admitted for surgical appendectomy. This study gave interesting results. In 2010, a total of 159 patients with a mean AIR (Appendicitis Inflammatory Response) score of 4.9 and a mean Alvarado score of 5.2. The follow-up period was 2 years. The study showed a short-term (7 days) non operative management failure rate of 11.9%. All patients with initial failures were operated within 7 days. At 15 days, no recurrences were recorded. After 2 years, the overall recurrence rate was 13.8% (22/159); 14 of 22 patients were successfully treated with further cycle of amoxicillin/clavulanate. No major side effects occurred. Abdominal pain was assessed by the Numeric Rating Scale and the visual analog scale with a median score of 3 at 5 days and 2 after 7 days. Mean length of stay of non operatively managed patients was 0.4 days, and mean sick leave period was 5.8 days. Long-term efficacy of non operative management was 83% (118 patients recurrence free and 14 patients with recurrence non operatively managed). None of the single factors forming the Alvarado or AIR score were independent predictors of failure of non operative management or long-term recurrence. Alvarado and AIR scores were the only independent predictive factors of non operative management failure after multivariate analysis, but both did not correlate with recurrences. Overall costs of non operative management and antibiotics were €316.20 per patient. Authors concluded that antibiotics for suspected AA are safe and effective and may avoid unnecessary appendectomy, reducing operation rate, surgical risks, and overall costs. After 2 years of follow-up, recurrences of non operatively treated right lower quarter abdominal pain are less than 14% and may be safely and effectively treated with further antibiotics."
+        }
+      ],
+      "min": 6
+    },
+    {
+      "t": "h3",
+      "pl": "Kwestie wątpliwe",
+      "en": "Doubtful issues:"
+    },
+    {
+      "t": "p",
+      "pl": "Już Fitz zauważył, że OZWR może mieć różny przebieg kliniczny – głównie trzy warianty: samoistne ustąpienie, utrzymujące się zapalenie bez perforacji i perforację. Od czasu wprowadzenia USG i TK opisy przypadków i duże serie podają odsetek samoistnych ustąpień 3,6–20,0%. Opisy przypadków pokazują, że typowe objawy OZWR potwierdzone badaniami obrazowymi mogą całkowicie ustąpić w ciągu 24–48 godzin bez leczenia. Można więc przypuszczać, że prawdziwym wyzwaniem jest odróżnienie od początku chorych, u których epizod OZWR prawdopodobnie ustąpi samoistnie, od tych, u których nie ustąpi. Jeśli w appendektomii usuwa się zmieniony zapalnie wyrostek, uważa się to za wystarczające uzasadnienie zabiegu. Trzeba jednak pamiętać, że brak nacieku zapalnego sięgającego błony mięśniowej właściwej, przy zajęciu tylko błony śluzowej lub podśluzowej, nie ma rozstrzygającego znaczenia. Taki obraz zapalenia często widuje się w wyrostkach usuniętych przypadkowo. Wśród wyrostków opisanych jako zapalne jest więc wiele „nie naprawdę zapalnych”, co daje częściowe i nieprawidłowe wyniki i prowadzi niekiedy do błędnej interpretacji danych. Livingston i wsp. wykazali, że „nastąpiło nagłe odwrócenie długotrwałego trendu spadkowego częstości OZWR bez perforacji, zbieżne z częstszym użyciem TK i appendektomii laparoskopowej”. Anderson potwierdził to, wykazując, że częstsze użycie TK w ostatniej dekadzie zwiększyło liczbę wykrywanych OZWR. Ponadto Petrosyan i wsp. ocenili bezpośredni związek między appendektomią a TK: wraz ze wzrostem liczby chorych z TK rosła liczba appendektomii, a zjawisko było szczególnie wyraźne u chorych z niskim wynikiem w skali Alvarado. Z kolei chorzy bez TK częściej byli leczeni bez appendektomii. Potwierdza to tendencję do nadrozpoznawania OZWR w TK. Kirshenbaum i wsp. opisali najwyższy odsetek samoistnych ustąpień (do 20%), gdy OZWR rozpoznano w TK.",
+      "en": "It has already been observed by Fitz that AA may takes various different clinical courses, mainly three: spontaneous resolution, persistent inflammation without perforation and perforation. With the advent of ultrasonography and CT, spontaneous resolution rate has been reported in the range of 3.6% to 20.0% in many cases reports, and in large case series. Case reported demonstrate as the typical symptoms of AA corroborated by imaging studies, appear to resolve completely in 24 to 48 hours without treatment. So on it could be speculated as the real challenge is to differentiate since the beginning those patients who are likely to resolve spontaneously the AA episode and those who will not. If an appendectomy results in a inflamed appendix that is considered sufficient to justify the surgical intervention. We must keep in mind however that the absence of inflammatory infiltrate extending into the muscularis propria, with only mucosal or sub-mucosal involvement has no definitive significance. This inflammatory pattern in fact is commonly observed in the incidentally removed appendix. So on the appendix reported as inflamed would comprise a lot of not “really inflamed” appendix giving partial and incorrect results and leading sometimes to misinterpretation of data. Livingston et al showed that “there was a sudden reversal of the long term decreasing trend in the rate of nonperforating appendicitis coincident with more frequent use of CT imaging and laparoscopic appendectomy’’. Anderson corroborated this statement by demonstrating that the increment in use of CT scan has leaded in last decade to an increase in the number of detected appendicitis. Moreover Petrosyan et al evaluated the direct correlation between appendectomy and CT scan. In fact at the increase of the number of patients with a CT scan increased also the number of patients who undergone appendectomy, and this phenomenon was especially pronounced in patients with low Alvarado scores. As a counterpart patients without CT scan are more likely to be treated without appendectomy. This confirm the trend toward overdiagnosis of AA by CT scan. Kirshenbaum et al. in fact reported an highest spontaneous resolution rate (up to 20%) if AA is diagnosed by CT scan."
+    },
+    {
+      "t": "p",
+      "pl": "W konsekwencji powyższych danych Liu i wsp. zasugerowali, że pogląd o OZWR jako stanie o ciągłym spektrum – od postaci bez perforacji do perforacji i od niepowikłanej do powikłanej – może być błędny. Zaproponowali istnienie kilku odrębnych typów OZWR, o różnej patofizjologii i przebiegu klinicznym.",
+      "en": "As a consequence of all the aforementioned data, Liu et alsuggested that the idea that appendicitis could be a condition that has a continuous spectrum from non-perforated to perforated, and from uncomplicated to complicated appendicitis, may be incorrect. They suggested the existence of several distinct types of appendicitis, each with varied pathophysiology and clinical courses."
+    },
+    {
+      "t": "more",
+      "title": "Badania w toku (w 2018 r.): APPAC i ASAA",
+      "sum": "**APPAC** (NCT01022567): wieloośrodkowe, otwarte RCT non-inferiority; hipoteza – 75–85% niepowikłanych OZWR można wyleczyć antybiotykiem. 610 dorosłych 18–60 lat z niepowikłanym OZWR w TK (wyłączenie m.in.: ciąża, karmienie, uczulenie na kontrast, kreatynina > 150 μmol/l, metformina, zapalenie otrzewnej, kamień kałowy, perforacja, ropień, podejrzenie guza) z 6 szpitali, losowanie 1:1: pilna appendektomia albo ertapenem 1 g/d przez 3 dni, potem doustnie lewofloksacyna 500 mg/d + metronidazol 1,5 g/d przez 7 dni. Sukces antybiotyku = wypis bez operacji i bez nawrotu przez ≥ 1 rok. Obserwacja telefoniczna po 1 tyg., 2 mies., 1, 3, 5 i 10 latach.\n\n**ASAA** (EudraCT 2011-002977-44): RCT 18–65 lat, pierwszy epizod podejrzenia OZWR wg skali Anderssona (grupa pośrednia + USG); wyłączenie m.in.: niedobory odporności, nowotwór w 5 lat, cukrzyca, antybiotyk lub operacja w 30 dni, ciąża/poród w 6 mies., ASA IV–V. 110 chorych na ramię. Antybiotyk: ertapenem 1 g/d dożylnie przez 3 dni, potem amoksycylina z klawulanianem 1 g 3 × dz. przez 7 dni; ramię operacyjne: amoksycylina z klawulanianem 2 g dożylnie i operacja. Główny punkt: brak objawów i normalne badania po 2 tyg., bez poważnych powikłań i nawrotu w roku.",
+      "blocks": [
+        {
+          "t": "h3",
+          "pl": "Badania z randomizacją w toku",
+          "en": "Ongoing randomized trials:"
+        },
+        {
+          "t": "h3",
+          "pl": "Badanie APPAC",
+          "en": "The APPAC trial:"
+        },
+        {
+          "t": "p",
+          "pl": "Badanie APPAC ma dostarczyć danych I poziomu na poparcie hipotezy, że ok. 75–85% chorych z niepowikłanym OZWR można leczyć skuteczną antybiotykoterapią, unikając niepotrzebnych appendektomii i związanej z nimi chorobowości okołooperacyjnej, a przy tym znacznie oszczędzając (rejestracja: Clinicaltrials.gov NCT01022567). APPAC zaprojektowano jako prospektywne, kontrolowane badanie z randomizacją, otwarte, typu non-inferiority, wieloośrodkowe, porównujące antybiotykoterapię (ertapenem) z pilną appendektomią w leczeniu niepowikłanego OZWR.",
+          "en": "The APPAC trial aims to provide level I evidence to support the hypothesis that approximately 75-85% of patients with uncomplicated AA can be treated with effective antibiotic therapy avoiding unnecessary appendectomies and the related operative morbidity, also resulting in major cost savings (registration: Clinicaltrials.gov NCT01022567). The APPAC trial is designed to be a randomized prospective controlled, open label, non-inferiority multicenter trial to compare antibiotic therapy (ertapenem) with emergency appendectomy in the treatment of uncomplicated AA."
+        },
+        {
+          "t": "p",
+          "pl": "Kryteria włączenia: podpisana świadoma zgoda, wiek 18–60 lat, niepowikłane OZWR rozpoznane w TK. Kryteria wyłączenia: wiek < 18 lub > 60 lat, ciąża lub karmienie piersią, uczulenie na kontrast lub jod, niewydolność nerek, kreatynina w surowicy > 150 μmol/l, przyjmowanie metforminy, zapalenie otrzewnej, niezdolność do współpracy i wyrażenia świadomej zgody, ciężka choroba ogólnoustrojowa, powikłane OZWR w TK (kamień kałowy, perforacja, ropień okołowyrostkowy lub podejrzenie guza).",
+          "en": "Inclusion criteria are: signed informed consent, age between 18 and 60 years. CT scan diagnosis of uncomplicated AA. Exclusion criteria are: age <18 years or >60 years, pregnancy or lactating, allergy to contrast media or iodine, renal insufficiency, serum creatinine > 150 μmol/l, metformin medication, peritonitis, inability to co-operate and give informed consent, serious systemic illness, complicated AA in a CT scan (appendicolith, perforation, peri appendicular abscess or suspicion of a tumor)."
+        },
+        {
+          "t": "p",
+          "pl": "Pierwszorzędowym punktem końcowym jest powodzenie przydzielonego leczenia. W ramieniu antybiotyku powodzenie oznacza ustąpienie OZWR z wypisem do domu bez operacji i bez nawrotu w co najmniej rocznej obserwacji (skuteczność leczenia). W ramieniu operacyjnym skuteczność zdefiniowano jako udaną appendektomię, przyjętą za 100%. Drugorzędowe punkty końcowe: powikłania po interwencji, ogólna chorobowość i śmiertelność, czas hospitalizacji i zwolnienia, koszty leczenia i nasilenie bólu (VAS, skala wzrokowo-analogowa). 610 dorosłych (18–60 lat) z niepowikłanym OZWR potwierdzonym w TK zostanie włączonych w sześciu szpitalach i przydzielonych losowo metodą zamkniętych kopert w stosunku 1:1 do pilnej appendektomii albo ertapenemu (1 g na dobę) przez trzy dni, a następnie doustnej lewofloksacyny (500 mg na dobę) z metronidazolem (1,5 g na dobę) przez siedem dni. Obserwacja: wywiad telefoniczny po 1 tygodniu, 2 miesiącach oraz 1, 3, 5 i 10 latach. W każdym punkcie czasowym oceniane będą pierwszo- i drugorzędowe punkty końcowe.",
+          "en": "The primary endpoint is the success of the randomized treatment. In the antibiotic treatment arm successful treatment is defined as the resolution of AA resulting in hospital discharge without the need for surgical intervention and no recurrent appendicitis during a minimum follow-up of one-year (treatment efficacy). Treatment efficacy in the operative treatment arm is defined as successful appendectomy evaluated to be 100%. Secondary endpoints are post-intervention complications, overall morbidity and mortality, the length of hospital stay and sick leave, treatment costs and pain scores (VAS, visual analogue scale). 610 adult patients (aged 18-60 years) with a CT scan confirmed uncomplicated AA will be enrolled from six hospitals and randomized by a closed envelope method in a 1:1 ratio either to undergo emergency appendectomy or to receive ertapenem (1 g per day) for three days continued by oral levofloxacin (500 mg per day) plus metronidazole (1.5 g per day) for seven days. Follow-up will be performed by a telephone interview at 1 week, 2 months and 1, 3, 5 and 10 years. Both the primary and secondary endpoints will be evaluated at each time point."
+        },
+        {
+          "t": "h3",
+          "pl": "Badanie ASAA",
+          "en": "The ASAA trial:"
+        },
+        {
+          "t": "p",
+          "pl": "Badanie ASAA (ang. _Antibiotics vs. Surgery in Acute Appendicitis_) to prospektywne badanie z randomizacją, analizowane zgodnie z zamiarem leczenia, porównujące antybiotykoterapię z operacją w leczeniu niepowikłanego OZWR (rejestracja: EudraCT 2011-002977-44). Wstępnie uzgodniono, że skala Anderssona jest najpełniejszym narzędziem diagnostycznym u chorych z podejrzeniem OZWR. Na jej podstawie wyodrębniono 3 grupy: grupa 1 – bardzo małe prawdopodobieństwo OZWR, grupa 3 – bardzo duże prawdopodobieństwo OZWR. Grupa 2 obejmuje chorych z pośrednim prawdopodobieństwem OZWR; w tej grupie dodano USG, by lepiej rozpoznać OZWR. Wyłącza się chorych wymagających natychmiastowej operacji oraz chorych z grupy 1 lub 2 z ujemnym USG i/lub dodatnią konsultacją ginekologiczną. Spośród pozostałych chorych losuje się tych, którzy spełniają kryteria włączenia. Aby przeprowadzić analizę non-inferiority antybiotyku i operacji, wyliczono liczebność na 110 chorych w każdym ramieniu.",
+          "en": "The ASAA-Study (Antibiotics vs. Surgery in Acute Appendicitis) is an intention to treat prospective randomized controlled study which aims to compare the antibiotic therapy and the surgery in the treatment of uncomplicated acute appendicitis (registration: EudraCT 2011-002977-44). Preliminary agreement has been reached over Andersson’s score as the most comprehensive diagnostic tool for patients suspected to suffer of AA. According to the Andersson’s score 3 groups have been individuated. Group 1: patients with very low probability to suffer from AA and group 3: patients with very high probability to suffer from AA. The group 2 includes patients with intermediate probability to suffer from AA; in this group we added ultrasound to better discern the presence of AA. Patients which require immediate surgery and group 1 or 2 patients with negative ultrasound and/or positive gynecological consultation are excluded. Of the remaining patients, those who meet the inclusion criteria are randomized. In order to perform a non-inferiority analysis between antibiotics and surgery the population size was calculated as 110 patients in each arm."
+        },
+        {
+          "t": "p",
+          "pl": "Kryteria włączenia: wszyscy chorzy w wieku 18–65 lat przyjęci do szpitala z pierwszym epizodem podejrzenia OZWR rozpoznanego skalą Anderssona połączoną z USG jamy brzusznej (szczegóły – niżej, w części o populacji badania [tak w oryginale; tej części nie ma w przeglądzie]). Kryteria wyłączenia: jakikolwiek możliwy stan niedoboru odporności (choroby lub zespoły, nowotwór w ostatnich pięciu latach), cukrzyca, przyjmowanie antybiotyków z powodu innej choroby zakaźnej lub operacja w ostatnich 30 dniach, alergia na antybiotyki z protokołu, brak akceptacji protokołu, ciąża lub poród w ostatnich 6 miesiącach, ASA IV lub V, brak płynnej znajomości włoskiego lub angielskiego.",
+          "en": "Inclusion criteria are: all the patients between 18 and 65 years old admitted to the hospital with a first episode of suspected AA diagnosed by Andersson’s score combined with abdominal ultrasound (see below, at the population study section, for details). Exclusion criteria are: patients with any potential immunodeficiency status (diseases or syndromes, neoplasm in the last five years), diabetes, assumption of antibiotics for different infectious disease or surgery in the last 30 days, allergy to antibiotics established in the study protocol, no acceptance of study protocol, pregnancy or delivery in the last 6 months, ASA IV or V, no Italian or English fluently speakers."
+        },
+        {
+          "t": "p",
+          "pl": "Pierwszorzędowe punkty końcowe: brak objawów i normalizacja badań laboratoryjnych po 2 tygodniach, brak poważnych powikłań lub nawrotu w ciągu 1 roku. Drugorzędowe punkty końcowe: reoperacja z powodu niedrożności jelit lub ropnia wewnątrzotrzewnowego, niedrożność trwająca ponad 48 godzin, przepuklina w bliźnie lub rozejście się rany, nawrót OZWR, zakażenie rany, negatywna appendektomia, czas hospitalizacji, absencja w pracy i ocena bólu (VAS przy przyjęciu i dwa razy dziennie przez cały pobyt, począwszy od 24 godzin od zabiegu lub pierwszej dawki antybiotyku).",
+          "en": "The primary endpoints are: absence of symptoms and normalization of laboratory test after 2 weeks, no major complications or recurrence within 1 year. The secondary endpoints are: reintervention for bowel occlusion or intraperitoneal abscess, bowel occlusion longer than 48 hours, incisional hernia or wound dehiscence, recurrence of AA, wound infection, negative appendectomy, hospital stay, work absence and evaluation of pain (VAS at admission time, twice a day during the entire admission beginning since 24 hours from the intervention or the first antibiotic dose)."
+        },
+        {
+          "t": "p",
+          "pl": "W ramieniu antybiotyku chorzy otrzymają ertapenem we wlewie dożylnym 1 g na dobę przez 3 kolejne dni, a następnie doustnie amoksycylinę z kwasem klawulanowym 1 g 3 razy dziennie przez siedem dni. W ramieniu operacyjnym chorzy otrzymają dożylnie amoksycylinę z kwasem klawulanowym 2 g, a następnie zostaną zoperowani.",
+          "en": "In the antibiotic arm will be administered to the patients Ertapenem e.v. infusion 1g for day for 3 consecutive days followed by Amoxicillin plus Clavulanic acid per os 1gr 3 times day for seven days. In the surgery arm will be administered Amoxicillin plus Clavulanic acid e.v. 2 gr followed by surgery."
+        }
+      ],
+      "min": 4
+    },
+    {
+      "t": "h",
+      "pl": "Powikłane OZWR",
+      "en": "Complicated acute appendicitis"
+    },
+    {
+      "t": "h3",
+      "pl": "Wprowadzenie i definicja",
+      "en": "Introduction and definition:"
+    },
+    {
+      "t": "p",
+      "pl": "Powikłane OZWR definiuje się jako OZWR powikłane miejscową lub ograniczoną perforacją z ropniem okołowyrostkowym lub wytworzeniem guza zapalnego (nacieku).",
+      "en": "Complicated appendicitis is defined as appendicitis complicated by a local or contained perforation with an appendiceal abscess or mass formation."
+    },
+    {
+      "t": "h3",
+      "pl": "Dane z piśmiennictwa",
+      "en": "Literature evidence:"
+    },
+    {
+      "t": "p",
+      "pl": "Leczenie zachowawcze powikłanego OZWR może obejmować drenaż ropnia okołowyrostkowego pod kontrolą obrazowania. Po skutecznym leczeniu zachowawczym niektóre ośrodki wykonują planową appendektomię odroczoną (ang. _interval appendectomy_). Obecnie wśród chirurgów nie ma zgody co do optymalnego leczenia chorych z powikłanym OZWR.",
+      "en": "Conservative treatment of complicated AA may include radiologic-guided drainage of a peri-appendiceal abscess. After successful conservative management, some centers are used to proceed with elective interval appendectomy. At present no consensus exists among surgeons regarding the optimal treatment for patients with complicated AA."
+    },
+    {
+      "t": "p",
+      "pl": "Badania z randomizacją: według naszej wiedzy nie ma badań z randomizacją porównujących leczenie zachowawcze i operacyjne powikłanego OZWR u dorosłych.",
+      "en": "Randomized controlled trials: at the best of our knowledge no randomized trials exist comparing conservative and surgical treatment of complicated AA in adults."
+    },
+    {
+      "t": "p",
+      "pl": "Przegląd systematyczny i metaanaliza: opublikowano jeden przegląd systematyczny z metaanalizą – **Simillis i wsp.** Porównano w nim chorych leczonych zachowawczo i operacyjnie pod względem: 1 – czasu hospitalizacji, czyli średniego czasu pobytu w czasie pierwszego przyjęcia i łącznego czasu hospitalizacji (łącznie z pobytami z powodu appendektomii odroczonej i ewentualnych powikłań); 2 – czasu antybiotykoterapii, czyli średniej liczby dni dożylnego antybiotyku w szpitalu, bez doustnych kursów dokończonych po wypisie; 3 – odsetka powikłań, z podziałem na ogólny odsetek powikłań i odsetek zakażeń rany. Zakażenie rany zdefiniowano jako powierzchowne lub głębokie po zamknięciu rany, z wyłączeniem ropni. Pozostałe powikłania: ropień brzuszny/miedniczy (zbiornik płynu w miednicy lub jamie brzusznej rozpoznany w badaniu obrazowym, w czasie reoperacji lub appendektomii odroczonej), niedrożność porażenna lub mechaniczna rozpoznana w TK lub po operacji, zapalenie płuc, posocznica/rozlane zapalenie otrzewnej, zakrzepica żył głębokich/zatorowość płucna, zgon, zrosty i przetoki. Autorzy wybrali te powikłania, bo najczęściej podawano je w poszczególnych badaniach porównujących obie grupy; 4 – odsetka reoperacji, czyli wszystkich reoperacji z powodu powikłań po appendektomii odroczonej lub ostrej w czasie tej samej i/lub kolejnych hospitalizacji.",
+      "en": "Systematic review and meta-analysis: one systematic review with meta-analysis have been published by Similis et al.. The following outcomes were evaluated to compare patients in the conservative treatment group and those in the surgery one: 1 - duration of hospital which means the mean duration of hospital stay during the first hospital admission and the overall duration of hospital stay. The overall duration of hospital stay included hospitalizations for interval appendectomy and eventual complications. 2 - duration of antibiotic therapy which means the average number of days the patient had intravenous antibiotic therapy as an inpatient but excluded any oral courses completed after discharge. 3 - complications rate divided into overall complications rate and wound infection rate. Wound infection is defined as superficial or deep after wound closure but excluded any abscess formation. Abdominal/pelvic abscess defined as a collection of fluid in the pelvis or abdomen diagnosed on radiologic imaging or at reoperation or at interval appendectomy, ileus or bowel obstruction diagnosed after CT or postoperatively, pneumonia, sepsis/diffuse peritonitis, deep venous thrombosis/pulmonary embolism, death, adhesions, and fistula formation. The authors choose these particular complications because they were the most commonly reported by the different studies to compare the 2 groups. 4 – reoperation rate considers all the reoperations needed as a result of postoperative complications after interval appendectomy or acute appendicitis during the same and/or during any other hospital readmissions."
+    },
+    {
+      "t": "p",
+      "pl": "Przegląd objął łącznie 17 badań opublikowanych w latach 1969–2007, dotyczących leczenia dorosłych i dzieci: 16 retrospektywnych badań bez randomizacji i 1 prospektywne bez randomizacji. Analiza objęła 1572 chorych: 847 (53,9%) leczono zachowawczo, a 725 (46,1%) przeszło pilną appendektomię z powodu powikłanego OZWR. Spośród 847 leczonych zachowawczo 483 przeszło następnie appendektomię odroczoną. Czas dożylnej antybiotykoterapii był podobny przy leczeniu zachowawczym i pilnej appendektomii (WMD 1,02; 95% CI −1,30 do 3,34; p = 0,39). Nie stwierdzono różnicy w czasie pierwszej hospitalizacji (WMD 0,49; 95% CI −2,70 do 3,69; p = 0,76) ani w łącznym czasie hospitalizacji (WMD 0,04; 95% CI −3,87 do 3,95; p = 0,98). Powikłania były częstsze w grupie pilnej appendektomii niż w grupie leczenia zachowawczego (OR 0,24; 95% CI 0,13–0,44; p < 0,001). W grupie pilnej appendektomii częściej występowała niedrożność porażenna/mechaniczna (OR 0,35; 95% CI 0,17–0,71; p = 0,004), ropnie brzuszne/miedniczne (OR 0,19; 95% CI 0,07–0,58; p = 0,003) i zakażenia rany (OR 0,28; 95% CI 0,13–0,60; p = 0,001). Nie stwierdzono różnic między grupami w zapaleniu płuc (OR 1,11; p = 0,89), posocznicy/rozlanym zapaleniu otrzewnej (OR 0,54; p = 0,36), zakrzepicy żył głębokich/zatorowości płucnej (OR 0,37; p = 0,20), śmiertelności (OR 0,70; p = 0,67), zrostach (OR 3,35; p = 0,39) i przetokach (OR 0,22; p = 0,07). Reoperacje były częstsze w grupie pilnej appendektomii (OR 0,17; 95% CI 0,04–0,75; p = 0,02).",
+      "en": "This review included a total of 17 studies published between 1969 and 2007 considering the management either of adult either of pediatric patients. 16 non-randomized retrospective trials and 1 non-randomized prospective trials. The analysis was performed on 1,572 patients, of which 847 (53.9%) patients received conservative treatment and 725 (46.1%) patients underwent acute appendectomy for complicated appendicitis. Of the 847 patients who received conservative treatment, 483 proceeded to have interval appendectomy. The duration of intravenous antibiotics given to patients, which was found to be similar between conservative treatment and acute appendectomy (WMD, 1.02; 95% CI, --1.30--3.34; P =.39). No difference was found in the duration of first hospitalization (WMD, 0.49; 95% CI, --2.70--3.69; P =.76). No difference was found in the overall duration of hospitalization (WMD, 0.04; 95%CI, --3.87--3.95; P = .98). Complications comparing the 2 treatment approaches were found to be more common in the acute appendectomy group compared with the conservative treatment group (OR, 0.24; 95% CI, 0.13--0.44; P<.001). A greater incidence of ileus/bowel obstruction was found in the acute appendectomy group (OR, 0.35; 95% CI, 0.17--0.71; P=.004). The acute appendectomy group was found to have a greater rate of abdominal/pelvic abscess formation (OR, 0.19; 95% CI, 0.07--0.58; P = .003). Wound infection was found to be more common in the acute appendectomy group (OR, 0.28; 95% CI, 0.13-- 0.60; P=.001). No difference was shown between the 2 groups when comparing pneumonia (OR, 1.11; P=.89), sepsis/diffuse peritonitis (OR, 0.54; P=.36), deep venous thrombosis/pulmonary embolism (OR, 0.37; P=.20), mortality (OR, 0.70; P=.67), adhesions (OR, 3.35; P=.39), and fistula formation (OR, 0.22; P=.07). Reoperation was found to be greater in the acute appendectomy group (OR 0.17; 95% CI, 0.04--0.75; P=.02)."
+    },
+    {
+      "t": "p",
+      "pl": "Metaanaliza wykazała, że leczenie zachowawcze powikłanego OZWR, z appendektomią odroczoną lub bez niej, wiąże się z mniejszym odsetkiem powikłań i reoperacji. Ponadto leczenie zachowawcze daje podobny czas hospitalizacji i dożylnej antybiotykoterapii. Autorzy wskazują jednak na potrzebę dalszych badań.",
+      "en": "This meta-analysis showed that conservative management of complicated AA, with or without interval appendectomy, is associated with a decreased complication and reoperation rate. Moreover the conservative treatment of AA has similar duration of hospital stay and duration of intravenous antibiotics. The authors however suggest the needing for subsequent studies."
+    },
+    {
+      "t": "h",
+      "pl": "Leczenie zachowawcze OZWR u dzieci",
+      "en": "Conservative treatment acute appendicitis in pediatric patients"
+    },
+    {
+      "t": "h3",
+      "pl": "Niepowikłane OZWR",
+      "en": "Uncomplicated acute appendicitis"
+    },
+    {
+      "t": "p",
+      "pl": "Osobnego omówienia wymaga leczenie OZWR u dzieci. Zdecydowana większość opublikowanych danych dotyczy niemal wyłącznie dorosłych. Istnieje tylko jedno pilotażowe RCT porównujące appendektomię z leczeniem nieoperacyjnym u dzieci z niepowikłanym OZWR. W tym badaniu u 92% dzieci leczonych antybiotykami objawy początkowo ustąpiły, a tylko u 1 dziecka (5%) w czasie obserwacji wystąpił nawrót. Wyniki te sugerowały, że leczenie nieoperacyjne OZWR u dzieci jest wykonalne i bezpieczne. Trwają kolejne RCT na ten temat. Podobnie niektóre metaanalizy i badania kohortowe sugerowały możliwość skutecznego leczenia nieoperacyjnego niepowikłanego OZWR, z odsetkiem powodzeń 74–97% i nawrotów 14%. Badania te podawały taki sam odsetek powikłań w grupie operacyjnej i nieoperacyjnej. Długoterminowa skuteczność leczenia nieoperacyjnego wynosiła 73–82%. Choć danych jest mało, obecne piśmiennictwo popiera wykonalność leczenia nieoperacyjnego ostrego niepowikłanego OZWR u dzieci. Do ustalenia jego przydatności potrzeba RCT lepszej jakości i na większych grupach.",
+      "en": "A different discussion should be reserved to the management of AA in pediatric patients. The vast majority of published data presented discussed almost exclusively about adult patients. Only one pilot randomized controlled trial exists comparing appendectomy with non-operative treatment in children with uncomplicated AA. In this trial, 92% of patients treated with antibiotics had initial resolution of symptoms and only 1 patient (5%) had recurrence of AA during follow-up. These results suggested that non-operative treatment of AA in children is feasible and safe. Some other randomized controlled trial about this topics are in progress. Similarly, some meta-analysis and cohort studies suggested the possibility to successfully use the non-operative treatment of uncomplicated AA with a reported success rate ranged from 74% to 97% and a recurrence rate of 14%. These studies reported the same complications rate in the surgery group and in the non-operative group. The reported long term efficacy of non-operative management ranged from 73 and 82%. Although scarce, present literature supports the feasibility of non-operative management of acute uncomplicated appendicitis in children. Higher quality prospective randomized controlled trials with larger sample sizes are required to establish its utility."
+    },
+    {
+      "t": "h3",
+      "pl": "Powikłane OZWR",
+      "en": "Complicated acute appendicitis"
+    },
+    {
+      "t": "p",
+      "pl": "Wśród chirurgów dziecięcych nie ma zgody co do optymalnego leczenia powikłanego OZWR u dzieci. Wprowadzenie antybiotyków o szerokim spektrum skłoniło niektórych chirurgów do prób leczenia nieoperacyjnego w kohortach dzieci. Z drugiej strony niewiele wiadomo, jak wskazać dzieci, które najprawdopodobniej odniosą korzyść z takiego podejścia. Termin „powikłane OZWR” obejmuje bowiem różne jednostki kliniczne: OZWR zgorzelinowe, OZWR z perforacją, naciek zapalny (flegmonę) i ropień okołowyrostkowy.",
+      "en": "No consensus exists among pediatric surgeons regarding the optimal treatment complicated AA in children. The advent of broad-spectrum antibiotics leads some surgeons to suggest the possibility to try to apply the non-operative management in cohort of children. As a counterpart a little evidence exists about the possibility to determine which children are most likely to benefit from this approach. In fact, the term “complicated acute appendicitis” includes different clinical entities: the gangrenous appendicitis, the perforated appendicitis, the phlegmon and the appendicular abscess."
+    },
+    {
+      "t": "p",
+      "pl": "Dotychczasowe piśmiennictwo, próbujące określić rzeczywistą skuteczność leczenia nieoperacyjnego chorych z perforacją wyrostka, nie pozwala ograniczyć niejednorodności i niekompletności danych. Dlatego nie da się odróżnić rzeczywistego stanu klinicznego chorych leczonych zachowawczo i operowanych, i nie można uzyskać rozstrzygających danych.",
+      "en": "The existing literature that try to determine the real efficacy of the non-operative management in patients with perforated AA has no possibility to reduce the heterogeneity of data and the incompleteness of them. For this it’s impossible to differentiate the real clinical status of patients treated with conservative management and those treated with appendectomy and no definitive data could be obtained."
+    },
+    {
+      "t": "p",
+      "pl": "Według piśmiennictwa 30–60% dzieci z OZWR ma już perforację wyrostka w chwili zgłoszenia się do chirurga. Chirurg ma wtedy do wyboru trzy główne opcje: natychmiastową appendektomię oraz leczenie nieoperacyjne z drenażem ropnia okołowyrostkowego lub bez niego. Po skutecznym leczeniu zachowawczym, gdy dziecko wróci do normalnej aktywności, wielu chirurgów zaleca appendektomię odroczoną. Kilka prac wykazało dobre wyniki w seriach dzieci z perforacją wyrostka bez ropnia, flegmony ani guza, leczonych nieoperacyjnie dożylnymi antybiotykami o szerokim spektrum. Jak wspomniano, większość tych serii jest obciążona istotnym błędem selekcji, najczęściej z powodu nieokreślonego stanu klinicznego przy przyjęciu, który decydował o wyborze leczenia. Wszystkie opublikowane serie to dane zbierane retrospektywnie, a rozpoznanie opierano na różnych połączeniach podejrzenia klinicznego, USG i TK jamy brzusznej. Odsetek powodzeń leczenia nieoperacyjnego wynosi 62–100%. By przezwyciężyć część ograniczeń tych badań retrospektywnych, **Blakely i wsp.** przeprowadzili prospektywne RCT porównujące leczenie nieoperacyjne z wczesną appendektomią u 131 niewyselekcjonowanych dzieci z perforacją wyrostka bez cech ropnia lub guza. Protokół ustalał termin appendektomii odroczonej po skutecznym leczeniu nieoperacyjnym na 6–8 tygodni. U 89% dzieci operowanych wcześnie z powodu podejrzenia perforacji wyrostka potwierdzono to rozpoznanie ostatecznie. Pierwszorzędowym punktem końcowym był czas wyłączenia z normalnej aktywności. Był on istotnie krótszy w grupie wczesnej appendektomii niż w grupie leczenia nieoperacyjnego z późniejszą appendektomią odroczoną. Zdarzenia niepożądane były istotnie częstsze w ramieniu leczenia nieoperacyjnego. Na tej podstawie autorzy jednoznacznie preferują wczesną appendektomię w OZWR z perforacją. Późniejsza analiza kosztów oparta na tym badaniu wykazała istotną przewagę kosztowo-efektywną wczesnej appendektomii.",
+      "en": "Literature reports that 30 to 60% of children with AA have already developed appendicular perforation at the moment of the child presentation to the surgeon. The surgeon at that moment could choose between three main options: immediate appendectomy and non-operative management with or without drainage of a peri-appendiceal abscess. After successful conservative management, once the child is returned to normal activity many surgeons suggest interval appendectomy.. Several reports demonstrated good outcomes in series of children with perforated appendicitis, without abscess, phlegmon, or mass, treated non-operatively with intravenous broad-spectrum antibiotics. As already stated before the majority of these series are affected by significant selection bias, most commonly due to the undefined clinical status at presentation which has determined the treatment choice. All the published series proposed retrospectively collected data where diagnosis was based on different combinations of clinical suspicion, abdominal US and CT scan. The success rate of non-operative is reported in 62 to 100% of cases. To overcome some of the limitations of these retrospective studies, Blakely et al. performed a prospective, randomized controlled trial comparing non-operative treatment to early appendectomy in 131 unselected children with perforated AA without evidence of abscess or mass. The protocol fixed the date of interval appendectomy following successful non-operative treatment after 6 to 8 weeks. The 89% of the children who underwent early appendectomy for suspected perforated appendicitis had this as a final diagnosis. The primary outcome was time away from normal activities. It has been demonstrated to be significantly shorter in the group who underwent early appendectomy compared with those who underwent non-operative management and who returned for interval appendectomy. The adverse events rate were significantly more common in the non-operative management arm. On the basis of these findings the authors propose a clear preference for early appendectomy for perforated AA. A subsequent paper with a cost-analysis based on this trial showed a significant cost-benefit to early appendectomy."
+    },
+    {
+      "t": "p",
+      "pl": "Inne RCT, dotyczące dzieci z OZWR z ropniem, nie wykazało przewagi wstępnej appendektomii laparoskopowej nad wstępnym leczeniem nieoperacyjnym z appendektomią odroczoną pod względem łącznego czasu hospitalizacji, odsetka nawrotów ropnia ani łącznych kosztów. Analiza badań obejmujących tylko dzieci w metaanalizie OZWR powikłanego ropniem lub flegmoną wykazała, że w porównaniu z grupą nieoperacyjną grupa wczesnej appendektomii miała więcej powikłań ogółem, zakażeń rany i ropni brzusznych/miednicznych. Nie stwierdzono różnic w czasie pierwszej hospitalizacji, niedrożności porażennej/mechanicznej ani reoperacjach. Podobne wyniki dała inna niedawna metaanaliza dotycząca dzieci z powikłanym OZWR.",
+      "en": "Another randomized controlled trial focusing on children with appendicitis with abscess, didn’t find advantages between initial laparoscopic appendectomy versus initial non-operative management and interval appendectomy in terms of total hospitalization, recurrent abscess rate or total charges. An analysis of the studies that included only pediatric patients in a meta-analysis about appendicitis complicated with abscess or phlegmon revealed that, compared with the non-operative group, the early appendectomy group had a greater rate of overall complications, wound infections and abdominal/pelvic abscess formation. No differences were found between the two groups in the duration of first hospitalization, ileus/bowel obstruction and reoperations. Similar results emerged in another recent meta-analysis about pediatric patients with complicated appendicitis."
+    },
+    {
+      "t": "p",
+      "pl": "Wreszcie metaanaliza dwóch RCT dotyczących powikłanego OZWR wykazała, że u dzieci z perforacją wyrostka bez ropnia przy przyjęciu przewagę wydaje się mieć wczesna appendektomia, natomiast u dzieci z ropniem wewnątrzbrzusznym przy przyjęciu sporne pytanie „wczesna czy odroczona appendektomia” pozostaje otwarte, bo nie ma przekonujących danych o istotnych różnicach między tymi podejściami. Potrzeba więcej badań z randomizacją wysokiej jakości, by wykazać ryzyko i korzyści leczenia operacyjnego i nieoperacyjnego powikłanego OZWR.",
+      "en": "Finally a meta-analysis of the two randomized controlled trials about complicated acute appendicitis found that for children with perforated appendicitis and no abscess at presentation, it appears that early appendectomy is favored, while for children with an intra-abdominal abscess at presentation, the controversial question of early versus interval appendectomy is still alive because there is no convincing evidence suggesting major differences between the two surgical approaches. More high quality randomized studies are needed to demonstrate the risks and benefits of operative and nonoperative approaches to complicated appendicitis."
+    }
+  ],
+  "keyPoints": [
+    "Niepowikłane OZWR = bez perforacji, ropnia i nacieku; powikłane = z ograniczoną perforacją, ropniem lub naciekiem.",
+    "RCT u dorosłych: antybiotyk zawodzi wcześnie u ok. 5–14% chorych (Eriksson 1/20, Hansson 11/119, Vons 14/120, Styrud 18/128); nawroty w roku: Styrud 16/110, Hansson 15/108, Eriksson 7/19; Vons – 30/120 operowanych w roku.",
+    "Metaanalizy: przy antybiotyku mniej powikłań (np. Mason OR 0,54; Varadhan 2012 RR 0,69), ale mniejsza skuteczność z powodu nawrotów; Cochrane 2011 – skuteczność 73,4% vs 97,4%.",
+    "Część OZWR ustępuje samoistnie (3,6–20%), a TK zwiększa liczbę rozpoznań i appendektomii – możliwe nadrozpoznawanie; OZWR z perforacją i bez może być różnymi chorobami.",
+    "Powikłane OZWR u dorosłych (metaanaliza Simillisa, 1572 chorych, badania nierandomizowane): leczenie zachowawcze – mniej powikłań (OR 0,24), ropni, zakażeń rany i reoperacji przy podobnym czasie pobytu.",
+    "Dzieci: niepowikłane OZWR – leczenie nieoperacyjne wykonalne (powodzenie 74–97%, nawroty 14%); perforacja bez ropnia – lepsza wczesna appendektomia (Blakely, 131 dzieci); z ropniem – brak wyraźnej przewagi."
+  ],
+  "practice": [
+    "Antybiotyk zamiast operacji rozważaj tylko przy **potwierdzonym w obrazowaniu niepowikłanym** OZWR i powiedz choremu wprost: w badaniach ok. 14–25% chorych i tak było operowanych w ciągu roku.",
+    "Ropień okołowyrostkowy lub naciek u dorosłego: leczenie zachowawcze (antybiotyk ± drenaż pod kontrolą obrazowania) zwykle daje mniej powikłań niż pilna operacja.",
+    "U dziecka z perforacją wyrostka **bez ropnia** – raczej wczesna appendektomia (krótszy powrót do aktywności, mniej zdarzeń niepożądanych niż leczenie nieoperacyjne + operacja odroczona).",
+    "Pamiętaj o rozpoznaniu histopatologicznym: zapalenie ograniczone do błony śluzowej/podśluzowej nie dowodzi, że operacja była potrzebna.",
+    "Dane z tego przeglądu konfrontuj z wytycznymi WSES 2020 (w tym pakiecie) – one porządkują, komu dać antybiotyk, a kogo operować."
+  ],
+  "safety": [
+    "Leczenie zachowawcze wymaga kontroli: brak poprawy po 24–48 h, narastający ból lub objawy otrzewnowe = wskazanie do operacji.",
+    "Rozlane zapalenie otrzewnej, posocznica brzuszna lub wolna perforacja – zawsze pilna operacja (wykluczone z leczenia zachowawczego we wszystkich badaniach).",
+    "Badania wyłączały m.in. ciężarne, chorych z niedoborem odporności i nieswoistym zapaleniem jelit – u nich dane o antybiotyku są bardzo skąpe."
+  ],
+  "gloss": {
+    "AAS": "Adult Appendicitis Score – skala ryzyka OZWR u dorosłych.",
+    "WMD": "Ważona różnica średnich (ang. weighted mean difference) w metaanalizie.",
+    "SMD": "Standaryzowana różnica średnich (ang. standardized mean difference).",
+    "NRS": "Skala numeryczna bólu (0–10).",
+    "RIF": "Prawy dół biodrowy (ang. right iliac fossa).",
+    "ASAA": "Antibiotics vs. Surgery in Acute Appendicitis – włoskie RCT.",
+    "APPAC": "APPendicitis ACuta – fińskie RCT antybiotyku i appendektomii."
+  },
+  "quiz": [
+    {
+      "q": "Jak przegląd (za piśmiennictwem) definiuje niepowikłane OZWR?",
+      "options": [
+        "OZWR bez perforacji, ropnia okołowyrostkowego i nacieku",
+        "OZWR bez kamienia kałowego i bez gorączki powyżej 38°C",
+        "OZWR z objawami trwającymi krócej niż 48 godzin od początku",
+        "OZWR z wynikiem w skali Alvarado poniżej 7 punktów"
+      ],
+      "correct": 0,
+      "explain": "Niepowikłane OZWR to OZWR bez perforacji, ropnia okołowyrostkowego i guza zapalnego (nacieku). Kamień kałowy i czas objawów to czynniki ryzyka, nie elementy tej definicji."
+    },
+    {
+      "q": "Co wykazała metaanaliza Simillisa i wsp. w powikłanym OZWR (ropień, naciek)?",
+      "options": [
+        "Więcej reoperacji przy leczeniu zachowawczym",
+        "Mniej powikłań przy leczeniu zachowawczym",
+        "Krótszy pobyt po pilnej appendektomii",
+        "Niższą śmiertelność po pilnej appendektomii"
+      ],
+      "correct": 1,
+      "explain": "Leczenie zachowawcze wiązało się z mniejszą liczbą powikłań (OR 0,24), ropni, zakażeń rany i reoperacji; czas pobytu i dożylnej antybiotykoterapii był podobny, a śmiertelność się nie różniła."
+    },
+    {
+      "q": "Dziecko z perforacją wyrostka bez ropnia i bez guza. Co wykazało RCT Blakely’ego i wsp.?",
+      "options": [
+        "Leczenie nieoperacyjne skraca czas wyłączenia z aktywności",
+        "Obie strategie dają taką samą liczbę zdarzeń niepożądanych",
+        "Wczesna appendektomia skraca czas wyłączenia z aktywności",
+        "Drenaż przezskórny jest lepszy niż wczesna appendektomia"
+      ],
+      "correct": 2,
+      "explain": "Czas wyłączenia z normalnej aktywności był istotnie krótszy po wczesnej appendektomii, a zdarzenia niepożądane – częstsze przy leczeniu nieoperacyjnym z appendektomią odroczoną. Analiza kosztów też wypadła na korzyść wczesnej operacji."
+    },
+    {
+      "q": "Jaki odsetek samoistnych ustąpień OZWR podają opisy przypadków i serie po wprowadzeniu USG i TK?",
+      "options": [
+        "0,5–2%",
+        "25–40%",
+        "40–60%",
+        "3,6–20%"
+      ],
+      "correct": 3,
+      "explain": "Odsetek samoistnych ustąpień wynosi 3,6–20,0%, a najwyższy (do 20%) opisano, gdy OZWR rozpoznano w TK – co wiąże się z nadrozpoznawaniem w TK."
+    },
+    {
+      "q": "Które badanie omówione w przeglądzie zostało wycofane z czasopisma?",
+      "options": [
+        "Badanie Vonsa i wsp. z Francji",
+        "Badanie Malika i Bariego",
+        "Badanie Styruda i wsp. ze Szwecji",
+        "Badanie Erikssona i Granströma"
+      ],
+      "correct": 1,
+      "explain": "Artykuł Malika i Bariego wycofano w 2011 r., bo znaczne jego części opublikowano wcześniej w innych badaniach; mimo to wchodzi do części metaanaliz."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Powikłane OZWR – definicja",
+      "back": "OZWR z miejscową lub ograniczoną perforacją z ropniem okołowyrostkowym lub naciekiem (guzem zapalnym)."
+    },
+    {
+      "front": "Przegląd Cochrane 2011: skuteczność antybiotyku vs operacji",
+      "back": "73,4% vs 97,4% (wyleczenie w 2 tyg. bez poważnych powikłań i nawrotu w roku); antybiotyk nie gorszy przy 20% marginesie non-inferiority, ale appendektomia pozostała złotym standardem."
+    },
+    {
+      "front": "Odsetek nawrotów po antybiotyku w RCT – ok. po roku",
+      "back": "Zwykle ok. 14% (Styrud 16/110, Hansson 15/108); w małym badaniu Erikssona 7/19; Vons – 30/120 operowanych w roku (26 z OZWR)."
+    },
+    {
+      "front": "Kohorta Di Saverio – wyniki",
+      "back": "159 chorych, amoksycylina z klawulanianem 1 g 3 × dz. 5–7 dni: niepowodzenie w 7 dni 11,9%, nawroty po 2 latach 13,8% (14/22 wyleczonych kolejnym kursem), skuteczność długoterminowa 83%."
+    },
+    {
+      "front": "Wpływ TK na rozpoznawanie OZWR",
+      "back": "Więcej TK → więcej wykrytych OZWR i appendektomii (zwłaszcza przy niskim Alvarado); samoistne ustąpienie do 20% OZWR rozpoznanych w TK – możliwe nadrozpoznawanie."
+    },
+    {
+      "front": "Metaanaliza Simillisa (powikłane OZWR) – najważniejsze wyniki",
+      "back": "17 badań nierandomizowanych, 1572 chorych: leczenie zachowawcze – mniej powikłań (OR 0,24), niedrożności (OR 0,35), ropni (OR 0,19), zakażeń rany (OR 0,28) i reoperacji (OR 0,17); podobny czas pobytu."
+    },
+    {
+      "front": "Dzieci z perforacją wyrostka: ile już ma perforację przy przyjęciu? Co wybrać?",
+      "back": "30–60%. Bez ropnia – raczej wczesna appendektomia (RCT Blakely’ego); z ropniem – brak przekonujących różnic między wczesną a odroczoną appendektomią."
+    },
+    {
+      "front": "Śmiertelność po appendektomii w kohorcie szwedzkiej (Blomqvist)",
+      "back": "3,5 × większa po operacji OZWR bez perforacji, 6,5 × przy perforacji i 9,1 × po negatywnej appendektomii (porównanie z populacją)."
+    }
+  ]
+}

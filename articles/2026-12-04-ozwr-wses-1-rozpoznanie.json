@@ -1,0 +1,602 @@
+{
+  "id": "2026-12-04-ozwr-wses-1-rozpoznanie",
+  "date": "2026-12-04",
+  "kind": "podstawy",
+  "domain": "chirurgia",
+  "extra": "ostry-brzuch",
+  "minutes": 27,
+  "long": false,
+  "lek": true,
+  "title": "OZWR – wytyczne WSES 2020, cz. 1/5: rozpoznanie (skale kliniczne, biomarkery, dzieci i ciąża)",
+  "titleOrig": "Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines (Background, Methods, Topic 1: Diagnosis – Q.1.1–1.4)",
+  "why": "Najczęstszy ostry brzuch na dyżurze i pewne pytania na LEK-u. Ta część odpowiada na pytanie **kiedy rozpoznajemy OZWR**: które skale (Alvarado, **AIR**, **AAS**, PAS) pozwalają wykluczyć chorobę, a które wskazują chorych do obrazowania, ile warte są CRP, leukocyty i prokalcytonina oraz jak postępować u **dzieci i kobiet w ciąży**. Do tego dane o przebiegu: ile perforacji i jaka śmiertelność.",
+  "scope": {
+    "full": true,
+    "text": "Część 1 z 5 pełnego tłumaczenia wytycznych WSES 2020 (bez bibliografii): streszczenie, tło, metody, wyniki i zagadnienie 1 – rozpoznanie: skale kliniczne i biomarkery (pytania 1.1–1.4). Obrazowanie (1.5–1.6) – w części 2. Tabela 1 (pytania badawcze) i Tabela 3 (zestawienie zaleceń) nie są powtórzone, bo zawierają dosłownie te same pytania i zalecenia co tekst; Tabela 2 (GRADE) przetłumaczona."
+  },
+  "readerNotes": [
+    "**Nowsza wersja (2025):** w 2026 r. ukazała się kolejna aktualizacja wytycznych WSES (Podda M i wsp., JAMA Surgery 2026;161(3):283–295; licencja nie pozwala jej tu przetłumaczyć). Z jej streszczenia: 35 zaleceń; skale kliniczne łączone z obrazowaniem zmniejszają odsetek negatywnych appendektomii, leczenie nieoperacyjne jest bezpieczne u wybranych chorych z niepowikłanym OZWR, appendektomię można bezpiecznie odroczyć do 24 h, laparoskopia pozostaje standardem, po operacji powikłanego OZWR wystarczą zwykle 2–3 dni antybiotyku, a po leczeniu nieoperacyjnym ropnia potrzebna jest kontrola w kierunku nowotworu wyrostka. Kierunek zaleceń z 2020 r. się nie zmienił – szczegóły nowej wersji sprawdź w oryginale.",
+    "**Jednostki:** w oryginale leukocyty podano jako „16 000/ml” i neutrofile „> 7500/ml” – chodzi o liczbę w **mikrolitrze** (= /mm³), w Polsce zapisywaną jako 16 × 10⁹/l (16 G/l). Zostawiliśmy zapis oryginału. CRP w mg/l jak w polskich laboratoriach (10 mg/l = 1 mg/dl).",
+    "W pracy Benito i wsp. czułość, wartość predykcyjną ujemną i swoistość APPY1 podano bez znaku % (97,8; 95,1; 40,6) – to odsetki.",
+    "Skale AAS, AIR i RIPASA nie są w Polsce szeroko stosowane – w praktyce i na LEK-u najczęściej pojawia się **skala Alvarado**. **Uzupełnienie spoza artykułu:** Alvarado (MANTRELS, 0–10 pkt) = przemieszczenie bólu do prawego dołu biodrowego 1, brak łaknienia 1, nudności/wymioty 1, tkliwość w prawym dole biodrowym 2, objaw otrzewnowy (Blumberga) 1, gorączka ≥ 37,3°C 1, leukocytoza > 10 000/µl 2, przesunięcie w lewo 1.",
+    "Prokalcytonina, kalprotektyna, IMA, LRG i test APPY1 to głównie narzędzia badawcze – w polskim SOR-ze rutynowo masz morfologię z rozmazem, CRP i badanie moczu.",
+    "Rozdział dotyczy dorosłych i dzieci 1–16 lat; niemowląt nie obejmuje. Dane o ciąży są nieliczne (zalecenie 2C)."
+  ],
+  "source": {
+    "authors": "Salomone Di Saverio, Mauro Podda, Belinda De Simone, Marco Ceresoli, Goran Augustin, Alice Gori, Marja Boermeester, Massimo Sartelli, Federico Coccolini, Antonio Tarasconi, Nicola De’ Angelis, Dieter G. Weber, Matti Tolonen, Arianna Birindelli, Walter Biffl, Ernest E. Moore, Michael Kelly, Kjetil Soreide, Jeffry Kashuk, Richard Ten Broek, Carlos Augusto Gomes, Michael Sugrue, Richard Justin Davies, Dimitrios Damaskos, Ari Leppäniemi, Andrew Kirkpatrick, Andrew B. Peitzman, Gustavo P. Fraga, Ronald V. Maier, Raul Coimbra, Massimo Chiarugi, Gabriele Sganga, Adolfo Pisanu, Gian Luigi De’ Angelis, Edward Tan, Harry Van Goor, Francesco Pata, Isidoro Di Carlo, Osvaldo Chiara, Andrey Litvin, Fabio C. Campanile, Boris Sakakushev, Gia Tomadze, Zaza Demetrashvili, Rifat Latifi, Fakri Abu-Zidan, Oreste Romeo, Helmut Segovia-Lohse, Gianluca Baiocchi, David Costa, Sandro Rizoli, Zsolt J. Balogh, Cino Bendinelli, Thomas Scalea, Rao Ivatury, George Velmahos, Roland Andersson, Yoram Kluger, Luca Ansaloni, Fausto Catena",
+    "journal": "World Journal of Emergency Surgery",
+    "year": 2020,
+    "doi": "10.1186/s13017-020-00306-3",
+    "pmid": "32295644",
+    "pmcid": "PMC7386163",
+    "citation": "Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg. 2020;15(1):27."
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Tłumaczenie na język polski (część 1 z 5); streszczenie z PubMed; pominięte bibliografia, numery odnośników oraz Tabele 1 i 3 (powtarzają pytania i zalecenia z tekstu); w Tabeli 2 dodano oznaczenia 1A–2D; dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, quiz i fiszki."
+  },
+  "blocks": [
+    {
+      "t": "h3",
+      "pl": "Streszczenie – tło i cele",
+      "en": "Abstract – Background and aims"
+    },
+    {
+      "t": "p",
+      "pl": "Ostre zapalenie wyrostka robaczkowego (OZWR) jest jedną z najczęstszych przyczyn ostrego bólu brzucha. Rozpoznanie OZWR nadal bywa trudne, a w różnych ośrodkach i praktykach na świecie wciąż istnieją kontrowersje dotyczące leczenia. W lipcu 2015 r. Światowe Towarzystwo Chirurgii Ratunkowej (WSES) zorganizowało w Jerozolimie pierwszą konferencję uzgodnieniową na temat rozpoznawania i leczenia OZWR u dorosłych, aby opracować wytyczne oparte na danych naukowych. W czerwcu 2019 r. w Nijmegen odbyła się konferencja aktualizacyjna i wytyczne zaktualizowano, by przedstawić oparte na danych stwierdzenia i zalecenia odpowiadające zróżnicowanej praktyce klinicznej: stosowanie skal klinicznych i badań obrazowych w rozpoznawaniu OZWR, wskazania i czas operacji, leczenie nieoperacyjne i antybiotyki, laparoskopia i techniki operacyjne, śródoperacyjna ocena stopnia zaawansowania oraz antybiotykoterapia okołooperacyjna.",
+      "en": "Acute appendicitis (AA) is among the most common causes of acute abdominal pain. Diagnosis of AA is still challenging and some controversies on its management are still present among different settings and practice patterns worldwide. In July 2015, the World Society of Emergency Surgery (WSES) organized in Jerusalem the first consensus conference on the diagnosis and treatment of AA in adult patients with the intention of producing evidence-based guidelines. An updated consensus conference took place in Nijemegen in June 2019 and the guidelines have now been updated in order to provide evidence-based statements and recommendations in keeping with varying clinical practice: use of clinical scores and imaging in diagnosing AA, indications and timing for surgery, use of non-operative management and antibiotics, laparoscopy and surgical techniques, intra-operative scoring, and peri-operative antibiotic therapy."
+    },
+    {
+      "t": "h3",
+      "pl": "Streszczenie – metody",
+      "en": "Abstract – Methods"
+    },
+    {
+      "t": "p",
+      "pl": "Ten dokument podsumowuje wytyczne WSES dotyczące rozpoznawania i leczenia OZWR. Przegląd piśmiennictwa zaktualizowano do 2019 r., a stwierdzenia i zalecenia opracowano metodą GRADE. Stwierdzenia przegłosowali, ewentualnie zmodyfikowali i ostatecznie zatwierdzili uczestnicy konferencji i zespół współautorów, stosując metodę delficką przy każdej kontrowersji co do stwierdzenia lub zalecenia. Dołączono tabele z zagadnieniami i pytaniami badawczymi, strategiami wyszukiwania oraz stwierdzeniami i zaleceniami WSES. Przedstawiono też dwa praktyczne algorytmy kliniczne w formie schematów – dla dorosłych i dla dzieci (< 16 lat).",
+      "en": "This executive manuscript summarizes the WSES guidelines for the diagnosis and treatment of AA. Literature search has been updated up to 2019 and statements and recommendations have been developed according to the GRADE methodology. The statements were voted, eventually modified, and finally approved by the participants to the consensus conference and by the board of co-authors, using a Delphi methodology for voting whenever there was controversy on a statement or a recommendation. Several tables highlighting the research topics and questions, search syntaxes, and the statements and the WSES evidence-based recommendations are provided. Finally, two different practical clinical algorithms are provided in the form of a flow chart for both adults and pediatric (< 16 years old) patients."
+    },
+    {
+      "t": "h3",
+      "pl": "Streszczenie – wnioski",
+      "en": "Abstract – Conclusions"
+    },
+    {
+      "t": "p",
+      "pl": "Wytyczne WSES 2020 dotyczące OZWR zawierają zaktualizowane, oparte na danych stwierdzenia i zalecenia w zakresie: (1) rozpoznania, (2) leczenia nieoperacyjnego niepowikłanego OZWR, (3) czasu wykonania appendektomii i opóźnienia w szpitalu, (4) leczenia operacyjnego, (5) śródoperacyjnej oceny stopnia OZWR, (6) postępowania w OZWR z perforacją i naciekiem zapalnym lub ropniem oraz (7) antybiotykoterapii okołooperacyjnej.",
+      "en": "The 2020 WSES guidelines on AA aim to provide updated evidence-based statements and recommendations on each of the following topics: (1) diagnosis, (2) non-operative management for uncomplicated AA, (3) timing of appendectomy and in-hospital delay, (4) surgical treatment, (5) intra-operative grading of AA, (6) management of perforated AA with phlegmon or abscess, and (7) peri-operative antibiotic therapy."
+    },
+    {
+      "t": "h",
+      "pl": "Tło",
+      "en": "Background"
+    },
+    {
+      "t": "p",
+      "pl": "Ostry ból brzucha odpowiada za 7–10% wszystkich zgłoszeń do szpitalnego oddziału ratunkowego (SOR). Ostre zapalenie wyrostka robaczkowego (OZWR; ang. _acute appendicitis_, AA) to jedna z najczęstszych przyczyn bólu w dole brzucha, z powodu której pacjenci zgłaszają się na SOR, i najczęstsze rozpoznanie u młodych chorych przyjmowanych do szpitala z powodu ostrego brzucha.",
+      "en": "Acute abdominal pain accounts for 7–10% of all emergency department accesses. Acute appendicitis (AA) is among the most common causes of lower abdominal pain leading patients to attend the emergency department and the most common diagnosis made in young patients admitted to the hospital with an acute abdomen."
+    },
+    {
+      "t": "p",
+      "pl": "Zapadalność na OZWR stale maleje od końca lat 40. XX wieku. W krajach rozwiniętych OZWR występuje u 5,7–50 osób na 100 000 mieszkańców rocznie, najczęściej między 10. a 30. rokiem życia.",
+      "en": "The incidence of AA has been declining steadily since the late 1940s. In developed countries, AA occurs at a rate of 5.7–50 patients per 100,000 inhabitants per year, with a peak between the ages of 10 and 30."
+    },
+    {
+      "t": "p",
+      "pl": "Opisywane są różnice geograficzne: ryzyko OZWR w ciągu życia wynosi 9% w USA, 8% w Europie i 2% w Afryce. Ponadto obraz kliniczny, ciężkość choroby, diagnostyka obrazowa i leczenie chirurgiczne OZWR bardzo się różnią w zależności od zamożności kraju.",
+      "en": "Geographical differences are reported, with a lifetime risk for AA of 9% in the USA, 8% in Europe, and 2% in Africa. Moreover, there is great variation in the presentation, severity of the disease, radiological workup, and surgical management of patients having AA that is related to country income."
+    },
+    {
+      "t": "p",
+      "pl": "Odsetek perforacji wynosi od 16% do 40%; częściej dochodzi do niej w młodszych grupach wiekowych (40–57%) i u chorych po 50. roku życia (55–70%).",
+      "en": "The rate of perforation varies from 16% to 40%, with a higher frequency occurring in younger age groups (40–57%) and in patients older than 50 years (55–70%)."
+    },
+    {
+      "t": "p",
+      "pl": "Perforacja wyrostka wiąże się z większą chorobowością i śmiertelnością niż OZWR bez perforacji. Ryzyko zgonu w OZWR bez zgorzeli wynosi mniej niż 0,1%, w zgorzelinowym OZWR rośnie do 0,6%, a w OZWR z perforacją sięga ok. 5%. Coraz więcej danych wskazuje, że perforacja nie jest nieuniknionym skutkiem niedrożności światła wyrostka – nie u wszystkich chorych z OZWR dochodzi do perforacji, a samoistne ustąpienie choroby może być nawet częste.",
+      "en": "Appendiceal perforation is associated with increased morbidity and mortality compared with non-perforating AA. The mortality risk of acute but not gangrenous AA is less than 0.1%, but the risk rises to 0.6% in gangrenous AA. On the other hand, perforated AA carries a higher mortality rate of around 5%. Currently, growing evidence suggests that perforation is not necessarily the inevitable result of appendiceal obstruction, and an increasing amount of evidence now suggests not only that not all patients with AA will progress to perforation, but even that resolution may be a common event."
+    },
+    {
+      "t": "p",
+      "pl": "Kliniczne rozpoznanie OZWR bywa trudne i wymaga połączenia objawów klinicznych, badań laboratoryjnych i obrazowych. Diagnostykę mogą usprawnić skale kliniczne obejmujące badanie przedmiotowe i markery zapalne. Stosowano wiele prostych skal jako ustrukturyzowany algorytm oceny ryzyka OZWR, ale żadna nie została powszechnie przyjęta. Drugą dużą kontrowersją jest rola badań obrazowych: ultrasonografii (USG), tomografii komputerowej (TK) i rezonansu magnetycznego (MR).",
+      "en": "The clinical diagnosis of AA is often challenging and involves a synthesis of clinical, laboratory, and radiological findings. The diagnostic workup could be improved by using clinical scoring systems that involve physical examination findings and inflammatory markers. Many simple and user-friendly scoring systems have been used as a structured algorithm in order to aid in predicting the risk of AA, but none has been widely accepted. The role of diagnostic imaging, such as ultrasound (US), computed tomography (CT), or magnetic resonance imaging (MRI), is another major controversy."
+    },
+    {
+      "t": "p",
+      "pl": "Od kiedy w XIX wieku chirurdzy zaczęli wykonywać appendektomie, operacja jest najpowszechniej przyjętym leczeniem – w USA wykonuje się ponad 300 000 appendektomii rocznie. Obecne dane wskazują, że najskuteczniejszym leczeniem operacyjnym jest **appendektomia laparoskopowa** (ang. _laparoscopic appendectomy_, LA): w porównaniu z appendektomią otwartą (ang. _open appendectomy_, OA) wiąże się z rzadszym zakażeniem rany i mniejszą chorobowością po zabiegu, krótszym pobytem w szpitalu i lepszą jakością życia.",
+      "en": "Since surgeons started performing appendectomies in the nineteenth century, surgery has been the most widely accepted treatment, with more than 300,000 appendectomies performed annually in the USA. Current evidence shows laparoscopic appendectomy (LA) to be the most effective surgical treatment, being associated with a lower incidence of wound infection and post-intervention morbidity, shorter hospital stay, and better quality of life scores when compared to open appendectomy (OA)."
+    },
+    {
+      "t": "p",
+      "pl": "Mimo postępów w diagnostyce kluczowa decyzja – operować czy nie – nadal bywa trudna. W ciągu ostatnich 20 lat odżyło zainteresowanie **leczeniem nieoperacyjnym** niepowikłanego OZWR, prawdopodobnie dzięki rzetelniejszej analizie powikłań pooperacyjnych i kosztów zabiegów, związanych głównie z coraz szerszym stosowaniem technik małoinwazyjnych.",
+      "en": "Despite all the improvements in the diagnostic process, the crucial decision as to whether to operate or not remains challenging. Over the past 20 years, there has been renewed interest in the non-operative management of uncomplicated AA, probably due to a more reliable analysis of postoperative complications and costs of surgical interventions, which are mostly related to the continuously increasing use of minimally invasive techniques."
+    },
+    {
+      "t": "p",
+      "pl": "Częstość najczęstszych powikłań pooperacyjnych – zakażenia rany, ropnia wewnątrzbrzusznego i niedrożności porażennej – różni się między OA (ogólny odsetek powikłań 11,1%) i LA (8,7%).",
+      "en": "The most common postoperative complications, such as wound infection, intra-abdominal abscess, and ileus, vary in frequency between OA (overall complication rate of 11.1%) and LA (8.7%)."
+    },
+    {
+      "t": "p",
+      "pl": "W sierpniu 2013 r. Komitet Organizacyjny 2. Światowego Kongresu Światowego Towarzystwa Chirurgii Ratunkowej (ang. _World Society of Emergency Surgery_, WSES) upoważnił prezesa do zorganizowania pierwszej konferencji uzgodnieniowej na temat OZWR w celu opracowania wytycznych WSES. Konferencja odbyła się w Jerozolimie 6 lipca 2015 r., podczas 3. Światowego Kongresu WSES; następnie opublikowano jerozolimskie wytyczne WSES dotyczące rozpoznawania i leczenia OZWR.",
+      "en": "In August 2013, the Organizational Board of the 2nd World Congress of the World Society of Emergency Surgery (WSES) endorsed its president to organize the first Consensus Conference on AA, in order to develop the WSES Guidelines on this topic. The Consensus Conference on AA was held in Jerusalem, Israel, on July 6, 2015, during the 3rd World Congress of the WSES, following which, the WSES Jerusalem guidelines for diagnosis and treatment of AA were published."
+    },
+    {
+      "t": "p",
+      "pl": "W ciągu ostatnich 4 lat nadal dyskutowano o ważnych kwestiach leczenia OZWR: czasie wykonania appendektomii, bezpieczeństwie opóźnienia operacji w szpitalu i wskazaniach do appendektomii odroczonej (ang. _interval appendectomy_) po ustąpieniu OZWR leczonego antybiotykami. Dlatego zarząd WSES postanowił zaktualizować wytyczne jerozolimskie z 2016 r.",
+      "en": "Over the last 4 years, major issues still open to debate in the management of AA have been reported concerning the timing of appendectomy, the safety of in-hospital delay, and the indications to interval appendectomy following the resolution of AA with antibiotics. Therefore, the board of the WSES decided to convene an update of the 2016 Jerusalem guidelines."
+    },
+    {
+      "t": "h",
+      "pl": "Materiał i metody",
+      "en": "Materials and methods"
+    },
+    {
+      "t": "p",
+      "pl": "Zaktualizowane wytyczne uzgodnieniowe opracowała pod auspicjami WSES grupa robocza ds. ostrego zapalenia wyrostka robaczkowego.",
+      "en": "These updated consensus guidelines were written under the auspices of the WSES by the acute appendicitis working group."
+    },
+    {
+      "t": "p",
+      "pl": "Koordynator (S. Di Saverio) zaprosił sześciu doświadczonych w leczeniu OZWR chirurgów (G. Augustin, A. Birindelli, B. De Simone, M. Podda, M. Sartelli i M. Ceresoli) jako ekspertów tej aktualizacji. Eksperci przejrzeli i zaktualizowali pierwotną listę kluczowych pytań z poprzedniej wersji wytycznych. Temat podzielono na siedem głównych zagadnień: (1) rozpoznanie, (2) leczenie nieoperacyjne niepowikłanego OZWR, (3) czas wykonania appendektomii i opóźnienie w szpitalu, (4) leczenie operacyjne, (5) śródoperacyjna ocena stopnia OZWR, (6) postępowanie w OZWR z perforacją i naciekiem zapalnym (ang. _phlegmon_) lub ropniem, (7) profilaktyka antybiotykowa i antybiotykoterapia pooperacyjna.",
+      "en": "The coordinating researcher (S. Di Saverio) invited six experienced surgeons (G. Augustin, A. Birindelli, B. De Simone, M. Podda, M. Sartelli, and M. Ceresoli) with high-level experience in the management of AA to serve as experts in this 2020 update of the WSES Jerusalem guidelines. The experts reviewed and updated the original list of key questions on the diagnosis and treatment of AA addressed in the previous version of the guidelines. The subject of AA was divided into seven main topics: (1) diagnosis, (2) non-operative management of uncomplicated AA, (3) timing of appendectomy and in-hospital delay, (4) surgical treatment, (5) intra-operative grading of AA, (6) management of perforated AA with phlegmon or abscess, and (7) antibiotic prophylaxis and postoperative antibiotic treatment."
+    },
+    {
+      "t": "p",
+      "pl": "Uwzględniono dorosłych i dzieci, formułując osobne stwierdzenia i zalecenia dla obu grup. Za pacjentów pediatrycznych uznano dzieci i młodzież w wieku 1–16 lat. Niemowlęta wyłączono z przeglądu.",
+      "en": "Both adults and pediatric populations were considered and specific statements and recommendations were made for each of two groups. Pediatric patients were defined as including children and adolescents aged between 1 and 16 years old. Infants were excluded from this review."
+    },
+    {
+      "t": "p",
+      "pl": "Na podstawie listy zagadnień sformułowano pytania badawcze w schemacie PICO (populacja, interwencja/ekspozycja, porównanie, wynik), które posłużyły do przeszukania piśmiennictwa (tabela 1 oryginału – pytania kluczowe powtarzają się niżej jako śródtytuły, więc tabeli nie powtarzamy).",
+      "en": "Based upon the list of topics, research questions (Patients/Population, Intervention/Exposure, Comparison, Outcome (PICO)) were formulated, reviewed, and adopted as guidance to conduct an exploratory literature search (Table 1)."
+    },
+    {
+      "t": "p",
+      "pl": "Przeszukiwanie prowadzono we współpracy ze specjalistą informacji medycznej Uniwersytetu Bolońskiego (A. Gori). Przeszukano bazy MEDLINE, Scopus, Embase, Web of Science i Cochrane Central Register of Controlled Trials; włączano nowe publikacje z okresu od kwietnia 2015 do czerwca 2019 r. bez ograniczeń. Strategie wyszukiwania podano w materiale uzupełniającym 1.",
+      "en": "The searches were conducted in cooperation with a medical information specialist from the University of Bologna (A. Gori). A computerized search of different databases (MEDLINE, Scopus, Embase, Web of Science, and the Cochrane Central Register of Controlled Trials), and new citations were included for the period April 2015 to June 2019. No search restrictions were imposed. Search syntaxes have been reported in (Supplemetary material file 1)."
+    },
+    {
+      "t": "p",
+      "pl": "Wyniki selekcjonowano i porządkowano tak, by objąć opublikowane badania z randomizacją, badania bez randomizacji, konferencje uzgodnieniowe, raporty zjazdowe, wytyczne, publikacje rządowe, przeglądy systematyczne i metaanalizy.",
+      "en": "The search results were selected and categorized to allow comprehensive published abstract of randomized clinical trials, non-randomized studies, consensus conferences, congress reports, guidelines, government publications, systematic reviews, and meta-analyses."
+    },
+    {
+      "t": "p",
+      "pl": "W wytycznych jerozolimskich z 2016 r. poziom danych (ang. _evidence level_, EL) i siłę zalecenia (ang. _grade of recommendation_, GoR) określano wg klasyfikacji oksfordzkiej. W tej aktualizacji jakość danych i siłę zaleceń oceniono systemem GRADE.",
+      "en": "In the 2016 Jerusalem guidelines, the Oxford classification was used to grade the evidence level (EL) and the grade of recommendation (GoR) for each statement. In this updated document, quality of evidence and strength of recommendations have been evaluated according to the Grading of Recommendations, Assessment, Development and Evaluation (GRADE) system."
+    },
+    {
+      "t": "p",
+      "pl": "GRADE to hierarchiczne narzędzie, które systematycznie ocenia piśmiennictwo i określa poziom danych na podstawie rodzaju włączonych badań. Jakość danych (ang. _quality of evidence_, QoE) może być wysoka, umiarkowana, niska lub bardzo niska; obniża się ją przy istotnym ryzyku błędu, a podwyższa, gdy kilka badań wysokiej jakości daje spójne wyniki. Najpierw oceniano badania najwyższej jakości (przeglądy systematyczne z metaanalizą badań z randomizacją). Jeśli metaanaliza miała wystarczającą jakość, odpowiadała na pytanie badawcze; jeśli nie – oceniano badania z randomizacją (RCT) i nierandomizowane badania kohortowe. Siła zalecenia (ang. _strength of recommendation_, SoR) zależała od poziomu danych i była określana jako słaba lub silna (tabela 2).",
+      "en": "The GRADE system is a hierarchical, evidence-based tool, which systematically evaluates the available literature and focuses on the level of evidence based upon the types of studies included. The quality of evidence (QoE) can be marked as high, moderate, low, or very low. This could be either downgraded in case of significant bias or upgraded when multiple high-quality studies showed consistent results. The highest quality of evidence studies (systematic reviews with meta-analysis of randomized controlled trials) was assessed first. If the meta-analysis was of sufficient quality, it was used to answer the research question. If no meta-analysis of sufficient quality was found, randomized controlled trials (RCTs) and non-randomized cohort studies (n-RCS) were evaluated. The strength of the recommendation (SoR) was based on the level of evidence and qualified as weak or strong (Table 2)."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 2. GRADE – jakość danych i siła zaleceń",
+      "head": [
+        "Jakość danych i siła zalecenia",
+        "Bilans korzyści i szkód",
+        "Jakość metodologiczna danych",
+        "Znaczenie"
+      ],
+      "rows": [
+        [
+          "Wysoka jakość, silne zalecenie (1A)",
+          "Korzyści wyraźnie przeważają nad szkodami lub odwrotnie",
+          "Spójne dane z dobrze przeprowadzonych RCT lub wyjątkowo mocne dane z nieobciążonych badań obserwacyjnych",
+          "Zalecenie dotyczy większości chorych w większości sytuacji. Dalsze badania raczej nie zmienią pewności co do oszacowania efektu"
+        ],
+        [
+          "Umiarkowana jakość, silne zalecenie (1B)",
+          "Korzyści wyraźnie przeważają nad szkodami lub odwrotnie",
+          "Dane z RCT z istotnymi ograniczeniami (niespójne wyniki, błędy metodologiczne, pośredniość, nieprecyzyjność) lub wyjątkowo mocne dane z nieobciążonych badań obserwacyjnych",
+          "Zalecenie dotyczy większości chorych w większości sytuacji. Dalsze badania (jeśli powstaną) prawdopodobnie istotnie wpłyną na pewność oszacowania i mogą je zmienić"
+        ],
+        [
+          "Niska jakość, silne zalecenie (1C)",
+          "Korzyści wyraźnie przeważają nad szkodami lub odwrotnie",
+          "Dane dla co najmniej jednego kluczowego wyniku z badań obserwacyjnych, RCT z poważnymi błędami lub dane pośrednie",
+          "Zalecenie może się zmienić, gdy pojawią się lepsze dane. Dalsze badania prawdopodobnie istotnie wpłyną na pewność oszacowania i prawdopodobnie je zmienią"
+        ],
+        [
+          "Bardzo niska jakość, silne zalecenie (1D; rzadko stosowane)",
+          "Korzyści wyraźnie przeważają nad szkodami lub odwrotnie",
+          "Dane dla co najmniej jednego kluczowego wyniku z niesystematycznych obserwacji klinicznych lub dane bardzo pośrednie",
+          "Zalecenie może się zmienić, gdy pojawią się lepsze dane; każde oszacowanie efektu dla co najmniej jednego kluczowego wyniku jest bardzo niepewne"
+        ],
+        [
+          "Wysoka jakość, słabe zalecenie (2A)",
+          "Korzyści i szkody są zbliżone",
+          "Spójne dane z dobrze przeprowadzonych RCT lub wyjątkowo mocne dane z nieobciążonych badań obserwacyjnych",
+          "Najlepsze postępowanie może zależeć od okoliczności, chorego lub wartości społecznych. Dalsze badania raczej nie zmienią pewności oszacowania"
+        ],
+        [
+          "Umiarkowana jakość, słabe zalecenie (2B)",
+          "Korzyści i szkody są zbliżone",
+          "Dane z RCT z istotnymi ograniczeniami (niespójne wyniki, błędy metodologiczne, pośredniość, nieprecyzyjność) lub wyjątkowo mocne dane z nieobciążonych badań obserwacyjnych",
+          "U niektórych chorych w pewnych sytuacjach lepsze mogą być inne podejścia. Dalsze badania prawdopodobnie istotnie wpłyną na pewność oszacowania i mogą je zmienić"
+        ],
+        [
+          "Niska jakość, słabe zalecenie (2C)",
+          "Niepewność co do korzyści, szkód i obciążeń; mogą być zbliżone",
+          "Dane dla co najmniej jednego kluczowego wyniku z badań obserwacyjnych, RCT z poważnymi błędami lub dane pośrednie",
+          "Inne możliwości mogą być równie rozsądne. Dalsze badania bardzo prawdopodobnie istotnie wpłyną na pewność oszacowania i prawdopodobnie je zmienią"
+        ],
+        [
+          "Bardzo niska jakość, słabe zalecenie (2D)",
+          "Duża niepewność co do korzyści, szkód i obciążeń; korzyści mogą, ale nie muszą równoważyć szkód",
+          "Dane dla co najmniej jednego kluczowego wyniku z niesystematycznych obserwacji klinicznych lub dane bardzo pośrednie",
+          "Inne możliwości mogą być równie rozsądne. Każde oszacowanie efektu dla co najmniej jednego kluczowego wyniku jest bardzo niepewne"
+        ]
+      ],
+      "note": "Oznaczenia 1A–2D (cyfra = siła zalecenia, litera = jakość danych) dodano w tłumaczeniu dla wygody – tak zapisano je przy zaleceniach."
+    },
+    {
+      "t": "p",
+      "pl": "Pierwszą wersję stwierdzeń i zaleceń skomentowały grupa sterująca i rada WSES podczas 6. kongresu WSES w Nijmegen (Holandia, 26–28 czerwca 2019 r.). Po poprawkach powstała druga wersja dokumentu. Wszystkie ostateczne stwierdzenia i zalecenia z QoE i SoR umieszczono w ankiecie internetowej rozesłanej e-mailem do wszystkich autorów i członków rady WSES. Ankieta była otwarta od 1 do 15 grudnia 2019 r. Autorzy anonimowo głosowali, czy zgadzają się z każdym stwierdzeniem i zaleceniem (≥ 70% odpowiedzi „tak” = zgoda), co dało ostateczną wersję dokumentu.",
+      "en": "The first draft of the updated statements and recommendations was commented on by the steering group of the guidelines and the board of governors of the WSES during the 6th WSES congress held in Nijmegen, Holland (26–28 June 2019). Amendments were made based upon the comments, from which a second draft of the consensus document was generated. All finalized statements and recommendations with QoE and SoR were entered into a web survey and distributed to all the authors and the board of governor’s members of the WSES by e-mail. The web survey was open from December 1, 2019, until December 15, 2019. The authors were asked to anonymously vote on each statement and recommendation and indicate if they agreed, (≥ 70% “yes” was categorized as agreement), leading to the final version of the document."
+    },
+    {
+      "t": "h",
+      "pl": "Wyniki",
+      "en": "Results"
+    },
+    {
+      "t": "p",
+      "pl": "Przeszukiwanie dało 984 artykuły. Przejrzano tytuły, streszczenia i pełne teksty; łącznie 157 artykułów wybrano i szczegółowo przeanalizowano, by sformułować **48 stwierdzeń i 51 zaleceń** w siedmiu zagadnieniach i 30 pytaniach badawczych. Podsumowanie wszystkich stwierdzeń i zaleceń zawiera tabela 3 oryginału – ponieważ powtarza ona dosłownie zalecenia podane w tekście przy każdym pytaniu, w tłumaczeniu podajemy je tylko raz, w tekście.",
+      "en": "The literature search yielded 984 articles. The titles, abstracts, and full text were reviewed. In total, 157 articles were selected and reviewed in detail to define 48 statements and 51 recommendations addressing seven topics and 30 research questions. A summary of the updated 2020 guidelines statements and recommendations has been reported in Table 3."
+    },
+    {
+      "t": "h",
+      "pl": "Zagadnienie 1. Rozpoznanie",
+      "en": "Topic 1: Diagnosis"
+    },
+    {
+      "t": "h3",
+      "pl": "P.1.1. Jaka jest wartość skal klinicznych u dorosłych z podejrzeniem OZWR? Czy mogą być podstawą ustrukturyzowanego postępowania?",
+      "en": "Q.1.1: What is the value of clinical scoring systems in the management of adult patients with suspected appendicitis? Can they be used as basis for a structured management?"
+    },
+    {
+      "t": "p",
+      "pl": "Ocena ryzyka chorych z podejrzeniem OZWR za pomocą skal klinicznych może wspierać decyzje: zmniejszać liczbę przyjęć, optymalizować wykorzystanie badań obrazowych i zapobiegać niepotrzebnym operacjom. Same skale kliniczne wydają się wystarczająco czułe, by wskazać chorych małego ryzyka i zmniejszyć potrzebę badań obrazowych i niepotrzebnych zabiegów (np. laparoskopii diagnostycznej) u chorych z podejrzeniem OZWR.",
+      "en": "Risk stratification of patients with suspected AA by clinical scoring systems could guide decision-making to reduce admissions, optimize the utility of diagnostic imaging, and prevent negative surgical explorations. Clinical scores alone seem sufficiently sensitive to identify low-risk patients and decrease the need for imaging and negative surgical explorations (such as diagnostic laparoscopy) in patients with suspected AA."
+    },
+    {
+      "t": "p",
+      "pl": "W badaniu z randomizacją Anderssona i wsp. u chorych małego ryzyka algorytm oparty na skali **AIR** (ang. _Appendicitis Inflammatory Response_) oznaczał mniej badań obrazowych (19,2% vs 34,5%; p < 0,001), mniej przyjęć (29,5% vs 42,8%; p < 0,001), mniej niepotrzebnych operacji (1,6% vs 3,2%; p = 0,030) i mniej operacji z powodu OZWR bez perforacji (6,8% vs 9,7%; p = 0,034). U chorych pośredniego ryzyka przydzielonych do strategii obrazowania lub obserwacji odsetek negatywnych appendektomii (6,4% vs 6,7%; p = 0,884), liczba przyjęć, odsetek perforacji i czas hospitalizacji były takie same, ale rutynowe obrazowanie wiązało się z większym odsetkiem chorych leczonych z powodu OZWR (53,4% vs 46,3%; p = 0,020).",
+      "en": "The RCT by Andersson et al. demonstrated that, in low-risk patients, the use of an AIR (Appendicitis Inflammatory Response) score-based algorithm resulted in less imaging (19.2% vs 34.5%, P < 0.001), fewer admissions (29.5% vs 42.8%, P < 0.001), fewer negative explorations (1.6% vs 3.2%, P = 0.030), and fewer surgical operations for non-perforated AA (6.8% vs 9.7%, P = 0.034). Intermediate-risk patients randomized to the imaging and observation strategies had the same proportion of negative appendectomies (6.4% vs 6.7%, P = 0.884), number of hospital admissions, rates of perforation, and length of hospital stay, but routine imaging was associated with an increased proportion of patients treated for AA (53.4% vs 46.3%, P = 0.020)."
+    },
+    {
+      "t": "p",
+      "pl": "Spośród wielu modeli predykcyjnych OZWR skala AIR wydaje się najlepsza i najbardziej praktyczna. Przegląd Kularatny i wsp. podsumował badania walidacyjne: ogólnie najlepszą czułość (92%) i swoistość (63%) miała skala AIR.",
+      "en": "Among the many available clinical prediction models for the diagnosis of AA, the AIR score appears to be the best performer and most pragmatic. The review by Kularatna et al. recently summarized the results from validation studies, showing that the overall best performer in terms of sensitivity (92%) and specificity (63%) is the AIR score."
+    },
+    {
+      "t": "p",
+      "pl": "Choć **skala Alvarado** nie jest wystarczająco swoista w rozpoznawaniu OZWR, wynik **< 5** jest wystarczająco czuły, by OZWR wykluczyć (czułość 99%). Skalę Alvarado można więc wykorzystać do skrócenia pobytu na SOR i zmniejszenia narażenia na promieniowanie. Potwierdza to duże retrospektywne badanie kohortowe: OZWR potwierdzono badaniem histopatologicznym u 100% mężczyzn z wynikiem ≥ 9 i 100% kobiet z wynikiem 10. Natomiast OZWR rozpoznano podczas operacji u ≤ 5% kobiet z wynikiem ≤ 2 i u 0% mężczyzn z wynikiem ≤ 1.",
+      "en": "Although the Alvarado score is not sufficiently specific in diagnosing AA, a cutoff score of < 5 is sufficiently sensitive to exclude AA (sensitivity of 99%). The Alvarado score could, therefore, be used to reduce emergency department length of stay and radiation exposure in patients with suspected AA. This is confirmed by a large retrospective cohort study that found 100% of males with Alvarado score of 9 or greater, and 100% of females with an Alvarado score of 10 had AA confirmed by surgical pathology. Conversely, 5% or less of female patients with an Alvarado score of 2 or less and 0% of male patients with an Alvarado score of 1 or less were diagnosed with AA at surgery."
+    },
+    {
+      "t": "p",
+      "pl": "Skala Alvarado nie odróżnia jednak powikłanego OZWR od niepowikłanego u osób starszych i wydaje się mniej czuła u osób zakażonych HIV.",
+      "en": "However, the Alvarado score is not able to differentiate complicated from uncomplicated AA in elderly patients and seems less sensitive in HIV+ patients."
+    },
+    {
+      "t": "p",
+      "pl": "Skala **RIPASA** (ang. _Raja Isteri Pengiran Anak Saleha Appendicitis_) ma lepszą czułość i swoistość niż skala Alvarado w populacji azjatyckiej i bliskowschodniej. Malik i wsp. opublikowali pierwsze badanie przydatności RIPASA w populacji zachodniej. Przy wartości 7,5 (punkt odcięcia wskazujący na OZWR w populacji wschodniej) RIPASA miała u irlandzkich chorych z podejrzeniem OZWR rozsądną czułość (85,39%), swoistość (69,86%), wartość predykcyjną dodatnią (84,06%), wartość predykcyjną ujemną (72,86%) i dokładność diagnostyczną (80%) i była dokładniejsza niż skala Alvarado.",
+      "en": "The RIPASA (Raja Isteri Pengiran Anak Saleha Appendicitis) score has shown to achieve better sensitivity and specificity than the Alvarado score in Asian and Middle Eastern population. Malik et al. recently published the first study evaluating the utility of the RIPASA score in predicting AA in a Western population. At a value of 7.5 (a cut of score suggestive of AA in the Eastern population), the RIPASA demonstrated reasonable sensitivity (85.39%), specificity (69.86%), positive predictive value (84.06%), negative predictive value (72.86%), and diagnostic accuracy (80%) in Irish patients with suspected AA and was more accurate than the Alvarado score."
+    },
+    {
+      "t": "p",
+      "pl": "Skala **AAS** (ang. _Adult Appendicitis Score_) dzieli chorych na trzy grupy: dużego, pośredniego i małego ryzyka OZWR. Okazała się wiarygodnym narzędziem do kwalifikacji do wybiórczego obrazowania, co daje mały odsetek negatywnych appendektomii. W prospektywnym badaniu 829 dorosłych z klinicznym podejrzeniem OZWR 58% chorych z potwierdzonym histologicznie OZWR miało wynik co najmniej 16 i trafiło do grupy dużego prawdopodobieństwa (swoistość 93%). Wynik poniżej 11 oznaczał małe prawdopodobieństwo OZWR. Tylko 4% chorych z OZWR miało wynik poniżej 11 i żaden z nich nie miał postaci powikłanej. Natomiast 54% chorych bez OZWR miało wynik poniżej 11. Pole pod krzywą ROC było istotnie większe dla nowej skali (0,882) niż dla skali Alvarado (0,790) i AIR (0,810).",
+      "en": "The Adult Appendicitis Score (AAS) stratifies patients into three groups: high, intermediate, and low risk of AA. The score has been shown to be a reliable tool for stratification of patients into selective imaging, which results in a low negative appendectomy rate. In a prospective study enrolling 829 adults presenting with clinical suspicion of AA, 58% of patients with histologically confirmed AA had score value at least 16 and were classified as high probability group with 93% specificity. Patients with a score below 11 were classified as low probability of AA. Only 4% of patients with AA had a score below 11, and none of them had complicated AA. In contrast, 54% of non-AA patients had a score below 11. The area under ROC curve was significantly larger with the new score 0.882 compared with AUC of Alvarado score 0.790 and AIR score 0.810."
+    },
+    {
+      "t": "p",
+      "pl": "W badaniu walidacyjnym Sammalkorpi i wsp. skala AAS zakwalifikowała do grupy dużego ryzyka 49% wszystkich chorych z OZWR przy swoistości 93,3%, a w grupie małego ryzyka częstość OZWR wynosiła 7%. Ten sam zespół wykazał, że u chorych z małym prawdopodobieństwem OZWR wg AAS badania obrazowe mają ograniczoną wartość.",
+      "en": "In the validation study by Sammalkorpi et al., the AAS score stratified 49% of all AA patients into a high-risk group with the specificity of 93.3%, whereas in the low-risk group the prevalence of AA was 7%. The same study group demonstrated that diagnostic imaging has limited value in patients with a low probability of AA according to the AAS."
+    },
+    {
+      "t": "p",
+      "pl": "Tan i wsp. prospektywnie zebrali dane 350 kolejnych chorych z podejrzeniem OZWR, u których przy przyjęciu oceniano skalę Alvarado i porównywano ją z wynikiem histopatologicznym i TK. Dodatni iloraz wiarygodności był istotnie większy od 1 tylko przy wyniku Alvarado ≥ 4. Wynik ≥ 7 u mężczyzn i ≥ 9 u kobiet miał dodatni iloraz wiarygodności porównywalny z TK.",
+      "en": "Tan et al. recently performed a prospective data collection on 350 consecutive patients with suspected AA for whom the Alvarado score for each patient was scored at admission and correlated with eventual histology and CT findings. The positive likelihood ratio of disease was significantly greater than 1 only in patients with an Alvarado score of 4 and above. An Alvarado score of 7 and above in males and 9 and above in females had a positive likelihood ratio comparable to that of CT scan."
+    },
+    {
+      "t": "p",
+      "pl": "Prawie żaden objaw kliniczny osobno nie różnicuje istotnie kobiet w ciąży z OZWR i bez OZWR.",
+      "en": "Nearly all clinical signs and symptoms, as isolated parameters, do not significantly discriminate between those pregnant women with and without AA."
+    },
+    {
+      "t": "p",
+      "pl": "Spośród 15 zwalidowanych modeli predykcyjnych ocenianych w niedawnym badaniu 5345 chorych z bólem w prawym dole biodrowym w 154 szpitalach w Wielkiej Brytanii najlepiej u kobiet sprawdziła się skala AAS (punkt odcięcia ≤ 8, swoistość 63,1%, odsetek niepowodzeń 3,7%), a u mężczyzn skala AIR (punkt odcięcia ≤ 2, swoistość 24,7%, odsetek niepowodzeń 2,4%).",
+      "en": "Of 15 validated risk prediction models taken into consideration in a recently published study enrolling 5345 patients with right iliac fossa pain across 154 UK hospitals, the AAS performed best for women (cutoff score 8 or less, specificity 63.1%, failure rate 3.7%), whereas the AIR score performed best for men (cutoff score 2 or less, specificity 24.7%, failure rate 2.4%)."
+    },
+    {
+      "t": "p",
+      "pl": "U kobiet w ciąży wynik w skali Alvarado może być wyższy z powodu większej liczby leukocytów i częstych nudności i wymiotów, zwłaszcza w I trymestrze, co oznacza mniejszą dokładność niż poza ciążą. W badaniach skala Alvarado (punkt odcięcia 7) miała u kobiet w ciąży czułość 78,9% i swoistość 80,0%. Skala RIPASA (punkt odcięcia 7,5) ma swoistość 96%, ale wymaga walidacji w większych badaniach. Brak badań nad tym, czy skala Alvarado odróżnia w ciąży OZWR niepowikłane od powikłanego.",
+      "en": "The Alvarado score can be higher in pregnant women due to the higher WBC values and the frequency of nausea and vomiting, especially during the first trimester, implicating lower accuracy compared to the non-pregnant population. Studies show Alvarado score (cutoff 7 points) sensitivity of 78.9% and specificity of 80.0% in pregnant patients. The RIPASA score has a specificity (cutoff 7.5 points) of 96%, but the score should be validated in larger studies. There are no studies of the Alvarado score discriminating between uncomplicated and complicated AA during pregnancy."
+    },
+    {
+      "t": "p",
+      "pl": "Przedoperacyjne odróżnienie OZWR niepowikłanego od powikłanego jest trudne. Ostatnio okazało się, że modele predykcyjne oparte na temperaturze ciała, CRP, wolnym płynie w USG i średnicy wyrostka pomagają wskazać chorych „dużego ryzyka” postaci powikłanej. Atema i wsp. wykazali, że skale łączące cechy kliniczne i obrazowe poprawnie rozpoznały 95% chorych uznanych za mających niepowikłane OZWR.",
+      "en": "The preoperative distinction between uncomplicated and complicated AA is challenging. Recently, prediction models based on temperature, CRP, presence of free fluids on ultrasound, and diameter of the appendix have been shown to be useful for the identification of “high-risk” patients for complicated AA. Atema et al. found that, with the use of scoring systems combining clinical and imaging features, 95% of the patients deemed to have uncomplicated AA were correctly identified."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 1.1.** Rozpoznanie OZWR na podstawie obrazu klinicznego i badania przedmiotowego może być trudne. Ponieważ wartość pojedynczych zmiennych klinicznych w ocenie prawdopodobieństwa OZWR jest mała, zaleca się podejście indywidualne – zależne od prawdopodobieństwa choroby, płci i wieku. **Zalecenie 1.1.** Zalecamy indywidualne podejście diagnostyczne – ocenę ryzyka i prawdopodobieństwa choroby oraz zaplanowanie stopniowej ścieżki diagnostycznej u chorych z podejrzeniem OZWR, zależnie od wieku, płci oraz objawów podmiotowych i przedmiotowych [QoE: umiarkowana; siła zalecenia: silna; 1B].",
+      "en": "Statement 1.1 Establishing the diagnosis of acute appendicitis based on clinical presentation and physical examination may be challenging. As the value of individual clinical variables to determine the likelihood of acute appendicitis in a patient is low, a tailored individualized approach is recommended, depending on disease probability, sex, and age of the patient. Recommendation 1.1 We recommend to adopt a tailored individualized diagnostic approach for stratifying the risk and disease probability and planning an appropriate stepwise diagnostic pathway in patients with suspected acute appendicitis, depending on age, sex, and clinical signs and symptoms of the patient [QoE: Moderate; Strength of recommendation: Strong; 1B]."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 1.2.** Same skale kliniczne, np. Alvarado, AIR i nowa skala AAS, są wystarczająco czułe, by wykluczyć OZWR – trafnie wskazują chorych małego ryzyka i zmniejszają u nich potrzebę obrazowania i odsetek negatywnych appendektomii. **Zalecenie 1.2.1.** Zalecamy stosowanie skal klinicznych do wykluczania OZWR i wskazywania chorych pośredniego ryzyka, którzy wymagają badań obrazowych [QoE: wysoka; siła zalecenia: silna; 1A]. **Zalecenie 1.2.2.** Sugerujemy, by u kobiet w ciąży nie rozpoznawać OZWR wyłącznie na podstawie objawów. Zawsze należy zlecić badania laboratoryjne i parametry zapalne (np. CRP) [QoE: bardzo niska; siła zalecenia: słaba; 2C].",
+      "en": "Statement 1.2 Clinical scores alone, e.g., Alvarado score, AIR score, and the new Adult Appendicitis Score are sufficiently sensitive to exclude acute appendicitis, accurately identifying low-risk patients and decreasing the need for imaging and the negative appendectomy rates in such patients. Recommendation 1.2.1 We recommend the use of clinical scores to exclude acute appendicitis and identify intermediate-risk patients needing of imaging diagnostics [QoE: High; Strength of recommendation: Strong; 1A]. Recommendation 1.2.2 We suggest not making the diagnosis of acute appendicitis in pregnant patients on symptoms and signs only. Laboratory tests and inflammatory serum parameters (e.g., CRP) should always be requested [QoE: Very Low; Strength of recommendation: Weak; 2C]."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 1.3.** Skala Alvarado nie jest wystarczająco swoista w rozpoznawaniu OZWR u dorosłych, wydaje się zawodna w odróżnianiu postaci powikłanej od niepowikłanej u osób starszych i jest mniej czuła u chorych z HIV. **Zalecenie 1.3.** Sugerujemy, by nie stosować skali Alvarado do **potwierdzania** klinicznego podejrzenia OZWR u dorosłych [QoE: umiarkowana; siła zalecenia: słaba; 2B].",
+      "en": "Statement 1.3 The Alvarado score is not sufficiently specific in diagnosing acute appendicitis in adults, seems unreliable in differentiating complicated from uncomplicated acute appendicitis in elderly patients, and is less sensitive in patients with HIV. Recommendation 1.3 We suggest against the use of Alvarado score to positively confirm the clinical suspicion of acute appendicitis in adults [QoE: Moderate; Strength of recommendation: Weak; 2B]."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 1.4.** Skale AIR i AAS wydają się obecnie najlepszymi skalami klinicznymi o największej mocy różnicującej u dorosłych z podejrzeniem OZWR. Zmniejszają odsetek negatywnych appendektomii w grupach małego ryzyka oraz potrzebę badań obrazowych i przyjęć w grupach małego i pośredniego ryzyka. **Zalecenie 1.4.** Zalecamy stosowanie skal AIR i AAS jako klinicznych predyktorów OZWR [QoE: wysoka; siła zalecenia: silna; 1A].",
+      "en": "Statement 1.4 The AIR score and the AAS score seem currently to be the best performing clinical prediction scores and have the highest discriminating power in adults with suspected acute appendicitis. The AIR and AAS scores decrease negative appendectomy rates in low-risk groups and reduce the need for imaging studies and hospital admissions in both low- and intermediate-risk groups. Recommendation 1.4 We recommend the use of AIR score and AAS score as clinical predictors of acute appendicitis [QoE: High; Strength of recommendation: Strong; 1A]."
+    },
+    {
+      "t": "h3",
+      "pl": "P.1.2. Czy u dzieci z podejrzeniem OZWR rozpoznanie można oprzeć wyłącznie na skalach klinicznych?",
+      "en": "Q.1.2: In pediatric patients with suspected acute appendicitis could the diagnosis be based only on clinical scores?"
+    },
+    {
+      "t": "p",
+      "pl": "OZWR to najczęstszy nagły stan chirurgiczny u dzieci, ale wczesne rozpoznanie pozostaje trudne z powodu nietypowego obrazu klinicznego i trudności w zebraniu wiarygodnego wywiadu i badania. Opracowano kilka skal klinicznych; u dzieci najpopularniejsze to skala Alvarado i **skala PAS** Samuela (ang. _Pediatric Appendicitis Score_).",
+      "en": "AA is the most common surgical emergency in children, but early diagnosis of AA remains challenging due to atypical clinical features and the difficulty of obtaining a reliable history and physical examination. Several clinical scoring systems have been developed, the two most popular for use in children being the Alvarado score and Samuel’s Pediatric Appendicitis Score (PAS)."
+    },
+    {
+      "t": "p",
+      "pl": "PAS obejmuje podobne objawy jak skala Alvarado oraz objaw ważniejszy u dzieci: ból w prawym dolnym kwadrancie przy kaszlu, podskakiwaniu lub opukiwaniu. Kilka badań porównujących PAS ze skalą Alvarado potwierdziło jej przydatność u dzieci. Jednak w przeglądzie systematycznym Kulika i wsp. obie skale nie osiągnęły wyników samego CRP (białka C-reaktywnego). Średnio PAS nadrozpoznawałaby OZWR o 35%, a skala Alvarado o 32%.",
+      "en": "PAS includes similar clinical findings to the Alvarado score in addition to a sign more relevant in children: right lower quadrant pain with coughing, hopping, or percussion. Several studies comparing the PAS with the Alvarado score have validated its use in pediatric patients. However, in a systematic review by Kulik et al. both scores failed to meet the performance benchmarks of CRP (C-reactive protein). On average, the PAS would over-diagnose AA by 35%, and the Alvarado score would do so by 32%."
+    },
+    {
+      "t": "p",
+      "pl": "U dzieci w wieku przedszkolnym OZWR często przebiega nietypowo, szybciej postępuje i częściej się powikła. W tej grupie wyniki PAS i Alvarado są zwykle niższe niż u dzieci w wieku szkolnym. Dlatego Macco i wsp. retrospektywnie przeanalizowali dane 747 dzieci (średni wiek 11 lat) z podejrzeniem OZWR, porównując wartość predykcyjną skal Alvarado i PAS ze skalą AIR, która ma mniej objawów niż Alvarado i PAS, ale dodaje CRP i pozwala ocenić różne nasilenie objawu otrzewnowego (bólu przy zwolnieniu ucisku), leukocytozy, CRP i granulocytów obojętnochłonnych. Skala AIR miała największą moc różnicującą i przewyższała pozostałe dwie w przewidywaniu OZWR u dzieci.",
+      "en": "If we consider patients of preschool age, AA often presents with atypical features, more rapid progression, and higher incidence of complications. This age group is more likely to have lower PAS and Alvarado score than those of school-aged children. This is the reason why Macco et al. retrospectively analyzed data from 747 children (mean age of 11 years) suspected of AA to evaluate the predictive value of the Alvarado score and PAS compared with the AIR score, which includes fewer symptoms than the Alvarado score and PAS, but adds the CRP value and allows for different severity levels of rebound pain, leukocytosis, CRP, and polymorphonucleocytes. The study showed that the AIR had the highest discriminating power and outperformed the other two scores in predicting AA in children."
+    },
+    {
+      "t": "p",
+      "pl": "PAS wydaje się przydatna do wykluczania lub potwierdzania OZWR u dziewcząt. W retrospektywnym badaniu obserwacyjnym przy punkcie odcięcia ≥ 8 PAS miała swoistość 89% u nastolatek i 78% u pozostałych chorych, choć przy punkcie ≥ 7 swoistości się nie różniły. Przy obu punktach odcięcia wartości predykcyjne dodatnie były w obu grupach słabe. Przy punkcie ≥ 3 PAS miała podobną czułość w obu grupach.",
+      "en": "The use of PAS seems to be useful to rule out or in AA in pediatric female patients. A retrospective observational study demonstrated that at a cutoff of ≥ 8, the PAS showed a specificity of 89% for adolescent females and 78% for all other patients, although the specificities did not differ at a cutoff of ≥ 7. At both cutoffs, the positive predictive values were poor in both groups. At a cutoff of ≥ 3, the PAS showed similar sensitivities in both groups."
+    },
+    {
+      "t": "p",
+      "pl": "Ostatnio wykazano, że nowa skala **PALabS** (ang. _Pediatric Appendicitis Laboratory Score_), obejmująca objawy kliniczne, liczbę leukocytów i granulocytów obojętnochłonnych, CRP i kalprotektynę, trafnie wskazuje dzieci małego ryzyka OZWR, które można bezpiecznie prowadzić w ścisłej obserwacji. PALabS ≤ 6 ma czułość 99,2%, wartość predykcyjną ujemną 97,6% i ujemny iloraz wiarygodności 0,03.",
+      "en": "Recently, the new Pediatric Appendicitis Laboratory Score (PALabS) including clinical signs, leucocyte and neutrophil counts, CRP, and calprotectin levels has been shown to accurately predict which children are at low risk of AA and could be safely managed with close observation. A PALabS ≤ 6 has a sensitivity of 99.2%, a negative predictive value of 97.6%, and a negative likelihood ratio of 0.03."
+    },
+    {
+      "t": "p",
+      "pl": "Przedoperacyjna skala ryzyka perforacji w OZWR u dzieci zaproponowana przez Bonadio i wsp., oparta na czasie trwania objawów (> 1 doby), gorączce (> 38,0°C) i bezwzględnej liczbie leukocytów (> 13 000/mm³), dała w analizie wieloczynnikowej pole pod krzywą ROC 89% dla perforacji (p < 0,001); ryzyko perforacji sumowało się z każdą kolejną zmienną powyżej progu – rosło liniowo od 7% przy braku zmiennych do 85% przy obecności wszystkich trzech.",
+      "en": "The preoperative clinical scoring system to distinguish perforation risk with pediatric AA proposed by Bonadio et al., based on the duration of symptoms (> 1 day), fever (> 38.0 C), and WBC absolute count (> 13,000/mm^3^), resulted in a multivariate ROC curve of 89% for perforation (P < 0.001), and the risk for perforation was additive with each additional predictive variable exceeding its threshold value, linearly increasing from 7% with no variable present to 85% when all 3 variables are present."
+    },
+    {
+      "t": "p",
+      "pl": "W ocenie, czy skale przewidują ciężkość choroby i powikłania, retrospektywne badanie skali Alvarado u dzieci wykazało wyższą medianę wyniku u chorych z powikłaniami pooperacyjnymi. Przeanalizowano czułość ośmiu elementów skali: gorączka, tkliwość w prawym dolnym kwadrancie i neutrofilia okazały się trzema najczulszymi markerami powikłanego OZWR (88,6%, 82,3% i 79,7%). Z kolei objaw otrzewnowy (ból przy zwolnieniu ucisku) miał spośród ośmiu elementów największą wartość predykcyjną dodatnią (65%) dla postaci powikłanej.",
+      "en": "In assessing if the clinical scores can predict disease severity and the occurrence of complications, a retrospective study on the Alvarado score validity in pediatric patients showed that a higher median score was found in patients who suffered postoperative complications. The eight items in the scoring system were analyzed for their sensitivities. Fever, right lower quadrant tenderness, and neutrophilia were found to be the three most sensitive markers in predicting complicated AA (88.6%, 82.3%, and 79.7%). On the other hand, rebound tenderness was found to have the highest positive predictive value (65%) among the eight items to predict complicated AA."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 1.5.** U dzieci z podejrzeniem OZWR skala Alvarado i PAS są przydatne do wykluczania OZWR. **Zalecenie 1.5.** U dzieci z podejrzeniem OZWR sugerujemy, by nie stawiać rozpoznania wyłącznie na podstawie skal klinicznych [QoE: niska; siła zalecenia: słaba; 2C].",
+      "en": "Statement 1.5 In pediatric patients with suspected acute appendicitis, the Alvarado score and Pediatric Appendicitis Score are useful tools in excluding acute appendicitis. Recommendation 1.5 In pediatric patients with suspected acute appendicitis, we suggest against making a diagnosis based on clinical scores alone [QoE: Low; Strength of recommendation: Weak: 2C]."
+    },
+    {
+      "t": "h3",
+      "pl": "P.1.3. Jaka jest rola biomarkerów w surowicy u dorosłych z objawami sugerującymi OZWR?",
+      "en": "Q.1.3: What is the role of serum biomarkers in evaluating adult patients presenting with clinical features evocative of acute appendicitis?"
+    },
+    {
+      "t": "p",
+      "pl": "Dokładność kilku zestawów biomarkerów potwierdzono prospektywnie: w dużych kohortach chorych z bólem w prawym dole biodrowym mają one dużą czułość i wartość predykcyjną ujemną dla OZWR, co może zmniejszyć zależność od TK.",
+      "en": "The diagnostic accuracy of several biomarker panels has been prospectively validated, showing high sensitivity and negative predictive values for AA in large cohorts of patients with right iliac fossa pain, thereby potentially reducing the dependence on CT for the evaluation of possible AA."
+    },
+    {
+      "t": "p",
+      "pl": "Msolli i wsp. w prospektywnym badaniu obserwacyjnym ocenili wartość diagnostyczną wyjściowego CRP i jego wczesnej zmiany – osobno i w połączeniu ze zmodyfikowaną skalą Alvarado – u chorych z klinicznym podejrzeniem OZWR. Wczesna zmiana CRP miała umiarkowaną wartość diagnostyczną, a połączenie CRP ze zmodyfikowaną skalą Alvarado nie poprawiło dokładności. Ostatnio stężenie albuminy modyfikowanej niedokrwieniem (ang. _ischemia-modified albumin_, IMA) wykorzystano do przewidywania ciężkości OZWR. Kilic i wsp. stwierdzili silną dodatnią korelację stężenia IMA z obrazem TK w odróżnianiu OZWR zgorzelinowego lub z perforacją od niepowikłanego. Połączenie parametrów klinicznych, badań laboratoryjnych i USG może istotnie zwiększyć czułość i swoistość diagnostyki i ostatecznie zastąpić TK zarówno u dorosłych, jak i u dzieci.",
+      "en": "The diagnostic value of baseline and early change of CRP concentrations has been evaluated separately or in combination with the modified Alvarado score in patients with clinically suspected AA in the prospective observational study by Msolli et al. Early change of CRP had a moderate diagnostic value in patients with suspected AA, and even combining CRP values to the modified Alvarado score did not improve diagnostic accuracy. Recently, ischemia-modified albumin (IMA) levels have been used to determine the prediction of severity in AA patients. Kilic et al. found a strong positive correlation between IMA levels and CT findings in distinguishing gangrenous/perforated AA from uncomplicated AA. A combination of clinical parameters, laboratory tests, and US may significantly improve diagnostic sensitivity and specificity and eventually replace the need for CT scan in both adults and children."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 1.6.** Markery biochemiczne to obiecujące, wiarygodne narzędzie do rozpoznawania zarówno przypadków bez OZWR, jak i powikłanego OZWR u dorosłych. Potrzeba jednak więcej danych wysokiej jakości [QoE: niska; bez zalecenia].",
+      "en": "Statement 1.6 Biochemical markers represent a promising reliable diagnostic tool for the identification of both negative cases or complicated acute appendicitis in adults. However, further high-quality evidence is needed [QoE: Low; No recommendation]."
+    },
+    {
+      "t": "h3",
+      "pl": "P.1.4. Jaka jest rola biomarkerów w surowicy u dzieci z objawami silnie sugerującymi OZWR?",
+      "en": "Q.1.4: What is the role of serum biomarkers in evaluating pediatric patients presenting clinical features highly suggestive of acute appendicitis?"
+    },
+    {
+      "t": "p",
+      "pl": "U dzieci rutynowa diagnostyka laboratoryjna przy podejrzeniu OZWR powinna obejmować liczbę leukocytów (WBC) z rozmazem i obliczeniem bezwzględnej liczby neutrofilów (ang. _absolute neutrophil count_, ANC), CRP i badanie ogólne moczu.",
+      "en": "In pediatric patients, routine diagnostic laboratory workup for suspected AA should include WBC, the differential with the calculation of the absolute neutrophil count (ANC), CRP, and urinalysis."
+    },
+    {
+      "t": "p",
+      "pl": "Choć nie są powszechnie dostępne, dodanie prokalcytoniny i kalprotektyny może istotnie poprawić różnicowanie.",
+      "en": "Although not widely available, the addition of procalcitonin and calprotectin to the above tests may significantly improve diagnostic discrimination."
+    },
+    {
+      "t": "p",
+      "pl": "Biomarkery okazały się też przydatne razem z systematycznym stosowaniem skal: ujemne wyniki biomarkerów u dzieci z umiarkowanym ryzykiem OZWR wg PAS pozwalają bezpiecznie przenieść wiele z nich do grupy małego ryzyka. Może to umożliwić bardziej zachowawcze postępowanie i ograniczyć niepotrzebne zużycie zasobów.",
+      "en": "Biomarkers have also been shown to be useful when used in association with the systematic adoption of scoring systems, as the addition of negative biomarker test results to patients with a moderate risk of AA based on the Pediatric Appendicitis Score (PAS) can safely reclassify many patients to a low-risk group. This may allow surgeons to provide more conservative management in patients with suspected AA and decrease unnecessary resource utilization."
+    },
+    {
+      "t": "p",
+      "pl": "Zouari i wsp. wskazali, że CRP ≥ 10 mg/l jest silnym predyktorem OZWR u dzieci poniżej 6. roku życia.",
+      "en": "Zouari et al. highlighted the value of CRP ≥ 10 mg/L as a strong predictor of AA in children < 6 years old."
+    },
+    {
+      "t": "p",
+      "pl": "Yu i wsp. stwierdzili, że prokalcytonina (PCT) ma małą wartość w rozpoznawaniu OZWR – mniejszą niż CRP i WBC – ale większą w rozpoznawaniu postaci powikłanej. Niedawna metaanaliza potwierdziła, że PCT trafniej rozpoznaje powikłane OZWR: łączna czułość 0,89 (95% CI 0,84–0,93), swoistość 0,90 (95% CI 0,86–0,94), diagnostyczny iloraz szans 76,73 (95% CI 21,6–272,9).",
+      "en": "Yu et al. reported that PCT had little value in diagnosing AA, with lower diagnostic accuracy than CRP and WBC, but a greater diagnostic value in identifying complicated AA. In a recent meta-analysis, it was confirmed that PCT was more accurate in diagnosing complicated AA, with a pooled sensitivity of 0.89 (95% CI 0.84–0.93), specificity of 0.90 (95% CI 0.86–0.94), and diagnostic odds ratio of 76.73 (95% CI 21.6–272.9)."
+    },
+    {
+      "t": "p",
+      "pl": "Zani i wsp. retrospektywnie przeanalizowali dane 1197 dzieci przyjętych z powodu OZWR: chorzy z postacią powikłaną mieli wyższe CRP i WBC niż osoby bez OZWR i chorzy z postacią niepowikłaną. CRP > 40 mg/l stwierdzono u 58% dzieci z powikłanym i 37% z niepowikłanym OZWR, a WBC > 15 × 10⁹/l u 58% z powikłanym i 43% z niepowikłanym.",
+      "en": "Zani et al. retrospectively analyzed data from 1197 children admitted for AA and reported that patients with complicated AA had higher CRP and WBC levels than normal patients and those with uncomplicated AA. The authors found a CRP > 40 mg/L in 58% of patients with complicated AA and 37% of patients with uncomplicated AA, and WBC > 15 × 10^9^/L in 58% of patients with complicated AA and 43% of patients with uncomplicated AA."
+    },
+    {
+      "t": "p",
+      "pl": "W jednym z niedawnych badań opisano zestaw biomarkerów – test **APPY1** (WBC, CRP i białko mieloidalne 8/14) – który może z dużą dokładnością wskazać dzieci i młodzież z bólem brzucha i małym ryzykiem OZWR. Zestaw miał czułość 97,1%, wartość predykcyjną ujemną 97,4%, ujemny iloraz wiarygodności 0,08 i swoistość 37,9%.",
+      "en": "One recent study identified a panel of biomarkers, the APPY1 test, consisting of WBC, CRP, and myeloid-related protein 8/14 levels that have the potential to identify, with great accuracy, children and adolescents with abdominal pain who are at low risk for AA. The biomarker panel exhibited a sensitivity of 97.1%, a negative predictive value of 97.4%, and a negative likelihood ratio of 0.08, with a specificity of 37.9% for AA."
+    },
+    {
+      "t": "p",
+      "pl": "Benito i wsp. prospektywnie ocenili przydatność WBC, ANC i innych markerów zapalnych (CRP, prokalcytonina, kalprotektyna, test APPY1) w wykrywaniu dzieci z bólem brzucha i małym ryzykiem OZWR. Największą moc różnicującą miał APPY1: czułość 97,8, wartość predykcyjna ujemna 95,1, ujemny iloraz wiarygodności 0,06, swoistość 40,6. W analizie wieloczynnikowej tylko test APPY1 i ANC > 7500/ml były istotnymi czynnikami ryzyka OZWR.",
+      "en": "Benito et al. prospectively evaluated the usefulness of WBC and ANC and other inflammatory markers such as CRP, procalcitonin, calprotectin, and the APPY1 test panel of biomarkers, to identify children with abdominal pain at low risk for AA. The APPY1 test panel showed the highest discriminatory power, with a sensitivity of 97.8, negative predictive value of 95.1, negative likelihood ratio of 0.06, and specificity of 40.6. In the multivariate analysis, only the APPY1 test and ANC > 7500/mL were significant risk factors for AA."
+    },
+    {
+      "t": "p",
+      "pl": "Niedawno opracowano skalę **APPE** (ang. _Appendicitis-PEdiatric score_) do oceny ryzyka OZWR. Dzieci z wynikiem ≤ 8 miały małe ryzyko (czułość 94%), z wynikiem ≥ 15 – duże ryzyko (swoistość 93%), a z wynikiem między 8 a 15 – pośrednie.",
+      "en": "More recently the Appendictis-PEdiatric score (APPE) was developed with the aim of identifying the risk of AA. Patients with an APPE score ≤ 8 were at low risk of AA (sensitivity 94%); those with a score ≥ 15 were at high risk for AA (specificity 93%). Those between 8 and 15 were defined at intermediate-risk."
+    },
+    {
+      "t": "p",
+      "pl": "W kilku prospektywnych badaniach u dzieci szukano biomarkerów w moczu, np. bogatej w leucynę α2-glikoproteiny (LRG) – nie do stosowania osobno, lecz razem z PAS i rutynowymi badaniami krwi. LRG z PAS miały u dzieci 95% czułości, 90% swoistości, 91% wartości predykcyjnej dodatniej i 95% wartości predykcyjnej ujemnej dla OZWR.",
+      "en": "A number of prospective studies of children were conducted to find urinary biomarkers for AA, such as leucine-rich α-2-glycoprotein (LRG), not to be used alone but combined with PAS and routine blood tests. LRG in conjunction with PAS showed 95% sensitivity, 90% specificity, 91% positive predictive value, and 95% negative predictive value for AA in children."
+    },
+    {
+      "t": "p",
+      "pl": "Wśród nowych biomarkerów obiecujący wydaje się moczowy biomarker zapalenia wyrostka (AuB – bogata w leucynę α2-glikoproteina) do wykluczania OZWR u dzieci bez pobierania krwi (wartość predykcyjna ujemna 97,6%).",
+      "en": "Among the new laboratory biomarkers developed, the Appendicitis Urinary Biomarker (AuB—leucine-rich alpha-2-glycoprotein) appears promising as a diagnostic tool for excluding AA in children, without the need for blood sampling (negative predictive value 97.6%)."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 1.7.** Liczba leukocytów, rozmaz z bezwzględną liczbą neutrofilów i CRP to przydatne badania w przewidywaniu OZWR u dzieci; CRP przy przyjęciu ≥ 10 mg/l i leukocytoza ≥ 16 000/ml to silne czynniki predykcyjne OZWR u dzieci. **Zalecenie 1.6.1.** U dzieci z podejrzeniem OZWR zalecamy rutynowe badania laboratoryjne i markery zapalne w surowicy [QoE: bardzo niska; siła zalecenia: silna; 1D]. **Zalecenie 1.6.2.** U dzieci z podejrzeniem OZWR sugerujemy stosowanie zarówno biomarkerów, jak i skal do przewidywania nasilenia zapalenia i potrzeby badań obrazowych [QoE: bardzo niska; siła zalecenia: słaba; 2D].",
+      "en": "Statement 1.7 White blood cell count, the differential with the calculation of the absolute neutrophil count, and the CRP are useful lab tests in predicting acute appendicitis in children; moreover, CRP level on admission ≥ 10 mg/L and leucocytosis ≥ 16,000/mL are strong predictive factors for appendicitis in pediatric patients. Recommendation 1.6.1 In evaluating children with suspected appendicitis, we recommend to request routinely laboratory tests and serum inflammatory biomarkers [QoE: Very Low; Strength of recommendation: Strong: 1D]. Recommendation 1.6.2 In pediatric patients with suspected acute appendicitis, we suggest adopting both biomarker tests and scores in order to predict the severity of the inflammation and the need for imaging investigation [QoE: Very Low; Strength of recommendation: Weak: 2D]."
+    }
+  ],
+  "keyPoints": [
+    "Pojedynczy objaw czy wynik nie rozpoznaje OZWR – WSES zaleca indywidualną, stopniową ścieżkę zależną od prawdopodobieństwa, wieku i płci (1B).",
+    "Skale kliniczne służą głównie do **wykluczania** OZWR i wskazania chorych pośredniego ryzyka do obrazowania (1A); najlepsze u dorosłych: **AIR i AAS** (1A).",
+    "Alvarado < 5 praktycznie wyklucza OZWR (czułość 99%), ale skali nie używa się do **potwierdzania** rozpoznania (2B).",
+    "Ryzyko zgonu: < 0,1% bez zgorzeli, 0,6% w postaci zgorzelinowej, ok. 5% przy perforacji; perforacja nie jest nieunikniona.",
+    "U dzieci: morfologia z rozmazem (ANC), CRP i badanie moczu rutynowo (1D); CRP ≥ 10 mg/l i leukocytoza ≥ 16 000 – silne predyktory; nie rozpoznawaj na samej skali (2C).",
+    "W ciąży Alvarado jest mniej trafna (czułość 78,9%, swoistość 80,0%) – zawsze badania laboratoryjne z CRP (2C).",
+    "Prokalcytonina słabo rozpoznaje OZWR, ale lepiej wskazuje postać powikłaną (czułość 0,89, swoistość 0,90)."
+  ],
+  "practice": [
+    "Przy bólu w prawym dole biodrowym policz skalę (Alvarado, a jeśli możesz – AIR lub AAS) i zapisz wynik w karcie – to porządkuje decyzję: wypis z kontrolą, obrazowanie czy chirurg.",
+    "Mały wynik skali (np. Alvarado < 5, AAS < 11) → OZWR mało prawdopodobne; pośredni → obrazowanie; wysoki → konsultacja chirurgiczna (obrazowanie omówione w części 2).",
+    "U dziecka zleć morfologię z rozmazem, CRP i badanie ogólne moczu; sama skala PAS czy Alvarado nie wystarczy do rozpoznania.",
+    "U ciężarnej nie rozpoznawaj OZWR „na oko” – leukocytoza, nudności i wymioty bywają fizjologiczne; potrzebne CRP i dalsza diagnostyka.",
+    "Gorączka, objawy > 1 doby i leukocytoza > 13 000/mm³ u dziecka – myśl o perforacji (skala Bonadio)."
+  ],
+  "safety": [
+    "Skala kliniczna to nie wyrok: niski wynik obniża prawdopodobieństwo, ale chory z narastającymi objawami wymaga ponownej oceny.",
+    "Starsi chorzy, osoby z HIV i dzieci w wieku przedszkolnym – częściej nietypowy obraz i szybsza perforacja; skale są u nich mniej wiarygodne.",
+    "Kobieta w wieku rozrodczym z bólem w podbrzuszu – pamiętaj o teście ciążowym i przyczynach ginekologicznych (patrz różnice skal u kobiet i mężczyzn)."
+  ],
+  "quiz": [
+    {
+      "q": "Mężczyzna, 24 lata, ból w prawym dole biodrowym. Do czego wytyczne WSES 2020 sugerują **nie** używać skali Alvarado u dorosłych?",
+      "options": [
+        "Do wykluczania OZWR przy wyniku poniżej 5 pkt",
+        "Do skrócenia pobytu chorego na SOR",
+        "Do potwierdzania klinicznego podejrzenia OZWR",
+        "Do ograniczenia narażenia na promieniowanie"
+      ],
+      "correct": 2,
+      "explain": "Zalecenie 1.3 (2B): skala Alvarado nie jest wystarczająco swoista, więc nie służy do potwierdzania OZWR. Wynik < 5 ma czułość 99% i pozwala OZWR wykluczyć, skracając pobyt na SOR i ograniczając TK."
+    },
+    {
+      "q": "Który wynik skali AAS (Adult Appendicitis Score) oznacza duże prawdopodobieństwo OZWR (swoistość 93%)?",
+      "options": [
+        "co najmniej 16 pkt",
+        "co najmniej 11 pkt",
+        "co najmniej 9 pkt",
+        "co najmniej 7,5 pkt"
+      ],
+      "correct": 0,
+      "explain": "W badaniu 829 dorosłych AAS ≥ 16 miało swoistość 93% (grupa dużego prawdopodobieństwa), a wynik < 11 oznaczał małe prawdopodobieństwo. 7,5 pkt to punkt odcięcia skali RIPASA, a 9 pkt – wynik Alvarado, przy którym OZWR potwierdzono u wszystkich mężczyzn."
+    },
+    {
+      "q": "Które stężenie CRP okazało się silnym predyktorem OZWR u dzieci poniżej 6. roku życia (Zouari i wsp.)?",
+      "options": [
+        "co najmniej 40 mg/l",
+        "co najmniej 100 mg/l",
+        "co najmniej 5 mg/l",
+        "co najmniej 10 mg/l"
+      ],
+      "correct": 3,
+      "explain": "CRP ≥ 10 mg/l to silny predyktor OZWR u dzieci < 6 lat (stwierdzenie 1.7). CRP > 40 mg/l miało 58% dzieci z postacią powikłaną i 37% z niepowikłaną w badaniu Zaniego – to próg opisujący ciężkość, nie rozpoznanie."
+    },
+    {
+      "q": "Kobieta w 24. tygodniu ciąży z bólem w prawej połowie brzucha. Co sugerują wytyczne WSES 2020 w sprawie rozpoznania?",
+      "options": [
+        "Rozpoznanie przy Alvarado ≥ 7 pkt bez dalszych badań",
+        "Zawsze badania laboratoryjne z markerami zapalnymi, np. CRP",
+        "Potwierdzenie rozpoznania skalą RIPASA ≥ 7,5 pkt",
+        "Rezygnację z CRP, bo w ciąży jest niediagnostyczne"
+      ],
+      "correct": 1,
+      "explain": "Zalecenie 1.2.2 (2C): u ciężarnych nie rozpoznaje się OZWR wyłącznie na podstawie objawów – zawsze badania laboratoryjne i parametry zapalne (np. CRP). Alvarado ma w ciąży czułość tylko 78,9%, a RIPASA wymaga walidacji w większych badaniach."
+    },
+    {
+      "q": "Co wykazało badanie z randomizacją Anderssona u chorych małego ryzyka wg skali AIR prowadzonych wg algorytmu?",
+      "options": [
+        "Więcej negatywnych appendektomii",
+        "Brak różnicy w liczbie przyjęć",
+        "Mniej badań obrazowych (19,2% vs 34,5%)",
+        "Dłuższy czas do operacji przy perforacji"
+      ],
+      "correct": 2,
+      "explain": "U chorych małego ryzyka algorytm AIR zmniejszył odsetek obrazowania (19,2% vs 34,5%), przyjęć (29,5% vs 42,8%) i niepotrzebnych operacji (1,6% vs 3,2%)."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Które skale kliniczne OZWR u dorosłych WSES 2020 uznaje za najlepsze i do czego służą skale?",
+      "back": "AIR i AAS (1A). Skale służą do wykluczania OZWR i wskazania chorych pośredniego ryzyka do obrazowania (1A)."
+    },
+    {
+      "front": "Skala Alvarado wg WSES 2020 – kiedy przydatna, kiedy nie?",
+      "back": "Wynik < 5 wyklucza OZWR (czułość 99%). Nie do potwierdzania rozpoznania (2B); zawodna w odróżnianiu postaci powikłanej u starszych, mniej czuła w HIV."
+    },
+    {
+      "front": "Progi skali AAS?",
+      "back": "≥ 16 pkt – duże prawdopodobieństwo (swoistość 93%); < 11 – małe (tylko 4% chorych z OZWR, żaden z postacią powikłaną)."
+    },
+    {
+      "front": "Ryzyko zgonu w OZWR zależnie od postaci?",
+      "back": "Bez zgorzeli < 0,1%, zgorzelinowe 0,6%, z perforacją ok. 5%. Perforacja 16–40%."
+    },
+    {
+      "front": "Skala perforacji Bonadio u dzieci – 3 zmienne?",
+      "back": "Objawy > 1 doby, gorączka > 38,0°C, leukocyty > 13 000/mm³. Ryzyko perforacji od 7% (żadna) do 85% (wszystkie trzy)."
+    },
+    {
+      "front": "Rutynowe badania laboratoryjne u dziecka z podejrzeniem OZWR?",
+      "back": "Leukocyty z rozmazem i ANC, CRP, badanie ogólne moczu (1D). CRP ≥ 10 mg/l i leukocytoza ≥ 16 000 – silne predyktory OZWR."
+    },
+    {
+      "front": "Prokalcytonina w OZWR?",
+      "back": "Słaba do rozpoznania OZWR (gorsza niż CRP i WBC), lepsza do postaci powikłanej: czułość 0,89, swoistość 0,90."
+    },
+    {
+      "front": "Test APPY1 – skład i właściwości?",
+      "back": "WBC, CRP, białko mieloidalne 8/14. Czułość 97,1%, NPV 97,4%, swoistość 37,9% – do wykluczania OZWR u dzieci."
+    }
+  ],
+  "gloss": {
+    "AAS": "Adult Appendicitis Score – skala ryzyka OZWR u dorosłych (≥ 16 pkt – duże, 11–15 – pośrednie, < 11 – małe).",
+    "QoE": "Jakość danych naukowych w systemie GRADE (wysoka, umiarkowana, niska, bardzo niska).",
+    "SoR": "Siła zalecenia w systemie GRADE (silna lub słaba).",
+    "RIPASA": "Skala Raja Isteri Pengiran Anak Saleha Appendicitis – skala ryzyka OZWR opracowana w Azji.",
+    "PALabS": "Pediatric Appendicitis Laboratory Score – skala z objawami, leukocytami, neutrofilami, CRP i kalprotektyną.",
+    "APPY1": "Zestaw biomarkerów: leukocyty, CRP i białko mieloidalne 8/14 (MRP 8/14).",
+    "APPE": "Appendicitis-PEdiatric score – skala ryzyka OZWR u dzieci.",
+    "IMA": "Albumina modyfikowana niedokrwieniem (ang. ischemia-modified albumin).",
+    "AuB": "Moczowy biomarker zapalenia wyrostka – bogata w leucynę α2-glikoproteina.",
+    "LRG": "Bogata w leucynę α2-glikoproteina (ang. leucine-rich α2-glycoprotein).",
+    "PICO": "Schemat pytania badawczego: populacja, interwencja, porównanie, wynik."
+  }
+}

@@ -26,12 +26,19 @@ export async function study() {
   if (!STUDY) { const r = await fetch('articles/study.json', {cache: 'no-cache'}); if (!r.ok) throw new Error('study ' + r.status); STUDY = await r.json(); }
   return STUDY;
 }
+/* 📚 Dodatkowe: pakiety tematyczne (articles/packs.json) – artykuły poza planem dnia, czytane w dowolnej chwili */
+let PACKS = null;
+export async function packs() {
+  if (!PACKS) { const r = await fetch('articles/packs.json', {cache: 'no-cache'}); if (!r.ok) throw new Error('packs ' + r.status); PACKS = (await r.json()).packs || []; }
+  return PACKS;
+}
 /* keep the next articles on the phone (the service worker stores what was fetched) – for reading without internet */
 export function warm(ids) { ids.forEach(id => { article(id).catch(() => {}); }); }
 
 /* What the „Dziś” screen shows. today = the article dated today (or, when there is none, the newest unread one);
-   backlog („Zaległe”) = older unread ones, at most 3 (older ones wait quietly in the archive). */
+   backlog („Zaległe”) = older unread ones, at most 3 (older ones wait quietly in the archive). Extras (📚) never enter the plan. */
 export function plan(all, read, day) {
+  all = all.filter(a => !a.extra); /* 📚 dodatkowe – tylko w swojej zakładce */
   const due = all.filter(a => a.date <= day);
   const dated = due.find(a => a.date === day) || null;
   const unread = due.filter(a => !read[a.id]);

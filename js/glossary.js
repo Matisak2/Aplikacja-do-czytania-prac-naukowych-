@@ -121,6 +121,15 @@ export const GLOSS = {
   'DLC': 'Odroczona cholecystektomia laparoskopowa (po ok. 6 tygodniach).', 'ILC': 'Cholecystektomia laparoskopowa w okresie pośrednim (po 7–10 dniach).',
   'PTGBD': 'Przezskórny drenaż pęcherzyka żółciowego (cholecystostomia).', 'CBDS': 'Kamica przewodu żółciowego wspólnego.',
   'ECPW': 'Endoskopowa cholangiopankreatografia wsteczna (ERCP).', 'MRCP': 'Cholangiopankreatografia rezonansu magnetycznego.',
+  /* 📚 ostry brzuch: wyrostek */
+  'OZWR': 'Ostre zapalenie wyrostka robaczkowego (ang. acute appendicitis, AA).', 'AA': 'Ostre zapalenie wyrostka robaczkowego (ang. acute appendicitis).',
+  'AIR': 'Skala Appendicitis Inflammatory Response – objawy + leukocyty, odsetek neutrofilów, CRP; 0–12 pkt.',
+  'PAS': 'Pediatric Appendicitis Score (Samuel) – skala ryzyka OZWR u dzieci, 0–10 pkt.',
+  'NOM': 'Leczenie nieoperacyjne (ang. non-operative management) – np. antybiotyki zamiast operacji.',
+  'LA': 'Appendektomia laparoskopowa (ang. laparoscopic appendectomy).', 'OA': 'Appendektomia otwarta (ang. open appendectomy).',
+  'PCT': 'Prokalcytonina – marker zakażenia bakteryjnego.',
+  'ANC': 'Bezwzględna liczba neutrofilów (ang. absolute neutrophil count).',
+  'ROC': 'Krzywa ROC – czułość vs 1 − swoistość; pole pod nią (AUC) 0,5 = przypadek, 1 = test idealny.',
   'EUS': 'Ultrasonografia endoskopowa.', 'IOC': 'Śródoperacyjna cholangiografia.', 'LUS': 'Śródoperacyjne USG laparoskopowe.',
   'GnRH': 'Gonadoliberyna; analogi i antagoniści GnRH hamują czynność jajników.', 'ESHRE': 'Europejskie Towarzystwo Rozrodu Człowieka i Embriologii.',
   /* badania kliniczne (nazwy) */

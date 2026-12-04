@@ -1,0 +1,341 @@
+{
+  "id": "2026-12-04-ozwr-wses-2-obrazowanie",
+  "date": "2026-12-04",
+  "kind": "podstawy",
+  "domain": "chirurgia",
+  "extra": "ostry-brzuch",
+  "minutes": 16,
+  "long": false,
+  "lek": true,
+  "title": "OZWR – wytyczne WSES 2020, cz. 2/5: badania obrazowe (USG, TK niskodawkowa, MR w ciąży, dzieci)",
+  "titleOrig": "Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines (Topic 1: Diagnosis – Q.1.5–1.6, imaging)",
+  "why": "Kiedy USG wystarczy, kiedy TK, a kiedy MR? Ta część pokazuje **ścieżkę obrazowania**: skala → USG (także POCUS) → warunkowa TK niskodawkowa. Wyjaśnia, komu można **oszczędzić TK** (młodzi z wysokim wynikiem skal), co robić u **ciężarnej** (USG, potem MR) i dlaczego u **dzieci** TK nie jest badaniem pierwszego wyboru.",
+  "scope": {
+    "full": true,
+    "text": "Część 2 z 5 pełnego tłumaczenia wytycznych WSES 2020 (bez bibliografii): zagadnienie 1 – rozpoznanie, pytania 1.5–1.6 (badania obrazowe u dorosłych, w ciąży i u dzieci). Streszczenie, metody, skale i biomarkery – w części 1. Wykresy z rund delfickich (materiały uzupełniające 2–6) nie są częścią tekstu artykułu."
+  },
+  "readerNotes": [
+    "**Nowsza wersja (2025):** w 2026 r. ukazała się kolejna aktualizacja wytycznych WSES (Podda M i wsp., JAMA Surgery 2026;161(3):283–295; licencja nie pozwala jej tu przetłumaczyć). Z jej streszczenia: 35 zaleceń; skale kliniczne łączone z obrazowaniem zmniejszają odsetek negatywnych appendektomii. Ścieżka „skala → USG → ewentualnie TK” pozostaje aktualna.",
+    "Zalecenie 1.9 (bez TK u chorych < 40 lat z wysokimi wynikami skal) było najbardziej sporne – przyjęto je przy 68% głosów, czyli **poniżej progu 70%** z rozdziału o metodach. Autorzy uczciwie to opisują; traktuj je jako słabą sugestię, a w praktyce kieruj się zasadami swojego oddziału.",
+    "W Polsce wiele SOR-ów wykonuje TK z kontrastem w protokole standardowym; „niskodawkowa TK” zależy od aparatu i pracowni – warto zapytać radiologa.",
+    "Liczby dokładności USG w różnych akapitach się różnią (czułość 76%, 86% i 91% dla POCUS) – pochodzą z różnych badań i populacji; USG mocno zależy od badającego i BMI.",
+    "W badaniu TK niskodawkowej u dzieci podano wartości predykcyjne dodatnie tylko dla dwóch metod (96,4% vs 92,7%) – trzecia wartość nie pojawia się w oryginale."
+  ],
+  "source": {
+    "authors": "Salomone Di Saverio, Mauro Podda, Belinda De Simone, Marco Ceresoli, Goran Augustin, Alice Gori, Marja Boermeester, Massimo Sartelli, Federico Coccolini, Antonio Tarasconi, Nicola De’ Angelis, Dieter G. Weber, Matti Tolonen, Arianna Birindelli, Walter Biffl, Ernest E. Moore, Michael Kelly, Kjetil Soreide, Jeffry Kashuk, Richard Ten Broek, Carlos Augusto Gomes, Michael Sugrue, Richard Justin Davies, Dimitrios Damaskos, Ari Leppäniemi, Andrew Kirkpatrick, Andrew B. Peitzman, Gustavo P. Fraga, Ronald V. Maier, Raul Coimbra, Massimo Chiarugi, Gabriele Sganga, Adolfo Pisanu, Gian Luigi De’ Angelis, Edward Tan, Harry Van Goor, Francesco Pata, Isidoro Di Carlo, Osvaldo Chiara, Andrey Litvin, Fabio C. Campanile, Boris Sakakushev, Gia Tomadze, Zaza Demetrashvili, Rifat Latifi, Fakri Abu-Zidan, Oreste Romeo, Helmut Segovia-Lohse, Gianluca Baiocchi, David Costa, Sandro Rizoli, Zsolt J. Balogh, Cino Bendinelli, Thomas Scalea, Rao Ivatury, George Velmahos, Roland Andersson, Yoram Kluger, Luca Ansaloni, Fausto Catena",
+    "journal": "World Journal of Emergency Surgery",
+    "year": 2020,
+    "doi": "10.1186/s13017-020-00306-3",
+    "pmid": "32295644",
+    "pmcid": "PMC7386163",
+    "citation": "Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg. 2020;15(1):27."
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Tłumaczenie na język polski (część 2 z 5); pominięte bibliografia i numery odnośników; dodano śródtytuł „Zalecenia dla dorosłych”, „Dlaczego warto”, „Czytaj krytycznie”, wnioski, quiz i fiszki."
+  },
+  "blocks": [
+    {
+      "t": "h",
+      "pl": "Zagadnienie 1. Rozpoznanie – badania obrazowe",
+      "en": "Topic 1: Diagnosis – imaging"
+    },
+    {
+      "t": "h3",
+      "pl": "P.1.5. Jaka jest optymalna ścieżka obrazowania u dorosłych z podejrzeniem OZWR?",
+      "en": "Q.1.5: What is the optimum pathway for imaging in adult patients with suspected acute appendicitis?"
+    },
+    {
+      "t": "p",
+      "pl": "Oszacowanie prawdopodobieństwa OZWR przed badaniem obrazowym jest ważne dla dopasowania diagnostyki, a kierowanie obrazowaniem za pomocą skal może być pomocne: dorosłych małego ryzyka wg skali AIR/Alvarado można wypisać z odpowiednim zabezpieczeniem (jasne instrukcje, kiedy wrócić), natomiast chorzy dużego ryzyka prawdopodobnie wymagają raczej operacji niż obrazowania. Chorzy pośredniego ryzyka najprawdopodobniej odniosą korzyść z systematycznego obrazowania. Dodatni wynik USG prowadzi do rozważenia appendektomii, a ujemny – do TK albo dalszej obserwacji klinicznej z powtórnym USG. Preferowana jest **strategia warunkowej TK** (TK dopiero po ujemnym USG): zmniejsza liczbę badań TK o 50% i rozpoznaje OZWR u tylu samo chorych co strategia natychmiastowej TK.",
+      "en": "Estimating pre-image likelihood of AA is important in tailoring the diagnostic workup and using scoring systems to guide imaging can be helpful: low-risk adult patients according to the AIR/Alvarado scores could be discharged with appropriate safety netting, whereas high-risk patients are likely to require surgery rather than diagnostic imaging. Intermediate-risk patients are likely to benefit from systematic diagnostic imaging. A positive US would lead to a discussion of appendectomy and a negative test to either CT or further clinical observation with repeated US. A conditional CT strategy, where CT is performed after the negative US, is preferable, as it reduces the number of CT scans by 50% and will correctly identify as many patients with AA as an immediate CT strategy."
+    },
+    {
+      "t": "p",
+      "pl": "Ultrasonografia przyłóżkowa (ang. _point-of-care ultrasonography_, POCUS) okazała się cennym narzędziem w rozpoznawaniu OZWR i korzystnie wpływa na decyzje kliniczne. Ogólna czułość i swoistość USG wynoszą 76% i 95%, a TK – 99% i 84%.",
+      "en": "Point-of-care ultrasonography (POCUS) has proven to be a valuable diagnostic tool in diagnosing AA and has a positive impact on clinical decision-making. Overall sensitivity and specificity of US is 76% and 95% and for CT is 99% and 84% respectively."
+    },
+    {
+      "t": "p",
+      "pl": "Metaanaliza Matthew Fieldsa i wsp. wykazała czułość i swoistość POCUS w rozpoznawaniu OZWR odpowiednio 91% i 97%, a wartości predykcyjne dodatnią i ujemną – 91% i 94%. Wiarygodność USG można zwiększyć, standaryzując opis wyników. W badaniu Soli i wsp. po wprowadzeniu algorytmu stawiającego USG przed TK i standardowych szablonów opisu odsetek wyników nierozstrzygających spadł z 44,3% do 13,1%, a odsetek wyników dodatnich u chorych z OZWR wzrósł z 46,4% do 66,1%.",
+      "en": "The meta-analysis by Matthew Fields et al. found that the sensitivity and specificity for POCUS in diagnosing AA were 91% and 97%, respectively. The positive and negative predictive values were 91% and 94%, respectively. US reliability for the diagnosis of AA can be improved through standardized results reporting. In the study by Sola et al., following the adoption of a diagnostic algorithm that prioritized US over CT and encompassed standardized templates, the frequency of indeterminate results decreased from 44.3% to 13.1% and positive results increased from 46.4% to 66.1% in patients with AA."
+    },
+    {
+      "t": "p",
+      "pl": "Niedawne badania fińskiej grupy Salminen wykazały, że dokładność **niskodawkowej TK z kontrastem** nie jest gorsza od standardowej TK w rozpoznawaniu OZWR ani w odróżnianiu postaci niepowikłanej od powikłanej, a pozwala istotnie zmniejszyć dawkę promieniowania. Badanie z randomizacją OPTICAP wykazało, że protokół niskodawkowy z kontrastem dożylnym nie jest gorszy od standardowego pod względem dokładności rozpoznania (79% trafnych rozpoznań w TK niskodawkowej i 80% w standardowej, wg głównego radiologa) i trafności oceny ciężkości OZWR (79% w obu protokołach). Średnia dawka promieniowania TK niskodawkowej była jednak istotnie mniejsza niż standardowej (3,33 vs 4,44 mSv). U młodzieży i młodych dorosłych dawkę TK wyrostka można zmniejszyć do 2 mSv bez pogorszenia wyników klinicznych, jednocześnie ograniczając potencjalne ryzyko promieniowania jonizującego. Niedawny przegląd systematyczny Cochrane dotyczący TK w rozpoznawaniu OZWR u dorosłych objął 64 badania z 71 odrębnymi populacjami – łącznie 10 280 uczestników (4583 z OZWR i 5697 bez). Łączna czułość TK wyniosła 0,95, a swoistość 0,94. Przy medianie częstości OZWR (0,43) prawdopodobieństwo OZWR po dodatnim wyniku TK wynosiło 0,92, a po ujemnym 0,04. W podgrupach wg kontrastu łączna czułość była większa dla TK z kontrastem dożylnym (0,96), doodbytniczym (0,97) oraz dożylnym i doustnym (0,96) niż dla TK bez kontrastu (0,91). Łączna czułość TK niskodawkowej (0,94) była podobna do TK w dawce standardowej lub nieokreślonej (0,95). Łączna swoistość nie różniła się między tymi protokołami.",
+      "en": "Recent studies from the Finnish group led by Salminen demonstrated that the diagnostic accuracy of contrast-enhanced low-dose CT is not inferior to standard CT in diagnosing AA or distinguishing between uncomplicated and complicated AA, enabling significant radiation dose reduction. The OPTICAP randomized trial has shown that a low-dose protocol using intravenous contrast media was not inferior to the standard protocol in terms of diagnostic accuracy (79% accurate diagnosis in low-dose and 80% in standard CT by a primary radiologist) and accuracy to categorize AA severity (79% for both protocols). However, the mean radiation dose of low-dose CT was significantly lower compared with standard CT (3.33 and 4.44 mSv, respectively). The radiation dose of appendiceal CT for adolescents and young adults can be reduced to 2 mSv without impairing clinical outcomes and reducing the potential risk of exposure to ionizing radiation simultaneously. The recently published Cochrane systematic review on CT scan for diagnosis of AA in adults identified 64 studies including 71 separate study populations with a total of 10280 participants (4583 with and 5697 without AA). Summary sensitivity of CT scan was 0.95, and summary specificity was 0.94. At the median prevalence of AA (0.43), the probability of having AA following a positive CT result was 0.92, and the probability of having AA following a negative CT result was 0.04. In subgroup analyses according to contrast enhancement, summary sensitivity was higher for CT with intravenous contrast (0.96), CT with rectal contrast (0.97), and CT with intravenous and oral contrast enhancement (0.96) than for non-enhanced CT (0.91). Summary sensitivity for low-dose CT (0.94) was similar to summary sensitivity for standard-dose or unspecified-dose CT (0.95). Summary specificity did not differ between low-dose and standard-dose or unspecified-dose CT."
+    },
+    {
+      "t": "p",
+      "pl": "Przydatność TK w rozpoznawaniu perforacji wyrostka jest ograniczona. Należy szukać metod dokładniejszego wskazywania chorych z powikłanym OZWR, bo mogą one lepiej przewidywać niepowodzenie leczenia antybiotykami i pomagać chorym i lekarzom we wspólnym podejmowaniu decyzji. Gdy obraz w TK jest niejednoznaczny, do odróżnienia OZWR od prawidłowego wyrostka można wykorzystać powtórne USG i swoiste cechy w USG (niepodatność na ucisk i wzmożony przepływ naczyniowy w ścianie wyrostka).",
+      "en": "The usefulness of CT for determining perforation in AA is limited. Methods to improve precision in identifying patients with complicated AA should be explored, as these may help improve risk prediction for the failure of treatment with antibiotic therapy and guide patients and providers in shared decision-making for treatment options. In cases with equivocal CT features, repeat US and detection of specific US features (presence of non-compressibility and increased vascular flow of the appendix wall) can be used to discriminate AA from a normal appendix."
+    },
+    {
+      "t": "p",
+      "pl": "MR ma co najmniej taką samą czułość i swoistość jak TK i – choć jest droższy i w wielu ośrodkach słabiej dostępny – u **kobiet w ciąży** powinien być preferowany przed TK jako badanie pierwszego wyboru.",
+      "en": "MRI has at least the same sensitivity and specificity as CT and, although has higher costs and issues around availability in many centers, should be preferred over CT as a first-line imaging study in pregnant women."
+    },
+    {
+      "t": "p",
+      "pl": "Kryteria zasadności American College of Radiology dla kobiet w ciąży zalecają przy podejrzeniu OZWR jako metodę wstępną **USG z uciskiem stopniowanym** w skali szarości. MR zalecają jako badanie drugiego wyboru przy niejednoznacznym wyniku, choć jeśli jest dostępny, może być badaniem pierwszego wyboru. Inni również zalecają MR, gdy w USG nie uwidoczniono wyrostka lub wynik jest niejednoznaczny. Mimo doskonałej trafności USG w niektórych pracach główną wadą USG jest odsetek nieuwidocznienia wyrostka – od 34,1% do 71% u chorych z OZWR potwierdzonym histopatologicznie. Mała trafność USG w rozpoznawaniu OZWR u ciężarnych po I trymestrze jest oczywista, a 30% ciężarnych z podejrzeniem OZWR przechodzi operację potencjalnie możliwą do uniknięcia. Wobec małej wydajności USG przy niejednoznacznym wyniku przed operacją należy rozważyć obrazowanie drugiego wyboru. Duży odsetek (8%) fałszywie ujemnych wyników USG okazuje się dodatni w MR.",
+      "en": "The American College of Radiology Appropriateness Criteria for pregnant women recommend graded compression grayscale US as a preferred initial method in case of suspected AA. These criteria recommend MRI as a second-line imaging method in inconclusive cases, although MRI can be used as a first-line imaging modality if available. Others also recommend MRI after non-visualization or inconclusive US. Despite some excellent US accuracy findings, the main drawback of US is the rate of non-visualization, which goes from 34.1% up to 71% with positive AA on the pathology reports. Low US accuracy for the diagnosis of AA in pregnant patients beyond the 1st trimester of pregnancy is evident and 30% of pregnant women with suspected AA have potentially avoidable surgery. Given the low yield of US, second-line imaging should be considered in those cases with an inconclusive US before surgery. A high rate (8%) of false-negative US results are positive on MRI."
+    },
+    {
+      "t": "p",
+      "pl": "Od 2011 r. ukazały się trzy metaanalizy dotyczące MR w OZWR w ciąży: czułość 90,5%, 94% i 91,8%; swoistość 98,6%, 97% i 97,9%; wartość predykcyjna dodatnia 86,3%, a ujemna 99,0%. Niestety w niektórych seriach jednoośrodkowych wyrostka nie uwidoczniono w 30–43% badań. Odsetek nieuwidocznienia jest większy w III trymestrze, gdy ciężarna macica najbardziej zaburza anatomię.",
+      "en": "From 2011, there are three meta-analyses reporting on the use of MRI for AA during pregnancy with the following results: sensitivity 90.5%, 94%, and 91.8%; specificity 98.6%, 97%, and 97.9%; positive predictive value 86.3%; and negative predictive value 99.0%. Unfortunately, non-visualization of the appendix is up to 30–43% in some single-center series. The rate of non-visualization is higher during the 3rd trimester when the largest degree of anatomic distortion occurs due to the gravid uterus."
+    },
+    {
+      "t": "p",
+      "pl": "Choć ujemny lub niejednoznaczny wynik MR nie wyklucza OZWR w ciąży, wielu autorów proponuje MR jako złoty standard u wszystkich kobiet w wieku rozrodczym, głównie ze względu na dużą swoistość i czułość (odpowiednio 100% i 89%) oraz duże wartości predykcyjne ujemne (96–100%) i dodatnie (83,3–100%).",
+      "en": "Although a negative or inconclusive MRI does not exclude AA during pregnancy, many authors suggest MRI as the gold standard in all female patients during their reproductive years, mostly because of its high specificity and sensitivity (100% and 89%, respectively) and the high negative (96–100%) and positive (83.3–100%) predictive values."
+    },
+    {
+      "t": "h3",
+      "pl": "Zalecenia dla dorosłych",
+      "en": "Statements and recommendations (adults)"
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 1.8.** Połączenie USG z parametrami klinicznymi (np. skalami AIR, AAS) w skale kliniczno-radiologiczne może istotnie zwiększyć czułość i swoistość diagnostyki i ostatecznie zastąpić TK u dorosłych z podejrzeniem OZWR. **Zalecenie 1.7.** Zalecamy rutynowe łączenie parametrów klinicznych i USG, by zwiększyć czułość i swoistość i zmniejszyć potrzebę TK w rozpoznawaniu OZWR. Badania obrazowe zaleca się u chorych z podejrzeniem OZWR po wstępnej ocenie i stratyfikacji ryzyka za pomocą skal klinicznych [QoE: umiarkowana; siła zalecenia: silna; 1B].",
+      "en": "Statement 1.8 Combination of US and clinical (e.g., AIR, AAS scores) parameters forming combined clinico-radiological scores may significantly improve diagnostic sensitivity and specificity and eventually replace the need for a CT scan in adult patients with suspected acute appendicitis. Recommendation 1.7 We recommend the routine use of a combination of clinical parameters and US to improve diagnostic sensitivity and specificity and reduce the need for CT scan in the diagnosis of acute appendicitis. The use of imaging diagnostics is recommended in patients with suspected appendicitis after an initial assessment and risk stratification using clinical scores [QoE: Moderate; Strength of recommendation: Strong; 1B]."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 1.9.** Klasyfikacja do grupy pośredniego ryzyka wskazuje chorych, którzy prawdopodobnie skorzystają z obserwacji i systematycznego obrazowania. **Zalecenie 1.8.** U chorych pośredniego ryzyka OZWR sugerujemy szybkie i systematyczne badania obrazowe [QoE: umiarkowana; siła zalecenia: słaba; 2B].",
+      "en": "Statement 1.9 Intermediate-risk classification identifies patients likely to benefit from observation and systematic diagnostic imaging. Recommendation 1.8 We suggest proceeding with timely and systematic diagnostic imaging in patients with intermediate-risk of acute appendicitis [QoE: Moderate; Strength of recommendation: Weak; 2B]."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 1.10.** Chorzy z wyraźnymi objawami i dużym ryzykiem OZWR wg skali AIR/Alvarado/AAS, w wieku poniżej 40 lat, mogą nie wymagać przedoperacyjnego obrazowania przekrojowego (tj. TK). **Zalecenie 1.9.** Sugerujemy, że u chorych dużego ryzyka w wieku poniżej 40 lat (AIR 9–12, Alvarado 9–10 i AAS ≥ 16) można zrezygnować z obrazowania przekrojowego (tj. TK) przed laparoskopią diagnostyczną ± leczniczą [QoE: umiarkowana; siła zalecenia: słaba; 2B].",
+      "en": "Statement 1.10 Patients with strong signs and symptoms and high risk of appendicitis according to AIR score/Alvarado score/AAS and younger than 40 years old may not require cross-sectional pre-operative imaging (i.e., CT scan). Recommendation 1.9 We suggest that cross-sectional imaging (i.e., CT scan) for high-risk patients younger than 40 years old (AIR score 9–12, Alvarado score 9–10, and AAS ≥ 16) may be avoided before diagnostic +/− therapeutic laparoscopy [QoE: Moderate; Strength of recommendation: Weak; 2B]."
+    },
+    {
+      "t": "p",
+      "pl": "Komentarz: to stwierdzenie i zalecenie wywołały w panelu ekspertów ożywioną dyskusję i trudno było osiągnąć konsensus – zwłaszcza wobec zdecydowanych opinii dwóch stron: jednej opowiadającej się za rutynową TK u wszystkich chorych dużego ryzyka przed każdą operacją i drugiej, uznającej skale kliniczne, dokładną ocenę kliniczną i stratyfikację ryzyka za wystarczające do laparoskopii diagnostycznej i leczniczej w podgrupie chorych poniżej 40. roku życia z wysokim wynikiem we wszystkich skalach: Alvarado, AIR i AAS.",
+      "en": "Comment: This statement and recommendation has raised an intense debate among the panel of experts and consensus was difficult to reach, especially in view of the strong opinions from two parties: one advocating the need of routine imaging with CT scan for all high-risk patients before any surgery and the other advocating the value of the clinical scores and thorough clinical assessment and risk stratification as being enough for proceeding to diagnostic and therapeutic laparoscopy in the subset of patients younger than 40 years old and scoring high in all Alvarado, AIR, and AAS scores."
+    },
+    {
+      "t": "p",
+      "pl": "Pierwsza runda konsensusu delfickiego zmodyfikowała poprzednie zalecenie z 2016 r. (wykresy w materiałach uzupełniających 2–6) następująco: „Sugerujemy appendektomię bez przedoperacyjnego obrazowania u chorych dużego ryzyka wg skali AIR w wieku poniżej 50 lat” – 8,3% poparcia; „Sugerujemy laparoskopię diagnostyczną ± leczniczą bez przedoperacyjnego obrazowania u chorych dużego ryzyka w wieku poniżej 40 lat, AIR 9–12, Alvarado 9–10 i AAS ≥ 16” – 70,8% poparcia; „Usunąć zalecenie” – 20,8% poparcia. Te wyniki przedyskutowano w dalszej rundzie konsensusu z powodu silnego sprzeciwu kilku ekspertów, którzy nadal nie chcieli przyjąć wyników pierwszej rundy i zalecenia, mimo że było już oznaczone jako słabe („sugestia” wg kryteriów GRADE).",
+      "en": "The results of the first round of the Delphi consensus modified the previous recommendation from 2016 guidelines (see graphs included as Supplementary Material files 2, 3, 4, 5 and 6) as follows: “We suggest appendectomy without pre-operative imaging for high-risk patients younger than 50 years old according to the AIR score”, 8.3% agreement; “We suggest diagnostic +/− therapeutic laparoscopy without pre-operative imaging for high-risk patients younger than 40 years old, AIR score 9–12, Alvarado score 9–10, and AAS ≥ 16”, 70.8% agreement; “Delete recommendation”, 20.8% agreement) were discussed in a further consensus due to the strong opposition by few of the expert panelists who were still not keen to accept the results of the first Delphi and the recommendation despite being already labeled as a weak recommendation (“suggestion” according to GRADE Criteria)."
+    },
+    {
+      "t": "p",
+      "pl": "Zaproponowano dalszą zmianę stwierdzenia i przeprowadzono drugą rundę delficką przed przyjęciem ostatecznego zalecenia: „Sugerujemy, że u chorych dużego ryzyka w wieku poniżej 40 lat, z AIR 9–12, Alvarado 9–10 i AAS ≥ 16, można zrezygnować z obrazowania przekrojowego, tj. TK, przed laparoskopią diagnostyczną ± leczniczą” – uzyskało ono 68,0% poparcia, podczas gdy stwierdzenie „Sugerujemy laparoskopię diagnostyczną ± leczniczą bez przedoperacyjnego obrazowania u chorych dużego ryzyka w wieku poniżej 40 lat i AIR 9–12; Alvarado 9–10; AAS ≥ 16” – 26%, a opcja „usunąć stwierdzenie i zalecenia” – 6%. Niektórzy autorzy dodali, że u młodych mężczyzn dużego ryzyka poniżej 40 lat można pominąć TK, a nawet całkowicie zrezygnować z obrazowania przed laparoskopią diagnostyczną ± leczniczą. Inni podkreślali, że przed decyzją o TK chorego powinien zbadać odpowiedzialny chirurg (a nie lekarz w pierwszym roku szkolenia), i zalecali opiekę chirurgiczną opartą na wartości (ang. _value-based_). WSES popiera to zalecenie opieki opartej na wartości, a te uwagi będą podstawą przyszłych wydań wytycznych, gdy – miejmy nadzieję – pojawią się mocniejsze dane dotyczące tej trudnej podgrupy chorych z wysokim wynikiem skal. Wszystkie wykresy z dodatkowej rundy delfickiej zamieszczono w materiałach uzupełniających 2–6.",
+      "en": "A further revision of the statement was proposed and a second round of Delphi was performed before endorsing the final recommendation “We suggest that cross-sectional imaging i.e. CT scan for high-risk patients younger than 40 years old, AIR score 9–12 and Alvarado score 9–10 and AAS ≥ 16 may be avoided before diagnostic +/− therapeutic laparoscopy” which obtained the 68.0% of agreement, whereas the statement “We suggest diagnostic +/− therapeutic laparoscopy without pre-operative imaging for high-risk patients younger than 40 years old and AIR score 9–12; Alvarado score 9–10; AAS ≥ 16” reached 26% and the option “delete the statement and recommendations reached 6%. Some authors also added that cross-sectional imaging, i.e., CT scan for high-risk patients younger than 40 years old may be skipped or imaging may be avoided at all, before diagnostic +/− therapeutic laparoscopy for young male patients. Some also emphasized that the responsible surgeon (not PGY1 trainee) should examine the patient prior to the decision for CT scanning and recommended a highly value-based surgical care. WSES supports this recommendation of a value-based surgical care and these further comments will be the ground for the next future editions of the guidelines, when hopefully further and stronger evidence will be available from the literature about this challenging subgroup of high-risk scoring patients. All the graphs reporting the results of the additional Delphi are reported within the Supplementary Material files 2, 3, 4, 5 and 6."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 1.11.** POCUS jest wiarygodnym badaniem wstępnym o zadowalającej czułości i swoistości w rozpoznawaniu OZWR, ułatwiającym szybkie decyzje lekarzom SOR i chirurgom. POCUS wykonywane przez doświadczonego badającego należy uznać za najwłaściwsze narzędzie diagnostyczne pierwszego wyboru u dorosłych i u dzieci. **Zalecenie 1.10.** Zalecamy POCUS jako najwłaściwsze narzędzie diagnostyczne pierwszego wyboru u dorosłych i dzieci, jeśli na podstawie oceny klinicznej wskazane jest badanie obrazowe [QoE: umiarkowana; siła zalecenia: silna; 1B].",
+      "en": "Statement 1.11 POCUS (Point-of-care Ultrasound) is a reliable initial investigation with satisfactory sensitivity and specificity in diagnosing acute appendicitis, easing swift decision-making by the emergency physicians or surgeons. POCUS, if performed by an experienced operator, should be considered the most appropriate first-line diagnostic tool in both adults and children. Recommendation 1.10 We recommend POCUS as the most appropriate first-line diagnostic tool in both adults and children, if an imaging investigation is indicated based on clinical assessment [QoE: Moderate; Strength of recommendation: Strong; 1B]."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 1.12.** Gdy TK jest wskazana, należy preferować niskodawkową TK z kontrastem zamiast standardowej TK z kontrastem. Dokładność niskodawkowej TK z kontrastem nie jest gorsza od standardowej w rozpoznawaniu OZWR i odróżnianiu postaci niepowikłanej od powikłanej, a pozwala istotnie zmniejszyć dawkę promieniowania. **Zalecenie 1.11.** U chorych z podejrzeniem OZWR i ujemnym wynikiem USG zalecamy niskodawkową TK z kontrastem zamiast standardowej TK z kontrastem [QoE: wysoka; siła zalecenia: silna; 1A].",
+      "en": "Statement 1.12 When it is indicated, contrast-enhanced low-dose CT scan should be preferred over contrast-enhanced standard-dose CT scan. Diagnostic accuracy of contrast-enhanced low-dose CT is not inferior to standard CT in diagnosing AA or distinguishing between uncomplicated and complicated acute appendicitis and enables significant radiation dose reduction. Recommendation 1.11 We recommend the use of contrast-enhanced low-dose CT scan over contrast-enhanced standard-dose CT scan in patients with suspected acute appendicitis and negative US findings [QoE: High; Strength of recommendation: Strong; 1A]."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 1.13.** U chorych z prawidłowymi wynikami badań i objawami mało typowymi dla OZWR, które jednak nie ustępują, zaleca się obrazowanie przekrojowe przed operacją. Laparoskopię zaleca się do potwierdzenia/wykluczenia OZWR i ewentualnie jego leczenia. **Zalecenie 1.12.** U chorych z prawidłowymi wynikami badań, ale nieustępującym bólem w prawym dole biodrowym, zalecamy obrazowanie przekrojowe przed operacją. Po ujemnym obrazowaniu właściwe jest wstępne leczenie nieoperacyjne. Jednak przy narastającym lub utrzymującym się bólu zaleca się laparoskopię zwiadowczą, by potwierdzić lub wykluczyć OZWR albo inne rozpoznania [QoE: wysoka; siła zalecenia: silna; 1A].",
+      "en": "Statement 1.13 In patients with normal investigations and symptoms unlikely to be acute appendicitis but which do not settle, cross-sectional imaging is recommended before surgery. Laparoscopy is recommended to establish/exclude the diagnosis of acute appendicitis and eventually treat the disease. Recommendation 1.12 We recommend cross-sectional imaging before surgery for patients with normal investigations but non-resolving right iliac fossa pain. After negative imaging, initial non-operative treatment is appropriate. However, in patients with progressive or persistent pain, explorative laparoscopy is recommended to establish/exclude the diagnosis of acute appendicitis or alternative diagnoses [QoE: High; Strength of recommendation: Strong; 1A]."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 1.14.** MR jest czuły i bardzo swoisty w rozpoznawaniu OZWR w ciąży. Ujemny lub niejednoznaczny wynik MR nie wyklucza jednak OZWR i przy dużym podejrzeniu klinicznym nadal należy rozważyć operację. **Zalecenie 1.13.1.** Sugerujemy przezbrzuszne USG z uciskiem stopniowanym jako preferowane wstępne badanie obrazowe przy podejrzeniu OZWR w ciąży [QoE: bardzo niska; siła zalecenia: słaba; 2C]. **Zalecenie 1.13.2.** U ciężarnych z podejrzeniem OZWR sugerujemy MR po niejednoznacznym USG, jeśli jest dostępny [QoE: umiarkowana; siła zalecenia: słaba; 2B].",
+      "en": "Statement 1.14 MRI is sensitive and highly specific for the diagnosis of acute appendicitis during pregnancy. However, a negative or inconclusive MRI does not exclude appendicitis and surgery should be still considered if high clinical suspicion. Recommendation 1.13.1 We suggest graded compression trans-abdominal ultrasound as the preferred initial imaging method for suspected acute appendicitis during pregnancy [QoE: Very Low; Strength of Recommendation: Weak; 2C]. Recommendation 1.13.2 We suggest MRI in pregnant patients with suspected appendicitis, if this resource is available, after inconclusive US [QoE: Moderate; Strength of recommendation: Weak; 2B]."
+    },
+    {
+      "t": "h3",
+      "pl": "P.1.6. Jaka jest optymalna ścieżka obrazowania u dzieci z podejrzeniem OZWR?",
+      "en": "Q.1.6: What is the optimum pathway for imaging in pediatric patients with suspected acute appendicitis?"
+    },
+    {
+      "t": "p",
+      "pl": "USG jest obecnie zalecanym wstępnym badaniem obrazowym z wyboru w rozpoznawaniu OZWR u dzieci i młodych dorosłych. Ma dużą dokładność jako badanie wstępne i zmniejsza lub eliminuje potrzebę dalszego obrazowania bez zwiększenia liczby powikłań ani nieakceptowalnego wydłużenia hospitalizacji.",
+      "en": "US is currently the recommended initial imaging study of choice for the diagnosis of AA in pediatric and young adult patients. US has been shown to have high diagnostic accuracy for AA as an initial imaging investigation and to reduce or obviate the need for further imaging without increased complications or unacceptable increases in length of stay."
+    },
+    {
+      "t": "p",
+      "pl": "Czułość i swoistość USG w rozpoznawaniu OZWR u dzieci różnią się jednak między badaniami: wiadomo, że USG zależy od badającego i może zależeć od cech chorego, w tym BMI.",
+      "en": "However, the sensitivity and specificity of US for the diagnosis of pediatric AA varies across studies: it is well known that US is operator dependent and may be dependent on patient-specific factors, including BMI."
+    },
+    {
+      "t": "p",
+      "pl": "Retrospektywne badanie zdolności USG do wykrywania powikłanego OZWR lub kamienia kałowego w wyrostku (ang. _appendicolith_) wykazało, że USG ma dużą swoistość i wartość predykcyjną ujemną w wykluczaniu powikłanego OZWR i kamienia kałowego u dzieci rozważanych do leczenia nieoperacyjnego niepowikłanego OZWR.",
+      "en": "A retrospective study assessing the ability of US to identify complicated AA or an appendicolith showed that US has a high specificity and negative predictive value to exclude complicated AA and the presence of an appendicolith in children being considered for non-operative management of uncomplicated AA."
+    },
+    {
+      "t": "p",
+      "pl": "Bachur i wsp. stwierdzili, że u dzieci z podejrzeniem OZWR stosowanie USG znacznie wzrosło (z 24,0% w 2010 r. do 35,3% w 2013 r.), a TK zmalało (z 21,4% w 2010 r. do 11,6% w 2013 r.). Ważne wskaźniki jakości – częstość perforacji i ponownych przyjęć – pozostały stabilne, a odsetek negatywnych appendektomii nieznacznie spadł.",
+      "en": "The study by Bachur et al. found that, among children with suspected AA, the use of US imaging has increased substantially (from 24.0% in 2010 to 35.3% in 2013), whereas the use of CT has decreased (from 21.4% in 2010 to 11.6% in 2013). However, important condition-specific quality measures, including the frequency of appendiceal perforation and readmissions, remained stable, and the proportion of negative appendectomy declined slightly."
+    },
+    {
+      "t": "p",
+      "pl": "Stosowanie TK u dzieci można ograniczyć dzięki odpowiednim algorytmom klinicznym i/lub etapowym opartym na USG/MR – z czułością do 98% i swoistością do 97% – oraz dzięki skalom obrazowym, takim jak Appy-Score do opisu ograniczonego USG prawego dolnego kwadrantu, która dobrze sprawdza się przy podejrzeniu OZWR u dzieci.",
+      "en": "The use of CT in the pediatric population can be reduced by using appropriate clinical and/or staged algorithm based on US/MRI implementation, with a sensitivity up to 98% and a specificity up to 97% and by applying imaging scoring system, such as the Appy-Score for reporting limited right lower quadrant US exams, that performs well for suspected pediatric AA."
+    },
+    {
+      "t": "p",
+      "pl": "W przeglądzie systematycznym oceniającym skuteczność USG i TK jamy brzusznej w rozpoznawaniu OZWR u dorosłych i dzieci łączne wartości dla USG wynosiły: czułość 86%, swoistość 94%, wartość predykcyjna dodatnia 100% i ujemna 92%; dla TK: czułość 95%, swoistość 94%, wartość predykcyjna dodatnia 95% i ujemna 99%. Wyniki te wskazują, że USG jest skutecznym badaniem pierwszego wyboru w OZWR, a TK należy wykonać u chorych z niejednoznacznym wynikiem USG. Niedawna metaanaliza porównała dokładność USG, TK i MR przy klinicznym podejrzeniu OZWR u dzieci: pole pod krzywą ROC dla MR (0,995) było nieco większe niż dla USG (0,987) i TK (0,982), ale bez istotnej różnicy.",
+      "en": "A systematic literature review was performed to evaluate the effectiveness of abdominal US and abdominal CT in diagnosing AA in adult and pediatric patients. Data reported that for US, the calculated pooled values of sensitivity, specificity, positive predictive value, and negative predictive value were 86%, 94%, 100%, and 92%, respectively. For CT, the calculated pooled values of sensitivity, specificity, positive predictive value, and negative predictive value were 95%, 94%, 95%, and 99%, respectively. These results suggest that US is an effective first-line diagnostic tool for AA and that CT should be performed for patients with inconclusive ultrasonographic finding. Recently, a meta-analysis was carried out to compare the accuracy of US, CT, and MRI for clinically suspected AA in children. The area under the receiver operator characteristics curve of MRI (0.995) was a little higher than that of US (0.987) and CT (0.982) but with no significant difference."
+    },
+    {
+      "t": "p",
+      "pl": "Lee i wsp. porównali USG i TK pod względem odsetka negatywnych appendektomii i perforacji u młodzieży i dorosłych z podejrzeniem OZWR, oceniając ich wartość jako przedoperacyjnych badań obrazowych metodą skłonności (ang. _propensity score_). Stosowanie USG zamiast TK może zwiększać odsetek negatywnych appendektomii, ale nie wpływa istotnie na odsetek perforacji.",
+      "en": "Lee et al. compared US and CT in terms of negative appendectomy rate and appendiceal perforation rate in adolescents and adults with suspected appendicitis to evaluate the diagnostic performance as preoperative imaging investigations with a propensity score method. This analysis reported that the use of US instead of CT may increase the negative appendectomy rate but does not significantly affect the rate of perforation."
+    },
+    {
+      "t": "p",
+      "pl": "Niskodawkowa TK, gdy jest wskazana, może być odpowiednią metodą w porównaniu z USG i TK w dawce standardowej w rozpoznawaniu OZWR u dzieci pod względem czułości (95,5% vs 95,0% i 94,5%), swoistości (94,9% vs 80,0% i 98,8%), wartości predykcyjnej dodatniej (96,4% vs 92,7%) i ujemnej (93,7% vs 85,7% i 91,3%).",
+      "en": "A low dose CT, when indicated, can be an adequate method compared to US and standard dose CT in diagnosing AA in children in terms of sensitivity (95.5% vs 95.0% and 94.5%), specificity (94.9% vs 80.0% and 98.8%), positive-predictive value (96.4% vs 92.7%), and negative-predictive value (93.7% vs 85.7% and 91.3%)."
+    },
+    {
+      "t": "p",
+      "pl": "Algorytmy etapowe – USG, a następnie warunkowo MR – mają w diagnostyce OZWR u dzieci dużą wartość (czułość 98,2%, swoistość 97,1%). MR jest możliwą alternatywą dla TK jako obrazowanie drugiego wyboru u dzieci i z dużą swoistością odróżnia OZWR z perforacją od OZWR bez perforacji.",
+      "en": "The diagnostic performance of staged algorithms involving US followed by conditional MRI imaging for the diagnostic workup of pediatric AA has proven to be high (98.2% sensitive and 97.1% specific). MRI is a feasible alternative to CT for secondary imaging in AA in children, and it can differentiate perforated from non-perforated AA with a high specificity."
+    },
+    {
+      "t": "p",
+      "pl": "MR pozwala uniknąć promieniowania TK u dzieci z niejednoznacznym wynikiem USG. Moore i wsp. podali dla MR czułość 96,5%, swoistość 96,1%, wartość predykcyjną dodatnią 92,0% i ujemną 98,3%.",
+      "en": "MRI plays a role as an imaging investigation to avoid CT radiation dose in children with inconclusive US findings. Moore et al. reported sensitivity of 96.5%, specificity of 96.1%, positive predictive value of 92.0%, and negative predictive value of 98.3% for MRI."
+    },
+    {
+      "t": "p",
+      "pl": "W prospektywnym badaniu Kinnera i wsp. porównującym dokładność MR i TK czułość i swoistość wynosiły: 85,9% i 93,8% dla MR bez kontrastu, 93,6% i 94,3% dla MR z kontrastem oraz 93,6% i 94,3% dla TK.",
+      "en": "In a prospective study conducted by Kinner et al., when the diagnostic accuracy of MRI was compared to CT, sensitivity and specificity were 85.9% and 93.8% for non-enhanced MRI, 93.6% and 94.3% for contrast-enhanced MRI, and 93.6% and 94.3% for CT."
+    },
+    {
+      "t": "p",
+      "pl": "Koszt i dostępność MR często jednak uniemożliwiają jego użycie jako wstępnego badania obrazowego przy podejrzeniu OZWR.",
+      "en": "However, the costs and the availability of MRI often prevent its use as the initial imaging investigation in cases of suspected AA."
+    },
+    {
+      "t": "p",
+      "pl": "Jako obrazowanie drugiego wyboru po wstępnym USG u dzieci i dorosłych powtórne USG, TK i MR wykazały porównywalną, dużą dokładność. Wszystkie trzy metody mogą być obrazowaniem drugiego wyboru w ścieżce diagnostycznej OZWR. U dzieci łączna czułość i swoistość powtórnego USG wynosiły 91,3% i 95,2%, TK drugiego wyboru – 96,2% i 94,6%, a MR drugiego wyboru – 97,4% i 97,1%.",
+      "en": "As second-line imaging modalities after initial US for assessing AA in children and adults, repeated US, CT, and MRI showed comparable and high accuracy in children and adults. These three modalities may be valid as second-line imaging in a clinical imaging pathway for diagnosis of AA. In particular, pooled sensitivities and specificities of second-line US for the diagnosis of AA in children were 91.3% and 95.2%, respectively. Regarding second-line CT, the pooled sensitivities and specificities were 96.2% and 94.6%. Regarding second-line MRI, pooled sensitivities and specificities were 97.4% and 97.1%."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 1.15.** USG u dzieci jest dokładne i bezpieczne pod względem odsetka perforacji, ponownych wizyt na SOR i negatywnych appendektomii. Stosowanie TK można zmniejszyć dzięki odpowiednim algorytmom klinicznym i/lub etapowym z USG/MR. MR ma co najmniej taką samą czułość i swoistość jak TK i – choć droższy – powinien być preferowany przed TK jako obrazowanie drugiego wyboru u dzieci. **Zalecenie 1.14.1.** U dzieci z podejrzeniem OZWR sugerujemy USG jako badanie pierwszego wyboru. Przy niejednoznacznym USG sugerujemy wybór obrazowania drugiego wyboru wg lokalnej dostępności i doświadczenia, ponieważ obecnie brak mocnych danych wskazujących najlepszą ścieżkę – opcji jest wiele i zależą od lokalnych zasobów [QoE: umiarkowana; siła zalecenia: słaba; 2B]. **Zalecenie 1.14.2.** Ponieważ u dzieci z niejednoznacznym wynikiem TK częstość rzeczywistego OZWR nie jest pomijalna, sugerujemy, by nie stosować rutynowo TK jako badania pierwszego wyboru u dzieci z bólem w prawym dole biodrowym [QoE: umiarkowana; siła zalecenia: słaba; 2B].",
+      "en": "Statement 1.15 The use of US in children is accurate and safe in terms of perforation rates, emergency department re-visits, and negative appendectomy rates. CT use may be decreased by using appropriate clinical and/or staged algorithm with US/MRI. MRI has at least the same sensitivity and specificity as CT and, although higher costs, should be preferred over CT as second-line imaging in children. Recommendation 1.14.1 In pediatric patients with suspected appendicitis, we suggest the use of US as first-line imaging. In pediatric patients with inconclusive US, we suggest choosing the second-line imaging technique based on local availability and expertise, as there are currently no strong data to suggest a best diagnostic pathway due to a variety of options and dependence on local resources [QoE: Moderate; Strength of recommendation: Weak: 2B]. Recommendation 1.14.2 Since in pediatric patients with equivocal CT finding the prevalence of true acute appendicitis is not negligible, we suggest against the routine use of CT as first-line imaging in children with right iliac fossa pain [QoE: Moderate; Strength of recommendation: Weak; 2B]."
+    }
+  ],
+  "keyPoints": [
+    "Obrazowanie po ocenie ryzyka skalą (1B): mały wynik – wypis z zabezpieczeniem; pośredni – systematyczne obrazowanie (2B); duży – raczej chirurg.",
+    "USG/POCUS to badanie pierwszego wyboru u dorosłych i dzieci (1B); strategia **warunkowej TK** (TK po ujemnym USG) zmniejsza liczbę TK o 50%.",
+    "Po ujemnym USG – **niskodawkowa TK z kontrastem** zamiast standardowej (1A): tak samo dokładna (OPTICAP 79% vs 80%), mniejsza dawka (3,33 vs 4,44 mSv).",
+    "TK (Cochrane): czułość 0,95, swoistość 0,94; słabo wykrywa perforację.",
+    "Chorzy < 40 lat z AIR 9–12, Alvarado 9–10 i AAS ≥ 16 – można rozważyć laparoskopię bez TK (2B, zalecenie sporne).",
+    "Ciąża: najpierw USG z uciskiem stopniowanym (2C), przy niejednoznacznym – MR (2B); ujemny MR nie wyklucza OZWR.",
+    "Dzieci: USG pierwszego wyboru, drugie badanie wg dostępności (2B); nie stosuj TK rutynowo jako pierwszego badania (2B).",
+    "Nieustępujący ból w prawym dole biodrowym przy prawidłowych badaniach → obrazowanie przekrojowe, a przy narastaniu bólu laparoskopia zwiadowcza (1A)."
+  ],
+  "practice": [
+    "Chory pośredniego ryzyka: USG (najlepiej od razu na SOR-ze), a jeśli ujemne lub niejednoznaczne – TK z kontrastem, niskodawkowa, jeśli pracownia ją wykonuje.",
+    "Dodatnie USG przy pasującej klinice zwykle wystarczy do kwalifikacji chirurgicznej – nie zlecaj TK „dla pewności”.",
+    "Ciężarna z bólem w prawym podbrzuszu: USG z uciskiem stopniowanym, przy braku uwidocznienia wyrostka – MR; przy dużym podejrzeniu klinicznym chirurg nadal decyduje.",
+    "Dziecko: USG; jeśli niejednoznaczne – powtórne USG, MR lub TK zależnie od dostępności, unikając rutynowej TK.",
+    "Wypisując chorego małego ryzyka, przekaż jasne zasady powrotu (narastający ból, gorączka, wymioty)."
+  ],
+  "safety": [
+    "TK u dzieci i ciężarnych to promieniowanie jonizujące – u dzieci TK nie jako pierwsze badanie, w ciąży MR przed TK.",
+    "Nieuwidocznienie wyrostka w USG (w ciąży nawet 34–71%) to nie wynik ujemny.",
+    "Prawidłowe badania nie wykluczają OZWR, jeśli ból nie ustępuje – chory wymaga ponownej oceny i dalszej diagnostyki."
+  ],
+  "quiz": [
+    {
+      "q": "Dorosły z pośrednim ryzykiem OZWR wg skali AIR, USG bez uwidocznienia wyrostka. Jakie badanie zalecają wytyczne WSES 2020?",
+      "options": [
+        "TK z kontrastem w dawce standardowej",
+        "TK bez kontrastu w dawce standardowej",
+        "Rezonans magnetyczny jamy brzusznej",
+        "TK z kontrastem w protokole niskodawkowym"
+      ],
+      "correct": 3,
+      "explain": "Zalecenie 1.11 (1A): przy podejrzeniu OZWR i ujemnym USG – niskodawkowa TK z kontrastem zamiast standardowej. Dokładność taka sama (OPTICAP 79% vs 80%), dawka mniejsza (3,33 vs 4,44 mSv). TK bez kontrastu ma mniejszą czułość (0,91)."
+    },
+    {
+      "q": "Kobieta w 30. tygodniu ciąży, podejrzenie OZWR, USG niejednoznaczne. Co sugerują wytyczne WSES 2020?",
+      "options": [
+        "Rezonans magnetyczny, jeśli jest dostępny",
+        "TK niskodawkową z kontrastem",
+        "Powtórzenie USG za 7 dni",
+        "Obserwację bez dalszego obrazowania"
+      ],
+      "correct": 0,
+      "explain": "Zalecenie 1.13.2 (2B): po niejednoznacznym USG – MR, jeśli jest dostępny. Ujemny lub niejednoznaczny MR nie wyklucza OZWR i przy dużym podejrzeniu nadal rozważa się operację."
+    },
+    {
+      "q": "O ile strategia warunkowej TK (TK dopiero po ujemnym USG) zmniejsza liczbę badań TK w porównaniu z natychmiastową TK?",
+      "options": [
+        "O 20%",
+        "O 35%",
+        "O 50%",
+        "O 80%"
+      ],
+      "correct": 2,
+      "explain": "Warunkowa TK zmniejsza liczbę TK o 50% i rozpoznaje OZWR u tylu samo chorych co natychmiastowa TK."
+    },
+    {
+      "q": "U kogo wg zalecenia 1.9 WSES 2020 można zrezygnować z TK przed laparoskopią?",
+      "options": [
+        "U chorych < 50 lat z wynikiem AIR 9–12",
+        "U chorych < 40 lat z AIR 9–12, Alvarado 9–10 i AAS ≥ 16",
+        "U chorych < 40 lat z samą skalą Alvarado ≥ 7",
+        "U wszystkich chorych z AAS ≥ 11 pkt"
+      ],
+      "correct": 1,
+      "explain": "Zalecenie 1.9 (2B) dotyczy chorych dużego ryzyka poniżej 40 lat z wysokim wynikiem we wszystkich trzech skalach. Wersja „< 50 lat wg AIR” uzyskała tylko 8,3% poparcia."
+    },
+    {
+      "q": "Chłopiec, 8 lat, podejrzenie OZWR. Które badanie obrazowe sugerują wytyczne WSES 2020 jako pierwsze?",
+      "options": [
+        "TK niskodawkową z kontrastem",
+        "Rezonans magnetyczny bez kontrastu",
+        "USG jamy brzusznej",
+        "Przeglądowe RTG jamy brzusznej"
+      ],
+      "correct": 2,
+      "explain": "Zalecenie 1.14.1 (2B): u dzieci USG jako badanie pierwszego wyboru; zalecenie 1.14.2 – nie stosować rutynowo TK jako pierwszego badania. MR jest preferowany przed TK jako obrazowanie drugiego wyboru."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Ścieżka obrazowania OZWR u dorosłych wg WSES 2020?",
+      "back": "Skala kliniczna → pośrednie ryzyko: USG/POCUS → dodatnie: chirurg; ujemne: niskodawkowa TK z kontrastem albo obserwacja z powtórnym USG. Warunkowa TK zmniejsza liczbę TK o 50%."
+    },
+    {
+      "front": "Czułość i swoistość TK w OZWR (Cochrane, dorośli)?",
+      "back": "0,95 i 0,94. Po dodatnim wyniku prawdopodobieństwo OZWR 0,92, po ujemnym 0,04. Bez kontrastu czułość 0,91."
+    },
+    {
+      "front": "OPTICAP – TK niskodawkowa vs standardowa?",
+      "back": "Trafne rozpoznanie 79% vs 80%, ocena ciężkości 79% w obu; dawka 3,33 vs 4,44 mSv. Zalecenie 1.11 (1A)."
+    },
+    {
+      "front": "Kto może iść na laparoskopię bez TK (zalecenie 1.9)?",
+      "back": "Chorzy dużego ryzyka < 40 lat: AIR 9–12, Alvarado 9–10 i AAS ≥ 16 (2B; 68% głosów)."
+    },
+    {
+      "front": "Obrazowanie OZWR w ciąży?",
+      "back": "Najpierw USG z uciskiem stopniowanym (2C), przy niejednoznacznym – MR (2B). MR: czułość 90,5–94%, swoistość 97–98,6%; ujemny MR nie wyklucza OZWR."
+    },
+    {
+      "front": "Obrazowanie OZWR u dzieci?",
+      "back": "USG pierwszego wyboru (2B); drugie badanie (powtórne USG, MR, TK) wg dostępności; nie TK rutynowo na początek (2B). MR preferowany przed TK jako drugi wybór."
+    },
+    {
+      "front": "Prawidłowe badania, ale ból w prawym dole biodrowym nie ustępuje – co robić?",
+      "back": "Obrazowanie przekrojowe przed operacją; po ujemnym – leczenie nieoperacyjne; przy narastającym/utrzymującym się bólu – laparoskopia zwiadowcza (1A)."
+    }
+  ],
+  "gloss": {
+    "AAS": "Adult Appendicitis Score – skala ryzyka OZWR u dorosłych (≥ 16 pkt – duże, 11–15 – pośrednie, < 11 – małe).",
+    "QoE": "Jakość danych naukowych w systemie GRADE (wysoka, umiarkowana, niska, bardzo niska).",
+    "SoR": "Siła zalecenia w systemie GRADE (silna lub słaba).",
+    "POCUS": "USG przyłóżkowe (ang. point-of-care ultrasonography) wykonywane przez lekarza SOR lub chirurga.",
+    "OPTICAP": "Fińskie badanie z randomizacją: niskodawkowa vs standardowa TK z kontrastem w podejrzeniu OZWR."
+  }
+}

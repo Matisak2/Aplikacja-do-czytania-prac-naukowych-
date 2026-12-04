@@ -1,0 +1,524 @@
+{
+  "id": "2026-12-04-ozwr-wses-5-ropien-antybiotyki",
+  "date": "2026-12-04",
+  "kind": "podstawy",
+  "domain": "chirurgia",
+  "extra": "ostry-brzuch",
+  "minutes": 28,
+  "long": false,
+  "lek": true,
+  "title": "OZWR – wytyczne WSES 2020, cz. 5/5: ocena w czasie operacji, naciek i ropień, appendektomia odroczona, antybiotyki",
+  "titleOrig": "Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines (Topic 5: Intra-operative grading; Topic 6: Perforated appendicitis with phlegmon or abscess; Topic 7: Perioperative antibiotic therapy; Conclusions)",
+  "why": "Co z **naciekiem i ropniem okołowyrostkowym** – operować czy leczyć zachowawczo? Czy po wyleczeniu usuwać wyrostek „na zimno”, i dlaczego chory **po 40. roku życia** potrzebuje **kolonoskopii i TK** (nowotwór wyrostka nawet w 17%)? Ile dni antybiotyku po operacji (**0 w postaci niepowikłanej, 3–5 dni w powikłanej**) i czy usuwać prawidłowo wyglądający wyrostek. To pytania z każdego dyżuru i z LEK-u.",
+  "scope": {
+    "full": true,
+    "text": "Część 5 z 5 pełnego tłumaczenia wytycznych WSES 2020 (bez bibliografii i materiałów uzupełniających): zagadnienia 5–7 i wnioski. Ryciny 1 i 2 (algorytmy dla dorosłych i dzieci) są dostępne tylko jako obrazy w oryginale – podajemy ich podpisy."
+  },
+  "readerNotes": [
+    "**Nowsza wersja (2025):** w 2026 r. ukazała się kolejna aktualizacja wytycznych WSES (Podda M i wsp., JAMA Surgery 2026;161(3):283–295; licencja nie pozwala jej tu przetłumaczyć). Z jej streszczenia: 35 zaleceń; po operacji powikłanego OZWR wystarczą zwykle 2–3 dni antybiotyku (w wersji 2020: nie dłużej niż 3–5 dni), a po leczeniu nieoperacyjnym ropnia potrzebna jest kontrola w kierunku nowotworu wyrostka.",
+    "**Skala Gomesa**: oryginał pisze o „czterech stopniach”, a wymienia pięć (0–4); skala WSES dzieli dodatkowo stopnie 2–3 na podstopnie (2a, 2b, 3a–3c), których opisu w tekście nie ma.",
+    "**Liczby w ust. 288** wyglądają na odwrócone: tekst mówi, że dzieci leczone doustnie miały rzadziej USG i PICC, ale podaje 49,6% vs 35,1% i 98,3% vs 9,1% – najpewniej pierwsza liczba dotyczy grupy dożylnej. Zostawiliśmy kolejność oryginału.",
+    "Tykarcylina z klawulanianem i cefotetan nie są w Polsce dostępne; cefoksytyna – ograniczenie. Schematy dobieraj wg lokalnej oporności i receptariusza szpitala.",
+    "Ust. 245 (Cochrane 2014 o laparoskopii u kobiet) jest w oryginale sformułowany niejednoznacznie („różnica na korzyść laparoskopii w odsetku usunięć prawidłowego wyrostka”) – przetłumaczyliśmy dosłownie.",
+    "Odsetek nowotworów wyrostka po ropniu (17%) pochodzi z przerwanego badania (analiza pośrednia) – stąd tylko słabe zalecenie 2C, ale praktyczny wniosek (kontrola w kierunku nowotworu) utrzymano też w wersji 2025 – wg jej streszczenia."
+  ],
+  "source": {
+    "authors": "Salomone Di Saverio, Mauro Podda, Belinda De Simone, Marco Ceresoli, Goran Augustin, Alice Gori, Marja Boermeester, Massimo Sartelli, Federico Coccolini, Antonio Tarasconi, Nicola De’ Angelis, Dieter G. Weber, Matti Tolonen, Arianna Birindelli, Walter Biffl, Ernest E. Moore, Michael Kelly, Kjetil Soreide, Jeffry Kashuk, Richard Ten Broek, Carlos Augusto Gomes, Michael Sugrue, Richard Justin Davies, Dimitrios Damaskos, Ari Leppäniemi, Andrew Kirkpatrick, Andrew B. Peitzman, Gustavo P. Fraga, Ronald V. Maier, Raul Coimbra, Massimo Chiarugi, Gabriele Sganga, Adolfo Pisanu, Gian Luigi De’ Angelis, Edward Tan, Harry Van Goor, Francesco Pata, Isidoro Di Carlo, Osvaldo Chiara, Andrey Litvin, Fabio C. Campanile, Boris Sakakushev, Gia Tomadze, Zaza Demetrashvili, Rifat Latifi, Fakri Abu-Zidan, Oreste Romeo, Helmut Segovia-Lohse, Gianluca Baiocchi, David Costa, Sandro Rizoli, Zsolt J. Balogh, Cino Bendinelli, Thomas Scalea, Rao Ivatury, George Velmahos, Roland Andersson, Yoram Kluger, Luca Ansaloni, Fausto Catena",
+    "journal": "World Journal of Emergency Surgery",
+    "year": 2020,
+    "doi": "10.1186/s13017-020-00306-3",
+    "pmid": "32295644",
+    "pmcid": "PMC7386163",
+    "citation": "Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg. 2020;15(1):27."
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Tłumaczenie na język polski (część 5 z 5); pominięte bibliografia, numery odnośników, materiały uzupełniające i obrazy rycin (podano podpisy); dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, quiz i fiszki."
+  },
+  "blocks": [
+    {
+      "t": "h",
+      "pl": "Zagadnienie 5. Śródoperacyjna ocena stopnia OZWR",
+      "en": "Topic 5: Intra-operative grading of acute appendicitis"
+    },
+    {
+      "t": "h3",
+      "pl": "P.5.1. Jaka jest wartość skal śródoperacyjnej oceny stopnia OZWR?",
+      "en": "Q.5.1: What is the value of scoring systems for intra-operative grading of acute appendicitis?"
+    },
+    {
+      "t": "p",
+      "pl": "Śródoperacyjna klasyfikacja OZWR jest bardzo zmienna. W wieloośrodkowym badaniu kohortowym Stronga i wsp. (3138 chorych) chirurg i patolog nie zgadzali się w 12,5% przypadków (umiarkowana zgodność, κ 0,571). W 27% wyrostków ocenionych przez chirurga jako prawidłowe badanie histopatologiczne wykazało zapalenie, a 9,6% wyrostków makroskopowo zmienionych zapalnie okazało się prawidłowych.",
+      "en": "There is considerable variability in the intra-operative classification of AA. In the multicenter cohort study by Strong et al. involving 3,138 patients, the overall disagreement between the surgeon and the pathologist was reported in 12.5% of cases (moderate reliability, k 0.571). Twenty-seven percent of appendices assessed as normal by the surgeon revealed inflammation at histopathological assessment, while 9.6% of macroscopically appearing inflamed AA revealed to be normal."
+    },
+    {
+      "t": "p",
+      "pl": "Ankieta wśród holenderskich chirurgów z 2018 r. wykazała brak jasnego standardu zarówno w doborze chorych, jak i w ustalaniu czasu antybiotykoterapii po appendektomii. Autorzy ocenili też zmienność między obserwatorami w klasyfikacji OZWR podczas laparoskopii: zgodność była minimalna zarówno w klasyfikacji OZWR (κ 0,398), jak i w decyzji o antybiotykoterapii pooperacyjnej (κ 0,378).",
+      "en": "In 2018, a survey among Dutch surgeons demonstrated that a clear standard of care is missing both in patient selection and in determining the length of antibiotic treatment following appendectomy. However, the authors assessed the inter-observer variability in the classification of AA during laparoscopy and demonstrated that agreement was minimal for both the classification of AA (κ score 0.398) and the decision to prescribe postoperative antibiotic treatment (κ score 0.378)."
+    },
+    {
+      "t": "p",
+      "pl": "Definicja powikłanego OZWR różni się między badaniami. Poza wspólnym elementem – perforacją – może obejmować lub nie zgorzelinowe OZWR bez perforacji, kamień kałowy i/lub OZWR z ropą, ropne zapalenie otrzewnej albo ropień.",
+      "en": "The definition of complicated AA varies among studies. Apart from the common component of perforation, it may or may not also include non-perforated gangrenous AA, the presence of a fecalith and/or AA in the presence of pus, or purulent peritonitis, or abscess."
+    },
+    {
+      "t": "p",
+      "pl": "Choć większość chirurgów zgadza się, że OZWR z perforacją, ropniem wewnątrzbrzusznym lub ropnym zapaleniem otrzewnej można uznać za powikłane – ze wskazaniem do antybiotykoterapii pooperacyjnej – nadal istnieje duża rozbieżność we wskazaniach do przedłużonej antybiotykoterapii po appendektomii i w wyborze schematu.",
+      "en": "Although most surgeons agree that AA with perforation, intra-abdominal abscess, or purulent peritonitis can be defined as complicated AA, for which postoperative antibiotic therapy is indicated, there is still a considerable variation in the indications for prolonged antibiotic therapy after appendectomy, and the antibiotic regimen that should be used."
+    },
+    {
+      "t": "p",
+      "pl": "Ponieważ śródoperacyjna klasyfikacja OZWR wyznacza postępowanie pooperacyjne, takie różnice w praktyce mogą wpływać na wyniki leczenia, a standaryzacja – na właściwe stosowanie antybiotyków na świecie wobec narastającej oporności.",
+      "en": "As the intra-operative classification of AA dictates the patient’s postoperative management, such variation in practice may influence clinical outcomes, and standardization may impact the appropriate use of antibiotics worldwide given the issue of rising antimicrobial resistance."
+    },
+    {
+      "t": "p",
+      "pl": "Do oceny wyrostka w czasie laparoskopii diagnostycznej Hamminga i wsp. zaproponowali w 2013 r. skalę LAPP (ang. _Laparoscopic APPendicitis_; sześć kryteriów) w jednoośrodkowym prospektywnym badaniu pilotażowym (134 chorych), z dużymi wartościami predykcyjnymi dodatnią i ujemną (odpowiednio 99% i 100%). W 2015 r. Gomes i wsp. zaproponowali skalę stopnia OZWR łączącą obraz kliniczny, obrazowanie i wynik laparoskopii. System obejmujący cztery stopnie (0 – wyrostek wyglądający prawidłowo, 1 – wyrostek zmieniony zapalnie, 2 – martwica, 3 – guz zapalny, 4 – rozlane zapalenie otrzewnej) zapewnia standardową klasyfikację, pozwalającą na bardziej jednolitą stratyfikację chorych w badaniach nad OZWR i pomagającą dobrać optymalne leczenie do stopnia choroby.",
+      "en": "In order to evaluate the appendix during diagnostic laparoscopy, in 2013, Hamminga et al. proposed the LAPP (Laparoscopic APPendicitis) score (six criteria), with a single-center prospective pilot study (134 patients), reporting high positive and negative predictive values (99% and 100%, respectively). In 2015, Gomes et al. proposed a grading system for AA that incorporates clinical presentation, imaging, and laparoscopic findings. The system, encompassing four grades (0 = normal looking appendix, 1 = inflamed appendix, 2 = necrosis, 3 = inflammatory tumor, 4 = diffuse peritonitis) provides a standardized classification to allow more uniform patient stratification for AA research and to aid in determining optimal management according to the grade of the disease."
+    },
+    {
+      "t": "p",
+      "pl": "W 2018 r. skalę WSES zwalidowano w prospektywnym wieloośrodkowym badaniu obserwacyjnym w 116 oddziałach chirurgicznych z 44 krajów w ciągu 6 miesięcy: 3,8% chorych miało stopień 0, 50,4% – stopień 1, 16,8% – 2a, 3,4% – 2b, 8,8% – 3a, 4,8% – 3b, 1,9% – 3c i 10,0% – stopień 4. Mniej więcej połowa chorych miała stopień 1 (wyrostek zmieniony zapalnie) – to prawdopodobnie najczęstsza sytuacja w pracy chirurga dyżurnego.",
+      "en": "In 2018, the WSES grading system was validated in a prospective multicenter observational study, performed in 116 worldwide surgical departments from 44 countries over a 6-month period, which showed that 3.8% of patients had grade 0, while 50.4% had grade 1, 16.8% grade 2a, 3.4% grade 2b, 8.8% grade 3a, 4.8% grade 3b, 1.9% grade 3c, and 10.0% grade 4. About half of the patients were grade 1 (inflamed appendix), and this is probably the most common situation for an emergency surgeon."
+    },
+    {
+      "t": "p",
+      "pl": "W 2014 r. AAST zaproponowało system oceny ciężkości chorób w chirurgii ogólnej w trybie nagłym, oparty na kryteriach klinicznych, obrazowych, endoskopowych, operacyjnych i patologicznych, dla ośmiu częstych chorób przewodu pokarmowego, w tym OZWR – od stopnia I (łagodny) do V (ciężki). W 2017 r. Hernandez i wsp. zwalidowali ten system w dużej kohorcie chorych z OZWR: wyższy stopień AAST wiązał się z operacjami otwartymi, powikłaniami i dłuższym pobytem. Stopień AAST w OZWR określony na podstawie obrazowania przedoperacyjnego silnie korelował z wynikiem operacji. W 2018 r. ci sami badacze ocenili, czy skala AAST odpowiada wynikom leczenia OZWR w populacji dziecięcej w USA: wyższy stopień AAST wiązał się z cięższymi powikłaniami wg Claviena–Dindo i dłuższą hospitalizacją.",
+      "en": "In 2014, the AAST also proposed a system for grading the severity of emergency general surgery diseases based on several criteria encompassing clinical, imaging, endoscopic, operative, and pathologic findings, for eight commonly encountered gastrointestinal conditions, including AA, ranging from grade I (mild) to grade V (severe). In 2017, Hernandez et al. validated this system in a large cohort of patients with AA, showing that increased AAST grade was associated with open procedures, complications, and length of stay. AAST grade in emergency for AA determined by preoperative imaging strongly correlated with operative findings. In 2018, the same researchers assessed whether the AAST grading system corresponded with AA outcomes in a US pediatric population. Results showed that increased AAST grade was associated with increased Clavien-Dindo severity of complications and length of hospital stay."
+    },
+    {
+      "t": "p",
+      "pl": "Ponadto rosnąca ciężkość anatomiczna wg AAST wiązała się z rosnącymi kosztami. Najsilniej z kosztami wiązał się czas pobytu, następnie stopień AAST, wskaźnik Claviena–Dindo, skorygowany o wiek wskaźnik Charlsona i klasa rany operacyjnej. W 2019 r. badanie Mällinena i wsp. potwierdziło znany związek kamienia kałowego z powikłanym OZWR. Celem było porównanie niepowikłanego OZWR potwierdzonego w TK z OZWR z kamieniem kałowym w dwóch prospektywnych kohortach. W modelach wieloczynnikowej regresji logistycznej skorygowanych o wiek, płeć i czas trwania objawów stwierdzono istotne różnice między grupami w głębokości nacieku zapalnego ≤ 2,8 mm (skorygowany OR 2,18; 95% CI 1,29–3,71; p = 0,004), mikroropniach (skorygowany OR 2,16; 95% CI 1,22–3,83; p = 0,008) oraz liczbie eozynofilów i neutrofilów ≥ 150/mm² (skorygowany OR odpowiednio 0,97; 95% CI 0,95–0,99; p = 0,013 i 3,04; 95% CI 1,82–5,09; p < 0,001).",
+      "en": "Moreover, increasing anatomic severity, as defined by AAST grade, has shown to be associated with increasing costs. Length of stay exhibited the strongest association with costs, followed by AAST grade, Clavien-Dindo Index, age-adjusted Charlson score, and surgical wound classification. In 2019, a study by Mällinen et al. corroborated the known clinical association of an appendicolith to complicated AA. The study’s purpose was to assess differences between uncomplicated CT confirmed AA and AA presenting with appendicolith with two prospective patient cohorts. Using multivariable logistic regression models adjusted for age, gender, and symptom duration, statistically significant differences were detected in the depth of inflammation ≤ 2.8 mm (adjusted OR 2.18 (95% CI 1.29–3.71, P = 0.004), micro-abscesses (adjusted OR 2.16 (95% CI 1.22–3.83, P = 0.008), the number of eosinophils and neutrophils ≥ 150/mm^2^ (adjusted OR 0.97 (95% CI 0.95–0.99, P = 0.013), and adjusted OR 3.04 (95% CI 1.82–5.09, P < 0.001, respectively) between the two groups of patients."
+    },
+    {
+      "t": "p",
+      "pl": "Skala Sunshine Appendicitis Grading System (SAGS) pozwala prosto i trafnie ocenić ciężkość OZWR, niezależnie przewidzieć ryzyko zbiornika płynu w jamie brzusznej i pokierować antybiotykoterapią pooperacyjną.",
+      "en": "The Sunshine Appendicitis Grading System score (SAGS) can be used to simply and accurately classify the severity of AA, to independently predict the risk of intra-abdominal collection and guide postoperative antibiotic therapy."
+    },
+    {
+      "t": "p",
+      "pl": "Na podstawie dużego retrospektywnego badania kohortowego Farach i wsp. wnioskowali, że u dzieci wynik operacji lepiej przewiduje przebieg kliniczny niż wynik histopatologiczny. Zgodność obrazu śródoperacyjnego z histopatologią była słaba i choć 70% chorych z niepowikłanym OZWR w ocenie śródoperacyjnej zakwalifikowano histologicznie jako patologię złożoną, 86% przeszło szybką ścieżkę (wypis tego samego dnia) z małym odsetkiem powikłań (1,7%).",
+      "en": "Based on the results of a large retrospective cohort study, Farach et al. concluded that in children operative findings are more predictive of clinical course than histopathologic results. The authors found there was poor agreement between intra-operative findings and histopathologic findings, and, although 70% of patients with intra-operative findings of uncomplicated AA were labeled as complex pathology, 86% followed a fast track protocol (same-day discharge) with a low complication rate (1.7%)."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 5.1.** Częstość nieoczekiwanych zmian w usuniętych wyrostkach jest mała. Sama ocena śródoperacyjna nie wystarcza do wykrycia nieoczekiwanej choroby. Wg obecnych danych rutynowe badanie histopatologiczne jest konieczne. **Zalecenie 5.1.** Zalecamy **rutynowe badanie histopatologiczne** po appendektomii [QoE: umiarkowana; siła zalecenia: silna; 1B].",
+      "en": "Statement 5.1 The incidence of unexpected findings in appendectomy specimens is low. The intra-operative diagnosis alone is insufficient for identifying unexpected disease. From the currently available evidence, routine histopathology is necessary. Recommendation 5.1 We recommend routine histopathology after appendectomy [QoE: Moderate; Strength of recommendation: Strong; 1B]."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 5.2.** Wynik operacji i śródoperacyjna ocena stopnia wydają się lepiej niż histopatologia korelować z chorobowością, wynikami ogółem i kosztami – u dorosłych i u dzieci. Śródoperacyjne skale stopnia pomagają wyodrębnić jednorodne grupy chorych, dobrać optymalne leczenie pooperacyjne do stopnia choroby i lepiej wykorzystać zasoby. **Zalecenie 5.2.** Sugerujemy rutynowe stosowanie śródoperacyjnej skali stopnia OZWR (np. WSES 2015 lub AAST EGS) opartej na obrazie klinicznym, obrazowaniu i wyniku operacji [QoE: umiarkowana; siła zalecenia: słaba; 2B].",
+      "en": "Statement 5.2 Operative findings and intra-operative grading seem to correlate better than histopathology with morbidity, overall outcomes and costs, both in adults and children. Intra-operative grading systems can help the identification of homogeneous groups of patients, determining optimal postoperative management according to the grade of the disease and ultimately improve utilization of resources. Recommendation 5.2 We suggest the routine adoption of an intra-operative grading system for acute appendicitis (e.g., WSES 2015 grading score or AAST EGS grading score) based on clinical, imaging and operative findings [QoE: Moderate; Strength of recommendation: Weak; 2B]."
+    },
+    {
+      "t": "h3",
+      "pl": "P.5.2. Czy usuwać makroskopowo prawidłowy wyrostek w czasie laparoskopii z powodu ostrego bólu w prawym dole biodrowym, gdy nie ma innej przyczyny?",
+      "en": "Q.5.2: Should the macroscopically normal appendix be removed during laparoscopy for acute right iliac fossa pain when no other explanatory pathology is found?"
+    },
+    {
+      "t": "p",
+      "pl": "Postępowanie z prawidłowym wyrostkiem w czasie laparoskopii nadal jest dylematem chirurga, bo nie ma dotąd zaleceń opartych na danych wysokiej jakości.",
+      "en": "Laparoscopic management of normal appendix still represents a dilemma for the surgeon, as no high-level evidence-based recommendations are available to date."
+    },
+    {
+      "t": "p",
+      "pl": "Wytyczne Towarzystwa Amerykańskich Chirurgów Przewodu Pokarmowego i Endoskopistów (SAGES) z 2010 r. stwierdzały, że jeśli nie znaleziono innej patologii, należy rozważyć usunięcie wyrostka, ale decyzja zależy od indywidualnej sytuacji klinicznej. Podobnie wytyczne Europejskiego Towarzystwa Chirurgii Endoskopowej (EAES) z 2016 r. zalecały appendektomię, gdy w czasie operacji z powodu podejrzenia OZWR wyrostek wygląda prawidłowo.",
+      "en": "The Society of American Gastrointestinal and Endoscopic Surgeons (SAGES) 2010 guidelines stated that, if no other pathology is identified, the decision to remove the appendix should be considered, but based on the individual clinical scenario. In the same way, the European Association of Endoscopic Surgery (EAES) 2016 guidelines recommended performing an appendectomy in the case of a normal appearing appendix during surgery for suspected AA."
+    },
+    {
+      "t": "p",
+      "pl": "Śródoperacyjne makroskopowe odróżnienie prawidłowego wyrostka od OZWR bywa trudne. Kilka badań wykazało nieprawidłowy obraz histopatologiczny w 19–40% wyrostków bez widocznych zmian. Dlatego w każdej sytuacji należy zważyć ryzyko pozostawienia potencjalnie zmienionego wyrostka i ryzyko appendektomii. Opisywano chorych, u których pozostawiono prawidłowy wyrostek, a objawy pooperacyjne wymagały reoperacji i appendektomii. Ryzyko pozostawienia pozornie prawidłowego wyrostka to późniejsze OZWR, subkliniczne zapalenie lub zapalenie błony śluzowej (ang. _endo-appendicitis_) z utrzymującymi się objawami i przeoczony nowotwór wyrostka.",
+      "en": "Intra-operative macroscopic distinction between a normal appendix and AA during surgery can be challenging. Several studies have shown a 19% to 40% rate of pathologically abnormal appendix in the setting of no visual abnormalities. Therefore, the risk of leaving a potentially abnormal appendix must be weighed against the risk of appendectomy in each individual scenario. Cases of postoperative symptoms requiring reoperation for appendectomy have been described in patients whose normal appendix was left in place at the time of the original procedure. The risks of leaving in situ an apparently normal appendix are related to later AA, subclinical or endo-appendicitis with persisting symptoms, and missed appendiceal malignancy."
+    },
+    {
+      "t": "p",
+      "pl": "Wg retrospektywnego badania Grimesa i wsp. (203 appendektomie z prawidłowym wynikiem histologicznym) przyczyną bólu w prawym dole biodrowym bez wyraźnego zapalenia wyrostka mogą być kamienie kałowe. W tym badaniu rutynowe usuwanie prawidłowo wyglądającego wyrostka w czasie laparoskopii przy braku innej oczywistej patologii okazało się skutecznym leczeniem nawracających objawów. Podobnie Tartaglia i wsp. popierali appendektomię u chorych operowanych laparoskopowo z powodu ostrego bólu w prawym dolnym kwadrancie, nawet gdy wyrostek wygląda prawidłowo – w ich badaniu 90% prawidłowo wyglądających wyrostków usuniętych w czasie laparoskopii z powodu bólu brzucha, bez innej ostrej choroby w jamie brzusznej, miało zmiany zapalne w ostatecznym badaniu histopatologicznym.",
+      "en": "According to the retrospective study by Grimes et al., including 203 appendectomies performed with normal histology, fecaliths may be the cause of right iliac fossa pain in the absence of obvious appendiceal inflammation. In this study, the policy of routine removal of a normal-looking appendix at laparoscopy in the absence of any other obvious pathology appeared to be an effective treatment for recurrent symptoms. In the same way, Tartaglia et al. supported an appendectomy in patients undergoing laparoscopy for acute right lower quadrant abdominal pain even when the appendix appears normal on visual inspection, based on the results of a study in which 90% of the removed normal-looking appendices at laparoscopy for abdominal pain and no other intra-abdominal acute disease harbored inflammatory changes at the definitive pathology."
+    },
+    {
+      "t": "p",
+      "pl": "Niedawno Sørensen i wsp. przeprowadzili retrospektywną analizę kohortową chorych po laparoskopii diagnostycznej z powodu klinicznego podejrzenia OZWR, u których nie znaleziono innej patologii i nie usunięto wyrostka. Spośród 271 chorych 56 (20,7%) przyjęto ponownie z powodu bólu w prawym dole biodrowym po medianie 10 miesięcy. Dwudziestu dwóch chorych (8,1%) przeszło ponowną laparoskopię, a wyrostek usunięto u 18, z których tylko jeden miał histologiczne cechy zapalenia. Na tej podstawie autorzy uznali, że usuwanie makroskopowo prawidłowego wyrostka w czasie laparoskopii z powodu klinicznego podejrzenia OZWR nie jest konieczne. W tym roku Allaway i wsp. opublikowali wyniki jednoośrodkowego retrospektywnego przeglądu dokumentacji chorych po LA z powodu podejrzenia OZWR. Chorych podzielono na grupy dodatniej i negatywnej appendektomii wg histologii. Ogólny odsetek negatywnych appendektomii wyniósł 36,0% wśród 1413 chorych spełniających kryteria (904 w grupie dodatniej i 509 w negatywnej). Odsetek i rodzaj powikłań były takie same po negatywnej appendektomii i w niepowikłanym OZWR (6,3% vs 6,9%; p = 0,48); nie było też istotnej różnicy w ciężkości powikłań ani czasie pobytu (2,3 vs 2,6 dnia; p = 0,06).",
+      "en": "Recently, Sørensen et al. performed a retrospective cohort analysis of patients who underwent a diagnostic laparoscopy due to clinical suspicion of AA where no other pathology was found, and the appendix was not removed. Of the 271 patients included, 56 (20.7%) were readmitted with right iliac fossa pain after a median time of 10 months. Twenty-two patients (8.1%) underwent a new laparoscopic procedure, and the appendix was removed in 18 patients, of which only one showed histological signs of inflammation. Based on results from this study, the authors did not consider that it is necessary to remove a macroscopic normal appendix during laparoscopy for clinically suspected AA. This year, Allaway et al. published the results of a single-centre retrospective case note review of patients undergoing LA for suspected AA. Patients were divided into positive and negative appendectomy groups based on histology results. The authors reported an overall negative appendectomy rate of 36.0% among 1413 patients who met inclusion criteria (904 in the positive group and 509 in the negative group). Morbidity rates (6.3% vs 6.9%; P = 0.48) and types of morbidity were the same for negative appendicectomy and uncomplicated AA, and there was no significant difference in complication severity or length of stay (2.3 vs 2.6 days; P = 0.06) between negative appendicectomy and uncomplicated AA groups."
+    },
+    {
+      "t": "p",
+      "pl": "Przegląd Cochrane z 2014 r. dotyczący laparoskopii w ostrym bólu podbrzusza u kobiet w wieku rozrodczym wykazał, że laparoskopia wiąże się z większym odsetkiem konkretnych rozpoznań. Stwierdzono istotną różnicę na korzyść laparoskopii w odsetku usunięć prawidłowego wyrostka w porównaniu z appendektomią otwartą.",
+      "en": "The 2014 Cochrane review on the use of laparoscopy for the management of acute lower abdominal pain in women of childbearing age showed that laparoscopy was associated with an increased rate of specific diagnoses. A significant difference favoring the laparoscopic procedure in the rate of removal of normal appendix compared to open appendectomy was found."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 5.3.** Makroskopowa ocena wczesnych stopni OZWR przez chirurga jest niedokładna i bardzo zmienna. Zmienność śródoperacyjnej klasyfikacji wpływa na decyzję o antybiotykoterapii pooperacyjnej i dlatego należy jej zapobiegać. **Zalecenie 5.3.** U chorych z objawami sugerujemy usunięcie wyrostka, jeśli w czasie operacji wygląda „prawidłowo”, a nie znaleziono innej choroby [QoE: niska; siła zalecenia: słaba; 2C].",
+      "en": "Statement 5.3 Surgeon's macroscopic judgment of early grades of acute appendicitis is inaccurate and highly variable. The variability in the intra-operative classification of appendicitis influences the decision to prescribe postoperative antibiotics and should be therefore prevented/avoided. Recommendation 5.3 We suggest appendix removal if the appendix appears “normal” during surgery and no other disease is found in symptomatic patients [QoE: Low; Strength of recommendation: Weak; 2C]."
+    },
+    {
+      "t": "h",
+      "pl": "Zagadnienie 6. Postępowanie w OZWR z perforacją i naciekiem zapalnym lub ropniem",
+      "en": "Topic 6: Management of perforated appendicitis with phlegmon or abscess"
+    },
+    {
+      "t": "h3",
+      "pl": "P.6.1. Czy wczesna appendektomia jest właściwa w porównaniu z odroczoną u chorych z OZWR z perforacją i naciekiem lub ropniem?",
+      "en": "Q.6.1: Is early appendectomy an appropriate treatment compared with delayed appendectomy for patients with perforated acute appendicitis with phlegmon or abscess?"
+    },
+    {
+      "t": "p",
+      "pl": "Optymalne postępowanie w powikłanym OZWR z naciekiem zapalnym (ang. _phlegmon_) lub ropniem jest przedmiotem dyskusji.",
+      "en": "The optimal approach to complicated AA with phlegmon or abscess is a matter of debate."
+    },
+    {
+      "t": "p",
+      "pl": "W przeszłości natychmiastowa operacja wiązała się z większą chorobowością niż leczenie zachowawcze, a nieoperacyjne leczenie ropnia lub nacieku okołowyrostkowego było skuteczne u ponad 90% chorych, z ogólnym ryzykiem nawrotu 7,4%; tylko 19,7% ropni wymagało drenażu przezskórnego.",
+      "en": "In the past, immediate surgery has been associated with a higher morbidity if compared with conservative treatment, while the non-surgical treatment of appendicular abscess or phlegmon has been reported to succeed in over 90% of patients, with an overall risk of recurrence of 7.4% and only 19.7% of cases of abscess requiring percutaneous drainage."
+    },
+    {
+      "t": "p",
+      "pl": "Metaanaliza Similisa i wsp. (16 nierandomizowanych badań retrospektywnych i jedno nierandomizowane prospektywne – łącznie 1572 chorych, w tym 847 leczonych zachowawczo i 725 appendektomią) wykazała, że leczenie zachowawcze wiązało się z istotnie mniejszą liczbą powikłań ogółem (zakażenia rany, ropnie brzuszne/miedniczne, niedrożność porażenna/mechaniczna, reoperacje) w porównaniu z natychmiastową appendektomią.",
+      "en": "The meta-analysis by Similis et al. (including 16 non-randomized retrospective studies and one non-randomized prospective study for a total of 1572 patients, of whom 847 treated with conservative treatment and 725 with appendectomy) revealed that conservative treatment was associated with significantly less overall complications (wound infections, abdominal/pelvic abscesses, ileus/bowel obstructions, and re-operations) if compared to immediate appendectomy."
+    },
+    {
+      "t": "p",
+      "pl": "W dużej serii z National Inpatient Sample (NIS) Horna i wsp. u 25,4% spośród 2209 dorosłych z ropniem okołowyrostkowym, którym założono dren, leczenie zachowawcze zawiodło i wymagali operacji.",
+      "en": "In the large series from the National Inpatient Sample (NIS) by Horn et al., 25.4% of a total of 2,209 adult patients with appendiceal abscesses who received drains failed conservative management and underwent operative intervention."
+    },
+    {
+      "t": "p",
+      "pl": "Obecne dane wskazują, że przy dostępnym doświadczeniu laparoskopowym leczenie operacyjne nacieku lub ropnia okołowyrostkowego jest lepsze od leczenia nieoperacyjnego antybiotykami pod względem skrócenia hospitalizacji i zmniejszenia liczby ponownych przyjęć. W retrospektywnym badaniu Younga i wsp. wczesna appendektomia dała lepsze wyniki niż początkowe leczenie nieoperacyjne. Spośród 95 chorych z powikłanym OZWR 60 przeszło wczesną appendektomię, a 35 – początkowo leczenie nieoperacyjne. Wszyscy chorzy z niepowodzeniem leczenia nieoperacyjnego (25,7%) byli operowani metodą otwartą, a większość wymagała resekcji jelita. Wczesna appendektomia wiązała się z rzadszą resekcją jelita (3,3% vs 17,1%; p = 0,048) w porównaniu ze wszystkimi chorymi leczonymi początkowo nieoperacyjnie.",
+      "en": "Current evidence shows that surgical treatment of patients presenting with appendiceal phlegmon or abscess is preferable to NOM with antibiotic oriented treatment in the reduction of the length of hospital stay and need for readmissions when laparoscopic expertise is available. In the retrospective study by Young et al., early appendectomy has shown superior outcomes compared with initial NOM. Of 95 patients presenting with complicated AA, 60 underwent early appendectomy, and 35 initially underwent NOM. All patients who experienced failed NOM (25.7%) had an open operation with most requiring bowel resection. Early appendectomy demonstrated a lower incidence of bowel resection (3.3% vs 17.1%, P = 0.048) when compared to all patients initially undergoing NOM."
+    },
+    {
+      "t": "p",
+      "pl": "Niedawna skumulowana metaanaliza Gavriilidisa i wsp. wykazała coraz szersze stosowanie laparoskopii w powikłanym OZWR. Choć w analizie ogólnej powikłania ogółem, ropnie brzuszne/miedniczne, zakażenia rany i nieplanowane zabiegi były istotnie rzadsze w kohorcie leczenia zachowawczego, to w analizie podgrupy trzech RCT nie było istotnej różnicy w ropniach brzusznych/miednicznych (OR 0,46). RCT wysokiej jakości wykazały krótszą o 1 dzień hospitalizację w grupie LA w porównaniu z leczeniem zachowawczym.",
+      "en": "Recently, the cumulative meta-analysis by Gavriilidis et al. has shown a more widespread use of the laparoscopic approach for the management of complicated AA. Although overall complications, abdominal/pelvic abscesses, wound infections, and unplanned procedures were significantly lower in the conservative treatment cohort in the general analysis, on the contrary, the subgroup analysis of three RCTs revealed no significant difference in abdominal/pelvic abscesses (OR 0.46). High-quality RCTs demonstrated shorter hospital stay by 1 day for the LA cohort compared to conservative treatment."
+    },
+    {
+      "t": "p",
+      "pl": "Wg przeglądu Cochrane Chenga i wsp. z 2017 r. nie wiadomo, czy wczesna appendektomia daje mniej powikłań niż odroczona u chorych z naciekiem lub ropniem okołowyrostkowym. Przegląd objął tylko dwa RCT z łącznie 80 uczestnikami. Porównanie wczesnej i odroczonej appendektomii otwartej w nacieku okołowyrostkowym objęło 40 uczestników (dzieci i dorosłych) przydzielonych losowo do wczesnej appendektomii (jak tylko guz okołowyrostkowy ustąpił, w czasie tej samej hospitalizacji; n = 20) lub odroczonej (początkowo leczenie zachowawcze, a po 6 tygodniach appendektomia odroczona; n = 20). Dane nie wystarczały do określenia wpływu wczesnej lub odroczonej appendektomii otwartej na chorobowość ogółem (RR 13,00), odsetek zakażeń rany (RR 9,00) czy przetoki kałowej (RR 3,00). Również dane o dłuższym pobycie i dłuższym czasie wyłączenia z normalnej aktywności w grupie wczesnej appendektomii były bardzo niskiej jakości. Porównanie wczesnej i odroczonej appendektomii laparoskopowej w ropniu okołowyrostkowym objęło 40 dzieci przydzielonych do wczesnej appendektomii (pilna appendektomia laparoskopowa; n = 20) lub odroczonej (początkowo leczenie zachowawcze, a po 10 tygodniach odroczona appendektomia laparoskopowa; n = 20). Jakość życia związana ze zdrowiem mierzona 12 tygodni po appendektomii była wyższa w grupie wczesnej appendektomii, ale jakość danych była bardzo niska.",
+      "en": "According to the results of the Cochrane review published by Cheng et al. in 2017, it is unclear whether early appendectomy shows any benefit in terms of complications compared to delayed appendectomy for people with appendiceal phlegmon or abscess. The review included only two RCTs with a total of 80 participants. The comparison between early versus delayed open appendectomy for appendiceal phlegmon included 40 participants (pediatric and adults), randomized either to early appendectomy (appendectomy as soon as appendiceal mass resolved within the same admission, n = 20) or to delayed appendectomy (initial conservative treatment followed by interval appendectomy 6 weeks later, n = 20). There was insufficient evidence to determine the effect of using either early or delayed open appendectomy on overall morbidity (RR 13.00), the proportion of participants who developed wound infection (RR 9.00), or fecal fistula (RR 3.00). Even the quality of evidence for increased length of hospital stay and time away from normal activities in the early appendectomy group was of very low quality. The comparison between early versus delayed laparoscopic appendectomy for appendiceal abscess included 40 pediatric patients, randomized either to early appendectomy (emergent laparoscopic appendicectomy, n = 20) or to delayed appendectomy (initial conservative treatment followed by interval laparoscopic appendicectomy 10 weeks later, n = 20). Health-related quality of life score measured at 12 weeks after appendectomy was higher in the early appendectomy group than in the delayed appendectomy group, but the quality of evidence was very low."
+    },
+    {
+      "t": "p",
+      "pl": "Natomiast wysokiej jakości RCT Mentuli i wsp. (nieuwzględnione w przeglądzie Cochrane) wykazało, że LA w doświadczonych rękach jest bezpiecznym i wykonalnym leczeniem pierwszego rzutu ropnia okołowyrostkowego. Wczesna LA wiązała się z mniejszą liczbą ponownych przyjęć i dodatkowych zabiegów niż leczenie zachowawcze, przy porównywalnym czasie pobytu. W grupie laparoskopii ryzyko resekcji jelita wynosiło 10%, a niepełnej appendektomii 13%. Nieplanowanych ponownych przyjęć było istotnie mniej po LA (3% vs 27%; p = 0,026). Dodatkowe zabiegi były potrzebne u 7% chorych w grupie laparoskopii (drenaż przezskórny) i 30% w grupie zachowawczej (appendektomia). Konwersja do operacji otwartej była konieczna u 10% chorych w grupie laparoskopii i 13% w grupie zachowawczej. Niepowikłany powrót do zdrowia wystąpił u 90% w grupie laparoskopii vs 50% w grupie zachowawczej (p = 0,002).",
+      "en": "The high-quality RCT by Mentula et al. (not included in the Cochrane review), conversely, demonstrated that LA in experienced hands is a safe and feasible first-line treatment for appendiceal abscess. In this study, early LA was associated with fewer readmissions and fewer additional interventions than conservative treatment, with a comparable hospital stay. Patients in the laparoscopy group had a 10% risk of bowel resection and 13% risk of incomplete appendectomy. There were significantly fewer patients with unplanned readmissions following LA (3% versus 27%, P = 0.026). Additional interventions were required in 7% of patients in the laparoscopy group (percutaneous drainage) and 30% of patients in the conservative group (appendectomy). Conversion to open surgery was required in 10% of patients in the laparoscopy group and 13% of patients in the conservative group. The rate of uneventful recovery was 90% in the laparoscopy group versus 50% in the conservative group (P = 0.002)."
+    },
+    {
+      "t": "p",
+      "pl": "Luo i wsp. przeanalizowali wyniki 1225 chorych w wieku poniżej 18 lat leczonych nieoperacyjnie z powodu ropnia okołowyrostkowego w latach 2007–2012 na Tajwanie, porównując drenaż przezskórny z antybiotykami i same antybiotyki. Spośród 6190 dzieci z ropniem okołowyrostkowym 1225 leczono nieoperacyjnie. Dzieci leczone drenażem przezskórnym i antybiotykami miały istotnie rzadszy nawrót OZWR, istotnie mniejszą szansę appendektomii odroczonej i istotnie mniej powikłań po appendektomii odroczonej niż dzieci bez drenażu. Ponadto u dzieci z drenażem przezskórnym istotnie rzadziej było później wskazanie do appendektomii odroczonej.",
+      "en": "Luo et al. analyzed the outcomes of 1,225 patients under 18 years of age who had non-surgical treatment for an appendiceal abscess between 2007 and 2012 in Taiwan. The authors compared outcomes of percutaneous drainage with antibiotics or antibiotics alone. Of 6,190 children having an appendiceal abscess, 1,225 patients received non-operative treatment. Patients treated with percutaneous drainage and antibiotics had a significantly lower rate of recurrent AA, significantly smaller chance of receiving an interval appendectomy, and significantly fewer postoperative complications after the interval appendectomy than those without percutaneous drainage treatment. In addition, patients treated with percutaneous drainage were significantly less indicated to receive an interval appendectomy later."
+    },
+    {
+      "t": "p",
+      "pl": "Dwie niedawne metaanalizy oceniły rolę wczesnej appendektomii u dzieci z naciekiem lub ropniem okołowyrostkowym. W metaanalizie Fugazzoli i wsp. dzieci z ropniem/naciekiem leczone nieoperacyjnie miały lepsze wyniki pod względem powikłań i ponownych przyjęć. Podobnie metaanaliza Vaosa i wsp. wykazała, że leczenie nieoperacyjne wiązało się z rzadszymi powikłaniami i zakażeniami rany, a rozwój IAA i pooperacyjnej niedrożności porażennej nie zależał od wybranego leczenia. W obu metaanalizach wczesna appendektomia wiązała się z krótszą hospitalizacją.",
+      "en": "Two recent meta-analyses addressed the role of early appendectomy in children with appendiceal phlegmon or abscess. The meta-analysis by Fugazzola et al. found that children with appendiceal abscess/phlegmon reported better results in terms of complication rate and readmission rate if treated with NOM. Similarly, the meta-analysis by Vaos et al. reported that NOM was associated with lower rates of complications and wound infections, whereas the development of IAA and postoperative ileus was not affected by the treatment of choice. In both the meta-analyses, early appendectomy was associated with reduced length of hospital stay."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 6.1.** Leczenie nieoperacyjne jest rozsądnym leczeniem pierwszego rzutu OZWR z naciekiem lub ropniem. Drenaż przezskórny jako uzupełnienie antybiotyków, jeśli dostępny, może być korzystny, choć brak danych o jego rutynowym stosowaniu. Laparoskopia w doświadczonych rękach jest bezpiecznym i wykonalnym leczeniem pierwszego rzutu ropnia okołowyrostkowego, z mniejszą liczbą ponownych przyjęć i dodatkowych zabiegów niż leczenie zachowawcze, przy porównywalnym pobycie. **Zalecenie 6.1.** W powikłanym OZWR z ropniem okołowyrostkowym sugerujemy leczenie nieoperacyjne antybiotykami i – jeśli dostępny – drenażem przezskórnym **tam, gdzie brak doświadczenia laparoskopowego** [QoE: umiarkowana; siła zalecenia: słaba; 2B].",
+      "en": "Statement 6.1 Non-operative management is a reasonable first-line treatment for appendicitis with phlegmon or abscess. Percutaneous drainage as an adjunct to antibiotics, if accessible, could be beneficial, although there is a lack of evidence for its use on a routine basis. Laparoscopic surgery in experienced hands is a safe and feasible first-line treatment for appendiceal abscess, being associated with fewer readmissions and fewer additional interventions than conservative treatment, with a comparable hospital stay. Recommendation 6.1 We suggest non-operative management with antibiotics and—if available—percutaneous drainage for complicated appendicitis with a periappendicular abscess, in settings where laparoscopic expertise is not available [QoE: Moderate; Strength of recommendation: Weak; 2B]."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 6.2.** Leczenie operacyjne OZWR z naciekiem lub ropniem jest w doświadczonych rękach bezpieczną alternatywą leczenia nieoperacyjnego i może wiązać się z krótszym pobytem, mniejszą liczbą ponownych przyjęć i dodatkowych zabiegów. **Zalecenie 6.2.** Sugerujemy laparoskopię jako leczenie z wyboru powikłanego OZWR z naciekiem lub ropniem tam, gdzie jest zaawansowane doświadczenie laparoskopowe, z niskim progiem konwersji [QoE: umiarkowana; siła zalecenia: słaba; 2B].",
+      "en": "Statement 6.2 Operative management of acute appendicitis with phlegmon or abscess is a safe alternative to non-operative management in experienced hands and may be associated with shorter LOS, reduced need for readmissions, and fewer additional interventions than conservative treatment. Recommendation 6.2 We suggest the laparoscopic approach as treatment of choice for patients with complicated appendicitis with phlegmon or abscess where advanced laparoscopic expertise is available, with a low threshold for conversion. [QoE: Moderate; Strength of recommendation: Weak; 2B]."
+    },
+    {
+      "t": "h3",
+      "pl": "P.6.2. Czy appendektomia odroczona jest zawsze wskazana po skutecznym leczeniu nieoperacyjnym?",
+      "en": "Q.6.2: Is interval appendectomy always indicated for patients with acute appendicitis following successful NOM?"
+    },
+    {
+      "t": "p",
+      "pl": "Odsetek nawrotów po nieoperacyjnym leczeniu OZWR z perforacją i naciekiem sięga 12%. Aby uniknąć tego dość dużego ryzyka, niektórzy autorzy zalecają rutynową planową appendektomię odroczoną (ang. _interval appendectomy_) po wstępnym leczeniu zachowawczym. Zabieg ten wiąże się jednak z niepomijalną chorobowością – 12,4%. Przegląd systematyczny Halla i wsp. (trzy badania retrospektywne, łącznie 127 dzieci leczonych nieoperacyjnie z powodu guza okołowyrostkowego) wykazał, że po skutecznym leczeniu nieoperacyjnym ryzyko nawrotu OZWR wynosiło 20,5%. Opisywane powikłania obejmowały SSI, przedłużoną niedrożność porażenną, krwiaki i niedrożność jelita cienkiego, ale częstości poszczególnych powikłań nie określono.",
+      "en": "The reported rate of recurrence after non-surgical treatment for perforated AA and phlegmon is up to 12%. In order to avoid this quite high chance of recurrence, some authors recommend routine elective interval appendectomy following initial conservative management. However, this procedure is associated with a non-negligible rate of morbidity of 12.4%. The systematic review by Hall et al., including three retrospective studies for a total of 127 cases of non-surgical treatment of appendix mass in children, showed that after successful non-operative treatment the risk of recurrent AA was found to be 20.5%. Overall, the complications reported included SSI, prolonged postoperative ileus, hematoma formation, and small bowel obstruction, but the incidence of any individual complication was not determined."
+    },
+    {
+      "t": "p",
+      "pl": "W niedawnym przeglądzie systematycznym Darwazeha i wsp. appendektomia odroczona i powtórne leczenie nieoperacyjne w razie nawrotu nacieku wiązały się z podobną chorobowością. Planowa appendektomia odroczona oznaczała jednak dodatkowe koszty operacji, by zapobiec nawrotowi tylko u jednego na ośmiu chorych – co nie uzasadnia jej rutynowego wykonywania.",
+      "en": "In the recent systematic review by Darwazeh et al., interval appendectomy and repeated NOM in the case of recurrence of appendiceal phlegmon were associated with similar morbidity. However, elective interval appendectomy was related to additional operative costs to prevent recurrence in only one of eight patients, such as not to justify the routine performance of appendectomy."
+    },
+    {
+      "t": "p",
+      "pl": "Podobnie Rushing i wsp., którzy stwierdzili ryzyko nawrotu 24,3% u chorych leczonych nieoperacyjnie z powodu ropnia lub nacieku okołowyrostkowego, odradzali rutynową appendektomię odroczoną u chorych bez objawów. RCT CHINA porównało niedawno aktywną obserwację z appendektomią odroczoną po skutecznym nieoperacyjnym leczeniu guza okołowyrostkowego u dzieci: ponad trzy czwarte dzieci mogło uniknąć appendektomii we wczesnej obserwacji. Nawrót OZWR potwierdzony histologicznie wystąpił u 12% dzieci w aktywnej obserwacji, a ciężkie powikłania appendektomii odroczonej – u 6%.",
+      "en": "In the same way, Rushing et al., who found a risk of recurrence of 24.3% in patients, managed with NOM for appendiceal abscess or phlegmon and recommended against routine interval appendectomy in otherwise asymptomatic patients. The CHINA RCT recently compared the outcomes of active observation versus interval appendectomy after successful NOM of an appendix mass in children. Results showed that more than three-quarters of children could avoid appendectomy during early follow-up after successful NOM of an appendix mass. The proportion of children with histologically proven recurrent AA under active observation was 12%, and the proportion of children with severe complications related to interval appendicectomy was 6%."
+    },
+    {
+      "t": "p",
+      "pl": "Choć ryzyko powikłań po appendektomii odroczonej było małe, strategię „czekaj i obserwuj” – z appendektomią zarezerwowaną dla chorych z nawrotem OZWR lub nawracającymi objawami – należy uznać za bardziej opłacalną niż rutynową appendektomię odroczoną.",
+      "en": "Although the risk of complications after interval appendectomy was low, adoption of a wait-and-see approach, reserving appendectomy for patients who develop AA recurrence or recurrent symptoms, should be considered a most cost-effective management strategy compared with routine interval appendectomy."
+    },
+    {
+      "t": "p",
+      "pl": "W badaniu Renterii i wsp. nieoczekiwany nowotwór złośliwy stwierdzono u 3% starszych (średni wiek 66 lat) i 1,5% młodszych (średni wiek 39 lat) chorych po appendektomii jako pierwotnym leczeniu OZWR. U dorosłych z powikłanym OZWR leczonych appendektomią odroczoną nowotwór wyrostka rozpoznaje się nawet w 11% przypadków, wobec 1,5% po wczesnej appendektomii. Niedawne RCT Mällinena i wsp. porównujące appendektomię odroczoną z obserwacją za pomocą MR po skutecznym nieoperacyjnym leczeniu ropnia okołowyrostkowego przerwano przedwcześnie ze względów etycznych po nieoczekiwanym stwierdzeniu w analizie pośredniej dużego odsetka nowotworów (17%) – wszystkie u chorych po 40. roku życia. Jeśli ten wysoki odsetek nowotworów po ropniu okołowyrostkowym potwierdzą przyszłe badania, będzie to przemawiać za rutynową appendektomią odroczoną w tej sytuacji.",
+      "en": "In the study by Renteria et al., unexpected malignancy was 3% in the elderly (mean age 66 years) and 1.5% in the young (mean age 39 years) cohorts of patients who underwent appendectomy as primary treatment for AA. Adult patients with complicated AA treated with interval appendectomy can be diagnosed with appendiceal neoplasm in up to 11% of cases, in contrast to 1.5% of the patients who have early appendectomy. Recently, the RCT by Mällinen et al. comparing interval appendectomy and follow-up with MRI after initial successful nonoperative treatment of periappendicular abscess was prematurely terminated owing to ethical concerns following the unexpected finding at the interim analysis of a high rate of neoplasm (17%), with all neoplasms in patients older than 40 years. If this significant rate of neoplasms after periappendicular abscess is validated by future studies, it would argue for routine interval appendectomy in this setting."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 6.3.** Odsetek nawrotów po nieoperacyjnym leczeniu OZWR z perforacją i naciekiem wynosi 12–24%. Appendektomia odroczona i powtórne leczenie nieoperacyjne w razie nawrotu nacieku wiążą się z podobną chorobowością. Planowa appendektomia odroczona oznacza jednak dodatkowe koszty operacji, by zapobiec nawrotowi tylko u jednego na ośmiu chorych, co nie uzasadnia jej rutynowego wykonywania. **Zalecenie 6.3.** Zalecamy, by **nie wykonywać rutynowo appendektomii odroczonej** po leczeniu nieoperacyjnym powikłanego OZWR u młodych dorosłych (< 40 lat) i dzieci. Appendektomię odroczoną zaleca się chorym z nawracającymi objawami [QoE: umiarkowana; siła zalecenia: silna; 1B].",
+      "en": "Statement 6.3 The reported rate of recurrence after non-surgical treatment for perforated AA and phlegmon ranges from 12% to 24%. Interval appendectomy and repeated NOM in case of recurrence of appendiceal phlegmon are associated with similar morbidity. However, elective interval appendectomy is related to additional operative costs to prevent recurrence in only one of eight patients, such as not to justify the routine performance of appendectomy. Recommendation 6.3 We recommend against routine interval appendectomy after NOM for complicated appendicitis in young adults (< 40 years old) and children. Interval appendectomy is recommended for those patients with recurrent symptoms [QoE: Moderate; Strength of recommendation: Strong; 1B]."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 6.4.** Częstość nowotworów wyrostka jest duża (3–17%) u dorosłych ≥ 40 lat z powikłanym OZWR. **Zalecenie 6.4.** U chorych ≥ 40 lat z OZWR leczonym nieoperacyjnie sugerujemy zarówno badanie przesiewowe jelita grubego – **kolonoskopię**, jak i odroczoną **TK z kontrastem w pełnej dawce** [QoE: niska; siła zalecenia: słaba; 2C].",
+      "en": "Statement 6.4 The incidence of appendicular neoplasms is high (3–17%) in adult patients ≥ 40 years old) with complicated appendicitis. Recommendation 6.4 We suggest both colonic screening with colonscopy and interval full-dose contrast-enhanced CT scan for patients with appendicitis treated non-operatively if ≥ 40 years old [QoE: Low; Strength of recommendation: Weak; 2C]."
+    },
+    {
+      "t": "h",
+      "pl": "Zagadnienie 7. Antybiotykoterapia okołooperacyjna",
+      "en": "Topic 7: Perioperative antibiotic therapy"
+    },
+    {
+      "t": "h3",
+      "pl": "P.7.1. Czy u chorych z OZWR zaleca się antybiotyk przed operacją?",
+      "en": "Q.7.1: Is preoperative antibiotic therapy recommended for patients with acute appendicitis?"
+    },
+    {
+      "t": "p",
+      "pl": "Metaanaliza Cochrane z 2001 r. wykazała, że antybiotyki o szerokim spektrum podane przed operacją skutecznie zmniejszają częstość SSI i ropni. Analizowano RCT i nierandomizowane badania porównawcze, w których dowolny schemat antybiotyku porównywano z placebo u chorych poddawanych appendektomii. Przegląd objął 44 badania z 9298 chorymi. Antybiotyki przewyższały placebo w zapobieganiu zakażeniu rany i ropniowi wewnątrzbrzusznemu, bez widocznej zależności od charakteru usuniętego wyrostka. Takie same wyniki dała zaktualizowana wersja przeglądu z 2005 r. (45 badań, 9576 chorych). Czas podania antybiotyku przed operacją nie wpływa na częstość SSI po appendektomii z powodu OZWR. Optymalny czas podania przedoperacyjnego może więc wynosić **od 0 do 60 min przed nacięciem skóry**.",
+      "en": "In 2001, a Cochrane meta-analysis supported that broad-spectrum antibiotics given preoperatively are effective in decreasing SSI and abscesses. RCTs and non-randomized comparative studies in which any antibiotic regime was compared to placebo in patients undergoing appendectomy were analyzed. Forty-four studies including 9,298 patients were included in this review. Antibiotics were superior to placebo for preventing wound infection and intra-abdominal abscess, with no apparent difference in the nature of the removed appendix. The same final results have been obtained by the 2005 updated version of the review, including 45 studies with 9,576 patients. The timing of pre-operative antibiotics does not affect the frequency of SSI after appendectomy for AA. Therefore, the optimal timing of preoperative antibiotic administration may be from 0 to 60 min before the surgical skin incision."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 7.1.** Pojedyncza dawka antybiotyku o szerokim spektrum podana przed operacją (0–60 min przed nacięciem skóry) skutecznie zmniejsza częstość zakażenia rany i pooperacyjnego ropnia wewnątrzbrzusznego, bez widocznej zależności od charakteru usuniętego wyrostka. **Zalecenie 7.1.** Zalecamy **pojedynczą przedoperacyjną dawkę antybiotyku o szerokim spektrum** u chorych z OZWR poddawanych appendektomii. Zalecamy, by **nie podawać antybiotyków po operacji niepowikłanego OZWR** [QoE: wysoka; siła zalecenia: silna; 1A].",
+      "en": "Statement 7.1 A single dose of broad-spectrum antibiotics given preoperatively (from 0 to 60 min before the surgical skin incision) has been shown to be effective in decreasing wound infection and postoperative intra-abdominal abscess, with no apparent difference in the nature of the removed appendix. Recommendation 7.1 We recommend a single preoperative dose of broad-spectrum antibiotics in patients with acute appendicitis undergoing appendectomy. We recommend against postoperative antibiotics for patients with uncomplicated appendicitis [QoE: High; Strength of recommendation: Strong; 1A]."
+    },
+    {
+      "t": "h3",
+      "pl": "P.7.2. Czy u dorosłych po appendektomii zawsze wskazane są antybiotyki pooperacyjne?",
+      "en": "Q.7.2: Are postoperative antibiotics always indicated in adult patients following appendectomy?"
+    },
+    {
+      "t": "p",
+      "pl": "Badania prospektywne wykazały, że chorzy z OZWR z perforacją powinni otrzymać antybiotykoterapię pooperacyjną, zwłaszcza jeśli nie uzyskano pełnej kontroli źródła zakażenia. Cho i wsp. wykazali niedawno w dużej kohorcie, że rola antybiotyków w zapobieganiu IAA po appendektomii wydaje się zależeć od uzyskania kontroli wewnątrzotrzewnowego źródła zakażenia. Średni czas antybiotykoterapii pooperacyjnej wynosił 3,1 dnia w grupie bez IAA i 3,3 dnia w grupie z IAA, bez istotnej różnicy.",
+      "en": "Prospective trials demonstrated that patients with perforated AA should receive postoperative antibiotic treatment, especially if complete source control has not been achieved. Cho et al. recently demonstrated in a large cohort of patients that the role of antibiotic treatment for preventing post-appendectomy IAA seems to be related with achieving intraperitoneal infectious source control. The authors found that the mean durations of postoperative antibiotic therapy were 3.1 days for the non-IAA group and 3.3 days for the IAA group, with no significant difference between the groups."
+    },
+    {
+      "t": "p",
+      "pl": "W dużym badaniu obserwacyjnym McGillena i wsp. chorzy z powikłanym OZWR istotnie częściej otrzymywali antybiotyk po operacji niż chorzy z prostym OZWR (83,9% vs 33,3%; p < 0,001). Wystąpienie SSI wiązało się istotnie z rozpoznaniem cukrzycy oraz z wolnym płynem, ropniem lub perforacją w przedoperacyjnym badaniu obrazowym.",
+      "en": "In the large observational study by McGillen et al., patients with complicated AA were significantly more likely to be started on antibiotics after surgery (83.9% versus 33.3%; P < 0.001) compared with patients with simple AA. The development of a SSI was significantly associated with a clinical diagnosis of diabetes, the presence of free fluid, abscess, or perforation on pre-operative imaging."
+    },
+    {
+      "t": "p",
+      "pl": "Optymalnego czasu antybiotykoterapii nie ustalono, ale obecne dane wskazują, że dłuższe kursy pooperacyjne nie zapobiegają SSI lepiej niż 2 dni antybiotyku.",
+      "en": "The optimal course of antibiotics remains to be identified, but current evidence suggests that longer postoperative courses do not prevent SSI compared with 2 days of antibiotics."
+    },
+    {
+      "t": "p",
+      "pl": "Metaanaliza Van den Booma i wsp. (dziewięć badań, ponad 2000 chorych z powikłanym OZWR) wykazała istotną statystycznie różnicę w częstości IAA między antybiotykoterapią ≤ 5 i > 5 dni (OR 0,36), ale nie między ≤ 3 i > 3 dni (OR 0,81).",
+      "en": "The meta-analysis by Van den Boom et al., including nine studies with more than 2,000 patients with complicated AA, revealed a statistically significant difference in IAA incidence between the antibiotic treatment of ≤ 5 vs > 5 days (OR 0.36), but not between ≤ 3 vs > 3 days (OR 0.81)."
+    },
+    {
+      "t": "p",
+      "pl": "W niedawnym RCT porównującym krótką (24 h) i przedłużoną (> 24 h) antybiotykoterapię pooperacyjną w powikłanym OZWR uczestniczyło 80 chorych. Odsetek powikłań ogółem wynosił 17,9% w grupie krótkiej i 29,3% w przedłużonej (p = 0,23). Średni wskaźnik powikłań nie różnił się (p = 0,29), a pobyt w szpitalu był istotnie krótszy przy krótkiej terapii (61 ± 34 h vs 81 ± 40 h; p = 0,005). Wg tego RCT 24 h antybiotyku po appendektomii nie pogarsza głównych wyników w powikłanym OZWR, a istotnie skraca hospitalizację, co daje duże oszczędności i korzyści dla racjonalnej antybiotykoterapii.",
+      "en": "A total of 80 patients were enrolled in a recent RCT comparing the outcomes of short (24 h) and the extended (> 24 h) postoperative antibiotic therapy in complicated AA. The overall rate of complications was 17.9% and 29.3% in the short and extended group, respectively (P = 0.23). Mean complication index did not differ between the study groups (P = 0.29), whereas hospital length of stay was significantly reduced in the short therapy group (61 ± 34 h vs 81 ± 40 h, P = 0.005). Based on the results of this RCT, 24 h of antibiotic therapy following appendectomy does not result in worse primary outcomes in complicated AA, but results in a significant reduction in length of hospitalization, with a major cost-saving and antibacterial stewardship benefits."
+    },
+    {
+      "t": "p",
+      "pl": "Choć zakończenie leczenia przeciwdrobnoustrojowego powinno opierać się na kryteriach klinicznych i laboratoryjnych, u dorosłych po appendektomii z powodu powikłanego OZWR zwykle wystarcza **3–5 dni**. RCT „STOP-IT” Sawyera i wsp. z 2015 r. (518 chorych z powikłanym zakażeniem wewnątrzbrzusznym, w tym z powikłanym OZWR, z odpowiednią kontrolą źródła) wykazało, że wyniki po antybiotykoterapii o ustalonym czasie (ok. 4 dni) były podobne jak po dłuższym kursie (ok. 8 dni), trwającym do ustąpienia zaburzeń fizjologicznych.",
+      "en": "Although discontinuation of antimicrobial treatment should be based on clinical and laboratory criteria, a period of 3–5 days for adult patients is generally sufficient following appendectomy for complicated AA. The 2015 “STOP-IT” RCT by Sawyer et al. on 518 patients with complicated intra-abdominal infection, including also complicated AA, undergoing adequate source control demonstrated that outcomes after fixed-duration antibiotic therapy (approximately 4 days) were similar to those after a longer course of antibiotics (approximately 8 days) that extended until after the resolution of physiological abnormalities."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 7.2.** U chorych z powikłanym OZWR sugeruje się pooperacyjne antybiotyki o szerokim spektrum, zwłaszcza jeśli nie uzyskano pełnej kontroli źródła. U dorosłych, którzy ich wymagają, odstawienie antybiotyków po 24 h wydaje się bezpieczne i wiąże się z krótszym pobytem i niższymi kosztami. U chorych z zakażeniem wewnątrzbrzusznym po odpowiedniej kontroli źródła wyniki antybiotykoterapii o ustalonym czasie (ok. 3–5 dni) są podobne jak po dłuższym kursie. **Zalecenie 7.2.** W powikłanym OZWR z odpowiednią kontrolą źródła zalecamy, by **nie przedłużać antybiotykoterapii ponad 3–5 dni** po operacji [QoE: wysoka; siła zalecenia: silna; 1A].",
+      "en": "Statement 7.2 In patients with complicated acute appendicitis, postoperative broad-spectrum antibiotics are suggested, especially if complete source control has not been achieved. For adult patients deemed to require them, discontinuation of antibiotics after 24 h seems safe and is associated with shorter length of hospital stay and lower costs. In patients with intra-abdominal infections who had undergone an adequate source control, the outcomes after fixed-duration antibiotic therapy (approximately 3–5 days) are similar to those after a longer course of antibiotics. Recommendation 7.2 We recommend against prolonging antibiotics longer than 3–5 days postoperatively in case of complicated appendicitis with adequate source control [QoE: High; Strength of recommendation: Strong; 1A]."
+    },
+    {
+      "t": "h3",
+      "pl": "P.7.3. Czy u dzieci po appendektomii zawsze wskazane są antybiotyki pooperacyjne?",
+      "en": "Q.7.3: Are postoperative antibiotics always indicated in pediatric patients following appendectomy?"
+    },
+    {
+      "t": "p",
+      "pl": "Retrospektywny przegląd Litza i wsp. wykazał, że podanie antybiotyku w ciągu 1 h przed appendektomią u dzieci z OZWR, które otrzymały antybiotyk już przy rozpoznaniu, nie zmieniało częstości pooperacyjnych powikłań infekcyjnych.",
+      "en": "A retrospective review conducted by Litz et al. demonstrated that antibiotic administration within 1 h of appendectomy in pediatric patients with AA who receive antibiotics at diagnosis did not change the incidence of postoperative infectious complications."
+    },
+    {
+      "t": "p",
+      "pl": "Dzieci z OZWR bez perforacji powinny otrzymać pojedynczy antybiotyk o szerokim spektrum. W przypadkach niepowikłanych można stosować cefalosporyny II lub III generacji, np. cefoksytynę lub cefotetan.",
+      "en": "Children with non-perforated AA should receive a single broad-spectrum antibiotic. Second- or third-generation cephalosporins, such as cefoxitin or cefotetan, may be used in uncomplicated cases."
+    },
+    {
+      "t": "p",
+      "pl": "W powikłanym OZWR antybiotyki dożylne skuteczne wobec jelitowych pałeczek Gram-ujemnych i beztlenowców, w tym _E. coli_ i _Bacteroides_ spp., należy włączyć od razu po rozpoznaniu. Szersze spektrum zapewniają piperacylina z tazobaktamem, ampicylina z sulbaktamem, tykarcylina z klawulanianem lub imipenem z cylastatyną. W OZWR z perforacją najczęstsze połączenie to ampicylina, klindamycyna (lub metronidazol) i gentamycyna. Alternatywy to ceftriakson z metronidazolem lub tykarcylina z klawulanianem i gentamycyna – zależnie od lokalnej epidemiologii bakterii. Metronidazol nie jest wskazany przy stosowaniu antybiotyków o szerokim spektrum, takich jak aminopenicyliny z inhibitorami β-laktamaz, karbapenemy i niektóre cefalosporyny. W niedawnym retrospektywnym badaniu kohortowym 24 984 dzieci w wieku 3–18 lat Kronman i wsp. porównali skuteczność antybiotyków o rozszerzonym i węższym spektrum w OZWR. Ekspozycją było podanie ogólnoustrojowego antybiotyku o rozszerzonym spektrum (piperacylina ± tazobaktam, tykarcylina ± klawulanian, ceftazydym, cefepim lub karbapenem) w dniu appendektomii lub nazajutrz. Głównym wynikiem było ponowne przyjęcie w ciągu 30 dni z powodu SSI lub ponownej operacji brzusznej. Antybiotyki o rozszerzonym spektrum nie wydają się mieć przewagi nad lekami o węższym spektrum u dzieci operowanych z powodu niepowikłanego lub powikłanego OZWR.",
+      "en": "In complicated AA, intravenous antibiotics that are effective against enteric gram-negative organisms and anaerobes including E. coli and Bacteroides spp. should be initiated as soon as the diagnosis is established. Broader-spectrum coverage is obtained with piperacillin-tazobactam, ampicillin-sulbactam, ticarcillin-clavulanate, or imipenem-cilastatin. For perforated AA, the most common combination is ampicillin, clindamycin (or metronidazole), and gentamicin. Alternatives include ceftriaxone-metronidazole or ticarcillin-clavulanate plus gentamicin, in accordance with the epidemiology of bacteria. Metronidazole is not indicated when broad-spectrum antibiotics such as aminopenicillins with β-lactam inhibitors or carbapenems and select cephalosporins are used. In a recent retrospective cohort study of 24,984 children aged 3 to 18 years, Kronman et al. compared the effectiveness of extended-spectrum versus narrower-spectrum antibiotics for children with AA. The exposure of interest was receipt of systemic extended-spectrum antibiotics (piperacillin ± tazobactam, ticarcillin ± clavulanate, ceftazidime, cefepime, or a carbapenem) on the day of appendectomy or the day after. The primary outcome was 30-day readmission for SSI or repeat abdominal surgery. The authors reported that extended-spectrum antibiotics seem to offer no advantage over narrower-spectrum agents for children with surgically managed acute uncomplicated or complicated AA."
+    },
+    {
+      "t": "p",
+      "pl": "Leczenie jednym lub dwoma lekami o szerokim spektrum jest równie skuteczne jak leczenie trzema lekami, ale bardziej opłacalne. Podawano, że terapia dwulekowa – tylko ceftriakson z metronidazolem – jest wydajniejsza i bardziej opłacalna niż trójlekowa, ale potrzebne są badania prospektywne, by ustalić, czy nie wiąże się z częstszymi zakażeniami rany i zmianami antybiotykoterapii.",
+      "en": "Broad-spectrum, single, or double agent therapy is equally efficacious as but more cost-effective than triple agent therapy. It was reported that dual therapy consisting of ceftriaxone and metronidazole only offers a more efficient and cost-effective antibiotic management compared with triple therapy, but prospective studies are required to determine whether this policy is associated with higher rates of wound infections and change in antibiotic therapy."
+    },
+    {
+      "t": "p",
+      "pl": "Antybiotyki pooperacyjne można podawać doustnie, jeśli stan chorego poza tym pozwala na wypis. Arnold i wsp. w RCT 82 dzieci porównali wpływ domowej antybiotykoterapii dożylnej i doustnej na powikłania i zużycie zasobów po appendektomii z powodu OZWR z perforacją. Czterdzieścioro czworo (54%) dzieci przydzielono do grupy dożylnej, a 38 (46%) do doustnej. Nie było różnicy w czasie pobytu (4,4 ± 1,5 vs 4,4 ± 2,0 dnia), odsetku ropni pooperacyjnych (11,6% vs 8,1%) ani ponownych przyjęć (14,0% vs 16,2%), natomiast opłaty szpitalne i ambulatoryjne były wyższe w grupie dożylnej.",
+      "en": "Postoperative antibiotics can be administered orally if the patient is otherwise well enough to be discharged. Arnold et al. conducted a RCT of 82 pediatric patients to compare the effect of home intravenous versus oral antibiotic therapy on complication rates and resource utilization following appendectomy for perforated AA. Fosrty-four patients (54%) were randomized to the IV group and 38 (46%) to the oral group. The study showed no difference in length of stay (4.4 ± 1.5 versus 4.4 ± 2.0 days), postoperative abscess rate (11.6% vs 8.1%), or readmission rate (14.0% vs 16.2%), whereas hospital and outpatient charges were higher in the IV group."
+    },
+    {
+      "t": "p",
+      "pl": "Inne retrospektywne badania kohortowe potwierdziły, że po appendektomii z powodu OZWR z perforacją u dzieci antybiotyki doustne dają wyniki równoważne dożylnym, ale z krótszą hospitalizacją i mniejszą liczbą kontaktów medycznych.",
+      "en": "Other retrospective cohort studies have confirmed that after apspendectomy for perforated AA in children, oral antibiotics show equivalent outcomes compared with intravenous antibiotics, but with shorter length of hospitalizations and less medical encounters required."
+    },
+    {
+      "t": "p",
+      "pl": "W porównaniu z dziećmi leczonymi dożylnie dzieci leczone antybiotykami doustnymi miały statystycznie rzadziej powtarzane USG (49,6% vs 35,1%) i rzadziej zakładany cewnik PICC (98,3% vs 9,1%), przy podobnej częstości IAA (20,9% vs 16,0%). Ponadto wczesne przejście na antybiotyki doustne pozwala skrócić pobyt i zmniejszyć opłaty szpitalne przy podobnej łącznej liczbie dni antybiotykoterapii i odsetku ponownych przyjęć.",
+      "en": "Compared to pediatric patients who receive intravenous antibiotics, those who are treated with oral antibiotics have statistically lower rates of repeated US imaging (49.6% vs 35.1%) and PICC placement (98.3% vs 9.1%), whereas the rates of IAA are similar (20.9% vs 16.0%). Moreover, early transition to oral antibiotics allows shorter hospital times and decreased hospital charges, with similar total antibiotic days and readmission rate."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 7.3.** Podawanie antybiotyków pooperacyjnych doustnie u dzieci z powikłanym OZWR przez mniej niż 7 dni po operacji wydaje się bezpieczne i nie zwiększa ryzyka powikłań. Wczesne przejście na antybiotyki doustne jest bezpieczne, skuteczne i opłacalne w leczeniu powikłanego OZWR u dziecka. **Zalecenie 7.3.** U dzieci z powikłanym OZWR zalecamy wczesną zamianę (po 48 h) antybiotyków pooperacyjnych na doustne, z łącznym czasem leczenia **krótszym niż 7 dni** [QoE: umiarkowana; siła zalecenia: silna; 1B].",
+      "en": "Statement 7.3 Administering postoperative antibiotics orally in children with complicated appendicitis for periods shorter than 7 days postoperatively seems to be safe and it is not associated with increased risk of complications. Early transition to oral antibiotics is safe, effective, and cost-efficient in the treatment of complicated appendicitis in the child. Recommendation 7.3 We recommend early switch (after 48 h) to oral administration of postoperative antibiotics in children with complicated appendicitis, with an overall length of therapy shorter than seven days [QoE: Moderate; Strength of recommendation: Strong; 1B]."
+    },
+    {
+      "t": "p",
+      "pl": "**Stwierdzenie 7.4.** Antybiotyki pooperacyjne po appendektomii z powodu niepowikłanego OZWR u dzieci nie wydają się zmniejszać częstości zakażenia miejsca operowanego. **Zalecenie 7.4.** U dzieci operowanych z powodu niepowikłanego OZWR sugerujemy, by nie stosować antybiotykoterapii pooperacyjnej [QoE: niska; siła zalecenia: słaba; 2C].",
+      "en": "Statement 7.4 Postoperative antibiotics after appendectomy for uncomplicated acute appendicitis in children seems to have no role in reducing the rate of surgical site infection. Recommendation 7.4 In pediatric patients operated for uncomplicated acute appendicitis, we suggest against using postoperative antibiotic therapy [QoE: Low; Strength of recommendation: Weak; 2C]."
+    },
+    {
+      "t": "h",
+      "pl": "Wnioski",
+      "en": "Conclusions"
+    },
+    {
+      "t": "p",
+      "pl": "Niniejsze wytyczne oparte na danych naukowych to zaktualizowane w 2020 r. międzynarodowe kompleksowe wytyczne kliniczne dotyczące rozpoznawania i leczenia OZWR. Po osiągnięciu konsensusu w każdej z powyższych kwestii eksperci panelu i członkowie komitetu naukowego opracowali dwa algorytmy WSES (schematy blokowe) rozpoznawania i leczenia OZWR – dla dorosłych i dla dzieci – przedstawione odpowiednio na ryc. 1 i 2.",
+      "en": "The current evidence-based guidelines are the updated 2020 International Comprehensive Clinical Guidelines for the diagnosis and management of acute appendicitis. After reaching consensus on each of the above mentioned, the panel experts and the scientific committee members developed two WSES flow-chart algorithm for the diagnosis and management of acute appendicits to be used for adults and pediatric patient population, reported respectively in Figs. 1 and 2."
+    },
+    {
+      "t": "p",
+      "pl": "Ryc. 1. Praktyczny algorytm WSES rozpoznawania i leczenia dorosłych z podejrzeniem OZWR (rycina dostępna w oryginale – link DOI).",
+      "en": "Fig. 1 Practical WSES algorithm for diagnosis and treatment of adult patients with suspected acute appendicitis"
+    },
+    {
+      "t": "p",
+      "pl": "Ryc. 2. Praktyczny algorytm WSES rozpoznawania i leczenia dzieci z podejrzeniem OZWR (rycina dostępna w oryginale – link DOI).",
+      "en": "Fig. 2 Practical WSES algorithm for diagnosis and treatment of pediatric patients with suspected acute appendicitis"
+    }
+  ],
+  "keyPoints": [
+    "Rutynowe badanie histopatologiczne każdego usuniętego wyrostka (1B); śródoperacyjna skala stopnia (WSES, AAST) porządkuje dalsze leczenie (2B).",
+    "Wyrostek wygląda prawidłowo, a innej przyczyny brak u chorego z objawami → usuń go (2C).",
+    "Ropień okołowyrostkowy: bez doświadczenia laparoskopowego – antybiotyki ± drenaż przezskórny (2B); z doświadczeniem – laparoskopia z niskim progiem konwersji (2B).",
+    "Bez rutynowej appendektomii odroczonej u dzieci i dorosłych < 40 lat (1B); nawrót po leczeniu zachowawczym 12–24%.",
+    "Chory ≥ 40 lat po leczeniu nieoperacyjnym powikłanego OZWR: kolonoskopia i TK z kontrastem (2C) – nowotwór wyrostka 3–17%.",
+    "Antybiotyk: jedna dawka przedoperacyjna 0–60 min przed nacięciem (1A); po operacji niepowikłanego OZWR – bez antybiotyku (1A; u dzieci 2C).",
+    "Powikłane OZWR z kontrolą źródła: antybiotyk nie dłużej niż 3–5 dni (1A); u dzieci po 48 h doustnie, łącznie < 7 dni (1B)."
+  ],
+  "practice": [
+    "Zleć antybiotyk (np. cefalosporyna z metronidazolem) w ciągu godziny przed nacięciem; po appendektomii z powodu niepowikłanego OZWR nie kontynuuj go.",
+    "Po operacji powikłanego OZWR z dobrą kontrolą źródła planuj 3–5 dni antybiotyku i oceniaj chorego codziennie – nie „do normalizacji CRP”.",
+    "Chory z wyczuwalnym guzem w prawym dole biodrowym i ropniem w TK: drenaż przezskórny + antybiotyk albo laparoskopia – zależnie od doświadczenia zespołu.",
+    "Po wyleczeniu nacieku/ropnia u osoby ≥ 40 lat skieruj na kolonoskopię i kontrolną TK – i zapisz to w wypisie.",
+    "Zawsze sprawdź wynik histopatologii wyrostka (nowotwór neuroendokrynny, śluzowy, gruczolakorak) przed zamknięciem leczenia."
+  ],
+  "safety": [
+    "Nawet 27% wyrostków „prawidłowych” dla chirurga ma zapalenie w histologii, a 9,6% „zapalnych” jest prawidłowych – ocena makroskopowa bywa myląca.",
+    "Leczenie nieoperacyjne ropnia zawodzi u ok. 1/4 chorych – obserwuj gorączkę, ból i parametry zapalne.",
+    "Nowotwór wyrostka po ropniu u osób ≥ 40 lat: 3–17% – brak kontroli może opóźnić rozpoznanie raka."
+  ],
+  "quiz": [
+    {
+      "q": "Kobieta, 55 lat, ropień okołowyrostkowy wyleczony antybiotykiem i drenażem przezskórnym. Co sugerują wytyczne WSES 2020 po wyleczeniu?",
+      "options": [
+        "Rutynową appendektomię odroczoną po 6–8 tygodniach",
+        "Wyłącznie kontrolne USG jamy brzusznej po 3 miesiącach",
+        "Kolonoskopię i odroczoną TK z kontrastem w pełnej dawce",
+        "Oznaczenie markerów CEA i CA 19-9 bez obrazowania"
+      ],
+      "correct": 2,
+      "explain": "Zalecenie 6.4 (2C): u chorych ≥ 40 lat po leczeniu nieoperacyjnym – kolonoskopia i TK z kontrastem, bo nowotwór wyrostka występuje u 3–17% (w RCT Mällinena 17%, wszystkie po 40. roku życia)."
+    },
+    {
+      "q": "Chłopiec, 12 lat, po skutecznym leczeniu zachowawczym nacieku okołowyrostkowego, bez objawów. Co zalecają wytyczne WSES 2020?",
+      "options": [
+        "Obserwację bez rutynowej appendektomii odroczonej",
+        "Appendektomię odroczoną po 6 tygodniach",
+        "Appendektomię odroczoną po 10 tygodniach",
+        "Antybiotyk doustny w profilaktyce przez 3 miesiące"
+      ],
+      "correct": 0,
+      "explain": "Zalecenie 6.3 (1B): bez rutynowej appendektomii odroczonej u dzieci i dorosłych < 40 lat; zabieg tylko przy nawracających objawach. W RCT CHINA ponad 3/4 dzieci uniknęło appendektomii, nawrót 12%."
+    },
+    {
+      "q": "Mężczyzna, 30 lat, appendektomia laparoskopowa z powodu niepowikłanego OZWR. Jak prowadzić antybiotykoterapię wg WSES 2020?",
+      "options": [
+        "Antybiotyk przed operacją i 3 dni po niej",
+        "Bez antybiotyku przed i po operacji",
+        "Antybiotyk tylko po operacji przez 24 h",
+        "Pojedyncza dawka przed operacją, bez antybiotyku po"
+      ],
+      "correct": 3,
+      "explain": "Zalecenie 7.1 (1A): pojedyncza przedoperacyjna dawka antybiotyku o szerokim spektrum (0–60 min przed nacięciem) i brak antybiotyków po operacji niepowikłanego OZWR."
+    },
+    {
+      "q": "Po appendektomii z powodu OZWR z perforacją uzyskano dobrą kontrolę źródła zakażenia. Jak długo wg WSES 2020 podawać antybiotyk dorosłemu?",
+      "options": [
+        "Nie dłużej niż 3–5 dni",
+        "Przez 7–10 dni",
+        "Do normalizacji CRP i leukocytozy",
+        "Przez 14 dni, w tym 7 dożylnie"
+      ],
+      "correct": 0,
+      "explain": "Zalecenie 7.2 (1A): nie przedłużać ponad 3–5 dni przy odpowiedniej kontroli źródła. STOP-IT: ok. 4 dni = ok. 8 dni (do ustąpienia zaburzeń)."
+    },
+    {
+      "q": "W czasie laparoskopii u 22-latki z bólem w prawym dole biodrowym wyrostek wygląda prawidłowo, innej patologii brak. Co sugerują wytyczne WSES 2020?",
+      "options": [
+        "Pozostawić wyrostek i zakończyć zabieg",
+        "Pozostawić wyrostek i włączyć antybiotyk",
+        "Usunąć wyrostek",
+        "Wykonać konwersję i rewizję otwartą"
+      ],
+      "correct": 2,
+      "explain": "Zalecenie 5.3 (2C): u chorego z objawami usunąć „prawidłowy” wyrostek, gdy nie ma innej choroby – 19–40% takich wyrostków jest zmienionych w histologii, a pozostawienie grozi nawrotem i przeoczonym nowotworem."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Histopatologia po appendektomii – zalecenie WSES?",
+      "back": "Rutynowo (1B). Chirurg i patolog nie zgadzają się w 12,5%; 27% „prawidłowych” wyrostków ma zapalenie w histologii."
+    },
+    {
+      "front": "Prawidłowy wyrostek w laparoskopii, brak innej przyczyny – co robić?",
+      "back": "Usunąć u chorego z objawami (2C); 19–40% ma zmiany w histologii."
+    },
+    {
+      "front": "Ropień/naciek okołowyrostkowy – leczenie wg WSES 2020?",
+      "back": "Bez doświadczenia laparoskopowego: antybiotyki ± drenaż przezskórny (2B). Z doświadczeniem: laparoskopia, niski próg konwersji (2B). Mentula: niepowikłany powrót 90% vs 50%."
+    },
+    {
+      "front": "Appendektomia odroczona po leczeniu zachowawczym powikłanego OZWR?",
+      "back": "Nie rutynowo u dzieci i < 40 lat (1B); tylko przy nawracających objawach. Nawrót 12–24%; zabieg zapobiega nawrotowi u 1 na 8."
+    },
+    {
+      "front": "Chory ≥ 40 lat po leczeniu nieoperacyjnym powikłanego OZWR?",
+      "back": "Kolonoskopia + odroczona TK z kontrastem w pełnej dawce (2C). Nowotwór wyrostka 3–17%."
+    },
+    {
+      "front": "Antybiotyk przedoperacyjny w OZWR?",
+      "back": "Pojedyncza dawka o szerokim spektrum 0–60 min przed nacięciem (1A). Po operacji niepowikłanego OZWR – bez antybiotyku."
+    },
+    {
+      "front": "Antybiotyk po operacji powikłanego OZWR – dorośli i dzieci?",
+      "back": "Dorośli: nie dłużej niż 3–5 dni przy kontroli źródła (1A). Dzieci: po 48 h doustnie, łącznie < 7 dni (1B)."
+    },
+    {
+      "front": "Skala WSES śródoperacyjna – rozkład stopni w walidacji?",
+      "back": "0 – 3,8%, 1 – 50,4%, 2a – 16,8%, 2b – 3,4%, 3a – 8,8%, 3b – 4,8%, 3c – 1,9%, 4 – 10,0%. Połowa chorych to stopień 1 (wyrostek zmieniony zapalnie)."
+    }
+  ],
+  "gloss": {
+    "AAS": "Adult Appendicitis Score – skala ryzyka OZWR u dorosłych (≥ 16 pkt – duże, 11–15 – pośrednie, < 11 – małe).",
+    "QoE": "Jakość danych naukowych w systemie GRADE (wysoka, umiarkowana, niska, bardzo niska).",
+    "SoR": "Siła zalecenia w systemie GRADE (silna lub słaba).",
+    "IAA": "Ropień wewnątrzbrzuszny (ang. intra-abdominal abscess).",
+    "SSI": "Zakażenie miejsca operowanego (ang. surgical site infection).",
+    "AAST": "American Association for the Surgery of Trauma – także skale ciężkości chorób w chirurgii ratunkowej (I–V).",
+    "EGS": "Chirurgia ogólna w trybie nagłym (ang. emergency general surgery).",
+    "LAPP": "Skala Laparoscopic APPendicitis – 6 kryteriów oceny wyrostka w laparoskopii.",
+    "SAGS": "Sunshine Appendicitis Grading System – skala ciężkości OZWR.",
+    "PICC": "Cewnik centralny wprowadzany z żyły obwodowej.",
+    "SAGES": "Society of American Gastrointestinal and Endoscopic Surgeons.",
+    "EAES": "European Association of Endoscopic Surgery.",
+    "NIS": "National Inpatient Sample – amerykańska baza hospitalizacji.",
+    "STOP-IT": "RCT: krótka (ok. 4 dni) vs dłuższa antybiotykoterapia w zakażeniach wewnątrzbrzusznych."
+  }
+}

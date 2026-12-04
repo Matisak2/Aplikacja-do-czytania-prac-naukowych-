@@ -14,7 +14,7 @@ const bw = b => wc(b.t === 'table' ? b.rows.flat().join(' ') : [].concat(b.pl).j
 const words = a => a.blocks.reduce((s, b) => s + (b.t === 'more' ? wc(b.title) + wc(b.sum) : bw(b)), 0);
 const wordsFull = a => a.blocks.reduce((s, b) => s + (b.t === 'more' ? (b.blocks || []).reduce((x, y) => x + bw(y), 0) : bw(b)), 0);
 
-const files = readdirSync(dir).filter(f => !['index.json', 'search.json', 'study.json'].includes(f) && f.endsWith('.json'));
+const files = readdirSync(dir).filter(f => !['index.json', 'search.json', 'study.json', 'packs.json'].includes(f) && f.endsWith('.json'));
 const ids = new Set();
 const all = [];
 for (const f of files) {
@@ -76,6 +76,22 @@ for (const f of files) {
   if (a.long !== true && a.minutes > 35) err(f, 'ponad 35 min – oznacz long: true (dłuższa lektura)');
 }
 
+/* 📚 packs.json: every extra article sits in a pack, every pack item has a file */
+try {
+  const P = JSON.parse(readFileSync(new URL('packs.json', dir), 'utf8')).packs;
+  const inPacks = new Set();
+  for (const p of P) {
+    for (const k of ['id', 'icon', 'title', 'intro']) if (!str(p[k])) err('packs.json', `pakiet bez pola ${k}`);
+    if (!Array.isArray(p.groups) || !p.groups.length) err('packs.json', `${p.id}: brak grup`);
+    for (const g of p.groups || []) { if (!str(g.title)) err('packs.json', `${p.id}: grupa bez tytułu`);
+      for (const id of g.items || []) { inPacks.add(id); if (!ids.has(id)) err('packs.json', `${p.id}: brak pliku ${id}`); } }
+  }
+  for (const a of all) {
+    if (a.extra && !P.some(p => p.id === a.extra)) err(a.id, `extra „${a.extra}” – nie ma takiego pakietu w packs.json`);
+    if (a.extra && !inPacks.has(a.id)) err(a.id, 'artykuł dodatkowy nie jest w żadnej grupie packs.json');
+  }
+} catch (e) { err('packs.json', 'brak lub błędny – ' + e.message); }
+
 /* index.json = the files (node tools/build-index.mjs) */
 try {
   const idx = JSON.parse(readFileSync(new URL('index.json', dir), 'utf8')).articles;
@@ -83,11 +99,11 @@ try {
   for (const id of want) if (!have.has(id)) err('index.json', `brak ${id} – uruchom node tools/build-index.mjs`);
   for (const id of have) if (!want.has(id)) err('index.json', `${id} nie ma pliku`);
   for (const e of idx) { const a = all.find(x => x.id === e.id);
-    if (a && (a.title !== e.title || a.minutes !== e.minutes || a.date !== e.date || a.kind !== e.kind || a.domain !== e.domain))
+    if (a && (a.title !== e.title || a.minutes !== e.minutes || a.date !== e.date || a.kind !== e.kind || a.domain !== e.domain || (a.extra || null) !== (e.extra || null)))
       err('index.json', `${e.id} nieaktualny – uruchom node tools/build-index.mjs`); }
   /* the long-read rule: at most 2 longer articles in any Monday–Sunday week */
   const weeks = {};
-  for (const a of all.filter(x => x.long)) { const d = new Date(a.date + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() - (d.getUTCDay() + 6) % 7);
+  for (const a of all.filter(x => x.long && !x.extra)) { const d = new Date(a.date + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() - (d.getUTCDay() + 6) % 7);
     const k = d.toISOString().slice(0, 10); weeks[k] = (weeks[k] || 0) + 1; }
   for (const [k, n] of Object.entries(weeks)) if (n > 2) err('index.json', `tydzień od ${k}: ${n} długie artykuły (maks. 2)`);
   /* 🎯 study.json (quizzes + summaries) – built together with the index */
