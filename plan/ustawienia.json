@@ -30,5 +30,20 @@
  "sundayQuiz": true,
  "longPerWeek": 1,
  "longDay": 6,
- "weakFields": []
+ "weakFields": [],
+ "feedback": {
+  "up": 1,
+  "down": 0,
+  "easy": 0,
+  "ok": 1,
+  "hard": 0,
+  "byField": {
+   "endokrynologia": {
+    "up": 1,
+    "down": 0,
+    "easy": 0,
+    "hard": 0
+   }
+  }
+ }
 }
