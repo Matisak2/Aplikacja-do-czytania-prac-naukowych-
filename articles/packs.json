@@ -27,6 +27,29 @@
           ]
         }
       ]
+    },
+    {
+      "id": "szczepienia",
+      "icon": "💉",
+      "title": "Kalendarz szczepień (PSO 2027)",
+      "intro": "Oficjalny **Program Szczepień Ochronnych na rok 2027** (Komunikat GIS, obowiązuje od 1.01.2027) w 5 częściach: kalendarz dzieci, **dawki przypominające – kiedy i dlaczego**, **doszczepianie zaległości**, szczepienia zalecane dorosłym i w ciąży oraz postępowanie po ekspozycji (tężec, wścieklizna, WZW B).",
+      "groups": [
+        {
+          "title": "Dzieci i młodzież",
+          "items": [
+            "2026-12-10-szczepienia-1-kalendarz-dzieci",
+            "2026-12-10-szczepienia-2-dawki-przypominajace",
+            "2026-12-10-szczepienia-3-wyrownawcze"
+          ]
+        },
+        {
+          "title": "Dorośli, ciąża i po ekspozycji",
+          "items": [
+            "2026-12-10-szczepienia-4-zalecane-dorosli-ciaza",
+            "2026-12-10-szczepienia-5-poekspozycyjne"
+          ]
+        }
+      ]
     }
   ]
 }

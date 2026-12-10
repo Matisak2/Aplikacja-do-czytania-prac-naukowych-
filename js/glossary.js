@@ -140,6 +140,26 @@ export const GLOSS = {
   'McConnella': 'Objaw McConnella – w echo akineza wolnej ściany prawej komory z zachowaną kurczliwością koniuszka; typowy dla ostrej ZP.',
   'Monro-Kelliego': 'Doktryna Monro-Kelliego: objętość czaszki jest stała – wzrost jednego składnika (krew, płyn, mózg, guz) musi wyprzeć inny.',
   'Glasgow-Blatchford': 'Skala Glasgow-Blatchford – ryzyko w krwawieniu z górnego odcinka przewodu pokarmowego.',
+  /* 💉 szczepienia (PSO) */
+  'PSO': 'Program Szczepień Ochronnych – coroczny komunikat Głównego Inspektora Sanitarnego (kalendarz szczepień w Polsce).',
+  'GIS': 'Główny Inspektor Sanitarny.', 'IKSz': 'Indywidualny kalendarz szczepień – plan szczepień wyrównawczych ustalany przez lekarza.',
+  'NOP': 'Niepożądany odczyn poszczepienny.', 'BCG': 'Szczepionka przeciw gruźlicy (bacillus Calmette–Guérin) – żywa, podawana noworodkom.',
+  'DTP': 'Szczepionka błoniczo-tężcowo-krztuścowa z pełnokomórkowym komponentem krztuśca (wP).',
+  'DTaP': 'Szczepionka błoniczo-tężcowo-krztuścowa z bezkomórkowym (acellular) komponentem krztuśca – dawka dziecięca.',
+  'Tdap': 'Szczepionka przeciw tężcowi, błonicy i krztuścowi ze zmniejszoną zawartością komponentu błoniczego i krztuścowego (dla starszych dzieci i dorosłych).',
+  'Td': 'Szczepionka tężcowo-błonicza ze zmniejszoną zawartością komponentu błoniczego (dorośli, 19. r.ż.).',
+  'DT': 'Szczepionka błoniczo-tężcowa (dawka dziecięca) – gdy są przeciwwskazania do szczepienia przeciw krztuścowi.',
+  'IPV': 'Inaktywowana szczepionka przeciw poliomyelitis (typy 1, 2, 3).', 'Hib': 'Haemophilus influenzae typu b.',
+  'PCV': 'Skoniugowana szczepionka przeciw pneumokokom (np. PCV13, PCV20, PCV21 – liczba = liczba serotypów).',
+  'PPSV23': 'Polisacharydowa 23-walentna szczepionka przeciw pneumokokom.', 'MMR': 'Szczepionka przeciw odrze, śwince i różyczce (żywa).',
+  'VZV': 'Wirus ospy wietrznej i półpaśca (varicella-zoster virus); też szczepionka przeciw ospie wietrznej.',
+  'HBV': 'Wirus zapalenia wątroby typu B.', 'HAV': 'Wirus zapalenia wątroby typu A.', 'WZW': 'Wirusowe zapalenie wątroby.',
+  'HBIG': 'Swoista immunoglobulina anty-HBs (profilaktyka bierna WZW typu B).', 'HBsAg': 'Antygen powierzchniowy HBV – marker zakażenia.',
+  'KZM': 'Kleszczowe zapalenie mózgu.', 'HPV': 'Ludzki wirus brodawczaka.',
+  'MenB': 'Szczepionka białkowa przeciw meningokokom grupy B.', 'MenACWY': 'Skoniugowana szczepionka przeciw meningokokom grup A, C, W, Y.',
+  'LIT': 'Ludzka immunoglobulina przeciwtężcowa (antytoksyna, 250/500 j.m.).',
+  'SCID': 'Ciężki złożony niedobór odporności (ang. severe combined immunodeficiency) – przeciwwskazanie do szczepionek żywych.',
+  'HSCT': 'Przeszczepienie krwiotwórczych komórek macierzystych.', 'HIV': 'Ludzki wirus niedoboru odporności.',
 };
 
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');

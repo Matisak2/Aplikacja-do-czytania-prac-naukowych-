@@ -1,0 +1,362 @@
+{
+ "id": "2026-12-10-szczepienia-5-poekspozycyjne",
+ "date": "2026-12-10",
+ "kind": "podstawy",
+ "domain": "zakazne",
+ "extra": "szczepienia",
+ "minutes": 6,
+ "long": false,
+ "lek": true,
+ "title": "Kalendarz szczepień, cz. 5/5: po ekspozycji – tężec po zranieniu, wścieklizna, WZW B, odra, ospa, WZW A",
+ "titleOrig": "Program Szczepień Ochronnych na rok 2027 – cz. I.C–E (szczepienia poekspozycyjne obowiązkowe, profilaktyka wścieklizny i tężca), cz. II.F–G (zalecane szczepienia poekspozycyjne, profilaktyka WZW typu B)",
+ "why": "To najbardziej „dyżurowa” część PSO: **zraniony pacjent na SOR – szczepionka, antytoksyna czy nic?**, pogryzienie przez psa lub lisa, zakłucie igłą, kontakt z odrą lub ospą. Tabele z PSO 2027 (tężec, wścieklizna, WZW B) to klasyka pytań na LEK-u, a terminy (72 h, 96 h, 6 dni, 7 dni, 14 dni) łatwo pomylić – tu są w jednym miejscu.",
+ "scope": {
+  "full": true,
+  "text": "Pełna treść części I.C (obowiązkowe szczepienia poekspozycyjne: błonica, tężec, wścieklizna), I.D (profilaktyka wścieklizny z tabelą), I.E (profilaktyka tężca z tabelą), II.F (zalecane szczepienia poekspozycyjne: odra, ospa, WZW A, WZW B) i II.G (tabela profilaktyki WZW B), przepisana do nauki."
+ },
+ "readerNotes": [
+  "Jednostki: tabela WZW B podaje anty-HBs w **mIU/ml**, a część III.C – w **j.m./l**; to te same wartości liczbowe (10 mIU/ml = 10 j.m./l).",
+  "PSO nie definiuje w tabeli tężca, co to jest rana o „niskim” i „wysokim” ryzyku – ocenia lekarz (💬 w praktyce: rany głębokie, zanieczyszczone ziemią lub kałem, z martwiczymi tkankami, oparzenia, rany postrzałowe i zmiażdżenia, zaopatrzone po > 6 h – wysokie ryzyko; to komentarz spoza PSO).",
+  "Szczepienie przeciw meningokokom po kontakcie z chorym (u medyków) **nie zastępuje chemioprofilaktyki** – PSO pisze to wprost.",
+  "W tabeli wścieklizny dla zwierzęcia podejrzanego w kolumnie „podczas obserwacji” PSO pisze „zwierzę zdrowe (niepotwierdzone objawy)” – czyli szczepienie przerywa się, gdy w 15-dniowej obserwacji zwierzę pozostaje zdrowe."
+ ],
+ "source": {
+  "authors": "Główny Inspektor Sanitarny (Paweł Grzesiowski)",
+  "journal": "Dziennik Urzędowy Ministra Zdrowia",
+  "year": 2026,
+  "url": "https://dziennikmz.mz.gov.pl/GetActPdf.ashx?year=2026&book=0&position=77",
+  "citation": "Komunikat Głównego Inspektora Sanitarnego z dnia 28 października 2026 r. w sprawie Programu Szczepień Ochronnych na rok 2027. Dz. Urz. Min. Zdr. 2026, poz. 77 (ogłoszony 30.10.2026)."
+ },
+ "license": {
+  "name": "Dokument urzędowy – bez ochrony prawa autorskiego (art. 4 ustawy o prawie autorskim)",
+  "url": "https://dziennikmz.mz.gov.pl/GetActPdf.ashx?year=2026&book=0&position=77",
+  "changes": "Tekst części I.C–E i II.F–G przepisany do nauki; tabele (tężec, wścieklizna, WZW B) uporządkowane, terminy dla odry, ospy i WZW A zebrane w jedną tabelę; dodano „💬 Komentarz” (spoza PSO), „Czytaj krytycznie”, wnioski, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Szczepienia poekspozycyjne obowiązkowe (cz. I.C)"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "**Błonica** – obowiązek dotyczy osób narażonych, które miały styczność z chorym na błonicę: szczepionka **Td** (przy indywidualnych wskazaniach – monowalentna d); liczba dawek wg ChPL i lekarza.",
+    "**Tężec** – obowiązek dotyczy osób zranionych, narażonych na zakażenie: szczepionka **T** (monowalentna) albo **Td**, albo **Tdap** – u osób objętych obowiązkiem szczepień przeciw krztuścowi (wtedy Tdap jest finansowana ze środków publicznych).",
+    "**Wścieklizna** – obowiązek dotyczy osób, które miały styczność ze zwierzęciem chorym na wściekliznę lub podejrzanym o zakażenie; schemat wg ChPL i tabeli niżej."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Tężec po zranieniu (cz. I.E)"
+  },
+  {
+   "t": "table",
+   "cap": "Profilaktyka tężca u zranionych – PSO 2027",
+   "head": [
+    "Historia szczepień",
+    "Niskie ryzyko tężca",
+    "Wysokie ryzyko tężca"
+   ],
+   "rows": [
+    [
+     "Nieszczepieni, niekompletnie szczepieni lub niepewna historia",
+     "Szczepionka Td albo T, potem **dokończyć schemat 0; 1; 6 miesięcy**",
+     "Szczepionka Td albo T **+ antytoksyna (LIT – swoista immunoglobulina 250/500 j.m.)**, potem dokończyć schemat 0; 1; 6 miesięcy"
+    ],
+    [
+     "Ostatnia dawka (podstawowa lub przypominająca) **> 10 lat temu**",
+     "Td albo T, albo Tdap – **1 dawka przypominająca** (koszt Tdap ponosi osoba szczepiona*)",
+     "Td albo T (finansowane publicznie) albo Tdap (płatna*) – **1 dawka przypominająca + LIT 250/500 j.m.**"
+    ],
+    [
+     "Ostatnia dawka **5–10 lat temu**",
+     "Td albo T, albo Tdap – 1 dawka przypominająca (Tdap płatna*)",
+     "Td albo T albo Tdap – 1 dawka przypominająca"
+    ],
+    [
+     "Ostatnia dawka **< 5 lat temu**",
+     "**Nie wymaga**",
+     "Nie wymaga; przy szczególnie wysokim ryzyku rozważyć 1 dawkę przypominającą (Td/T lub Tdap)"
+    ]
+   ],
+   "note": "Gwiazdka (*): osobom objętym obowiązkiem szczepień przeciw krztuścowi (cz. I PSO) szczepionka Tdap jest finansowana ze środków publicznych."
+  },
+  {
+   "t": "p",
+   "pl": "💬 **Komentarz (spoza PSO): dlaczego antytoksyna tylko u nieuodpornionych?** Toksyna tężcowa działa w bardzo małych ilościach, a choroba nie daje odporności. U osoby z kompletnym szczepieniem dawka przypominająca w ciągu kilku dni podnosi przeciwciała dzięki pamięci immunologicznej. U nieszczepionego odpowiedź na pierwszą dawkę jest zbyt powolna, więc przy ranie wysokiego ryzyka trzeba od razu podać gotowe przeciwciała (LIT), a szczepienie służy budowie trwałej odporności (dlatego dokańcza się schemat 0-1-6)."
+  },
+  {
+   "t": "h",
+   "pl": "Wścieklizna (cz. I.D)"
+  },
+  {
+   "t": "p",
+   "pl": "Kwalifikację do szczepienia przeciw wściekliźnie przeprowadza **lekarz specjalistycznej poradni chorób zakaźnych** (szczepienia profilaktyczne – na zasadach szczepień zalecanych). **Zapobieganie czynne**: szczepienie według skróconego (poekspozycyjnego) schematu z ChPL. **Zapobieganie czynno-bierne**: jak wyżej + **jednocześnie z 1. dawką szczepionki swoista immunoglobulina ludzka 20 j.m./kg mc.**; immunoglobulinę można podać **do 7 dni** od 1. dawki szczepionki."
+  },
+  {
+   "t": "p",
+   "pl": "Można **wstrzymać się** z rozpoczęciem szczepień do potwierdzenia wścieklizny u zwierzęcia, jeśli możliwe jest badanie zwierzęcia z objawami albo badanie pośmiertne zwierzęcia podejrzanego, lub **obserwacja weterynaryjna zwierzęcia do 15 dni**. Osoba wcześniej szczepiona – tylko dawki przypominające, **bez immunoglobuliny** (część 2)."
+  },
+  {
+   "t": "table",
+   "cap": "Postępowanie w zależności od kontaktu i stanu zwierzęcia",
+   "head": [
+    "Rodzaj kontaktu",
+    "Zwierzę w chwili narażenia",
+    "W 15-dniowej obserwacji",
+    "Zapobieganie"
+   ],
+   "rows": [
+    [
+     "Brak ran, kontakt pośredni; oślinienie zdrowej skóry",
+     "–",
+     "–",
+     "Nie wymaga"
+    ],
+    [
+     "Oślinienie uszkodzonej skóry, lekkie pogryzienia i zadrapania",
+     "Zdrowe",
+     "Objawy wścieklizny",
+     "Szczepionka od chwili zaobserwowania objawów u zwierzęcia"
+    ],
+    [
+     "Jw.",
+     "Podejrzane o wściekliznę",
+     "Zdrowe (objawy niepotwierdzone)",
+     "Natychmiast szczepionka – przerwać, gdy zwierzę zdrowe"
+    ],
+    [
+     "Jw.",
+     "Wściekłe, dzikie, nieznane, niebadane",
+     "–",
+     "Natychmiast szczepionka"
+    ],
+    [
+     "Głębokie pogryzienia, zadrapania, oślinienie błon śluzowych",
+     "Zdrowe",
+     "Objawy wścieklizny",
+     "Natychmiast szczepionka + swoista immunoglobulina"
+    ],
+    [
+     "Jw.",
+     "Podejrzane o wściekliznę",
+     "Zdrowe (objawy niepotwierdzone)",
+     "Natychmiast szczepionka + immunoglobulina – przerwać, gdy zwierzę zdrowe"
+    ],
+    [
+     "Jw.",
+     "Wściekłe, dzikie, nieznane, niebadane",
+     "–",
+     "Natychmiast szczepionka + swoista immunoglobulina"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "WZW typu B po ekspozycji (cz. II.F–G)"
+  },
+  {
+   "t": "p",
+   "pl": "Szczepienie zaleca się osobom, które miały kontakt z materiałem potencjalnie zakaźnym (np. krwią, płynami ustrojowymi) i u których istnieje ryzyko zakażenia HBV. Zależnie od stanu uodpornienia osoby narażonej i obecności **HBsAg u źródła** profilaktyka obejmuje: tylko szczepienie, tylko immunoglobulinę albo oba. **Serię szczepień rozpocząć jak najszybciej – optymalnie w ciągu 12–24 godzin, maksymalnie do 7 dni** po ekspozycji."
+  },
+  {
+   "t": "table",
+   "cap": "Profilaktyka poekspozycyjna WZW B – PSO 2027",
+   "head": [
+    "Osoba eksponowana",
+    "Źródło HBsAg(+)",
+    "Źródło HBsAg(−)",
+    "Źródło nieznane"
+   ],
+   "rows": [
+    [
+     "Nieszczepiona",
+     "**1 dawka HBIG + pełny schemat szczepienia**",
+     "Pełny schemat szczepienia",
+     "Pełny schemat; rozważyć HBIG przy wysokim ryzyku"
+    ],
+    [
+     "Szczepiona, anty-HBs ≥ 10 mIU/ml (udokumentowana odpowiedź)",
+     "Brak wskazań do przypominającej",
+     "Brak wskazań",
+     "Brak wskazań"
+    ],
+    [
+     "Szczepiona, anty-HBs < 10 mIU/ml lub nieoznaczone",
+     "Anty-HBs < 10: **1 dawka HBIG + dawka przypominająca**; nieoznaczone – oznaczyć anty-HBs",
+     "Dawka przypominająca",
+     "Anty-HBs < 10: dawka przypominająca; nieoznaczone – oznaczyć; przy dużym ryzyku jak przy HBsAg(+)"
+    ],
+    [
+     "Szczepiona wielokrotnie, potwierdzony brak odpowiedzi (non-responder)",
+     "**2 dawki HBIG w odstępie 1 miesiąca**",
+     "Profilaktyka niepotrzebna",
+     "Brak wskazań; przy dużym ryzyku jak przy HBsAg(+)"
+    ],
+    [
+     "Ozdrowieniec po zakażeniu HBV",
+     "Nie wymaga profilaktyki",
+     "Nie wymaga",
+     "Nie wymaga"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Odra, ospa wietrzna, WZW typu A – terminy (cz. II.F)"
+  },
+  {
+   "t": "table",
+   "cap": "Zalecane szczepienia poekspozycyjne",
+   "head": [
+    "Choroba",
+    "Szczepionka – do kiedy",
+    "Druga dawka",
+    "Gdy szczepić nie wolno"
+   ],
+   "rows": [
+    [
+     "Odra",
+     "MMR, **1 dawka w ciągu 72 godzin** od kontaktu (osoby nieszczepione, bez udokumentowanego szczepienia/przechorowania w środowisku o niskiej wyszczepialności; osoby po 1 dawce)",
+     "U wcześniej nieszczepionych po **≥ 4 tygodniach**",
+     "Dzieci < 9. miesiąca, ciężarne, niedobory odporności: **immunoglobuliny jak najszybciej, nie później niż 6 dni** od ekspozycji"
+    ],
+    [
+     "Ospa wietrzna",
+     "Szczepionka przeciw ospie, **1 dawka do 72 godzin**, nie później niż **5 dni** po ostatnim kontakcie (bliski kontakt, bez ospy/półpaśca w wywiadzie, bez szczepienia lub przeciwciał)",
+     "U wcześniej nieszczepionych po **≥ 6 tygodniach**",
+     "Noworodki, ciężarne, niedobory odporności: **swoista immunoglobulina do 96 godzin**"
+    ],
+    [
+     "WZW typu A",
+     "Szczepionka przeciw WZW A, **1 dawka w ciągu 14 dni** od kontaktu",
+     "Dawka uzupełniająca po **≥ 6 miesiącach** – dla długotrwałej odporności; szczepionki różnych producentów można stosować zamiennie",
+     "Niemowlęta, przewlekłe choroby wątroby, immunosupresja, przeciwwskazania: **immunoglobuliny jak najszybciej, maksymalnie 14 dni**"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Inne"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "**Meningokoki – pracownicy medyczni** po bliskim kontakcie z chorym na inwazyjną chorobę meningokokową: szczepienie zalecane, ale **nie zastępuje chemioprofilaktyki poekspozycyjnej**. U dzieci szczepienie przeciw meningokokom nie jest elementem postępowania poekspozycyjnego.",
+    "**WZW A – pracownicy medyczni** – szczepienie także po bliskim kontakcie z chorym na WZW A.",
+    "**Gruźlica** – nieszczepiony po kontakcie z chorym: najpierw diagnostyka, po wykluczeniu gruźlicy szczepienie uzupełniające (część 3)."
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Tężec: ostatnia dawka < 5 lat – nic; 5–10 lat – 1 dawka Td/T/Tdap; > 10 lat – 1 dawka, a przy ranie wysokiego ryzyka + LIT 250/500 j.m.",
+  "Nieszczepiony/niepewny wywiad: Td/T (+ LIT przy wysokim ryzyku) i dokończenie schematu 0; 1; 6 miesięcy.",
+  "Wścieklizna: lekkie pogryzienia → szczepionka; głębokie, błony śluzowe → szczepionka + immunoglobulina 20 j.m./kg mc. (do 7 dni od 1. dawki).",
+  "Obserwacja zwierzęcia 15 dni – szczepienie przerywa się, gdy zwierzę zdrowe; dzikie/nieznane → szczepić od razu.",
+  "WZW B: zacząć w 12–24 h (maks. 7 dni); nieszczepiony + źródło HBsAg(+) → HBIG + pełny schemat; anty-HBs ≥ 10 → nic.",
+  "Odra: MMR do 72 h, immunoglobulina do 6 dni; ospa: szczepionka do 72 h (maks. 5 dni), immunoglobulina do 96 h; WZW A: szczepionka lub immunoglobulina do 14 dni."
+ ],
+ "practice": [
+  "Przy każdej ranie zapytaj o datę ostatniego szczepienia przeciw tężcowi i oceń ryzyko rany – to decyduje o LIT.",
+  "Pogryzienie przez znanego, zdrowego psa z lekką raną: można obserwować zwierzę 15 dni i szczepić dopiero przy objawach.",
+  "Zakłucie igłą: od razu sprawdź HBsAg źródła i anty-HBs pracownika – profilaktyka najlepiej w 12–24 h.",
+  "Kontakt z odrą w przychodni: nieszczepieni i po 1 dawce – MMR w 72 h; niemowlę < 9 mies. i ciężarna – immunoglobulina do 6 dni.",
+  "Kwalifikację do szczepienia przeciw wściekliźnie wykonuje poradnia chorób zakaźnych – skieruj od razu, nie czekaj."
+ ],
+ "safety": [
+  "MMR i szczepionka przeciw ospie są żywe – po ekspozycji u ciężarnych, niemowląt i osób z niedoborem odporności stosuje się immunoglobuliny.",
+  "U osoby wcześniej szczepionej przeciw wściekliźnie nie podaje się immunoglobuliny ani surowicy.",
+  "Szczepienie przeciw meningokokom nie zastępuje chemioprofilaktyki po kontakcie."
+ ],
+ "quiz": [
+  {
+   "q": "Mężczyzna 45 lat, głęboka rana kłuta zanieczyszczona ziemią; ostatnia dawka przeciw tężcowi 12 lat temu. Co zaleca PSO?",
+   "options": [
+    "Tylko 1 dawka Td, bez antytoksyny",
+    "Td i dokończenie schematu 0-1-6 bez LIT",
+    "Tylko antytoksyna LIT 250/500 j.m.",
+    "1 dawka Td/T + antytoksyna LIT 250/500 j.m."
+   ],
+   "correct": 3,
+   "explain": "Przy ostatniej dawce ponad 10 lat temu i wysokim ryzyku tężca PSO zaleca jedną dawkę przypominającą (Td albo T, ewentualnie Tdap) oraz antytoksynę (LIT 250/500 j.m.). Schemat 0-1-6 dotyczy osób nieszczepionych lub z niepewnym wywiadem."
+  },
+  {
+   "q": "Kobieta została głęboko pogryziona w dłoń przez lisa, którego nie udało się złapać. Jakie postępowanie?",
+   "options": [
+    "Obserwacja zwierzęcia przez 15 dni",
+    "Natychmiast szczepionka i immunoglobulina",
+    "Natychmiast sama szczepionka, bez immunoglobuliny",
+    "Immunoglobulina, szczepienie po wyniku"
+   ],
+   "correct": 1,
+   "explain": "Głębokie pogryzienie przez zwierzę dzikie, nieznane lub niebadane to wskazanie do natychmiastowego rozpoczęcia szczepienia i podania swoistej immunoglobuliny (20 j.m./kg mc., razem z 1. dawką)."
+  },
+  {
+   "q": "Pielęgniarka zakłuła się igłą od chorego HBsAg(+). Jest szczepiona, anty-HBs po szczepieniu: 45 mIU/ml. Co dalej?",
+   "options": [
+    "Brak wskazań do profilaktyki swoistej",
+    "Dawka przypominająca szczepionki",
+    "1 dawka HBIG i dawka przypominająca",
+    "2 dawki HBIG co 1 miesiąc"
+   ],
+   "correct": 0,
+   "explain": "Osoba szczepiona z udokumentowaną zadowalającą odpowiedzią (anty-HBs ≥ 10 mIU/ml) nie wymaga szczepienia przypominającego niezależnie od statusu źródła. 2 dawki HBIG dotyczą potwierdzonych non-responderów."
+  },
+  {
+   "q": "Ciężarna nieszczepiona przeciw ospie, bez ospy w wywiadzie, miała kontakt z chorym na ospę 2 dni temu. Co zaleca PSO?",
+   "options": [
+    "Szczepionka przeciw ospie w ciągu 72 h",
+    "Swoista immunoglobulina do 96 h od kontaktu",
+    "Szczepionka przeciw półpaścowi do 5 dni",
+    "Immunoglobulina do 14 dni od kontaktu"
+   ],
+   "correct": 1,
+   "explain": "U osób z przeciwwskazaniami do szczepienia (noworodki, kobiety ciężarne, niedobory odporności) można zastosować swoistą immunoglobulinę podaną do 96 godzin od kontaktu z chorym na ospę. Szczepionka jest żywa – przeciwwskazana w ciąży."
+  },
+  {
+   "q": "W jakim czasie od kontaktu z chorym na WZW A zaleca się szczepienie poekspozycyjne?",
+   "options": [
+    "W ciągu 72 godzin",
+    "W ciągu 7 dni",
+    "W ciągu 96 godzin",
+    "W ciągu 14 dni"
+   ],
+   "correct": 3,
+   "explain": "Szczepienie poekspozycyjne przeciw WZW A (1 dawka) zaleca się w ciągu 14 dni od kontaktu; dawka uzupełniająca po co najmniej 6 miesiącach. Immunoglobulinę u osób z przeciwwskazaniami też podaje się maksymalnie do 14 dni."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Tężec – ostatnia dawka 5–10 lat temu, rana wysokiego ryzyka?",
+   "back": "1 dawka przypominająca (Td/T lub Tdap), bez antytoksyny."
+  },
+  {
+   "front": "Tężec – nieszczepiony, rana wysokiego ryzyka?",
+   "back": "Td/T + LIT 250/500 j.m., potem schemat 0; 1; 6 miesięcy."
+  },
+  {
+   "front": "Immunoglobulina przeciw wściekliźnie – dawka i termin?",
+   "back": "20 j.m./kg mc. razem z 1. dawką szczepionki; można do 7 dni od 1. dawki."
+  },
+  {
+   "front": "Ile trwa obserwacja weterynaryjna zwierzęcia?",
+   "back": "Do 15 dni."
+  },
+  {
+   "front": "WZW B po ekspozycji – kiedy zacząć szczepienie?",
+   "back": "Jak najszybciej, optymalnie 12–24 h, maksymalnie do 7 dni."
+  },
+  {
+   "front": "Nieszczepiony narażony na krew HBsAg(+)?",
+   "back": "1 dawka HBIG + pełny schemat szczepienia."
+  },
+  {
+   "front": "Odra po kontakcie – terminy?",
+   "back": "MMR do 72 h (2. dawka po ≥ 4 tyg. u nieszczepionych); immunoglobulina do 6 dni (niemowlęta < 9 mies., ciężarne, niedobory odporności)."
+  },
+  {
+   "front": "Ospa po kontakcie – terminy?",
+   "back": "Szczepionka do 72 h (maks. 5 dni), 2. dawka po ≥ 6 tyg.; immunoglobulina do 96 h."
+  }
+ ]
+}

@@ -1,0 +1,492 @@
+{
+ "id": "2026-12-10-szczepienia-1-kalendarz-dzieci",
+ "date": "2026-12-10",
+ "kind": "podstawy",
+ "domain": "pediatria",
+ "extra": "szczepienia",
+ "minutes": 12,
+ "long": false,
+ "lek": true,
+ "title": "Kalendarz szczepień, cz. 1/5: obowiązkowe szczepienia dzieci i młodzieży (PSO 2027)",
+ "titleOrig": "Program Szczepień Ochronnych na rok 2027 – cz. I.A (szczepienia obowiązkowe dzieci i młodzieży, warianty 5w1 i 6w1), cz. III (zasady szczepień przeciw wybranym chorobom), cz. VII.A (skrócony kalendarz)",
+ "why": "Kalendarz szczepień to pewne pytania na LEK-u i codzienność w POZ: **co, kiedy i w jakim odstępie** dostaje dziecko od 1. doby do 19. roku życia. Tu jest cały obowiązkowy kalendarz z PSO 2027 w trzech wariantach (szczepionki „podstawowe”, **5w1** i **6w1**) oraz praktyczne zasady dla każdej szczepionki: BCG, WZW B, rotawirusy, DTP, IPV, Hib, pneumokoki i MMR.",
+ "scope": {
+  "full": true,
+  "text": "Pełna treść części I.A (kalendarz obowiązkowy i warianty A.1–A.2), części III.A–H, L i M (zasady szczepień poszczególnych chorób – wcześniaki, BCG, WZW B, rotawirusy, DTP, IPV, Hib, pneumokoki, MMR, szczepionka 6w1) i skróconego kalendarza VII.A – przepisana do nauki (tabele uporządkowane wg wieku, powtarzające się uwagi podane raz). Grupy ryzyka (cz. I.B) i szczepienia wyrównawcze – w części 3, dawki przypominające – w części 2."
+ },
+ "readerNotes": [
+  "To **PSO na rok 2027** – obowiązuje od 1 stycznia 2027 r. Kalendarz dzieci jest w zasadzie taki sam jak w PSO 2026; najważniejsze różnice: BCG „od 1. doby życia do wypisu ze szpitala” (w 2026: „w ciągu 24 godzin po urodzeniu”), wariant 6w1 w schemacie **2+1 nie jest już osobnym wariantem kalendarza** (tylko indywidualnie, np. dla dzieci zaczynających szczepienia za granicą – cz. III.M), a odroczenie pierwszej dawki WZW B ma ostrzejsze warunki (niżej).",
+  "Nazewnictwo w PSO jest niekonsekwentne: w tabeli I.A dawka MMR w 6. r.ż. to „pierwsze szczepienie przypominające”, a w cz. III.L – druga dawka szczepienia podstawowego. Na egzaminie bezpieczniej mówić „druga dawka MMR w 6. r.ż.”.",
+  "Termin 3. dawki DTP: tabela I.A podaje „6. miesiąc życia (po 8 tygodniach od drugiej dawki)”, a cz. III.E – „5.–6. miesiąc życia (po 6–8 tygodniach)”. To ten sam zakres, ale warto znać oba zapisy.",
+  "Wiek w PSO: „dziecko, które ukończyło 5 lat, jest w 6. roku życia” (cz. IV pkt 6). „W 14. roku życia” = po 13. urodzinach.",
+  "Odstępy w tabelach to minimalne odstępy z PSO; dokładny schemat danej szczepionki zawsze wg Charakterystyki Produktu Leczniczego (ChPL)."
+ ],
+ "source": {
+  "authors": "Główny Inspektor Sanitarny (Paweł Grzesiowski)",
+  "journal": "Dziennik Urzędowy Ministra Zdrowia",
+  "year": 2026,
+  "url": "https://dziennikmz.mz.gov.pl/GetActPdf.ashx?year=2026&book=0&position=77",
+  "citation": "Komunikat Głównego Inspektora Sanitarnego z dnia 28 października 2026 r. w sprawie Programu Szczepień Ochronnych na rok 2027. Dz. Urz. Min. Zdr. 2026, poz. 77 (ogłoszony 30.10.2026)."
+ },
+ "license": {
+  "name": "Dokument urzędowy – bez ochrony prawa autorskiego (art. 4 ustawy o prawie autorskim)",
+  "url": "https://dziennikmz.mz.gov.pl/GetActPdf.ashx?year=2026&book=0&position=77",
+  "changes": "Tekst PSO 2027 przepisany do nauki: tabele kalendarza uporządkowane według wieku, uwagi powtarzane przy każdej dawce podane raz, zasady z cz. III przy odpowiednich szczepionkach; dodano „Dlaczego warto”, „Czytaj krytycznie” (m.in. różnice względem PSO 2026), ściągę, wnioski, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Kogo dotyczy obowiązkowy kalendarz"
+  },
+  {
+   "t": "p",
+   "pl": "Szczepienia obowiązkowe dzieci i młodzieży z części I.A dotyczą **zarówno dzieci urodzonych w Polsce, jak i dzieci, które nie były szczepione według polskiego PSO, a przebywają w Polsce dłużej niż 3 miesiące**. PSO podaje kalendarz podstawowy (szczepionki kupowane przez ministra zdrowia: m.in. pełnokomórkowa DTP) oraz dwa warianty dla dzieci do 2 lat ze szczepionkami wysokoskojarzonymi: **5w1 (DTaP-IPV-Hib)** i **6w1 (DTaP-IPV-Hib-HBV)**. Obowiązkowe szczepienie może być wykonane inną szczepionką niż zakupiona przez ministra – wtedy jej koszt ponosi osoba szczepiona (cz. IV)."
+  },
+  {
+   "t": "p",
+   "pl": "Wiek liczymy tak: **dziecko, które ukończyło 5 lat, jest w 6. roku życia**. Szczepienia przewidziane na ten sam miesiąc lub rok życia można wykonać na jednej wizycie – w różne miejsca ciała, oddzielnymi strzykawkami i igłami (o liczbie szczepień na wizycie decyduje lekarz za zgodą rodziców). Szczepienia można rozpocząć po ukończeniu 6. tygodnia życia."
+  },
+  {
+   "t": "h",
+   "pl": "Kalendarz obowiązkowy – wariant podstawowy"
+  },
+  {
+   "t": "table",
+   "cap": "Szczepienia obowiązkowe dzieci i młodzieży – PSO 2027, cz. I.A",
+   "head": [
+    "Wiek",
+    "Szczepienie",
+    "Uwagi z PSO"
+   ],
+   "rows": [
+    [
+     "Od 1. doby życia do wypisu ze szpitala",
+     "BCG (gruźlica); WZW typu B – 1. dawka",
+     "BCG nie później niż do dnia wypisu. WZW B – w ciągu 24 h po urodzeniu, najlepiej w ciągu 12 h (cz. III.C)."
+    ],
+    [
+     "2. miesiąc (od ukończenia 6. tygodnia)",
+     "Rotawirusy – 1. dawka; WZW B – 2. dawka; DTP – 1. dawka; Hib – 1. dawka; pneumokoki (PCV) – 1. dawka",
+     "Rotawirusy w schemacie 2- lub 3-dawkowym zależnie od szczepionki. 2. dawka WZW B może być podana po 4 tygodniach od pierwszej."
+    ],
+    [
+     "4. miesiąc",
+     "Rotawirusy – 2. dawka (po 4 tyg. od 1.); IPV – 1. dawka (od ukończenia 12. tyg.); DTP – 2. dawka (od ukończenia 12. tyg., po 8 tyg. od 1.); Hib – 2. dawka; PCV – 2. dawka",
+     "–"
+    ],
+    [
+     "5.–6. miesiąc",
+     "Rotawirusy – 3. dawka (tylko schemat 3-dawkowy)",
+     "Po 4 tygodniach od 2. dawki."
+    ],
+    [
+     "6. miesiąc",
+     "DTP – 3. dawka (po 8 tyg. od 2.); Hib – 3. dawka; IPV – 2. dawka (po 8 tyg. od 1.)",
+     "–"
+    ],
+    [
+     "7. miesiąc",
+     "WZW B – 3. dawka",
+     "Po 5 miesiącach od 2. dawki."
+    ],
+    [
+     "13.–15. miesiąc",
+     "MMR (odra, świnka, różyczka) – 1. dawka; PCV – 3. dawka",
+     "MMR – szczepionka żywa atenuowana; o terminie decyduje lekarz. PCV od ukończenia 12. m.ż., co najmniej 6 miesięcy od 2. dawki."
+    ],
+    [
+     "16.–18. miesiąc",
+     "DTP – 4. dawka; Hib – 4. dawka; IPV – 3. dawka",
+     "–"
+    ],
+    [
+     "6. rok życia",
+     "DTaP – 1. szczepienie przypominające; IPV – przypominające; MMR – 2. dawka",
+     "Przebycie odry, świnki lub różyczki nie jest przeciwwskazaniem – o terminie decyduje lekarz."
+    ],
+    [
+     "14. rok życia",
+     "Tdap – 2. szczepienie przypominające",
+     "Szczepionka ze zmniejszoną zawartością komponentu błoniczego i krztuścowego."
+    ],
+    [
+     "19. rok życia",
+     "Td – 3. szczepienie przypominające",
+     "Tylko błonica i tężec."
+    ]
+   ],
+   "note": "Szczepienie przeciw ospie wietrznej jest obowiązkowe tylko dla dzieci z grup ryzyka (cz. I.B – zob. część 3)."
+  },
+  {
+   "t": "p",
+   "pl": "**Krztusiec – która szczepionka.** U dzieci z przeciwwskazaniami do szczepienia szczepionką pełnokomórkową (DTP) oraz u dzieci **urodzonych przed ukończeniem 37. tygodnia ciąży lub z masą urodzeniową poniżej 2500 g** stosuje się szczepionkę z bezkomórkowym komponentem krztuśca (DTaP). U dzieci z przeciwwskazaniami do szczepienia przeciw krztuścowi w ogóle – szczepionkę błoniczo-tężcową (DT; w 14. r.ż. – Td)."
+  },
+  {
+   "t": "h",
+   "pl": "Wariant ze szczepionką 5w1 (DTaP-IPV-Hib)"
+  },
+  {
+   "t": "table",
+   "cap": "Wariant A.1 – dzieci do 2 lat, szczepionka 5w1",
+   "head": [
+    "Wiek",
+    "Szczepienie"
+   ],
+   "rows": [
+    [
+     "Od 1. doby do wypisu",
+     "BCG; WZW B – 1. dawka (schemat 3-dawkowy)"
+    ],
+    [
+     "2. miesiąc (od ukończenia 6. tyg.)",
+     "Rotawirusy – 1. dawka; WZW B – 2. dawka (może być po 4 tyg. od 1.); 5w1 – 1. dawka; PCV – 1. dawka"
+    ],
+    [
+     "4. miesiąc",
+     "Rotawirusy – 2. dawka (po 4 tyg.); 5w1 – 2. dawka (od ukończenia 12. tyg.); PCV – 2. dawka (od ukończenia 12. tyg., po 8 tyg. od 1.)"
+    ],
+    [
+     "5.–6. miesiąc",
+     "Rotawirusy – 3. dawka (schemat 3-dawkowy, po 4 tyg. od 2.)"
+    ],
+    [
+     "6.–7. miesiąc (od ukończenia 5. m.ż.)",
+     "WZW B – 3. dawka; 5w1 – 3. dawka"
+    ],
+    [
+     "13.–15. miesiąc (od ukończenia 12. m.ż.)",
+     "MMR – 1. dawka; PCV – 3. dawka (co najmniej 6 mies. od 2.)"
+    ],
+    [
+     "16.–18. miesiąc (od ukończenia 15. m.ż.)",
+     "5w1 – 4. dawka"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Przy szczepionce 5w1 poliomyelitis szczepi się w schemacie 4-dawkowym (zgodnie z ChPL), a nie jak w wariancie podstawowym – 3 dawki w 1.–2. roku życia (cz. III.F). Dalej (6., 14., 19. r.ż.) – jak w kalendarzu podstawowym."
+  },
+  {
+   "t": "h",
+   "pl": "Wariant ze szczepionką 6w1 (DTaP-IPV-Hib-HBV)"
+  },
+  {
+   "t": "table",
+   "cap": "Wariant A.2 – dzieci do 2 lat, szczepionka 6w1",
+   "head": [
+    "Wiek",
+    "Szczepienie"
+   ],
+   "rows": [
+    [
+     "Od 1. doby do wypisu",
+     "BCG; WZW B – 1 dawka w 1. dobie (cz. III.C)"
+    ],
+    [
+     "2. miesiąc (od ukończenia 6. tyg.)",
+     "Rotawirusy – 1. dawka; 6w1 – 1. dawka; PCV – 1. dawka"
+    ],
+    [
+     "3. miesiąc (po 4 tyg. od 1. dawki)",
+     "Rotawirusy – 2. dawka"
+    ],
+    [
+     "4. miesiąc (od ukończenia 12. tyg.)",
+     "6w1 – 2. dawka; PCV – 2. dawka (po 8 tyg. od 1.); rotawirusy – 3. dawka (schemat 3-dawkowy, po 4 tyg. od 2.)"
+    ],
+    [
+     "5.–6. miesiąc (od ukończenia 4. m.ż.)",
+     "6w1 – 3. dawka"
+    ],
+    [
+     "13.–15. miesiąc (od ukończenia 12. m.ż.)",
+     "MMR – 1. dawka; PCV – 3. dawka (co najmniej 6 mies. od 2.)"
+    ],
+    [
+     "16.–18. miesiąc (od ukończenia 15. m.ż., co najmniej 6 mies. od ostatniej dawki)",
+     "6w1 – 4. dawka"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Szczepionkę 6w1 podaje się według dwóch schematów (cz. III.M). **Schemat podstawowy 3+1**: trzy dawki w odstępach co najmniej 1 miesiąca, zwykle od ukończenia 6. tygodnia życia, kolejne najczęściej w 4. i 5.–6. miesiącu; dawka uzupełniająca co najmniej 6 miesięcy po trzeciej, najczęściej w 16.–18. miesiącu. **Schemat skrócony 2+1** – tylko w indywidualnych przypadkach dzieci, które zaczęły szczepienia w innym schemacie (np. w innym kraju), na podstawie decyzji lekarza: 1. dawka po ukończeniu 6. tygodnia, 2. najwcześniej po 8 tygodniach (zwykle w 3. lub 4. miesiącu), dawka uzupełniająca co najmniej 6 miesięcy po ostatniej, najlepiej między 11. a 18. miesiącem."
+  },
+  {
+   "t": "h",
+   "pl": "Dzieci urodzone przedwcześnie"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Wcześniaki szczepimy według **wieku chronologicznego**, tj. liczonego od dnia urodzenia.",
+    "U dzieci urodzonych **poniżej 32. tygodnia ciąży** można wykonać pierwsze szczepienia (BCG, WZW B, DTaP, IPV, Hib, PCV, ROTA) w trakcie hospitalizacji, jeśli pozwala na to stan kliniczny.",
+    "BCG u wcześniaka – po osiągnięciu **stabilnej masy ciała powyżej 2000 g**.",
+    "WZW B przy masie urodzeniowej **poniżej 2000 g** – schemat 4-dawkowy: **0; 1; 2; 12 miesięcy** (łącznie 4 dawki).",
+    "Krztusiec: dzieci urodzone przed 37. tygodniem lub z masą < 2500 g – szczepionka bezkomórkowa (DTaP).",
+    "Pneumokoki: wcześniaki urodzone przed 37. tygodniem (i dzieci z grup ryzyka zaczynające w 1. półroczu) – **schemat 4-dawkowy**: 3 dawki w 1. roku życia + 4. dawka w 2. roku życia, co najmniej 6 miesięcy po 3."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Gruźlica (BCG)"
+  },
+  {
+   "t": "ol",
+   "pl": [
+    "Szczepienie po dokładnej ocenie stanu zdrowia dziecka, żeby wykluczyć choroby, w których BCG jest przeciwwskazane.",
+    "Dzieci matek leczonych w ciąży immunosupresyjnie (w tym biologicznie) – decyzja zależy od rodzaju leczenia, po konsultacji specjalistycznej.",
+    "Gdy w rodzinie rozpoznano **ciężki złożony niedobór odporności (SCID)** – odroczyć BCG do czasu wykluczenia zespołu.",
+    "U noworodka z ujemnym wywiadem rodzinnym pobranie krwi do badania przesiewowego w kierunku SCID **nie jest** przeciwwskazaniem do BCG.",
+    "Minimum 2 tygodnie odstępu między BCG a terapią genową łączoną z kortykosteroidami.",
+    "Po szczepieniach na oddziale noworodkowym – zapewnić czas na obserwację przed wypisem.",
+    "BCG **nie musi** być wykonywane jednocześnie ze szczepieniem przeciw WZW B.",
+    "Noworodki matek zakażonych HIV – BCG po konsultacji; decyduje specjalista chorób zakaźnych lub lekarz poradni specjalistycznej.",
+    "Zaległe BCG – patrz część 3 (szczepienia wyrównawcze)."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Wirusowe zapalenie wątroby typu B"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Schemat podstawowy noworodków i niemowląt: **0; 1; 6 miesięcy**. 1. dawka w ciągu 24 godzin po urodzeniu (najlepiej w ciągu 12 godzin), 2. dawka po 4–6 tygodniach, 3. dawka po 6 miesiącach od pierwszej.",
+    "Masa urodzeniowa < 2000 g – 0; 1; 2; 12 miesięcy (4 dawki).",
+    "Gdy planowana jest szczepionka 6w1 – zaleca się 1 dawkę szczepionki przeciw WZW B w 1. dobie życia.",
+    "Noworodki o podwyższonym ryzyku zakażenia HBV, szczególnie dzieci kobiet z **aktywnym zakażeniem HBV**: **1 dawka immunoglobuliny HBIG + 1 dawka szczepionki w ciągu pierwszych 12 godzin życia**, potem schemat 4-dawkowy wg ChPL.",
+    "Wyjątek: w indywidualnych przypadkach lekarz może przesunąć początek szczepienia na 2. miesiąc życia – tylko u dzieci urodzonych o czasie, z masą > 2000 g, gdy matka jest w pełni zaszczepiona przeciw WZW B, ma ujemny HBsAg w aktualnej ciąży i w badaniu z aktualnej ciąży stężenie przeciwciał anty-HBs > 100 U/l."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Rotawirusy"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Schemat 2- lub 3-dawkowy zależnie od szczepionki; szczepionka **doustna**.",
+    "1. dawka od ukończenia **6. tygodnia** życia, nie później niż przed ukończeniem **12. tygodnia**; wyjątkowo do końca 14. tygodnia (14 tygodni + 6 dni).",
+    "Schemat 3-dawkowy – zakończyć przed ukończeniem 20.–22. tygodnia życia; w razie konieczności 3. dawka przed 32. tygodniem.",
+    "Schemat 2-dawkowy – najlepiej zakończyć przed 16. tygodniem, najpóźniej przed 24. tygodniem życia.",
+    "Minimalny odstęp między dawkami – **4 tygodnie**. Między BCG a szczepionką przeciw rotawirusom nie jest wymagany odstęp 4 tygodni; można ją podawać jednocześnie z innymi szczepionkami.",
+    "Przeciwwskazane u dzieci z **ciężkim niedoborem odporności**. Można rozważyć u dzieci matek leczonych w ciąży lekami biologicznymi.",
+    "Zmiana preparatu: jeśli jakakolwiek dawka była preparatem 3-dawkowym, łącznie podaje się **3 dawki** (brakujące można uzupełnić preparatem 2-dawkowym); termin zakończenia – zgodnie z ChPL preparatu użytego do dokończenia."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Błonica, tężec, krztusiec"
+  },
+  {
+   "t": "p",
+   "pl": "Szczepienie podstawowe: DTP lub DTaP **trzykrotnie w odstępach 6–8 tygodni** (2. miesiąc – po szczepieniu BCG i WZW B; 4. miesiąc; 5.–6. miesiąc) oraz **4. dawka (uzupełniająca) w 16.–18. miesiącu**. Przy trwałych przeciwwskazaniach do szczepionki pełnokomórkowej, u wcześniaków (< 37. tyg.) i dzieci z masą urodzeniową < 2500 g – DTaP według tego samego schematu. Przy przeciwwskazaniu do szczepienia przeciw krztuścowi – DT **po ukończeniu 12. miesiąca życia w schemacie 3-dawkowym**. Zamiast tego można stosować szczepionki 5w1 lub 6w1."
+  },
+  {
+   "t": "h",
+   "pl": "Poliomyelitis i Haemophilus influenzae typu b"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "**IPV**: 1. dawka w 4. miesiącu, 2. po 6–8 tygodniach, 3. (uzupełniająca) w 16.–18. miesiącu, przypominająca w 6. roku życia. Ze szczepionką 5w1 – schemat 4-dawkowy wg ChPL.",
+    "**Hib**: pełny schemat to 3 dawki w odstępach 6–8 tygodni w 1. roku życia + 4. dawka (uzupełniająca) w 2. roku życia, jeśli ChPL nie wskazuje inaczej. Szczepienie rozpoczynane później – zob. część 3."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Pneumokoki (Streptococcus pneumoniae)"
+  },
+  {
+   "t": "p",
+   "pl": "Szczepienie obowiązkowe kalendarzowe w 1.–2. roku życia: w populacji ogólnej 3 dawki (2. miesiąc, 4. miesiąc po 8 tygodniach, 13.–15. miesiąc – co najmniej 6 miesięcy po 2. dawce). Wcześniaki i dzieci z grup ryzyka zaczynające w 1. półroczu – **3+1** (4. dawka w 2. roku życia, co najmniej 6 miesięcy po 3.). Dzieci nieszczepione w terminie – szczepienie wyrównawcze jak najszybciej (obowiązkowe do ukończenia 5. roku życia)."
+  },
+  {
+   "t": "h",
+   "pl": "Odra, świnka, różyczka (MMR)"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Dwie dawki: **13.–15. miesiąc** i **6. rok życia**. Szczepionka żywa atenuowana.",
+    "Dzieci po 2 dawkach MMR nie wymagają trzeciej.",
+    "Przebycie odry, świnki lub różyczki w wywiadzie **nie jest przeciwwskazaniem**. Szczepić po ustąpieniu ostrych objawów i poprawie stanu ogólnego.",
+    "Wcześniejsze szczepienie samą szczepionką przeciw odrze nie jest przeciwwskazaniem do MMR.",
+    "Nie szczepić **4 tygodnie przed planowaną ciążą i w ciąży** – ze względu na teoretyczną możliwość zespołu wad wrodzonych wywołanych szczepionkowym, żywym atenuowanym szczepem wirusa różyczki."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Skrócony kalendarz (PSO, cz. VII.A)"
+  },
+  {
+   "t": "table",
+   "cap": "Ściąga – szczepienia obowiązkowe 2027",
+   "head": [
+    "Wiek",
+    "Co podajemy"
+   ],
+   "rows": [
+    [
+     "24 h (1. doba)",
+     "BCG, HBV"
+    ],
+    [
+     "2. m.ż.",
+     "HBV, RV, DTP, Hib, PCV"
+    ],
+    [
+     "4. m.ż.",
+     "RV, DTP, IPV, Hib, PCV"
+    ],
+    [
+     "5.–6. m.ż.",
+     "RV (3. dawka – tylko schemat 3-dawkowy)"
+    ],
+    [
+     "6. m.ż.",
+     "DTP, IPV, Hib"
+    ],
+    [
+     "7. m.ż.",
+     "HBV"
+    ],
+    [
+     "13.–15. m.ż.",
+     "MMR, PCV"
+    ],
+    [
+     "16.–18. m.ż.",
+     "DTP, IPV, Hib"
+    ],
+    [
+     "6. r.ż.",
+     "DTaP, IPV, MMR"
+    ],
+    [
+     "14. r.ż.",
+     "Tdap"
+    ],
+    [
+     "19. r.ż.",
+     "Td"
+    ]
+   ],
+   "note": "Ściąga złożona z tabeli I.A (szczegółowe terminy i odstępy – wyżej). Ospa wietrzna – obowiązkowo tylko w grupach z cz. I.B."
+  }
+ ],
+ "keyPoints": [
+  "Noworodek: **BCG** (od 1. doby do wypisu) i **WZW B** (w ciągu 24 h, najlepiej 12 h).",
+  "2. miesiąc (od 6. tygodnia): RV, WZW B, DTP, Hib, PCV; 4. miesiąc: RV, IPV, DTP, Hib, PCV; 6. miesiąc: DTP, Hib, IPV; 7. miesiąc: WZW B.",
+  "13.–15. miesiąc: **MMR** i PCV; 16.–18. miesiąc: DTP, Hib, IPV (dawki uzupełniające).",
+  "Przypominające: **6. r.ż.** DTaP + IPV + MMR (2. dawka), **14. r.ż.** Tdap, **19. r.ż.** Td.",
+  "DTaP zamiast DTP: przeciwwskazania do pełnokomórkowej, wcześniak < 37. tyg., masa < 2500 g; brak możliwości szczepienia przeciw krztuścowi → DT.",
+  "Rotawirusy: 1. dawka 6.–12. tydzień (wyjątkowo do 14+6), odstęp ≥ 4 tygodnie; przeciwwskazane w ciężkim niedoborze odporności.",
+  "Wcześniaki – wiek chronologiczny; BCG po masie > 2000 g; WZW B przy < 2000 g: 0-1-2-12; PCV 3+1."
+ ],
+ "practice": [
+  "Przy pierwszej wizycie szczepiennej (6.–8. tydzień) sprawdź w dokumentacji BCG i WZW B z oddziału noworodkowego.",
+  "Rotawirusy nie mają „szczepienia wyrównawczego” po terminie – pierwszą dawkę trzeba zdążyć podać przed 12. (najpóźniej 15.) tygodniem.",
+  "Dziecko z zagranicy przebywające w Polsce > 3 miesiące jest objęte obowiązkowym kalendarzem – ułóż indywidualny plan (część 3).",
+  "MMR przy kwalifikacji: przebyta odra czy świnka w wywiadzie nie jest przeciwwskazaniem; u nastolatki/kobiety zapytaj o plany ciąży (4 tygodnie).",
+  "Kilka szczepionek na jednej wizycie jest dozwolone – w różne miejsca ciała, oddzielnymi strzykawkami."
+ ],
+ "safety": [
+  "Szczepionki żywe (BCG, MMR, ospa, rotawirusy) – przeciwwskazane w ciężkim niedoborze odporności; przy SCID w rodzinie odrocz BCG.",
+  "MMR: nie w ciąży i nie 4 tygodnie przed planowaną ciążą.",
+  "Dawkowanie i dokładny schemat każdej szczepionki – zawsze wg ChPL konkretnego preparatu."
+ ],
+ "quiz": [
+  {
+   "q": "Matka noworodka ma aktywne zakażenie HBV. Jakie postępowanie zaleca PSO 2027?",
+   "options": [
+    "HBIG i szczepionka w ciągu 12 h, dalej 4 dawki",
+    "Szczepionka w ciągu 24 h, HBIG po wyniku HBsAg",
+    "HBIG w ciągu 24 h, szczepienie od 2. miesiąca",
+    "Szczepionka w ciągu 12 h, dalej schemat 0-1-6"
+   ],
+   "correct": 0,
+   "explain": "PSO (cz. III.C) zaleca u noworodków kobiet z aktywnym zakażeniem HBV 1 dawkę HBIG i 1 dawkę szczepionki w ciągu pierwszych 12 godzin życia, a dalej schemat 4-dawkowy zgodnie z ChPL."
+  },
+  {
+   "q": "Do którego momentu można najpóźniej (wyjątkowo) podać pierwszą dawkę szczepionki przeciw rotawirusom?",
+   "options": [
+    "Do ukończenia 12. tygodnia życia",
+    "Do ukończenia 16. tygodnia życia",
+    "Do ukończenia 24. tygodnia życia",
+    "Do końca 14. tygodnia (14 tyg. + 6 dni)"
+   ],
+   "correct": 3,
+   "explain": "Pierwszą dawkę podaje się od ukończenia 6. tygodnia, nie później niż przed ukończeniem 12. tygodnia; wyjątkowo do zakończenia 14. tygodnia (14 tygodni + 6 dni). 16. i 24. tydzień to terminy zakończenia schematu 2-dawkowego."
+  },
+  {
+   "q": "Chłopiec urodzony w 35. tygodniu ciąży z masą 2400 g, bez przeciwwskazań. Jaką szczepionkę przeciw krztuścowi stosuje się w szczepieniu podstawowym?",
+   "options": [
+    "Pełnokomórkową DTP, jak w populacji ogólnej",
+    "Bezkomórkową DTaP lub skojarzoną 5w1/6w1",
+    "Błoniczo-tężcową DT bez krztuśca",
+    "Tdap ze zmniejszoną dawką antygenów"
+   ],
+   "correct": 1,
+   "explain": "U dzieci urodzonych przed ukończeniem 37. tygodnia ciąży lub z masą urodzeniową poniżej 2500 g stosuje się szczepionkę z bezkomórkowym komponentem krztuśca (DTaP; alternatywnie szczepionki wysokoskojarzone). DT – tylko przy przeciwwskazaniu do szczepienia przeciw krztuścowi."
+  },
+  {
+   "q": "Które szczepienia przewiduje obowiązkowy kalendarz w 14. roku życia?",
+   "options": [
+    "Td i druga dawka MMR",
+    "Tdap i dawka przypominająca IPV",
+    "Tdap jako drugie szczepienie przypominające",
+    "Td jako trzecie szczepienie przypominające"
+   ],
+   "correct": 2,
+   "explain": "W 14. r.ż. podaje się Tdap (drugie szczepienie przypominające przeciw błonicy, tężcowi i krztuścowi). IPV i 2. dawka MMR są w 6. r.ż., a Td (trzecie przypominające) – w 19. r.ż."
+  },
+  {
+   "q": "Wcześniak urodzony w 30. tygodniu, obecnie 1800 g, stabilny. Które stwierdzenie jest zgodne z PSO?",
+   "options": [
+    "Szczepienia wg wieku skorygowanego, BCG od 2 kg",
+    "WZW B wg schematu 0-1-6, BCG przy wypisie",
+    "Szczepienia dopiero po wypisie, wg wieku chronologicznego",
+    "Szczepienia wg wieku chronologicznego, BCG po > 2000 g"
+   ],
+   "correct": 3,
+   "explain": "Wcześniaki szczepi się wg wieku chronologicznego (od dnia urodzenia); poniżej 32. tygodnia pierwsze szczepienia można wykonać w trakcie hospitalizacji. BCG – po osiągnięciu stabilnej masy powyżej 2000 g, a WZW B przy masie urodzeniowej < 2000 g w schemacie 0-1-2-12."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Co dostaje noworodek przed wypisem (PSO 2027)?",
+   "back": "BCG (od 1. doby do wypisu) i 1. dawkę WZW B (w ciągu 24 h, najlepiej 12 h)."
+  },
+  {
+   "front": "Szczepienia w 6. roku życia?",
+   "back": "DTaP (1. przypominająca), IPV (przypominająca), MMR (2. dawka)."
+  },
+  {
+   "front": "14. i 19. rok życia – co podajemy?",
+   "back": "14. r.ż.: Tdap; 19. r.ż.: Td."
+  },
+  {
+   "front": "Kiedy DTaP zamiast pełnokomórkowej DTP?",
+   "back": "Przeciwwskazania do szczepionki pełnokomórkowej, urodzenie < 37. tyg. ciąży, masa urodzeniowa < 2500 g."
+  },
+  {
+   "front": "Rotawirusy – okno na 1. dawkę i minimalny odstęp?",
+   "back": "Od 6. do 12. tygodnia (wyjątkowo do 14 tyg. + 6 dni); odstęp między dawkami ≥ 4 tygodnie."
+  },
+  {
+   "front": "WZW B u dziecka z masą urodzeniową < 2000 g?",
+   "back": "Schemat 4-dawkowy: 0; 1; 2; 12 miesięcy."
+  },
+  {
+   "front": "Dlaczego nie MMR w ciąży?",
+   "back": "Teoretyczne ryzyko zespołu wad wrodzonych od żywego, atenuowanego szczepu wirusa różyczki; nie szczepić też 4 tygodnie przed planowaną ciążą."
+  },
+  {
+   "front": "Szczepionka 6w1 – schemat 3+1 i 2+1?",
+   "back": "3+1: 3 dawki co ≥ 1 mies. + dawka uzupełniająca ≥ 6 mies. po 3. (16.–18. m.). 2+1: tylko indywidualnie (np. dzieci z zagranicy)."
+  }
+ ]
+}

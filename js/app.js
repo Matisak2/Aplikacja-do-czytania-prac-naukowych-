@@ -12,7 +12,7 @@ import {todayKeys, parse, STEPS} from './review.js';
 const app = $('#app');
 let cloud = null; /* js/cloud.js once loaded (Firebase); null = this phone only */
 let view = 'home';
-const VERSION = 'v12';
+const VERSION = 'v13';
 
 /* ---------- look (theme, text size, font) ---------- */
 /* 🌙 „Auto” follows the phone (dark at night when the phone switches) */
@@ -309,12 +309,14 @@ async function viewArticle(id) {
   const src = a.source || {};
   const links = [src.doi && `<a href="https://doi.org/${esc(src.doi)}" target="_blank" rel="noopener">DOI</a>`,
     src.pmcid && `<a href="https://pmc.ncbi.nlm.nih.gov/articles/${esc(src.pmcid)}/" target="_blank" rel="noopener">PMC (oryginał)</a>`,
-    src.pmid && `<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(src.pmid)}/" target="_blank" rel="noopener">PubMed</a>`].filter(Boolean).join(' · ');
+    src.pmid && `<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(src.pmid)}/" target="_blank" rel="noopener">PubMed</a>`,
+    src.url && `<a href="${esc(src.url)}" target="_blank" rel="noopener">Dokument źródłowy</a>`].filter(Boolean).join(' · ');
   const notes = (a.readerNotes || []).length
     ? `<section class="note warn"><b class="h">🧐 Czytaj krytycznie</b><ul>${a.readerNotes.map(x => `<li>${rich(x)}</li>`).join('')}</ul></section>` : '';
   const hasMore = a.blocks.some(b => b.t === 'more');
   const orig = src.pmcid ? `https://pmc.ncbi.nlm.nih.gov/articles/${src.pmcid}/` : src.doi ? `https://doi.org/${src.doi}` : '';
-  const origBtn = orig ? `<a class="btn soft orig" href="${esc(orig)}" target="_blank" rel="noopener">🔗 Oryginał po angielsku${src.pmcid ? ' (PMC)' : ''}</a>` : '';
+  const origBtn = orig ? `<a class="btn soft orig" href="${esc(orig)}" target="_blank" rel="noopener">🔗 Oryginał po angielsku${src.pmcid ? ' (PMC)' : ''}</a>`
+    : src.url ? `<a class="btn soft orig" href="${esc(src.url)}" target="_blank" rel="noopener">📄 Dokument źródłowy (PDF)</a>` : '';
   const scope = a.scope && (!a.scope.full || hasMore) ? `<section class="note info"><b class="h">${a.scope.full ? '📖 Pełne tłumaczenie' : '✂️ Skrót artykułu'}</b>`
     + `${rich(a.scope.text)}${hasMore ? `<p class="mini" style="margin:6px 0 0">Rozdziały oznaczone „W skrócie” to skondensowane omówienie – `
       + `przycisk „📖 Cały rozdział” pokazuje pełne tłumaczenie. Cała praca: ok. ${a.minutesFull || a.minutes} min.</p>` : ''}</section>` : '';

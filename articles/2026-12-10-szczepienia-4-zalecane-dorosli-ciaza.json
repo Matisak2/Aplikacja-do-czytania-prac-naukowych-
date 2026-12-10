@@ -1,0 +1,374 @@
+{
+ "id": "2026-12-10-szczepienia-4-zalecane-dorosli-ciaza",
+ "date": "2026-12-10",
+ "kind": "podstawy",
+ "domain": "poz",
+ "extra": "szczepienia",
+ "minutes": 8,
+ "long": false,
+ "lek": true,
+ "title": "Kalendarz szczepień, cz. 4/5: szczepienia zalecane – dzieci, dorośli, kobiety w ciąży i pracownicy medyczni",
+ "titleOrig": "Program Szczepień Ochronnych na rok 2027 – cz. II.A–E, H, I (szczepienia zalecane oraz inne formy immunoprofilaktyki), cz. VII.B–C (skrócone kalendarze szczepień zalecanych)",
+ "why": "Szczepienia zalecane to w POZ codzienne pytania: **komu grypę, komu pneumokoki (PCV20/PCV21 czy PCV13 + PPSV23), od kiedy RSV i półpasiec, co w ciąży i w jakim tygodniu**. PSO 2027 rozszerzył zalecenia dla RSV i półpaśca na **wszystkich od 50. roku życia** – warto to znać od stycznia.",
+ "scope": {
+  "full": false,
+  "text": "Części II.A (dzieci i młodzież), II.B (dorośli), II.C (kobiety w ciąży), II.D (zawody medyczne), II.E (inne grupy pracowników), II.H (bierna profilaktyka RSV), II.I (podróże) i skrócone kalendarze VII.B–C przepisane do nauki. Wszystkie szczepienia, terminy i schematy są podane; najdłuższe listy wskazań (np. grupy zawodowe przy grypie, lista placówek) są lekko skrócone – całość w dokumencie źródłowym (PDF). Szczepienia poekspozycyjne – w części 5."
+ },
+ "readerNotes": [
+  "**Zmiany względem PSO 2026**: RSV u dorosłych – w 2026 zalecane od 60 lat i 50–59 lat z grup ryzyka, w 2027 **od 18 lat z grup ryzyka i wszystkim od ukończenia 50 lat**; RSV w ciąży – w 2027 **24.–36. tydzień, optymalnie 32.–36.**; półpasiec – skrócony kalendarz 2026 podawał „2 dawki u osób z grup ryzyka”, w 2027 – grupy ryzyka od 18 lat i **wszyscy od ukończenia 50 lat**; w podróżach doszło szczepienie przeciw chikungunya.",
+  "Pneumokoki: PSO nazywa grupę wiekową raz „powyżej 50. roku życia”, a w uwagach „w wieku 50 lat i starszych”.",
+  "Szczepienia zalecane są zwykle płatne lub refundowane na odrębnych zasadach (wykaz MZ) – PSO o tym nie przesądza (np. HPV: „warunki refundacji określają przepisy odrębne”).",
+  "Ospa wietrzna – niespójność w PSO: skrócony kalendarz (VII.B) podaje „2 dawki w odstępie co najmniej 3 miesięcy”, a cz. III.J – 3 miesiące tylko przy 1. dawce w 9.–11. miesiącu; po 12. miesiącu 2. dawka najwcześniej po 6 tygodniach (nigdy < 4 tygodni). Rozstrzyga ChPL preparatu.",
+  "Grypa u dzieci: w skróconym kalendarzu – pierwsze szczepienie w życiu do 8 lat: 2 dawki w odstępie 4 tygodni."
+ ],
+ "source": {
+  "authors": "Główny Inspektor Sanitarny (Paweł Grzesiowski)",
+  "journal": "Dziennik Urzędowy Ministra Zdrowia",
+  "year": 2026,
+  "url": "https://dziennikmz.mz.gov.pl/GetActPdf.ashx?year=2026&book=0&position=77",
+  "citation": "Komunikat Głównego Inspektora Sanitarnego z dnia 28 października 2026 r. w sprawie Programu Szczepień Ochronnych na rok 2027. Dz. Urz. Min. Zdr. 2026, poz. 77 (ogłoszony 30.10.2026)."
+ },
+ "license": {
+  "name": "Dokument urzędowy – bez ochrony prawa autorskiego (art. 4 ustawy o prawie autorskim)",
+  "url": "https://dziennikmz.mz.gov.pl/GetActPdf.ashx?year=2026&book=0&position=77",
+  "changes": "Tekst części II (A–E, H, I) i skróconych kalendarzy VII.B–C przepisany do nauki: listy wskazań zebrane w tabele, część II.E (pracownicy) streszczona akapitem; dodano „Czytaj krytycznie” (różnice względem PSO 2026), wnioski, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Dzieci i młodzież (cz. II.A, VII.B)"
+  },
+  {
+   "t": "table",
+   "cap": "Szczepienia zalecane dzieciom i młodzieży",
+   "head": [
+    "Szczepienie",
+    "Komu / kiedy",
+    "Uwagi"
+   ],
+   "rows": [
+    [
+     "COVID-19",
+     "Od ukończenia 6. miesiąca do 18. roku życia",
+     "Zgodnie z komunikatami MZ"
+    ],
+    [
+     "Grypa",
+     "Od ukończenia 6. miesiąca; zdrowe dzieci 6 mies.–18 lat (**szczególnie 6–60 miesięcy**), kokon wokół niemowląt < 6 mies., osób starszych i przewlekle chorych; dzieci przewlekle chore, z niedoborami odporności, po przeszczepach, z wadami serca, leczone przewlekle salicylanami",
+     "1 dawka co sezon; pierwsze szczepienie do 8 lat – 2 dawki co 4 tygodnie"
+    ],
+    [
+     "Meningokoki (MenB, MenACWY)",
+     "Niemowlęta od ukończenia 6. lub 8. tygodnia (zależnie od szczepionki); dzieci z kontaktu z chorym, w zbiorowiskach (żłobki, przedszkola, domy studenckie, internaty); niedobory odporności, asplenia, HIV, leczeni ekulizumabem; nastolatki szczególnie narażone",
+     "Schemat zależnie od wieku; szczepienie nie jest elementem postępowania poekspozycyjnego"
+    ],
+    [
+     "KZM",
+     "Osoby często aktywne na zewnątrz (np. rodziny z małymi dziećmi), turyści, uczestnicy obozów i kolonii",
+     "3 dawki + przypominająca co 3–5 lat"
+    ],
+    [
+     "WZW typu A",
+     "Dzieci w wieku przedszkolnym i szkolnym, młodzież – które nie chorowały; grupy ryzyka",
+     "2 dawki co 6–12 miesięcy"
+    ],
+    [
+     "HPV",
+     "**Po ukończeniu 9. do ukończenia 14. roku życia** – 2 dawki (odstęp 6–12 miesięcy); rozpoczęte przed 14. urodzinami można bezpłatnie dokończyć później",
+     "Od 15 lat – 3 dawki"
+    ],
+    [
+     "Ospa wietrzna",
+     "Osoby, które nie chorowały i nie były szczepione",
+     "2 dawki w odstępie co najmniej 3 miesięcy (wg skróconego kalendarza)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**Bierna profilaktyka RSV (cz. II.H)**: przeciwciała monoklonalne zaleca się **noworodkom i niemowlętom w ich pierwszym sezonie RSV** oraz dzieciom do 2 lat szczególnie narażonym na ciężki przebieg zakażenia RSV."
+  },
+  {
+   "t": "h",
+   "pl": "Dorośli (cz. II.B, VII.C)"
+  },
+  {
+   "t": "table",
+   "cap": "Szczepienia zalecane dorosłym – najważniejsze grupy",
+   "head": [
+    "Szczepienie",
+    "Komu",
+    "Schemat"
+   ],
+   "rows": [
+    [
+     "COVID-19",
+     "Wszystkim dorosłym, szczególnie z grup ryzyka",
+     "Wg komunikatów MZ"
+    ],
+    [
+     "Grypa",
+     "**> 50 lat (szczególnie ≥ 65)**; kokon; uczniowie i studenci kierunków medycznych, pracownicy ochrony zdrowia, szkół, handlu, transportu, służby mundurowe; pensjonariusze DPS, ZOL itp.; pracownicy ferm drobiu i zwierząt futerkowych; przewlekle chorzy, po przeszczepach, z obniżoną odpornością; **kobiety w ciąży i planujące ciążę**",
+     "1 dawka w sezonie; ≥ 60 lat – szczepionka wysokodawkowa albo standardowa"
+    ],
+    [
+     "RSV",
+     "**Od 18 lat ze zwiększonym ryzykiem**, **wszyscy od ukończenia 50 lat**, kobiety w ciąży (ochrona noworodka)",
+     "1 dawka; brak danych o kolejnych"
+    ],
+    [
+     "Pneumokoki",
+     "**> 50 lat (szczególnie ≥ 65)**; przewlekłe choroby serca, płuc, wątroby (w tym marskość), nerek, cukrzyca; wyciek PMR, implant ślimakowy; asplenia, sferocytoza; niedobory odporności (HIV, białaczka, ch. Hodgkina, szpiczak, przewlekła steroidoterapia); **alkoholizm, palenie papierosów**",
+     "Grupy ryzyka: PCV13 + PPSV23 (≥ 8 tyg.); ≥ 50 lat: PCV13 + PPSV23 (≥ 1 rok); albo 1× PCV20/PCV21"
+    ],
+    [
+     "Meningokoki",
+     "Niedobory odporności, asplenia, HIV, nowotwór, ekulizumab, po przeszczepie szpiku; dorośli, szczególnie > 65 lat",
+     "MenB – 2 dawki, MenACWY – 1 dawka"
+    ],
+    [
+     "Hib",
+     "Zaburzenia odporności – wg indywidualnych wskazań",
+     "–"
+    ],
+    [
+     "Błonica, tężec, krztuściec",
+     "Wszyscy dorośli; szczególnie personel medyczny, otoczenie niemowląt < 12 mies., kobiety w ciąży, starsi narażeni zawodowo",
+     "1 dawka Tdap / Tdap-IPV albo Td **co 10 lat**"
+    ],
+    [
+     "WZW typu B",
+     "Niezaszczepieni narażeni (tryb życia, praca, kontakty seksualne), przewlekle chorzy (cukrzyca, niewydolność nerek, immunosupresja), przed operacjami, starsi, przed leczeniem immunosupresyjnym",
+     "3 dawki u wcześniej nieszczepionych"
+    ],
+    [
+     "WZW typu A",
+     "Produkcja i dystrybucja żywności, gospodarka odpadami i nieczystościami, pracownicy medyczni (zakaźne, gastroenterologia, pediatria), grupy ryzyka",
+     "2 dawki u wcześniej nieszczepionych"
+    ],
+    [
+     "MMR",
+     "Nieuodpornieni, nieszczepieni, którzy nie chorowali – szczególnie kobiety w wieku rozrodczym pracujące z dziećmi, studenci kierunków medycznych, pracownicy ochrony zdrowia",
+     "2 dawki; nie 4 tygodnie przed planowaną ciążą i w ciąży"
+    ],
+    [
+     "Ospa wietrzna",
+     "Niechorujący i nieszczepieni – szczególnie kobiety planujące ciążę, studenci kierunków medycznych, pracownicy ochrony zdrowia",
+     "2 dawki"
+    ],
+    [
+     "Półpasiec",
+     "Po przebytym zakażeniu VZV; niedobory odporności (immunosupresja, HIV, białaczka, chłoniak Hodgkina, szpiczak, przeszczep narządu lub HSCT), przewlekłe choroby serca, wątroby, płuc, nerek, choroby autoimmunizacyjne, cukrzyca, depresja; **wszyscy od ukończenia 50 lat**",
+     "2 dawki co 2–6 miesięcy (przy niedoborach odporności można co 1 miesiąc)"
+    ],
+    [
+     "HPV",
+     "Dorośli – w celu uodpornienia przeciw chorobom wywołanym przez HPV",
+     "3 dawki (19–49 lat); starsi – po konsultacji z lekarzem"
+    ],
+    [
+     "Poliomyelitis",
+     "Osoby > 19 lat nieszczepione w ramach szczepień obowiązkowych",
+     "IPV poliwalentna (typy 1, 2, 3)"
+    ],
+    [
+     "KZM",
+     "Tereny endemiczne: praca w lesie, wojsko, straż, rolnicy, praktykanci; biegacze, grzybiarze, właściciele psów, myśliwi, turyści",
+     "3 dawki + przypominająca co 3–5 lat"
+    ],
+    [
+     "Mpox",
+     "Grupy ryzyka",
+     "Wg aktualnej wiedzy i rekomendacji"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**Półpasiec – kwalifikacja**: u osób, u których przy okazji (np. po kontakcie z ospą) stwierdzono w badaniach seroujemność wobec VZV, należy zastosować **szczepionkę przeciw ospie wietrznej**, a nie półpaścowi. **Nie zaleca się rutynowego oznaczania przeciwciał VZV** tylko po to, by zakwalifikować do szczepienia przeciw półpaścowi."
+  },
+  {
+   "t": "h",
+   "pl": "Kobiety w ciąży (cz. II.C)"
+  },
+  {
+   "t": "table",
+   "cap": "Szczepienia w ciąży wg PSO 2027",
+   "head": [
+    "Szczepienie",
+    "Kiedy",
+    "Najważniejsze uwagi"
+   ],
+   "rows": [
+    [
+     "COVID-19",
+     "Przez cały okres ciąży",
+     "1 dawka szczepionki **mRNA**; powtarzać w każdej kolejnej ciąży w okresie zwiększonej zapadalności"
+    ],
+    [
+     "Grypa",
+     "Przez cały okres ciąży",
+     "1 dawka; powtarzać w każdej kolejnej ciąży w okresie zwiększonej zapadalności"
+    ],
+    [
+     "RSV",
+     "**Od 24. do 36. tygodnia**, optymalnie **32.–36.**",
+     "1 dawka; najskuteczniejsze, gdy termin porodu przypada **od września do kwietnia** (sezonowość); brak wytycznych dla kolejnych ciąż (brak danych)"
+    ],
+    [
+     "Tdap",
+     "**Od ukończenia 27. do 36. tygodnia** (zagrożenie porodem przedwczesnym – po ukończeniu 20. tygodnia)",
+     "1 dawka; **w każdej ciąży**"
+    ]
+   ]
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Wszystkie szczepionki w ciąży można podawać jednocześnie z innymi (RSV – z grypą lub COVID-19); przy jednoczesnym podaniu – **w dwa różne miejsca**.",
+    "Między **Tdap a RSV** zaleca się co najmniej **2 tygodnie odstępu** (wg ChPL szczepionki RSV); w indywidualnych przypadkach lekarz może zdecydować o podaniu na jednej wizycie.",
+    "MMR (szczepionka żywa) – **przeciwwskazana w ciąży** i 4 tygodnie przed planowaną ciążą; ospę wietrzną zaleca się kobietom **planującym** ciążę, a WZW B jest obowiązkowe u nieszczepionych kobiet planujących ciążę."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Osoby wykonujące zawód medyczny (cz. II.D)"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "**Grypa** – co sezon; **COVID-19** – wg komunikatów MZ; **błonica–tężec–krztuściec** – 1 dawka co 10 lat.",
+    "**Pneumokoki** – pracownicy szpitalnych oddziałów pediatrycznych, chorób wewnętrznych i geriatrycznych.",
+    "**Meningokoki (MenB + MenACWY)** – przedekspozycyjnie przy intencjonalnym kontakcie z chorymi lub meningokokami (SOR, OIT, laboratorium); poekspozycyjnie po bliskim kontakcie z chorym – ale **szczepienie nie zastępuje chemioprofilaktyki**.",
+    "**WZW A** – przedekspozycyjnie (poradnie i oddziały zakaźne, laboratorium) i po bliskim kontakcie z chorym.",
+    "**MMR** – bez udokumentowanego uodpornienia przeciw odrze (2 dawki, IgG albo potwierdzone laboratoryjnie zachorowanie); ocena odporności szczególnie u urodzonych **przed 1984 r.** (wtedy nie było jeszcze schematu 2-dawkowego w PSO).",
+    "**Ospa wietrzna** – niechorujący lub bez 2 dawek. Dowody odporności: udokumentowany pełny cykl szczepień, swoiste IgG, zachorowanie potwierdzone laboratoryjnie, **ospa lub półpasiec rozpoznane przez lekarza**.",
+    "**Dur brzuszny i Mpox** – przedekspozycyjnie przy intencjonalnym kontakcie (zakaźne, laboratorium).",
+    "**WZW B** – obowiązkowe u nieszczepionych narażonych (część 3); u szczepionych – jednorazowo anty-HBs przed pracą o podwyższonym ryzyku."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Inni pracownicy i podróże (cz. II.E, II.I)"
+  },
+  {
+   "t": "p",
+   "pl": "Szczepienia pracownicze wynikające z przepisów (rozporządzenie RM z 3 stycznia 2012 r. i rozporządzenie MZ z 22 kwietnia 2005 r.) **finansuje w całości pracodawca**. PSO zaleca m.in.: sektorowi edukacji i opieki społecznej – COVID-19, grypę, Tdap, MMR, ospę, pneumokoki, meningokoki; gastronomii – COVID-19, WZW A, grypę; sektorowi komunalnemu – dodatkowo polio, WZW A, dur brzuszny; rolnictwu i leśnictwu – Tdap, KZM, **wściekliznę**, WZW A (rolnictwo), grypę, COVID-19; transportowi i budownictwu – tężec (z błonicą i krztuścem), KZM, grypę; służbom mundurowym – m.in. WZW A i B, KZM, meningokoki."
+  },
+  {
+   "t": "p",
+   "pl": "**Podróże** w obszary endemiczne (po konsultacji specjalistycznej uwzględniającej wcześniejsze szczepienia, wiek, choroby i sytuację w miejscu pobytu): cholera, dur brzuszny, WZW A, wścieklizna, poliomyelitis (IPV), japońskie zapalenie mózgu, żółta gorączka, denga, chikungunya, meningokoki (MenB lub MenACWY)."
+  }
+ ],
+ "keyPoints": [
+  "Grypa: każdy od 6. miesiąca życia, szczególnie dzieci 6–60 miesięcy, dorośli > 50 lat (zwłaszcza ≥ 65), kobiety w ciąży, medycy, przewlekle chorzy.",
+  "RSV (PSO 2027): dorośli z grup ryzyka od 18 lat i **wszyscy od 50 lat** – 1 dawka; w ciąży 24.–36. tydzień (optymalnie 32.–36.).",
+  "Pneumokoki u dorosłych: PCV13 + PPSV23 (≥ 8 tyg. w grupach ryzyka, ≥ 1 rok u ≥ 50 lat) albo 1 dawka PCV20/PCV21; ryzyko także u palaczy i alkoholików.",
+  "Półpasiec: 2 dawki co 2–6 miesięcy – grupy ryzyka od 18 lat i **wszyscy od 50 lat**; seroujemny wobec VZV → szczepionka przeciw ospie.",
+  "Ciąża: grypa i COVID-19 (mRNA) w każdym trymestrze, RSV 24.–36. tydzień, Tdap 27.–36. tydzień w każdej ciąży; Tdap–RSV ≥ 2 tygodnie.",
+  "HPV: 2 dawki od 9 do 14 lat, od 15 lat – 3 dawki.",
+  "Medycy: grypa, COVID-19, Tdap co 10 lat, sprawdzenie odporności na odrę (urodzeni < 1984) i ospę; meningokoki nie zastępują chemioprofilaktyki."
+ ],
+ "practice": [
+  "Pacjent 52 lata bez chorób: zaproponuj grypę, COVID-19, RSV, pneumokoki (np. PCV20/PCV21), półpasiec (2 dawki) i Td/Tdap, jeśli > 10 lat od ostatniej.",
+  "Palacz 40 lat – to wskazanie do szczepienia przeciw pneumokokom wg PSO.",
+  "Ciężarna z terminem porodu w listopadzie: RSV między 32. a 36. tygodniem (sezon), Tdap od 27. tygodnia – rozdziel je o 2 tygodnie.",
+  "Kobieta planująca ciążę: sprawdź MMR, ospę i WZW B przed zajściem w ciążę (MMR – 4 tygodnie odstępu).",
+  "Rodzice noworodka i dziadkowie: grypa i Tdap jako strategia kokonowa."
+ ],
+ "safety": [
+  "Szczepionki żywe (MMR, ospa) – nie w ciąży; ospa i półpasiec – kwalifikacja wg statusu VZV i odporności.",
+  "U osób z niedoborami odporności schematy (np. półpasiec, pneumokoki, meningokoki) ustala się indywidualnie, wg ChPL i towarzystw naukowych."
+ ],
+ "quiz": [
+  {
+   "q": "Ciężarna, termin porodu w grudniu. W którym okresie optymalnie podać szczepionkę przeciw RSV według PSO 2027?",
+   "options": [
+    "Od 27. do 36. tygodnia, jak Tdap",
+    "Od 24. do 28. tygodnia ciąży",
+    "W I trymestrze, przed 14. tygodniem",
+    "Od 32. do 36. tygodnia ciąży"
+   ],
+   "correct": 3,
+   "explain": "PSO 2027: szczepionkę przeciw RSV można podać między 24. a 36. tygodniem, optymalnie od 32. do 36. tygodnia; skuteczność jest najwyższa, gdy termin porodu przypada od września do kwietnia."
+  },
+  {
+   "q": "Zdrowy 55-latek pyta o szczepienie przeciw półpaścowi. Co mówi PSO 2027?",
+   "options": [
+    "Zalecane, 2 dawki w odstępie 2–6 miesięcy",
+    "Zalecane tylko w grupach ryzyka, 1 dawka",
+    "Najpierw oznaczyć przeciwciała przeciw VZV",
+    "Zalecane od 65 lat, 2 dawki co 1 miesiąc"
+   ],
+   "correct": 0,
+   "explain": "PSO 2027 zaleca szczepienie wszystkim, którzy ukończyli 50 lat, niezależnie od czynników ryzyka; pełny schemat to 2 dawki w odstępie 2–6 miesięcy. Nie zaleca się rutynowego oznaczania przeciwciał VZV przed tym szczepieniem."
+  },
+  {
+   "q": "Która grupa dorosłych NIE jest wymieniona w PSO wśród wskazań do szczepienia przeciw pneumokokom?",
+   "options": [
+    "Osoby palące papierosy",
+    "Osoby z implantem ślimakowym",
+    "Osoby z niedoczynnością tarczycy",
+    "Osoby uzależnione od alkoholu"
+   ],
+   "correct": 2,
+   "explain": "PSO wymienia m.in. osoby po 50. roku życia, z przewlekłymi chorobami serca, płuc, wątroby i nerek, cukrzycą, wyciekiem PMR, implantem ślimakowym, asplenią, niedoborami odporności, a także uzależnionych od alkoholu i palących. Niedoczynności tarczycy na tej liście nie ma."
+  },
+  {
+   "q": "Lekarz urodzony w 1980 r. zaczyna pracę na pediatrii. Co zaleca PSO w sprawie odry?",
+   "options": [
+    "Jedną dawkę MMR bez względu na wywiad",
+    "Nic – przebył szczepienie w dzieciństwie",
+    "Ocenić uodpornienie: 2 dawki lub IgG lub zachorowanie",
+    "Szczepienie tylko po kontakcie z chorym"
+   ],
+   "correct": 2,
+   "explain": "PSO zaleca ocenę uodpornienia przeciw odrze u pracowników ochrony zdrowia, szczególnie urodzonych przed 1984 r. (termin wprowadzenia schematu 2-dawkowego). Dowód: 2 udokumentowane dawki, swoiste IgG albo zachorowanie potwierdzone laboratoryjnie."
+  },
+  {
+   "q": "Jakie odstępy między PCV13 a PPSV23 podaje PSO dla osób ≥ 50 lat bez dodatkowych czynników ryzyka?",
+   "options": [
+    "Co najmniej 8 tygodni",
+    "Co najmniej 1 rok",
+    "Co najmniej 6 miesięcy",
+    "Co najmniej 5 lat"
+   ],
+   "correct": 1,
+   "explain": "U osób w wieku 50 lat i starszych PSO zaleca PCV13 i PPSV23 w odstępie co najmniej 1 roku (alternatywnie 1 dawkę PCV20/PCV21); odstęp co najmniej 8 tygodni dotyczy dorosłych z grup ryzyka."
+  }
+ ],
+ "cards": [
+  {
+   "front": "RSV u dorosłych wg PSO 2027?",
+   "back": "Od 18 lat z grup ryzyka i wszyscy od ukończenia 50 lat; 1 dawka (brak danych o kolejnych)."
+  },
+  {
+   "front": "RSV w ciąży – kiedy?",
+   "back": "24.–36. tydzień, optymalnie 32.–36.; najskuteczniejsze przy porodzie od września do kwietnia."
+  },
+  {
+   "front": "Pneumokoki u dorosłych – schematy?",
+   "back": "PCV13 + PPSV23 (≥ 8 tyg. w grupach ryzyka; ≥ 1 rok u ≥ 50 lat) albo 1 dawka PCV20/PCV21."
+  },
+  {
+   "front": "Półpasiec – komu i jak?",
+   "back": "Grupy ryzyka od 18 lat i wszyscy od 50 lat; 2 dawki co 2–6 miesięcy (przy niedoborach odporności można co 1 miesiąc)."
+  },
+  {
+   "front": "Seroujemny wobec VZV dorosły – jaka szczepionka?",
+   "back": "Przeciw ospie wietrznej (nie przeciw półpaścowi)."
+  },
+  {
+   "front": "Ciąża – 4 szczepienia z PSO?",
+   "back": "COVID-19 (mRNA) i grypa – cała ciąża; RSV – 24.–36. tydz.; Tdap – 27.–36. tydz.; Tdap i RSV co ≥ 2 tygodnie."
+  },
+  {
+   "front": "HPV – ile dawek?",
+   "back": "9–14 lat: 2 dawki co 6–12 miesięcy; od 15 lat: 3 dawki."
+  },
+  {
+   "front": "Grypa – grupa dzieci szczególnie wskazana?",
+   "back": "Od ukończenia 6. do ukończenia 60. miesiąca życia."
+  }
+ ]
+}

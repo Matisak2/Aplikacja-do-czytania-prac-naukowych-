@@ -1,0 +1,318 @@
+{
+ "id": "2026-12-10-szczepienia-3-wyrownawcze",
+ "date": "2026-12-10",
+ "kind": "podstawy",
+ "domain": "pediatria",
+ "extra": "szczepienia",
+ "minutes": 7,
+ "long": false,
+ "lek": true,
+ "title": "Kalendarz szczepień, cz. 3/5: szczepienia wyrównawcze (doszczepianie), odstępy między szczepionkami i grupy ryzyka",
+ "titleOrig": "Program Szczepień Ochronnych na rok 2027 – cz. V (szczepienia wyrównawcze), cz. IV (ogólne zasady), cz. I.B (szczepienia obowiązkowe osób narażonych w sposób szczególny), cz. III (zasady uzupełniania poszczególnych szczepień)",
+ "why": "Dziecko z zagranicy, nastolatek bez dawki MMR, brak wpisu o BCG, przerwany schemat WZW B – w POZ to codzienność. PSO 2027 mówi jasno: **uzupełniamy tylko brakujące dawki, niezależnie od tego, ile czasu minęło**, i robimy to jak najszybciej. Tu są wszystkie zasady doszczepiania, granice wieku obowiązku, odstępy między szczepionkami żywymi i inaktywowanymi oraz obowiązkowe szczepienia grup ryzyka.",
+ "scope": {
+  "full": true,
+  "text": "Pełna treść części V (szczepienia wyrównawcze, IKSz), części IV (ogólne zasady i odstępy), części I.B (obowiązkowe szczepienia osób z grup ryzyka klinicznego i epidemiologicznego) oraz punktów części III o uzupełnianiu zaległości (BCG, WZW B, DTP/Tdap, Hib, pneumokoki, ospa wietrzna, MMR). Fragmenty „💬 Komentarz” – wyjaśnienia spoza PSO."
+ },
+ "readerNotes": [
+  "Granice wieku obowiązku określa rozporządzenie Ministra Zdrowia z 27 września 2023 r. w sprawie obowiązkowych szczepień ochronnych (Dz. U. z 2025 r. poz. 782). Poniżej podano tylko granice zapisane w samym PSO 2027.",
+  "Akapity „💬 Komentarz” nie pochodzą z PSO.",
+  "PSO 2027 wprost obejmuje obowiązkiem dzieci, które nie były szczepione według polskiego PSO, a przebywają w Polsce **dłużej niż 3 miesiące**.",
+  "Rotawirusy nie mają szczepienia wyrównawczego po przekroczeniu granic wieku z ChPL (1. dawka najpóźniej do 14 tyg. + 6 dni) – zaległości tu się nie „nadrabia”."
+ ],
+ "source": {
+  "authors": "Główny Inspektor Sanitarny (Paweł Grzesiowski)",
+  "journal": "Dziennik Urzędowy Ministra Zdrowia",
+  "year": 2026,
+  "url": "https://dziennikmz.mz.gov.pl/GetActPdf.ashx?year=2026&book=0&position=77",
+  "citation": "Komunikat Głównego Inspektora Sanitarnego z dnia 28 października 2026 r. w sprawie Programu Szczepień Ochronnych na rok 2027. Dz. Urz. Min. Zdr. 2026, poz. 77 (ogłoszony 30.10.2026)."
+ },
+ "license": {
+  "name": "Dokument urzędowy – bez ochrony prawa autorskiego (art. 4 ustawy o prawie autorskim)",
+  "url": "https://dziennikmz.mz.gov.pl/GetActPdf.ashx?year=2026&book=0&position=77",
+  "changes": "Tekst części IV, V i I.B oraz punkty części III o uzupełnianiu zaległości przepisane do nauki i zebrane w tabele; dodano oznaczone „💬 Komentarz” wyjaśnienia spoza PSO, „Czytaj krytycznie”, wnioski, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Po co szczepienia wyrównawcze"
+  },
+  {
+   "t": "p",
+   "pl": "Gdy u dzieci i młodzieży z różnych przyczyn (np. długotrwałe odroczenie, niedopełnienie obowiązku, przesłanki epidemiologiczne lub organizacyjne) nie przeprowadzono obowiązkowych szczepień w terminach z kalendarza, należy **jak najszybciej przeprowadzić szczepienia wyrównawcze, aby zminimalizować ryzyko zachorowania u nieszczepionej osoby** (cz. V pkt 1). Szczepienia wyrównawcze przeciw chorobom objętym obowiązkiem są obowiązkowe do ukończenia wieku wskazanego w rozporządzeniu o obowiązkowych szczepieniach."
+  },
+  {
+   "t": "p",
+   "pl": "**Po przekroczeniu tego wieku** szczepienie nie jest już wymagane prawem i staje się wyłącznie zalecanym – **koszt szczepionki ponosi osoba szczepiona**. Wyjątek: szczepienie wielodawkowe **rozpoczęte przed** ukończeniem wieku obowiązku kontynuuje się **bezpłatnie** do zakończenia schematu, szczepionkami z zakupu publicznego, którymi je rozpoczęto."
+  },
+  {
+   "t": "h",
+   "pl": "Indywidualny kalendarz szczepień (IKSz)"
+  },
+  {
+   "t": "ol",
+   "pl": [
+    "Szczepienia wyrównawcze prowadzi się według indywidualnego planu – **indywidualnego kalendarza szczepień (IKSz)**.",
+    "Szczepienia w ramach IKSz mają prowadzić co najmniej do uodpornienia przeciw chorobom objętym obowiązkiem, a za zgodą rodziców, opiekunów prawnych lub osoby szczepionej – także przeciw innym chorobom zakaźnym.",
+    "Lekarz planuje schemat z dostępnych szczepionek (z uwzględnieniem wieku i stanu zdrowia) zgodny z **najkrótszymi odstępami** między dawkami określonymi w ChPL.",
+    "W IKSz można stosować szczepionki kupione przez rodziców, opiekunów lub osobę szczepioną.",
+    "IKSz wpisuje się do dokumentacji medycznej.",
+    "Lekarz informuje rodziców, opiekunów lub osobę szczepioną o rodzaju i terminach szczepień w IKSz i przesłankach jego zastosowania, a fakt poinformowania odnotowuje w dokumentacji."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Złota zasada: uzupełnić, nie powtarzać"
+  },
+  {
+   "t": "p",
+   "pl": "**Brak udokumentowanego szczepienia** → należy przeprowadzić **szczepienie podstawowe**. W razie wątpliwości co do stanu uodpornienia można je poprzedzić oznaczeniem poziomu przeciwciał."
+  },
+  {
+   "t": "p",
+   "pl": "**Szczepienie udokumentowane w niepełnym zakresie** → **niezależnie od odstępu czasu od ostatniej udokumentowanej dawki nie ponawia się pełnego szczepienia, tylko uzupełnia brakujące dawki**. Dla osób z obniżoną odpornością mogą obowiązywać odrębne wytyczne."
+  },
+  {
+   "t": "p",
+   "pl": "💬 **Komentarz (spoza PSO): dlaczego nie zaczynamy od nowa?** Każda podana dawka zostawia pamięć immunologiczną. Wydłużony odstęp między dawkami nie osłabia odpowiedzi na kolejną dawkę (często wręcz ją poprawia) – dlatego PSO pozwala odstępy **wydłużać**, ale nie pozwala ich **skracać** poniżej ChPL (zbyt krótki odstęp może dać słabszą odpowiedź)."
+  },
+  {
+   "t": "h",
+   "pl": "Odstępy między szczepionkami (cz. IV)"
+  },
+  {
+   "t": "table",
+   "cap": "Zasady odstępów wg PSO 2027",
+   "head": [
+    "Sytuacja",
+    "Odstęp"
+   ],
+   "rows": [
+    [
+     "Kilka szczepień z kalendarza na jednej wizycie",
+     "Dozwolone (jeśli ChPL nie mówi inaczej) – w różne miejsca ciała, oddzielne strzykawki i igły"
+    ],
+    [
+     "Dwie różne szczepionki **żywe**, nie na jednej wizycie",
+     "**Co najmniej 4 tygodnie** (nie dotyczy szczepionek przeciw rotawirusom)"
+    ],
+    [
+     "Różne szczepionki **nieżywe**",
+     "Dowolny – z odstępem pozwalającym uniknąć nałożenia się NOP na kolejne szczepienie"
+    ],
+    [
+     "Szczepionka żywa + nieżywa",
+     "Dowolny – jak wyżej (unikać nałożenia NOP)"
+    ],
+    [
+     "Kolejne dawki **tej samej** szczepionki",
+     "Wg ChPL; odstęp **może być wydłużony, nie powinien być skracany**"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Jak uzupełniać poszczególne szczepienia"
+  },
+  {
+   "t": "table",
+   "cap": "Uzupełnianie zaległości – zasady z PSO 2027",
+   "head": [
+    "Szczepienie",
+    "Co robimy",
+    "Do kiedy obowiązkowe (wg PSO)"
+   ],
+   "rows": [
+    [
+     "Gruźlica (BCG)",
+     "Sprawdzić w dokumentacji u każdego dziecka; zaległe BCG – **1 dawka** w możliwie najkrótszym terminie. Sam brak dokumentacji nie jest jedynym wskazaniem – decyzja po kwalifikacji z uwzględnieniem możliwości zakażenia M. tuberculosis (wykluczyć czynną gruźlicę i inne przeciwwskazania).",
+     "Szczepienie uzupełniające podaje się **do 15. roku życia**"
+    ],
+    [
+     "WZW typu B",
+     "Nieszczepieni w 1. roku życia – jak najwcześniej, **0; 1; 6 miesięcy**, dawką dziecięcą lub dla dorosłych zależnie od wieku i ChPL.",
+     "**Do ukończenia 19. roku życia**"
+    ],
+    [
+     "Pneumokoki",
+     "Dzieci nieszczepione w terminach kalendarza – szczepienie wyrównawcze jak najszybciej.",
+     "Do ukończenia **5. roku życia** (grupy ryzyka – do 19. r.ż.)"
+    ],
+    [
+     "Hib",
+     "Rozpoczęcie w 6.–12. miesiącu: 2 dawki co 4 tygodnie + 3. dawka po roku od 2.; dzieci **powyżej 1. roku życia – 1 dawka**.",
+     "–"
+    ],
+    [
+     "Tdap (14. r.ż.)",
+     "Brak dawki przypominającej po 14. urodzinach – podać brakującą dawkę.",
+     "**Nie później niż do ukończenia 19. r.ż.**"
+    ],
+    [
+     "MMR",
+     "Brak 2. dawki w 6. r.ż. – uzupełnić jak najwcześniej. Brak jakiejkolwiek dawki – **2 dawki w odstępie ≥ 4 tygodni**.",
+     "**Do ukończenia 19. roku życia**"
+    ],
+    [
+     "Ospa wietrzna (grupy ryzyka)",
+     "2 dawki niezależnie od wieku; po 12. miesiącu 2. dawka najwcześniej po 6 tygodniach (nigdy < 4 tygodni).",
+     "Grupy z cz. I.B – do ukończenia 19. r.ż."
+    ],
+    [
+     "Krztusiec – przeciwwskazanie",
+     "DT po ukończeniu 12. miesiąca w schemacie 3-dawkowym.",
+     "–"
+    ],
+    [
+     "Szczepionka 6w1 – dziecko zaczęło za granicą",
+     "Indywidualnie (decyzja lekarza) schemat 2+1: 2. dawka ≥ 8 tyg. po 1., uzupełniająca ≥ 6 mies. po ostatniej (najlepiej 11.–18. m.).",
+     "–"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**Kontakt z gruźlicą u nieszczepionego**: u osoby nieszczepionej przeciw gruźlicy, która miała styczność z chorym na gruźlicę, należy najpierw przeprowadzić diagnostykę, a **po wykluczeniu gruźlicy** wykonać szczepienie uzupełniające."
+  },
+  {
+   "t": "p",
+   "pl": "💬 **Komentarz (spoza PSO): dlaczego BCG tylko do 15. roku życia, a pneumokoki obowiązkowo tylko do 5. roku?** Ochrona dawana przez BCG dotyczy przede wszystkim ciężkich postaci gruźlicy u małych dzieci (gruźlicze zapalenie opon, gruźlica prosówkowa), a u starszych korzyść jest mniejsza. Inwazyjna choroba pneumokokowa jest najczęstsza i najcięższa u dzieci do 2–5 lat – później u zdrowych dzieci ryzyko maleje, dlatego starszym obowiązek dotyczy tylko grup ryzyka."
+  },
+  {
+   "t": "h",
+   "pl": "Szczepienia obowiązkowe grup ryzyka (cz. I.B)"
+  },
+  {
+   "t": "p",
+   "pl": "**Osoby przed lub po przeszczepieniu komórek krwiotwórczych lub narządów, przed lub po splenektomii, z asplenią lub zaburzeniami czynności śledziony** – obowiązkowe szczepienia przeciw: błonicy, Hib, pneumokokom, krztuścowi, śwince, odrze, poliomyelitis, różyczce, tężcowi i WZW B – zgodnie z aktualną wiedzą i rekomendacjami towarzystw naukowych, według schematu ustalonego indywidualnie przez lekarza."
+  },
+  {
+   "t": "p",
+   "pl": "**Pneumokoki – obowiązkowo do ukończenia 19. roku życia**, jeśli dotąd nieszczepieni, u osób: po urazie lub z wadą OUN z wyciekiem płynu mózgowo-rdzeniowego; przed lub po wszczepieniu implantu ślimakowego; przed lub po leczeniu immunosupresyjnym lub biologicznym; z wrodzonymi lub nabytymi niedoborami odporności, nowotworami, małopłytkowością idiopatyczną, sferocytozą wrodzoną; z wrodzonymi wadami serca i przewlekłymi chorobami serca; z przewlekłą niewydolnością nerek lub zespołem nerczycowym; z chorobami metabolicznymi, w tym cukrzycą; z przewlekłymi chorobami płuc, w tym astmą; po przeszczepieniu komórek krwiotwórczych."
+  },
+  {
+   "t": "p",
+   "pl": "**WZW typu B – obowiązkowo** (jeśli nieszczepieni): uczniowie szkół medycznych i studenci kierunków medycznych i nauk o zdrowiu; osoby szczególnie narażone przez styczność z osobą zakażoną HBV; osoby zakażone HCV; pracownicy medyczni narażeni na zakażenie; osoby z GFR < 30 ml/min i dializowane; osoby przed lub po przeszczepieniu komórek krwiotwórczych lub narządów, splenektomii, z asplenią; kobiety planujące ciążę. Schemat wg ChPL. Nie szczepi się osób zaszczepionych podstawowo z wykrywalnym anty-HBs."
+  },
+  {
+   "t": "p",
+   "pl": "**Ospa wietrzna – obowiązkowo** u dzieci i młodzieży do ukończenia 19. r.ż., które nie chorowały: (1) z upośledzeniem odporności o wysokim ryzyku ciężkiego przebiegu (po konsultacji specjalistycznej) albo przed planowanym leczeniem immunosupresyjnym lub chemioterapią; (2) z otoczenia takich osób; (3) przebywające lub zakwalifikowane do pobytu w placówkach opiekuńczych i pobytu zbiorowego (m.in. zakłady opiekuńczo-lecznicze i pielęgnacyjno-opiekuńcze, rodzinne domy dziecka, domy pomocy społecznej, placówki opiekuńczo-wychowawcze, interwencyjne ośrodki preadopcyjne, **żłobki i kluby dziecięce**). Schemat 2-dawkowy wg ChPL."
+  },
+  {
+   "t": "p",
+   "pl": "💬 **Komentarz (spoza PSO)**: otoczenie osób z upośledzoną odpornością szczepimy, bo one same często nie mogą dostać szczepionki żywej – chroni je odporność ludzi wokół (ten sam pomysł co „strategia kokonowa”)."
+  }
+ ],
+ "keyPoints": [
+  "Zaległe szczepienia obowiązkowe – **jak najszybciej**, według indywidualnego kalendarza szczepień (IKSz) wpisanego do dokumentacji.",
+  "Udokumentowane niepełne szczepienie → **uzupełnić brakujące dawki** bez względu na czas od ostatniej; brak dokumentacji → szczepienie podstawowe.",
+  "Odstęp między dawkami tej samej szczepionki można wydłużyć, nie skracać; dwie różne żywe nie tego samego dnia → ≥ 4 tygodnie.",
+  "Po wieku obowiązku szczepienie staje się zalecane i płatne; schemat rozpoczęty wcześniej kończy się bezpłatnie.",
+  "Granice z PSO: BCG uzupełniające do 15. r.ż.; PCV wyrównawcze obowiązkowe do 5. r.ż.; WZW B, MMR i Tdap – do 19. r.ż.",
+  "Hib po 1. roku życia – 1 dawka; MMR u nieszczepionego – 2 dawki co ≥ 4 tygodnie.",
+  "Grupy ryzyka (asplenia, przeszczepy) – obowiązkowe szczepienia wg indywidualnego schematu; PCV i ospa obowiązkowo w grupach ryzyka do 19. r.ż."
+ ],
+ "practice": [
+  "Dziecko z zagranicy: przetłumacz i porównaj kartę szczepień z PSO, policz brakujące dawki i zapisz IKSz w dokumentacji.",
+  "Nie restartuj przerwanego schematu WZW B – podaj brakujące dawki z zachowaniem minimalnych odstępów.",
+  "Brak wpisu o BCG u 10-latka: kwalifikacja z oceną ryzyka gruźlicy; sam brak dokumentacji to za mało, by szczepić.",
+  "Nastolatek 17 lat bez Tdap z 14. r.ż. – podaj teraz (obowiązek do ukończenia 19. r.ż.).",
+  "Planując MMR i ospę u tego samego dziecka: ten sam dzień albo odstęp ≥ 4 tygodni."
+ ],
+ "safety": [
+  "Szczepionki żywe (BCG, MMR, ospa) – nie u osób z ciężkim niedoborem odporności; w grupach ryzyka schemat ustala lekarz indywidualnie.",
+  "Przed zaległym BCG po kontakcie z gruźlicą – najpierw diagnostyka i wykluczenie gruźlicy.",
+  "Przy niepewnym stanie uodpornienia można oznaczyć przeciwciała przed szczepieniem."
+ ],
+ "quiz": [
+  {
+   "q": "6-latek ma udokumentowane tylko 2 dawki WZW B podane w niemowlęctwie. Jak postąpić według PSO?",
+   "options": [
+    "Rozpocząć cały schemat 0-1-6 od nowa",
+    "Oznaczyć anty-HBs i szczepić tylko przy wyniku ujemnym",
+    "Podać brakującą 3. dawkę bez powtarzania schematu",
+    "Podać dawkę przypominającą i kolejną za 5 lat"
+   ],
+   "correct": 2,
+   "explain": "Przy udokumentowanym niepełnym szczepieniu, niezależnie od czasu od ostatniej dawki, nie ponawia się pełnego szczepienia, tylko uzupełnia brakujące dawki."
+  },
+  {
+   "q": "Do którego wieku szczepienie wyrównawcze przeciw pneumokokom jest obowiązkowe u dziecka bez czynników ryzyka?",
+   "options": [
+    "Do ukończenia 2. roku życia",
+    "Do ukończenia 5. roku życia",
+    "Do ukończenia 15. roku życia",
+    "Do ukończenia 19. roku życia"
+   ],
+   "correct": 1,
+   "explain": "PSO: szczepienie wyrównawcze przeciw pneumokokom jest obowiązkowe do ukończenia 5. roku życia; dla dzieci z grup ryzyka obowiązek trwa do ukończenia 19. roku życia."
+  },
+  {
+   "q": "Dziecko dostało MMR w poniedziałek. Kiedy najwcześniej można podać szczepionkę przeciw ospie wietrznej, jeśli nie na tej samej wizycie?",
+   "options": [
+    "Po co najmniej 2 tygodniach",
+    "W dowolnym momencie, bez odstępu",
+    "Po co najmniej 6 tygodniach",
+    "Po co najmniej 4 tygodniach"
+   ],
+   "correct": 3,
+   "explain": "Odstęp między dwiema różnymi szczepionkami żywymi, jeśli nie są podane na jednej wizycie, powinien wynosić co najmniej 4 tygodnie (nie dotyczy szczepionek przeciw rotawirusom)."
+  },
+  {
+   "q": "18-latek nigdy nie był szczepiony MMR. Co zaleca PSO?",
+   "options": [
+    "Dwie dawki w odstępie co najmniej 4 tygodni",
+    "Jedną dawkę, bo minął wiek obowiązku",
+    "Oznaczenie IgG i jedną dawkę przy braku",
+    "Trzy dawki: 0, 1 i 6 miesięcy"
+   ],
+   "correct": 0,
+   "explain": "Dzieci, które nie otrzymały żadnej dawki MMR, należy zaszczepić dwiema dawkami w odstępie co najmniej 4 tygodni; szczepienie jest obowiązkowe do ukończenia 19. roku życia."
+  },
+  {
+   "q": "Która sytuacja jest zgodna z zasadami PSO dla szczepień wyrównawczych po przekroczeniu wieku obowiązku?",
+   "options": [
+    "Szczepienie zawsze nadal jest bezpłatne",
+    "Rozpoczęty wcześniej schemat kończy się bezpłatnie",
+    "Nie wolno już szczepić, bo minął termin",
+    "Kończy się je szczepionką innego producenta"
+   ],
+   "correct": 1,
+   "explain": "Po ukończeniu wieku obowiązku szczepienie staje się zalecane (płatne), ale szczepienie wielodawkowe rozpoczęte przed tym wiekiem kontynuuje się bezpłatnie do końca schematu szczepionkami z zakupu publicznego, którymi je rozpoczęto."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Co to jest IKSz?",
+   "back": "Indywidualny kalendarz szczepień – plan szczepień wyrównawczych ustalany przez lekarza (najkrótsze odstępy z ChPL), wpisany do dokumentacji."
+  },
+  {
+   "front": "Niepełne, udokumentowane szczepienie – co robisz?",
+   "back": "Uzupełniam brakujące dawki – niezależnie od czasu od ostatniej dawki; nie zaczynam od nowa."
+  },
+  {
+   "front": "Brak dokumentacji szczepienia?",
+   "back": "Szczepienie podstawowe; przy wątpliwościach można najpierw oznaczyć przeciwciała."
+  },
+  {
+   "front": "Odstęp między dwiema różnymi szczepionkami żywymi?",
+   "back": "Ta sama wizyta albo co najmniej 4 tygodnie (nie dotyczy rotawirusów)."
+  },
+  {
+   "front": "Zaległe BCG – do kiedy i ile dawek?",
+   "back": "Jedna dawka w możliwie najkrótszym terminie; szczepienie uzupełniające do 15. roku życia, po kwalifikacji."
+  },
+  {
+   "front": "Hib rozpoczęty po 1. roku życia?",
+   "back": "Jedna dawka."
+  },
+  {
+   "front": "Granica obowiązku: PCV / WZW B, MMR, Tdap?",
+   "back": "PCV – do 5. r.ż. (grupy ryzyka do 19.); WZW B, MMR, brakująca Tdap – do 19. r.ż."
+  },
+  {
+   "front": "Ospa wietrzna obowiązkowo – u kogo?",
+   "back": "Dzieci do 19. r.ż. bez ospy: z ciężkim upośledzeniem odporności / przed immunosupresją, ich otoczenie, dzieci w placówkach (m.in. żłobki)."
+  }
+ ]
+}

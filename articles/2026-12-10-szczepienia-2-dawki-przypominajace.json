@@ -1,0 +1,379 @@
+{
+ "id": "2026-12-10-szczepienia-2-dawki-przypominajace",
+ "date": "2026-12-10",
+ "kind": "podstawy",
+ "domain": "poz",
+ "extra": "szczepienia",
+ "minutes": 9,
+ "long": false,
+ "lek": true,
+ "title": "Kalendarz szczepień, cz. 2/5: dawki uzupełniające i przypominające – kiedy i dlaczego",
+ "titleOrig": "Program Szczepień Ochronnych na rok 2027 – dawki uzupełniające i przypominające (cz. I.A, I.B, I.D, II.A–D, III.C, E, F, K, VII.B–C)",
+ "why": "Kiedy kończy się szczepienie podstawowe, a zaczynają **dawki przypominające**? Kto potrzebuje Td „co 10 lat”, kto Tdap w każdej ciąży, a kto **nie potrzebuje żadnej** dawki przypominającej (np. zdrowi po szczepieniu przeciw WZW B)? Ta część zbiera z całego PSO 2027 wszystkie terminy dawek przypominających – dla dzieci i dorosłych – razem z uzasadnieniem.",
+ "scope": {
+  "full": true,
+  "text": "Zebrane z całego PSO 2027 wszystkie informacje o dawkach uzupełniających i przypominających (błonica–tężec–krztusiec, polio, Hib, pneumokoki, MMR, ospa, WZW B z rewakcynacją, WZW A, KZM, grypa, COVID-19, RSV, półpasiec, wścieklizna). Fragmenty „💬 Komentarz” wyjaśniają mechanizm (wiedza ogólna, nie tekst PSO). Profilaktyka tężca po zranieniu – w części 5."
+ },
+ "readerNotes": [
+  "Akapity oznaczone **„💬 Komentarz”** nie pochodzą z PSO – to ogólne wyjaśnienie immunologiczne dla zrozumienia. Same terminy i liczby są z PSO 2027.",
+  "Zmiana względem PSO 2026: w części o półpaścu PSO 2026 miało zdanie „Nie ma konieczności wykonywania szczepień przypominających”; w PSO 2027 tego zdania nie ma (nie pojawiła się też żadna dawka przypominająca) – schemat to nadal 2 dawki.",
+  "RSV: PSO 2027 wprost pisze, że **ze względu na brak danych** nie opracowano wytycznych o kolejnych dawkach (ani u dorosłych, ani w kolejnych ciążach).",
+  "Szczepienia dorosłych co 10 lat (Td, Tdap) są **zalecane**, nie obowiązkowe – koszt szczepionki zwykle ponosi osoba szczepiona (wyjątki: profilaktyka po zranieniu – część 5)."
+ ],
+ "source": {
+  "authors": "Główny Inspektor Sanitarny (Paweł Grzesiowski)",
+  "journal": "Dziennik Urzędowy Ministra Zdrowia",
+  "year": 2026,
+  "url": "https://dziennikmz.mz.gov.pl/GetActPdf.ashx?year=2026&book=0&position=77",
+  "citation": "Komunikat Głównego Inspektora Sanitarnego z dnia 28 października 2026 r. w sprawie Programu Szczepień Ochronnych na rok 2027. Dz. Urz. Min. Zdr. 2026, poz. 77 (ogłoszony 30.10.2026)."
+ },
+ "license": {
+  "name": "Dokument urzędowy – bez ochrony prawa autorskiego (art. 4 ustawy o prawie autorskim)",
+  "url": "https://dziennikmz.mz.gov.pl/GetActPdf.ashx?year=2026&book=0&position=77",
+  "changes": "Informacje o dawkach uzupełniających i przypominających zebrane z różnych części PSO 2027 i ułożone tematycznie; tabele przepisane; dodano oznaczone „💬 Komentarz” wyjaśnienia spoza PSO, „Czytaj krytycznie”, wnioski, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Szczepienie podstawowe, dawka uzupełniająca, dawka przypominająca"
+  },
+  {
+   "t": "p",
+   "pl": "PSO używa trzech pojęć. **Szczepienie podstawowe** to seria dawek, która ma wytworzyć odporność (np. 3 dawki DTP w 1. roku życia). **Dawka uzupełniająca** domyka szczepienie podstawowe w 2. roku życia – w PSO tak nazwane są 4. dawka DTP i Hib oraz 3. dawka IPV (16.–18. miesiąc). **Dawka przypominająca** (rewakcynacja) jest podawana po latach, żeby odnowić odporność – np. DTaP w 6., Tdap w 14. i Td w 19. roku życia."
+  },
+  {
+   "t": "p",
+   "pl": "💬 **Komentarz (spoza PSO): dlaczego w ogóle dawki przypominające?** Po szczepionkach inaktywowanych i anatoksynach (toksoidach – np. przeciw tężcowi i błonicy) stężenie przeciwciał stopniowo spada. Organizm zachowuje jednak **pamięć immunologiczną**, więc kolejna dawka po latach szybko i silnie podnosi poziom ochrony – nie trzeba zaczynać od nowa. Dlatego PSO zaleca uzupełnianie brakujących dawek, a nie powtarzanie całego schematu (część 3). Szczepionki żywe (np. MMR) po 2 dawkach zwykle dają trwałą odporność – druga dawka służy przede wszystkim temu, by uodpornić osoby, które nie odpowiedziały na pierwszą."
+  },
+  {
+   "t": "h",
+   "pl": "Błonica, tężec, krztusiec – linia życia"
+  },
+  {
+   "t": "table",
+   "cap": "Dawki przeciw błonicy, tężcowi i krztuścowi wg PSO 2027",
+   "head": [
+    "Kiedy",
+    "Szczepionka",
+    "Rodzaj dawki"
+   ],
+   "rows": [
+    [
+     "2., 4., 6. miesiąc (odstępy 6–8 tyg.)",
+     "DTP (lub DTaP, 5w1, 6w1)",
+     "Szczepienie podstawowe – dawki 1–3"
+    ],
+    [
+     "16.–18. miesiąc",
+     "DTP (lub DTaP, 5w1, 6w1)",
+     "4. dawka – uzupełniająca"
+    ],
+    [
+     "6. rok życia",
+     "DTaP",
+     "1. szczepienie przypominające"
+    ],
+    [
+     "14. rok życia",
+     "Tdap",
+     "2. szczepienie przypominające (ze zmniejszoną zawartością komponentu błoniczego i krztuścowego)"
+    ],
+    [
+     "19. rok życia",
+     "Td",
+     "3. szczepienie przypominające (bez krztuśca)"
+    ],
+    [
+     "Dorośli – co 10 lat",
+     "Td albo Tdap / Tdap-IPV",
+     "Pojedyncza dawka przypominająca (zalecana)"
+    ],
+    [
+     "Każda ciąża",
+     "Tdap",
+     "1 dawka od ukończenia 27. do 36. tygodnia (przy zagrożeniu porodem przedwczesnym – po ukończeniu 20. tygodnia)"
+    ],
+    [
+     "Personel medyczny",
+     "Przeciw błonicy, tężcowi, krztuścowi",
+     "1 dawka co 10 lat (cz. II.D)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**Dorośli** (cz. II.B): pojedyncza dawka przypominająca **co 10 lat** – Tdap albo Tdap-IPV, w szczególności z przesłanek epidemiologicznych u: personelu medycznego (zwłaszcza mającego kontakt z noworodkami i niemowlętami), osób w podeszłym wieku narażonych z powodu wykonywanych zajęć, osób z otoczenia noworodków i niemowląt do ukończenia 12. miesiąca życia oraz kobiet w ciąży. Alternatywnie – pojedyncza dawka przypominająca **Td co 10 lat** (szczepionka ze zmniejszoną zawartością komponentu błoniczego)."
+  },
+  {
+   "t": "p",
+   "pl": "**Nastolatek bez dawki w 14. r.ż.**: osobom, które ukończyły 14 lat i nie dostały dawki przypominającej Tdap, należy ją podać, nie później niż do ukończenia 19. roku życia (cz. III.E)."
+  },
+  {
+   "t": "p",
+   "pl": "**Ciąża**: Tdap od ukończenia 27. do 36. tygodnia, w uzasadnionych przypadkach zagrożenia porodem przedwczesnym – po ukończeniu 20. tygodnia. Szczepienie **powtarza się w każdej kolejnej ciąży**. Między Tdap a szczepionką przeciw RSV zaleca się co najmniej 2 tygodnie odstępu (w indywidualnych przypadkach lekarz może podać je na jednej wizycie – wtedy w dwa różne miejsca)."
+  },
+  {
+   "t": "p",
+   "pl": "💬 **Komentarz (spoza PSO): dlaczego Tdap w każdej ciąży i „kokon” wokół niemowlęcia?** Niemowlę zaczyna własne szczepienie przeciw krztuścowi dopiero w 2. miesiącu, a pełną ochronę ma po kilku dawkach – tymczasem krztusiec jest najgroźniejszy właśnie w pierwszych miesiącach życia. Przeciwciała matki zaszczepionej w III trymestrze przechodzą przez łożysko i chronią dziecko do czasu jego szczepień; ich stężenie po szczepieniu z czasem spada, dlatego dawkę powtarza się w każdej ciąży. Odporność po szczepieniu i po przechorowaniu krztuśca nie jest dożywotnia, a dorośli i starsze dzieci są częstym źródłem zakażenia niemowląt – stąd **strategia kokonowa** (szczepienie otoczenia niemowlęcia), o której PSO wspomina przy grypie, oraz zalecenie Tdap dla osób z otoczenia niemowląt."
+  },
+  {
+   "t": "h",
+   "pl": "Poliomyelitis, Hib, pneumokoki"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "**IPV**: 3 dawki w 1.–2. roku życia (3. – uzupełniająca w 16.–18. miesiącu) + **dawka przypominająca w 6. roku życia**. Dorośli powyżej 19. r.ż. nieszczepieni w ramach szczepień obowiązkowych – szczepienie zalecane szczepionką IPV (zależnie od sytuacji epidemiologicznej); także przed wyjazdem w rejony zagrożenia.",
+    "**Hib**: 3 dawki w 1. roku życia + **4. dawka uzupełniająca** w 2. roku życia; dalszych dawek przypominających w populacji ogólnej PSO nie przewiduje. Dorośli z zaburzeniami odporności – według indywidualnych wskazań.",
+    "**Pneumokoki – dzieci**: 2 dawki + dawka w 13.–15. miesiącu (co najmniej 6 miesięcy po 2.); wcześniaki i grupy ryzyka – 3+1.",
+    "**Pneumokoki – dorośli** (zalecane): grupy ryzyka – 1 dawka PCV13 + 1 dawka PPSV23 w odstępie **co najmniej 8 tygodni**; osoby **≥ 50 lat** – PCV13 + PPSV23 w odstępie **co najmniej 1 roku**; alternatywnie w obu przypadkach **1 dawka PCV20 albo PCV21**."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Odra, świnka, różyczka i ospa wietrzna"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "**MMR**: 2 dawki (13.–15. miesiąc i 6. rok życia). Dzieci, które dostały 2 dawki, **nie wymagają trzeciej**.",
+    "Dorośli nieuodpornieni: 2 dawki dla osób wcześniej nieszczepionych, które nie przechorowały odry.",
+    "Pracownicy ochrony zdrowia: zaleca się ocenę uodpornienia przeciw odrze, **zwłaszcza u urodzonych przed 1984 r.** – ze względu na termin wprowadzenia dwudawkowego schematu szczepień do PSO. Dowód odporności: udokumentowane 2 dawki, swoiste IgG albo zachorowanie potwierdzone laboratoryjnie.",
+    "**Ospa wietrzna**: pełny schemat to **2 dawki niezależnie od wieku** (1. dawka w 9.–11. miesiącu → 2. najwcześniej po 3 miesiącach; 1. dawka po 12. miesiącu → 2. najwcześniej po 6 tygodniach, nigdy wcześniej niż po 4 tygodniach). Osobie, która dostała jedną dawkę, można podać jedną dawkę innej szczepionki zawierającej wirusa ospy."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Wirusowe zapalenie wątroby typu B – bez rutynowych przypominających"
+  },
+  {
+   "t": "p",
+   "pl": "Szczepienie podstawowe: 3 dawki (0; 1; 6 miesięcy). **U osób zdrowych nie przewiduje się rutynowych szczepień przypominających** (cz. I.B). Także domownikom chorych na WZW B i nosicieli HBV szczepionym 0-1-6 **nie podaje się dawek przypominających** (cz. III.C). Nie szczepi się osób uprzednio zaszczepionych podstawowo, o ile mają wykrywalny poziom przeciwciał anty-HBs."
+  },
+  {
+   "t": "p",
+   "pl": "**Kontrola odpowiedzi**: u osób z grup ryzyka zakażenia HBV zaleca się oznaczenie anty-HBs **nie wcześniej niż 4 tygodnie** po ostatniej dawce (najlepiej między **4. a 6. tygodniem**). Uczniom szkół medycznych, studentom uczelni medycznych i pracownikom medycznym narażonym na HBV, zaszczepionym wcześniej podstawowo, oznacza się anty-HBs **jednorazowo** przed rozpoczęciem praktyk lub pracy o podwyższonym ryzyku. Oznaczenie anty-HBs u przewlekle chorych w ramach kwalifikacji do szczepienia jest nieodpłatne."
+  },
+  {
+   "t": "table",
+   "cap": "Rewakcynacja przeciw WZW B – kto i kiedy (cz. III.C pkt 6)",
+   "head": [
+    "Grupa",
+    "Postępowanie"
+   ],
+   "rows": [
+    [
+     "Niedobory odporności, cukrzyca",
+     "Jeśli po szczepieniu podstawowym anty-HBs < 10 j.m./l – kolejne **1–3 dawki**; jeśli nadal < 10 j.m./l – nie wykonuje się dalszych szczepień."
+    ],
+    [
+     "Nowotwory w trakcie leczenia immunosupresyjnego, po przeszczepieniu narządów",
+     "Utrzymywać anty-HBs **≥ 100 j.m./l**; kontrola co 6 miesięcy; gdy spadnie < 100 j.m./l – **podwójna dawka** szczepionki."
+    ],
+    [
+     "Zaawansowana choroba nerek (GFR < 30 ml/min), dializowani",
+     "Dawki przypominające wg ChPL i lekarza, gdy anty-HBs < 10 j.m./l; badanie przeciwciał co **6–12 miesięcy**."
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Szczepienia powtarzane regularnie: grypa, COVID-19, KZM"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "**Grypa – co roku.** PSO podaje powód wprost: szczepionki są ważne **tylko jeden sezon epidemiczny**, bo ich skład zmienia się co roku według zaleceń Światowej Organizacji Zdrowia. Dzieci szczepione pierwszy raz w życiu do 8. roku życia – **2 dawki w odstępie 4 tygodni**, potem 1 dawka na sezon. U osób ≥ 60 lat można użyć szczepionki wysokodawkowej albo standardowej. W ciąży – 1 dawka, powtarzana w każdej kolejnej ciąży w okresie zwiększonej zapadalności.",
+    "**COVID-19** – zgodnie z komunikatami Ministra Zdrowia (dawka przypominająca albo pierwsze szczepienie). W ciąży 1 dawka szczepionki mRNA, powtarzana w każdej kolejnej ciąży w okresie zwiększonej zapadalności.",
+    "**Kleszczowe zapalenie mózgu (KZM)**: 3 dawki w schemacie podstawowym, **dawka przypominająca co 3–5 lat** (dzieci i dorośli)."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Szczepienia bez dawek przypominających (według PSO 2027)"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "**RSV** (dorośli, kobiety w ciąży): szczepienie **jednodawkowe**; ze względu na brak danych nie opracowano wytycznych o kolejnych dawkach.",
+    "**Półpasiec**: 2 dawki w odstępie **2–6 miesięcy** (przy niedoborach odporności odstęp można skrócić do 1 miesiąca).",
+    "**WZW typu A**: 2 dawki w odstępie **6–12 miesięcy**. Po szczepieniu poekspozycyjnym zaleca się dawkę uzupełniającą po co najmniej 6 miesiącach – **w celu zapewnienia długotrwałej odporności**.",
+    "**HPV**: 2 dawki u dzieci 9–14 lat (odstęp 6–12 miesięcy), 3 dawki od 15 lat.",
+    "**Meningokoki – dorośli**: MenB – 2 dawki, MenACWY – 1 dawka; u dzieci schemat zależy od wieku i szczepionki."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Wścieklizna – ponowne narażenie"
+  },
+  {
+   "t": "p",
+   "pl": "Jeśli ponownemu narażeniu uległa osoba **uprzednio szczepiona** przeciw wściekliźnie (przed- lub poekspozycyjnie), podaje się **tylko dawki przypominające** według schematu przypominającego z ChPL. **Nie podaje się** wtedy swoistej immunoglobuliny ani surowicy."
+  },
+  {
+   "t": "p",
+   "pl": "💬 **Komentarz (spoza PSO)**: to dobry przykład działania pamięci immunologicznej – u osoby wcześniej zaszczepionej dawka przypominająca szybko wywołuje odpowiedź wtórną, a podanie gotowych przeciwciał (immunoglobuliny) mogłoby tę odpowiedź osłabić."
+  },
+  {
+   "t": "h",
+   "pl": "Ściąga: przypominające u dorosłych (PSO, cz. VII.C)"
+  },
+  {
+   "t": "table",
+   "cap": "Szczepienia zalecane dorosłym – dawki",
+   "head": [
+    "Szczepienie",
+    "Ile i jak często"
+   ],
+   "rows": [
+    [
+     "Błonica, tężec, krztuściec",
+     "1 dawka co 10 lat"
+    ],
+    [
+     "Grypa",
+     "1 dawka w sezonie (najlepiej na początku sezonu)"
+    ],
+    [
+     "COVID-19",
+     "1 dawka zgodnie z komunikatami Ministerstwa Zdrowia"
+    ],
+    [
+     "KZM",
+     "3 dawki podstawowe, przypominająca co 3–5 lat"
+    ],
+    [
+     "RSV",
+     "1 dawka, w szczególności po 50. roku życia"
+    ],
+    [
+     "Pneumokoki",
+     "Grupy ryzyka; od 50 lat: PCV13 + PPSV23 albo PCV20/PCV21"
+    ],
+    [
+     "WZW B / WZW A",
+     "3 dawki / 2 dawki dla wcześniej nieszczepionych"
+    ],
+    [
+     "MMR / ospa wietrzna",
+     "2 dawki dla nieszczepionych, którzy nie przechorowali"
+    ],
+    [
+     "Półpasiec",
+     "2 dawki: grupy ryzyka od 18 lat i wszyscy od ukończenia 50 lat"
+    ]
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Dawka uzupełniająca (16.–18. m.) domyka szczepienie podstawowe; przypominająca odnawia odporność po latach.",
+  "Błonica–tężec–krztuściec: 6. r.ż. DTaP → 14. r.ż. Tdap → 19. r.ż. Td → dorośli Td/Tdap **co 10 lat**.",
+  "Tdap w **każdej ciąży** (27.–36. tydzień; przy zagrożeniu porodem przedwczesnym od 20. tygodnia); ≥ 2 tygodnie odstępu od szczepionki RSV.",
+  "WZW B: u zdrowych **brak rutynowych przypominających**; anty-HBs 4–6 tyg. po ostatniej dawce w grupach ryzyka; rewakcynacja tylko w wybranych grupach.",
+  "Grypa co roku – szczepionka ważna jeden sezon, skład zmieniany wg WHO; dzieci ≤ 8 lat szczepione pierwszy raz – 2 dawki co 4 tygodnie.",
+  "KZM: przypominająca co 3–5 lat; RSV: 1 dawka, brak danych o kolejnych; MMR po 2 dawkach – bez trzeciej.",
+  "Wścieklizna u wcześniej szczepionego: tylko dawki przypominające, bez immunoglobuliny."
+ ],
+ "practice": [
+  "Przy każdej wizycie dorosłego zapytaj o ostatnią dawkę przeciw tężcowi – > 10 lat to wskazanie do Td/Tdap.",
+  "Ciężarna w 27.–36. tygodniu: zaproponuj Tdap (każda ciąża), grypę i COVID-19 w sezonie, RSV między 24. a 36. tygodniem – pamiętaj o odstępie Tdap–RSV.",
+  "Pracownik medyczny urodzony przed 1984 r.: sprawdź dokumentację 2 dawek MMR albo IgG przeciw odrze.",
+  "Student/medyk po szczepieniu WZW B: jednorazowe anty-HBs przed praktykami lub pracą o podwyższonym ryzyku.",
+  "Pacjent dializowany lub po przeszczepie: zaplanuj okresową kontrolę anty-HBs (co 6–12 / co 6 miesięcy)."
+ ],
+ "safety": [
+  "Nie skracaj odstępów między dawkami tej samej szczepionki poniżej podanych w ChPL – można je wydłużać, nie skracać (cz. IV).",
+  "U osób z obniżoną odpornością mogą obowiązywać odrębne wytyczne co do dawek przypominających (np. WZW B – wg lekarza)."
+ ],
+ "quiz": [
+  {
+   "q": "Zdrowa 30-latka zaszczepiona w dzieciństwie przeciw WZW B (3 dawki). Czy wymaga dawki przypominającej według PSO 2027?",
+   "options": [
+    "Tak, jedna dawka co 10 lat",
+    "Nie, u zdrowych brak rutynowych przypominających",
+    "Tak, jeśli minęło ponad 15 lat od 3. dawki",
+    "Tylko po oznaczeniu anty-HBs poniżej 100 j.m./l"
+   ],
+   "correct": 1,
+   "explain": "PSO wprost podaje, że u osób zdrowych nie przewiduje się rutynowych szczepień przypominających przeciw WZW B. Próg 100 j.m./l dotyczy chorych na nowotwory w trakcie immunosupresji i po przeszczepieniu narządów."
+  },
+  {
+   "q": "W którym okresie ciąży zaleca się szczepienie Tdap (bez zagrożenia porodem przedwczesnym)?",
+   "options": [
+    "Od ukończenia 27. do 36. tygodnia",
+    "Od 24. do 36. tygodnia, optymalnie od 32.",
+    "W I trymestrze, przed 14. tygodniem",
+    "Od ukończenia 20. do 32. tygodnia"
+   ],
+   "correct": 0,
+   "explain": "Tdap podaje się od ukończenia 27. do 36. tygodnia ciąży (przy zagrożeniu porodem przedwczesnym – po ukończeniu 20. tygodnia) i powtarza w każdej ciąży. Przedział 24.–36. tydzień (optymalnie 32.–36.) dotyczy szczepionki przeciw RSV."
+  },
+  {
+   "q": "Pacjent dializowany, po pełnym szczepieniu przeciw WZW B. Jak często PSO zaleca badanie anty-HBs?",
+   "options": [
+    "Jednorazowo, 4–6 tygodni po ostatniej dawce",
+    "Co 6 miesięcy z podwójną dawką przy < 100 j.m./l",
+    "Nie zaleca kontroli przeciwciał u dializowanych",
+    "Co 6–12 miesięcy, przypominająca przy < 10 j.m./l"
+   ],
+   "correct": 3,
+   "explain": "U osób z GFR < 30 ml/min i dializowanych zaleca się badanie przeciwciał co 6–12 miesięcy, a dawki przypominające wg ChPL i lekarza, gdy anty-HBs < 10 j.m./l. Kontrola co 6 miesięcy z progiem 100 j.m./l dotyczy chorych onkologicznych i po przeszczepieniu narządów."
+  },
+  {
+   "q": "Dlaczego szczepienie przeciw grypie powtarza się co roku, zgodnie z uzasadnieniem w PSO?",
+   "options": [
+    "Bo odporność po szczepieniu zanika po 3 miesiącach",
+    "Bo dawka przypominająca zastępuje szczepienie podstawowe",
+    "Bo skład szczepionki zmienia się co sezon wg zaleceń WHO",
+    "Bo szczepionka zawiera żywe, atenuowane wirusy grypy"
+   ],
+   "correct": 2,
+   "explain": "PSO uzasadnia to tym, że szczepionki są ważne tylko jeden sezon epidemiczny ze względu na zmiany ich składu według zaleceń Światowej Organizacji Zdrowia."
+  },
+  {
+   "q": "Co otrzymuje po pogryzieniu przez lisa osoba, która 3 lata temu przeszła pełne szczepienie przedekspozycyjne przeciw wściekliźnie?",
+   "options": [
+    "Pełny schemat poekspozycyjny i immunoglobulinę",
+    "Immunoglobulinę 20 j.m./kg mc. bez szczepionki",
+    "Tylko dawki przypominające szczepionki",
+    "Nic – szczepienie chroni dożywotnio"
+   ],
+   "correct": 2,
+   "explain": "U osoby uprzednio szczepionej przeciw wściekliźnie przy ponownym narażeniu podaje się tylko dawki przypominające według schematu z ChPL; nie podaje się swoistej immunoglobuliny ani surowicy."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Różnica: dawka uzupełniająca a przypominająca?",
+   "back": "Uzupełniająca domyka szczepienie podstawowe (np. 4. dawka DTP w 16.–18. m.); przypominająca odnawia odporność po latach (6., 14., 19. r.ż., dorośli)."
+  },
+  {
+   "front": "Dorosły – błonica i tężec?",
+   "back": "Pojedyncza dawka przypominająca co 10 lat: Td albo Tdap / Tdap-IPV."
+  },
+  {
+   "front": "Tdap w ciąży – kiedy i jak często?",
+   "back": "Od ukończenia 27. do 36. tyg. (przy zagrożeniu porodem przedwczesnym od 20. tyg.); w każdej ciąży."
+  },
+  {
+   "front": "Kontrola anty-HBs po szczepieniu w grupie ryzyka – kiedy?",
+   "back": "Nie wcześniej niż 4 tygodnie po ostatniej dawce, najlepiej między 4. a 6. tygodniem."
+  },
+  {
+   "front": "Rewakcynacja WZW B u chorego z cukrzycą lub niedoborem odporności?",
+   "back": "Anty-HBs < 10 j.m./l → 1–3 kolejne dawki; nadal < 10 → bez dalszych szczepień."
+  },
+  {
+   "front": "KZM – dawki przypominające?",
+   "back": "Co 3–5 lat po 3 dawkach podstawowych."
+  },
+  {
+   "front": "Dlaczego medykom urodzonym przed 1984 r. sprawdza się odporność na odrę?",
+   "back": "Ze względu na termin wprowadzenia dwudawkowego schematu szczepień przeciw odrze do PSO."
+  },
+  {
+   "front": "Grypa u dziecka szczepionego pierwszy raz (≤ 8 lat)?",
+   "back": "2 dawki w odstępie 4 tygodni, potem 1 dawka w każdym sezonie."
+  }
+ ]
+}

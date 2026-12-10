@@ -30,9 +30,12 @@ for (const f of files) {
   if (!Number.isInteger(a.minutes) || a.minutes < 3 || a.minutes > 120) err(f, 'minutes: liczba całkowita 3–120');
   if (!a.scope || typeof a.scope.full !== 'boolean' || !str(a.scope.text)) err(f, 'scope: {full: true/false, text}');
   const s = a.source || {};
-  if (!str(s.citation) || !str(s.journal) || !s.year || !(s.doi || s.pmid)) err(f, 'source: citation, journal, year i doi lub pmid');
-  if (!LICENSES.test(a.license?.name || '') || !/^https:\/\/creativecommons\.org\//.test(a.license?.url || '') || !str(a.license?.changes))
-    err(f, `licencja „${a.license?.name}” niedozwolona lub niepełna (bez ND; potrzebne url i opis zmian)`);
+  /* 🏛️ official documents (e.g. PSO – Komunikat GIS) are not protected by copyright (art. 4 ustawy o prawie autorskim) → link to the source */
+  const official = /^Dokument urzędowy/.test(a.license?.name || '');
+  if (!str(s.citation) || !str(s.journal) || !s.year || !(s.doi || s.pmid || (official && /^https:\/\//.test(s.url || ''))))
+    err(f, 'source: citation, journal, year i doi lub pmid (dokument urzędowy: url)');
+  if (!(official ? /^https:\/\//.test(a.license?.url || '') : LICENSES.test(a.license?.name || '') && /^https:\/\/creativecommons\.org\//.test(a.license?.url || ''))
+    || !str(a.license?.changes)) err(f, `licencja „${a.license?.name}” niedozwolona lub niepełna (bez ND; potrzebne url i opis zmian)`);
   if (!Array.isArray(a.blocks) || a.blocks.length < 3) err(f, 'za mało bloków tekstu');
   const check = (b, at) => {
     if (['h', 'h3', 'p'].includes(b.t)) { if (!str(b.pl)) err(f, at + ': brak pl'); if (b.en !== undefined && !str(b.en)) err(f, at + ': puste en'); }

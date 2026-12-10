@@ -69,6 +69,7 @@ Aplikacja i tak miesza kolejność odpowiedzi, a robot sprawdza: ta sama pozycja
 Rozdziały poza dziennym czasem: blok `{t:'more', title, sum, min, blocks:[…]}` – `sum` to skondensowane, ale **kompletne** omówienie
 (wszystkie liczby i wnioski rozdziału, akapity rozdziela `\n\n`), `blocks` – pełne tłumaczenie rozdziału (rozwijane przyciskiem); wtedy też `minutesFull`
 (cała praca), a `minutes` = główny tekst + omówienia.
+Wyjątek: **dokument urzędowy** (np. PSO – Komunikat GIS; bez ochrony prawa autorskiego, art. 4 pr. aut.): `license.name` zaczyna się od „Dokument urzędowy”, `license.url` i `source.url` = link do PDF (zamiast DOI/PMID); komentarze spoza dokumentu oznaczone „💬 Komentarz”.
 Opcjonalnie `extra` (id pakietu z `articles/packs.json` – artykuł dodatkowy, data = dzień dodania; robot sprawdza, że jest w pakiecie). Opcjonalnie `gloss` (`{"SKRÓT": "wyjaśnienie"}`) – skróty spoza `js/glossary.js` (nowe, częste skróty lepiej dopisać od razu do `GLOSS`).
 Robot `node tests/articles.mjs` sprawdza wszystko powyżej.
 
