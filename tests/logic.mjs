@@ -59,6 +59,14 @@ const p = plan(all, {b: {at: '2026-11-27'}}, '2026-11-28');
 eq('plan dnia', [p.main.id, p.dated, p.backlog.map(x => x.id), p.next.id], ['c', true, ['a'], 'n']);
 const px = plan([...all, {id: 'x', date: '2026-11-28', extra: 'p'}, {id: 'y', date: '2026-11-25', extra: 'p'}], {b: {at: '2026-11-27'}}, '2026-11-28');
 eq('📚 dodatkowe poza planem dnia', [px.main.id, px.backlog.map(x => x.id)], ['c', ['a']]);
+/* ⏸️ break for catching up: the oldest unread first, no article of the day; days of the break never break the run */
+const pp = plan(all, {b: {at: '2026-11-27'}}, '2026-11-28', true);
+eq('⏸️ przerwa: najstarsze najpierw', [pp.main.id, pp.dated, pp.backlog.map(x => x.id), pp.left], ['a', false, ['c'], 2]);
+const SP = S(['2026-11-23', '2026-11-24'], {});
+eq('⏸️ dni przerwy nie przerywają serii', streak({...SP, settings: {...SP.settings, pause: '2026-11-25'}}, '2026-11-29').n, 2);
+eq('⏸️ zakończona przerwa też chroni', streak({...S(['2026-11-23', '2026-11-24', '2026-11-29']),
+  settings: {...SP.settings, pauses: [['2026-11-25', '2026-11-28']]}}, '2026-11-29').n, 3);
+eq('bez przerwy seria pęka', streak(SP, '2026-11-29').n, 0);
 
 /* notifications: when and what (scripts/when.mjs) – 2026-11-30 is a Monday, 2026-11-29 a Sunday */
 const {slots, message, minutesOf} = await import('../scripts/when.mjs');
@@ -82,6 +90,10 @@ eq('treść rano', message('m', {S: U(), day: '2026-11-30', index: idx}),
   {title: '☀️ Artykuł dnia', body: 'Hiperkaliemia · 25 min', url: './#/a/2026-11-30-x', tag: 'morning'});
 eq('niedziela = quiz', message('m', {S: U(), day: '2026-11-29', index: idx}).url, './#/quiz-tygodnia');
 eq('wieczór z serią', message('e', {S: U({read: {y: {at: '2026-11-29'}}}), day: '2026-11-30', index: idx}).title, '🔥 Seria 1 dzień – nie przerywaj!');
+const UP = U({settings: {...U().settings, pause: '2026-11-28'}});
+eq('⏸️ przerwa: bez wieczornego przypomnienia', slots({S: UP, day: '2026-11-30', now: minutesOf('20:45'), log: {m: '2026-11-30'}}), []);
+eq('⏸️ przerwa: rano najstarszy zaległy', message('m', {S: UP, day: '2026-11-30', index: [...idx, {id: 'o', date: '2026-11-20', title: 'Stary', minutes: 9}]}),
+  {title: '⏸️ Nadrabianie – bez pośpiechu', body: 'Stary · 9 min · do nadrobienia: 2', url: './#/a/o', tag: 'morning'});
 
 /* 📊 weekly summary: Mon 23.11 – Sun 29.11; a0 (10 min) on Tue, a1 (20 min) + a2 (5 min) on Thu, one outside the week */
 const W = {read: {a0: {at: '2026-11-24'}, a1: {at: '2026-11-26'}, a2: {at: '2026-11-26'}, z: {at: '2026-11-30'}},
@@ -104,4 +116,4 @@ eq('dziedziny: ostatnia próba + LEK', fieldScores(FS, [{id: 'x', domain: 'pulmo
 eq('słabe dziedziny', weakFields(FS, [{id: 'x', domain: 'pulmonologia'}]).sort(), ['poz', 'pulmonologia']);
 
 if (bad) { console.log(`❌ ${bad} błędów w logice`); process.exit(1); }
-console.log('✅ Logika: seria dni, dzień ochronny, cele, odznaki, fiszki, plan dnia.');
+console.log('✅ Logika: seria dni, dzień ochronny, przerwa, cele, odznaki, fiszki, plan dnia.');

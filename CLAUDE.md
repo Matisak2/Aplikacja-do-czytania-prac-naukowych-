@@ -29,6 +29,9 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
   odpowiedzi w quizach i powtórkach zawsze w losowej kolejności (`quiz.order`), notatki z datą zmiany `store.noteTs` (przy łączeniu wygrywa nowsza),
   📚 zakładka **Dodatkowe** `#/dodatkowe` – pakiety tematyczne z `articles/packs.json` (`{packs:[{id, icon, title, intro, groups:[{title, items:[id…]}]}]}`);
   artykuły z polem `extra: "<id pakietu>"` są poza planem dnia, zaległościami i powiadomieniami, ale liczą się do serii dni, quizów, Trybu LEK i fiszek,
+  🗃️ zakładka **Działy** `#/dzialy` – wszystkie artykuły według dziedzin (data dodania, przeczytane, wynik quizu, ocena, postęp działu),
+  ⏸️ **przerwa na nadrabianie** (`settings.pause` = dzień startu, zakończone w `settings.pauses` `[[od, do]]`): zamiast artykułu dnia najstarsze
+  nieprzeczytane (`plan(…, pause)`), bez wieczornych przypomnień, dni przerwy nie przerywają serii (`progress.pausedOn`),
   `cloud.js` (Firebase, ładowany leniwie: logowanie e-mail/hasło, Firestore `users/<uid>` = ten sam obiekt co w `store.js`;
   po zalogowaniu kopia z telefonu i z chmury są **łączone** – nic przeczytanego, rozwiązanego ani zanotowanego nie ginie).
 - **Firebase**: projekt `aplikacja-do-czytania-prac` (osobny od Budżetu i Kalendarza), SDK z gstatic, wersja zamrożona 10.14.1.
@@ -75,7 +78,8 @@ Raz w tygodniu (**czwartek ok. 4:07** – limit tygodniowy Matiego odnawia się 
 (czas `minutes`, proporcje `basics`, wagi `weights` 0/1/2, `longPerWeek`/`longDay`, `weakFields` – dziedziny ze słabszymi quizami → trochę więcej,
 `feedback` – oceny Matiego: `up/down` (👍/👎), `easy/ok/hard` i to samo w `byField`; więcej „za trudny” → prostsze przeglądy i podstawy,
 więcej „za łatwy” → bardziej zaawansowane; dziedzina z przewagą 👎 → mniej lub inny typ prac).
-Nie powtarzaj tematów z ostatnich tygodni (sprawdź tytuły w indeksie). Publikuj od razu na `main` (zgoda właściciela). Zasady:
+**⏸️ Przerwa**: gdy w `plan/ustawienia.json` pole `pause` ma datę (Mati nadrabia zaległości) – **nie dodawaj nowych artykułów** w tym tygodniu,
+tylko napisz Matiemu krótko, ile ma do nadrobienia, i że automat wróci po wyłączeniu przerwy. Nie powtarzaj tematów z ostatnich tygodni (sprawdź tytuły w indeksie). Publikuj od razu na `main` (zgoda właściciela). Zasady:
 1. **Źródła**: PubMed / PubMed Central (konektor PubMed). Najpierw artykuły przeglądowe, wytyczne i ich omówienia, przełomowe badania,
    metaanalizy; także klasyki, jeśli nadal aktualne. **Renomowane czasopisma** (np. BMJ i czasopisma BMJ, Lancet-y w otwartym dostępie,
    JAMA Network Open, CMAJ, Am Fam Physician – jeśli licencja pozwala, czasopisma towarzystw naukowych, Cochrane z licencją CC, BMC/PLOS

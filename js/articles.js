@@ -36,16 +36,22 @@ export async function packs() {
 export function warm(ids) { ids.forEach(id => { article(id).catch(() => {}); }); }
 
 /* What the „Dziś” screen shows. today = the article dated today (or, when there is none, the newest unread one);
-   backlog („Zaległe”) = older unread ones, at most 3 (older ones wait quietly in the archive). Extras (📚) never enter the plan. */
-export function plan(all, read, day) {
+   backlog („Zaległe”) = older unread ones, at most 3 (older ones wait quietly in the archive). Extras (📚) never enter the plan.
+   ⏸️ pause (catching up): no article of the day – the oldest unread first, then the next ones in order; left = all still to read. */
+export function plan(all, read, day, pause = false) {
   all = all.filter(a => !a.extra); /* 📚 dodatkowe – tylko w swojej zakładce */
   const due = all.filter(a => a.date <= day);
-  const dated = due.find(a => a.date === day) || null;
+  const next = all.filter(a => a.date > day).sort((a, b) => a.date.localeCompare(b.date))[0] || null;
   const unread = due.filter(a => !read[a.id]);
+  if (pause) {
+    const q = unread.slice().sort((a, b) => a.date.localeCompare(b.date) || a.id.localeCompare(b.id));
+    return {main: q[0] || null, dated: false, pause: true, backlog: q.slice(1, 4), next, more: Math.max(0, q.length - 4), left: q.length};
+  }
+  const dated = due.find(a => a.date === day) || null;
   const main = dated || unread[0] || null;
   const backlog = unread.filter(a => a !== main).slice(0, 3);
-  const next = all.filter(a => a.date > day).sort((a, b) => a.date.localeCompare(b.date))[0] || null;
-  return {main, dated: !!dated, backlog, next, more: Math.max(0, unread.filter(a => a !== main).length - 3)};
+  return {main, dated: !!dated, pause: false, backlog, next, more: Math.max(0, unread.filter(a => a !== main).length - 3),
+    left: unread.length};
 }
 /* Monday..Sunday of the week of `day`, each with: read anything that day? */
 export function weekMarks(read, mon) {

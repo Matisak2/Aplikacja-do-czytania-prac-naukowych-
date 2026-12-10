@@ -184,7 +184,7 @@ for (const theme of ['light', 'dark']) {
   await page.goto(url + '#/');
   await page.waitForSelector('.today, .empty');
   await check(page, 'dzis-po', theme);
-  for (const [hash, name] of [['#/archiwum', 'archiwum'], ['#/dodatkowe', 'dodatkowe'], ['#/postepy', 'postepy'], ['#/tydzien', 'tydzien'], ['#/slowniczek', 'slowniczek'], ['#/zakreslenia', 'zakreslenia'], ['#/eksport', 'eksport'],
+  for (const [hash, name] of [['#/archiwum', 'archiwum'], ['#/dzialy', 'dzialy'], ['#/dodatkowe', 'dodatkowe'], ['#/postepy', 'postepy'], ['#/tydzien', 'tydzien'], ['#/slowniczek', 'slowniczek'], ['#/zakreslenia', 'zakreslenia'], ['#/eksport', 'eksport'],
     ['#/ustawienia', 'ustawienia']]) {
     await page.goto(url + hash); await page.waitForSelector('main .card'); await check(page, name, theme);
   }
@@ -199,6 +199,14 @@ for (const theme of ['light', 'dark']) {
   await page.click('[data-k=minutes][data-v="20"]');
   await page.reload(); await page.waitForSelector('main .card');
   if (await page.locator('[data-k=minutes][data-v="20"]').getAttribute('aria-pressed') !== 'true') problems.push(`[${theme}] ustawienie nie zapisało się`);
+  /* ⏸️ break for catching up: on in Ustawienia → banner on Dziś; Działy open with every field */
+  await page.click('[data-pause="1"]'); await page.goto(url + '#/'); await page.waitForSelector('.pausecard');
+  if (!/Przerwa na nadrabianie/.test(await page.locator('.pausecard').textContent())) problems.push(`[${theme}] przerwa: brak paska na Dziś`);
+  await check(page, 'dzis-przerwa', theme);
+  await page.goto(url + '#/dzialy'); await page.waitForSelector('.dz'); await page.locator('.dz summary').first().click();
+  if (!await page.locator('.dz[open] .row').count()) problems.push(`[${theme}] Działy: dział się nie rozwija`);
+  await check(page, 'dzialy-otwarte', theme);
+  await page.goto(url + '#/ustawienia'); await page.waitForSelector('[data-pause="0"]'); await page.click('[data-pause="0"]');
   /* 🌙 „Auto” follows the phone's dark mode */
   await page.emulateMedia({colorScheme: 'dark'}); await page.click('[data-k=theme][data-v=\'"auto"\']');
   if (await page.evaluate(() => document.body.dataset.theme) !== 'dark') problems.push(`[${theme}] motyw Auto nie idzie za telefonem`);

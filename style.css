@@ -502,3 +502,29 @@ body[data-theme=dark] .bars .r.weak .n,body[data-theme=dark] .wk{color:#f87171}
 #prose h2[id],#prose .more[id],#sumCard,#quiz,#noteCard{scroll-margin-top:76px}
 .set .newset{margin:0 0 8px;padding:8px 10px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line)}
 .quick .ht{display:block;font-weight:900;text-decoration:none;margin-bottom:2px;color:var(--fg)}
+/* ⏸️ break for catching up */
+.pausecard{display:flex;align-items:center;gap:12px;background:linear-gradient(150deg,#ede9fe,var(--surface) 70%);border-color:#ddd6fe}
+body[data-theme=dark] .pausecard{background:linear-gradient(150deg,#2a2347,var(--surface) 70%);border-color:#3f3670}
+.pausecard div{flex:1;min-width:0}
+.pausecard b{display:block;font-size:15.5px}
+.pausecard small{color:var(--muted);font-weight:700}
+.pausecard .btn{width:auto;margin:0;padding:0 16px;min-height:44px;flex:none}
+/* 🗃️ Działy */
+.tabs{grid-template-columns:repeat(6,1fr)}
+.tabs a{font-size:10.5px;letter-spacing:-.01em}
+.tabs a span{width:40px}
+.dz{padding:6px 12px}
+.dz summary{display:flex;gap:12px;align-items:center;cursor:pointer;list-style:none;padding:8px 0}
+.dz summary::-webkit-details-marker{display:none}
+.dz summary::after{content:'›';font-weight:900;color:var(--muted);transition:transform .2s}
+.dz[open] summary::after{transform:rotate(90deg)}
+.dz summary .ic{width:42px;height:42px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:20px;flex:none;
+  background:hsl(var(--h,170) 80% 94%)}
+body[data-theme=dark] .dz summary .ic{background:hsl(var(--h,170) 25% 20%)}
+.dz summary .tx{flex:1;min-width:0}
+.dz summary .tx b{display:block;font-weight:900}
+.dz summary .tx small{display:block;color:var(--muted);font-size:12.5px;font-weight:700;margin:1px 0 5px}
+.dz[open] summary{border-bottom:1px solid var(--line);margin-bottom:2px}
+.row .tx small.fx{color:var(--fg);font-weight:700}
+.row .tx small.fx.ok{color:var(--ok-ink)}
+.dz .btn{margin:8px 0 6px}

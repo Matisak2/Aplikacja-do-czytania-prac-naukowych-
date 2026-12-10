@@ -9,14 +9,20 @@ export function activeDays(S) {
   return d;
 }
 
+/* ⏸️ a day inside a break for catching up (settings.pause = start of the current one, settings.pauses = finished ones) */
+export function pausedOn(S, d) {
+  const s = S.settings || {};
+  return (!!s.pause && d >= s.pause) || (s.pauses || []).some(([f, t]) => d >= f && d <= t);
+}
+
 /* Walks back from `day`. A day does not break the run when it was active, when it is not a reading day (settings.days),
    or when it is Sunday with the weekly quiz instead of an article. One missed reading day per Monday–Sunday week is covered
-   by the protective day 🛡️. Today counts only once done – until then the run from yesterday is shown. */
+   by the protective day 🛡️. Days of a break for catching up ⏸️ never break the run. Today counts only once done – until then the run from yesterday is shown. */
 export function streak(S, day = today()) {
   const act = activeDays(S), days = new Set(S.settings?.days || [0, 1, 2, 3, 4, 5, 6]), sq = S.settings?.sundayQuiz;
   const first = [...act].sort()[0];
   if (!first) return {n: 0, shieldUsed: false, todayDone: false};
-  const free = d => !days.has(weekday(d)) || (sq && weekday(d) === 0);
+  const free = d => !days.has(weekday(d)) || (sq && weekday(d) === 0) || pausedOn(S, d);
   const todayDone = act.has(day);
   let d = todayDone ? day : addDays(day, -1), n = 0;
   const used = new Set();

@@ -26,6 +26,8 @@ export const DEFAULTS = {
     theme: 'light', font: 'serif', size: 2, showEn: true,
     hlLast: 'y',          /* the last highlighter colour */
     hlNames: {},          /* own names of the 8 highlighter colours (empty = default) */
+    pause: '',            /* ⏸️ catching up: the day the break started ('' = off) – no new article of the day, the oldest unread first */
+    pauses: [],           /* finished breaks [[from, to], …] – those days never break the run of days */
   },
   read: {},   /* id → {at: 'YYYY-MM-DD', ts} */
   pos: {},    /* id → scroll position 0..1 */
@@ -72,6 +74,13 @@ export const data = () => S;
 export const settings = () => S.settings;
 export const onChange = f => { subs.add(f); return () => subs.delete(f); };
 export function setSetting(k, v) { S.settings[k] = v; save(); }
+/* ⏸️ break for catching up: on = from today; off = the period is kept (the run of days stays safe for those days) */
+export function setPause(on) {
+  const s = S.settings, d = today();
+  if (on && !s.pause) s.pause = d;
+  if (!on && s.pause) { s.pauses = [...(s.pauses || []), [s.pause, d]].slice(-20); s.pause = ''; }
+  save();
+}
 export function setWeight(id, w) { S.settings.weights = {...S.settings.weights, [id]: w}; save(); }
 export function markRead(id, on = true, nCards = 0) {
   if (on) { S.read[id] = {at: today(), ts: Date.now()}; addArticle(S.cards, id, nCards); } else delete S.read[id];

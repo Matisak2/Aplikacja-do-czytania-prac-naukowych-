@@ -1,4 +1,4 @@
-// Dawka Wiedzy – screens and navigation (hash router): #/ Dziś, #/a/<id> article, #/archiwum, #/dodatkowe, #/postepy, #/ustawienia.
+// Dawka Wiedzy – screens and navigation (hash router): #/ Dziś, #/a/<id> article, #/archiwum, #/dzialy, #/dodatkowe, #/postepy, #/ustawienia.
 import {$, $$, esc, rich, today, hourNow, plDate, monday, weekday, addDays, DAYS_SHORT, plural} from './util.js';
 import {DOMAINS, domain, kind} from './domains.js';
 import * as store from './store.js';
@@ -12,7 +12,7 @@ import {todayKeys, parse, STEPS} from './review.js';
 const app = $('#app');
 let cloud = null; /* js/cloud.js once loaded (Firebase); null = this phone only */
 let view = 'home';
-const VERSION = 'v11';
+const VERSION = 'v12';
 
 /* ---------- look (theme, text size, font) ---------- */
 /* 🌙 „Auto” follows the phone (dark at night when the phone switches) */
@@ -86,7 +86,7 @@ function greeting() {
 async function viewHome() {
   header({sub: plDate(today())}); tab('home');
   const all = await list(), day = today(), d = store.data();
-  const p = plan(all, d.read, day);
+  const p = plan(all, d.read, day, !!d.settings.pause);
   warm([...new Set([p.main, ...p.backlog].filter(Boolean).map(a => a.id)
     .concat(all.filter(a => a.date >= addDays(day, -7) && a.date <= addDays(day, 7)).map(a => a.id)))]); /* 📶 a week back and ahead offline */
   const wk = weekMarks(d.read, monday(day));
@@ -96,7 +96,7 @@ async function viewHome() {
     const a = p.main, done = store.isRead(a.id), pos = store.posOf(a.id);
     const lbl = done ? 'Przeczytane ✓ – otwórz ponownie' : pos > 0.03 ? `Czytaj dalej (${Math.round(pos * 100)}%)` : 'Czytaj';
     main = `<section class="card today" style="--h:${domain(a.domain).hue}">${chips(a, done ? '<span class="chip ok">✓ Przeczytane</span>' : '')}`
-      + `<div class="eyebrow">${p.dated ? '☀️ Artykuł dnia' : '📌 Na dziś proponuję'}</div>`
+      + `<div class="eyebrow">${p.pause ? '⏸️ Nadrabiasz – najstarszy nieprzeczytany' : p.dated ? '☀️ Artykuł dnia' : '📌 Na dziś proponuję'}</div>`
       + `<h2 class="atitle">${esc(a.title)}</h2><p class="otitle">${esc(a.titleOrig)}</p>`
       + `<div class="why"><b class="lbl">Dlaczego warto</b>${rich(a.why || '')}</div>`
       + `<a class="btn${done ? ' done' : ''}" href="#/a/${encodeURIComponent(a.id)}">${lbl}</a></section>`;
@@ -105,8 +105,14 @@ async function viewHome() {
     else main = `<section class="card empty"><div class="big">🌿</div><p><b>Na dziś wszystko przeczytane.</b></p>`
       + `<p>${p.next ? `Kolejny artykuł: ${esc(plDate(p.next.date))}.` : 'Nowe artykuły przygotuje cotygodniowy automat (etap 4).'}</p></section>`;
   }
-  const back = p.backlog.length ? `<div class="h2">Zaległe</div><section class="card">${p.backlog.map(rowOf).join('')}`
-    + (p.more ? `<p class="mini">…i ${p.more} ${plural(p.more, 'starszy', 'starsze', 'starszych')} w Archiwum – bez presji.</p>` : '') + '</section>' : '';
+  const back = p.backlog.length ? `<div class="h2">${p.pause ? 'Kolejne do nadrobienia' : 'Zaległe'}</div><section class="card">${p.backlog.map(rowOf).join('')}`
+    + (p.more ? `<p class="mini">…i ${p.more} ${p.pause ? plural(p.more, 'kolejny', 'kolejne', 'kolejnych') : plural(p.more, 'starszy', 'starsze', 'starszych')}`
+      + ` – wszystkie w zakładce <a href="#/dzialy">🗃️ Działy</a>, bez presji.</p>` : '') + '</section>' : '';
+  /* ⏸️ the break for catching up: a banner while on; a gentle offer when the backlog grows */
+  const pause = p.pause ? `<section class="card pausecard"><div><b>⏸️ Przerwa na nadrabianie</b><small>Do nadrobienia: ${p.left} · `
+    + `nowe artykuły nie przybywają, seria dni jest bezpieczna</small></div><button class="btn soft" data-pause="0">Zakończ</button></section>`
+    : p.left >= 4 ? `<section class="card pausecard"><div><b>Sporo zaległości (${p.left})?</b><small>Włącz przerwę – nadrobisz po kolei, `
+    + `bez nowych artykułów i bez utraty serii.</small></div><button class="btn soft" data-pause="1">⏸️ Przerwa</button></section>` : '';
   const week = `<div class="h2">Ten tydzień</div><section class="card"><div class="week">`
     + wk.map(x => `<div>${DAYS_SHORT[new Date(x.d + 'T12:00:00Z').getUTCDay()]}<i class="${x.on ? 'on' : ''}${x.d === day ? ' now' : ''}">${x.on ? '✓' : ''}</i></div>`).join('')
     + `</div><p class="mini" style="margin:10px 0 0;text-align:center">${readWeek ? `W tym tygodniu: ${readWeek} ${plural(readWeek, 'dzień', 'dni', 'dni')} z lekturą. Tak trzymaj!`
@@ -131,8 +137,9 @@ async function viewHome() {
   app.innerHTML = `<section class="hello"><h1>${greeting()}</h1><p>Twoja dawka wiedzy na dziś 💊</p>`
     + `<div class="pills"><span class="pill fire${st.n ? '' : ' off'}">🔥 ${st.n} ${plural(st.n, 'dzień', 'dni', 'dni')} z rzędu</span>`
     + `<span class="pill">🎯 ${gl.week.done}/${gl.week.goal} w tygodniu</span></div></section>`
-    + `${login}${sunday}${main}${rev}${back}${week}`
+    + `${login}${pause}${sunday}${main}${rev}${back}${week}`
     + '<div class="qlinks"><a class="btn soft" href="#/lek">🎯 Tryb LEK</a><a class="btn soft" href="#/szybko">⚡ Szybka powtórka</a></div>';
+  wirePause(viewHome);
 }
 
 /* ---------- Artykuł ---------- */
@@ -442,8 +449,51 @@ async function viewExtras() {
     + (P.length ? P.map(one).join('') : '<section class="card empty"><div class="big">📚</div><p>Na razie pusto.</p></section>');
 }
 
-/* ---------- Postępy ---------- */
 const bar = (done, goal) => `<span class="gbar"><i style="width:${Math.min(100, done / goal * 100)}%"></i></span>`;
+/* ⏸️ the break buttons (Dziś, Ustawienia) */
+function wirePause(again) {
+  $$('[data-pause]', app).forEach(b => b.addEventListener('click', () => {
+    const on = b.dataset.pause === '1'; store.setPause(on);
+    toast(on ? '⏸️ Przerwa włączona – nadrabiaj spokojnie' : '▶️ Wracają artykuły dnia'); again();
+  }));
+}
+
+/* ---------- 🗃️ Działy: every article by field – date added, quiz result, progress ---------- */
+async function viewFields() {
+  header({title: 'Działy'}); tab('fields');
+  const all = (await list()).filter(a => a.date <= today()), d = store.data(), fs = fieldScores(d, all);
+  const read = all.filter(a => d.read[a.id]).length;
+  const qz = all.map(a => d.quiz[a.id]).filter(q => q?.total), qs = qz.reduce((x, q) => x + q.best, 0), qt = qz.reduce((x, q) => x + q.total, 0);
+  const line = a => {
+    const q = d.quiz[a.id], r = store.rateOf(a.id), dm = domain(a.domain), ok = store.isRead(a.id), pos = store.posOf(a.id);
+    const st = ok ? `✓ przeczytane ${esc(plDate(d.read[a.id].at, {day: 'numeric', month: 'short'}))}`
+      : pos > 0.03 ? `📖 przeczytane w ${Math.round(pos * 100)}%` : 'do przeczytania';
+    const fx = [q?.total ? `🧩 ${q.best}/${q.total}${q.tries > 1 ? ` (ost. ${q.last})` : ''}` : ok ? '🧩 quiz czeka' : '',
+      r.like === 1 ? '👍' : r.like === -1 ? '👎' : '', {easy: 'za łatwy', ok: 'w sam raz', hard: 'za trudny'}[r.level] || '',
+      store.isFav(a.id) ? '⭐' : '', store.noteOf(a.id) ? '📝' : '', store.hlOf(a.id).length ? '🖍️' : ''].filter(Boolean).join(' · ');
+    return `<a class="row" href="#/a/${encodeURIComponent(a.id)}"><span class="ic" style="--h:${dm.hue}">${ok ? '✅' : a.extra ? '📚' : kind(a.kind).icon}</span>`
+      + `<span class="tx"><b>${esc(a.title)}</b><small>dodano ${esc(plDate(a.date, {day: 'numeric', month: 'short', year: 'numeric'}))} · ${a.minutes} min · `
+      + `${esc(kind(a.kind).name)}${a.extra ? ' · 📚 dodatkowe' : ''}</small><small class="fx${ok ? ' ok' : ''}">${st}${fx ? ' · ' + fx : ''}</small></span></a>`;
+  };
+  const groups = DOMAINS.map(x => ({...x, arts: all.filter(a => a.domain === x.id)})).filter(x => x.arts.length);
+  app.innerHTML = '<section class="hello"><h1>🗃️ Działy</h1><p>Wszystkie artykuły według dziedzin – z datą dodania, wynikami quizów i postępem. '
+    + 'Nic tu nie znika.</p></section>'
+    + `<div class="stats"><div class="stat"><b>${read}/${all.length}</b><small>przeczytane</small></div>`
+    + `<div class="stat"><b>${all.length - read}</b><small>do przeczytania</small></div>`
+    + `<div class="stat"><b>${qt ? Math.round(qs / qt * 100) + '%' : '–'}</b><small>quizy (najlepsze)</small></div></div>`
+    + (d.settings.pause ? `<a class="card cloudtip" href="#/">⏸️ <span><b>Trwa przerwa na nadrabianie</b> – od `
+      + `${esc(plDate(d.settings.pause, {day: 'numeric', month: 'short'}))}</span> ›</a>` : '')
+    + groups.map(g => {
+      const n = g.arts.filter(a => d.read[a.id]).length, f = fs[g.id], left = g.arts.length - n;
+      return `<details class="card dz"><summary><span class="ic" style="--h:${g.hue}">${g.icon}</span><span class="tx"><b>${esc(g.name)}</b>`
+        + `<small>${n}/${g.arts.length} przeczytane${left ? ` · ${left} do przeczytania` : ' ✓'}${f ? ` · 🎯 ${f.pct}%` : ''}</small>`
+        + `${bar(n, g.arts.length)}</span></summary>${g.arts.map(line).join('')}`
+        + (f ? `<a class="btn soft" href="#/lek/${g.id}">🎯 Poćwicz: ${esc(g.name)} (Tryb LEK)</a>` : '') + '</details>';
+    }).join('')
+    + '<p class="mini center">🧩 quiz: najlepszy wynik (i ostatni) · 🎯 % w dziedzinie: ostatnie próby quizów i Tryb LEK</p>';
+}
+
+/* ---------- Postępy ---------- */
 async function viewProgress() {
   header({title: 'Postępy'}); tab('progress');
   const all = await list(), d = store.data(), day = today();
@@ -778,6 +828,11 @@ function viewSettings() {
     + `${opt('longPerWeek', 0, 'Nie')}${opt('longPerWeek', 1, '1× / tydz.')}${opt('longPerWeek', 2, '2× / tydz.')}</div></div>`
     + `<div class="it"${s.longPerWeek ? '' : ' hidden'}><span>Najchętniej w dzień</span><div class="days">`
     + `${order.map(d => opt('longDay', d, DAYS_SHORT[d])).join('')}</div></div></section>`
+    + `<section class="card set" id="pause"><h2>⏸️ Przerwa na nadrabianie</h2><p class="mini" style="margin:0 0 8px">Gdy zaległości rosną: `
+    + `zamiast artykułu dnia dostajesz po kolei najstarsze nieprzeczytane, automat nie dokłada nowych artykułów (od najbliższego tygodnia), `
+    + `nie ma wieczornych przypomnień, a dni przerwy nie przerywają serii. Wszystkie artykuły czekają w zakładce 🗃️ Działy.</p>`
+    + (s.pause ? `<p style="margin:0 0 8px">Włączona od <b>${esc(plDate(s.pause))}</b>.</p><button class="btn" data-pause="0">▶️ Zakończ przerwę</button>`
+      : '<button class="btn soft" data-pause="1">⏸️ Włącz przerwę</button>') + '</section>'
     + `<section class="card set"><h2>🔁 Powtórki fiszek</h2><div class="it"><span>Najwyżej dziennie<small>Reszta poczeka na kolejne dni</small></span>`
     + `<div class="opts">${opt('revMax', 20, '20')}${opt('revMax', 30, '30')}${opt('revMax', 50, '50')}${opt('revMax', 0, 'Bez limitu')}</div></div>`
     + `<div class="it"><span>Nowych dziennie<small>Fiszki z nowych artykułów i błędy z quizów</small></span>`
@@ -800,7 +855,7 @@ function viewSettings() {
     + `<section class="card set"><h2>🙂 O Tobie</h2><div class="it"><span>Jak się do Ciebie zwracać</span>`
     + `<input type="text" id="name" maxlength="24" placeholder="np. Mati" value="${esc(s.name)}"></div></section>`
     + `<p class="mini" style="text-align:center">Dawka Wiedzy · ${VERSION}<br>Artykuły z licencjami Creative Commons, przetłumaczone przez AI.</p>`;
-  wireAccount(); wirePush();
+  wireAccount(); wirePush(); wirePause(viewSettings);
   $$('[data-k]', app).forEach(b => b.addEventListener('click', () => {
     store.setSetting(b.dataset.k, JSON.parse(b.dataset.v)); applyLook(); viewSettings();
   }));
@@ -915,6 +970,7 @@ async function route() {
     if (h.startsWith('/a/')) await viewArticle(h.slice(3));
     else { scrollTo(0, 0);
       if (h === '/archiwum') await viewArchive();
+      else if (h === '/dzialy') await viewFields();
       else if (h === '/postepy') await viewProgress();
       else if (h === '/dodatkowe') await viewExtras();
       else if (h === '/powtorki') await viewReview();

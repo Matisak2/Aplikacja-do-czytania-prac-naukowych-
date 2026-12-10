@@ -31,6 +31,7 @@ const out = {
   days: days.length ? days : [0, 1, 2, 3, 4, 5, 6], sundayQuiz: s.sundayQuiz !== false,
   longPerWeek: num(s.longPerWeek, [0, 1, 2], 1), longDay: num(s.longDay, [0, 1, 2, 3, 4, 5, 6], 6),
   weakFields: weakFields(S, index).filter(d => IDS.has(d)), feedback: fb,
+  pause: /^\d{4}-\d{2}-\d{2}$/.test(s.pause || '') ? s.pause : '', /* ⏸️ catching up – the automat adds no new articles that week */
 };
 mkdirSync(new URL('../plan/', import.meta.url), {recursive: true});
 writeFileSync(new URL('../plan/ustawienia.json', import.meta.url), JSON.stringify(out, null, 1) + '\n');
