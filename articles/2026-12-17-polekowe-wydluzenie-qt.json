@@ -1,0 +1,602 @@
+{
+  "id": "2026-12-17-polekowe-wydluzenie-qt",
+  "date": "2026-12-17",
+  "kind": "podstawy",
+  "domain": "farmakologia",
+  "minutes": 19,
+  "minutesFull": 22,
+  "long": false,
+  "lek": true,
+  "title": "Polekowe wydłużenie odstępu QT – jak oceniać ryzyko i postępować w codziennej praktyce",
+  "titleOrig": "Managing drug-induced QT prolongation in clinical practice",
+  "why": "Hydroksyzyna na noc, ondansetron po operacji, klarytromycyna na zapalenie płuc, citalopram, haloperydol na majaczenie – leki wydłużające QT przepisuje każdy lekarz, często kilka naraz. Ten przegląd z Postgraduate Medical Journal (grupa BMJ) daje **prosty algorytm**: 3 pytania (chory – lek – interakcje), **normy QTc (< 450 / < 460 ms), próg 500 ms i wzrost o > 50 ms**, kiedy robić EKG i kiedy wołać kardiologa. Do tego tabela leków „dużego” i „pewnego” ryzyka – świetna na LEK i na dyżur.",
+  "scope": {
+    "full": true,
+    "text": "Pełne tłumaczenie całej pracy (bez bibliografii i listy „kluczowych pozycji piśmiennictwa”), z tabelami 1–4 i opisem rycin. Tabela 3 (narzędzia oceny ryzyka) i pytania sprawdzające autorów są w rozwijanych omówieniach."
+  },
+  "readerNotes": [
+    "**Ryzyko na 10 ms – trzy wersje w jednej pracy:** streszczenie mówi o ~5%, tekst – o 5–7% wzroście ryzyka TdP, a pytanie sprawdzające uznaje „20 ms = 5%” za fałsz. Zapamiętaj: każde +10 ms QTc ≈ +5–7% ryzyka.",
+    "**Progi:** w wielu zaleceniach (np. ESC, ChPL) za istotne uznaje się QTc > 500 ms **lub wydłużenie o > 60 ms** względem wartości wyjściowej; autorzy proponują ostrożniejsze > 50 ms. Do konsultacji kardiologicznej podają przykład QTc > 480 ms bez leków.",
+    "**Wzór Bazetta** przy tachykardii zawyża QTc (nadmierna korekcja) – przy rytmie > 90–100/min lepszy jest wzór Fridericii (QT/∛RR) lub Framingham; przy bloku odnogi QT trzeba oceniać inaczej (np. odejmując nadmiar QRS lub mierząc JT).",
+    "**Kategorie ryzyka** pochodzą z wykazów online (CredibleMeds: „known / possible / conditional risk”) i komunikatów MHRA – nie są tożsame z ChPL w Polsce. W Polsce bardzo często stosowana **hydroksyzyna** jest w kategorii „pewnego ryzyka” (URPL/EMA ograniczyły jej dawki u starszych).",
+    "**Literówki w oryginale:** „Brompendol” (bromperydol), „Cabozanitib” (kabozantynib), cybenzolina w klasie Ia i III; „receptory” zamiast „kanały jonowe”; na ryc. 2 dane odczytano z wykresu programem, więc są przybliżone.",
+    "Postgraduate Medical Journal to czasopismo przeglądowe grupy BMJ; praca jest przeglądem narracyjnym jednego ośrodka (Leeds), z algorytmem autorskim (niezwalidowanym)."
+  ],
+  "source": {
+    "authors": "Rani Khatib, Fatima R. N. Sabir, Caroline Omari, Chris Pepper, Muzahir Hassan Tayebjee",
+    "journal": "Postgraduate Medical Journal",
+    "year": 2021,
+    "doi": "10.1136/postgradmedj-2020-138661",
+    "pmid": "33122341",
+    "pmcid": "PMC8237186",
+    "citation": "Khatib R, Sabir FRN, Omari C, Pepper C, Tayebjee MH. Managing drug-induced QT prolongation in clinical practice. Postgrad Med J. 2021;97(1149):452–458."
+  },
+  "license": {
+    "name": "CC BY-NC 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "changes": "Zmiany: tłumaczenie na język polski; tabele przetłumaczone i uporządkowane (tabela 1 – czynniki w wierszach, tabela 2 – nazwy leków po polsku, tabela 4 jako lista); ryciny opisane słownie; pominięcie streszczenia, bibliografii, „kluczowych pozycji piśmiennictwa” i numerów odnośników; pytania sprawdzające połączone z odpowiedziami; dodanie podsumowania, uwag dla czytelnika, pytań i fiszek."
+  },
+  "keyPoints": [
+    "QT = depolaryzacja + repolaryzacja komór; leki wydłużają go głównie przez blokowanie kanałów potasowych IKr.",
+    "Normy QTc: < 450 ms (mężczyźni), < 460 ms (kobiety); > 500 ms – znacznie większe ryzyko TdP; każde +10 ms ≈ +5–7% ryzyka TdP.",
+    "Czynniki ryzyka TdP: niemodyfikowalne – wrodzony LQTS, choroba serca, nieleczona choroba tarczycy, niewydolność wątroby/nerek, płeć żeńska, wiek > 65 lat; modyfikowalne – bradykardia, hipokaliemia, hipomagnezemia, hipokalcemia, niedawna kardiowersja lekiem wydłużającym QT.",
+    "> 70% przypadków polekowego wydłużenia QT występuje przy ≥ 2 czynnikach ryzyka.",
+    "Lek zmieniający QTc o > 20 ms budzi niepokój (haloperydol 15–30 ms, sotalol 10–40 ms i TdP do 5%); amiodaron mocno wydłuża QT, ale rzadko wywołuje TdP.",
+    "Interakcje: farmakodynamiczne (2 leki wydłużające QT), farmakokinetyczne (np. inhibitory CYP3A4), elektrolitowe (diuretyki → hipokaliemia).",
+    "Monitorowanie: EKG wyjściowe i po 4–5 okresach półtrwania; przy QTc > 500 ms lub wzroście > 50 ms – wyrównaj elektrolity, potem zmniejsz dawkę lub odstaw."
+  ],
+  "practice": [
+    "Zanim przepiszesz lek wydłużający QT, zadaj 4 pytania: czynniki ryzyka chorego? ryzyko leku? interakcje? czy lek jest niezbędny i czy jest alternatywa?",
+    "Wyrównaj potas i magnez do górnej części normy przed i w trakcie leczenia lekami wydłużającymi QT.",
+    "Lek dużego ryzyka lub chory z czynnikami ryzyka/innym lekiem wydłużającym QT → EKG przed i po osiągnięciu stanu stacjonarnego.",
+    "Wrodzony LQTS lub już wydłużony QT → zawsze szukaj alternatywy, nawet dla leku małego ryzyka.",
+    "Kołatanie serca, zawroty głowy lub omdlenie u chorego na leku wydłużającym QT → EKG niezależnie od innych czynników."
+  ],
+  "safety": [
+    "TdP – polimorficzny częstoskurcz komorowy; leczenie doraźne: siarczan magnezu dożylnie (np. 2 g), wyrównanie potasu, odstawienie leków wydłużających QT, przy niestabilności – defibrylacja.",
+    "Unikaj łączenia dwóch leków wydłużających QT (np. makrolid + haloperydol, ondansetron + citalopram) u starszych kobiet z hipokaliemią i chorobą serca.",
+    "Diuretyki pętlowe i tiazydowe, biegunka, wymioty i niedożywienie sprzyjają hipokaliemii i hipomagnezemii – kontroluj elektrolity."
+  ],
+  "quiz": [
+    {
+      "q": "Jakie wartości QTc uznaje się zwykle za prawidłowe wg przeglądu Khatib i wsp.?",
+      "options": [
+        "< 440 ms u mężczyzn i < 450 ms u kobiet",
+        "< 450 ms u mężczyzn i < 460 ms u kobiet",
+        "< 460 ms u mężczyzn i < 470 ms u kobiet",
+        "< 470 ms u mężczyzn i < 480 ms u kobiet"
+      ],
+      "correct": 1,
+      "explain": "Za prawidłowy QTc uważa się zwykle < 450 ms u mężczyzn i < 460 ms u kobiet; QTc > 500 ms wiąże się ze znacznie większym ryzykiem TdP."
+    },
+    {
+      "q": "Który lek przeciwarytmiczny znacznie wydłuża QT, ale rzadko wywołuje torsade de pointes?",
+      "options": [
+        "Sotalol",
+        "Chinidyna",
+        "Dizopiramid",
+        "Amiodaron"
+      ],
+      "correct": 3,
+      "explain": "Amiodaron działa jednorodnie na mięsień komór, więc mimo znacznego wydłużenia QT rzadko wywołuje TdP; sotalol wywołuje TdP nawet u 5% leczonych, a chinidyna i dizopiramid – nawet w dawkach terapeutycznych."
+    },
+    {
+      "q": "Który z wymienionych czynników ryzyka TdP jest modyfikowalny?",
+      "options": [
+        "Wiek powyżej 65 lat",
+        "Płeć żeńska",
+        "Hipomagnezemia",
+        "Przebyty zawał serca"
+      ],
+      "correct": 2,
+      "explain": "Modyfikowalne są: bradykardia, niewyrównane zaburzenia elektrolitowe (hipokaliemia, hipomagnezemia, hipokalcemia) i niedawna kardiowersja lekiem wydłużającym QT. Wiek, płeć i choroba strukturalna serca są niemodyfikowalne."
+    },
+    {
+      "q": "Kiedy wg autorów powtórzyć EKG po włączeniu leku wydłużającego QT u chorego z czynnikami ryzyka?",
+      "options": [
+        "Po 24 godzinach od pierwszej dawki",
+        "Po ok. 4–5 okresach półtrwania leku",
+        "Po 3 miesiącach leczenia",
+        "Dopiero po wystąpieniu objawów arytmii"
+      ],
+      "correct": 1,
+      "explain": "EKG wyjściowe i ponowne, gdy lek osiągnie stan stacjonarny – zwykle po ok. 4–5 okresach półtrwania; potem w razie potrzeby (np. objawy) i po zmianie dawki."
+    },
+    {
+      "q": "Jak postąpić, gdy w trakcie leczenia QTc wzrosło do 510 ms?",
+      "options": [
+        "Od razu dodać beta-adrenolityk i kontynuować lek",
+        "Sprawdzić i wyrównać elektrolity, a potem rozważyć zmniejszenie dawki lub odstawienie",
+        "Kontynuować bez zmian, bo próg alarmowy to 550 ms",
+        "Zamienić lek na inny z tej samej grupy bez kontroli EKG"
+      ],
+      "correct": 1,
+      "explain": "Przy istotnej zmianie QTc (wzrost > 50 ms lub wartość > 500 ms) najpierw sprawdź i wyrównaj elektrolity; jeśli wydłużenie nie ustępuje – zmniejsz dawkę lub odstaw lek."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Główny mechanizm polekowego wydłużenia QT?",
+      "back": "Blokowanie kanałów potasowych IKr (szybka składowa prądu prostowniczego opóźnionego) → wydłużenie repolaryzacji."
+    },
+    {
+      "front": "Normy QTc i próg dużego ryzyka?",
+      "back": "< 450 ms (M), < 460 ms (K); > 500 ms – znacznie większe ryzyko TdP; każde +10 ms ≈ +5–7% ryzyka."
+    },
+    {
+      "front": "Wzór Bazetta i jego wada?",
+      "back": "QTc = QT/√RR; przy szybkim rytmie nadmiernie koryguje, przy wolnym – niedostatecznie (lepiej Fridericia, Framingham)."
+    },
+    {
+      "front": "Modyfikowalne czynniki ryzyka TdP?",
+      "back": "Bradykardia; hipokaliemia, hipomagnezemia, hipokalcemia; niedawna kardiowersja lekiem wydłużającym QT."
+    },
+    {
+      "front": "Haloperydol, moksyfloksacyna, klarytromycyna – o ile wydłużają QTc?",
+      "back": "Haloperydol 15–30 ms (duże ryzyko), moksyfloksacyna 400 mg 7,5–12,5 ms (pewne ryzyko), klarytromycyna < 5 ms („niepewne”, ale opisano TdP)."
+    },
+    {
+      "front": "Sotalol a TdP?",
+      "back": "Wydłuża QTc o 10–40 ms przy 160–640 mg/d, zwiększa dyspersję repolaryzacji, TdP nawet u 5% leczonych."
+    },
+    {
+      "front": "3 mechanizmy interakcji zwiększających ryzyko wydłużenia QT?",
+      "back": "Farmakodynamiczne (2 leki wydłużające QT), farmakokinetyczne (np. rytonawir hamuje CYP3A4 → więcej chinidyny), polekowe zaburzenia elektrolitowe (diuretyki)."
+    },
+    {
+      "front": "Kiedy konsultacja kardiologiczna przy wydłużonym QT?",
+      "back": "Niejasne EKG (np. QTc > 480 ms bez leków, utrzymujące się wydłużenie mimo korekty) lub komorowe zaburzenia rytmu; zebrać wywiad kardiologiczny i rodzinny."
+    }
+  ],
+  "gloss": {
+    "QTc": "odstęp QT skorygowany względem częstości rytmu serca",
+    "TdP": "torsade de pointes – polimorficzny częstoskurcz komorowy przy wydłużonym QT",
+    "LQTS": "zespół długiego QT (ang. long QT syndrome)",
+    "IKr": "szybka składowa opóźnionego prądu prostowniczego potasowego – główny cel leków wydłużających QT",
+    "MHRA": "Medicines and Healthcare products Regulatory Agency – brytyjski urząd ds. leków",
+    "CredibleMeds": "internetowa baza leków wydłużających QT i ich kategorii ryzyka",
+    "CCCU": "oddział intensywnej opieki kardiologicznej (ang. cardiac critical care unit)",
+    "NOS1AP": "białko adaptorowe syntazy tlenku azotu 1 – jego polimorfizmy wiążą się z dłuższym QT",
+    "U&Es": "mocznik i elektrolity (ang. urea and electrolytes)"
+  },
+  "blocks": [
+    {
+      "t": "h",
+      "pl": "Wprowadzenie",
+      "en": "INTRODUCTION"
+    },
+    {
+      "t": "p",
+      "pl": "Odstęp QT to czas od początku depolaryzacji do końca repolaryzacji komór; repolaryzacja zajmuje większą część tego odstępu, bo przy braku zaburzeń przewodzenia depolaryzacja przebiega szybko (ryc. 1). Leżące u podstaw procesy fizjologiczne wynikają z przepływu sodu, potasu i wapnia przez swoiste kanały (w oryginale „receptory”) w błonie komórkowej i siateczce śródplazmatycznej. Za depolaryzację odpowiadają głównie kanały sodowe, choć późny prąd sodowy uczestniczy też w repolaryzacji. Kanały wapniowe są ważne dla utrzymania fazy plateau potencjału czynnościowego, a kanały potasowe odgrywają główną rolę w repolaryzacji. Nieprawidłowości tych kanałów mogą głęboko zmieniać potencjał czynnościowy serca – np. zaburzenia kanałów potasowych mogą wydłużać repolaryzację, co w EKG może się objawić wydłużeniem QT.",
+      "en": "The QT interval is the time from the onset of ventricular depolarisation to the end of ventricular repolarisation; the latter accounting for the majority of the interval as depolarisation in the absence of conduction disease is rapid (figure 1). The underlying physiological processes are a result of movement of sodium, potassium and calcium via specific receptors located in the cell membrane and endoplasmic reticulum. Sodium channels are mainly responsible for depolarisation; however, the late sodium current contributes to repolarisation. Calcium channels are important in maintaining the plateau phase of the action potential, and potassium channels play a major role in repolarisation. Abnormalities of these receptors can have profound effects on the cardiac action potential, for example, abnormalities in the potassium channels can prolong repolarisation. The latter can result in QT prolongation on the ECG."
+    },
+    {
+      "t": "p",
+      "pl": "Rycina 1. Pomiar odstępu QT (od początku załamka Q do końca załamka T; odstęp RR między mierzonym a poprzedzającym zespołem służy do korekcji).",
+      "en": "Figure 1 Measurement of the QT interval."
+    },
+    {
+      "t": "p",
+      "pl": "Przyczyny wydłużenia QT dzielą się na wrodzone i nabyte. Wrodzony zespół długiego QT (ang. _long QT syndrome_, LQTS) to choroba dziedziczna o kilku postaciach, wywołana mutacjami genów kodujących podjednostki kanałów jonowych lub białka regulatorowe. Z wydłużeniem QT wiązano też polimorfizmy innych genów, np. kodującego białko adaptorowe syntazy tlenku azotu 1 (NOS1AP). LQTS jest jednak rzadki – szacunkowo ok. 1 na 2000–2500 żywych urodzeń. Wielu chorych nie ma objawów, więc wrodzony LQTS wykrywa się często przypadkowo w EKG, na podstawie wywiadu rodzinnego lub gdy pojawią się objawy, np. omdlenia. Nabyte wydłużenie QT jest częstsze od wrodzonego i często wynika ze strukturalnej choroby serca (np. zawał serca, niewydolność serca, przerost lewej komory) oraz z leków wydłużających QT. Do wydłużenia QT mogą też predysponować liczne inne czynniki indywidualne, opisane dalej.",
+      "en": "Causes of QT prolongation can be divided into two categories: congenital or acquired. Congenital long QT syndrome (LQTS) is an inherited disease, it has several forms, and is caused by mutations in the genes encoding specific ion-channel subunits or regulatory proteins. Polymorphisms in various other genes—for example that encoding the nitric oxide synthase 1 adaptor protein (NOS1AP)—have also been associated with increases in the QT interval. Nonetheless, LQTS is typically rare, with an estimated prevalence of approximately 1 in 2000–2500 live births. Many patients are asymptomatic and thus congenital LQTS is often discovered incidentally on an ECG, by family history, or after eventually experiencing symptoms such as syncope. Acquired QT prolongation is more prevalent than the congenital form and is often a result of structural heart disease (eg, myocardial infarction, heart failure, left ventricular hypertrophy) and drugs that prolong the QT interval. Many other individual risk factors, detailed later, may also predispose to the prolongation of QT interval."
+    },
+    {
+      "t": "p",
+      "pl": "Niezależnie od przyczyny wydłużenie QT ma znaczenie kliniczne. Częstość omdleń, zatrzymania krążenia i nagłego zgonu zwykle rośnie wraz z wydłużeniem QT, choć ocenę utrudnia nieliniowy charakter tej zależności (ryc. 2). Wydłużeniu QT mogą towarzyszyć arytmogenne depolaryzacje następcze; predysponuje ono do częstoskurczu komorowego typu _torsade de pointes_ (TdP) – potencjalnie zagrażającej życiu postaci polimorficznego częstoskurczu komorowego. U niektórych osób TdP pojawia się przy umiarkowanym wydłużeniu QT, a inne nie mają żadnych skutków nawet przy znacznie wydłużonym QT.",
+      "en": "Whatever the underlying cause, prolongation of the QT interval is clinically significant. Syncope, cardiac arrest and sudden death typically increase with increasing QT although assessment is complicated by the relationship being non-linear (figure 2). QT prolongation may be accompanied by arrhythmogenic after-depolarisations, and predisposes patients to a condition known as Torsades de Pointes (TdP), a potentially life-threatening form of polymorphic ventricular tachycardia. For some individuals, TdP may occur with modest QT prolongation, whereas others may experience no effects even with markedly prolonged QT."
+    },
+    {
+      "t": "p",
+      "pl": "Rycina 2. Nieliniowa zależność między szacowanym odsetkiem chorych bez zdarzeń sercowych do 40. roku życia a odstępem QT skorygowanym względem częstości rytmu (QTc). Badanie objęło 647 chorych z rodzin z zespołem długiego QT, podzielonych na cztery kwartyle QTc. „Zdarzenia sercowe” – omdlenie, zatrzymanie krążenia lub nagły zgon – narastały nieliniowo wraz z wydłużeniem QTc. Dane odczytano z krzywej przeżycia Kaplana-Meiera z pracy Priori i wsp. (2003) programem WebPlotDigitizer v3.9.",
+      "en": "Figure 2 Non-linear relationship in the estimated rate of patients being free of cardiac events at 40 years of age and QT interval corrected for heart rate (QTc). The study included 647 patients from families with long-QT syndrome divided into four quartiles based on QTc interval. ‘Cardiac events’ were defined as the occurrence of syncope, cardiac arrest or sudden death, and these increased non-linearly with increasing QTc. Data were extracted from a Kaplan–Meier survival graph presented in Priori et al (2003) using WebPlotDigitizer v3.9."
+    },
+    {
+      "t": "p",
+      "pl": "Ryzyko TdP zwiększa wiele czynników (tabela 1). Wiele z nich jest niemodyfikowalnych, więc nie poddaje się interwencji. Najczęstszym czynnikiem środowiskowym wywołującym nabyty LQTS są jednak niektóre leki, a ich stosowanie często można zmienić, by zmniejszyć ryzyko wydłużenia QT, a tym samym TdP.",
+      "en": "There are multiple factors that can increase the risk of TdP (table 1). Many are not modifiable and hence not amenable to specific medical intervention. However, the most common environmental stressor resulting in acquired LQTS is the use of particular drug therapies, which can often be modified to reduce the risk of QT interval prolongation and hence of TdP."
+    },
+    {
+      "t": "p",
+      "pl": "Mechanizmy wpływu niektórych leków na odstęp QT nie są w pełni wyjaśnione. Uważa się jednak, że w większości przypadków chodzi o działanie na swoiste kanały potasowe – szybką składową prądu prostowniczego opóźnionego (IKr). Odgrywają one kluczową rolę w repolaryzacji serca, a ich zahamowanie wydłuża potencjały czynnościowe, a więc i odstęp QT. Na przykład lek przeciwpsychotyczny haloperydol jest dość wybiórczym blokerem kanału IKr i wydłuża QT (o 15–30 ms) zależnie od dawki; wiadomo, że wywołuje TdP. Leki przeciwarytmiczne, takie jak chinidyna i dizopiramid, blokują kanały sodowe i potasowe i wiążą się z wydłużeniem QT; TdP opisywano przy ich dawkach terapeutycznych i podterapeutycznych. TdP wywołany lekami przeciwarytmicznymi często pojawia się przy hipokaliemii lub hipomagnezemii. Trójpierścieniowe leki przeciwdepresyjne wydłużają QT głównie przez blokowanie kanałów sodowych, choć efekt ten nasila się przy jednoczesnym stosowaniu blokera kanałów potasowych.",
+      "en": "The mechanisms that underlie the impact of certain drugs on the QT interval have not been fully elucidated. However, in most instances, it is thought to relate to effects on specific potassium channels known as rapid delayed rectifiers (IKr). These play a crucial role in cardiac repolarisation and their inhibition extends individual action potentials and hence prolongs the QT interval. For example, the antipsychotic medication, haloperidol, is a more specific blocker of the IKr potassium channel and prolongs QT (by 15–30 ms) in a dose-dependent manner; and it is known to cause TdP. Antiarrhythmic agents such as quinidine and disopyramide are known to block both the sodium and potassium channels, and are associated with QT interval prolongation. TdP was reported with these drugs at therapeutic or subtherapeutic doses. Antiarrhythmics-induced TdP is often precipitated in the presence of hypokalaemia or hypomagnesaemia. Tricyclic antidepressants can prolong the QT interval primarily by blocking sodium channels, although this effect is increased if a potassium channel blocker is co-administered."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 1. Czynniki ryzyka TdP u chorych z polekowym wydłużeniem QT",
+      "head": [
+        "Niemodyfikowalne",
+        "Potencjalnie modyfikowalne"
+      ],
+      "rows": [
+        [
+          "Wrodzony zespół długiego QT* – u tych chorych nie należy stosować leków wydłużających QT",
+          "Bradykardia"
+        ],
+        [
+          "Strukturalne choroby serca: niewydolność serca (niska frakcja wyrzutowa), przerost lewej komory, zawał serca",
+          "Niewyrównane zaburzenia elektrolitowe (hipokaliemia, hipomagnezemia, hipokalcemia)"
+        ],
+        [
+          "Nieleczona choroba tarczycy – częściej niedoczynność",
+          "Niedawna kardiowersja lekiem wydłużającym QT"
+        ],
+        [
+          "Upośledzona czynność wątroby lub nerek (może wpływać na metabolizm leków)",
+          ""
+        ],
+        [
+          "Płeć żeńska",
+          ""
+        ],
+        [
+          "Wiek > 65 lat",
+          ""
+        ]
+      ],
+      "note": "* Wrodzony zespół długiego QT jest rzadki (ok. 1 na 2000–2500 niemowląt), ale wiąże się z ryzykiem arytmii i przedwczesnego nagłego zgonu."
+    },
+    {
+      "t": "p",
+      "pl": "Aby zmniejszyć ryzyko TdP, personel medyczny powinien znać leki wydłużające QT. Zaleceń dotyczących postępowania z ryzykiem polekowego wydłużenia QT w praktyce jest jednak niewiele. W wielu badaniach zaproponowano modele przewidywania wydłużenia QT lub TdP, ale często nie dają się one uogólnić na wszystkie populacje i nie mówią, co robić, gdy chory dużego ryzyka zostanie już wskazany. W tym przeglądzie podpowiadamy, co brać pod uwagę, przepisując leki wydłużające QT w dowolnej specjalności, by racjonalnie ważyć ryzyko i korzyści i wspierać całościową ocenę kliniczną. Opisujemy też zalecane kroki, gdy wydłużenie QT już wystąpi.",
+      "en": "To reduce the risk of TdP, healthcare professionals should be aware of drugs that can prolong the QT interval. However, few recommendations exist for managing the risk of drug-induced QT prolongation in clinical practice. Many studies have introduced risk models for predicting prolongation of the QT interval/TdP, but these tools are often not generalisable across all populations. They also do not provide guidance on how to manage high-risk cases once identified. In this review, we provide guidance on what should be considered when prescribing QT-prolonging medications in any speciality, in order to rationalise the associated risks and benefits and support clinicians in making clinical judgements in a holistic manner. We also describe the recommended steps in managing QT prolongation if it arises."
+    },
+    {
+      "t": "h",
+      "pl": "Jaki odstęp QT jest prawidłowy i jakie wydłużenie jest istotne?",
+      "en": "WHAT IS A NORMAL QT INTERVAL AND WHAT LEVEL OF INCREASE IS SIGNIFICANT?"
+    },
+    {
+      "t": "p",
+      "pl": "QT należy oceniać w dobrej jakości zapisie EKG bez artefaktów i ze stabilną linią izoelektryczną – jako średnią z co najmniej 3–5 cykli serca.",
+      "en": "The QT interval should be assessed from a good-quality ECG readout that is free from noise artefacts and has a stable baseline. It should be determined as a mean value based on at least 3–5 cardiac cycles."
+    },
+    {
+      "t": "p",
+      "pl": "Przed oceną QT trzeba przejrzeć cały zapis EKG, by upewnić się, że zmiany QT nie wynikają z innych stanów, takich jak bradykardia, zawał serca czy kardiomiopatia. Ponadto u chorych z nieprawidłowym czasem trwania QRS (np. z blokiem odnogi pęczka Hisa) QT nie da się ocenić w zwykły sposób.",
+      "en": "It is important to review the entire ECG before specifically assessing the QT interval, to ensure that other conditions such as bradycardia, myocardial infarction or cardiomyopathy are not responsible for any changes in QT. In addition, the QT interval cannot be assessed in the usual way in patients whose QRS duration is abnormal (eg, those with bundle branch block)."
+    },
+    {
+      "t": "p",
+      "pl": "Nawet przy poza tym prawidłowym EKG ocenę QT utrudnia duża zmienność naturalna – QT zwykle wydłuża się przy wolniejszym rytmie i skraca przy szybszym. Zaproponowano różne wzory korygujące te wahania, dające „skorygowany QT” (QTc). W praktyce najczęściej używa się wzoru Bazetta, ale przy szybkim rytmie może on nadmiernie korygować, a przy wolnym – niedostatecznie. Inne wzory, np. Fridericii lub Framingham, mogą sprawdzać się lepiej.",
+      "en": "Even in patients with an otherwise normal ECG readout, analysis of the QT interval is made more difficult by substantial natural variability. For example, it is typically prolonged at slower heart rates and shortened when heart rate is increased. However, various formulae have been proposed to adjust for these variations, thus producing a ‘corrected QT’ (QTc) value. The most frequently used formula in clinical practice is the version proposed by Bazett, although this is associated with potential overcorrection at high heart rates and undercorrection at lower heart rates. Other formulae, such as those of Fridericia or Framingham, may perform better."
+    },
+    {
+      "t": "p",
+      "pl": "Wielu lekarzy – także kardiologów – nie zawsze trafnie rozpoznaje długi QT, co prowadzi do „fałszywych alarmów” i niepotrzebnie niepokoi chorych. Prostą, ustandaryzowaną metodą pomiaru QT może być podejście trzyetapowe:",
+      "en": "Many physicians—including cardiologists—are not always able to accurately identify a long QT interval, and this can lead to ‘false alarms’ that cause unnecessary concern to patients. The following three-step approach may be an easy-to-use standardised method for measuring QT:"
+    },
+    {
+      "t": "ol",
+      "pl": [
+        "Zmierz QT od początku załamka Q do końca załamka T, zdefiniowanego jako punkt przecięcia stycznej do najbardziej stromego odcinka końcowego ramienia załamka T z linią izoelektryczną.",
+        "Zastosuj wzór Bazetta: QTc = QT/√RR, gdzie RR to odstęp między mierzonym a poprzedzającym zespołem (ryc. 1).",
+        "Zastosuj odpowiedni próg QTc, by odróżnić prawidłowy QT od wydłużonego."
+      ],
+      "en": [
+        "Measure QT from the initial inflection of the Q wave to the end of the T wave, defined as the intersection of a tangent to the steepest slope of the last limb of the T wave and the baseline.",
+        "Apply Bazett’s formula to obtain QTc (defined as QT/√RR from the RR interval between the measured and the preceding complex on the ECG; figure 1).",
+        "Apply an appropriate QTc threshold to differentiate normal from prolonged QT intervals."
+      ]
+    },
+    {
+      "t": "p",
+      "pl": "Za prawidłowy QTc uważa się zwykle < 450 ms u mężczyzn i < 460 ms u kobiet. Skłonność kobiet do dłuższego QT zmniejsza się z wiekiem – sugeruje się, że hormony płciowe zmieniają aktywność kanałów jonowych serca, a przez to QT. Dlatego u osób starszych różnice progów między płciami mają mniejsze znaczenie. Niezależnie od tego nie ustalono progu, poniżej którego wydłużenie QTc byłoby wolne od ryzyka proarytmicznego. QTc między „normą” dla danej płci a 500 ms uznaje się zwykle za wydłużony; QTc > 500 ms może wiązać się ze znacznie zwiększonym ryzykiem TdP. Ogólnie każde wydłużenie QTc o 10 ms zwiększa ryzyko TdP o ok. 5–7%.",
+      "en": "Normal QTc intervals are typically considered to be <450 ms for men and <460 ms for women. It should be noted that the predisposition to prolonged QT interval in women diminishes with increasing age; it has been suggested that cardiac ion channel activity is altered by sex hormones, which in turn affects the QT interval. Thus, differences in cut-off points between men and women are not as relevant among older people. Irrespective of this, there is no established threshold below which QTc prolongation is free from proarrhythmic risk. A QTc interval between the sex-specific ‘normal’ threshold and 500 ms is generally considered to be prolonged; a QTc interval >500 ms may be associated with a substantially elevated risk of TdP. In general, for every 10 ms increase in the QTc interval, there is around a 5–7% increase in the risk of developing TdP."
+    },
+    {
+      "t": "h",
+      "pl": "Co brać pod uwagę, oceniając ryzyko wydłużenia QT?",
+      "en": "WHAT SHOULD BE CONSIDERED WHEN ASSESSING QT PROLONGATION RISK?"
+    },
+    {
+      "t": "p",
+      "pl": "Przepisując lek, który może wydłużać QT, należy rozważyć trzy czynniki, by lepiej ocenić ryzyko i zdecydować o dalszym postępowaniu.",
+      "en": "When prescribing a drug that may be associated with QT prolongation, the following three factors should be considered to better understand the risk and decide on appropriate actions."
+    },
+    {
+      "t": "h3",
+      "pl": "Indywidualne czynniki ryzyka TdP podczas leczenia lekami wydłużającymi QT",
+      "en": "Individual patient risk factors that increase the risk of TdP with QT-prolonging drugs"
+    },
+    {
+      "t": "p",
+      "pl": "Najważniejsze czynniki ryzyka związane z chorym podsumowuje tabela 1. Niektóre są bardzo częste, np. płeć żeńska i wiek > 65 lat, inne – rzadkie, np. wrodzony zespół długiego QT. Większość klinicznych przypadków polekowego wydłużenia QT występuje przy co najmniej jednym z tych czynników, a > 70% – przy dwóch lub więcej. U osób ze zwiększonym ryzykiem TdP decyzję o włączeniu leku wydłużającego QT należy podjąć wspólnie z chorym, jasno przedstawiając możliwe skutki.",
+      "en": "Key patient-related risk factors are summarised in table 1. Some are very common, such as female sex and age >65 years; others are rare, such as congenital long QT syndrome. Most clinical cases of drug-induced QT prolongation occur in the presence of at least one of these risk factors, and >70% occur in the presence of two or more. For individuals with an elevated risk of TdP, the decision to commence a QT-prolonging drug should be made collaboratively with the patient, and the potential impact should be clearly communicated."
+    },
+    {
+      "t": "h3",
+      "pl": "Ryzyko i stopień wydłużenia QT związane z lekiem",
+      "en": "Potential risk and degree of QT prolongation associated with the drug"
+    },
+    {
+      "t": "p",
+      "pl": "Brytyjska agencja ds. leków (MHRA) wydała ostrzeżenia o polekowym wydłużeniu QT dla wielu często stosowanych leków, takich jak citalopram, domperydon, ondansetron i chinina. W praktyce dane o ryzyku arytmii dla leków wydłużających QTc o < 20 ms są niejednoznaczne; leki zmieniające wyjściowy QTc o > 20 ms powinny budzić niepokój. Na przykład haloperydol wydłuża QT o 15–30 ms, więc można go uznać za lek dużego ryzyka. Moksyfloksacyna 400 mg wydłuża QTc o 7,5–12,5 ms, co wskazuje na pewne ryzyko. Klarytromycyna wydłuża natomiast QTc o < 5 ms i zaliczono ją do leków o „niepewnym” ryzyku, ale z powodu rzadkich doniesień o TdP wskazana jest pewna ostrożność, zwłaszcza w połączeniu z innymi lekami wydłużającymi QT. Stopień wydłużenia QT i związane z nim ryzyko przy łączeniu leków wydłużających QT wciąż nie są znane, ale takie połączenia niekoniecznie działają addytywnie. Dlatego należy przyjąć podejście pragmatyczne.",
+      "en": "The UK Medicines and Healthcare products Regulatory Agency (MHRA) has released warnings relating to drug-induced QT prolongation for many commonly used drugs, such as citalopram, domperidone, ondansetron and quinine. From a practical perspective, data are inconclusive with regard to arrhythmic risk for drugs that increase the QTc interval by <20 ms; drugs associated with a change in baseline QTc of >20 ms should raise concern. For example, haloperidol prolongs the QT interval by 15–30 ms, and hence may be considered high risk. Moxifloxacin 400 mg has been associated with QTc interval increases of 7.5–12.5 ms, indicative of some potential risk. By contrast, clarithromycin is associated with increases in QTc interval of <5 ms and has been categorised as ‘uncertain’ risk, but in view of rare reports of TdP, some caution may be advisable, particularly when using it with other QT-prolonging drugs. The extent and the associated risk of developing QT prolongation when combining drugs with QT-prolonging effects are still unknown, but such combinations do not necessarily have an additive effect. Hence, a pragmatic approach should be employed."
+    },
+    {
+      "t": "p",
+      "pl": "Związek zmian QT z TdP jest bardzo zmienny. Na przykład amiodaron może znacznie wydłużać QT, ale zwykle działa jednorodnie na mięsień komór i rzadko wywołuje TdP; sotalol natomiast częściej wywołuje TdP, zwłaszcza w większych dawkach. Sotalol w dawkach 160–640 mg/dobę wydłuża QTc o 10–40 ms. Zwiększa też dyspersję repolaryzacji komór i może wywołać TdP nawet u 5% leczonych. Ponadto stopień wydłużenia QT przy tym samym leku różni się między osobami i często zależy od dawki.",
+      "en": "The link between changes in QT and TdP is highly variable. For example, amiodarone can markedly increase QT, but typically has a homogenous effect on the ventricular myocardium and rarely causes TdP; by contrast, sotalol is associated with a greater incidence of TdP, particularly at higher doses. The effect of sotalol on QTc prolongation varies from 10 to 40 ms at doses of 160–640 mg/day. It should also be noted that sotalol is associated with increased dispersion of ventricular repolarisation and can cause TdP in up to 5% of exposed patients. Furthermore, the extent of QT prolongation can vary between individuals taking the same drug, and can often be dose dependent."
+    },
+    {
+      "t": "p",
+      "pl": "Pełne wykazy leków związanych z wydłużeniem QT są dostępne online, a dodatkowe informacje podają komunikaty bezpieczeństwa MHRA. Leki można podzielić na leki „dużego ryzyka”, „pewnego ryzyka” i o ryzyku potencjalnym, „jeszcze niesklasyfikowanym”. Wybrane leki z każdej kategorii podaje tabela 2 – lista z pewnością nie jest pełna.",
+      "en": "Nonetheless, comprehensive lists of drugs that are linked to QT prolongation are available online, and individual MHRA Drug Safety Updates may provide further information. Specific drugs can be classified as having ‘high risk’, ‘some risk’ or potential risk that is currently ‘not categorised’. Selected drugs from each category are provided in table 2, although this list is certainly not exhaustive."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 2. Wybrane leki mogące wydłużać QT",
+      "head": [
+        "Duże ryzyko",
+        "Pewne ryzyko",
+        "Ryzyko niesklasyfikowane*"
+      ],
+      "rows": [
+        [
+          "Leki przeciwarytmiczne klasy Ia (ajmalina, cybenzolina, dizopiramid, hydrochinidyna, prokainamid, chinidyna); klasy III (amiodaron, azymilid, cybenzolina, dofetylid, dronedaron, ibutylid, sotalol, wernakalant); trójtlenek arsenu; pochodne artemizyniny (artemizynina, artemeter/lumefantryna, artenimol); halofantryna; haloperydol; ketanseryna; mezorydazyna; panobinostat; pimozyd; rybocyklib; sertindol; tiorydazyna; wandetanib",
+          "Amisulpryd, anagrelid, bedakilina, bosutynib, kabozantynib, chlorpromazyna, citalopram, kryzotynib, dazatynib, delamanid, domperydon, dolasetron, droperydol, efawirenz, erybulina, escitalopram, flukonazol, gatyfloksacyna, hydroksyzyna, iloperydon, lapatynib, lewomepromazyna, metadon, moksyfloksacyna, nilotynib, ondansetron, paliperydon, pasyreotyd, pazopanib, chinina, ranolazyna, romidepsyna, sakwinawir wzmocniony rytonawirem, sildenafil, sorafenib, sparfloksacyna, sultopryd, sunitynib, telaprewir, tolterodyna, toremifen, trójpierścieniowe leki przeciwdepresyjne, wardenafil, worykonazol, zyprazydon",
+          "Amifamprydyna; antyandrogeny (abirateron, bikalutamid, enzalutamid, flutamid, nilutamid); antracykliny; apomorfina; asenapina; atomoksetyna; azytromycyna; boceprewir; bromperydol; cyprofloksacyna; klarytromycyna; klofazymina; chlorochina; klozapina; erytromycyna; foskarnet; analogi gonadoliberyny (buserelina, goserelina, histrelina, leuprorelina, triptorelina); antagoniści gonadoliberyny (degareliks); lewofloksacyna; lit; lofeksydyna; oksaliplatyna; olanzapina; oksytocyna; pentamidyna (dożylnie); pipera­kina; kwetiapina; rylpiwiryna; rysperydon; stiboglukonian sodu; solifenacyna; spiramycyna; sulpiryd; takrolimus; telawancyna; telitromycyna; terlipresyna; tyzanidyna; trazodon; wenlafaksyna; winflunina; zotepina; zuklopentyksol"
+        ]
+      ],
+      "note": "* Leki z mniej jasnymi danymi o ryzyku wydłużenia QT. Listy nie są pełne. Inne leki (tu niewymienione) same nie wydłużają QT, ale nasilają działanie leków wydłużających QT. Cybenzolina jest w oryginale wymieniona w klasie Ia i III; „Brompendol” i „Cabozanitib” w oryginale to literówki (bromperydol, kabozantynib)."
+    },
+    {
+      "t": "h3",
+      "pl": "Interakcje leków zwiększające ryzyko wydłużenia QT",
+      "en": "Drug interactions that can increase the risk of QT prolongation"
+    },
+    {
+      "t": "p",
+      "pl": "Interakcje między lekami mogą czasem zwiększać ryzyko wydłużenia QT. Są trzy główne mechanizmy:",
+      "en": "In some instances, interactions between different drugs can increase the risk of QT prolongation. There are three main mechanisms by which this occurs:"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "Interakcje farmakodynamiczne – jednoczesne stosowanie dwóch lub więcej leków wydłużających QT może dawać efekt addytywny lub nasilający, np. połączenie dwóch lub więcej leków z tabeli 2.",
+        "Interakcje farmakokinetyczne – lek, który sam nie wydłuża QT, zmniejsza klirens leku wydłużającego QT lub jest metabolizowany przez te same enzymy wątrobowe, co zwiększa stężenie leku wydłużającego QT; np. rytonawir (inhibitor CYP3A4) zwiększa stężenie chinidyny, hamując jej metabolizm.",
+        "Polekowe zaburzenia elektrolitowe, takie jak hipokaliemia i hipomagnezemia, które mogą zwiększać ryzyko wydłużenia QT; np. diuretyki pętlowe lub tiazydowe wywołujące hipokaliemię."
+      ],
+      "en": [
+        "Pharmacodynamic interactions, when two or more drugs that prolong QT interval are co-prescribed, which can lead to an additive or potentiating effect. for example, combining two or more drugs in table 2.",
+        "Pharmacokinetic interactions, when a drug that does not prolong the QT interval itself reduces the clearance or is metabolised by the same hepatic enzymes, resulting in increased concentrations of the QT-prolonging drug. for example, ritonavir increases the levels of quinidine by decreasing its metabolism (CYP3A4 inhibitor).",
+        "Drug-induced electrolyte imbalances, such as hypokalaemia and hypomagnesaemia, which can increase the risk of QT prolongation. for example, loop or thiazide diuretics causing hypokalaemia."
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Jak postępować z wydłużeniem QT w praktyce?",
+      "en": "HOW SHOULD QT PROLONGATION BE MANAGED IN PRACTICE?"
+    },
+    {
+      "t": "p",
+      "pl": "Opracowano różne narzędzia i modele przewidywania ryzyka wydłużenia QT lub TdP (tabela 3). Niektóre ograniczały się do konkretnych warunków (np. narzędzie Tisdale’a obejmowało tylko chorych przyjętych na oddziały intensywnej opieki kardiologicznej), inne były bardziej ogólne. Część nie uwzględniała interakcji leków, inne wskazywały chorych dużego ryzyka przy stosowaniu dwóch lub więcej leków wydłużających QTc. Narzędzia te zwykle wskazują chorych dużego ryzyka za pomocą punktacji, ale decyzje na tej podstawie pozostawiają w dużej mierze lekarzowi, choć niektóre wersje elektroniczne podpowiadają też, co robić.",
+      "en": "Various tools and models have been developed for predicting the risk of QT prolongation/TdP (table 3). Some were limited to specific settings (eg, the Tisdale tool included only patients admitted to cardiac care units), and others were more general. Some did not account for drug interactions, and others detected high-risk patients when using two or more QTc-prolonging drugs. These tools typically aim to identify high-risk patients by generating a score. However, decision making based on these findings is largely left to clinicians, although some electronic versions also provide suggestions on what to do."
+    },
+    {
+      "t": "more",
+      "title": "Narzędzia oceny ryzyka wydłużenia QT (tabela 3)",
+      "sum": "Sześć narzędzi: (1) skala Tisdale’a – przewiduje QT > 500 ms u hospitalizowanych, wynik ≥ 11 przewidywał QT > 500 ms; opracowana na oddziałach intensywnej opieki kardiologicznej (CCCU), więc słabiej uogólnialna. (2) MedSafety Scan – łączy bazę CredibleMeds z przewidywaniem interakcji; na OIT liczy skalę Tisdale’a (zwalidowaną), poza OIT własną skalę MSS (niezwalidowaną); doradza w sprawie interakcji. (3) Narzędzie ryzyka interakcji leków wydłużających QT – 7 czynników, dla chorych z ≥ 2 lekami o znanym ryzyku TdP; możliwy błąd selekcji, nie uwzględnia różnorodności interakcji. (4) System Sharmy – automatycznie oznacza w dokumentacji „Wydłużony QT” (QTc > 500 ms u dorosłych, > 470 ms u dzieci) i ostrzega przy zlecaniu leków wydłużających QT. (5) Model Hincapie-Castillo – 26 czynników z dokumentacji elektronicznej, ryzyko 24-godzinne w 1. i w 2.–5. dniu hospitalizacji. (6) Model Bindrabana – punktacja niezależnych czynników ryzyka u chorych z lekami wydłużającymi QTc.",
+      "blocks": [
+        {
+          "t": "table",
+          "cap": "Tabela 3. Narzędzia oceny ryzyka wydłużenia QT",
+          "head": [
+            "Narzędzie",
+            "Opis"
+          ],
+          "rows": [
+            [
+              "Skala ryzyka wydłużenia QT Tisdale’a (www.mdcalc.com/tisdale-risk-score-qt-prolongation)",
+              "Przewiduje ryzyko wydłużenia QT > 500 ms u chorych hospitalizowanych; wykorzystuje ważone czynniki ryzyka. Odpowiednia dla chorych na oddziałach intensywnej opieki kardiologicznej (CCCU). Wynik ≥ 11 przewidywał wydłużenie QT > 500 ms. Opracowana na chorych z CCCU, więc możliwość uogólnienia na szersze populacje może być ograniczona."
+            ],
+            [
+              "MedSafety Scan (MSS) – skala ryzyka wydłużenia QT (https://medsafetyscan.org/)",
+              "Platforma wspomagania decyzji terapeutycznych łącząca bazę leków wydłużających QT z CredibleMeds z wiarygodnym przewidywaniem interakcji, by wskazać chorych z największym ryzykiem poważnych działań niepożądanych; zaprojektowana tak, by unikać wyników fałszywie dodatnich i zbędnych informacji. U chorych na OIT liczy ryzyko wg skali Tisdale’a (zwalidowanej), u pozostałych – wg skali MSS (niezwalidowanej), która obejmuje czynniki ze skali Tisdale’a oraz inne opisane w piśmiennictwie, m.in. interakcje leków i zwalidowane czynniki ryzyka sercowego. Bardziej wszechstronna niż skala Tisdale’a; doradza w sprawie interakcji."
+            ],
+            [
+              "Narzędzie oceny ryzyka interakcji leków wydłużających QT",
+              "Wskazuje chorych ze zwiększonym ryzykiem wydłużenia QTc przy stosowaniu dwóch lub więcej leków wydłużających QTc o znanym ryzyku TdP; obejmuje siedem czynników predykcyjnych. Przy jego opracowaniu mógł wystąpić błąd selekcji (częstość wydłużenia QT była dość duża w porównaniu z danymi z piśmiennictwa). Nie uwzględnia różnorodności interakcji – ich stratyfikacja jest niezwykle złożona i przy braku jasnych badań wymaga zapewne decyzji klinicznej."
+            ],
+            [
+              "System wspomagania decyzji klinicznych Sharmy",
+              "Zapobiega stosowaniu leków wydłużających QT w szpitalu: wykrywa chorych z ryzykiem istotnego wydłużenia QT (QTc > 500 ms) i ostrzega lekarzy zlecających leki wydłużające QT. Zapisy EKG są automatycznie przeglądane, a przy istotnym wydłużeniu (QTc > 500 ms u dorosłych, > 470 ms u dzieci) w dokumentacji pojawia się adnotacja „Wydłużony QT”. Gdy u takiego chorego zleca się lek wydłużający QT, lekarz dostaje ostrzeżenie z nazwą leku, poziomem ryzyka (ryzyko lub możliwe ryzyko TdP), lekami wydłużającymi QT już stosowanymi i linkiem do materiałów edukacyjnych."
+            ],
+            [
+              "Model predykcyjny polekowego wydłużenia QT Hincapie-Castillo",
+              "Model przewidujący ciężkie wydłużenie QT u chorych hospitalizowanych na podstawie danych z elektronicznej dokumentacji; obejmuje 26 czynników i przewiduje 24-godzinne ryzyko zdarzeń związanych z QT w 1. dniu oraz w dniach 2–5 hospitalizacji."
+            ],
+            [
+              "Model ryzyka Bindrabana dla chorych stosujących leki wydłużające QTc",
+              "Model przewidujący wydłużenie QTc w kwalifikujących się zapisach EKG, opracowany na podstawie EKG chorych stosujących jeden lub więcej leków wydłużających QTc; ustalono niezależne czynniki ryzyka i przypisano im punkty."
+            ]
+          ],
+          "note": "CCCU – oddział intensywnej opieki kardiologicznej; OIT – oddział intensywnej terapii; QTc – skorygowany QT; TdP – torsade de pointes."
+        }
+      ],
+      "min": 2
+    },
+    {
+      "t": "p",
+      "pl": "Opracowaliśmy algorytm skupiony na tym, co lekarz powinien zrobić, stosując leki wydłużające QT małego i dużego ryzyka (ryc. 3). Narzędzia oceny ryzyka mogą być przydatnym uzupełnieniem do dokładniejszego określenia ryzyka, a nasz prosty algorytm może kierować postępowaniem u chorych z ryzykiem, przyjmujących leki wydłużające QT lub z wydłużonym QT. Podpowiada, jak zająć się wieloma czynnikami ryzyka i jak monitorować chorych leczonych lekami wydłużającymi QT.",
+      "en": "We have developed an algorithm that is more focused on what clinicians should do when using low- and high-risk QT-prolonging drugs (figure 3). Overall, it may be that risk assessment tools are useful supplements to better establish the degree of risk, while our simple algorithm can be used to help guide clinical management in patients who are at risk, exposed to QT prolonging medication or have QT prolongation. It provides guidance on what should be done to address many of these risk factors and for monitoring patients prescribed QT-prolonging drugs."
+    },
+    {
+      "t": "p",
+      "pl": "Rycina 3. Postępowanie z wydłużeniem QT w praktyce (algorytm: korekta czynników modyfikowalnych → ocena ryzyka leku (małe/duże) i obecności czynników ryzyka lub innych leków wydłużających QT → EKG wyjściowe i w stanie stacjonarnym lub bez monitorowania – szczegóły w tekście poniżej).",
+      "en": "Figure 3 Management of QT prolongation in practice."
+    },
+    {
+      "t": "h3",
+      "pl": "Przed przepisaniem leku",
+      "en": "Considerations before prescribing"
+    },
+    {
+      "t": "p",
+      "pl": "Przed włączeniem leku, który może wydłużać QT, należy ocenić indywidualne czynniki ryzyka chorego, ryzyko związane z danym lekiem i możliwy wpływ leków, które chory już przyjmuje (tabela 4). Oczywiście trzeba to zestawić z korzyściami z proponowanego leczenia. Warto też rozważyć, czy istnieją rozwiązania alternatywne zmniejszające ryzyko wydłużenia QT bez pogorszenia ogólnego bezpieczeństwa i skuteczności.",
+      "en": "Before starting a medicine that may prolong the QT interval, the prescriber should consider the degree of individual patient risk factors, the risk posed by the specific drug, and the potential impact of other medicines the patient is already receiving (table 4). Of course, these must then be balanced against the benefits of treatment with the proposed drug. Prescribers should also consider whether there are any alternative solutions that could reduce the risk of QT prolongation without compromising overall safety and efficacy."
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "Tabela 4 – kluczowe pytania: Czy chory ma czynniki ryzyka wydłużenia QT?",
+        "Czy nowy lek wiąże się z ryzykiem wydłużenia QT?",
+        "Czy możliwe są interakcje leków zwiększające ryzyko wydłużenia QT?",
+        "Czy lek jest niezbędny? Czy są alternatywy?"
+      ],
+      "en": [
+        "Key questions: Does the patient have any risk factors for QT prolongation?",
+        "Is the new medication associated with a risk of QT prolongation?",
+        "Are there any potential drug interactions that could increase the risk of QT prolongation?",
+        "Is the medication essential? Are there any alternatives?"
+      ]
+    },
+    {
+      "t": "h3",
+      "pl": "Algorytm postępowania z lekami wydłużającymi QT",
+      "en": "The QT-prolonging drugs management algorithm"
+    },
+    {
+      "t": "p",
+      "pl": "Jeśli lek wydłużający QT uznano za właściwy, można skorzystać z protokołu z ryc. 3. Najpierw należy w miarę możliwości skorygować modyfikowalne czynniki ryzyka – zwłaszcza wyrównać niedobory elektrolitów, takie jak hipokaliemia i hipomagnezemia, dążąc do stężeń w górnej części zakresu normy. Ponadto należy odstawić lub zamienić inne niepotrzebne leki, szczególnie te, które bezpośrednio lub pośrednio zwiększają ryzyko wydłużenia QT.",
+      "en": "If a QT-prolonging drug is considered appropriate, the prescriber may consider the management protocol shown in figure 3. First, they should correct modifiable risk factors as far as possible. In particular, electrolyte deficiencies such as hypokalaemia and hypomagnesaemia should be rectified, with the aim of increasing levels towards the higher end of the normal range. In addition, any other currently prescribed medicines that are not necessary should be stopped or changed, particularly if they are known to directly or indirectly increase the risk of QT prolongation."
+    },
+    {
+      "t": "p",
+      "pl": "Jeśli nowy lek niesie małe ryzyko wydłużenia QT (np. wymienione jako możliwe działanie niepożądane), chory nie przyjmuje innych leków wydłużających QT i nie ma innych czynników ryzyka – można go włączyć bez dodatkowego monitorowania. Jeśli lek małego ryzyka ma dostać chory z czynnikami ryzyka i (lub) przyjmujący inny lek wydłużający QT, może być potrzebne EKG wyjściowe i powtórzone po osiągnięciu stanu stacjonarnego (ryc. 3). Co ważne, u chorego z wrodzonym zespołem długiego QT należy szukać leczenia alternatywnego nawet wtedy, gdy proponowany lek niesie tylko małe ryzyko.",
+      "en": "If the new drug carries a low risk of QT prolongation (eg, listed as a potential side effect), no other drugs that prolong QT are co-prescribed, and the patient has no other associated risk factors, treatment should proceed and no additional monitoring is necessary. In the event that a drug with low QT prolongation risk is prescribed, but the patient has known risk factors and/or is prescribed another drug that is linked with QT prolongation, it may be necessary to take a baseline ECG and repeat once the drug reaches steady state (figure 3). Importantly, if the patient has congenital long QT syndrome, an alternative treatment should be sought even if the proposed drug has only a low risk of prolongation."
+    },
+    {
+      "t": "p",
+      "pl": "Jeśli proponowany lek niesie duże ryzyko wydłużenia QT (np. wymienione w charakterystyce produktu jako ostrzeżenie lub przeciwwskazanie), postępowanie znów zależy od czynników ryzyka chorego i (lub) innych leków wydłużających QT (ryc. 3). Gdy ich brak, można rozpocząć leczenie, ale należy wykonać EKG wyjściowe i ewentualnie powtórzyć je po osiągnięciu stanu stacjonarnego. Jeśli chory nie ma objawów, regularne monitorowanie EKG nie jest potrzebne (choć większość chorych nie ma objawów nawet przy wydłużonym QT).",
+      "en": "If the proposed drug carries a high risk of QT prolongation (eg, listed as a caution or contraindication in the product information), the management protocol should again be based on patient risk factors and/or concurrently prescribed QT-prolonging drugs (figure 3). In the absence of these additional concerns, treatment can proceed; however, a baseline ECG should be taken and may be repeated once the drug reaches steady state. No regular ECG monitoring is needed if the patient remains asymptomatic (although most patients will not have symptoms even if their QT interval is prolonged)."
+    },
+    {
+      "t": "p",
+      "pl": "Jeśli chory ma czynniki ryzyka lub przyjmuje inny lek wydłużający QT, leczenie nadal można rozpocząć, ale potrzebne jest EKG wyjściowe. EKG należy też powtórzyć po osiągnięciu stanu stacjonarnego, a potem – w razie potrzeby (np. przy objawach). U chorych z istniejącym już wydłużeniem QT lub wrodzonym zespołem długiego QT zawsze należy szukać alternatywy.",
+      "en": "If any patient risk factors are present or another QT-prolonging drug is concurrently prescribed, treatment may still go ahead, but a baseline ECG is needed. Furthermore, the ECG should be repeated once the drug reaches steady state, and then repeated as appropriate (eg, in the event of symptoms). Alternatives should always be sought in patients with pre-existing QT prolongation or congenital long QT syndrome."
+    },
+    {
+      "t": "p",
+      "pl": "Tam, gdzie to zasadne, należy uczyć chorych typowych objawów arytmii – zawrotów głowy, kołatania serca, omdleń – i mówić, kiedy zgłosić się do lekarza. Każdej osobie z kołataniem serca, uczuciem „pustki w głowie” lub zawrotami głowy podczas leczenia lekiem wydłużającym QT należy wykonać EKG niezależnie od innych czynników ryzyka.",
+      "en": "Where relevant, patients should be educated on the common symptoms of cardiac arrhythmias—such as dizziness, palpitations and syncope—and advised on when to seek medical attention. Any individual who presents with palpitations, light-headedness or dizziness while receiving a medicine associated with prolongation of the QT interval should be offered an ECG, regardless of other risk factors."
+    },
+    {
+      "t": "h3",
+      "pl": "Monitorowanie",
+      "en": "Monitoring"
+    },
+    {
+      "t": "p",
+      "pl": "Wykonywanie EKG przy każdym przepisaniu leku wydłużającego QT jest niepraktyczne. Jest jednak wiele sytuacji, w których zaleca się monitorowanie EKG (np. wymienione na ryc. 3). Wówczas radzimy:",
+      "en": "It is impractical to perform an ECG every time a QT-prolonging medicine is prescribed. Nonetheless, there are a number of situations in which ECG monitoring is recommended (eg, those listed in figure 3). In these instances, we advise the following:"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "wykonać EKG wyjściowe i powtórzyć je, gdy stężenie leku prawdopodobnie osiągnęło stan stacjonarny (zwykle po ok. 4–5 okresach półtrwania);",
+        "rozważyć powtórzenie EKG po zmianie dawki;",
+        "przy istotnej zmianie QTc (np. wydłużeniu o > 50 ms lub wartości bezwzględnej > 500 ms) sprawdzić i wyrównać zaburzenia elektrolitowe; jeśli wydłużenie QTc nie ustępuje, rozważyć zmniejszenie dawki lub odstawienie leku."
+      ],
+      "en": [
+        "Carry out a baseline ECG and repeat when drug levels are likely to be at steady state (generally after around 4–5 half-lives);",
+        "Consider repeating the ECG after dose changes;",
+        "If there is a significant change in QTc (eg, an increase of >50 ms or an absolute value >500 ms), the prescriber should check and correct any electrolyte imbalances; if QTc prolongation is not resolved, dose reduction or cessation should be considered."
+      ]
+    },
+    {
+      "t": "h3",
+      "pl": "Kiedy skierować do kardiologa",
+      "en": "When to refer"
+    },
+    {
+      "t": "p",
+      "pl": "Kardiologa należy poprosić o konsultację, gdy EKG budzi wątpliwości (np. wydłużenie QT, np. > 480 ms, bez leków wydłużających QT, albo utrzymujące się wydłużenie, które nie ustępuje po powyższych działaniach) lub przy komorowych zaburzeniach rytmu. Kierując chorego, trzeba zebrać wywiad kardiologiczny i rodzinny. Kardiolog oceni stopień wydłużenia QT i jego znaczenie, ale może mieć ograniczoną wiedzę o konkretnych lekach, np. psychotropowych. Często trzeba ocenić bilans korzyści i ryzyka – także skutki niestosowania leku potencjalnie wydłużającego QT. Ostateczna decyzja, czy przepisać lek i kiedy go zamienić, należy do lekarza przepisującego.",
+      "en": "A cardiologist should be consulted if there is uncertainty about the ECG (eg, patients with QT prolongation (eg, >480 ms) in the absence of QT prolonging drugs, or a persistent prolongation that is not resolved with the above measures) or in the presence of ventricular arrhythmia. It is important when referring to ensure that cardiac and family history is taken. A cardiologist can advise on the degree of QT prolongation and its implications, but may have limited knowledge on the individual agents used, for example in the case of psychotropic drugs. In many cases, a risk-benefit assessment will need to be undertaken on the implications of not taking the potential QT prolonging medication. Ultimately, the decision on whether or not to prescribe, and when to use a replacement agent, lies with the prescriber."
+    },
+    {
+      "t": "h",
+      "pl": "Wnioski",
+      "en": "CONCLUSIONS"
+    },
+    {
+      "t": "p",
+      "pl": "Wydłużenie QT może wiązać się z zagrażającymi życiu zaburzeniami rytmu. Choć czasem stoi za nim rzadki wrodzony zespół długiego QT, częściej wiąże się z niektórymi lekami w obecności modyfikowalnych i (lub) niemodyfikowalnych czynników ryzyka. Lekarze muszą znać leki wydłużające QT, ich poziom ryzyka, czynniki ryzyka i postępowanie z chorymi przyjmującymi te leki.",
+      "en": "Prolongation of the QT interval can be associated with life-threatening cardiac arrhythmia. Although rare cases of inherited long QT syndrome may underlie this, QT prolongation is more commonly associated with particular drug therapies in the presence of modifiable and/or non-modifiable risk factors. Clinicians must be aware of drugs that can cause prolongation of the QT interval, their level of risk, associated risk factors, and how to manage patients taking these drugs."
+    },
+    {
+      "t": "h3",
+      "pl": "Najważniejsze przesłania",
+      "en": "Main messages"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "Wiele leków wydłuża odstęp QT, co może zwiększać ryzyko potencjalnie zagrażającej życiu arytmii – torsade de pointes.",
+        "Przepisując lek wydłużający QT, rozważ trzy czynniki: czynniki ryzyka chorego; ryzyko i stopień wydłużenia QT przez dany lek; inne przyjmowane leki, które mogą zwiększać ryzyko wydłużenia QT.",
+        "Jeśli przepisujesz lek wydłużający QT, w miarę możliwości skoryguj czynniki modyfikowalne; w niektórych przypadkach potrzebne jest EKG wyjściowe i ponowne po osiągnięciu stanu stacjonarnego."
+      ],
+      "en": [
+        "Many drug therapies are associated with prolongation of the QT interval, and this may increase the risk a potentially life-threatening cardiac arrhythmia called Torsades de Pointes.",
+        "When prescribing drugs associated with QT prolongation, three key factors should be considered: patient-related risk factors; the potential risk and degree of QT prolongation associated with the proposed drug; and co-prescribed medicines that could increase the risk of QT prolongation.",
+        "If a QT-prolonging drug is prescribed, modifiable risk factors should be corrected as far as possible; appropriate use of ECG at baseline and again once the drug reaches steady state may be necessary in some cases."
+      ]
+    },
+    {
+      "t": "h3",
+      "pl": "Aktualne pytania badawcze",
+      "en": "Current research questions"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "Jakie czynniki przewidują torsade de pointes u chorych z wydłużonym QT?",
+        "Którzy chorzy przyjmujący leki mogące wydłużać QT odniosą korzyść z monitorowania EKG?",
+        "Jak często bezpiecznie i optymalnie kontrolować mocznik i elektrolity (ang. _U&Es_), magnez i EKG u chorych przyjmujących leki mogące wydłużać QT?"
+      ],
+      "en": [
+        "What are the predictors of Torsades de Pointes among patients who have QT prolongation?",
+        "Which patients who are prescribed medicines that could prolong the QT interval are likely to benefit from ECG monitoring?",
+        "What is the safe and ideal frequency for monitoring U&Es, magnesium and ECG among patients prescribed medicines that can prolong the QT interval."
+      ]
+    },
+    {
+      "t": "more",
+      "title": "Pytania sprawdzające autorów (5 pytań z odpowiedziami)",
+      "sum": "Autorzy kończą pięcioma pytaniami: (1) modyfikowalne są tylko niewyrównane zaburzenia elektrolitowe (nie wrodzony LQTS ani płeć żeńska); (2) prawdą jest tylko, że norma QTc to < 450 ms u mężczyzn i < 460 ms u kobiet (fałsz: „20 ms = 5% ryzyka” i „zmiana > 20 ms nie budzi niepokoju”); (3) wszystkie trzy mechanizmy – farmakodynamiczny, farmakokinetyczny i zaburzenia elektrolitowe – zwiększają ryzyko; (4) przy leku dużego ryzyka bez innych czynników: EKG wyjściowe i po osiągnięciu stanu stacjonarnego, bez regularnego monitorowania u chorego bez objawów; (5) kardiolog – przy wątpliwościach co do EKG i komorowych zaburzeniach rytmu, ale nie przy każdym leku dużego ryzyka.",
+      "blocks": [
+        {
+          "t": "h3",
+          "pl": "Pytania sprawdzające autorów (z odpowiedziami)",
+          "en": "Self-assessment questions"
+        },
+        {
+          "t": "p",
+          "pl": "1. Prawda czy fałsz: następujące czynniki ryzyka TdP przy polekowym wydłużeniu QT są modyfikowalne: (A) wrodzony zespół długiego QT; (B) płeć żeńska; (C) niewyrównane zaburzenia elektrolitowe. Odpowiedź: A – fałsz, B – fałsz, C – prawda.",
+          "en": "1. True or false: The following patient risk factors for Torsades de Pointes with drug-induced QT prolongation are modifiable: (A) Congenital long QT syndrome; (B) Female sex; (C) Uncorrected electrolyte disturbances. Answer: A (False), B (False), C (True)."
+        },
+        {
+          "t": "p",
+          "pl": "2. Które stwierdzenia o QTc są prawdziwe? (A) Za prawidłowy QTc uważa się zwykle < 450 ms u mężczyzn i < 460 ms u kobiet; (B) każde wydłużenie QTc o 20 ms zwiększa ryzyko zdarzeń arytmicznych o 5%; (C) leki zmieniające QTc o > 20 ms zwykle nie powinny budzić niepokoju. Odpowiedź: A – prawda, B – fałsz, C – fałsz.",
+          "en": "2. Which of the following statements about QTc intervals are true? (A) The normal QTc intervals are typically considered to be <450 ms for men and <460 ms for women; (B) In general, for every 20 ms increase in the QTc interval, there is a 5% increase in the risk of arrhythmic events; (C) Drugs associated with changes of >20 ms should not typically raise concern. Answer: A (True), B (False), C (False)."
+        },
+        {
+          "t": "p",
+          "pl": "3. Które mechanizmy interakcji leków mogą zwiększać ryzyko wydłużenia QT? (A) Interakcje farmakodynamiczne; (B) interakcje farmakokinetyczne; (C) polekowe zaburzenia elektrolitowe. Odpowiedź: A, B i C – prawda.",
+          "en": "3. Which of the following mechanisms of interaction between different drugs can increase the risk of QT prolongation? (A) Pharmacodynamic interactions; (B) Pharmacokinetic interactions; (C) Drug-induced electrolyte imbalances. Answer: A (True), B (True), C (True)."
+        },
+        {
+          "t": "p",
+          "pl": "4. Co powinien rozważyć lekarz, podając lek dużego ryzyka wydłużenia QT choremu bez dodatkowych czynników ryzyka? (A) EKG wyjściowe; (B) powtórzenie EKG po osiągnięciu stanu stacjonarnego; (C) regularne monitorowanie EKG nawet bez objawów. Odpowiedź: A – prawda, B – prawda, C – fałsz.",
+          "en": "4. Which of the following should a prescriber consider when giving a drug with a high risk of QT prolongation to a patient with no additional risk factors? (A) Checking baseline ECG; (B) Repeating the ECG once the drug reaches steady state; (C) Regular ECG monitoring even if the patient is asymptomatic. Answer: A (True), B (True), C (False)."
+        },
+        {
+          "t": "p",
+          "pl": "5. Konsultacja kardiologiczna jest wskazana: (A) zawsze przy przepisaniu leku dużego ryzyka wydłużenia QT; (B) gdy EKG budzi wątpliwości (np. utrzymujące się wydłużenie, które trudno wyrównać); (C) przy komorowych zaburzeniach rytmu. Odpowiedź: A – fałsz, B – prawda, C – prawda.",
+          "en": "5. A cardiologist should be consulted: (A) Whenever a drug with a high risk of QT prolongation is prescribed; (B) If there is uncertainty about the ECG (eg, persistent prolongation that proves hard to resolve); (C) In the presence of ventricular arrhythmia. Answer: A (False), B (True), C (True)."
+        }
+      ],
+      "min": 1
+    }
+  ]
+}

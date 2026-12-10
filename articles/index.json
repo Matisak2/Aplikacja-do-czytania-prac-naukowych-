@@ -2,6 +2,42 @@
  "updated": "2026-12-10",
  "articles": [
   {
+   "id": "2026-12-19-wses-ostre-zapalenie-uchylkow",
+   "date": "2026-12-19",
+   "kind": "podstawy",
+   "domain": "chirurgia",
+   "minutes": 29,
+   "long": true,
+   "lek": true,
+   "title": "Ostre zapalenie uchyłków okrężnicy w trybie ostrym – wytyczne WSES 2020",
+   "titleOrig": "2020 update of the WSES guidelines for the management of acute colonic diverticulitis in the emergency setting",
+   "why": "Zapalenie uchyłków esicy to codzienność SOR-u i chirurgii – i klasyk LEK-u: klasyfikacja Hincheya, kiedy **nie dawać antybiotyku**, kiedy leczyć w domu, ropień < 4–5 cm vs drenaż, Hartmann czy pierwotne zespolenie, kolonoskopia po epizodzie. Wytyczne WSES 2020 odpowiadają na 17 praktycznych pytań, każdą odpowiedź opierając na badaniach (DIABOLO, DIVER, LADIES, DIVERTI, STOP IT). Dłuższa, sobotnia lektura – zalecenia w tekście, dowody w rozwijanych omówieniach."
+  },
+  {
+   "id": "2026-12-18-noac-zmniejszona-dawka-off-label",
+   "date": "2026-12-18",
+   "kind": "nowosci",
+   "domain": "kardiologia",
+   "minutes": 23,
+   "long": false,
+   "lek": true,
+   "title": "Zmniejszona dawka NOAC „na wszelki wypadek” w migotaniu przedsionków – czy to coś daje? Przegląd systematyczny i metaanaliza",
+   "titleOrig": "Clinical consequences of off-label reduced dosing of non-vitamin K antagonist oral anticoagulants in patients with atrial fibrillation: a systematic review and meta-analysis",
+   "why": "Co czwarty–trzeci chory z AF dostaje „bezpieczniejszą”, zmniejszoną dawkę NOAC, choć nie spełnia kryteriów. Ta metaanaliza (Open Heart, grupa BMJ) pokazuje, że **krwawień od tego nie ubywa** (HR 1,10), a ryzyko udaru i zgonu jest liczbowo większe. Do tego tabela kryteriów redukcji dawki czterech leków – **klasyczne pytanie na LEK** (apiksaban „2 z 3”, dabigatran 110 mg, rywaroksaban 15 mg, edoksaban 30 mg)."
+  },
+  {
+   "id": "2026-12-17-polekowe-wydluzenie-qt",
+   "date": "2026-12-17",
+   "kind": "podstawy",
+   "domain": "farmakologia",
+   "minutes": 19,
+   "long": false,
+   "lek": true,
+   "title": "Polekowe wydłużenie odstępu QT – jak oceniać ryzyko i postępować w codziennej praktyce",
+   "titleOrig": "Managing drug-induced QT prolongation in clinical practice",
+   "why": "Hydroksyzyna na noc, ondansetron po operacji, klarytromycyna na zapalenie płuc, citalopram, haloperydol na majaczenie – leki wydłużające QT przepisuje każdy lekarz, często kilka naraz. Ten przegląd z Postgraduate Medical Journal (grupa BMJ) daje **prosty algorytm**: 3 pytania (chory – lek – interakcje), **normy QTc (< 450 / < 460 ms), próg 500 ms i wzrost o > 50 ms**, kiedy robić EKG i kiedy wołać kardiologa. Do tego tabela leków „dużego” i „pewnego” ryzyka – świetna na LEK i na dyżur."
+  },
+  {
    "id": "2026-12-16-krwawienie-z-gornego-odcinka-endoskopia",
    "date": "2026-12-16",
    "kind": "podstawy",

@@ -1,0 +1,1193 @@
+{
+  "id": "2026-12-19-wses-ostre-zapalenie-uchylkow",
+  "date": "2026-12-19",
+  "kind": "podstawy",
+  "domain": "chirurgia",
+  "minutes": 29,
+  "minutesFull": 62,
+  "long": true,
+  "lek": true,
+  "title": "Ostre zapalenie uchyłków okrężnicy w trybie ostrym – wytyczne WSES 2020",
+  "titleOrig": "2020 update of the WSES guidelines for the management of acute colonic diverticulitis in the emergency setting",
+  "why": "Zapalenie uchyłków esicy to codzienność SOR-u i chirurgii – i klasyk LEK-u: klasyfikacja Hincheya, kiedy **nie dawać antybiotyku**, kiedy leczyć w domu, ropień < 4–5 cm vs drenaż, Hartmann czy pierwotne zespolenie, kolonoskopia po epizodzie. Wytyczne WSES 2020 odpowiadają na 17 praktycznych pytań, każdą odpowiedź opierając na badaniach (DIABOLO, DIVER, LADIES, DIVERTI, STOP IT). Dłuższa, sobotnia lektura – zalecenia w tekście, dowody w rozwijanych omówieniach.",
+  "scope": {
+    "full": true,
+    "text": "Pełne tłumaczenie całych wytycznych (bez streszczenia i bibliografii). W tekście głównym: wprowadzenie, klasyfikacja WSES i Hincheya, wszystkie 17 pytań z zaleceniami i wnioski. Metody, pozostałe klasyfikacje i uzasadnienia (omówienia badań) są w rozwijanych blokach – każdy z kompletnym streszczeniem i pełnym tłumaczeniem pod przyciskiem."
+  },
+  "readerNotes": [
+    "**Niespójności siły zaleceń w oryginale:** „zalecamy” HP opisano jako „silne zalecenie… 2B” (2 = słabe), a „sugerujemy” dobór antybiotyku – jako „silne… 1B”. Przy laparoskopowym płukaniu: słabe zalecenie przy dowodach wysokiej jakości (2A).",
+    "**Błędy liczbowe oryginału:** 22 raki u 1970 chorych to ok. 1,1%, a nie „0,01%”; w jednym badaniu liczba chorych podana raz jako 633, raz jako 663 (97 + 536 = 633). W DIABOLO temperatury podano w °F (100,4 °F = 38 °C, 102,2 °F = 39 °C). Mediana wieku i inne liczby – jak w oryginale.",
+    "**Antybiotyki w postaci niepowikłanej:** zalecenie 1A dotyczy chorych z prawidłową odpornością, bez cech ogólnoustrojowej reakcji zapalnej; same badania (DIABOLO) dotyczyły głównie pierwszego epizodu w stopniu Hinchey 1a. U chorych z immunosupresją, starszych, z chorobami współistniejącymi – antybiotyk (Gram-ujemne + beztlenowce).",
+    "**Kolonoskopia:** po epizodzie niepowikłanym – nie rutynowo, ale w Polsce obowiązują programy przesiewowe raka jelita grubego (od 50. r.ż.); po ropniu – ocena okrężnicy po 4–6 tygodniach (rak u 11,4% chorych z ropniem w jednym z badań).",
+    "**Nowsze wytyczne:** wnioski WSES 2020 są zbieżne z późniejszymi zaleceniami (np. ESCP 2020, ASCRS 2020/2022): brak rutynowej antybiotykoterapii w postaci niepowikłanej, decyzja o resekcji planowej indywidualna, a nie „po 2 epizodach”. Lokalne wytyczne antybiotykoterapii mają pierwszeństwo.",
+    "Strategia 4 dni antybiotyku po opanowaniu źródła (STOP IT) dotyczy chorych z **odpowiednim** opanowaniem źródła zakażenia; tekst odwołuje się też do klasyfikacji Hincheya w różnych modyfikacjach – sprawdzaj, o którą chodzi."
+  ],
+  "source": {
+    "authors": "Massimo Sartelli, Dieter G. Weber, Yoram Kluger, Luca Ansaloni, Federico Coccolini, Fikri Abu-Zidan, Goran Augustin, Offir Ben-Ishay, Walter L. Biffl, Konstantinos Bouliaris, Rodolfo Catena, Marco Ceresoli, Osvaldo Chiara, Massimo Chiarugi, Raul Coimbra, Francesco Cortese, Yunfeng Cui, Dimitris Damaskos, Gian Luigi De' Angelis, Samir Delibegovic, Zaza Demetrashvili, Belinda De Simone, Francesco Di Marzo, Salomone Di Saverio, Therese M. Duane, Mario Paulo Faro, Gustavo P. Fraga, George Gkiokas, Carlos Augusto Gomes, Timothy C. Hardcastle, Andreas Hecker, Aleksandar Karamarkovic, Jeffry Kashuk, Vladimir Khokha, Andrew W. Kirkpatrick, Kenneth Y. Y. Kok, Kenji Inaba, Arda Isik, Francesco M. Labricciosa, Rifat Latifi, Ari Leppäniemi, Andrey Litvin, John E. Mazuski, Ronald V. Maier, Sanjay Marwah, Michael McFarlane, Ernest E. Moore, Frederick A. Moore, Ionut Negoi, Leonardo Pagani, Kemal Rasa, Ines Rubio-Perez, Boris Sakakushev, Norio Sato, Gabriele Sganga, Walter Siquini, Antonio Tarasconi, Matti Tolonen, Jan Ulrych, Sannop K. Zachariah, Fausto Catena",
+    "journal": "World Journal of Emergency Surgery",
+    "year": 2020,
+    "doi": "10.1186/s13017-020-00313-4",
+    "pmid": "32381121",
+    "pmcid": "PMC7206757",
+    "citation": "Sartelli M, Weber DG, Kluger Y, et al. 2020 update of the WSES guidelines for the management of acute colonic diverticulitis in the emergency setting. World J Emerg Surg. 2020;15(1):32. doi:10.1186/s13017-020-00313-4"
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Zmiany: tłumaczenie na język polski; pominięcie streszczenia, bibliografii i numerów odnośników; listy klasyfikacji ujednolicone; zalecenia wyróżnione pogrubieniem; uzasadnienia przeniesione do rozwijanych bloków z dodanymi streszczeniami; temperatury w °F uzupełnione o °C; dodanie podsumowania, uwag dla czytelnika, pytań i fiszek."
+  },
+  "keyPoints": [
+    "Klasyfikacja WSES (TK): 0 niepowikłane; 1A gaz/płyn okołookrężniczy (≤ 5 cm), 1B ropień ≤ 4 cm; 2A ropień > 4 cm, 2B odległy gaz (> 5 cm); 3 rozlany płyn bez odległego gazu; 4 rozlany płyn z odległym gazem.",
+    "Rozpoznanie: wywiad + badanie + CRP/WBC + obrazowanie; TK z kontrastem metodą pierwszego wyboru, USG u doświadczonego badającego (stopniowo: TK po niejednoznacznym USG). CRP > 150–175 mg/l sugeruje postać powikłaną.",
+    "Postać niepowikłana u chorego z prawidłową odpornością bez objawów ogólnoustrojowych: bez antybiotyku (1A); jeśli antybiotyk – doustnie; leczenie ambulatoryjne z kontrolą w ciągu 7 dni.",
+    "Ropień < 4–5 cm – same antybiotyki; większy – drenaż przezskórny + antybiotyk; po ropniu kolonoskopia za 4–6 tygodni.",
+    "Rozlane zapalenie otrzewnej: Hartmann u chorych w stanie krytycznym/z licznymi chorobami; pierwotne zespolenie (± stomia) u stabilnych; laparoskopowe płukanie tylko wyjątkowo; DCS u niestabilnych.",
+    "Antybiotyk po operacji 4 dni, jeśli źródło opanowano; resekcja planowa wg czynników chorego (np. immunosupresja), nie wg liczby epizodów."
+  ],
+  "practice": [
+    "U chorego z bólem w LDK nie rozpoznawaj zapalenia uchyłków „na oko” – zleć CRP, morfologię i badanie obrazowe (najlepiej TK z kontrastem).",
+    "Niepowikłane zapalenie uchyłków u młodego, zdrowego chorego: leczenie objawowe (paracetamol, płyny), bez antybiotyku, kontrola do 7 dni, wcześniej przy pogorszeniu.",
+    "Antybiotyk (Gram-ujemne + beztlenowce, np. amoksycylina z klawulanianem albo cyprofloksacyna + metronidazol) przy objawach ogólnoustrojowych, immunosupresji, starszym wieku, chorobach współistniejących lub gazie okołookrężniczym.",
+    "Chory z immunosupresją (zwłaszcza na przewlekłej steroidoterapii) – wysokie ryzyko niepowodzenia leczenia zachowawczego; niski próg do konsultacji chirurgicznej.",
+    "Po ropniu uchyłkowym zaplanuj kolonoskopię po 4–6 tygodniach – ropień może maskować raka."
+  ],
+  "safety": [
+    "Niskie CRP w pierwszych godzinach nie wyklucza zapalenia uchyłków (wzrost po 6–8 h, szczyt po 48 h).",
+    "Rozlane zapalenie otrzewnej, odległy gaz z płynem, niestabilność hemodynamiczna = pilna konsultacja chirurgiczna, płyny, antybiotyk, operacja.",
+    "Objawy posocznicy > 5–7 dni mimo właściwej antybiotykoterapii – szukaj nieodbarczonego ogniska (TK).",
+    "Prawostronne zapalenie uchyłków (kątnica) łatwo pomylić z zapaleniem wyrostka – przy wątpliwościach USG/TK."
+  ],
+  "quiz": [
+    {
+      "q": "Wg klasyfikacji WSES ropień uchyłkowy o średnicy 3 cm w TK to stopień:",
+      "options": [
+        "1A",
+        "2A",
+        "1B",
+        "2B"
+      ],
+      "correct": 2,
+      "explain": "Ropień ≤ 4 cm to stopień 1B; ropień > 4 cm – 2A; 1A to pęcherzyki gazu lub niewielka ilość płynu bez ropnia, a 2B – odległy gaz (> 5 cm od zmienionego odcinka)."
+    },
+    {
+      "q": "45-letni chory z prawidłową odpornością, bez gorączki i tachykardii, z niepowikłanym zapaleniem uchyłków esicy w TK. Co zalecają wytyczne WSES?",
+      "options": [
+        "Leczenie bez antybiotyku, ambulatoryjnie z kontrolą w ciągu 7 dni",
+        "Amoksycylinę z klawulanianem dożylnie przez 10 dni w szpitalu",
+        "Cyprofloksacynę z metronidazolem doustnie przez 7 dni",
+        "Pilną kolonoskopię i dietę ścisłą w szpitalu"
+      ],
+      "correct": 0,
+      "explain": "U chorych z prawidłową odpornością i niepowikłanym zapaleniem uchyłków bez objawów ogólnoustrojowych WSES zaleca niestosowanie antybiotyków (1A) i sugeruje leczenie ambulatoryjne z ponowną oceną w ciągu 7 dni."
+    },
+    {
+      "q": "Jaka granica wielkości ropnia uchyłkowego wg WSES rozdziela leczenie samym antybiotykiem i drenaż przezskórny z antybiotykiem?",
+      "options": [
+        "2–3 cm",
+        "6–7 cm",
+        "8–10 cm",
+        "4–5 cm"
+      ],
+      "correct": 3,
+      "explain": "Za rozsądną granicę uznano 4–5 cm: mniejsze ropnie leczy się samymi antybiotykami, większe – drenażem przezskórnym z antybiotykiem (lub samym antybiotykiem, gdy drenaż niewykonalny, pod ścisłą kontrolą)."
+    },
+    {
+      "q": "Jakie postępowanie WSES zaleca u chorego w stanie krytycznym z rozlanym kałowym zapaleniem otrzewnej z perforacji uchyłku?",
+      "options": [
+        "Laparoskopowe płukanie jamy otrzewnej i drenaż",
+        "Resekcję esicy z pierwotnym zespoleniem bez stomii",
+        "Operację Hartmanna",
+        "Przezskórny drenaż i antybiotykoterapię"
+      ],
+      "correct": 2,
+      "explain": "U chorych w stanie krytycznym i z licznymi chorobami współistniejącymi zaleca się operację Hartmanna; pierwotne zespolenie (± stomia) – u stabilnych bez chorób współistniejących; płukanie laparoskopowe tylko u bardzo wybranych."
+    },
+    {
+      "q": "Ile dni pooperacyjnej antybiotykoterapii sugerują wytyczne w powikłanym zapaleniu uchyłków po skutecznym opanowaniu źródła zakażenia?",
+      "options": [
+        "2 dni",
+        "4 dni",
+        "7 dni",
+        "14 dni"
+      ],
+      "correct": 1,
+      "explain": "Sugerowane są 4 dni po odpowiednim opanowaniu źródła – w badaniu STOP IT (Sawyer i wsp.) ok. 4-dniowe leczenie dawało wyniki podobne jak dłuższe."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Klasyfikacja Hincheya (śródoperacyjna)?",
+      "back": "I – ropień okołookrężniczy; II – ropień w miednicy, wewnątrzbrzuszny lub zaotrzewnowy; III – uogólnione ropne zapalenie otrzewnej; IV – uogólnione kałowe zapalenie otrzewnej."
+    },
+    {
+      "front": "Klasyfikacja WSES zapalenia uchyłków (TK)?",
+      "back": "0 – niepowikłane; 1A – gaz/płyn okołookrężniczy bez ropnia (≤ 5 cm); 1B – ropień ≤ 4 cm; 2A – ropień > 4 cm; 2B – odległy gaz (> 5 cm); 3 – rozlany płyn bez odległego gazu; 4 – rozlany płyn z odległym gazem."
+    },
+    {
+      "front": "Reguła Laméris rozpoznania zapalenia uchyłków?",
+      "back": "Tkliwość tylko w lewym dolnym kwadrancie + CRP > 50 mg/l + brak wymiotów; wszystkie 3 cechy → 97% trafień (u ok. 1/4 chorych)."
+    },
+    {
+      "front": "Czułość i swoistość USG vs TK w zapaleniu uchyłków?",
+      "back": "USG: 90% i 90%; TK: 95% i 96% (metaanaliza 2014). TK z kontrastem – metoda pierwszego wyboru; USG u doświadczonego badającego."
+    },
+    {
+      "front": "DIABOLO – co wykazało?",
+      "back": "Leczenie obserwacyjne bez antybiotyku w pierwszym epizodzie Hinchey 1a–1b nie wydłużało wyzdrowienia, skróciło pobyt (2 vs 3 dni); po 24 mies. nawroty 15,4 vs 14,9%."
+    },
+    {
+      "front": "Kiedy kolonoskopia po zapaleniu uchyłków?",
+      "back": "Po ropniu leczonym nieoperacyjnie – po 4–6 tygodniach; po postaci niepowikłanej w TK – nie rutynowo (CRC ok. 1,16%), poza badaniami przesiewowymi."
+    },
+    {
+      "front": "LADIES 2019 i DIVERTI – wnioski?",
+      "back": "U stabilnych chorych z Hinchey III/IV pierwotne zespolenie (± ileostomia) daje podobną śmiertelność jak Hartmann, ale znacznie częściej udaje się zlikwidować stomię (DIVERTI 96 vs 65%; LADIES przeżycie bez stomii 94,6 vs 71,7%)."
+    },
+    {
+      "front": "Kiedy planowa resekcja esicy po zapaleniu uchyłków?",
+      "back": "Decyzja indywidualna wg czynników chorego (np. immunosupresja, utrzymujące się objawy, powikłania), a nie liczby epizodów – zasada „po 2 epizodach” jest nieaktualna."
+    }
+  ],
+  "gloss": {
+    "ALCD": "ostre zapalenie uchyłków lewej połowy okrężnicy",
+    "ARCD": "ostre zapalenie uchyłków prawej połowy okrężnicy",
+    "HP": "operacja Hartmanna – resekcja z zamknięciem kikuta odbytnicy i kolostomią końcową",
+    "DCS": "chirurgia ograniczenia uszkodzeń (damage control surgery)",
+    "IAI": "zakażenie wewnątrzbrzuszne",
+    "IMS": "immunosupresja",
+    "n-RCS": "nierandomizowane badanie kohortowe",
+    "CRC": "rak jelita grubego",
+    "LDK": "lewy dolny kwadrant brzucha",
+    "AUC": "pole pod krzywą ROC – miara trafności testu",
+    "MPI": "Mannheimski Wskaźnik Zapalenia Otrzewnej"
+  },
+  "blocks": [
+    {
+      "t": "h",
+      "pl": "Wprowadzenie",
+      "en": "Introduction"
+    },
+    {
+      "t": "p",
+      "pl": "Uchyłkowatość lewostronna okrężnicy jest częsta w krajach zachodnich, a jej występowanie rośnie na całym świecie, prawdopodobnie z powodu zmian stylu życia. Choć uchyłkowatość lewej połowy okrężnicy nadal częściej dotyczy osób starszych, w ostatnich latach obserwuje się gwałtowny wzrost zachorowań w młodszych grupach wiekowych. Najnowsze dane wskazują, że ryzyko ostrego zapalenia uchyłków lewej połowy okrężnicy (ang. _acute left-sided colonic diverticulitis_, ALCD) w ciągu życia wynosi u chorych z uchyłkowatością około 4%, a dane z populacji zachodnich sugerują, że nawet jedna piąta chorych z ostrym zapaleniem uchyłków ma mniej niż 50 lat.",
+      "en": "Acute left-sided colonic diverticulosis is common in Western countries with its prevalence increasing throughout the world, which is likely due to changes in lifestyle. Although left-sided colonic diverticulosis remains more common among elderly patients, a dramatic rise of its incidence has been seen in younger age groups in recent years. Recent evidence suggests that lifetime risk of developing acute left-sided colonic diverticulitis (ALCD) is about 4% among patients with diverticulosis, and data from Western populations suggest that up to one fifth of patients with acute diverticulitis are under 50 years of age."
+    },
+    {
+      "t": "p",
+      "pl": "ALCD to częsty problem, z którym chirurdzy zachodni spotykają się w trybie ostrym. Najczęściej zajęta jest esica, natomiast ostre zapalenie uchyłków prawej połowy okrężnicy (ang. _acute right-sided colonic diverticulitis_, ARCD) jest rzadsze, ale znacznie częstsze w populacjach niezachodnich.",
+      "en": "ALCD is a common problem encountered by Western surgeons in the acute setting. The sigmoid colon is usually the most commonly involved part, while acute right-sided diverticulitis (ARCD) is rarer but much more common in non-Western populations."
+    },
+    {
+      "t": "more",
+      "title": "Metody (GRADE, konsensus delficki)",
+      "sum": "Wytyczne WSES z 2016 r. zaktualizowano w 2020 r. metodą GRADE: jakość dowodów wysoka/umiarkowana/niska/bardzo niska (obniżana przy błędzie systematycznym, podwyższana przy spójnych badaniach), najpierw metaanalizy RCT, potem RCT i nierandomizowane badania kohortowe; siła zalecenia słaba lub silna.\n\nWielodyscyplinarny zespół ekspertów z koordynatorem zaktualizował listę pytań; konsensus metodą delficką, stwierdzenia przyjmowano przy zgodzie ≥ 80%, tekst uzgadniano e-mailowo i recenzowali go wszyscy członkowie.",
+      "min": 2,
+      "blocks": [
+        {
+          "t": "h3",
+          "pl": "Metody",
+          "en": "Methods"
+        },
+        {
+          "t": "p",
+          "pl": "Wytyczne Światowego Towarzystwa Chirurgii Ratunkowej (ang. _World Society of Emergency Surgery_, WSES) dotyczące postępowania w ALCD opublikowano w 2016 r. W 2020 r. wytyczne poprawiono i zaktualizowano.",
+          "en": "The World Society of Emergency Surgery (WSES) guidelines for management of ALCD were published in 2016. In 2020, the guidelines were revised and updated."
+        },
+        {
+          "t": "p",
+          "pl": "Niniejsze wytyczne opracowano zgodnie z metodologią GRADE. System GRADE to hierarchiczne narzędzie oparte na dowodach, które systematycznie ocenia dostępne piśmiennictwo i skupia się na poziomie dowodów zależnym od rodzaju włączonych badań. Jakość dowodów może być oceniona jako wysoka, umiarkowana, niska lub bardzo niska. Ocenę można obniżyć w razie istotnego błędu systematycznego albo podwyższyć, gdy wiele badań wysokiej jakości dało spójne wyniki. Najpierw oceniano badania o najwyższej jakości dowodów (przeglądy systematyczne z metaanalizą badań z randomizacją). Jeśli metaanaliza miała wystarczającą jakość, wykorzystywano ją do odpowiedzi na pytanie badawcze. Jeśli nie znaleziono metaanalizy o wystarczającej jakości, oceniano badania z randomizacją (RCT) i nierandomizowane badania kohortowe (n-RCS). Siłę zalecenia określano na podstawie poziomu dowodów jako słabą lub silną.",
+          "en": "The present guidelines have been developed according to the GRADE methodology. The GRADE system is a hierarchical, evidence-based tool, which systematically evaluates the available literature and focuses on the level of evidence based upon the types of studies included. The quality of evidence can be marked as high, moderate, low, or very low. This could be either downgraded in case of significant bias or upgraded when multiple high-quality studies showed consistent results. The highest quality of evidence studies (systematic reviews with meta-analysis of randomized controlled trials) was assessed first. If the meta-analysis was of sufficient quality, it was used to answer the research question. If no meta-analysis of sufficient quality was found, randomized controlled trials (RCTs) and non-randomized cohort studies (n-RCS) were evaluated. The strength of the recommendation was based on the level of evidence and qualified as weak or strong."
+        },
+        {
+          "t": "p",
+          "pl": "Wielodyscyplinarny zespół ekspertów, koordynowany przez centralnego koordynatora, wybrano do pracy nad aktualizacją 2020 wytycznych WSES dotyczących postępowania w ostrym zapaleniu uchyłków lewej połowy okrężnicy (ALCD). Eksperci przejrzeli i zaktualizowali pierwotną listę kluczowych pytań dotyczących rozpoznawania i leczenia ALCD, omawianych w poprzedniej wersji wytycznych.",
+          "en": "A multidisciplinary panel of experts, coordinated by a central coordinator, was selected to serve as experts in this 2020 update of the WSES guidelines for the management of acute left-sided colonic diverticulitis (ALCD). The experts reviewed and updated the original list of key questions on the diagnosis and treatment of ALCD addressed in the previous version of the guidelines."
+        },
+        {
+          "t": "p",
+          "pl": "Dla każdego stwierdzenia konsensus zespołu ekspertów osiągnięto metodą delficką. Stwierdzenia zatwierdzano przy zgodzie ≥ 80%.",
+          "en": "For each statement, a consensus among the panel of experts was reached using a Delphi approach. Statements were approved with an agreement of ≥ 80%."
+        },
+        {
+          "t": "p",
+          "pl": "Po zatwierdzeniu stwierdzeń zespół ekspertów kontaktował się drogą e-mailową, aby przygotować i poprawić ostateczne wytyczne. Rękopis był kolejno recenzowany przez wszystkich członków i ostatecznie poprawiony do obecnej postaci.",
+          "en": "After the approval of the statements, the expert panel met via email to prepare and revise the definitive guidelines. The manuscript was successively reviewed by all members and ultimately revised as the present manuscript."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Jaką klasyfikację stosować u chorych z ALCD?",
+      "en": "Which classification should be used in patients with ALCD?"
+    },
+    {
+      "t": "p",
+      "pl": "Istnieje wiele systemów klasyfikacji ALCD. Żaden nie okazał się jednoznacznie lepszy w przewidywaniu wyników leczenia, dlatego nie można sformułować konkretnego zalecenia.",
+      "en": "There are multiple classification systems for ALCD. None has been conclusively proven to be superior in predicting patient outcomes, and therefore, a specific recommendation cannot be provided."
+    },
+    {
+      "t": "p",
+      "pl": "Ciężkość ALCD waha się od niepowikłanego, flegmonicznego zapalenia uchyłków do powikłanego zapalenia uchyłków z ropniem i/lub perforacją.",
+      "en": "ALCD ranges in severity from uncomplicated phlegmonous diverticulitis to complicated diverticulitis including abscess and/or perforation."
+    },
+    {
+      "t": "p",
+      "pl": "Przez ostatnie trzy dekady klasyfikacja Hincheya była najczęściej stosowaną klasyfikacją w piśmiennictwie międzynarodowym.",
+      "en": "For the past three decades, the Hinchey classification has been the most used classification in the international literature."
+    },
+    {
+      "t": "p",
+      "pl": "U chorych, u których podczas operacji stwierdzono ropnie i zapalenie otrzewnej, Hinchey i wsp. podzielili ciężkość ostrego zapalenia uchyłków na cztery stopnie:",
+      "en": "In patients with surgical findings of abscesses and peritonitis, Hinchey et al. classified the severity of acute diverticulitis into four levels:"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "1. Ropień okołookrężniczy",
+        "2. Ropień w miednicy, wewnątrzbrzuszny lub zaotrzewnowy",
+        "3. Uogólnione ropne zapalenie otrzewnej",
+        "4. Uogólnione kałowe zapalenie otrzewnej"
+      ],
+      "en": [
+        "1. Pericolic abscess",
+        "2. Pelvic, intra-abdominal, or retroperitoneal abscess",
+        "3. Generalized purulent peritonitis",
+        "4. Generalized fecal peritonitis"
+      ]
+    },
+    {
+      "t": "p",
+      "pl": "Wreszcie w 2015 r. grupa robocza WSES ds. ostrego zapalenia uchyłków opublikowała propozycję klasyfikacji ALCD opartej na TK.",
+      "en": "Finally, a proposal for a CT-guided classification of ALCD was published in 2015 by the WSES acute diverticulitis working group."
+    },
+    {
+      "t": "p",
+      "pl": "To prosty system klasyfikacji ALCD oparty na wynikach TK. Może ukierunkowywać lekarzy w leczeniu ostrego zapalenia uchyłków i może zostać powszechnie przyjęty w codziennej praktyce. Klasyfikacja WSES dzieli ostre zapalenie uchyłków na 2 grupy: niepowikłane i powikłane.",
+      "en": "It is a simple classification system of ALCD based on CT scan findings. It may guide clinicians in the management of acute diverticulitis and may be universally accepted for day to day practice. The WSES classification divides acute diverticulitis into 2 groups: uncomplicated and complicated."
+    },
+    {
+      "t": "p",
+      "pl": "W niepowikłanym ostrym zapaleniu uchyłków zakażenie obejmuje tylko okrężnicę i nie szerzy się na otrzewną. W powikłanym ostrym zapaleniu uchyłków proces zakaźny wykracza poza okrężnicę. Powikłane ostre zapalenie uchyłków dzieli się na 4 stopnie w zależności od rozległości procesu zakaźnego:",
+      "en": "In the event of uncomplicated acute diverticulitis, the infection only involves the colon and does not extend to the peritoneum. In the event of complicated acute diverticulitis, the infectious process proceeds beyond the colon. Complicated acute diverticulitis is divided into 4 stages, based on the extension of the infectious process:"
+    },
+    {
+      "t": "h3",
+      "pl": "Niepowikłane",
+      "en": "Uncomplicated"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "0 – uchyłki, pogrubienie ściany, zwiększona gęstość tkanki tłuszczowej wokół okrężnicy"
+      ],
+      "en": [
+        "0Diverticula, thickening of the wall, increased density of the pericolic fat"
+      ]
+    },
+    {
+      "t": "h3",
+      "pl": "Powikłane",
+      "en": "Complicated"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "1A – pęcherzyki powietrza wokół okrężnicy lub niewielka ilość płynu wokół okrężnicy bez ropnia (w odległości do 5 cm od objętego zapaleniem odcinka jelita)",
+        "1B – ropień ≤ 4 cm",
+        "2A – ropień > 4 cm",
+        "2B – odległy gaz (> 5 cm od objętego zapaleniem odcinka jelita)",
+        "3 – rozlany płyn bez odległego wolnego gazu",
+        "4 – rozlany płyn z odległym wolnym gazem"
+      ],
+      "en": [
+        "1APericolic air bubbles or small amount of pericolic fluid without abscess (within 5 cm from inflammed bowel segment)",
+        "1BAbscess ≤ 4 cm",
+        "2AAbscess > 4 cm",
+        "2BDistant gas (> 5 cm from inflammed bowel segment)",
+        "3Diffuse fluid without distant free gas",
+        "4Diffuse fluid with distant free gas"
+      ]
+    },
+    {
+      "t": "more",
+      "title": "Inne klasyfikacje: Neff, Ambrosetti, Kaiser, Mora Lopez, Sallinen",
+      "sum": "Hinchey (śródoperacyjna) była przez 30 lat najczęstsza; TK doprowadziła do jej modyfikacji. **Neff 1989** (TK): 0 – niepowikłane, 1 – miejscowy ropień, 2 – ropień w miednicy, 3 – odległy ropień, 4 – inne odległe powikłania. **Ambrosetti 2002**: umiarkowane (pogrubienie ściany esicy ≥ 5 mm, zagęszczenia tłuszczu) vs ciężkie (ropień, gaz lub kontrast poza jelitem).\n\n**Kaiser 2005** (zmodyfikowany Hinchey): 0 – łagodne kliniczne, 1a – ograniczony naciek, 1b – ograniczony ropień okołookrężniczy, 2 – ropień w miednicy lub odległy, 3 – ropne, 4 – kałowe zapalenie otrzewnej. **Mora Lopez 2013** (modyfikacja Neffa): 1a – pęcherzyki gazu, 1b – ropień < 4 cm, 2 – ropień > 4 cm w miednicy, 3 – ropień poza miednicą, 4 – obfita odma i/lub wolny płyn. **Sallinen**: 1 – niepowikłane, 2 – ropień < 6 cm, 3 – ropień ≥ 6 cm lub odległy gaz, 4 – uogólnione zapalenie otrzewnej bez dysfunkcji narządów, 5 – z dysfunkcją narządów.",
+      "min": 3,
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "W ostatnich latach postępowanie w ALCD radykalnie się zmieniło.",
+          "en": "In recent years, the management of ALCD has changed dramatically."
+        },
+        {
+          "t": "p",
+          "pl": "Tomografia komputerowa (TK) stała się podstawowym narzędziem rozpoznawania i oceny zaawansowania ALCD, a dokładniejsze informacje z TK doprowadziły do kilku modyfikacji klasyfikacji Hincheya.",
+          "en": "Computer tomography (CT) imaging has become a primary diagnostic tool in the diagnosis and staging of patients with ALCD, and more detailed information provided by CT scans led to several modifications of the Hinchey classification."
+        },
+        {
+          "t": "p",
+          "pl": "W 1989 r. Neff i wsp. przedstawili nową klasyfikację ALCD opartą na wynikach TK. Obejmowała pięć stopni – od radiologicznego rozpoznania postaci niepowikłanej (stopień 0) do odmy otrzewnowej z obfitym wolnym płynem (stopień 4):",
+          "en": "In 1989, Neff et al. presented a new classification of ALCD based on CT findings. It consisted of five stages, ranging from radiological diagnosis of uncomplicated (stage 0) to pneumoperitoneum with abundant free liquid (stage 4):"
+        },
+        {
+          "t": "ul",
+          "pl": [
+            "0 – niepowikłane zapalenie uchyłków: uchyłki, pogrubienie ściany, zwiększona gęstość tkanki tłuszczowej wokół okrężnicy",
+            "1 – lokalnie powikłane, z miejscowym ropniem",
+            "2 – powikłane, z ropniem w miednicy",
+            "3 – powikłane, z odległym ropniem",
+            "4 – powikłane, z innymi odległymi powikłaniami"
+          ],
+          "en": [
+            "0 Uncomplicated diverticulitis; diverticula, thickening of the wall, increased density of the pericolic fat",
+            "1 Locally complicated with local abscess",
+            "2 Complicated with pelvic abscess",
+            "3 Complicated with distant abscess",
+            "4 Complicated with other distant complications"
+          ]
+        },
+        {
+          "t": "p",
+          "pl": "W 2002 r. Ambrosetti i wsp. podzielili ALCD na postać ciężką i umiarkowaną. W tej klasyfikacji TK określała stopień ciężkości, ukierunkowując lekarza w leczeniu ostrych powikłań. Umiarkowane zapalenie uchyłków zdefiniowano jako pogrubienie ściany ≥ 5 mm i cechy zapalenia tkanki tłuszczowej wokół okrężnicy. Ciężkie zapalenie uchyłków zdefiniowano jako pogrubienie ściany z towarzyszącym ropniem, gazem poza światłem jelita lub kontrastem poza światłem jelita:",
+          "en": "In 2002, Ambrosetti et al. classified ALCD into severe or moderate disease. In this classification, the CT scan determined the grade of severity guiding the physician in the treatment of acute complications. Moderate diverticulitis was defined by wall thickening of ≥ 5 mm and signs of pericolic fat inflammation. Severe diverticulitis was defined by wall thickening accompanied by abscess, extraluminal gas, or extraluminal contrast:"
+        },
+        {
+          "t": "p",
+          "pl": "1. Umiarkowane zapalenie uchyłków",
+          "en": "1. Moderate diverticulitis"
+        },
+        {
+          "t": "ul",
+          "pl": [
+            "miejscowe pogrubienie ściany esicy (≥ 5 mm)",
+            "pasmowate zagęszczenia tkanki tłuszczowej wokół okrężnicy"
+          ],
+          "en": [
+            "Localized sigmoid wall thickening (≥ 5 mm)",
+            "Pericolic fat stranding"
+          ]
+        },
+        {
+          "t": "p",
+          "pl": "2. Ciężkie zapalenie uchyłków",
+          "en": "2. Severe diverticulitis"
+        },
+        {
+          "t": "ul",
+          "pl": [
+            "ropień",
+            "gaz poza światłem jelita",
+            "kontrast poza światłem jelita"
+          ],
+          "en": [
+            "Abscess",
+            "Extraluminal gas",
+            "Extraluminal contrast"
+          ]
+        },
+        {
+          "t": "p",
+          "pl": "W 2005 r. Kaiser i wsp. zmodyfikowali klasyfikację Hincheya według konkretnych wyników TK:",
+          "en": "In 2005, Kaiser et al. modified the Hinchey classification according to specific CT findings:"
+        },
+        {
+          "t": "ul",
+          "pl": [
+            "Stopień 0: łagodne kliniczne zapalenie uchyłków",
+            "Stopień 1a: ograniczony stan zapalny wokół okrężnicy",
+            "Stopień 1b: ograniczony ropień okołookrężniczy",
+            "Stopień 2: ropień w miednicy lub odległy ropień wewnątrzbrzuszny",
+            "Stopień 3: uogólnione ropne zapalenie otrzewnej",
+            "Stopień 4: kałowe zapalenie otrzewnej w chwili przyjęcia"
+          ],
+          "en": [
+            "Stage 0: mild clinical diverticulitis",
+            "Stage 1a: confined pericolic inflammation",
+            "Stage 1b: confined pericolic abscess",
+            "Stage 2: pelvic or distant intra-abdominal abscess",
+            "Stage 3: generalized purulent peritonitis",
+            "Stage 4: fecal peritonitis at presentation"
+          ]
+        },
+        {
+          "t": "p",
+          "pl": "W 2013 r. Mora Lopez i wsp. zaproponowali modyfikację wcześniejszej klasyfikacji Neffa, dzieląc stopień 1 na 1a (miejscowa odma otrzewnowa w postaci pęcherzyków gazu) i 1b (ropień < 4 cm).",
+          "en": "In 2013, Mora Lopez et al. proposed a modification of the previous Neff classification dividing Neff stage 1 into stage 1a (localized pneumoperitoneum in the form of gas bubbles) and 1b (abscess < 4 cm)."
+        },
+        {
+          "t": "ul",
+          "pl": [
+            "0 – niepowikłane zapalenie uchyłków: uchyłki, pogrubienie ściany, zwiększona gęstość tkanki tłuszczowej wokół okrężnicy",
+            "1 – lokalnie powikłane zapalenie uchyłków",
+            "1a – miejscowa odma otrzewnowa w postaci pęcherzyków gazu",
+            "1b – ropień (< 4 cm)",
+            "2 – powikłane zapalenie uchyłków z ropniem w miednicy: ropień > 4 cm w miednicy",
+            "3 – powikłane zapalenie uchyłków z odległym ropniem: ropień w jamie brzusznej (poza miednicą)",
+            "4 – powikłane zapalenie uchyłków z innymi odległymi powikłaniami: obfita odma otrzewnowa i/lub wolny płyn w jamie brzusznej"
+          ],
+          "en": [
+            "0Uncomplicated diverticulitis. Diverticula, thickening of the wall, increased density of the pericolic fat",
+            "1Locally complicated diverticulitis",
+            "1aLocalized pneumoperitoneum in the form of gas bubbles",
+            "1bAbscess (< 4 cm)",
+            "2Complicated diverticulitis with pelvic abscess. Abscess > 4 cm in pelvis",
+            "3Complicated diverticulitis with distant abscess. Abscess in abdominal cavity (outside pelvis)",
+            "4Complicated diverticulitis with other distant complications. Abundant pneumoperitoneum and/or intra-abdominal free liquid"
+          ]
+        },
+        {
+          "t": "p",
+          "pl": "Niedawno Sallinen i wsp. opublikowali interesujące badanie retrospektywne chorych leczonych z powodu ALCD, wyznaczając stopnie zaawansowania do leczenia ostrego zapalenia uchyłków na podstawie parametrów klinicznych, radiologicznych i fizjologicznych:",
+          "en": "Recently, Sallinen et al. published an interesting retrospective study of patients treated for ALCD, setting the stage for the treatment of acute diverticulitis based on clinical, radiologic, and physiologic parameters:"
+        },
+        {
+          "t": "ul",
+          "pl": [
+            "1 – niepowikłane zapalenie uchyłków",
+            "2 – powikłane zapalenie uchyłków z małym ropniem (< 6 cm)",
+            "3 – powikłane zapalenie uchyłków z dużym ropniem (≥ 6 cm) lub odległym gazem wewnątrzotrzewnowym albo zaotrzewnowym",
+            "4 – uogólnione zapalenie otrzewnej bez dysfunkcji narządów",
+            "5 – uogólnione zapalenie otrzewnej z dysfunkcją narządów"
+          ],
+          "en": [
+            "1Uncomplicated diverticulitis",
+            "2Complicated diverticulitis with small abscess (< 6 cm)",
+            "3Complicated diverticulitis with large abscess (≥ 6 cm) or distant intraperitoneal or retroperitoneal gas",
+            "4Generalized peritonitis without organ dysfunction",
+            "5Generalized peritonitis with organ dysfunction"
+          ]
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Jak najlepiej rozpoznać ALCD?",
+      "en": "What is the best way to make a diagnosis of ALCD?"
+    },
+    {
+      "t": "p",
+      "pl": "**U chorych z podejrzeniem ALCD sugerujemy pełną ocenę obejmującą wywiad, objawy, laboratoryjne wskaźniki stanu zapalnego i wyniki badań obrazowych (słabe zalecenie oparte na dowodach bardzo niskiej jakości, 2D).**",
+      "en": "In patients with suspected ALCD, we suggest a complete assessment of the patients using clinical history, signs, laboratorial inflammation markers, and radiological findings (weak recommendation based on very low-quality evidence, 2D)."
+    },
+    {
+      "t": "p",
+      "pl": "**U chorych z podejrzeniem ALCD sugerujemy, by nie stawiać rozpoznania wyłącznie na podstawie badania przedmiotowego (słabe zalecenie oparte na dowodach bardzo niskiej jakości, 2D).**",
+      "en": "In patients with suspected, ALCD we suggest against diagnosis based only on clinical examination (weak recommendation based on very low-quality evidence, 2D)."
+    },
+    {
+      "t": "more",
+      "title": "Rozpoznanie: objawy, reguły kliniczne i CRP",
+      "sum": "Ból/tkliwość w lewym dolnym kwadrancie, CRP i WBC; rozpoznanie kliniczne jest mało dokładne: u 802 chorych z bólem brzucha PPV 0,65 i NPV 0,98, po dołączeniu obrazowania 0,95 i 0,99; obrazowanie poprawiło trafność u 37%, zmieniło leczenie u 7%.\n\n**Reguła Laméris (2010)**: tkliwość tylko w LDK + CRP > 50 mg/l + brak wymiotów – wszystkie 3 cechy u 30/126 (24%), z nich 29 (97%; 95% CI 83–99%) miało zapalenie uchyłków; z 96 bez kompletu 45 (47%) go nie miało. **Andeweg (2011)**, 287 chorych: skala (wiek, wcześniejszy epizod, objawy w LDK, ból przy ruchu, brak wymiotów, tkliwość w LDK, CRP ≥ 50 mg/l), trafność 86%.\n\n**CRP a ciężkość**: próg 170 mg/l (czułość 87,5%, swoistość 91,1%, AUC 0,942, p < 0,00001); w badaniu 426 chorych (85% niepowikłane, 15% powikłane) tylko CRP miało wartość (AUC 0,715), mediana 224 (99–284) vs 87 (48–151) mg/l, ryzyko powikłań 15% przy 25 mg/l, 23% przy 100, 47% przy ≥ 250; optimum 175 mg/l (PPV 36%, NPV 92%, czułość 61%, swoistość 82%). **Mäkelä**, 350 chorych: próg 149,5 mg/l (swoistość 65%, czułość 85%, AUC 0,811, p = 0,0001); CRP > 150 mg/l i starszy wiek – niezależne czynniki powikłań; CRP u zmarłych 207 vs 139 mg/l; CRP > 150 mg/l i wolny płyn w TK przewidywały zgon pooperacyjny → przy CRP > 150 mg/l zawsze TK. Badanie 2018 (99 chorych, 88 Hinchey Ia/Ib, 11 > Ib): mediana CRP 80 vs 236 mg/l (p < 0,001), dla III/IV 258,5 mg/l (201–297); CRP jedynym niezależnym czynnikiem (p = 0,038), próg 173 mg/l (czułość i swoistość 90,9%, p < 0,001); wszyscy drenowani/operowani mieli CRP > 173 mg/l; nie stosować przy stanach zmieniających wyjściowe CRP.\n\nEksperci: CRP rośnie z opóźnieniem 6–8 h, szczyt po 48 h – niskie CRP na początku nie wyklucza choroby.",
+      "min": 6,
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Objawy kliniczne ALCD obejmują ostry ból lub tkliwość w lewym dolnym kwadrancie brzucha, którym mogą towarzyszyć zwiększone wskaźniki stanu zapalnego, w tym białko C-reaktywne (CRP) i liczba leukocytów (WBC). Rozpoznanie kliniczne ALCD zwykle jest mało dokładne. W prospektywnej analizie 802 kolejnych chorych zgłaszających się na SOR z bólem brzucha wartości predykcyjne dodatnia i ujemna rozpoznania klinicznego wyniosły odpowiednio 0,65 i 0,98. Dodatkowe badania obrazowe przekrojowe miały wartość predykcyjną dodatnią 0,95 i ujemną 0,99. Dodatkowe badania radiologiczne poprawiły trafność rozpoznania u 37% chorych, ale zmieniły postępowanie tylko u 7%.",
+          "en": "Clinical findings of patients having ALCD include acute pain or tenderness in the left lower quadrant that may be associated with increased inflammatory markers, including C-reactive protein (CRP) and white blood cell count (WBC). Clinical diagnosis of ALCD usually lacks accuracy. In a prospective analysis conducted on 802 consecutive patients who presented with abdominal pain to the emergency department, positive and negative predictive values of clinical diagnosis were 0.65 and 0.98, respectively. Additional cross-sectional imaging had a positive and negative predictive value of 0.95 and 0.99, respectively. Additional radiology examinations improved the diagnostic accuracy in 37% of the patients, but changed the management in only 7%."
+        },
+        {
+          "t": "p",
+          "pl": "W 2010 r. Laméris i wsp. na podstawie analizy regresji logistycznej opracowali kliniczną regułę decyzyjną rozpoznawania ALCD opartą na 3 kryteriach: (1) tkliwość bezpośrednia tylko w lewym dolnym kwadrancie, (2) CRP > 50 mg/l i (3) brak wymiotów. Spośród 126 chorych z kliniczną podejrzeniem włączonych do tego badania prospektywnego wszystkie 3 cechy miało 30 chorych (24%), z których u 29 ostatecznie rozpoznano ostre zapalenie uchyłków (97%; 95% CI 83–99%). Spośród 96 chorych bez kompletu 3 cech 45 (47%) nie miało zapalenia uchyłków. U jednej czwartej chorych z podejrzeniem zapalenia uchyłków rozpoznanie można było postawić klinicznie na podstawie połączenia trzech kryteriów.",
+          "en": "In 2010, using logistic regression analysis, Laméris et al. developed a clinical decision rule for diagnosis of ALCD, based on 3 criteria: (1) direct tenderness only in the left lower quadrant, (2) CRP > 50 mg/l, and (3) absence of vomiting. Of 126 clinically suspected patients enrolled in this prospective study, 30 patients had all 3 features (24%), of whom 29 had a final diagnosis of acute diverticulitis (97%; 95% CI 83–99%). Of the 96 patients without all 3 features, 45 (47%) did not have diverticulitis. In a quarter of patients with suspected diverticulitis, the diagnosis could be made clinically based on the combination of the three criteria."
+        },
+        {
+          "t": "p",
+          "pl": "Andeweg i wsp. w 2011 r., na podstawie danych retrospektywnych 287 chorych, opracowali kliniczny system punktowy rozpoznawania ALCD o trafności diagnostycznej 86%. Opierał się na niezależnych czynnikach predykcyjnych ALCD: wieku, wywiadzie co najmniej jednego wcześniejszego epizodu, umiejscowieniu objawów w lewym dolnym kwadrancie brzucha, nasilaniu się bólu przy ruchu, braku wymiotów, umiejscowieniu tkliwości w badaniu w lewym dolnym kwadrancie oraz CRP ≥ 50 mg/l.",
+          "en": "Andeweg et al. in 2011, using retrospective data from 287 patients, developed a clinical scoring system for the diagnosis of ALCD with diagnostic accuracy of 86%. It was based on independent predictors of ALCD including age, a clinical history of one or more previous episodes, localization of symptoms in the lower left abdomen, aggravation of pain on movement, the absence of vomiting, localization of abdominal tenderness on examination in the lower left abdomen, and C-reactive protein of 50 mg/l or higher."
+        },
+        {
+          "t": "p",
+          "pl": "CRP okazało się użytecznym biomarkerem stanu zapalnego i – jak wykazało kilka niedawnych badań – może pomagać w przewidywaniu klinicznej ciężkości ostrego zapalenia uchyłków. Aby ocenić wartość CRP i innych parametrów laboratoryjnych w przewidywaniu klinicznej ciężkości ostrego zapalenia uchyłków, w 2014 r. opublikowano badanie retrospektywne. Wartość odcięcia CRP 170 mg/l istotnie odróżniała ciężkie zapalenie uchyłków od łagodnego (czułość 87,5%, swoistość 91,1%, pole pod krzywą 0,942, p < 0,00001). Autorzy wnioskowali, że CRP jest użytecznym narzędziem przewidywania klinicznej ciężkości ostrego zapalenia uchyłków. Przy CRP poniżej 170 mg/l łagodny przebieg jest bardzo prawdopodobny. Chorzy z wyższym CRP mają większe prawdopodobieństwo operacji lub drenażu przezskórnego.",
+          "en": "CRP has been identified as a useful biomarker of inflammation, and it may be useful in the prediction of the clinical severity of acute diverticulitis as demonstrated by several recent studies. To investigate the value of CRP and of other laboratory parameters of the patients in the prediction of the clinical severity of acute diverticulitis, a retrospective study was published in 2014. A CRP cutoff value of 170 mg/l significantly discriminated severe from mild diverticulitis (87.5% sensitivity, 91.1% specificity, area under the curve 0.942, p < 0.00001). The authors concluded that CRP is a useful tool in the prediction of the clinical severity of acute diverticulitis. A mild episode is very likely in patients with CRP less than 170 mg/l. Those with higher CRP values have a greater probability of undergoing surgery or percutaneous drainage."
+        },
+        {
+          "t": "p",
+          "pl": "W innym badaniu oceniano wartość diagnostyczną serologicznych wskaźników zakażenia i temperatury ciała w odróżnianiu powikłanego od niepowikłanego zapalenia uchyłków. Włączono łącznie 426 chorych, z których 364 (85%) miało niepowikłane, a 62 (15%) – powikłane zapalenie uchyłków. Wystarczającą wartość diagnostyczną miało tylko CRP (pole pod krzywą 0,715). Mediana CRP u chorych z powikłanym zapaleniem uchyłków była istotnie wyższa niż u chorych z postacią niepowikłaną (odpowiednio 224 mg/l, zakres 99–284, vs 87 mg/l, zakres 48–151). Chorzy z CRP 25 mg/l mieli 15% szans na powikłane zapalenie uchyłków. Szansa ta rosła z 23% przy CRP 100 mg/l do 47% przy 250 mg/l lub więcej. Optymalny próg osiągnięto przy 175 mg/l: wartość predykcyjna dodatnia 36%, ujemna 92%, czułość 61% i swoistość 82%.",
+          "en": "In another study, the diagnostic value of serological infection markers and body temperature, in discriminating complicated from uncomplicated diverticulitis, was assessed. A total of 426 patients were included in this study of which 364 (85%) presented with uncomplicated and 62 (15%) with complicated diverticulitis. Only CRP was of sufficient diagnostic value (area under the curve 0.715). The median CRP in patients with complicated diverticulitis was significantly higher than in patients with uncomplicated disease (224 mg/l, range 99–284, vs. 87 mg/l, range 48–151, respectively). Patients with a CRP of 25 mg/l had a 15% chance of having complicated diverticulitis. This increased from 23% at a CRP value of 100 mg/l to 47% for 250 mg/l or higher. The optimal threshold was reached at 175 mg/l with a positive predictive value of 36%, negative predictive value of 92%, sensitivity of 61%, and specificity of 82%."
+        },
+        {
+          "t": "p",
+          "pl": "Mäkelä i wsp. opublikowali badanie porównujące wartości CRP 350 chorych zgłaszających się po raz pierwszy z objawami ostrego zapalenia uchyłków z wynikami TK i parametrami klinicznymi, w analizach jedno- i wieloczynnikowych. Wartość odcięcia CRP 149,5 mg/l istotnie odróżniała ostre niepowikłane zapalenie uchyłków od powikłanego (swoistość 65%, czułość 85%, pole pod krzywą 0,811, p = 0,0001). W analizie wieloczynnikowej CRP powyżej 150 mg/l i starszy wiek były niezależnymi czynnikami ryzyka ostrego powikłanego zapalenia uchyłków. Średnie CRP było istotnie wyższe u chorych, którzy zmarli (średnio 207 mg/l), niż u tych, którzy przeżyli (średnio 139 mg/l). Ponadto CRP powyżej 150 mg/l i wolny płyn w jamie brzusznej w TK były niezależnymi zmiennymi predykcyjnymi śmiertelności pooperacyjnej. Badanie potwierdziło, że CRP pomaga przewidywać ciężkość ostrego zapalenia uchyłków przy przyjęciu. Autorzy wnioskowali, że chorzy z CRP powyżej 150 mg/l mają zwiększone ryzyko powikłanego zapalenia uchyłków i zawsze powinni mieć wykonaną TK.",
+          "en": "Mäkelä et al. published a study comparing the CRP values of 350 patients who presented for the first time with symptoms of acute diverticulitis with the CT findings and clinical parameters by means of both univariate and multivariate analyses. CRP cutoff value of 149.5 mg/l significantly discriminated acute uncomplicated diverticulitis from complicated diverticulitis (specificity 65%, sensitivity 85%, area under the curve 0.811, p = 0.0001). In multivariate analysis, a CRP value over 150 mg/l and old age were independent risk factors for acute complicated diverticulitis. The mean CRP value was significantly higher in the patients who died (mean CRP of 207 mg/l) than in those who survived (mean CRP of 139 mg/l). In addition, a CRP value over 150 mg/l and free abdominal fluid in CT were independent variables predicting postoperative mortality. The study confirmed that CRP is useful for predicting the severity of acute diverticulitis on admission. The authors concluded that patients with a CRP value higher than 150 mg/l have an increased risk of complicated diverticulitis and should always undergo a CT examination."
+        },
+        {
+          "t": "p",
+          "pl": "W 2018 r. opublikowano badanie prospektywne chorych z ALCD. U wszystkich wykonano TK. Analizowano parametry wyjściowe uzyskane przy pierwszej ocenie na SOR pod kątem związku z wynikiem leczenia. Przeanalizowano 99 chorych. U 88 stopień radiologiczny był łagodny (Hinchey Ia/Ib), a u 11 – ciężki (Hinchey > Ib) (mediana wyjściowego CRP 80 mg/l vs 236 mg/l, p < 0,001). Mediana CRP dla stopni Hinchey III/IV wyniosła 258,5 mg/l (201–297 mg/l). Z ciężką postacią choroby wiązały się: liczba leukocytów, stosunek neutrofili do limfocytów, stężenie kreatyniny i glukozy w surowicy, uogólnione zapalenie otrzewnej, uogólniona tkliwość brzucha, objawy ze strony układu moczowego i wyjściowe CRP. Wyjściowe CRP było jedynym niezależnym czynnikiem predykcyjnym stopnia Hinchey > Ib (p = 0,038). Optymalna wartość odcięcia wyznaczona analizą krzywej ROC wyniosła 173 mg/l (czułość 90,9%, swoistość 90,9%, p < 0,001). Wszyscy chorzy, u których wykonano drenaż przezskórny pod kontrolą obrazową lub operację, mieli wyjściowe CRP > 173 mg/l i stopień Hinchey > Ib. Autorzy wnioskowali jednak, że CRP nie należy stosować jako wskaźnika ciężkości, jeśli współistnieją stany mogące wpływać na jego wyjściowe stężenie.",
+          "en": "In 2018, a prospective study of patients with ALCD was published. All patients underwent CT. Index parameters obtained at the initial evaluation in the emergency unit were analyzed to assess the association with the outcome. Ninety-nine patients were analyzed. Eighty-eight had mild radiological grading (Hinchey Ia/Ib), and 11 had severe radiological grading (Hinchey > Ib) (median index CRP 80 mg/l vs. 236 mg/l, p < 0.001). The median CRP level for Hinchey III/IV was 258.5 mg/l (201–297 mg/l). WBC, neutrophils/lymphocytes, serum creatinine, serum glucose, generalized peritonitis, generalized abdominal tenderness, urinary symptoms, and index CRP were related to severe disease. Index CRP was the only independent predictor for Hinchey > Ib (p = 0.038). The optimal cutoff value calculated by receiver operating characteristic curve analysis was found to be 173 mg/l (sensitivity 90.9%, specificity 90.9%, p < 0.001). All patients who underwent radiologic-guided percutaneous or surgery had an index CRP > 173 mg/l and Hinchey > Ib. However, the authors concluded that CRP should not be used as a predictor of severity if there are concomitant conditions that may affect its baseline levels."
+        },
+        {
+          "t": "p",
+          "pl": "Zespół ekspertów stwierdza, że w chorobie o bardzo ostrym początku CRP może jeszcze nie wzrosnąć, ponieważ wzrost następuje z opóźnieniem 6–8 h od początku choroby i osiąga szczyt po 48 h. Dlatego należy ostrożnie traktować niskie CRP jako argument wykluczający ostre zapalenie uchyłków.",
+          "en": "The expert panel states that in very acutely onset disease, CRP values might not have rised yet, since there is a delay of 6–8 h from the onset of the disease, reaching peak at 48 h. Therefore, caution should be used in using low CRP as excluding out acute diverticulitis."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Jaka jest najlepsza metoda obrazowania u chorych z podejrzeniem ALCD? Jaka jest rola ultrasonografii (USG) u chorych z ALCD?",
+      "en": "What is the best imaging technique in patients with suspected ALCD? What is the role of ultrasound (US) in patients with ALCD?"
+    },
+    {
+      "t": "p",
+      "pl": "**U chorych z podejrzeniem ALCD sugerujemy TK jamy brzusznej z kontrastem jako metodę obrazowania pierwszego wyboru (słabe zalecenie oparte na dowodach umiarkowanej jakości, 2B).**",
+      "en": "In patients with suspected ALCD, we suggest contrast-enhanced CT scan of the abdomen as the imaging technique of first choice (weak recommendation based on moderate-quality evidence, 2B)."
+    },
+    {
+      "t": "p",
+      "pl": "**Sugerujemy stosowanie USG we wstępnej ocenie chorych z podejrzeniem ALCD, jeśli wykonuje je doświadczony badający. USG jest szeroko i łatwo dostępne. Podejście stopniowane – TK po niejednoznacznym lub ujemnym USG – może być bezpieczne u chorych z podejrzeniem ostrego zapalenia uchyłków (słabe zalecenie oparte na dowodach umiarkowanej jakości, 2B).**",
+      "en": "We suggest to use US in the initial evaluation of patients with suspected ALCD where it is performed by an expert operator. It has wide availability and easy accessibility. A step-up approach with CT performed after an inconclusive or negative US may be a safe approach for patients suspected of acute diverticulitis (weak recommendation based on moderate-quality evidence, 2B)."
+    },
+    {
+      "t": "more",
+      "title": "Obrazowanie: TK, USG, MR",
+      "sum": "USG i TK to metody w trybie ostrym; TK jest złotym standardem rozpoznania i oceny zaawansowania, wyklucza też np. patologię jajnika czy przeciekający tętniak aorty/biodrowej. W TK: uchyłki z pogrubieniem ściany, zagęszczenia tłuszczu, naciek, gaz poza jelitem, ropień, wolny płyn – kryteria TK pomagają określić ciężkość i plan leczenia. USG: dostępne, dynamiczne, ale zależne od badającego, słabe u otyłych, gorzej wykrywa wolny gaz i głębokie ropnie.\n\nMetaanaliza 2014: czułość USG 90% (76–98%) vs TK 95% (91–97%), p = 0,86; swoistość 90% (86–94%) vs 96% (90–100%), p = 0,04. Podejście stopniowane (TK po niejednoznacznym lub ujemnym USG) jest bezpieczne. MR – trudno dostępny na SOR.",
+      "min": 2,
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "W stanach nagłych do rozpoznawania ALCD stosuje się USG i TK. Obecnie TK jest uznaną metodą z wyboru w porównaniu z USG, a większość wytycznych podkreśla jej dużą dokładność i inne zalety. TK jest złotym standardem zarówno rozpoznania, jak i oceny zaawansowania ALCD dzięki doskonałej czułości i swoistości. TK pozwala też wykluczyć inne rozpoznania, takie jak patologia jajnika czy przeciekający tętniak aorty lub tętnicy biodrowej.",
+          "en": "Radiological imaging techniques that are used for diagnosing ALCD in the emergency setting are US and CT. Currently, CT is the established method of choice when compared to US and most guidelines cite the high accuracy and other advantages of CT. This approach is the gold standard for both the diagnosis and the staging of patients with ALCD due to its excellent sensitivity and specificity. CT scan can also rule out other diagnoses such as ovarian pathology, or leaking aortic or iliac aneurysm."
+        },
+        {
+          "t": "p",
+          "pl": "W TK u chorych z ALCD można stwierdzić uchyłkowatość z pogrubieniem ściany okrężnicy, pasmowate zagęszczenia tkanki tłuszczowej, naciek zapalny (flegmonę), gaz poza światłem jelita, ropień lub wolny płyn w jamie brzusznej. TK może dać więcej niż samo trafne rozpoznanie ALCD: kryteria TK można stosować do określenia stopnia ciężkości i planowania leczenia. USG to badanie dynamiczne w czasie rzeczywistym, szeroko i łatwo dostępne. Jego ograniczenia to zależność od badającego, słaba ocena u osób otyłych oraz trudność w wykrywaniu wolnego gazu i głęboko położonych ropni.",
+          "en": "CT findings in patients with ALCD may include diverticulosis with associated colon wall thickening, fat stranding, phlegmon, extraluminal gas, abscess formation, or intra-abdominal free fluid. CT imaging can go beyond accurate diagnosis of ALCD. CT criteria may also be used to determine the grade of severity and may drive treatment planning of patients. US is a real-time dynamic examination with wide availability and easy accessibility. Its limitations include operator dependency, poor assessment in obese patients, and difficulty in the detection of free gas and deeply located abscesses."
+        },
+        {
+          "t": "p",
+          "pl": "W 2014 r. opublikowano przegląd systematyczny i metaanalizę badań opisujących trafność rozpoznania klinicznego i metod diagnostycznych u chorych z podejrzeniem zapalenia uchyłków. Łączna czułość USG wyniosła 90% (95% CI 76–98%) vs 95% (95% CI 91–97%) dla TK (p = 0,86). Łączna swoistość USG wyniosła 90% (95% CI 86–94%) vs 96% (95% CI 90–100%) dla TK (p = 0,04).",
+          "en": "A systematic review and meta-analysis of studies that reported diagnostic accuracy of the clinical diagnosis and diagnostic modalities in patients with suspected diverticulitis was published in 2014. Summary sensitivity estimates for US were 90% (95% CI 76–98%) versus 95% (95% CI 91–97%) for CT (p = 0.86). Summary specificity estimates for US were 90% (95% CI 86–94%) versus 96% (95% CI 90–100%) for CT (p = 0.04)."
+        },
+        {
+          "t": "p",
+          "pl": "Choć TK jest najczulszym badaniem obrazowym u chorych z podejrzeniem ostrego zapalenia uchyłków, jako bezpieczną alternatywę zaproponowano podejście stopniowane – TK po niejednoznacznym lub ujemnym USG.",
+          "en": "Although CT is the most sensitive imaging investigation for patients with suspected acute diverticulitis, a step-up approach with CT performed after an inconclusive or negative US has been proposed as safe and alternative approach for patients with suspected acute diverticulitis."
+        },
+        {
+          "t": "p",
+          "pl": "Rezonans magnetyczny, który w przeciwieństwie do USG nie zależy od badającego, jest obecnie trudny do wykonania na SOR.",
+          "en": "Magnetic resonance imaging, which is not constrained by the operator dependency limitation of compared to US, until now is currently difficult to perform at in the emergency department."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Czy chorzy z upośledzoną odpornością i ALCD są narażeni na niepowodzenie standardowego leczenia nieoperacyjnego?",
+      "en": "Are immunocompromised patients with ALCD at risk for failure of standard, non-operative treatment?"
+    },
+    {
+      "t": "p",
+      "pl": "**Sugerujemy, by chorych z upośledzoną odpornością i ALCD uznawać za obciążonych dużym ryzykiem niepowodzenia standardowego leczenia nieoperacyjnego (słabe zalecenie oparte na dowodach bardzo niskiej jakości, 2D).**",
+      "en": "We suggest that immunocompromised patients with ALCD be considered at high risk for failure of standard, non-operative treatment (weak recommendation based on very low-quality evidence, 2D)."
+    },
+    {
+      "t": "p",
+      "pl": "Chorzy z upośledzoną odpornością mają zwiększone ryzyko powikłanego ALCD. Standardowe leczenie nieoperacyjne może u nich zawieść. W związku z tym większość tych chorych wymaga pilnej interwencji chirurgicznej, co wiąże się z istotnie większą śmiertelnością.",
+      "en": "Immunocompromised patients are at increased risk for complicated ALCD. Immunocompromised patients may fail standard, non-operative treatment. As such, most of these patients require urgent surgical intervention, and this is associated with a significantly higher mortality rate."
+    },
+    {
+      "t": "p",
+      "pl": "W niedawnym badaniu Biondo i wsp. analizowali związek między różnymi przyczynami immunosupresji (IMS) a ALCD. Chorych z upośledzoną odpornością podzielono na 5 grup według przyczyny IMS: grupa I – przewlekła kortykoterapia; grupa II – chorzy po przeszczepieniu narządu; grupa III – choroba nowotworowa złośliwa; grupa IV – przewlekła niewydolność nerek; grupa V – inne leczenie immunosupresyjne. Odsetek operacji w trybie pilnym był duży (39,3%), a operacja była częściej potrzebna w grupie I (przewlekła kortykoterapia). W tym badaniu śmiertelność pooperacyjna wyniosła 31,6%, a nawrót po skutecznym leczeniu nieoperacyjnym wystąpił u 30 chorych (27,8%).",
+      "en": "A recent study by Biondo et al. analyzed the relationship between the different causes of immunosuppression (IMS) and ALCD. Immunocompromised patients were divided in 5 groups according to the causes of IMS: group I, chronic corticosteroid therapy; group II, transplant patients; group III, malignant neoplasm disease; group IV, chronic renal failure; and group V, other immunosuppressant treatments. The rate of emergency surgery was high (39.3%), and it was needed more frequently in group I (chronic corticosteroid therapy). In this study, postoperative mortality was of 31.6% and recurrence rate after successful non-operative management occurred in 30 patients (27.8%)."
+    },
+    {
+      "t": "h",
+      "pl": "Czy u chorych z prawidłową odpornością i niepowikłanym ostrym zapaleniem uchyłków zalecać antybiotyki?",
+      "en": "Should antibiotics be recommended in immunocompetent patients with uncomplicated acute diverticulitis?"
+    },
+    {
+      "t": "p",
+      "pl": "**U chorych z prawidłową odpornością i niepowikłanym zapaleniem uchyłków bez cech ogólnoustrojowej reakcji zapalnej zalecamy, by nie stosować antybiotykoterapii (silne zalecenie oparte na dowodach wysokiej jakości, 1A).**",
+      "en": "In immunocompetent patients with uncomplicated diverticulitis without signs of systemic inflammation, we recommend to not prescribe antibiotic therapy (strong recommendation based on high-quality evidence, 1A)."
+    },
+    {
+      "t": "p",
+      "pl": "**U chorych wymagających antybiotykoterapii zalecamy podawanie doustne, kiedy tylko to możliwe – przede wszystkim dlatego, że wczesna zmiana z leczenia dożylnego na doustne może ułatwić skrócenie hospitalizacji (silne zalecenie oparte na dowodach umiarkowanej jakości, 1B).**",
+      "en": "In patients requiring antibiotic therapy, we recommend oral administration whenever possible, primarily, because an early switch from intravenous to oral therapy may facilitate a shorter inpatient length of stay (strong recommendation based on moderate-quality evidence, 1B)."
+    },
+    {
+      "t": "more",
+      "title": "Antybiotyki w postaci niepowikłanej: Chabok, DIABOLO i inne",
+      "sum": "Niepowikłane = miejscowy stan zapalny bez ropnia i perforacji (jak niepowikłane IAI – zakażenie ograniczone do narządu); w TK uchyłki, pogrubienie ściany, zagęszczenie tłuszczu; zwykle łagodny przebieg – samoograniczający się u chorych z prawidłową odpornością.\n\n**Chabok 2012** (Szwecja + Islandia, 623 chorych: 314 z antybiotykiem, 309 bez): antybiotyki nie przyspieszały wyzdrowienia, nie zapobiegały powikłaniom ani nawrotom. Badanie jednoramienne (161 chorych, 153 (95%) z 30-dniową obserwacją, 14 (9%) z gazem okołookrężniczym, 140 (87%) ambulatoryjnie, 4 (3%) przyjętych): bez powikłań i operacji, antybiotyki później u 14 (9%; 6 doustnie, 8 dożylnie).\n\n**DIABOLO** (22 ośrodki, 528 chorych, pierwszy epizod Hinchey 1a–1b w TK w ciągu 24 h): antybiotyk – amoksycylina z klawulanianem 1200 mg 4 × dz. dożylnie ≥ 48 h, potem 625 mg 3 × dz. doustnie, łącznie 10 dni; obserwacja – gdy normalna dieta, temp. < 100,4 °F, ból < 4 w VAS (tylko paracetamol), samodzielność; antybiotyk przy temp. > 102,2 °F, dodatnich posiewach lub posocznicy. Obserwacja vs antybiotyk: powikłane 3,8 vs 2,6% (p = 0,377), utrzymujące się 7,3 vs 4,1% (p = 0,183), nawrót 3,4 vs 3,0% (p = 0,494), resekcja 3,8 vs 2,3% (p = 0,323), readmisja 17,6 vs 12,0% (p = 0,148), zdarzenia niepożądane 48,5 vs 54,5% (p = 0,221), zgon 1,1 vs 0,4% (p = 0,432); pobyt 2 vs 3 dni (p = 0,006). 90,1% i 94% miało stopień 1a – wniosek autorów: obserwacja tylko w 1a. Po 24 miesiącach: nawroty 15,4 vs 14,9% (p = 0,885), powikłane 4,8 vs 3,3% (p = 0,403), resekcja 9,0 vs 5,0% (p = 0,085); ryzyko – wiek < 50 lat i ból ≥ 8 w VAS, nie rodzaj leczenia.\n\nPotrzebne lepsze stratyfikowanie ryzyka. Eksperci: antybiotyk na Gram-ujemne pałeczki i beztlenowce przy objawach ogólnoustrojowych lub u chorych dużego ryzyka (immunosupresja, wiek podeszły, choroby współistniejące). Doustne = dożylne (RCT 2009: cyprofloksacyna + metronidazol, 41 doustnie vs 38 dożylnie, n = 79, nikt nie wymagał zmiany, pełne ustąpienie w obu grupach). Brak badań nad dietą i leżeniem w łóżku.",
+      "min": 7,
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Definicja niepowikłanego ostrego zapalenia uchyłków jest często niejasna i słabo sprecyzowana. Niepowikłane ostre zapalenie uchyłków definiuje się jako miejscowy stan zapalny uchyłków bez ropnia ani perforacji. Powszechnie przyjęta klasyfikacja dzieli zakażenia wewnątrzbrzuszne (ang. _intra-abdominal infections_, IAI) na powikłane i niepowikłane. W niepowikłanych IAI zakażenie obejmuje tylko jeden narząd i nie szerzy się na otrzewną, natomiast w powikłanych IAI proces zakaźny wykracza poza narząd, powodując miejscowe lub rozlane zapalenie otrzewnej. Dla lepszego zdefiniowania ostrego zapalenia uchyłków w tych wytycznych używamy pojęć „powikłane” i „niepowikłane” zgodnie z klasyfikacją IAI.",
+          "en": "The definition of uncomplicated acute diverticulitis is often vague and poorly defined. Uncomplicated acute diverticulitis is defined as localized diverticular inflammation without any abscess or perforation. A universally accepted classification divides intra-abdominal infections (IAIs) into complicated and uncomplicated. In uncomplicated IAIs, the infection only involves a single organ and does not extend to the peritoneum, while in complicated IAIs, the infectious process extends beyond the organ, causing either localized or diffuse peritonitis. For a better definition of acute diverticulitis in these guidelines, we use the term complicated and uncomplicated according to the classification of IAIs."
+        },
+        {
+          "t": "p",
+          "pl": "Niepowikłane ostre zapalenie uchyłków to anatomicznie ograniczony proces zapalny. W TK stwierdza się uchyłki, pogrubienie ściany i zwiększoną gęstość tkanki tłuszczowej wokół okrężnicy. Niepowikłane zapalenie uchyłków ma zwykle łagodny przebieg z małą częstością późniejszych powikłań.",
+          "en": "Uncomplicated acute diverticulitis is an anatomically confined inflammatory process. CT findings include diverticula, thickening of the wall, and increased density of the pericolic fat. Patients with uncomplicated diverticulitis usually have an indolent course with a low incidence of subsequent complications."
+        },
+        {
+          "t": "p",
+          "pl": "Przydatność antybiotyków w ostrym niepowikłanym zapaleniu uchyłków była przedmiotem kontrowersji. W ostatnich latach kilka badań wykazało, że u chorych z łagodnym zapaleniem uchyłków bez perforacji leczenie przeciwdrobnoustrojowe nie było lepsze od niestosowania antybiotyków pod względem ustąpienia objawów klinicznych. Obecny konsensus głosi, że niepowikłane ostre zapalenie uchyłków może być stanem samoograniczającym się, w którym miejscowe mechanizmy obronne gospodarza u chorych z prawidłową odpornością opanowują stan zapalny bez antybiotyków. W tym kontekście antybiotyki nie są konieczne w leczeniu postaci niepowikłanej.",
+          "en": "The utility of antibiotics in acute uncomplicated acute diverticulitis has been a point of controversy. In recent years, several studies demonstrated that antimicrobial treatment was not superior to withholding antibiotic therapy, in terms of clinical resolution, in patients with mild unperforated diverticulitis. The current consensus is that uncomplicated acute diverticulitis may be a self-limiting condition in which local host defenses can manage the inflammation without antibiotics in immunocompetent patients. In this context, antibiotics are not necessary in the treatment of uncomplicated disease."
+        },
+        {
+          "t": "p",
+          "pl": "W 2012 r. Chabok i wsp. opublikowali wieloośrodkowe badanie z randomizacją obejmujące dziesięć oddziałów chirurgicznych w Szwecji i jeden na Islandii, do którego włączono 623 chorych z ostrym niepowikłanym lewostronnym zapaleniem uchyłków potwierdzonym w TK. Chorych przydzielono losowo do leczenia z antybiotykami (314 chorych) lub bez nich (309 chorych). Antybiotykoterapia ostrego niepowikłanego zapalenia uchyłków ani nie przyspieszała powrotu do zdrowia, ani nie zapobiegała powikłaniom czy nawrotom. Dlatego antybiotyki należy zarezerwować do leczenia powikłanego zapalenia uchyłków.",
+          "en": "A multicenter randomized trial was published in 2012 by Chabok et al. involving ten surgical departments in Sweden and one in Iceland recruiting 623 patients with computed tomography-confirmed acute uncomplicated left-sided diverticulitis. Patients were randomized to treatment with (314 patients) or without (309 patients) antibiotics. Antibiotic treatment for acute uncomplicated diverticulitis neither accelerated recovery nor prevented complications or recurrence. Therefore, antibiotics should be reserved for the treatment of complicated diverticulitis."
+        },
+        {
+          "t": "p",
+          "pl": "Prospektywne badanie jednoramienne oceniało bezpieczeństwo i skuteczność leczenia objawowego (bez antybiotyków) niepowikłanego ostrego zapalenia uchyłków potwierdzonego w TK w 30-dniowej obserwacji. Łącznie włączono 161 chorych, a 153 (95%) ukończyło 30-dniową obserwację. U 14 (9%) chorych stwierdzono gaz wokół okrężnicy. Ambulatoryjnie leczono łącznie 140 (87%) chorych, z których 4 (3%) przyjęto do szpitala w okresie obserwacji. Głównym punktem końcowym była częstość powikłanego zapalenia uchyłków. U żadnego chorego nie rozwinęło się powikłane zapalenie uchyłków ani nie była potrzebna operacja, ale 2 dni (mediana) po włączeniu antybiotyki otrzymało 14 chorych (9%; 6 doustnie, 8 dożylnie). Niedawne holenderskie badanie z randomizacją porównujące leczenie obserwacyjne z antybiotykoterapią ogólnoustrojową (badanie DIABOLO) w pierwszym epizodzie ALCD w stopniu Hinchey 1a i 1b potwierdzonym w TK potwierdziło, że leczenie obserwacyjne bez antybiotyków nie wydłużało powrotu do zdrowia i można je uznać za właściwe u tych chorych.",
+          "en": "A prospective, single-arm, study overviewed the safety and efficacy of symptomatic (non-antibiotic) treatment for CT-proven uncomplicated acute diverticulitis during a 30-day follow-up period. Overall, 161 patients were included in the study, and 153 (95%) completed the 30-day follow-up. A total of 14 (9%) patients had pericolic gas. Altogether, 140 (87%) patients were treated as outpatients, and 4 (3%) of them were admitted to the hospital during the follow-up. The primary outcome measure of the study was to find the incidence of complicated diverticulitis. None of the patients developed complicated diverticulitis or required surgery, but 2 days (median) after inclusion, antibiotics were given to 14 (9%, 6 orally, 8 intravenously) patients. A recent Dutch randomized controlled trail of observational versus systemic antibiotic treatment (DIABOLO trial) for a first episode of CT-proven ALCD Hinchey stages 1a and 1b confirmed that observational treatment without antibiotics did not prolong recovery and could be considered appropriate in these patients."
+        },
+        {
+          "t": "p",
+          "pl": "Badanie to objęło 22 ośrodki i 528 chorych; włączano chorych ze zmodyfikowanym stopniem Hinchey 1a (ograniczony stan zapalny lub naciek wokół okrężnicy) do 1b (ropień okołookrężniczy lub w krezce okrężnicy) oraz z „łagodnym/umiarkowanym” zapaleniem uchyłków wg Ambrosettiego, potwierdzonym w TK w ciągu 24 h. Wykluczano chorych z wcześniejszym zapaleniem uchyłków, wyższymi stopniami wg Hincheya lub „ciężkim” zapaleniem uchyłków wg klasyfikacji Ambrosettiego. Antybiotykoterapia obejmowała 10-dniowy kurs amoksycyliny z kwasem klawulanowym dożylnie, 1200 mg cztery razy na dobę przez co najmniej 48 h. Po 48 h można było przejść na podawanie doustne, 625 mg trzy razy na dobę. Aby leczyć obserwacyjnie, chory musiał tolerować normalną dietę, mieć temperaturę poniżej 100,4 °F (38 °C), ból poniżej 4 w wizualnej skali analogowej (przy stosowaniu wyłącznie paracetamolu przeciwbólowo) i być w stanie radzić sobie samodzielnie na tym samym poziomie co przed chorobą. Jeśli stan chorego się pogarszał, powtarzano TK i rozpoczynano antybiotykoterapię, gdy temperatura przekraczała 102,2 °F (39 °C), posiewy krwi były dodatnie lub u chorego występowała posocznica.",
+          "en": "This study included 22 clinical sites involving 528 patients; Hinchey modified stages 1a (confined pericolic inflammation or phlegmon) to 1b (pericolic or mesocolic abscess) and Ambrosetti’s “mild/moderate” diverticulitis stage confirmed within 24 h by CT were included. Patients with previous diverticulitis, higher Hinchey stages, or “severe” diverticulitis on Ambrosetti’s classification were excluded. The antibiotic treatment was a 10-day course of IV amoxicillin-clavulanic acid, 1200 mg four times daily for at least 48 h. After 48 h, the administration route could be switched to per os, 625 mg three times daily. For observational treatment, patients had to meet the criteria of tolerating a normal diet, temperature less than 100.4 °F, a pain score below 4 on a visual analogue scale (using only acetaminophen for pain control), and the ability to support self at the same level as before illness. If the patient deteriorated, CT was repeated and antibiotic treatment was started if the temperature rose above 102.2 °F, blood cultures were positive, or the patient was septic."
+        },
+        {
+          "t": "p",
+          "pl": "Nie stwierdzono istotnych różnic między grupami obserwacji i antybiotykoterapii w drugorzędowych punktach końcowych: powikłane zapalenie uchyłków (odpowiednio 3,8% vs 2,6%; p = 0,377), utrzymujące się zapalenie uchyłków (7,3% vs 4,1%; p = 0,183), nawrót zapalenia uchyłków (3,4% vs 3,0%; p = 0,494), resekcja esicy (3,8% vs 2,3%; p = 0,323), ponowne przyjęcie do szpitala (17,6% vs 12,0%; p = 0,148), zdarzenia niepożądane (48,5% vs 54,5%; p = 0,221) i zgon (1,1% vs 0,4%; p = 0,432). Hospitalizacja była istotnie krótsza w grupie obserwacji (2 vs 3 dni; p = 0,006). Choć nie stwierdzono istotnych różnic między stopniami Hinchey 1a i 1b, zdecydowana większość włączonych chorych miała rozpoznany ALCD w stopniu Hinchey 1a (90,1% w grupie obserwacji i 94% w grupie antybiotykoterapii), a tylko niewielki odsetek – stopień 1b. Na podstawie tych wyników autorzy wnioskowali, że u chorych z pierwszym epizodem niepowikłanego ALCD (Hinchey 1a) można bezpiecznie zrezygnować z antybiotyków. Podobne wyniki uzyskano w zapaleniu uchyłków w stopniu Hinchey 1b. Ponieważ jednak badanie miało zbyt małą moc, by wykryć mniejsze efekty w podgrupach, a w piśmiennictwie brak innych doniesień, autorzy wnioskowali, że leczenie obserwacyjne należy ograniczyć do przypadków Hinchey 1a.",
+          "en": "No significant differences between the observation and antibiotic treatment groups were found for secondary endpoints: complicated diverticulitis (3.8% vs. 2.6%, respectively; p = 0.377), ongoing diverticulitis (7.3% vs. 4.1%, respectively; p = 0.183), recurrent diverticulitis (3.4% vs. 3.0%, respectively; p = 0.494), sigmoid resection (3.8% vs. 2.3%, respectively; p = 0.323), readmission (17.6% vs. 12.0%, respectively; p = 0.148), adverse events (48.5% vs. 54.5%, respectively; p = 0.221), and mortality (1.1% vs. 0.4%, respectively; p = 0.432). Hospital stay was significantly shorter in the observation group (2 vs. 3 days; p = 0.006). However, even if no significant differences between Hinchey stages 1a and 1b diverticulitis were found, the vast majority of patients included had a diagnosis of Hinchey stage 1a ALCD (90.1% in the observational and 94% in the antibiotic-treated group) with only a small percentage of patients with Hinchey stage 1 stage 1b diverticulitis. Based on these results, the authors concluded that antibiotics can be safely omitted in patients with a first episode of uncomplicated (Hinchey 1a) ALCD. Similar results were found for Hinchey 1b diverticulitis. However, since the trial lacked power to detect smaller subgroup effects and there are no other reports in literature, the authors concluded that observational treatment should be limited to Hinchey 1a cases."
+        },
+        {
+          "t": "p",
+          "pl": "Niedawno oceniono odległe skutki rezygnacji z antybiotyków w niepowikłanym ALCD po 24 miesiącach obserwacji w badaniu DIABOLO. Analizy kompletnych przypadków nie wykazały różnicy w częstości nawrotów zapalenia uchyłków (15,4% w grupie obserwacji vs 14,9% w grupie antybiotykoterapii; p = 0,885), powikłanego zapalenia uchyłków (4,8% vs 3,3%; p = 0,403) ani resekcji esicy (9,0% vs 5,0%; p = 0,085). Ryzyko powikłanego lub nawrotowego zapalenia uchyłków dotyczyło młodych chorych (< 50 lat) i chorych z bólem przy przyjęciu ocenionym na 8 lub więcej w wizualnej skali analogowej. W tej analizie wieloczynnikowej rodzaj leczenia (z antybiotykami lub bez) nie był niezależnym czynnikiem predykcyjnym powikłanego lub nawrotowego zapalenia uchyłków.",
+          "en": "More recently, the long-term effects of omitting antibiotics in uncomplicated ALCD were assessed after 24 months’ follow-up of the DIABOLO trial. Complete case analyses showed no difference in rates of recurrent diverticulitis (15.4% in the observational group vs. 14.9% in the antibiotic group; p = 0.885), complicated diverticulitis (4.8% vs. 3.3%; p = 0.403), and sigmoid resection (9.0% vs. 5.0%; p = 0.085). Young patients (< 50 years) and patients with a pain score at presentation of 8 or higher on a visual analogue pain scale were at risk for complicated or recurrent diverticulitis. In this multivariable analysis, treatment type (with or without antibiotics) was not an independent predictor for complicated or recurrent diverticulitis."
+        },
+        {
+          "t": "p",
+          "pl": "Choć powyższe badania wykazały, że dowody na rutynowe podawanie antybiotyków chorym z niepowikłanym zapaleniem uchyłków są ograniczone, wiadomo, że ciężkość niepowikłanego zapalenia uchyłków bywa różna i potrzebne są dalsze badania, by lepiej stratyfikować ryzyko tych chorych i ustalać właściwy sposób leczenia.",
+          "en": "Although the above studies have shown there is limited evidence that antibiotics should be routinely administered to patients with uncomplicated diverticulitis, it is understood that disease severity varies in uncomplicated diverticulitis and that further studies are needed to better risk-stratify these patients in order to determine the appropriate treatment course."
+        },
+        {
+          "t": "p",
+          "pl": "Duża śmiertelność związana z posocznicą wymaga od lekarzy zachowania dużej czujności klinicznej w stanach predysponujących do posocznicy u chorych z grupy dużego ryzyka. Zespół ekspertów sugeruje antybiotykoterapię obejmującą Gram-ujemne pałeczki i beztlenowce u chorych z udokumentowanym radiologicznie niepowikłanym ostrym zapaleniem uchyłków z ogólnoustrojowymi objawami zakażenia lub u chorych z grupy dużego ryzyka, takich jak chorzy z upośledzoną odpornością, osoby starsze i chorzy z chorobami współistniejącymi.",
+          "en": "The high mortality associated with sepsis requires clinicians to maintain a high index of clinical suspicion, in the conditions that predispose to sepsis in high-risk patients. The expert panel suggests antibiotic therapy covering Gram-negative bacilli and anaerobes in patients with radiological documented uncomplicated acute diverticulitis associated with systemic manifestations of infection or in high-risk patients such as immunocompromised patients, elderly patients, and those with comorbidities."
+        },
+        {
+          "t": "p",
+          "pl": "Jeśli antybiotykoterapia jest konieczna, antybiotyki podawane doustnie mogą być równie skuteczne jak podawane dożylnie. Szybkie przejście z leczenia dożylnego na doustne może umożliwić szybki wypis chorego.",
+          "en": "If antibiotic therapy is necessary, oral administration of antibiotics may be equally as effective as intravenous administration. An expeditious switch from intravenous to oral may allow a rapid patient discharge."
+        },
+        {
+          "t": "p",
+          "pl": "W 2009 r. opublikowano badanie z randomizacją (RCT) porównujące leczenie doustne z dożylnym w klinicznie rozpoznanym ostrym niepowikłanym zapaleniu uchyłków. Porównano schematy doustne i dożylne z cyprofloksacyną i metronidazolem. W ramieniu doustnym było 41 chorych, a w dożylnym 38 (n = 79). Żadnego chorego z grupy leczenia doustnego nie trzeba było przestawić na antybiotyki dożylne. W obu grupach objawy całkowicie ustąpiły. Żadne badanie nie oceniało wartości ograniczeń dietetycznych ani leżenia w łóżku.",
+          "en": "A randomized controlled trial (RCT) of oral versus intravenous therapy for clinically diagnosed acute uncomplicated diverticulitis was published in 2009. Oral and intravenous regimens utilizing ciprofloxacin and metronidazole were compared. There were 41 patients in the oral arm and 38 in the IV arm (n = 79). No patients had to be converted to intravenous antibiotics from the oral group. There was a complete resolution of symptoms in both groups. No studies have examined the value of dietary restriction or bed rest."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Czy chorych z niepowikłanym ALCD można leczyć ambulatoryjnie?",
+      "en": "Could patients with uncomplicated ALCD be treated as outpatient?"
+    },
+    {
+      "t": "p",
+      "pl": "**Sugerujemy leczenie ambulatoryjne chorych z niepowikłanym ALCD bez chorób współistniejących. Sugerujemy ponowną ocenę w ciągu 7 dni. Jeśli stan kliniczny się pogarsza, ponowną ocenę należy przeprowadzić wcześniej (słabe zalecenie oparte na dowodach umiarkowanej jakości, 2B).**",
+      "en": "We suggest management in an outpatient setting for patients with uncomplicated ALCD and no comorbidities. We suggest re-evaluation within 7 days. If the clinical condition deteriorates, re-evaluation should be carried out earlier (weak recommendation based on moderate-quality evidence, 2B)."
+    },
+    {
+      "t": "more",
+      "title": "Leczenie ambulatoryjne: DIVER i przeglądy",
+      "sum": "Leczyć ambulatoryjnie można chorych bez istotnych chorób współistniejących, przyjmujących płyny doustnie i radzących sobie w domu; kontrola w ciągu 7 dni (wcześniej przy pogorszeniu). Chorzy z istotnymi chorobami współistniejącymi lub bez możliwości picia – w szpitalu z płynami dożylnie.\n\nEtzioni 2010: leczenie ambulatoryjne skuteczne u 94%; przegląd Jacksona – uzasadnione podejście ambulatoryjne; Rodríguez-Cerrillo – bezpieczne także u starszych z chorobami współistniejącymi. **DIVER** (RCT, > 18 lat, TK u wszystkich, 1. dawka antybiotyku dożylnie na SOR; 132 chorych): niepowodzenie 4 w szpitalu vs 3 w domu (p = 0,62), koszt 3 razy mniejszy (oszczędność 1124,70 € na chorego), jakość życia bez różnic.\n\nPrzegląd 21 badań (11 prospektywnych, 9 retrospektywnych, 1 RCT; 1781 chorych): niepowodzenie 4,3% (95% CI 2,6–6,3%); bez wpływu umiejscowienia (p = 0,512), wcześniejszych epizodów (p = 0,163), chorób współistniejących (p = 0,187), gazu okołookrężniczego (p = 0,653), ropnia (p = 0,326), protokołu (p = 0,078), rodzaju obserwacji (p = 0,700), antybiotyku (p = 0,647), cukrzycy (p = 0,610); po niepowodzeniu głównie dłuższa antybiotykoterapia, drenaż 0,13%, operacja 0,06%; dane niskiej jakości, bezpieczne przy starannym doborze (40%), brak ścisłych kryteriów niepowodzenia. Przegląd 2017 (192 publikacje, 10 badań: 1 RCT, 6 kontrolowanych, 3 serie): niepowodzenia 6,5 vs 4,6% (p = 0,32), nawroty 13,0 vs 12,1% (p = 0,81), oszczędność 600–1900 € dziennie na chorego; metaanaliza niemożliwa.",
+      "min": 4,
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Chorzy z objawami niepowikłanego ostrego zapalenia uchyłków bez istotnych chorób współistniejących, którzy mogą przyjmować płyny doustnie i radzić sobie w domu, mogą być leczeni ambulatoryjnie. Należy ich ponownie ocenić w ciągu 7 dni od rozpoznania. Jeśli jednak stan kliniczny się pogarsza, ponowną ocenę należy przeprowadzić wcześniej. Chorzy z istotnymi chorobami współistniejącymi i niezdolni do przyjmowania płynów doustnie powinni być leczeni w szpitalu z płynoterapią dożylną.",
+          "en": "Patients with uncomplicated acute diverticulitis symptoms without significant comorbidities, who are able to take fluids orally and manage themselves at home, can be treated as outpatients. They should be re-evaluated within 7 days from the time of the diagnosis. However, if the clinical condition deteriorates, re-evaluation should be carried out earlier. Patients with significant comorbidities and unable to take fluids orally should be treated in hospital with intravenous fluids."
+        },
+        {
+          "t": "p",
+          "pl": "Etzioni i wsp. w 2010 r. opublikowali analizę retrospektywną wykazującą, że leczenie ambulatoryjne było skuteczne u zdecydowanej większości (94%) chorych z ostrym zapaleniem uchyłków. Niedawno opublikowano przegląd systematyczny dotyczący ambulatoryjnego leczenia ostrego niepowikłanego zapalenia uchyłków. Jackson i wsp. wnioskowali, że obecne dane uzasadniają bardziej postępowe, ambulatoryjne podejście do większości przypadków ostrego niepowikłanego zapalenia uchyłków. Rodríguez-Cerrillo i wsp. wykazali niedawno, że również starszych chorych z chorobami współistniejącymi można bezpiecznie leczyć w domu, unikając przyjęcia do szpitala.",
+          "en": "Etzioni et al. in 2010 published a retrospective analysis, demonstrating that outpatient treatment was effective for the vast majority (94%) of patients suffering from acute diverticulitis. A systematic review on outpatient management of acute uncomplicated acute diverticulitis was recently published. Jackson et al. concluded that current evidence suggested that a more progressive, ambulatory-based approach to the majority of cases of acute uncomplicated acute diverticulitis was justified. Rodríguez-Cerrillo et al. have recently shown that also elderly patients with comorbidities can be safely treated at home avoiding hospital admission."
+        },
+        {
+          "t": "p",
+          "pl": "Badanie DIVER wykazało, że leczenie ambulatoryjne może być bezpieczne i skuteczne u wybranych chorych z niepowikłanym ostrym zapaleniem uchyłków i może zmniejszać koszty bez niekorzystnego wpływu na jakość życia tych chorych. To wieloośrodkowe RCT objęło chorych w wieku powyżej 18 lat z ostrym niepowikłanym zapaleniem uchyłków. U wszystkich wykonano TK jamy brzusznej. Pierwszą dawkę antybiotyku wszyscy chorzy otrzymali dożylnie na SOR, a następnie byli przyjmowani do szpitala albo wypisywani. Spośród łącznie 132 chorych niepowodzenie leczenia wystąpiło u czterech chorych przyjętych do szpitala i u trzech wypisanych do leczenia domowego (bez różnic między grupami; p = 0,62). Całkowity koszt opieki zdrowotnej na epizod był 3 razy mniejszy w grupie leczonej ambulatoryjnie, z istotną oszczędnością 1124,70 € na chorego. Nie zaobserwowano różnic w jakości życia między grupami.",
+          "en": "The DIVER trial has demonstrated that outpatient treatment may be safe and effective in selected patients with uncomplicated acute diverticulitis and can reduce the costs without negatively influencing the quality of life of these patients. This multicenter, RCT included patients older than 18 years with acute uncomplicated diverticulitis. All the patients underwent abdominal CT. The first dose of antibiotic was given intravenously to all patients in the emergency department, and then, patients were either admitted to hospital or discharged. Among a total of 132 patients, four patients in those admitted to hospital and three patients in those discharged to home management developed treatment failure (there were no differences between the groups (p = 0.62)). The overall health care cost per episode was 3 times less in the outpatient treated group, with significant costs savings of €1124.70 per patient. No differences were observed between the groups in terms of quality of life."
+        },
+        {
+          "t": "p",
+          "pl": "Niedawno opublikowano przegląd systematyczny 21 badań (11 prospektywnych, 9 retrospektywnych i tylko 1 z randomizacją) obejmujący 1781 chorych leczonych ambulatoryjnie z powodu ALCD. Metaanaliza wykazała, że leczenie ambulatoryjne jest bezpieczne, a łączny odsetek niepowodzeń w warunkach ambulatoryjnych wyniósł 4,3% (95% CI 2,6–6,3%). Umiejscowienie zapalenia uchyłków nie jest kryterium wyboru strategii ambulatoryjnej (p = 0,512). Pozostałe analizy podgrup nie wykazały czynników wpływających na odsetek niepowodzeń: wcześniejsze epizody ostrego zapalenia uchyłków (p = 0,163), choroby współistniejące (p = 0,187), gaz wokół okrężnicy (p = 0,653), ropień wewnątrzbrzuszny (p = 0,326), leczenie wg zarejestrowanego protokołu (p = 0,078), rodzaj obserwacji (p = 0,700), rodzaj antybiotykoterapii (p = 0,647) ani cukrzyca (p = 0,610). Spośród chorych, u których leczenie ambulatoryjne zawiodło, większość miała przedłużoną antybiotykoterapię, a tylko nieliczni wymagali drenażu przezskórnego ropnia (0,13%) lub operacji z powodu perforacji (0,06%). Wyniki te należy jednak interpretować ostrożnie ze względu na niską jakość dostępnych danych. Przedstawione dane sugerują, że leczenie ambulatoryjne jest bezpieczne, jeśli towarzyszy mu staranny dobór chorych (40%); żadna analiza podgrup nie wykazała istotnych różnic między grupami (w tym choroby współistniejące, wcześniejszy epizod i cukrzyca). Główne ograniczenia wyników tego przeglądu dotyczą ich zastosowania w codziennej praktyce klinicznej, ponieważ nie udało się określić ścisłych kryteriów niepowodzenia.",
+          "en": "A systematic review including 21 studies (11 prospective, 9 retrospective, and only 1 randomized trial) with 1781 patients who had outpatient management of ALCD was recently published. The meta-analysis concluded that outpatient management is safe, and the overall failure rate in an outpatient setting was 4.3% (95% CI 2.6–6.3%). Location of diverticulitis is not a selection criterion for an outpatient strategy (p = 0.512). The other subgroup analyses did not report any factors that influence the rate of failure: previous episodes of acute diverticulitis (p = 0.163), comorbidities (p = 0.187), pericolic gas (p = 0.653), intra-abdominal abscess (p = 0.326), treatment according to a registered protocol (p = 0.078), type of follow-up (p = 0.700), type of antibiotic treatment (p = 0.647), or diabetes (p = 0.610). In patients who failed outpatient treatment, the majority had prolonged antibiotic therapy and only few had percutaneous drainage for an abscess (0.13%) or surgical intervention for perforation (0.06%). However, these results should be interpreted with some caution because of the low quality of available data. The data reported suggested that outpatient management is safe if associated with an accurate selection of patients (40%); no subgroup analysis demonstrated significant differences between groups (including comorbidities, previous episode and diabetes). The main limitations of the findings of the present review concern their applicability in common clinical practice as it was impossible to identify strict criteria of failure."
+        },
+        {
+          "t": "p",
+          "pl": "Inny przegląd dotyczący ambulatoryjnego leczenia ALCD opublikowano w 2017 r. Wyszukiwanie dało 192 publikacje. Kryteria włączenia spełniło 10 badań, w tym 1 RCT, 6 kontrolowanych badań klinicznych i 3 serie przypadków. Nie stwierdzono różnicy w odsetku niepowodzeń leczenia zachowawczego (6,5 vs 4,6%; p = 0,32) ani nawrotów (13,0 vs 12,1%; p = 0,81) między leczonymi ambulatoryjnie a w szpitalu z powodu niepowikłanego zapalenia uchyłków. Leczenie ambulatoryjne wiązało się z szacowaną dzienną oszczędnością od 600 do 1900 € na leczonego chorego. Metaanaliza danych nie była możliwa z powodu niejednorodności układów badań i kryteriów włączenia.",
+          "en": "Another review about outpatient management of ALCD was published in 2017. The search yielded 192 publications. Of these, 10 studies met the inclusion criteria including 1 RCT, 6 clinical controlled trials, and 3 case series. There was no difference in failure rates of medical treatment (6.5 vs. 4.6%, p = 0.32) or in recurrence rates (13.0 vs. 12.1%, p = 0.81) between those receiving ambulatory care and inpatient care for uncomplicated diverticulitis. Ambulatory treatment was associated with an estimated daily cost savings of between €600 and €1,900 per patient treated. Meta-analysis of data was not possible due to heterogeneity in study designs and inclusion criteria."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Jakie jest najlepsze leczenie chorych z ostrym zapaleniem uchyłków i gazem wokół okrężnicy w TK?",
+      "en": "What is the best treatment for patients with acute diverticulitis with CT findings of pericolic gas?"
+    },
+    {
+      "t": "p",
+      "pl": "**U chorych z gazem poza światłem jelita wokół okrężnicy w TK sugerujemy próbę leczenia nieoperacyjnego z antybiotykoterapią (słabe zalecenie oparte na dowodach niskiej jakości, 2C).**",
+      "en": "In patients with CT findings of pericolic extraluminal gas, we suggest a trial of non-operative treatment with antibiotic therapy (weak recommendation based on low-quality evidence, 2C)."
+    },
+    {
+      "t": "more",
+      "title": "Gaz wokół okrężnicy: podanaliza DIABOLO",
+      "sum": "Ze względu na ryzyko posocznicy eksperci WSES zalecają antybiotyki przy gazie okołookrężniczym (< 5 cm od zajętego odcinka). Podanaliza DIABOLO (Hinchey 1a z izolowanym gazem, 109 chorych; 52 (48%) z antybiotykami): niepowodzenie leczenia nieoperacyjnego (drenaż lub pilna operacja w ciągu 30 dni) u 9 (8%) – 7 (13%) z antybiotykiem vs 2 (4%) bez (p = 0,083); jedynym niezależnym czynnikiem było wysokie CRP przy przyjęciu. Leczenie nieoperacyjne jest odpowiednie, ale z powodu małej liczby zdarzeń nie wiadomo, czy antybiotyk jest konieczny.",
+      "min": 1,
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Duża śmiertelność związana z posocznicą wymaga zachowania dużej czujności klinicznej wobec pogorszenia stanu i bardziej agresywnego postępowania. Zespół ekspertów WSES zaleca antybiotykoterapię u chorych z gazem poza światłem jelita wokół okrężnicy. Niedawno opublikowano analizę podgrupy badania DIABOLO. Zidentyfikowano wszystkich chorych z zapaleniem uchyłków w stopniu Hinchey 1a i izolowanym gazem wokół okrężnicy w TK. Gaz wokół okrężnicy zdefiniowano jako gaz położony < 5 cm od zajętego odcinka okrężnicy. Głównym punktem końcowym było niepowodzenie leczenia nieoperacyjnego, zdefiniowane jako konieczność przezskórnego drenażu ropnia lub operacji w trybie pilnym w ciągu 30 dni od przyjęcia. Wykonano wieloczynnikową analizę regresji logistycznej parametrów klinicznych, radiologicznych i laboratoryjnych w odniesieniu do niepowodzenia leczenia. Łącznie włączono 109 chorych. 52 (48%) chorych leczono antybiotykami. U dziewięciu (8%) chorych leczenie nieoperacyjne zawiodło – u siedmiu (13%) w grupie antybiotykoterapii i u dwóch (4%) w grupie bez antybiotyków (p = 0,083). Jedynym niezależnym czynnikiem predykcyjnym niepowodzenia leczenia było zwiększone CRP przy przyjęciu. Autorzy wnioskowali, że leczenie nieoperacyjne chorych z zapaleniem uchyłków i izolowanym gazem wokół okrężnicy jest odpowiednią strategią. Ze względu na małą liczbę zdarzeń nadal jednak nie wiadomo, czy u chorych z izolowanym gazem wokół okrężnicy antybiotykoterapia jest konieczna.",
+          "en": "High mortality associated with sepsis requires maintaining a high index of clinical suspicion for deterioration and more aggressive management. WSES expert panel recommends antibiotic therapy in patients with pericolic extraluminal gas. A sub-analysis of the DIABOLO trial was recently published. All patients with Hinchey 1a diverticulitis and with isolated pericolic gas on CT were identified. Pericolic gas was defined as gas located < 5 cm from the affected segment of colon. The primary outcome of the study was failure of non-operative management that was defined as need for percutaneous abscess drainage or emergency surgery within 30 days after presentation. A multivariate logistic regression analyses of clinical, radiological, and laboratorial parameters with respect to treatment failure was performed. A total of 109 patients were included. Fifty-two (48%) patients were treated with antibiotics. Nine (8%) patients failed non-operative management, seven (13%) in the antibiotic treatment group and two (4%) in the non-antibiotic group (p = 0.083). Only increased CRP level at presentation was an independent predictor for treatment failure. The authors concluded that non-operative treatment in diverticulitis patients with isolated pericolic gas is a suitable treatment strategy. However, due to the low event rate, it remains uncertain whether antibiotic treatment is necessary in patients with isolated pericolic gas."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Jakie jest najlepsze leczenie chorych z małym ropniem uchyłkowym (< 4–5 cm)? Jakie jest najlepsze leczenie chorych z dużym ropniem uchyłkowym?",
+      "en": "What is the best treatment for patients with a small diverticular abscess (< 4–5 cm)? What is the best treatment for patients with large diverticular abscess?"
+    },
+    {
+      "t": "p",
+      "pl": "**U chorych z małym (< 4–5 cm) ropniem uchyłkowym sugerujemy wstępną próbę leczenia nieoperacyjnego samymi antybiotykami (słabe zalecenie oparte na dowodach niskiej jakości, 2C).**",
+      "en": "For patients with a small (< 4–5 cm) diverticular abscess, we suggest an initial trial of non-operative treatment with antibiotics alone (weak recommendation based on low-quality evidence, 2C)."
+    },
+    {
+      "t": "p",
+      "pl": "**Chorych z dużymi ropniami sugerujemy leczyć drenażem przezskórnym w połączeniu z antybiotykoterapią; gdy drenaż przezskórny ropnia jest niewykonalny lub niedostępny, sugerujemy – jeśli pozwala na to stan kliniczny – wstępne leczenie chorych z dużymi ropniami samą antybiotykoterapią. W przeciwnym razie konieczna jest interwencja operacyjna (słabe zalecenie oparte na dowodach niskiej jakości, 2C).**",
+      "en": "We suggest to treat patients with large abscesses with percutaneous drainage combined with antibiotic treatment; whenever percutaneous drainage of the abscess is not feasible or not available, we suggest to initially treat patients with large abscesses with antibiotic therapy alone, clinical conditions permitting. Alternatively, an operative intervention is required (weak recommendation based on low-quality evidence, 2C)."
+    },
+    {
+      "t": "more",
+      "title": "Ropnie: antybiotyk czy drenaż",
+      "sum": "Ropień w TK ma ok. 15–20% przyjętych; leczenie ropnia zawsze z antybiotykiem. Mały ropień – same antybiotyki: niepowodzenia 20%, śmiertelność 0,6%; w większym ropniu antybiotyk nie osiąga odpowiedniego stężenia. Granica 4–5 cm; gdy drenaż niewykonalny, a stan pozwala – same antybiotyki pod ścisłą kontrolą, operacja przy nasilaniu się objawów lub braku zmniejszenia ropnia.\n\nBrak RCT. **Elagili 2015** (ropnie ≥ 3 cm, 1994–2012): 32 same antybiotyki vs 114 drenaż; pilna operacja 8 (25%) vs 21 (18%), p = 0,21; ropnie leczone antybiotykami mniejsze (5,9 vs 7,1 cm; p = 0,001), krótszy czas do resekcji (50 vs 80 dni; p = 0,02), lżejsze powikłania pooperacyjne wg Claviena–Dindo (p = 0,04).\n\nDren usuwa się po ustaniu lub wyraźnym zmniejszeniu wypływu; w wątpliwościach TK z kontrastem wodnym przez dren – brak jamy = usunąć. Bez poprawy – kolejny drenaż, zmiana położenia drenu, ewentualnie operacja.",
+      "min": 3,
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Około 15–20% chorych przyjmowanych z powodu ostrego zapalenia uchyłków ma w TK ropień. Leczenie ropnia zawsze wymaga antybiotykoterapii. Jeśli ropień jest niewielki, sama ogólnoustrojowa antybiotykoterapia jest uważana za bezpieczną i skuteczną w usunięciu ropnia i opanowaniu ostrego stanu zapalnego – łączny odsetek niepowodzeń wynosi 20%, a śmiertelność 0,6%.",
+          "en": "Approximately 15–20% of patients admitted with acute diverticulitis have an abscess on CT scan. The treatment of abscess always requires antibiotic therapy. If the abscess is limited in size, systemic antibiotic therapy alone is considered safe and effective in removing the abscess and solving acute inflammation with a pooled failure rate of 20% and a mortality rate of 0.6%."
+        },
+        {
+          "t": "p",
+          "pl": "Gdy średnica ropnia jest większa, antybiotyki mogą nie osiągać we wnętrzu ropnia odpowiedniego stężenia, co zwiększa odsetek niepowodzeń.",
+          "en": "When abscess diameter is larger, antibiotics could fail to reach the adequate concentration inside the abscess leading to an increased failure rate."
+        },
+        {
+          "t": "p",
+          "pl": "Rozsądną granicą między samą antybiotykoterapią a drenażem przezskórnym z antybiotykoterapią w leczeniu ropni uchyłkowych może być wielkość 4–5 cm. Jeśli stan kliniczny chorego na to pozwala, a drenaż przezskórny jest niewykonalny, można rozważyć samą antybiotykoterapię. Konieczne jest jednak staranne monitorowanie kliniczne. Należy zachować dużą czujność co do konieczności chirurgicznego opanowania źródła zakażenia i wykonać leczenie operacyjne, jeśli u chorego nasilają się objawy zapalne lub ropień nie zmniejsza się pod wpływem leczenia zachowawczego.",
+          "en": "The size of 4–5 cm may be a reasonable limit between antibiotic treatment alone, versus percutaneous drainage combined with antibiotic treatment in the management of diverticular abscesses. When the patient’s clinical conditions allow it and percutaneous drainage is not feasible, antibiotic therapy alone can be considered. However, careful clinical monitoring is mandatory. A high suspicion for surgical control of the septic source should be maintained and a surgical treatment should be performed if the patient shows a worsening of inflammatory signs or the abscess does not reduce with medical therapy."
+        },
+        {
+          "t": "p",
+          "pl": "Obecnie brak badań z randomizacją dotyczących najlepszego leczenia ropnia wewnątrzbrzusznego w przebiegu ostrego zapalenia uchyłków, a obecne zalecenia opierają się wyłącznie na badaniach obserwacyjnych. W 2015 r. Elagili i wsp. opublikowali badanie retrospektywne porównujące wyniki wybranych chorych leczonych wstępnie samymi antybiotykami lub drenażem przezskórnym. Z ośrodkowej bazy danych choroby uchyłkowej zidentyfikowano wszystkich chorych z ropniem uchyłkowym o średnicy ≥ 3 cm leczonych w jednym ośrodku w latach 1994–2012 drenażem przezskórnym lub samymi antybiotykami, a następnie operacyjnie. Grupy porównano pod względem cech chorych i choroby, niepowodzeń leczenia i wyników pooperacyjnych. 32 chorych leczono samymi antybiotykami – z powodu technicznej niemożności drenażu przezskórnego albo preferencji chirurga – a u 114 wykonano drenaż przezskórny. Pilna operacja była konieczna u 8 chorych z utrzymującymi się objawami w trakcie leczenia samymi antybiotykami (25%) i u 21 chorych (18%) po wstępnym drenażu przezskórnym (p = 0,21). Chorzy leczeni antybiotykami mieli istotnie mniejszą średnicę ropnia (5,9 vs 7,1 cm; p = 0,001) i krótszy czas od leczenia wstępnego do resekcji esicy (średnio 50 vs 80 dni; p = 0,02). Powikłania pooperacyjne po samej antybiotykoterapii były istotnie lżejsze niż po drenażu przezskórnym wg klasyfikacji Claviena–Dindo (p = 0,04).",
+          "en": "There are currently no randomized studies available on the best treatment of intra-abdominal abscess from acute diverticulitis, and current recommendations are based only on observational studies. A retrospective study comparing outcomes of selected patients treated with initial antibiotics alone versus percutaneous drainage was published in 2015 by Elagili et al.. All patients with diverticular abscess ≥ 3 cm in diameter treated in a single institution in 1994–2012 with percutaneous drainage or antibiotics alone followed by surgery were identified from an institutional diverticular disease database. Groups were compared based on patient and disease characteristics, treatment failures, and postoperative outcomes. Thirty-two patients were treated with antibiotics alone because of either technically impossible percutaneous drainage or surgeon preference, while 114 underwent percutaneous drainage. Urgent surgery was required in 8 patients with persistent symptoms during treatment with antibiotics alone (25%) and in 21 patients (18%) after initial percutaneous drainage (p = 0.21). Patients treated with antibiotics had a significantly smaller abscess diameter (5.9 vs. 7.1 cm, p = 0.001) and shorter interval from initial treatment to sigmoidectomy (mean 50 vs. 80 days, p = 0.02). Postoperative complications following antibiotics alone were significantly less severe than after percutaneous drainage based on the Clavien-Dindo classification (p = 0.04)."
+        },
+        {
+          "t": "p",
+          "pl": "U chorych z odpowiednią poprawą kliniczną cewnik drenażowy można usunąć, gdy wypływ ustał lub znacznie się zmniejszył. W wątpliwych przypadkach przed usunięciem drenu można wykonać TK z kontrastem rozpuszczalnym w wodzie podanym przez cewnik drenażowy. Jeśli nie pozostała żadna widoczna jama, cewnik należy usunąć. Jeśli ropień nie ustąpił, a stan chorego się nie poprawia, wskazany może być dalszy drenaż lub zmiana położenia cewnika, co ostatecznie może wymagać operacji.",
+          "en": "In patients displaying an appropriate clinical improvement, the drainage catheter can be removed when the output has ceased or decreased substantially. In doubtful cases, a CT scan can be performed with water-soluble contrast via the percutaneous drainage catheter prior to drain removal. If no identifiable cavity remains, the catheter should be removed. If resolution of the abscess is not reached and the patient has no clinical improvement, further drainage or catheter repositioning might be indicated and may eventually necessitate surgery."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Czy u chorych leczonych nieoperacyjnie z powodu ropnia uchyłkowego planować wczesną ocenę okrężnicy? Czy wczesną ocenę okrężnicy zalecać chorym z niepowikłanym ostrym zapaleniem uchyłków potwierdzonym w TK, leczonym nieoperacyjnie?",
+      "en": "Should an early colonic evaluation be planned in patients treated non-operatively for a diverticular abscess? Should an early colonic evaluation be recommended for patients with a CT-proved uncomplicated acute diverticulitis treated non-operatively?"
+    },
+    {
+      "t": "p",
+      "pl": "**U chorych z ropniami uchyłkowymi leczonych nieoperacyjnie sugerujemy zaplanowanie wczesnej oceny okrężnicy (4–6 tygodni) (słabe zalecenie oparte na dowodach niskiej jakości, 2C).**",
+      "en": "In patients with diverticular abscesses treated non-operatively, we suggest to plan an early colonic evaluation (4–6 weeks) (weak recommendation based on low-quality evidence, 2C)."
+    },
+    {
+      "t": "p",
+      "pl": "**U chorych z niepowikłanym zapaleniem uchyłków potwierdzonym w TK, leczonych nieoperacyjnie, nie zalecamy rutynowej oceny okrężnicy (słabe zalecenie oparte na dowodach umiarkowanej jakości, 2B).**",
+      "en": "In patients with CT-proven uncomplicated diverticulitis treated non-operatively, we do not recommend routine colonic evaluation (weak recommendation based on moderate-quality evidence, 2B)."
+    },
+    {
+      "t": "more",
+      "title": "Kolonoskopia po zapaleniu uchyłków",
+      "sum": "Ropień może być objawem utajonego raka okrężnicy. Po niepowikłanym zapaleniu uchyłków w TK ryzyko raka jest małe. Przegląd 2014: 9 badań, 2490 chorych, kolonoskopia u 1468 (59%) – CRC u 17 (1,16%; 95% CI 0,72–1,9%), polipy hiperplastyczne 156 (10,6%), gruczolaki z małą dysplazją 90 (6,1%), zaawansowane 32 (2,2%) → poza badaniem przesiewowym od 50. r.ż. rutynowa kolonoskopia niepotrzebna.\n\nMetaanaliza 2014: 11 badań z 7 krajów, 1970 chorych, rak w 22 (podano „0,01%”); po postaci niepowikłanej ryzyko małe, po powikłanej – istotne. Badanie retrospektywne (633/„663” chorych): 97 resekcji pilnych, 536 leczonych nieoperacyjnie, 394 kolonoskopie; 17 raków (2,7%), 16 (94%) z ropniem, 1 z gazem bez ropnia; rak u 11,4% chorych z ropniem, u żadnego z postacią niepowikłaną.",
+      "min": 2,
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Ograniczony ropień okrężnicy jest rzadkim, ale możliwym objawem utajonego nowotworu złośliwego okrężnicy i może naśladować powikłaną chorobę uchyłkową. Wykazano, że ryzyko nowotworu złośliwego po niepowikłanym zapaleniu uchyłków potwierdzonym w TK jest małe i przy braku innych wskazań rutynowa kolonoskopia może nie być potrzebna. W 2014 r. opublikowano przegląd systematyczny oceniający częstość raka jelita grubego (ang. _colorectal cancer_, CRC) wykrywanego w kolonoskopii po epizodzie niepowikłanego zapalenia uchyłków. Kryteria włączenia spełniło dziewięć badań, obejmujących łącznie 2490 chorych z niepowikłanym zapaleniem uchyłków. Kolonoskopię po epizodzie niepowikłanego zapalenia uchyłków wykonano u 1468 chorych (59%). CRC rozpoznano u 17 chorych, co daje częstość 1,16% (95% przedział ufności 0,72–1,9% dla CRC). Polipy hiperplastyczne stwierdzono u 156 chorych (10,6%), gruczolaki o małym stopniu dysplazji u 90 (6,1%), a gruczolaki zaawansowane u 32 (2,2%). Wyniki tego przeglądu wskazują, że jeśli kolonoskopii nie traktuje się jako badania przesiewowego u osób w wieku 50 lat i starszych, rutynowa kolonoskopia przy braku innych objawów klinicznych CRC nie jest potrzebna po epizodzie ostrego niepowikłanego zapalenia uchyłków.",
+          "en": "Colonic localized abscess is an uncommon, but possible, presentation of an occult colon malignancy, and it may mimic complicated diverticular disease. It has been demonstrated that the risk of malignancy after a CT-proven uncomplicated diverticulitis is low and, in the absence of other indications, routine colonoscopy may not be necessary. A systematic review investigating the rate of colorectal cancer (CRC) found by colonoscopy after an episode of uncomplicated diverticulitis was published in 2014. Nine studies met the inclusion criteria and included a total number of 2490 patients with uncomplicated diverticulitis. Subsequent colonoscopy after an episode of uncomplicated diverticulitis was performed in 1468 patients (59%). Seventeen patients were diagnosed with CRC, having a prevalence of 1.16% (95% confidence interval 0.72–1.9% for CRC). Hyperplastic polyps were seen in 156 patients (10.6%), low-grade adenoma in 90 patients (6.1%), and advanced adenoma in 32 patients (2.2%). The results of this review demonstrate that unless colonoscopy is regarded for screening in individuals aged 50 years and older, routine colonoscopy in the absence of other clinical signs of CRC is not required in patients following an episode of acute uncomplicated diverticulitis."
+        },
+        {
+          "t": "p",
+          "pl": "W 2014 r. opublikowano też inny przegląd systematyczny i metaanalizę dotyczące roli rutynowej oceny okrężnicy po potwierdzonym radiologicznie ostrym zapaleniu uchyłków. Do analizy włączono jedenaście badań z 7 krajów. Wśród 1970 chorych raka stwierdzono tylko w 22 (0,01%) przypadkach. Ryzyko nowotworu złośliwego po potwierdzonym radiologicznie epizodzie ostrego niepowikłanego zapalenia uchyłków było małe. Chorzy z powikłanym zapaleniem uchyłków mieli w późniejszej ocenie okrężnicy istotne ryzyko CRC.",
+          "en": "Another systematic review and meta-analysis on the role of routine colonic evaluation after radiologically confirmed acute diverticulitis was published in 2014. Eleven studies from 7 countries were included in the analysis. Among 1970 patients, cancer was only found in 22 (0.01%) cases. The risk of malignancy after a radiologically proven episode of acute uncomplicated diverticulitis was low. Patients with complicated diverticulitis had a significant risk of CRC at subsequent colonic evaluation."
+        },
+        {
+          "t": "p",
+          "pl": "W 2014 r. opublikowano badanie retrospektywne 633 chorych z ostrym zapaleniem uchyłków rozpoznanym w TK. Spośród 663 chorych 97 przeszło resekcję w trybie pilnym, a 536 leczono nieoperacyjnie; u 394 z nich wykonano następnie kolonoskopię. Wykryto 17 raków (2,7%) u chorych ze wstępnym rozpoznaniem ostrego zapalenia uchyłków. W TK 16 chorych z rakiem (94%) miało ropień, a jeden chory miał gaz poza światłem jelita wokół okrężnicy, ale bez ropnia. Wśród chorych z ropniem 11,4% miało raka naśladującego ostre zapalenie uchyłków. U chorych z niepowikłanym zapaleniem uchyłków nie wykryto raka.",
+          "en": "A retrospective study of 633 patients with acute diverticulitis diagnosed by CT was published in 2014. Of the 663 patients, 97 patients underwent emergency resection, while 536 patients were treated non-operatively, 394 of whom subsequently underwent colonoscopy. The findings showed 17 cancers (2.7%) in patients with an initial diagnosis of acute diverticulitis. As shown by CT, 16 cancer patients (94%) had an abscess, while one patient had pericolic extraluminal gas but no abscess. Of the patients with an abscess, 11.4% had cancer mimicking acute diverticulitis. No cancer was found in the patients with uncomplicated diverticulitis."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Jaka jest rola leczenia nieoperacyjnego u chorych z odległym gazem w TK bez rozlanego płynu w jamie brzusznej?",
+      "en": "What is the role of non-operative treatment in patients with CT findings of distant gas without diffuse intra-abdominal fluid?"
+    },
+    {
+      "t": "p",
+      "pl": "**U chorych z odległym wolnym gazem w TK bez rozlanego płynu w jamie brzusznej sugerujemy leczenie nieoperacyjne u wybranych chorych tylko wtedy, gdy można zapewnić ścisłą obserwację (słabe zalecenie oparte na dowodach bardzo niskiej jakości, 2D).**",
+      "en": "In patients with CT findings of distant free gas without diffuse intra-abdominal fluid, we suggest a non-operative treatment in selected patients only if a close follow-up can be performed (weak recommendation based on very low-quality evidence, 2D)."
+    },
+    {
+      "t": "more",
+      "title": "Odległy gaz bez rozlanego płynu",
+      "sum": "Większość chorych leczy się nieoperacyjnie, ale do 25% wymaga pilnej operacji; rozlane zapalenie otrzewnej = stan krytyczny (płyny, antybiotyki, operacja), z dużą śmiertelnością pooperacyjną niezależnie od metody.\n\nDharmarajan: duży odsetek powodzeń leczenia nieoperacyjnego przy odmie otrzewnowej u chorych stabilnych hemodynamicznie. Sallinen: leczenie nieoperacyjne wykonalne tylko u stabilnych z gazem okołookrężniczym lub małą ilością odległego gazu, bez klinicznego rozlanego zapalenia otrzewnej i bez płynu w zagłębieniu Douglasa; duża ilość odległego gazu wewnątrzotrzewnowego lub gaz zaotrzewnowy – niepowodzenia 57–60%; prawie 60% z odległym gazem od razu operowano.\n\nW tym stadium leczenie zachowawcze tylko u wysoce wybranych, ze ścisłą kontrolą kliniczną i w TK; operacja: resekcja z zespoleniem (± stomia) u stabilnych bez chorób współistniejących, HP u niestabilnych lub z licznymi chorobami.",
+      "min": 2,
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Choć większość chorych hospitalizowanych z powodu ostrego zapalenia uchyłków można leczyć nieoperacyjnie, nawet 25% może wymagać pilnej interwencji operacyjnej. Chorzy z rozlanym zapaleniem otrzewnej są zwykle w stanie krytycznym i wymagają szybkiej resuscytacji płynowej, podania antybiotyków i operacji. Choć bezwzględna częstość perforacyjnego zapalenia uchyłków powikłanego uogólnionym zapaleniem otrzewnej jest mała, wiąże się ono z istotną śmiertelnością pooperacyjną niezależnie od wybranej strategii chirurgicznej.",
+          "en": "Although most patients hospitalized for acute diverticulitis can be managed by non-operative treatment, up to 25% may require urgent operative intervention. Patients with diffuse peritonitis are typically critically ill patients and require prompt fluid resuscitation, antibiotic administration, and surgery. While the absolute prevalence of perforated diverticulitis complicated by generalized peritonitis is low, it is associated with significant postoperative mortality, regardless of selected surgical strategy."
+        },
+        {
+          "t": "p",
+          "pl": "Mimo stwierdzenia w TK odległego wolnego gazu (znanego czynnika predykcyjnego niepowodzenia leczenia nieoperacyjnego) Dharmarajan i wsp. opisali duży odsetek powodzeń leczenia nieoperacyjnego u chorych z ostrym zapaleniem uchyłków i odmą otrzewnową, z wyłączeniem chorych niestabilnych hemodynamicznie. Sallinen i wsp. przedstawili wyniki leczenia nieoperacyjnego u chorych z gazem poza światłem jelita potwierdzonym w TK. Badanie wykazało, że leczenie nieoperacyjne było wykonalne tylko u chorych stabilnych hemodynamicznie z gazem poza światłem jelita wokół okrężnicy lub z niewielką ilością odległego gazu wewnątrzotrzewnowego, przy braku klinicznych cech rozlanego zapalenia otrzewnej i płynu w zagłębieniu Douglasa. Duża ilość odległego gazu wewnątrzotrzewnowego lub odległy gaz zaotrzewnowy – nawet bez klinicznych cech uogólnionego zapalenia otrzewnej – wiązały się z dużym odsetkiem niepowodzeń leczenia nieoperacyjnego (57–60%). Ponadto prawie 60% chorych z odległym gazem wewnątrzotrzewnowym leczono od początku operacyjnie.",
+          "en": "Despite CT findings of distant free gas (a known predictor of failure of non-operative treatment), Dharmarajan et al. described a high success rate for non-operative management in patients with acute diverticulitis and a pneumoperitoneum, excluding those with hemodynamic instability. Sallinen et al. reported results of non-operative management in patients with CT verified extraluminal gas. The study showed that non-operative treatment was feasible therapy only for hemodynamically stable patients with pericolic extraluminal gas or with small amount of distant intraperitoneal gas in the absence of clinical diffuse peritonitis or fluid in the fossa Douglas. Occurrence of large amount of distant intraperitoneal gas or distant retroperitoneal gas even in the absence of clinical generalized peritonitis was associated with high failure rate (57–60%) of non-operative management. Moreover, nearly 60% patients with distant intraperitoneal gas were primarily treated by surgery."
+        },
+        {
+          "t": "p",
+          "pl": "Wysoce wyselekcjonowaną grupę chorych w tym stadium można leczyć zachowawczo. Może się to jednak wiązać z istotnym odsetkiem niepowodzeń i konieczne jest staranne monitorowanie kliniczne i w TK. Sugerowaną interwencją u chorych w tym stadium powinna być resekcja chirurgiczna z zespoleniem, z wyłonieniem stomii lub bez, u chorych stabilnych bez chorób współistniejących, a operacja Hartmanna (ang. _Hartmann’s procedure_, HP) u chorych niestabilnych lub z licznymi chorobami współistniejącymi.",
+          "en": "Highly selected group of patients at this stage may be treated by conservative treatment. However, it may be associated with a significant failure rate and a careful clinical and CT monitoring is mandatory. Suggested intervention for patients at this stage should be surgical resection and anastomosis with or without stoma in stable patients without comorbidities, and Hartmann’s procedure (HP) in unstable patients or in patients with multiple comorbidities."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Czy u chorych z rozlanym zapaleniem otrzewnej w przebiegu perforacji uchyłku zalecać laparoskopowe płukanie i drenaż?",
+      "en": "Should laparoscopic lavage and drainage be recommended in patients with diffuse peritonitis due to diverticular perforation?"
+    },
+    {
+      "t": "p",
+      "pl": "**Sugerujemy wykonywanie laparoskopowego płukania jamy otrzewnej i drenażu tylko u bardzo starannie wybranych chorych z uogólnionym zapaleniem otrzewnej. Nie jest to leczenie pierwszego wyboru u chorych z zapaleniem otrzewnej w przebiegu ostrego zapalenia uchyłków okrężnicy (słabe zalecenie oparte na dowodach wysokiej jakości, 2A).**",
+      "en": "We suggest performing laparoscopic peritoneal lavage and drainage only in very selected patients with generalized peritonitis. It is not considered as the first line treatment in patients with peritonitis from acute colonic diverticulitis (weak recommendation based on high-quality evidence, 2A)."
+    },
+    {
+      "t": "more",
+      "title": "Laparoskopowe płukanie: DILALA, SCANDIV, LADIES",
+      "sum": "Laparoskopowe płukanie = odessanie ropy, płukanie, dreny na wiele dni; może pozwolić uniknąć stomii. Holandia 2013 (38 chorych): u 7 nie opanowano posocznicy – 2 zgony z niewydolności wielonarządowej, 5 reoperacji (3 Hartmanny, 1 stomia, 1 zamknięcie perforacji), 1 z nich zmarł z zachłyśnięcia, 4 długo i z powikłaniami; ryzyko niepowodzenia: choroby współistniejące, immunosupresja, wysokie CRP, wysoki Mannheimski Wskaźnik; kluczowy dobór chorych i rozpoznanie jawnej perforacji.\n\n**DILALA** (2014, Hinchey III w laparoskopii): chorobowość i śmiertelność jak po Hartmannie, krótsza operacja, pobyt na sali pooperacyjnej i w szpitalu, bez stomii. **SCANDIV** (2015): płukanie vs pierwotna resekcja – nie zmniejszyło ciężkich powikłań, gorsze drugorzędowe punkty końcowe. **LADIES** (2015): płukanie nie lepsze od resekcji esicy w ropnym zapaleniu. Sześć metaanaliz: śmiertelność porównywalna, ale istotnie częstsze reoperacje (niepowodzenia, ropnie); odległe wyniki podobne. Płukanie – alternatywa u wybranych, nie leczenie pierwszego wyboru.",
+      "min": 3,
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "W ostatnich latach dyskutowano o małoinwazyjnym podejściu – laparoskopowym płukaniu jamy otrzewnej i drenażu – jako alternatywie dla resekcji okrężnicy. Może ono potencjalnie pozwolić uniknąć stomii u chorych z rozlanym zapaleniem otrzewnej. Polega na laparoskopowym odessaniu ropy, następnie płukaniu jamy brzusznej i założeniu drenów, które pozostają przez wiele dni po zabiegu. W 2013 r. opublikowano holenderską analizę retrospektywną 38 chorych leczonych laparoskopowym płukaniem, która podniosła pewne wątpliwości co do stosowania tej metody u chorych w stanie krytycznym. U siedmiu chorych metoda ta nie opanowała posocznicy brzusznej: dwóch zmarło z powodu niewydolności wielonarządowej, a pięciu wymagało kolejnych interwencji chirurgicznych (trzy resekcje sposobem Hartmanna, jedna stomia odbarczająca i jedno zamknięcie perforacji). Jeden z nich zmarł z powodu zachłyśnięcia, a pozostali czterej mieli przedłużoną i powikłaną hospitalizację. Czynnikami predykcyjnymi dużego ryzyka niepowodzenia były także liczne choroby współistniejące, IMS, wysokie CRP i/lub wysoki Mannheimski Wskaźnik Zapalenia Otrzewnej. Autorzy wnioskowali, że dobór chorych ma ogromne znaczenie, a rozpoznanie jawnej perforacji esicy ma znaczenie kluczowe. Wciąż toczy się szeroka dyskusja na ten temat, głównie z powodu rozbieżnych i czasem rozczarowujących wyników najnowszych badań prospektywnych, takich jak SCANDIV, Ladies i DILALA.",
+          "en": "A minimally invasive approach using laparoscopic peritoneal lavage and drainage has been debated in recent years as an alternative to colonic resection. It can potentially avoid a stoma in patients with diffuse peritonitis. It consists of the laparoscopic aspiration of pus followed by abdominal lavage and the placement of abdominal drains, which remain for many days after the procedure. In 2013, a Dutch retrospective analysis of 38 patients treated by laparoscopic lavage was published highlighting some doubts about this procedure to treat critically ill patients. In seven patients, this approach did not control abdominal sepsis, two patients died of multiple organ failure and five ones required further surgical interventions (three Hartmann resection, one diverting stoma, and one perforation closure). One of these died from aspiration, and the remaining four experienced prolonged and complicated hospital stay. Multiple comorbidities, IMS, a high CRP level, and/or a high Mannheim Peritonitis Index were also predictors of a high risk of failure. The authors concluded that patient selection was of utmost importance and identification of an overt sigmoid perforation is of critical importance. Great debate is still open on this topic, mainly due to the discrepancy and sometime disappointing results of the latest prospective trials such as SCANDIV, Ladies, and DILALA trials"
+        },
+        {
+          "t": "p",
+          "pl": "W 2014 r. opublikowano pierwsze wyniki RCT DILALA. Po wstępnej laparoskopii diagnostycznej wykazującej chorobę w stopniu Hinchey III chorych przydzielano losowo do laparoskopowego płukania albo resekcji okrężnicy z wyłonieniem stomii. Chorobowość i śmiertelność po laparoskopowym płukaniu nie różniły się od operacji Hartmanna. Laparoskopowe płukanie wiązało się z krótszym czasem operacji, krótszym pobytem na sali pooperacyjnej i krótszą hospitalizacją oraz pozwalało uniknąć stomii. W tym badaniu laparoskopowe płukanie jako leczenie perforacyjnego zapalenia uchyłków w stopniu Hinchey III było krótkoterminowo wykonalne i bezpieczne. W 2015 r. opublikowano wyniki badania SCANDIV. U chorych z prawdopodobnym perforacyjnym zapaleniem uchyłków operowanych w trybie pilnym laparoskopowe płukanie w porównaniu z pierwotną resekcją nie zmniejszyło częstości ciężkich powikłań pooperacyjnych i prowadziło do gorszych wyników w drugorzędowych punktach końcowych. Wyniki te nie przemawiają za laparoskopowym płukaniem w leczeniu perforacyjnego zapalenia uchyłków. W tym samym roku opublikowano wynik badania LADIES. Wykazało ono, że laparoskopowe płukanie nie było lepsze od resekcji esicy w leczeniu ropnego perforacyjnego zapalenia uchyłków.",
+          "en": "In 2014, the first results from the RCT DILALA were published. Initial diagnostic laparoscopy showing Hinchey III disease was followed by randomization between laparoscopic lavage and colon resection and stoma. Morbidity and mortality after laparoscopic lavage did not differ when compared with the Hartmann procedure. Laparoscopic lavage resulted in shorter operating time, shorter time in the recovery unit, and shorter hospital stay with the avoidance of a stoma. In this trial, laparoscopic lavage as treatment for patients with perforated diverticulitis Hinchey III disease was feasible and safe in the short-term. In 2015, the results of SCANDIV study were published. Among patients with likely perforated diverticulitis and undergoing emergency surgery, the use of laparoscopic lavage vs. primary resection did not reduce severe postoperative complications and led to worse outcomes in secondary endpoints. These findings do not support laparoscopic lavage for treatment of perforated diverticulitis. In the same year, the result of LADIES study was published. This showed that laparoscopic lavage was not superior to sigmoidectomy for the treatment of purulent perforated diverticulitis."
+        },
+        {
+          "t": "p",
+          "pl": "Po publikacji wyniki tych trzech badań podsumowano w sześciu różnych metaanalizach, z podobnymi wnioskami. W porównaniu z operacją w trybie pilnym z resekcją laparoskopowe płukanie w ostrym zapaleniu uchyłków w stopniu Hinchey III daje porównywalną śmiertelność, ale wiąże się z odsetkiem niepowodzeń z istotnie większą potrzebą reoperacji z powodu niepowodzenia leczenia i powstawania ropni wewnątrzbrzusznych. Wyniki odległe były podobne – bez różnic w chorobowości i śmiertelności.",
+          "en": "After their publication, the results of the three studies were summarized in six different meta-analyses, with similar findings. When compared with emergency surgery with resection, laparoscopic lavage in Hinchey III acute diverticulitis shows a comparable mortality but is associated with a failure rate with a significantly augmented need for reoperation due to the failure of the treatment and to intra-abdominal abscess formation. Long-term results were similar, with no difference in morbidity and mortality."
+        },
+        {
+          "t": "p",
+          "pl": "Wokół laparoskopowego płukania i drenażu pozostaje wiele kontrowersji. Może ono być akceptowalną alternatywą u wybranych chorych, nie można go jednak uznać za leczenie pierwszego wyboru u chorych z zapaleniem otrzewnej w przebiegu choroby uchyłkowej.",
+          "en": "Several controversies remain about laparoscopic lavage and drainage. It may be an acceptable alternative in selected patients; however, it cannot be considered the first line treatment in patients with diverticular peritonitis."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Czy u chorych z rozlanym zapaleniem otrzewnej w przebiegu perforacji uchyłku przedkładać pierwotne zespolenie, z ochronną stomią lub bez, nad operację Hartmanna?",
+      "en": "Should primary anastomosis with or without protecting stoma be preferred instead of Hartmann’s procedure in patients with diffuse peritonitis from diverticular perforation?"
+    },
+    {
+      "t": "p",
+      "pl": "**Zalecamy operację Hartmanna (HP) w leczeniu rozlanego zapalenia otrzewnej u chorych w stanie krytycznym i u wybranych chorych z licznymi chorobami współistniejącymi (silne zalecenie oparte na dowodach niskiej jakości, 2B).**",
+      "en": "We recommend Hartmann’s procedure (HP) for managing diffuse peritonitis in critically ill patients and in selected patients with multiple comorbidities (strong recommendation based on low-quality evidence, 2B)."
+    },
+    {
+      "t": "p",
+      "pl": "**U chorych stabilnych klinicznie, bez chorób współistniejących, sugerujemy pierwotną resekcję z zespoleniem, z odbarczającą stomią lub bez niej (słabe zalecenie oparte na dowodach niskiej jakości, 2B).**",
+      "en": "In clinically stable patients with no comorbidities, we suggest primary resection with anastomosis with or without a diverting stoma (weak recommendation based on low-quality evidence, 2B)."
+    },
+    {
+      "t": "more",
+      "title": "Hartmann czy pierwotne zespolenie: dowody",
+      "sum": "HP to bezpieczny standard u chorych w stanie krytycznym i z licznymi chorobami, ale odtworzenie ciągłości jest obciążające i wielu zostaje z trwałą stomią. Australia 2009–2013 (8 ośrodków): HP = 72% resekcji pilnych. Ontario 2002–2012: 18 543 hospitalizacji z pierwszym epizodem, 3873 operacje pilne; laparoskopia 9 → 18% (p < 0,001), HP stale 64%. Badania HP vs pierwotne zespolenie bez istotnych różnic, ale z błędem doboru (4 przeglądy).\n\n**ACS-NSQIP 2012–2016**: z 130 963 włączono 2729 (mediana wieku 64 lata, 48,5% mężczyzn), zespolenie z pętlową ileostomią tylko 208 (7,6%); chorzy po HP ciężsi (POChP 9,8 vs 4,8%, p = 0,017; zależność 6,3 vs 2,4%, p = 0,025; wstrząs septyczny 11,1 vs 5,3%, p = 0,015); śmiertelność 7,6 vs 2,9% (p = 0,011), chorobowość 55,4 vs 48,6% (p = 0,056); po korekcie bez różnic (OR 0,21; 0,03–1,58; p = 0,129 i OR 0,96; 0,63–1,45; p = 0,834). **Constantinides** (Hinchey III–IV; 135 zespoleń, 126 zespoleń ze stomią, 6619 HP): chorobowość/śmiertelność 55/30%, 40/25%, 35/20%; trwała stomia 27% po HP vs 8% po zespoleniu ze stomią.\n\n**Oberkofler 2012** (62 chorych, 4 ośrodki; HP n = 30 vs zespolenie z ileostomią n = 32, likwidacja po 3 mies.): śmiertelność 13 vs 9%, chorobowość 67 vs 75%; po zespoleniu krótszy pobyt, mniejsze koszty, mniej poważnych powikłań, częstsza likwidacja stomii. **DIVERTI 2017** (102 chorych, 2008–2012, grupy porównywalne: wiek p = 0,4453, płeć i stopień p = 0,2347, MPI p = 0,0606): śmiertelność 7,7 vs 4% (p = 0,4233), chorobowość 39 vs 44% (p = 0,4233), likwidacja stomii po 18 mies. 65 vs 96% (p = 0,0001). **LADIES 2019** (18–85 lat, stabilni, Hinchey III/IV): przeżycie bez stomii po 12 mies. 94,6% (88,7–100) vs 71,7% (60,1–83,3), HR 2,79 (1,86–4,18), p < 0,0001; chorobowość 44% (29/66) po HP vs 39% (25/64), p = 0,60; śmiertelność 3% vs 6%, p = 0,44. Przegląd 25 badań (3546 chorych): śmiertelność po HP 10,8% (obserwacyjne) i 9,4% (RCT), po zespoleniu 8,2% i 4,3%; w badaniach obserwacyjnych OR 0,60 (0,38–0,95; p = 0,03), w RCT bez różnic; zakażenia rany porównywalne.",
+      "min": 8,
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "HP uważano za zabieg z wyboru u chorych z uogólnionym zapaleniem otrzewnej i nadal jest to bezpieczna technika pilnej kolektomii w zapaleniu otrzewnej w przebiegu choroby uchyłkowej, szczególnie przydatna u chorych w stanie krytycznym i z licznymi chorobami współistniejącymi. Odtworzenie ciągłości przewodu pokarmowego po HP wiąże się jednak z istotną chorobowością i zużyciem zasobów. W efekcie wielu z tych chorych nie przechodzi operacji odtwórczej i pozostaje z trwałą stomią.",
+          "en": "HP has been considered the procedure of choice in patients with generalized peritonitis and remains a safe technique for emergency colectomy in diverticular peritonitis, and is especially useful in critically ill patients and in patients with multiple comorbidities. However, restoration of bowel continuity after a HP is associated with significant morbidity and resource utilization. As a result, many of these patients do not undergo reversal surgery and remain with a permanent stoma."
+        },
+        {
+          "t": "p",
+          "pl": "Powszechne stosowanie HP w leczeniu perforacji uchyłku na świecie potwierdza niedawne badanie australijskie, w którym analizowano dane administracyjne chorych z ostrym zapaleniem uchyłków przyjętych w latach 2009–2013 do ośmiu ośrodków referencyjnych trzeciego stopnia ze specjalistyczną opieką kolorektalną. HP była najczęściej wykonywaną operacją w trybie pilnym i stanowiła 72% resekcji.",
+          "en": "Common use of the HP in treating diverticular perforation worldwide is confirmed by a recent Australian study analyzing administrative data of patients with acute diverticulitis admitted, from 2009 to 2013, in eight tertiary referral centers with specialist colorectal services. The HP was the most commonly performed emergency operation, accounting for 72% of resections."
+        },
+        {
+          "t": "p",
+          "pl": "W 2014 r. opublikowano inne populacyjne retrospektywne badanie kohortowe na podstawie administracyjnych danych z wypisów, przeprowadzone w Ontario w Kanadzie. Spośród 18 543 chorych hospitalizowanych z powodu pierwszego epizodu zapalenia uchyłków w latach 2002–2012 operowano w trybie pilnym 3873. Częstość stosowania laparoskopii wzrosła (z 9 do 18%; p < 0,001), natomiast odsetek HP pozostał bez zmian (64%) i – jak w badaniu australijskim – był to najczęściej stosowany sposób operacji u chorych z powikłanym ostrym zapaleniem uchyłków.",
+          "en": "Another population-based retrospective cohort study using administrative discharge data, conducted in Ontario, Canada, was published in 2014. Among 18,543 patients hospitalized with a first episode of diverticulitis, from 2002 to 2012, 3873 underwent emergency surgery. The use of laparoscopy increased (9 to 18%, p < 0.001), whereas the use of the HP remained unchanged (64%), and like in the Australian study, was the most frequently used operative approach in patients with complicated acute diverticulitis."
+        },
+        {
+          "t": "p",
+          "pl": "W ostatnich latach niektórzy autorzy opisali rolę pierwotnej resekcji z zespoleniem, z odbarczającą stomią lub bez, w leczeniu ostrego zapalenia uchyłków – nawet w obecności rozlanego zapalenia otrzewnej. Wybór sposobu operacji u chorych z rozlanym zapaleniem otrzewnej pozostawia się zwykle ocenie chirurga, który uwzględnia stan kliniczny i choroby współistniejące chorego. Badania porównujące śmiertelność i chorobowość po HP i po pierwotnym zespoleniu nie wykazały istotnych różnic. Większość badań była jednak obciążona istotnym błędem doboru, co wykazały cztery przeglądy systematyczne.",
+          "en": "In recent years, some authors have reported the role of primary resection and anastomosis with or without a diverting stoma, in the treatment of acute diverticulitis, even in the presence of diffuse peritonitis. The decision regarding the surgical choice in patients with diffuse peritonitis is generally left to the judgment of the surgeon, who takes into account the clinical condition and the comorbidities of the patient. Studies comparing mortality and morbidity of the HP versus primary anastomosis did not show any significant differences. However, most studies had relevant selection biases, as demonstrated by four systematic reviews."
+        },
+        {
+          "t": "p",
+          "pl": "Niedawno opublikowano badanie oceniające wszystkich chorych z ostrym zapaleniem uchyłków poddanych pilnemu pierwotnemu zespoleniu z odbarczającą pętlową ileostomią oraz HP, na podstawie bazy ACS-NSQIP Colectomy Procedure Targeted Database z lat 2012–2016. Spośród 130 963 chorych włączono 2729. Mediana wieku wynosiła 64 lata, 48,5% stanowili mężczyźni; większość chorych przeszła HP, a tylko 208 (7,6%) – pierwotne zespolenie z odbarczającą pętlową ileostomią. Chorzy poddani HP mieli więcej chorób współistniejących [np. POChP (9,8% vs 4,8%; p = 0,017)], byli bardziej zależni funkcjonalnie [6,3% vs 2,4%; p = 0,025] i w cięższym stanie [np. wstrząs septyczny (11,1% vs 5,3%; p = 0,015)] niż chorzy po pierwotnym zespoleniu z odbarczającą pętlową ileostomią. Śmiertelność po HP i po pierwotnym zespoleniu z odbarczającą pętlową ileostomią wyniosła odpowiednio 7,6% i 2,9% (p = 0,011). Chorobowość wyniosła odpowiednio 55,4% i 48,6% (p = 0,056). W analizach wieloczynnikowych pierwotne zespolenie z odbarczającą pętlową ileostomią w porównaniu z HP nie wiązało się z większą śmiertelnością (OR = 0,21; 95% CI 0,03–1,58; p = 0,129) ani chorobowością (OR = 0,96; 95% CI 0,63–1,45; p = 0,834). Autorzy wnioskowali, że pierwotne zespolenie z odbarczającą pętlową ileostomią wydaje się co najmniej bezpieczną alternatywą dla HP w wybranych populacjach chorych wymagających pilnego leczenia operacyjnego ostrego zapalenia uchyłków.",
+          "en": "A study evaluating all patients with acute diverticulitis undergoing emergent primary anastomosis with diverting loop ileostomy and HP was recently published using the ACS-NSQIP Colectomy Procedure Targeted Database from 2012 to 2016. Out of 130,963 patients, 2729 patients were included. The median age was 64 years, and 48.5% were male; the majority of patients underwent a HP, and only 208 (7.6%) underwent primary anastomosis with diverting loop ileostomy. Patients undergoing a HP had more comorbidities [e.g., COPD (9.8% vs. 4.8%, p = 0.017)], were more functionally dependent [6.3% vs. 2.4%, p = 0.025], and were more unwell [e.g., septic shock (11.1% vs. 5.3%, p = 0.015)] compared to primary anastomosis with diverting loop ileostomy patients. The mortality rates for the patients undergoing a HP versus primary anastomosis with diverting loop ileostomy were 7.6% and 2.9%, respectively (p = 0.011). The morbidity rates were 55.4% and 48.6%, respectively (p = 0.056). In multivariable analyses, compared to the HP, primary anastomosis with diverting loop ileostomy did not result in increased rates of mortality (OR = 0.21, 95% CI 0.03–1.58, p = 0.129) or morbidity (OR = 0.96, 95% CI 0.63–1.45, p = 0.834). The authors concluded that primary anastomosis with diverting loop ileostomy appears to be at least a safe alternative to the HP for select patient populations needing emergent surgical management of acute diverticulitis."
+        },
+        {
+          "t": "p",
+          "pl": "Constantinides i wsp. opublikowali porównanie pierwotnej resekcji z zespoleniem, z odbarczającą stomią lub bez, z HP jako optymalnej strategii operacyjnej u chorych w stopniu Hinchey III–IV. W badaniu uwzględniono łącznie 135 pierwotnych resekcji z zespoleniem, 126 pierwotnych zespoleń z odbarczającą stomią i 6619 HP. Chorobowość i śmiertelność wyniosły: 55% i 30% po pierwotnej resekcji z zespoleniem, 40% i 25% po pierwotnym zespoleniu z odbarczającą stomią oraz 35% i 20% po HP. Stomia pozostała trwała u 27% chorych po HP i u 8% po pierwotnym zespoleniu z odbarczającą stomią. Autorzy wnioskowali, że pierwotne zespolenie z odbarczającą stomią może być optymalną strategią u wybranych chorych z zapaleniem otrzewnej w przebiegu choroby uchyłkowej i może stanowić dobry kompromis między zdarzeniami niepożądanymi po operacji, odległą jakością życia i ryzykiem trwałej stomii.",
+          "en": "A comparison of primary resection and anastomosis with or without defunctioning stoma to the HP as the optimal operative strategy for patients presenting with Hinchey stage III–IV was published by Constantinides et al.. A total of 135 primary resection and anastomosis, 126 primary anastomosis with defunctioning stoma, and 6619 HPs were considered in the study. Morbidity and mortality were 55% and 30% for primary resection and anastomosis, 40% and 25% for primary anastomosis with defunctioning stoma, and 35% and 20% for the HP. Stomas remained permanent in 27% of HPs and in 8% of primary anastomoses with defunctioning stoma. The authors concluded that primary anastomosis with defunctioning stoma may be the optimal strategy for selected patients with diverticular peritonitis and may represent a good compromise between postoperative adverse events, long-term quality of life, and risk of permanent stoma."
+        },
+        {
+          "t": "p",
+          "pl": "W 2012 r. Oberkofler i wsp. opublikowali niewielkie badanie z randomizacją porównujące pierwotne zespolenie z ileostomią z HP u chorych z rozlanym zapaleniem otrzewnej w przebiegu choroby uchyłkowej. 62 chorych z ostrą perforacją lewej połowy okrężnicy (Hinchey III i IV) z 4 ośrodków przydzielono losowo do operacji Hartmanna (n = 30) i do pierwotnego zespolenia z odbarczającą ileostomią (n = 32). W obu grupach po 3 miesiącach wykonywano planową operację likwidacji stomii. Nie stwierdzono różnicy w początkowej śmiertelności i chorobowości (śmiertelność 13% vs 9% i chorobowość 67% vs 75% po HP vs pierwotnym zespoleniu), ale w grupie pierwotnego zespolenia hospitalizacja była krótsza, koszty mniejsze, poważnych powikłań mniej, a odsetek likwidacji stomii większy.",
+          "en": "A small randomized trial of primary anastomosis with ileostomy versus a HP in patients with diffuse diverticular peritonitis was published by Oberkofler et al. in 2012. Sixty-two patients with acute left-sided colonic perforation (Hinchey III and IV) from 4 centers were randomized to Hartmann procedure (n = 30) and to primary anastomoses with diverting ileostomy (n = 32). A planned stoma reversal operation was performed after 3 months in both groups. The study reported no difference in initial mortality and morbidity (mortality 13% vs. 9% and morbidity 67% vs. 75% in the HP vs. primary anastomosis), but a reduction in length of stay, lower costs, fewer serious complications, and greater stoma reversal rates in the primary anastomosis group."
+        },
+        {
+          "t": "p",
+          "pl": "W 2017 r. opublikowano wieloośrodkowe RCT DIVERTI (pierwotne vs wtórne zespolenie w zapaleniu uchyłków w stopniu Hinchey III–IV), prowadzone od czerwca 2008 r. do maja 2012 r. Wszystkich 102 włączonych chorych było porównywalnych pod względem wieku (p = 0,4453), płci (p = 0,2347), stopnia Hinchey III vs IV (p = 0,2347) i Mannheimskiego Wskaźnika Zapalenia Otrzewnej (p = 0,0606). Śmiertelność ogólna nie różniła się istotnie między grupami HP (7,7%) i pierwotnego zespolenia (4%) (p = 0,4233). Chorobowość łącznie dla operacji resekcyjnej i likwidacji stomii była porównywalna (39% w ramieniu HP vs 44% w ramieniu pierwotnego zespolenia; p = 0,4233). Po 18 miesiącach stomię zlikwidowano u 96% chorych po pierwotnym zespoleniu i u 65% po HP (p = 0,0001). Choć śmiertelność w obu ramionach była podobna, odsetek likwidacji stomii był istotnie większy w ramieniu pierwotnego zespolenia. Badanie dostarcza kolejnych dowodów przemawiających za pierwotnym zespoleniem z odbarczającą ileostomią zamiast HP u chorych z zapaleniem otrzewnej w przebiegu choroby uchyłkowej.",
+          "en": "A multicenter RCT conducted between June 2008 and May 2012, the DIVERTI (Primary vs. Secondary Anastomosis for Hinchey Stage III-IV Diverticulitis) trial, was published in 2017. All 102 patients enrolled were comparable for age (p = 0.4453), sex (p = 0.2347), Hinchey stage III vs. IV (p = 0.2347), and Mannheim Peritonitis Index (p = 0.0606). Overall mortality did not differ significantly between the HP (7.7%) and primary anastomosis (4%) (p = 0.4233) groups. Morbidity for both resection and stoma reversal operations was comparable (39% in the HP arm vs. 44% in the primary anastomosis arm; p = 0.4233). At 18 months, 96% of primary anastomosis patients and 65% of the HP patients had a stoma reversal (p = 0.0001). Although mortality was similar in both arms, the rate of stoma reversal was significantly higher in the primary anastomosis arm. This trial provides additional evidence in favor of primary anastomosis with diverting ileostomy over the HP in patients with diverticular peritonitis."
+        },
+        {
+          "t": "p",
+          "pl": "W 2019 r. wyniki badania LADIES wykazały, że u chorych stabilnych hemodynamicznie, z prawidłową odpornością, w wieku poniżej 85 lat pierwotne zespolenie jest lepsze od HP w leczeniu perforacyjnego zapalenia uchyłków (stopień Hinchey III lub IV). Do badania kwalifikowali się chorzy w wieku 18–85 lat z klinicznymi objawami uogólnionego zapalenia otrzewnej i podejrzeniem perforacyjnego zapalenia uchyłków, jeśli przeglądowe zdjęcie rentgenowskie jamy brzusznej lub TK wykazały rozlany wolny gaz lub płyn. Chorzy z zapaleniem uchyłków w stopniu Hinchey I lub II nie kwalifikowali się. Chorych przydzielano (1:1) do HP lub resekcji esicy z pierwotnym zespoleniem, z odbarczającą ileostomią lub bez. Przeżycie bez stomii po 12 miesiącach było istotnie lepsze po pierwotnym zespoleniu niż po HP (94,6% [95% CI 88,7–100] vs 71,7% [95% CI 60,1–83,3]; współczynnik ryzyka 2,79 [95% CI 1,86–4,18]; test log-rank p < 0,0001). Nie stwierdzono istotnych różnic w krótkoterminowej chorobowości i śmiertelności po zabiegu pierwotnym między HP a pierwotnym zespoleniem (chorobowość 29 [44%] z 66 chorych vs 25 [39%] z 64; p = 0,60; śmiertelność dwóch [3%] vs czterech [6%]; p = 0,44).",
+          "en": "In 2019, the results of the LADIES study demonstrated that in hemodynamically stable, immunocompetent patients younger than 85 years, primary anastomosis is preferable to the HP as a treatment for perforated diverticulitis (Hinchey III or Hinchey IV disease). Patients aged between 18 and 85 years who presented with clinical signs of general peritonitis and suspected perforated diverticulitis were eligible for inclusion if plain abdominal radiography or CT scan showed diffuse free gas or fluid. Patients with Hinchey I or II diverticulitis were not eligible for inclusion. Patients were allocated (1:1) to the HP or sigmoidectomy with primary anastomosis, with or without defunctioning ileostomy. The 12-month stoma-free survival was significantly better for patients undergoing primary anastomosis compared with the HP (94.6% [95% CI 88.7–100] vs. 71.7% [95% CI 60.1–83·3], hazard ratio 2.79 [95% CI 1·86–4.18]; log-rank p < 0·0001). There were no significant differences in short-term morbidity and mortality after the index procedure for the HP compared with primary anastomosis (morbidity, 29 [44%] of 66 patients vs. 25 [39%] of 64, p = 0.60; mortality, two [3%] vs. four [6%], p = 0.44)."
+        },
+        {
+          "t": "p",
+          "pl": "Niedawno opublikowano przegląd systematyczny piśmiennictwa dotyczącego leczenia operacyjnego zapalenia uchyłków w stopniu Hinchey III i IV. Włączono łącznie 25 badań obejmujących 3546 chorych. Śmiertelność ogólna po HP wyniosła 10,8% w badaniach obserwacyjnych i 9,4% w RCT. Śmiertelność po pierwotnym zespoleniu była mniejsza niż po HP: 8,2% w badaniach obserwacyjnych i 4,3% w RCT. Porównanie pierwotnego zespolenia z HP w badaniach obserwacyjnych wykazało o 40% mniejszą śmiertelność w grupie pierwotnego zespolenia (OR 0,60; 95% CI 0,38–0,95; p = 0,03). Metaanaliza RCT nie wykazała jednak różnicy w śmiertelności. Częstość zakażeń rany w obu grupach była porównywalna.",
+          "en": "Recently, a systematic review of the existing literature about surgical management of Hinchey III and IV diverticulitis was published. A total of 25 studies involving 3546 patients were included in this study. The overall mortality in patients undergoing a HP was 10.8% across the observational studies and 9.4% in the RCTs. The mortality rate in patients undergoing a primary anastomosis was lower than that in the HP group, at 8.2% in the observational studies and 4.3% in the RCTs. A comparison of primary anastomosis with the HP demonstrated a 40% lower mortality rate in the primary anastomosis group than in the HP group (OR 0.60, 95% CI 0.38–0.95, p = 0.03), when analyzing the observational studies. However, meta-analysis of the RCTs did not demonstrate any difference in mortality. Wound infection rates between the two groups were comparable."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Czy u chorych z rozlanym zapaleniem otrzewnej w przebiegu perforacyjnego zapalenia uchyłków przedkładać resekcję laparoskopową nad otwartą?",
+      "en": "Should laparoscopic resection be preferred to open resection in patients with diffuse peritonitis due to perforated diverticulitis?"
+    },
+    {
+      "t": "p",
+      "pl": "**U chorych z rozlanym zapaleniem otrzewnej w przebiegu perforacyjnego zapalenia uchyłków sugerujemy wykonanie pilnej laparoskopowej resekcji esicy tylko wtedy, gdy dostępne są odpowiednie umiejętności techniczne i sprzęt (słabe zalecenie oparte na dowodach niskiej jakości, 2C).**",
+      "en": "In patients with diffuse peritonitis due to perforated diverticulitis, we suggest to perform an emergency laparoscopic sigmoidectomy only if technical skills and equipment are available (weak recommendation based on low-quality evidence, 2C)."
+    },
+    {
+      "t": "more",
+      "title": "Laparoskopia w trybie pilnym",
+      "sum": "Laparoskopową resekcję esicy początkowo stosowano tylko planowo; u stabilnych bywa wykonalna w ropnym i kałowym zapaleniu otrzewnej. Przegląd 2015: 4 serie przypadków i 1 kohorta (104 chorych z 1706 pozycji); HP 84, zespolenie 20; czas operacji 115–200 min, konwersja 0–19%, pobyt 6–16 dni, reoperacje 2, brak nieszczelności u 20 bez ileostomii, 3 zgony, likwidacja stomii po HP 60/79 (76%). Dowody niskiej jakości, z doświadczonych ośrodków – potrzebne badania prospektywne/RCT.",
+      "min": 1,
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Laparoskopową resekcję esicy z powodu zapalenia uchyłków początkowo ograniczano do zabiegów planowych. U chorych stabilnych fizjologicznie laparoskopowa resekcja esicy może być jednak wykonalna w ropnym i kałowym zapaleniu otrzewnej w przebiegu choroby uchyłkowej. W 2015 r. opublikowano przegląd systematyczny dotyczący laparoskopowej resekcji esicy z powodu zapalenia uchyłków w trybie pilnym.",
+          "en": "Laparoscopic sigmoidectomy for diverticulitis had initially been confined to the elective setting. However, in physiologically stable patients, laparoscopic sigmoidectomy may be feasible in the setting of purulent and fecal diverticular peritonitis. In 2015, a systematic review on laparoscopic sigmoidectomy for diverticulitis in the emergency setting was published."
+        },
+        {
+          "t": "p",
+          "pl": "Przegląd objął 4 serie przypadków i jedno badanie kohortowe (łącznie 104 chorych) spośród 1706 pozycji piśmiennictwa. HP wykonano u 84 chorych, a pierwotne zespolenie – u 20. Średni czas operacji wynosił od 115 do 200 min. Odsetek konwersji do operacji otwartej wynosił od 0 do 19%. Średni czas hospitalizacji wynosił od 6 do 16 dni. Reoperacja była konieczna u 2 chorych. U 20 chorych operowanych bez odbarczającej ileostomii nie opisano nieszczelności zespolenia. Trzech chorych zmarło w okresie pooperacyjnym. Likwidację stomii po HP wykonano u 60 z 79 chorych, których można było ocenić (76%).",
+          "en": "The review included 4 case series and one cohort study (total of 104 patients) out of 1706 references. A HP was performed in 84 patients, and primary anastomosis was fashioned in 20 patients. The mean operating time varied between 115 and 200 min. The conversion to open surgery rate varied between 0 and 19%. The mean length of hospital stay ranged between 6 and 16 days. Surgical re-intervention was necessary in 2 patients. In 20 patients operated upon without defunctioning ileostomy, no anastomotic leakage was reported. Three patients died during the postoperative period. Stoma reversal after HP was performed in 60 out of 79 evaluable patients (76%)."
+        },
+        {
+          "t": "p",
+          "pl": "Ograniczeniem tych zaleceń są dowody niskiej jakości, które wykazały, że pilna laparoskopowa resekcja esicy w leczeniu perforacyjnego zapalenia uchyłków z uogólnionym zapaleniem otrzewnej jest wykonalna. Badania te prowadzono u wybranych chorych i w doświadczonych ośrodkach, więc nie można ich uogólniać na wszystkie ośrodki. Potrzebne są wysokiej jakości badania prospektywne lub z randomizacją, by wykazać korzyści pilnej laparoskopowej resekcji esicy w porównaniu z otwartą w perforacyjnym zapaleniu uchyłków.",
+          "en": "These guidelines are limited by the low-quality evidence that showed that emergency laparoscopic sigmoidectomy for the treatment of perforated diverticulitis with generalized peritonitis is feasible. These studies occurred in selected patients and in experienced units and are not generalizable to all centers. High-quality prospective or randomized studies are needed to demonstrate benefits of emergency laparoscopic sigmoidectomy compared to open sigmoidectomy for perforated diverticulitis."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Czy u chorych z ostrym zapaleniem otrzewnej w przebiegu perforacji uchyłku zalecać chirurgię ograniczenia uszkodzeń z etapowymi laparotomiami?",
+      "en": "Should damage control surgery with staged laparotomies be recommended in patients with acute peritonitis due to diverticular perforation?"
+    },
+    {
+      "t": "p",
+      "pl": "**Sugerujemy chirurgię ograniczenia uszkodzeń (ang. _damage control surgery_, DCS) z etapowymi laparotomiami u wybranych niestabilnych chorych z rozlanym zapaleniem otrzewnej w przebiegu perforacji uchyłku (słabe zalecenie oparte na dowodach niskiej jakości, 2C).**",
+      "en": "We suggest damage control surgery (DCS) with staged laparotomies in selected unstable patients with diffuse peritonitis due to diverticular perforation (weak recommendation based on low-quality evidence, 2C)."
+    },
+    {
+      "t": "more",
+      "title": "Chirurgia ograniczenia uszkodzeń i otwarty brzuch",
+      "sum": "DCS u chorych w skrajnym stanie fizjologicznym: najpierw opanowanie źródła (ograniczona resekcja/zamknięcie perforacji, płukanie, czasowe zamknięcie brzucha), resuscytacja na OIT, potem odtworzenie przewodu pokarmowego – może zwiększyć odsetek pierwotnych zespoleń i pozwolić uniknąć stomii.\n\n**Kafka-Ritsch 2010** (51 chorych, 28 kobiet – 55%, mediana wieku 69 lat (28–87), Hinchey III n = 40 (78%), IV n = 11 (22%); druga operacja po 24–48 h): ciągłość odtworzona u 38 (84%), u 4 z ochronną ileostomią; 5 nieszczelności (13%) – 2 ileostomie, 3 HP; śmiertelność 9,8%; 35 z 46 przeżyłych (76%) wypisanych z ciągłością jelita; powięź zamknięta u wszystkich. Sohn: bez różnic w chorobowości i śmiertelności, istotnie mniej stomii.\n\nMało solidnych danych; ryzyko przetok jelitowo-atmosferycznych i duże koszty; tylko u chorych w stanie krytycznym niezdolnych do dużej operacji. WSES zaleca otwarty brzuch u wybranych w znacznym rozchwianiu fizjologicznym z utrzymującą się posocznicą. Trwa RCT COOL (zamknięcie powięzi vs otwarty brzuch z czynną terapią podciśnieniową).",
+      "min": 3,
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Strategia ograniczenia uszkodzeń może być przydatna u chorych w skrajnym stanie fizjologicznym z powodu posocznicy brzusznej. Pierwsza operacja skupia się na opanowaniu posocznicy, a kolejna – po okresie resuscytacji fizjologicznej – na anatomicznym odtworzeniu przewodu pokarmowego. Strategia ta ułatwia zarówno opanowanie ciężkiej posocznicy, jak i potencjalnie zwiększa odsetek pierwotnych zespoleń.",
+          "en": "A damage control surgical strategy may be useful for patients in physiological extremis from abdominal sepsis. The initial surgery focuses on control of the sepsis, and a subsequent operation deals with the anatomical restoration of the gastrointestinal tract, after a period of physiological resuscitation. This strategy facilitates both the control of the severe sepsis control as well as potentially improving the rate of primary anastomosis."
+        },
+        {
+          "t": "p",
+          "pl": "Uogólnione zapalenie otrzewnej w przebiegu choroby uchyłkowej jest stanem zagrożenia życia wymagającym szybkiej operacji w trybie pilnym. Aby poprawić wyniki i zmniejszyć odsetek wyłanianych kolostomii, w ostatnich latach opracowano nowy algorytm: operacja ograniczenia uszkodzeń, płukanie, ograniczona resekcja lub zamknięcie perforacji oraz operacja typu „second look” w celu odtworzenia ciągłości jelita. Niektórzy chorzy mogą być w stanie głębokiego rozchwiania fizjologicznego. Ci chorzy, niestabilni hemodynamicznie, nie są optymalnymi kandydatami do natychmiastowych złożonych interwencji operacyjnych. Po pierwszej operacji, która powinna ograniczać się do opanowania źródła zakażenia, np. pierwotnego zamknięcia perforacji/miejscowej resekcji zmienionego jelita, chorego przenosi się na oddział intensywnej terapii (OIT) w celu optymalizacji fizjologicznej. Strategia ta odracza jednak zespolenie jelita do okresu stabilności fizjologicznej, co może zmienić śródoperacyjne warunki fizjologiczne, sprzyjając pierwotnemu zespoleniu i pozwalając w ogóle uniknąć wyłonienia stomii. W ostrym zapaleniu uchyłków opublikowano kilka doniesień (o niskim poziomie dowodów). W 2010 r. Kafka-Ritsch i wsp. opublikowali prospektywne badanie obserwacyjne. Prospektywnie włączono łącznie 51 chorych (28 kobiet, 55%), z medianą wieku 69 lat (zakres 28–87), z perforacyjnym zapaleniem uchyłków w stopniu Hinchey III (n = 40, 78%) lub Hinchey IV (n = 11, 22%). Chorych leczono wstępnie ograniczoną resekcją, płukaniem i czasowym zamknięciem jamy brzusznej, a po 24–48 h wykonywano drugą, odtwórczą operację pod nadzorem chirurga kolorektalnego. Ciągłość jelita odtworzono u 38 (84%) chorych, u czterech z nich z ochronną pętlową ileostomią. Wystąpiło pięć nieszczelności zespolenia (13%), wymagających pętlowej ileostomii u dwóch chorych i HP u pozostałych trzech. Śmiertelność ogólna wyniosła 9,8%, a 35 z 46 chorych, którzy przeżyli (76%), opuściło szpital z odtworzoną ciągłością okrężnicy. U wszystkich chorych udało się zamknąć powięź.",
+          "en": "Generalized diverticular peritonitis is a life-threatening condition requiring prompt emergency operation. To improve outcomes and reduce the rate of colostomy formation, a new algorithm for damage control operation, lavage, limited resection or closure of perforation, and second look surgery to restore intestinal continuity was developed in recent years. Some patients may be physiologically deranged. These patients, who are hemodynamically unstable, are not optimal candidates for immediate complex operative interventions. After initial surgery, which should be limited to source control, e.g., primary closure of the perforation/local resection of the diseased bowel, the patient is taken to the intensive care unit (ICU) for physiologic optimization. However, this strategy will also delay bowel anastomosis to a period of physiological stability potentially changing the intraoperative physiological milieu, potentially favoring a primary anastomosis, and avoiding the formation of a stoma altogether. In the setting of acute diverticulitis, several reports (with low level of evidence) were published. In 2010, a prospective observational study was published by Kafka-Ritsch et al.. A total of 51 patients (28 females 55%) with a median age of 69 (range 28–87) years, with perforated diverticulitis Hinchey III (n = 40, 78%) or Hinchey IV (n = 11, 22%), were prospectively enrolled in the study. Patients were initially managed with limited resection, lavage, and temporary abdominal closure followed by second, reconstructive operation 24–48 h later, which are supervised by a colorectal surgeon. Bowel continuity was restored in 38 (84%) patients, of which four were protected by a loop ileostomy. Five anastomotic leaks (13%) were encountered requiring loop ileostomy in two patients and a HP in remaining three patients. The overall mortality rate was 9.8%, and 35 of 46 surviving patients (76%) left the hospital with reconstructed colon continuity. Fascial closure was achieved in all patients."
+        },
+        {
+          "t": "p",
+          "pl": "Sohn i wsp. przeprowadzili badanie kliniczno-kontrolne porównujące strategię tradycyjną ze strategią ograniczenia uszkodzeń: nie stwierdzono różnic w chorobowości i śmiertelności, ale w grupie ograniczenia uszkodzeń istotnie rzadziej wyłaniano stomię.",
+          "en": "Sohn et al. performed a case-control study comparing traditional strategy versus damage control: there were no differences in morbidity and mortality, but there was a significant reduction of stoma creation in the damage control group."
+        },
+        {
+          "t": "p",
+          "pl": "Mimo obiecujących doświadczeń dostępnych jest niewiele solidnych lub obszernych danych, a otwarty brzuch i strategia ograniczenia uszkodzeń nie są pozbawione ryzyka: wiążą się m.in. z powstawaniem przetok jelitowo-atmosferycznych i dużymi kosztami. Wytyczne zalecają tę strategię tylko u chorych w stanie krytycznym, którzy nie zniosą dużej operacji. Choć istnieje obecnie biologiczne uzasadnienie takiej interwencji, a w praktyce klinicznej stosuje się ją w sposób niestandaryzowany i nieregularny, pozostaje ona nową metodą leczenia z możliwymi działaniami niepożądanymi i niepewnym bilansem korzyści (ang. _clinical equipoise_). WSES zaleca stosowanie otwartego brzucha u wybranych chorych w znacznym rozchwianiu fizjologicznym z utrzymującą się posocznicą. Badanie COOL (Closed Or Open after Laparotomy – zamknięty czy otwarty brzuch po laparotomii) to prospektywne RCT, w którym kwalifikujący się chorzy będą przydzielani losowo w trakcie operacji do formalnego zamknięcia powięzi albo do otwartego brzucha z czynną terapią podciśnieniową jamy otrzewnej. Badanie będzie miało moc pozwalającą wykazać różnicę śmiertelności w tym bardzo śmiertelnym i obciążonym powikłaniami stanie, aby chorzy w stanie krytycznym otrzymywali najlepszą możliwą opiekę i nie doznawali szkody z powodu nieodpowiednich terapii opartych wyłącznie na opiniach.",
+          "en": "Despite promising experiences, little robust or large-scale data are available, and the open abdomen and damage control strategy are not without risk: for example, such procedures are associated with the formation of entero-atmospheric fistula and high costs, among other issues. Guidelines recommend this strategy only in critically ill patients who cannot withstand major surgery. Although there is now a biologic rationale for such an intervention as well as non-standardized and erratic clinical utilization, this remains a novel therapy with potential side effects and clinical equipoise. The WSES recommends to use an open abdomen approach in selected significantly physiologically deranged patients with ongoing sepsis. The Closed Or Open after Laparotomy (COOL) study constitutes a prospective RCT that will randomly allocate eligible surgical patients intraoperatively to either formal closure of the fascia or use of the open abdomen with application of with active negative peritoneal pressure therapy. This trial will be powered to demonstrate a mortality difference in this highly lethal and morbid condition to ensure critically ill patients are receiving the best care possible and not being harmed by inappropriate therapies based on opinion only."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Jakie czynniki uwzględniać, planując resekcję planową po ostrym zapaleniu uchyłków leczonym nieoperacyjnie?",
+      "en": "What factors should be considered in planning elective resection in cases of acute diverticulitis treated non-operatively?"
+    },
+    {
+      "t": "p",
+      "pl": "**Planując planową resekcję esicy, sugerujemy ocenę czynników związanych z chorym, a nie liczby wcześniejszych epizodów zapalenia uchyłków (słabe zalecenie oparte na dowodach bardzo niskiej jakości, 2D).**",
+      "en": "We suggest evaluating patient-related factors and not number of previous episodes of diverticulitis in planning elective sigmoid resection (weak recommendation based on very low-quality evidence, 2D)."
+    },
+    {
+      "t": "p",
+      "pl": "**Po epizodzie ALCD leczonym zachowawczo sugerujemy zaplanowanie planowej resekcji esicy u chorych z grupy dużego ryzyka, np. z upośledzoną odpornością (słabe zalecenie oparte na dowodach bardzo niskiej jakości, 2D).**",
+      "en": "After an episode of ALCD treated conservatively, we suggest planning of an elective sigmoid resection in high-risk patients, such as immunocompromised patients (weak recommendation based on very low-quality evidence, 2D)."
+    },
+    {
+      "t": "more",
+      "title": "Resekcja planowa: nawroty i badanie DIRECT",
+      "sum": "Nawroty są rzadsze, niż sądzono (dawniej ok. 1/3, często w ciągu roku): po epizodzie niepowikłanym 1,7% w 5 lat; El Sayed (Anglia, > 65 000 chorych, 4 lata): nawroty ok. 11,2%, kolektomia pilna 0,9%, planowa 0,75%; ryzyko: płeć żeńska, młody wiek, palenie, otyłość, powikłany pierwszy epizod – warto zachęcać do redukcji masy ciała i rzucenia palenia.\n\nPrzegląd 2014 (68 badań z lat 2000–2013, prawie wyłącznie obserwacyjne): powikłany nawrót po epizodzie niepowikłanym rzadki (< 5%); wiek < 50 lat i ≥ 2 nawroty nie zwiększały ryzyka powikłań → „kolektomia po 2 epizodach” już nieaktualna; decyzja wg ryzyka nawrotu, chorobowości operacji, objawów, złożoności choroby i ryzyka operacyjnego. **DIRECT** (Holandia, 109 chorych z nawracającymi/utrzymującymi się dolegliwościami): po 6 mies. lepsza jakość życia po resekcji, ale grupa niejednorodna. Decyzja indywidualna (czynniki ryzyka, powikłania, wiek, ciężkość, sytuacja chorego, choroby współistniejące, np. immunosupresja).",
+      "min": 2,
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Nawroty ostrego zapalenia uchyłków są rzadsze, niż wcześniej sądzono. Dawniej podawano, że około jedna trzecia wszystkich chorych z ostrym zapaleniem uchyłków będzie miała nawrót, często w ciągu roku. Nawroty po niepowikłanym epizodzie zapalenia uchyłków wydają się jednak znacznie rzadsze: w niedawnym badaniu prospektywnym odsetek nawrotów wyniósł tylko 1,7% w ciągu 5 lat obserwacji. W angielskim badaniu ponad 65 000 chorych leczonych nieoperacyjnie z powodu pierwszego epizodu zapalenia uchyłków El Sayed i wsp. stwierdzili po 4 latach obserwacji odsetek nawrotów około 11,2%. Odsetek kolektomii w trybie pilnym i planowym wyniósł odpowiednio 0,9 i 0,75%. Czynnikami ryzyka ponownej hospitalizacji i operacji w trybie pilnym były: płeć żeńska, młody wiek, palenie tytoniu, otyłość i powikłany pierwszy epizod. Badanie wskazało też, że niektóre czynniki związane z nawrotami są modyfikowalne – można zachęcać do zmniejszenia masy ciała i rzucenia palenia.",
+          "en": "Recurrence of acute diverticulitis is lower than previously thought. Historically, it has been reported that about one third of all patients with acute diverticulitis will have a recurrent attack, often within 1 year. However, the recurrence after an uncomplicated episode of diverticulitis appears much lower: with a recent prospective study reported a recurrence of only 1.7% over 5 years of follow-up. After a follow-up of 4 years, El Sayed et al., in an English study of over 65,000 patients managed non-operatively for their first episode of diverticulitis, found the recurrence rate to be around 11.2%. Emergency and elective colectomy rates were 0.9 and 0.75%, respectively. Female gender, young age, smoking, obesity, and complicated initial disease were risk factors for readmission and emergency surgery. The study also pointed out that some factors associated with recurrence are modifiable; weight reduction and smoking cessation can be championed."
+        },
+        {
+          "t": "p",
+          "pl": "W 2014 r. opublikowano przegląd systematyczny badań dotyczących rozpoznawania i leczenia przewlekłego i nawracającego zapalenia uchyłków (badania opublikowane od stycznia 2000 r. do marca 2013 r.). 68 włączonych badań było niemal wyłącznie obserwacyjnych i dawało ograniczoną pewność co do efektów leczenia. Autorzy stwierdzili, że powikłany nawrót po wyleczeniu niepowikłanego epizodu zapalenia uchyłków jest rzadki (< 5%), a początek choroby przed 50. rokiem życia i 2 lub więcej nawrotów nie zwiększały ryzyka powikłań.",
+          "en": "In 2014, a systematic review of studies reviewing the diagnosis and management of chronic and recurrent diverticulitis (from studies published between January 2000 to March 2013) was published. The 68 studies included were almost exclusively observational and had limited certainty of treatment effect. The authors found that complicated recurrence after recovery from an uncomplicated episode of diverticulitis was rare (< 5%) and that age at onset younger than 50 years and 2 or more recurrences did not increase the risk of complications."
+        },
+        {
+          "t": "p",
+          "pl": "Autorzy wnioskowali, że wskazanie do planowej kolektomii po 2 epizodach zapalenia uchyłków nie jest już akceptowane. O wskazaniu do kolektomii należy decydować, biorąc pod uwagę ryzyko nawrotu zapalenia uchyłków, chorobowość operacji, utrzymujące się objawy, złożoność choroby i ryzyko operacyjne.",
+          "en": "The authors concluded that the indication for elective colectomy following 2 episodes of diverticulitis is no longer accepted. Indication to colectomy should be made based on consideration of the risks of recurrent diverticulitis, the morbidity of surgery, ongoing symptoms, the complexity of disease, and operative risk."
+        },
+        {
+          "t": "p",
+          "pl": "Niedawne otwarte, wieloośrodkowe badanie z randomizacją (badanie DIRECT) objęło 109 chorych z 24 szpitali klinicznych i dwóch szpitali akademickich w Holandii, z nawracającymi i utrzymującymi się dolegliwościami brzusznymi po epizodzie zapalenia uchyłków, przydzielonych losowo do leczenia operacyjnego lub nieoperacyjnego. Po krótkiej, 6-miesięcznej obserwacji planowa resekcja esicy dawała lepszą jakość życia (ocenianą wieloma specyficznymi kwestionariuszami) niż leczenie nieoperacyjne. Na wyniki badania mogła jednak wpłynąć niejednorodność włączonych chorych (zarówno chorzy z nawracającym zapaleniem uchyłków, jak i z utrzymującymi się dolegliwościami brzusznymi).",
+          "en": "A recent open-label randomized multicenter trial (DIRECT trial) randomized 109 patients from 24 teaching and two academic hospitals in the Netherlands presenting with recurrent and persisting abdominal complaints after an episode of diverticulitis to receive surgical treatment or non-operative management. After a brief follow-up of 6 months, elective sigmoidectomy resulted in a better quality of life (assessed by many specific questionnaires) compared to non-operative management. However, the results of the study may be affected by the heterogeneity of patients enrolled (patients with both recurrent diverticulitis and patients with persistent abdominal complaints)."
+        },
+        {
+          "t": "p",
+          "pl": "Obecnie decyzję o planowej resekcji po jednym lub kilku epizodach ostrego zapalenia uchyłków (AD) należy podejmować indywidualnie, uwzględniając czynniki ryzyka, powikłania, wiek i ciężkość epizodów, a także sytuację osobistą chorego i choroby współistniejące (np. chorzy z immunosupresją).",
+          "en": "Currently, the decision to perform an elective resection after one or more episodes of AD should be undertaken on a case-by-case basis, taking into account risk factors, complications, age, and severity of episodes as well as the patient’s personal circumstances and comorbidities (e.g., immunosuppressed patients)."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Jaka jest optymalna antybiotykoterapia u chorych z rozlanym zapaleniem otrzewnej w przebiegu perforacji uchyłku? Jaki jest optymalny czas antybiotykoterapii po chirurgicznym opanowaniu źródła zakażenia w rozlanym zapaleniu otrzewnej w przebiegu perforacji uchyłku?",
+      "en": "What is the optimal antibiotic therapy for patients with diffuse peritonitis due to diverticular perforation? What is the optimal duration of antibiotic therapy after surgical source control in diffuse peritonitis due to diverticular perforation?"
+    },
+    {
+      "t": "p",
+      "pl": "**Sugerujemy dobór empirycznego schematu antybiotykoterapii na podstawie stanu klinicznego chorego, przypuszczalnych patogenów oraz czynników ryzyka istotnej oporności na leki przeciwdrobnoustrojowe (silne zalecenie oparte na dowodach umiarkowanej jakości, 1B).**",
+      "en": "We suggest to choose the empirically designed antibiotic regimen on the basis of the underlying clinical condition of the patient, the pathogens presumed to be involved, and the risk factors for major antimicrobial resistance patterns (strong recommendation based on moderate-quality evidence, 1B)."
+    },
+    {
+      "t": "p",
+      "pl": "**W powikłanym ALCD sugerujemy 4-dniową pooperacyjną antybiotykoterapię, jeśli opanowanie źródła zakażenia było odpowiednie (słabe zalecenie oparte na dowodach umiarkowanej jakości, 2B).**",
+      "en": "We suggest a 4-day period of postoperative antibiotic therapy in complicated ALCD if source control has been adequate (weak recommendation based on moderate-quality evidence, 2B)."
+    },
+    {
+      "t": "more",
+      "title": "Antybiotykoterapia w zapaleniu otrzewnej",
+      "sum": "Antybiotykoterapia empiryczna zależna od ciężkości zakażenia, przypuszczalnych patogenów, ryzyka oporności i lokalnych danych epidemiologicznych. Pokrycie Gram-dodatnich, Gram-ujemnych i beztlenowców. Zwykle zakażenie pozaszpitalne; główne zagrożenie – _Enterobacteriaceae_ ESBL(+); czynniki ryzyka: wcześniejsze antybiotyki i choroby wymagające antybiotykoterapii – wtedy leczenie obejmujące ESBL.\n\nZakończenie 4 dni po opanowaniu źródła (STOP IT, Sawyer: ok. 4 dni = wyniki jak przy dłuższym leczeniu). Objawy posocznicy > 5–7 dni odpowiedniego leczenia → szukać ogniska zakażenia.",
+      "min": 1,
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Antybiotykoterapia odgrywa ważną rolę w leczeniu powikłanego ostrego zapalenia uchyłków. Zwykle jest to leczenie empiryczne. Schemat powinien zależeć od ciężkości zakażenia, przypuszczalnych patogenów i czynników ryzyka wskazujących na istotną oporność. W piśmiennictwie opublikowano niedawno kilka zaleceń. Przy wyborze antybiotyku niezbędne jest jednak uwzględnienie lokalnych danych epidemiologicznych i profili oporności.",
+          "en": "Antibiotic therapy plays an important role in the management of complicated acute diverticulitis. Typically, it is an empiric antibiotic treatment. The regimen should depend on the severity of infection, the pathogens presumed to be involved, and the risk factors indicative of major resistance patterns. Several recommendations have been recently published in literature. However, consideration of local epidemiological data and resistance profiles is essential for antibiotic selection."
+        },
+        {
+          "t": "p",
+          "pl": "Ze względu na mikrobiotę jelita grubego ostre zapalenie uchyłków wymaga antybiotyków działających na bakterie Gram-dodatnie i Gram-ujemne oraz na beztlenowce. Powikłane ostre zapalenie uchyłków jest w większości zakażeniem pozaszpitalnym. Główne zagrożenie opornością w IAI stanowią pałeczki z rodziny _Enterobacteriaceae_ wytwarzające beta-laktamazy o rozszerzonym spektrum (ang. _extended-spectrum beta-lactamase_, ESBL), coraz częstsze na całym świecie także w zakażeniach pozaszpitalnych. Najważniejsze czynniki ryzyka zakażenia patogenami ESBL(+) to wcześniejsza ekspozycja na antybiotyki i choroby współistniejące wymagające jednoczesnej antybiotykoterapii. U chorych z tymi czynnikami ryzyka należy zapewnić działanie na drobnoustroje ESBL(+). Antybiotykoterapię należy zakończyć 4 dni po opanowaniu źródła zakażenia, ponieważ w badaniu STOP IT wykazano, że nie jest to gorsze od dłuższego leczenia.",
+          "en": "Considering intestinal microbiota of large bowel acute diverticulitis requires antibiotic coverage for Gram-positive and Gram-negative bacteria, as well as for anaerobes. Most of the complicated acute diverticulitis is mainly a community-acquired infection. The main resistance threat in IAIs is posed by extended-spectrum beta-lactamase (ESBL)-producing Enterobacteriaceae, which are becoming increasingly common in community-acquired infections worldwide. The most significant risk factors for ESBL-producing pathogens include prior exposure to antibiotics and comorbidities requiring concurrent antibiotic therapy. Anti-ESBL-producer coverage should be warranted for patients with these risk factors. Discontinuation of antibiotic treatment should be at 4 days from source control as this has been demonstrated as non-inferior to longer therapy based on the STOP IT trial."
+        },
+        {
+          "t": "p",
+          "pl": "Niedawne badanie prospektywne Sawyera i wsp. wykazało, że u chorych z powikłanymi IAI, u których wykonano odpowiedni zabieg opanowania źródła zakażenia, wyniki po antybiotykoterapii o stałym czasie trwania około 4 dni były podobne jak po dłuższym kursie antybiotyków, przedłużanym do ustąpienia zaburzeń fizjologicznych. Chorzy, u których objawy posocznicy utrzymują się dłużej niż 5–7 dni odpowiedniej antybiotykoterapii, wymagają intensywnej diagnostyki w poszukiwaniu ogniska zakażenia.",
+          "en": "The recent prospective trial by Sawyer et al. demonstrated that in patients with complicated IAIs undergoing an adequate source-control procedure, the outcomes after approximately 4 days fixed-duration antibiotic therapy were similar to those after a longer course of antibiotics that extended until after the resolution of physiological abnormalities.Patients who have signs of sepsis beyond 5 to 7 days of adequate antibiotic treatment warrant aggressive diagnostic investigation in search of a reservoir of infection."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Jakie są zasady leczenia ostrego zapalenia uchyłków prawej połowy okrężnicy?",
+      "en": "Which are the principles of the treatment of acute right-sided colonic diverticulitis?"
+    },
+    {
+      "t": "p",
+      "pl": "**Choć badania wykazały, że odsetek powikłań wymagających operacji jest większy u chorych z ALCD niż z ARCD, zasady rozpoznawania i leczenia chorych z ARCD są podobne jak w ALCD. Sugerujemy, by wszystkie stwierdzenia dotyczące ALCD stosować także w ARCD.**",
+      "en": "Although studies have shown that the percentage of complications requiring surgery is higher in patients with ALCD than in patients with ARCD, the principles of diagnosis and treatment of patients with ARCD are similar to those with ALCD. We suggest that all the statements for ALCD also apply to ARCD."
+    },
+    {
+      "t": "more",
+      "title": "Prawostronne zapalenie uchyłków (ARCD)",
+      "sum": "Ostre zapalenie uchyłków jest częste; zwykle esica, ale w niektórych regionach ARCD przeważa. ARCD: zwykle pojedynczy uchyłek, rzadko postać powikłana, mężczyźni w średnim wieku, częstość nie rośnie z wiekiem; w kątnicy trudne do odróżnienia od zapalenia wyrostka.\n\nTK – najlepsza metoda; USG tańsze i bez promieniowania (chorzy młodsi): pogrubienie ściany uchyłku, hiperechogeniczny tłuszcz i materiał w uchyłku; niejednoznaczne USG uzupełnić TK z kontrastem. Brak odrębnych wytycznych; zasady jak w ALCD – leczenie nieoperacyjne bez rozlanego zapalenia otrzewnej (trudno odróżnić zmiany złośliwe), operacja w postaciach powikłanych, w doświadczonych ośrodkach laparoskopowa resekcja z pierwotnym zespoleniem.",
+      "min": 2,
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Ostre zapalenie uchyłków okrężnicy to częsta choroba dorosłych. Tradycyjnie za najczęściej zajęty odcinek uważa się esicę, a ARCD jest znacznie rzadsze. W niektórych regionach świata ARCD występuje jednak częściej niż ALCD. ARCD różni się od ALCD pod pewnymi względami: zwykle dotyczy pojedynczego uchyłku i rzadko przybiera postać powikłaną.",
+          "en": "Acute colonic diverticulitis is a common condition affecting the adult population. Traditionally, the sigmoid colon is considered the most commonly involved part, and ARCD is much rarer. However, in some regions of the world, ARCD outnumber ALCD. The ARCD differs from the ALCD in some aspects. The former is usually solitary, and has a low rate of complicated diverticulitis."
+        },
+        {
+          "t": "p",
+          "pl": "ARCD występuje zwykle u mężczyzn w średnim wieku, a jego częstość nie rośnie z wiekiem. Zwłaszcza ARCD umiejscowione w kątnicy trudno odróżnić od ostrego zapalenia wyrostka robaczkowego z powodu podobnych objawów podmiotowych i przedmiotowych.",
+          "en": "ARCD generally occurs in middle-aged men, and its incidence does not increase with age. Especially the ARCD located in the cecum, it is difficult to distinguish ARCD from acute appendicitis because of their similar symptoms and signs."
+        },
+        {
+          "t": "p",
+          "pl": "TK wydaje się ogólnie najlepszą metodą obrazowania w rozpoznawaniu możliwego ARCD. USG jest jednak tańsze od TK i nie naraża na promieniowanie, co może być szczególnie ważne, ponieważ chorzy z prawostronnym zapaleniem uchyłków są stosunkowo młodsi.",
+          "en": "CT scanning appears to be the best overall imaging modality in the diagnosis of possible ARCD. However, US is more economic than CT and poses no radiation, which may be particularly important since the patients having right-sided diverticulitis are relatively younger."
+        },
+        {
+          "t": "p",
+          "pl": "Cechy w USG – pogrubienie ściany uchyłku, otaczająca hiperechogeniczna tkanka tłuszczowa i hiperechogeniczny materiał w świetle uchyłku – mogą dostarczyć jasnych informacji pozwalających na trafne rozpoznanie przedoperacyjne. USG zależy jednak od badającego. Niejednoznaczne badania USG można uzupełnić TK z kontrastem.",
+          "en": "US features, including diverticular wall thickening, surrounding echogenic fat, and intra-diverticular echogenic material, can provide clear information for making correct preoperative diagnosis. However, US is operator dependent. Ambiguous US studies may be complemented with a contrast-enhanced CT."
+        },
+        {
+          "t": "p",
+          "pl": "Obecnie postępowanie w ARCD nie jest dobrze określone i nie zaproponowano odrębnych wytycznych.",
+          "en": "Currently, the management of ARCD is not well defined, and no unique guidelines have been proposed."
+        },
+        {
+          "t": "p",
+          "pl": "Choć wcześniejsze badania wykazały, że odsetek powikłań wymagających operacji jest większy u chorych z ALCD niż z ARCD, zasady rozpoznawania i leczenia ARCD są bardzo podobne jak w ALCD. W przypadkach bez rozlanego zapalenia otrzewnej należy preferować leczenie nieoperacyjne, choć przedoperacyjne odróżnienie zmian łagodnych od złośliwych jest często trudne. Leczenie operacyjne stosuje się zwykle w przypadkach powikłanych. W doświadczonych ośrodkach resekcję objętej zapaleniem okrężnicy z pierwotnym zespoleniem można wykonać laparoskopowo.",
+          "en": "Although previous studies have shown that the percentage of complications requiring surgery is higher in patients with ALCD than in patients with ARCD, the principles of diagnosis and treatment of ARCD are very similar to those of ALCD. As a treatment option, non-operative methods should be preferred, in cases without diffuse peritonitis although differentiating benign and malignant cases pre-operatively is often difficult. Surgical treatment is usually used in the treatment of complicated cases. Resection of the inflamed colon with primary anastomosis can be performed by laparoscopy in experienced centers."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Wnioski",
+      "en": "Conclusions"
+    },
+    {
+      "t": "p",
+      "pl": "ALCD to częsty problem, z którym chirurdzy zachodni spotykają się w trybie ostrym. Najczęściej zajętym odcinkiem okrężnicy jest zwykle esica, natomiast ARCD jest znacznie rzadsze.",
+      "en": "ALCD is a common problem encountered by Western surgeons in the acute setting. The sigmoid is usually the most commonly involved colonic segment, while ARCD is much rarer."
+    },
+    {
+      "t": "p",
+      "pl": "Międzynarodowy wielodyscyplinarny zespół ekspertów Światowego Towarzystwa Chirurgii Ratunkowej (WSES) zaktualizował swoje wytyczne dotyczące postępowania w ostrym zapaleniu uchyłków lewej połowy okrężnicy (ALCD) zgodnie z najnowszym dostępnym piśmiennictwem. Aktualizacja obejmuje niedawne zmiany w postępowaniu w ALCD. Nowa aktualizacja zawiera rozdział o ARCD, które w niektórych regionach świata występuje częściej niż ALCD.",
+      "en": "An international multidisciplinary panel of experts from the World Society of Emergency Surgery (WSES) updated its guidelines on the management of acute left-sided colonic (ALCD) diverticulitis according to the most recent available literature. The update includes recent changes introduced in the management of ALCD. The new update contains a section on ARCD, which is more prevalent than ALCD in some regions of the world."
+    }
+  ]
+}

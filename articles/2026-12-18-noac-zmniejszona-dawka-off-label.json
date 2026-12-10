@@ -1,0 +1,509 @@
+{
+  "id": "2026-12-18-noac-zmniejszona-dawka-off-label",
+  "date": "2026-12-18",
+  "kind": "nowosci",
+  "domain": "kardiologia",
+  "minutes": 23,
+  "long": false,
+  "lek": true,
+  "title": "Zmniejszona dawka NOAC „na wszelki wypadek” w migotaniu przedsionków – czy to coś daje? Przegląd systematyczny i metaanaliza",
+  "titleOrig": "Clinical consequences of off-label reduced dosing of non-vitamin K antagonist oral anticoagulants in patients with atrial fibrillation: a systematic review and meta-analysis",
+  "why": "Co czwarty–trzeci chory z AF dostaje „bezpieczniejszą”, zmniejszoną dawkę NOAC, choć nie spełnia kryteriów. Ta metaanaliza (Open Heart, grupa BMJ) pokazuje, że **krwawień od tego nie ubywa** (HR 1,10), a ryzyko udaru i zgonu jest liczbowo większe. Do tego tabela kryteriów redukcji dawki czterech leków – **klasyczne pytanie na LEK** (apiksaban „2 z 3”, dabigatran 110 mg, rywaroksaban 15 mg, edoksaban 30 mg).",
+  "scope": {
+    "full": true,
+    "text": "Pełne tłumaczenie całej pracy (bez bibliografii i plików uzupełniających), z ramką „Co już wiadomo / co wnosi”, tabelą 1 i opisem rycin."
+  },
+  "readerNotes": [
+    "**Brak istotności ≠ brak szkody:** przedziały ufności są szerokie (zgon: HR 1,22; 95% CI 0,81–1,84), a wszystkie oszacowania punktowe > 1. Wniosek „nie zmniejsza krwawień” jest mocniejszy niż „nie szkodzi”.",
+    "W jedynych dwóch badaniach o MACE pierwsze HR 1,2 (95% CI 1,05–1,37) jest **istotne statystycznie** – autorzy tego nie komentują.",
+    "**Wytyczne ESC 2024 (AF)**: nie zaleca się zmniejszonych dawek DOAC, jeśli chory nie spełnia kryteriów dla danego leku (klasa III) – to mocniejsze stanowisko niż „decyzja indywidualna” z tej pracy. Dawkę ustalaj wg ChPL.",
+    "**Tabela 1 – uwagi:** klirens kreatyniny wg Cockcrofta–Gaulta podaje się w **ml/min** (nie „ml/min/1,73 m²” – to jednostka eGFR); dawka dabigatranu 75 mg istnieje tylko w USA; „kryteria do rozważenia” EHRA to zalecenia praktyczne, nie ChPL; dla dabigatranu w kolumnie ESC kryteriów „nie podano”. Japońskie dawki rywaroksabanu (15/10 mg, J-ROCKET-AF) nie dotyczą Europy.",
+    "Populacja głównie **azjatycka** (Japonia, Korea) – inna farmakokinetyka; wyniki ostrożnie przenosić na Polskę.",
+    "Drobne błędy oryginału: „OLDR” zamiast „OLRD”, pakiet R to „metafor” (nie „metaphor”), a „R V.1.3.1093” to raczej wersja RStudio."
+  ],
+  "source": {
+    "authors": "Linda P. T. Joosten, Rosanne van Maanen, Carline J. van den Dries, Frans H. Rutten, Arno W. Hoes, Christopher B. Granger, Martin E. W. Hemels, Geert-Jan Geersing, Sander van Doorn",
+    "journal": "Open Heart",
+    "year": 2023,
+    "doi": "10.1136/openhrt-2022-002197",
+    "pmid": "37169490",
+    "pmcid": "PMC10410991",
+    "citation": "Joosten LPT, van Maanen R, van den Dries CJ, Rutten FH, Hoes AW, Granger CB, Hemels MEW, Geersing GJ, van Doorn S. Clinical consequences of off-label reduced dosing of non-vitamin K antagonist oral anticoagulants in patients with atrial fibrillation: a systematic review and meta-analysis. Open Heart. 2023;10(1):e002197."
+  },
+  "license": {
+    "name": "CC BY-NC 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "changes": "Zmiany: tłumaczenie na język polski; tabela 1 przetłumaczona (kryteria rozdzielone średnikami, nazwy leków po polsku); ryciny opisane słownie; pominięcie streszczenia, bibliografii, plików uzupełniających i numerów odnośników; dodanie podsumowania, uwag dla czytelnika, pytań i fiszek."
+  },
+  "keyPoints": [
+    "OLRD (zmniejszona dawka NOAC bez spełnienia kryteriów) dotyczy rzędu 20–30% chorych z AF; w badaniach przeglądu 8,9–53,0%.",
+    "Metaanaliza 7 badań z korektą metodami skłonności (n = 80 725), porównanie OLRD z pełną dawką u chorych bez wskazań do redukcji.",
+    "Udar/zatorowość: HR 1,04 (0,83–1,29); krwawienie: HR 1,10 (0,95–1,29); zgon: HR 1,22 (0,81–1,84) – brak istotnych różnic, ale wszystkie > 1.",
+    "Zmniejszona dawka nie zmniejszała ryzyka krwawienia – a to główny powód, dla którego lekarze ją wybierają.",
+    "Sygnał szkodliwości szczególnie dla apiksabanu (różnice między NOAC: dawkowanie 1 vs 2 × dz., redukcja o 50% vs 25–33%).",
+    "Ograniczenia: głównie populacja azjatycka, dane obserwacyjne, brak analizy osobno dla każdego leku."
+  ],
+  "practice": [
+    "Dawkę NOAC ustalaj według kryteriów z ChPL – nie „na oko” u starszego czy kruchego chorego.",
+    "Apiksaban 2,5 mg 2 × dz. tylko przy ≥ 2 z 3: wiek ≥ 80 lat, masa ciała ≤ 60 kg, kreatynina ≥ 1,5 mg/dl (133 µmol/l) (lub przy CrCl 15–29 ml/min).",
+    "Rywaroksaban 15 mg 1 × dz. przy CrCl 15–49 ml/min; edoksaban 30 mg przy CrCl 15–50 ml/min, masie ≤ 60 kg lub niektórych inhibitorach P-gp; dabigatran 110 mg 2 × dz. przy wieku ≥ 80 lat lub werapamilu.",
+    "Zamiast zmniejszać dawkę „na wszelki wypadek” – zmniejsz modyfikowalne czynniki ryzyka krwawienia (NLPZ, leki przeciwpłytkowe bez wskazań, alkohol, niekontrolowane nadciśnienie).",
+    "Przeglądając leki chorego z AF, sprawdź, czy dawka NOAC nadal odpowiada aktualnej funkcji nerek, masie ciała i wiekowi."
+  ],
+  "safety": [
+    "Zbyt mała dawka NOAC może nie chronić przed udarem, a nie zmniejsza krwawień – to „najgorsze z obu światów”.",
+    "Pamiętaj o interakcjach (np. silne inhibitory P-gp/CYP3A4) i regularnej kontroli czynności nerek u chorych na NOAC.",
+    "NOAC nie stosuje się u chorych z mechaniczną zastawką serca i ciężką/umiarkowaną stenozą mitralną – tam VKA."
+  ],
+  "quiz": [
+    {
+      "q": "Chory z AF: 82 lata, masa ciała 72 kg, kreatynina 1,1 mg/dl. Jaka dawka apiksabanu jest zgodna z ChPL?",
+      "options": [
+        "2,5 mg 2 razy na dobę",
+        "5 mg 2 razy na dobę",
+        "5 mg raz na dobę",
+        "2,5 mg raz na dobę"
+      ],
+      "correct": 1,
+      "explain": "Zmniejszenie do 2,5 mg 2 × dz. wymaga ≥ 2 z 3 kryteriów (wiek ≥ 80 lat, masa ≤ 60 kg, kreatynina ≥ 1,5 mg/dl). Ten chory ma tylko jedno (wiek), więc należy mu się pełna dawka 5 mg 2 × dz."
+    },
+    {
+      "q": "Jaki był łączny HR krwawienia przy OLRD w porównaniu z OLNRD w metaanalizie Joosten i wsp.?",
+      "options": [
+        "0,72 (95% CI 0,58–0,89)",
+        "0,90 (95% CI 0,81–0,99)",
+        "1,10 (95% CI 0,95–1,29)",
+        "1,31 (95% CI 1,05–1,63)"
+      ],
+      "correct": 2,
+      "explain": "HR krwawienia wyniósł 1,10 (95% CI 0,95–1,29) – zmniejszona dawka nie zmniejszała ryzyka krwawienia. HR 1,31 (1,05–1,63) to wynik dla udaru przy OLRD rywaroksabanu z innej, wcześniejszej metaanalizy."
+    },
+    {
+      "q": "Przy jakim klirensie kreatyniny ChPL rywaroksabanu w AF zaleca zmniejszenie dawki z 20 do 15 mg raz na dobę?",
+      "options": [
+        "CrCl 50–80 ml/min",
+        "CrCl 15–49 ml/min",
+        "CrCl 30–59 ml/min",
+        "CrCl < 15 ml/min"
+      ],
+      "correct": 1,
+      "explain": "Wg ChPL (tabela 1) rywaroksaban zmniejsza się do 15 mg raz na dobę przy CrCl 15–49 ml/min; poniżej 15 ml/min lek nie jest zalecany."
+    },
+    {
+      "q": "Którą cechę metodologiczną autorzy uznali za główną mocną stronę swojej metaanalizy?",
+      "options": [
+        "Porównanie OLRD wyłącznie z pełną dawką zgodną z ChPL",
+        "Włączenie wyłącznie badań z randomizacją",
+        "Analizę danych indywidualnych chorych",
+        "Ocenę każdego leku z grupy NOAC osobno"
+      ],
+      "correct": 0,
+      "explain": "Główną mocną stroną było porównanie OLRD tylko z OLNRD (chorzy bez wskazań do redukcji dawki). Badania były obserwacyjne, analiza na poziomie badań, a rozdzielenie według leków okazało się niemożliwe."
+    },
+    {
+      "q": "Który lek z grupy NOAC wymaga redukcji dawki o 25–33% (a nie o 50%) przy spełnieniu kryteriów?",
+      "options": [
+        "Apiksaban",
+        "Edoksaban",
+        "Wszystkie wymagają redukcji o 50%",
+        "Rywaroksaban"
+      ],
+      "correct": 3,
+      "explain": "Redukcja o 50% dotyczy apiksabanu (5 → 2,5 mg) i edoksabanu (60 → 30 mg); o 25–33% – dabigatranu (150 → 110 mg) i rywaroksabanu (20 → 15 mg)."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Co to jest OLRD w leczeniu NOAC?",
+      "back": "Off-label reduced dosing – zmniejszona dawka NOAC u chorego, który nie spełnia kryteriów redukcji dawki (dotyczy ok. 20–30% chorych z AF)."
+    },
+    {
+      "front": "Apiksaban w AF – kryteria redukcji do 2,5 mg 2 × dz.?",
+      "back": "≥ 2 z 3: wiek ≥ 80 lat, masa ciała ≤ 60 kg, kreatynina ≥ 1,5 mg/dl (133 µmol/l); wg ChPL także CrCl 15–29 ml/min."
+    },
+    {
+      "front": "Dabigatran w AF – kiedy 110 mg 2 × dz. (ChPL)?",
+      "back": "Obowiązkowo: wiek ≥ 80 lat lub werapamil. Do rozważenia: wiek 75–80 lat, CrCl 30–50 ml/min, zapalenie żołądka/przełyku, GERD, inne zwiększone ryzyko krwawienia."
+    },
+    {
+      "front": "Rywaroksaban i edoksaban w AF – redukcja dawki (ChPL)?",
+      "back": "Rywaroksaban 20 → 15 mg przy CrCl 15–49 ml/min. Edoksaban 60 → 30 mg przy CrCl 15–50 ml/min, masie ≤ 60 kg lub cyklosporynie, ketokonazolu, dronedaronie, erytromycynie."
+    },
+    {
+      "front": "Wyniki metaanalizy OLRD vs pełna dawka NOAC (Joosten 2023)?",
+      "back": "Udar/zatorowość HR 1,04 (0,83–1,29); krwawienie HR 1,10 (0,95–1,29); zgon HR 1,22 (0,81–1,84) – brak istotnych różnic, krwawień nie ubywa."
+    },
+    {
+      "front": "Czym jest przedział predykcji (PI) w metaanalizie?",
+      "back": "Zakres efektu, jakiego można oczekiwać w przyszłym podobnym badaniu – pokazuje niejednorodność; jest szerszy niż przedział ufności."
+    },
+    {
+      "front": "Co to jest zakłócanie przez wskazanie (confounding by indication)?",
+      "back": "Chorzy dostają leczenie (np. mniejszą dawkę) z powodu cech, które same wpływają na rokowanie; ogranicza się je m.in. metodami skłonności (propensity score)."
+    }
+  ],
+  "gloss": {
+    "TIA": "przemijający napad niedokrwienny mózgu",
+    "CrCl": "klirens kreatyniny (zwykle wg Cockcrofta–Gaulta, ml/min)",
+    "VKA": "antagonista witaminy K (warfaryna, acenokumarol)",
+    "INR": "międzynarodowy współczynnik znormalizowany – kontrola leczenia VKA",
+    "GERD": "choroba refluksowa przełyku",
+    "OLRD": "zmniejszona dawka leku niezgodna z charakterystyką produktu (ang. off-label reduced dosing)",
+    "OLNRD": "niezmniejszona dawka zgodna z charakterystyką produktu (ang. on-label non-reduced dosing)",
+    "PI": "przedział predykcji – zakres efektu oczekiwany w przyszłym podobnym badaniu",
+    "NOS": "skala Newcastle–Ottawa – ocena jakości badań obserwacyjnych",
+    "EHRA": "European Heart Rhythm Association – Europejskie Stowarzyszenie Rytmu Serca",
+    "REML": "metoda ograniczonej największej wiarygodności (ang. restricted maximum likelihood)",
+    "P-gp": "glikoproteina P – białko wypompowujące leki z komórek; jej inhibitory zwiększają stężenie NOAC"
+  },
+  "blocks": [
+    {
+      "t": "h",
+      "pl": "Co już wiadomo na ten temat",
+      "en": "What is already known on this topic"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "Badania po wprowadzeniu leków do obrotu wykazały, że wielu chorych z migotaniem przedsionków otrzymuje zmniejszoną dawkę doustnych antykoagulantów niebędących antagonistami witaminy K (ang. _non-vitamin K antagonist oral anticoagulants_, NOAC) bez wyraźnego wskazania.",
+        "Nie wiadomo jeszcze, w jakim stopniu takie zmniejszanie dawki niezgodne z charakterystyką produktu leczniczego (ang. _off-label reduced dosing_, OLRD) ma skutki kliniczne dla chorych."
+      ],
+      "en": [
+        "Postmarketing studies reported that many patients with atrial fibrillation receive a reduced dose of non-vitamin K antagonist oral anticoagulants (NOACs) without a clear indication.",
+        "To what extent patients experience clinical consequences of such off-label reduced dosing (OLRD) is not yet known."
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Co wnosi to badanie",
+      "en": "What this study adds"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "Inne badania porównywały chorych z OLRD z chorymi leczonymi dawką zgodną z charakterystyką (tj. zarówno zmniejszoną zgodnie z charakterystyką, jak i niezmniejszoną zgodnie z charakterystyką); my porównaliśmy OLRD z niezmniejszoną dawką zgodną z charakterystyką (ang. _on-label non-reduced dosing_, OLNRD), co jest porównaniem klinicznie najistotniejszym.",
+        "Nasz przegląd systematyczny i metaanaliza wykazały, że u chorych z OLRD leków z grupy NOAC w porównaniu z OLNRD nie ma istotnego statystycznie zwiększenia ryzyka udaru mózgu/zatorowości, zmniejszenia ryzyka krwawienia ani różnicy w ryzyku zgonu z jakiejkolwiek przyczyny."
+      ],
+      "en": [
+        "While other studies have compared patients with OLRD to patients with on-label dosing (ie, both on-label reduced and on-label non-reduced), we compared OLRD to on-label non-reduced dosing (OLNRD), which is clinically the most relevant comparison.",
+        "Our systematic review and meta-analysis showed that there is no statistically significant increased risk of stroke/thromboembolism, nor a decreased bleeding risk, nor a difference in risk of all-cause mortality in patients with OLRD of NOACs compared with OLNRD of NOACs."
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Jak to badanie może wpłynąć na badania, praktykę lub politykę zdrowotną",
+      "en": "How this study might affect research, practice or policy"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "Badanie podsumowuje wszystkie badania obserwacyjne dotyczące klinicznych skutków OLRD leków z grupy NOAC i tym samym informuje lekarzy, że to oni – w ścisłym porozumieniu z chorymi – powinni wybierać najlepszy schemat leczenia w konkretnej sytuacji każdego chorego."
+      ],
+      "en": [
+        "This study summarises all observational studies on the clinical outcomes of OLRD of NOACs, thereby informing clinicians that they, in close discussion with their patients, should decide on the best treatment regimen in the specific situation of each patient."
+      ]
+    },
+    {
+      "t": "h",
+      "pl": "Wprowadzenie",
+      "en": "Introduction"
+    },
+    {
+      "t": "p",
+      "pl": "Doustne antykoagulanty mają kluczowe znaczenie w zapobieganiu udarowi mózgu u chorych z migotaniem przedsionków (ang. _atrial fibrillation_, AF). Mimo skuteczności najstarszej formy antykoagulacji – antagonistów witaminy K (ang. _vitamin K antagonists_, VKA) – badania wielokrotnie wykazywały, że w przeszłości chorzy z AF często nie otrzymywali antykoagulantów albo zamiast nich otrzymywali leki przeciwpłytkowe. Takie „niedostateczne stosowanie” antykoagulantów u chorych z AF i dużym ryzykiem udaru sięgało rzędu 50%.",
+      "en": "Oral anticoagulants are of critical value for stroke prevention in atrial fibrillation (AF). Despite the effectiveness of the oldest form of anticoagulation, vitamin K antagonists (VKAs), studies have repeatedly shown that historically patients with AF often do not receive anticoagulants or antiplatelet therapy instead. Such ‘underuse’ of anticoagulants in patients with AF at high risk of stroke was in the order of 50%."
+    },
+    {
+      "t": "p",
+      "pl": "Po wprowadzeniu w 2009 r. doustnych antykoagulantów niebędących antagonistami witaminy K (NOAC) niedostateczne stosowanie antykoagulacji w AF znacznie się zmniejszyło, ponieważ badania z randomizacją wykazały, że NOAC są co najmniej tak skuteczne jak VKA, mają mniej interakcji z lekami i pokarmem oraz ogólnie mniejsze ryzyko poważnych krwawień, zwłaszcza wewnątrzczaszkowych. Ponadto NOAC nie wymagają monitorowania INR – można stosować stałą dawkę. Obecnie u chorych z AF zarejestrowano cztery leki z grupy NOAC i szybko stały się one w wytycznych klinicznymi lekami pierwszego wyboru dla większości chorych z AF.",
+      "en": "With the introduction of non-VKA oral anticoagulants (NOACs) in 2009, underuse of anticoagulants for AF decreased considerably given that randomised trials showed that NOACs are at least as effective as VKAs, have fewer drug and food interactions, and overall a lower risk of serious bleeding, notably intracranial bleeds. Moreover, NOACs do not require INR monitoring; a fixed dose can be used. Currently, four NOACs have been approved for patients with AF, and these agents rapidly became recommended as first-line agents for most AF patients in clinical guidelines."
+    },
+    {
+      "t": "p",
+      "pl": "Choć początkowo zmniejszyło to obawy o „niedostateczne stosowanie” antykoagulantów, pojawiła się nowa pułapka. Dla każdego leku z grupy NOAC oprócz dawki niezmniejszonej dostępna jest dawka zmniejszona dla określonych podgrup chorych. Gromadzone po wprowadzeniu leków do obrotu dane pokazały jednak, że wielu chorych (rzędu 20–30%) otrzymuje zmniejszoną dawkę NOAC bez wyraźnego wskazania – prawdopodobnie po to, by ograniczyć domniemane duże ryzyko krwawienia. Takie tzw. „zmniejszanie dawki niezgodne z charakterystyką produktu” (OLRD) może narażać chorych wymagających doustnej antykoagulacji na niepotrzebne ryzyko powikłań zakrzepowo-zatorowych, podczas gdy oczekiwane zmniejszenie ryzyka krwawienia może być w rzeczywistości pomijalne albo przynajmniej nie uzasadnia OLRD.",
+      "en": "While this initially alleviated the concerns about ‘underuse’ of anticoagulants, a new pitfall has arisen. For each NOAC, besides a non-reduced dose, a reduced dose is available for specified subgroups of patients. However, accrual of postmarketing evidence showed that many patients (in the order of 20%–30%) receive a reduced NOAC dose without any clear indication, likely to mitigate a presumed high risk of bleeding. This so-called ‘off-label reduced dosing’ (OLRD) may put patients in need of oral anticoagulants at unnecessary risk of thromboembolism, while the anticipated attenuation of bleeding risk may in fact be negligible, or at least does not justify this OLRD."
+    },
+    {
+      "t": "p",
+      "pl": "Kliniczne skutki OLRD oceniało kilka przeglądów systematycznych. Badania włączone do tych przeglądów są jednak bardzo niejednorodne, obciążone zakłócaniem (ang. _confounding_) i/lub porównują chorych z OLRD ze wszystkimi chorymi otrzymującymi dawkę zgodną z charakterystyką (tj. zarówno zmniejszoną, jak i niezmniejszoną zgodnie z charakterystyką). Klinicznie istotniejsze jest porównanie OLRD wyłącznie z niezmniejszoną dawką zgodną z charakterystyką (OLNRD). Lekarze zastanawiają się przecież, co się stanie, jeśli zmniejszą dawkę u chorych uważanych za obciążonych dużym ryzykiem krwawienia (to najczęstszy powód wyboru OLRD), którzy jednak formalnie nie spełniają kryteriów zmniejszenia dawki i dlatego powinni otrzymywać niezmniejszoną dawkę NOAC zgodną z charakterystyką.",
+      "en": "Several systematic reviews have evaluated the clinical consequences of such OLRD. However, the included studies in these reviews are highly heterogeneous, suffer from confounding and/or compare patients with OLRD to all patients receiving an on-label dose (ie, both on-label reduced and on-label non-reduced). A more clinically relevant comparison is the comparison of OLRD to on-label non-reduced dosing (OLNRD) only. After all, clinicians wonder what happens if they reduce the dose in patients who are presumed to be at high risk of bleeding (ie, the most common incentive for clinicians to opt for OLRD of NOACs), but who do not formally meet the dose reduction criteria and should, therefore, receive an on-label non-reduced NOAC dose."
+    },
+    {
+      "t": "p",
+      "pl": "Dlatego systematycznie przejrzeliśmy wszystkie badania obserwacyjne, w których podano wyniki kliniczne związane z OLRD leków z grupy NOAC w porównaniu z OLNRD u chorych z AF, i oszacowaliśmy ryzyko udaru mózgu/zatorowości, krwawienia i zgonu z jakiejkolwiek przyczyny, wykonując metaanalizy wyłącznie z badań spełniających wcześniej określone kryteria (aby ograniczyć wpływ zakłócania).",
+      "en": "We; therefore, systematically reviewed all observational studies that report clinical outcomes associated with OLRD of NOACs compared with OLNRD of NOACs in patients with AF and estimated the risk of stroke/thromboembolism, bleeding and all-cause mortality performing meta-analyses only in studies meeting predefined criteria (in order to reduce the impact of confounding)."
+    },
+    {
+      "t": "h",
+      "pl": "Materiał i metody",
+      "en": "Materials and methods"
+    },
+    {
+      "t": "h3",
+      "pl": "Strategia wyszukiwania",
+      "en": "Search strategy"
+    },
+    {
+      "t": "p",
+      "pl": "Przeprowadziliśmy systematyczne wyszukiwanie wszystkich badań obserwacyjnych opisujących wyniki kliniczne związane z OLRD leków z grupy NOAC stosowanych w zapobieganiu udarowi u chorych z AF, od 1 stycznia 2009 r. do 10 lipca 2022 r. Przeszukaliśmy PubMed i Embase hasłami „zmniejszenie dawki” i „NOAC”, z synonimami i hasłami MeSH tam, gdzie to właściwe, bez ograniczeń językowych. Pełna składnia wyszukiwania – w pliku uzupełniającym 1 (online).",
+      "en": "We performed a systematic search to identify all observational studies reporting on clinical outcomes associated with OLRD of NOACs for stroke prevention in AF patients from 1 January 2009 to 10 July 2022. We searched PubMed and Embase using search terms for ‘dose reduction’ and ‘NOAC’, including synonyms and MeSH headings where appropriate, and without language restrictions. For the full search syntax, see online supplemental file 1."
+    },
+    {
+      "t": "h3",
+      "pl": "Definicje i dobór badań",
+      "en": "Definitions and study selection"
+    },
+    {
+      "t": "p",
+      "pl": "OLRD leków z grupy NOAC zdefiniowaliśmy jako stosowanie dawki NOAC mniejszej niż zalecana niezmniejszona dawka zgodna z charakterystyką, przy braku wyraźnego wskazania do zmniejszenia dawki sformułowanego w Charakterystyce Produktu Leczniczego (ChPL; ang. _Summary of Product Characteristics_, SPC), przez Agencję Żywności i Leków (FDA), Europejskie Towarzystwo Kardiologiczne (ESC), Europejskie Stowarzyszenie Rytmu Serca (EHRA), w przełomowych badaniach nad NOAC (zob. tabela 1) lub w innych wytycznych. Ocenianymi wynikami klinicznymi były: udar/zatorowość (zdefiniowane jako udar (niedokrwienny) i/lub przemijający napad niedokrwienny (TIA) i/lub zatorowość), krwawienie (zdefiniowane jako krwawienie (poważne)), hospitalizacja z jakiejkolwiek przyczyny, zgon z jakiejkolwiek przyczyny oraz poważne niepożądane zdarzenia kliniczne (MACE; zdefiniowane jako zgon z przyczyn sercowo-naczyniowych i/lub zawał serca i/lub złożony punkt końcowy chorób sercowo-naczyniowych, np. udar/zatorowość i krwawienie).",
+      "en": "We defined OLRD of NOACs as the use of an NOAC dose lower than the recommended on-label non-reduced NOAC dose in absence of a clear indication for dose reduction as formulated either by the Summary of Product Characteristics (SPC), the Food and Drug administration (FDA), the European Society of Cardiology (ESC), the European Heart Rhythm Association (EHRA), the landmark NOAC trials (see table 1) or other guidelines. Clinical outcomes under consideration were stroke/thromboembolism (defined as (ischaemic) stroke and/or transient ischaemic attack (TIA) and/or thromboembolism), bleeding (defined as (major) bleeding), all-cause hospitalisation, all-cause mortality and major adverse clinical events (MACE) (defined as cardiovascular mortality, and/or myocardial infarction, and/or a composite of cardiovascular diseases, such as stroke/thromboembolism and bleeding)."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 1. Wskazania do zmniejszenia dawki leków z grupy NOAC stosowanych w zapobieganiu udarowi u chorych z migotaniem przedsionków",
+      "head": [
+        "",
+        "Badania nad NOAC",
+        "ChPL (SPC)",
+        "FDA",
+        "Wytyczne ESC",
+        "Wytyczne EHRA"
+      ],
+      "rows": [
+        [
+          "Dabigatran",
+          "RE-LY: 150 mg 2 × dz. – bez zmniejszania dawki w badaniu; 110 mg 2 × dz. – bez zmniejszania dawki w badaniu",
+          "150 mg 2 × dz. → 110 mg 2 × dz.: wiek ≥ 80 lat; stosowanie werapamilu. Rozważ zmniejszenie dawki przy: wieku 75–80 lat; CrCl 30–50 ml/min/1,73 m²; zapaleniu błony śluzowej żołądka/przełyku, GERD; innym zwiększonym ryzyku krwawienia",
+          "150 mg 2 × dz. → 75 mg 2 × dz.: CrCl 15–30 ml/min/1,73 m²; CrCl 30–50 ml/min/1,73 m² + dronedaron lub ketokonazol ogólnoustrojowo",
+          "150 mg 2 × dz. → 110 mg 2 × dz.: kryteriów nie podano",
+          "150 mg 2 × dz. → 110 mg 2 × dz.: wiek ≥ 80 lat; stosowanie werapamilu. Rozważ zmniejszenie dawki przy ≥ 2 kryteriach: wiek ≥ 75 lat; CrCl 30–49 ml/min/1,73 m²; masa ciała ≤ 60 kg; chinidyna, amiodaron, klarytromycyna lub erytromycyna; inne przyczyny zwiększonego ryzyka krwawienia"
+        ],
+        [
+          "Rywaroksaban",
+          "ROCKET-AF: 20 mg 1 × dz. → 15 mg 1 × dz.: CrCl 30–49 ml/min/1,73 m². J-ROCKET-AF: 15 mg 1 × dz. → 10 mg 1 × dz.: CrCl 30–49 ml/min/1,73 m²",
+          "20 mg 1 × dz. → 15 mg 1 × dz.: CrCl 15–49 ml/min/1,73 m²",
+          "20 mg 1 × dz. → 15 mg 1 × dz.: CrCl 15–50 ml/min/1,73 m²",
+          "20 mg 1 × dz. → 15 mg 1 × dz.: CrCl 30–49 ml/min/1,73 m²",
+          "20 mg 1 × dz. → 15 mg 1 × dz.: CrCl 15–49 ml/min/1,73 m². Rozważ zmniejszenie dawki przy ≥ 2 kryteriach: wiek ≥ 75 lat; masa ciała ≤ 60 kg; dronedaron, chinidyna, klarytromycyna, erytromycyna, flukonazol, cyklosporyna, takrolimus; amiodaron przy CrCl < 50 ml/min/1,73 m²; inne przyczyny zwiększonego ryzyka krwawienia"
+        ],
+        [
+          "Apiksaban",
+          "ARISTOTLE: 5 mg 2 × dz. → 2,5 mg 2 × dz.: ≥ 2 kryteria: wiek ≥ 80 lat; kreatynina w surowicy ≥ 1,5 mg/dl (133 µmol/l); masa ciała ≤ 60 kg",
+          "5 mg 2 × dz. → 2,5 mg 2 × dz.: CrCl 15–29 ml/min/1,73 m²; ≥ 2 kryteria: wiek ≥ 80 lat; kreatynina w surowicy ≥ 1,5 mg/dl (133 µmol/l); masa ciała ≤ 60 kg",
+          "5 mg 2 × dz. → 2,5 mg 2 × dz.: jednoczesne stosowanie podwójnych inhibitorów P-gp i CYP3A4; ≥ 2 kryteria: wiek ≥ 80 lat; kreatynina w surowicy ≥ 1,5 mg/dl; masa ciała ≤ 60 kg",
+          "5 mg 2 × dz. → 2,5 mg 2 × dz.: ≥ 2 kryteria: wiek ≥ 80 lat; kreatynina w surowicy ≥ 1,5 mg/dl (133 µmol/l); masa ciała ≤ 60 kg",
+          "5 mg 2 × dz. → 2,5 mg 2 × dz.: CrCl 15–29 ml/min/1,73 m²; ≥ 2 kryteria: wiek ≥ 80 lat; kreatynina w surowicy ≥ 1,5 mg/dl; masa ciała ≤ 60 kg. Rozważ zmniejszenie dawki przy ≥ 2 kryteriach: wiek ≥ 75 lat; masa ciała ≤ 60 kg; amiodaron, diltiazem, dronedaron lub naproksen; inne przyczyny zwiększonego ryzyka krwawienia"
+        ],
+        [
+          "Edoksaban",
+          "ENGAGE AF-TIMI 48: 60 mg 1 × dz. → 30 mg 1 × dz. oraz 30 mg 1 × dz. → 15 mg 1 × dz.: CrCl 30–50 ml/min/1,73 m²; masa ciała ≤ 60 kg; werapamil, chinidyna, dronedaron",
+          "60 mg 1 × dz. → 30 mg 1 × dz.: CrCl 15–50 ml/min/1,73 m²; masa ciała ≤ 60 kg; cyklosporyna, ketokonazol, dronedaron, erytromycyna",
+          "60 mg 1 × dz. → 30 mg 1 × dz.: CrCl 15–50 ml/min/1,73 m²",
+          "60 mg 1 × dz. → 30 mg 1 × dz. oraz 30 mg 1 × dz. → 15 mg 1 × dz.: CrCl 30–50 ml/min/1,73 m²; masa ciała ≤ 60 kg; werapamil, chinidyna, dronedaron",
+          "60 mg 1 × dz. → 30 mg 1 × dz.: CrCl 15–49 ml/min/1,73 m²; masa ciała ≤ 60 kg; dronedaron, klarytromycyna, erytromycyna, itrakonazol, ketokonazol, pozakonazol, worykonazol, cyklosporyna, takrolimus. Rozważ zmniejszenie dawki przy ≥ 2 kryteriach: wiek ≥ 75 lat; amiodaron, chinidyna, werapamil; inne zwiększone ryzyko krwawienia"
+        ]
+      ],
+      "note": "AF – migotanie przedsionków; 2 × dz. – dwa razy na dobę; 1 × dz. – raz na dobę; CrCl – klirens kreatyniny; EHRA – European Heart Rhythm Association; ESC – Europejskie Towarzystwo Kardiologiczne; FDA – Agencja Żywności i Leków (USA); GERD – choroba refluksowa przełyku; NOAC – doustny antykoagulant niebędący antagonistą witaminy K; ChPL (SPC) – Charakterystyka Produktu Leczniczego. Zapis tabeli jak w oryginale (w tym jednostki CrCl – zob. „Czytaj krytycznie”)."
+    },
+    {
+      "t": "p",
+      "pl": "Wybraliśmy wszystkie oryginalne badania obserwacyjne dotyczące zapobiegania udarowi u chorych z AF bez mechanicznej zastawki serca i/lub ciężkiej stenozy mitralnej, opisujące stosowanie któregokolwiek z zarejestrowanych leków z grupy NOAC (tj. dabigatranu, rywaroksabanu, apiksabanu i/lub edoksabanu) i przedstawiające dane o wynikach klinicznych leczenia zmniejszoną dawką NOAC niezgodną z charakterystyką w porównaniu z leczeniem niezmniejszoną dawką zgodną z charakterystyką (tj. zalecaną). Wykluczyliśmy badania obejmujące chorych w wieku poniżej 18 lat lub chorych z żylną chorobą zakrzepowo-zatorową (chyba że można było osobno przeanalizować chorych z AF) oraz badania w wysoce wyselekcjonowanych populacjach (np. chorzy w bardzo określonym wieku, wyłącznie chorzy na nowotwór, ciężką chorobę nerek, otyłość lub COVID-19, chorzy hemodializowani albo po dużej operacji lub zabiegu chirurgicznego leczenia arytmii).",
+      "en": "We selected all original observational studies on stroke prevention in patients with AF without a mechanical heart valve and/or severe mitral valve stenosis, describing the use of any of the registered NOACs (ie, dabigatran, rivaroxaban, apixaban and/or edoxaban), and presenting data on clinical outcomes of treatment with an off-label reduced NOAC dose compared with treatment with the on-label (ie, the recommended) non-reduced NOAC dose. We excluded studies including patients below the age of 18 years or including patients with venous thromboembolism (unless it was possible to analyse AF patients separately), and studies in highly selected patient populations (eg, patients with a highly specific age, only patients with cancer, severe kidney disease, obesity or COVID-19, or those on haemodialysis or after major surgery or arrhythmia surgery)."
+    },
+    {
+      "t": "p",
+      "pl": "Czterech recenzentów (LJ, RvM, CJvdD i SvD) niezależnie, w parach, przesiało wszystkie wybrane artykuły na podstawie tytułu i streszczenia, a wątpliwości rozstrzygało w dyskusji. Spośród wszystkich potencjalnych badań trzech recenzentów (LJ, RvM i SvD) niezależnie, w parach, oceniło pełne teksty pod kątem kwalifikacji, a rozbieżności rozstrzygało w dyskusji. Przyczyny wykluczenia odnotowywano. W każdym włączonym badaniu przejrzano piśmiennictwo w poszukiwaniu dodatkowych istotnych badań.",
+      "en": "Four reviewers (LJ, RvM, CJvdD and SvD) independently screened the total of selected articles based on title and abstract in duplicate and resolved any uncertainties by discussion. Of all potential studies, three reviewers (LJ, RvM and SvD) independently evaluated the full text for eligibility in duplicate and resolved any disagreements by discussion. Reasons for exclusion were recorded. For each included study, the reference list was evaluated for any additional relevant studies."
+    },
+    {
+      "t": "h3",
+      "pl": "Ocena krytyczna i ocena ryzyka błędu systematycznego",
+      "en": "Critical appraisal and risk of bias assessment"
+    },
+    {
+      "t": "p",
+      "pl": "Trzech recenzentów (LJ, RvM i SvD) krytycznie oceniło wszystkie włączone badania i niezależnie, w parach, oceniło ryzyko błędu systematycznego za pomocą skali jakości Newcastle–Ottawa (NOS) dla badań kohortowych, uzupełnionej o punkt dotyczący postępowania z brakującymi danymi (zob. plik uzupełniający 2 online); rozbieżności rozstrzygano w dyskusji.",
+      "en": "Three reviewers (LJ, RvM and SvD) critically appraised all included studies and independently performed a risk of bias assessment in duplicate using the Newcastle-Ottawa quality Scale (NOS) for cohort studies supplemented by an item for handling missing data (see online supplemental file 2), and resolved any disagreements by discussion."
+    },
+    {
+      "t": "h3",
+      "pl": "Wyodrębnianie danych",
+      "en": "Data extraction"
+    },
+    {
+      "t": "p",
+      "pl": "Z każdego włączonego badania trzech recenzentów (LJ, RvM i SvD) wyodrębniło: (1) cechy badania i chorych (zob. plik uzupełniający 3 online), (2) bezwzględną liczbę chorych otrzymujących zmniejszoną dawkę NOAC niezgodną z charakterystyką oraz bezwzględną liczbę chorych otrzymujących niezmniejszoną dawkę zgodną z charakterystyką oraz (3) dokładną definicję każdego wyniku klinicznego (udar/zatorowość, krwawienie, hospitalizacja z jakiejkolwiek przyczyny, zgon z jakiejkolwiek przyczyny i MACE), związane z nim ryzyko względne dla OLRD w porównaniu z OLNRD (jeśli to możliwe – osobno dla dabigatranu, rywaroksabanu, apiksabanu i edoksabanu) oraz metodę korekty na czynniki zakłócające.",
+      "en": "From each included study, three reviewers (LJ, RvM and SvD) extracted (1) study and patient characteristics (see online supplemental file 3), (2) the absolute number of patients receiving an off-label reduced NOAC dose and the absolute number of patients receiving the on-label non-reduced NOAC dose and (3) the exact definition of each clinical outcome (stroke/thromboembolism, bleeding, all-cause hospitalisation, all-cause mortality and MACE), its associated relative risk for OLRD compared with OLNRD (stratified by dabigatran, rivaroxaban, apixaban and edoxaban if possible) and the method used to adjust for confounding."
+    },
+    {
+      "t": "h3",
+      "pl": "Analiza danych",
+      "en": "Data analyses"
+    },
+    {
+      "t": "p",
+      "pl": "Najpierw opisaliśmy wyniki wyszukiwania systematycznego, główne cechy badań i chorych oraz wyniki oceny ryzyka błędu systematycznego. Odsetek chorych z OLRD obliczyliśmy jako liczbę chorych z OLRD w stosunku do łącznej liczby chorych ze wskazaniem do niezmniejszonej dawki NOAC zgodnej z charakterystyką (tj. sumy chorych otrzymujących OLRD i OLNRD).",
+      "en": "First, we described the results of the systematic search, the main study and patient characteristics, and the results of risk of bias assessment. We calculated the percentage of patients with OLRD of NOACs as the number of patients with OLRD relative to the total number of patients with an indication for an on-label non-reduced NOAC dose (ie, the sum of patients receiving OLRD and OLNRD)."
+    },
+    {
+      "t": "p",
+      "pl": "Na koniec, tam gdzie było to możliwe, wykonaliśmy metaanalizę badań spełniających wcześniej określone kryteria. Przede wszystkim badania obserwacyjne są często obciążone zakłócaniem (tj. czynnikami wpływającymi zarówno na stosowanie OLRD, jak i na ryzyko niekorzystnych wyników klinicznych), które zawsze należy uwzględniać w analizach. Chorzy, którzy otrzymują zmniejszoną dawkę bez wyraźnego wskazania, otrzymują ją z jakiegoś powodu. Dlatego do metaanalizy włączano tylko badania, które starały się ograniczyć wpływ tego zakłócania przez wskazanie (ang. _confounding by indication_), stosując metody skłonności (ang. _propensity score_; co najmniej dla płci i wieku) w analizach wszystkich zdefiniowanych wyników klinicznych w odniesieniu do OLRD i podając współczynnik ryzyka (HR) – pod warunkiem, że dodatkowo ryzyko błędu systematycznego w zakresie reprezentatywności kohorty eksponowanej i nieeksponowanej było małe (tj. obie otrzymały gwiazdkę w skali NOS) i że do ustalenia, czy wskazana jest dawka niezmniejszona, czy zmniejszona, stosowano właściwe wytyczne (tj. ChPL, FDA, ESC, EHRA lub przełomowe badanie/badania nad NOAC).",
+      "en": "Finally, where possible, we meta-analysed studies meeting predefined criteria. Foremost, observational studies often suffer from confounding (ie, factors that influence both the use of OLRD and the risk of adverse clinical outcomes) that should always be taken into account in the analyses. Patients who receive a reduced dose without a clear indication do so for a reason. Therefore, only studies that aimed to reduce the impact of this confounding by indication by applying propensity scoring methods (for at least sex and age) in the analyses of all predefined clinical outcomes in relation to OLRD of NOACs and by reporting an HR were included in the meta-analysis, if in addition the risk of bias was low in the representativeness of the exposed and non-exposed cohort (ie, both awarded with a star according to the NOS) and appropriate guidelines (ie, SPC, FDA, ESC, EHRA or landmark NOAC trial(s)) to determine whether a non-reduced or a reduced NOAC dose is indicated were used."
+    },
+    {
+      "t": "p",
+      "pl": "Zakładając niejednorodność badań, zastosowaliśmy metaanalizę z efektami losowymi logarytmowanych HR, z estymacją metodą ograniczonej największej wiarygodności (REML). 95% przedziały ufności (CI) obliczyliśmy metodą Hartunga–Knappa–Sidika–Jonkmana. Niejednorodność między badaniami wyraziliśmy 95% przedziałem predykcji (95% PI). Przedział ten wskazuje zakres występowania danego wyniku klinicznego u chorych otrzymujących zmniejszoną dawkę NOAC niezgodną z charakterystyką, jakiego można oczekiwać w przyszłych badaniach obserwacyjnych o cechach podobnych do badań włączonych do naszego przeglądu.",
+      "en": "Assuming heterogeneity among studies, we applied random effects meta-analysis of the log transformed HRs using restricted maximum likelihood estimation. We calculated 95% CI by using the Hartung-Knapp-Sidik-Jonkman method. Between-study heterogeneity was expressed by the 95% prediction interval (95% PI). This interval indicates the range of occurrence of a specific clinical outcome within patients receiving an off-label reduced NOAC dose that can be expected in future observational studies with similar characteristics as those included in our review."
+    },
+    {
+      "t": "p",
+      "pl": "Analizy wykonaliśmy w programie R w wersji 1.3.1093, z pakietem „metaphor” w wersji 3.4–0.",
+      "en": "We performed analyses in R V.1.3.1093, with the package ‘metaphor’ V.3.4–0."
+    },
+    {
+      "t": "h",
+      "pl": "Wyniki",
+      "en": "Results"
+    },
+    {
+      "t": "h3",
+      "pl": "Wyszukiwanie systematyczne",
+      "en": "Systematic search"
+    },
+    {
+      "t": "p",
+      "pl": "Wyniki wyszukiwania systematycznego przedstawiono na rycinie 1. Wstępne wyszukiwanie w PubMed i Embase dało 10 780 rekordów, z których usunęliśmy 2337 duplikatów. Przesiewanie tytułów i streszczeń pozostałych 8443 rekordów doprowadziło do wyboru 132 rekordów. Po ocenie pełnych tekstów kryteria kwalifikacji spełniło 19 artykułów. Zestawienie badań wykluczonych po ocenie pełnego tekstu, z przyczynami wykluczenia – w pliku uzupełniającym 4 online. Nie znaleziono dodatkowych istotnych badań. Ostatecznie do przeglądu systematycznego włączono 19 badań.",
+      "en": "The results of the systematic search are shown in figure 1. The initial search in PubMed and Embase yielded 10 780 records of which we removed 2337 duplicates. Title and abstract screening of the remaining 8443 records resulted in the selection of 132 records. After assessment of the full text, eligibility criteria were met in 19 articles. For an overview of the excluded studies based on full-text screening, including reason for exclusion, see online supplemental file 4. No additional relevant studies were found. Eventually, 19 studies were included in the current systematic review."
+    },
+    {
+      "t": "p",
+      "pl": "Rycina 1. Schemat przepływu z wynikami wyszukiwania systematycznego (10 780 rekordów → po usunięciu 2337 duplikatów 8443 → 132 do oceny pełnego tekstu → 19 badań włączonych). AF – migotanie przedsionków.",
+      "en": "Figure 1 Flow chart with the results of the systematic search. AF, atrial fibrillation."
+    },
+    {
+      "t": "h3",
+      "pl": "Cechy wszystkich włączonych badań i chorych",
+      "en": "Study and patient characteristics of all included studies"
+    },
+    {
+      "t": "p",
+      "pl": "19 włączonych oryginalnych badań obserwacyjnych, obejmujących 170 394 osoby przyjmujące NOAC, przedstawiało dane z okresu od października 2010 r. do grudnia 2017 r. Większość badań przeprowadzono w krajach azjatyckich (zwłaszcza w Japonii (n = 8) i Korei (n = 4)) oraz w USA (n = 4); dotyczyły rywaroksabanu (n = 7), apiksabanu (n = 7), dabigatranu (n = 4) i edoksabanu (n = 1). Czas obserwacji wynosił od mediany 4,0 miesiąca do mediany 39,3 miesiąca.",
+      "en": "The 19 included original observational studies, involving 170 394 NOAC-users, showed data from October 2010 to December 2017. The majority of the studies were carried out in Asian countries (most notable in Japan (n=8) and Korea (n=4)) and in the USA (n=4), and showed data on rivaroxaban (n=7), apixaban (n=7), dabigatran (n=4) and edoxaban (n=1). Duration of follow-up ranged from a median of 4.0 months to a median of 39.3 months."
+    },
+    {
+      "t": "p",
+      "pl": "Odsetek mężczyzn wynosił od 47,4% do 78,0%; średni wiek badanych populacji – od 67,2 do 78,7 roku. Ogółem najczęściej zgłaszaną chorobą współistniejącą było nadciśnienie tętnicze (od 54,0% do 95,4%). Odsetek chorych z przebytym udarem (niedokrwiennym) (i TIA i/lub zatorowością) wynosił od 5,9% do 49,8%. Odsetek OLRD wynosił od 8,9% do 53,0%. Szczegółowe zestawienie wszystkich wyodrębnionych cech badań i chorych – w pliku uzupełniającym 5 online.",
+      "en": "The percentage of male sex ranged from 47.4% to 78.0%; the mean age of study populations ranged from 67.2 to 78.7 years. Overall, hypertension was the most common reported comorbidity, ranging from 54.0% to 95.4%. The percentage of patients with a history of (ischaemic) stroke (and TIA and/or thromboembolism) ranged from 5.9% to 49.8%. The percentage of OLRD ranged from 8.9% to 53.0%. A detailed overview of all extracted study and patient characteristics can be found in online supplemental file 5."
+    },
+    {
+      "t": "h3",
+      "pl": "Ocena ryzyka błędu systematycznego",
+      "en": "Risk of bias assessment"
+    },
+    {
+      "t": "p",
+      "pl": "Zestawienie oceny ryzyka błędu systematycznego – w pliku uzupełniającym 6 online. Ogólnie wszystkie badania wypadły dobrze w kategoriach doboru, porównywalności i wyników skali NOS, z wyjątkiem wykazania, że badany wynik nie występował na początku badania, oraz wystarczającej kompletności obserwacji kohort. Trzy z 19 badań opisały postępowanie z brakującymi danymi – we wszystkich zastosowano wielokrotną imputację.",
+      "en": "An overview of the risk of bias assessment can be found in online supplemental file 6. In general, all studies scored well on the selection, comparability and outcome category of the NOS, except for demonstrating that the outcome of interest was not present at the start of the study and adequacy of follow-up of the cohorts. Three out of 19 studies reported on the handling of missing data, all using multiple imputation."
+    },
+    {
+      "t": "h3",
+      "pl": "Metaanaliza wyników klinicznych związanych z OLRD leków z grupy NOAC",
+      "en": "Meta-analysis of clinical outcomes associated with OLRD of NOACs"
+    },
+    {
+      "t": "p",
+      "pl": "Wcześniej określone kryteria metaanalizy spełniło siedem badań (n = 80 725) (zob. plik uzupełniający 7 online). Odsetek OLRD w tych badaniach wynosił od 9,6% do 53,0%. Łączny HR związany z OLRD leków z grupy NOAC u chorych z AF wyniósł **1,04 (95% CI 0,83–1,29; 95% PI 0,60–1,79) dla udaru/zatorowości**, **1,10 (95% CI 0,95–1,29; 95% PI 0,81–1,50) dla krwawienia** i **1,22 (95% CI 0,81–1,84; 95% PI 0,55–2,70) dla zgonu z jakiejkolwiek przyczyny** (ryc. 2). Spośród badań spełniających kryteria metaanalizy żadne nie podało danych o hospitalizacji z jakiejkolwiek przyczyny, a tylko dwa – o MACE (HR 1,2 (95% CI 1,05–1,37) i 1,4 (0,94–2,1)).",
+      "en": "Seven studies met the predefined criteria for meta-analysis (n=80 725) (see online supplemental file 7). The percentage of OLRD in these studies ranged from 9.6% to 53.0%. The pooled HR associated with OLRD of NOACs in AF patients was 1.04 (95% CI 0.83 to 1.29; 95% PI 0.60 to 1.79) for stroke/thromboembolism, 1.10 (95% CI 0.95 to 1.29; 95% PI 0.81 to 1.50) for bleeding and 1.22 (95% CI 0.81 to 1.84; 95% PI 0.55 to 2.70) for all-cause mortality (figure 2). Of studies meeting our criteria for meta-analysis no study reported on all-cause hospitalisation, and only two studies reported on MACE, (HR of 1.2 (95% CI 1.05 to 1.37) and 1.4 (0.94 to 2.1)."
+    },
+    {
+      "t": "p",
+      "pl": "Rycina 2. Metaanalizy (wykresy leśne) u chorych z migotaniem przedsionków leczonych zmniejszoną dawką NOAC niezgodną z charakterystyką w porównaniu z niezmniejszoną dawką zgodną z charakterystyką: (A) wynik – udar (niedokrwienny) (i TIA i/lub zatorowość); (B) wynik – krwawienie; (C) wynik – zgon. *Rok = data rozpoczęcia włączania chorych. NOAC – doustny antykoagulant niebędący antagonistą witaminy K; OLRD – zmniejszanie dawki niezgodne z charakterystyką; PI – przedział predykcji; TIA – przemijający napad niedokrwienny.",
+      "en": "Figure 2 Meta-analyses in atrial fibrillation patients with off-label reduced dosing of an NOAC versus on-label non-reduced dosing of an NOAC. (A) With outcome (ischaemic) stroke (and TIA and/or thromboembolism). (B) With outcome bleeding. (C) With outcome mortality. *Year=starting date of inclusion of patients. NOAC, non-vitamin K antagonist oral anticoagulant; OLRD, off-label reduced dosing; PI, prediction interval; TIA, transient ischaemic attack."
+    },
+    {
+      "t": "p",
+      "pl": "Po uwzględnieniu także badań, w których korygowano zakłócanie regresją wieloczynnikową, mogliśmy dołączyć do metaanalizy jedno dodatkowe badanie – nie zmieniło ono naszych wyników (danych nie przedstawiono).",
+      "en": "When also including studies that used multivariate regression to adjust for confounding, we could meta-analyse one additional study that did not change our results (data not shown)."
+    },
+    {
+      "t": "h",
+      "pl": "Omówienie",
+      "en": "Discussion"
+    },
+    {
+      "t": "p",
+      "pl": "W tym przeglądzie systematycznym i metaanalizie badań obserwacyjnych nie stwierdziliśmy u chorych z OLRD w porównaniu z OLNRD leków z grupy NOAC istotnego statystycznie zwiększenia ryzyka udaru/zatorowości, zmniejszenia ryzyka krwawienia ani różnicy w ryzyku zgonu z jakiejkolwiek przyczyny.",
+      "en": "In this systematic review and meta-analysis of observational studies, we found no statistically significant increased risk of stroke/thromboembolism, nor a decreased bleeding risk, nor a difference in risk of all-cause mortality in patients with OLRD compared with OLNRD of NOACs."
+    },
+    {
+      "t": "h3",
+      "pl": "Skutki OLRD leków z grupy NOAC",
+      "en": "The effect of OLRD of NOACs"
+    },
+    {
+      "t": "p",
+      "pl": "Choć wszystkie oszacowania punktowe w naszej metaanalizie leżą powyżej 1, co wskazuje na możliwe działanie szkodliwe, nie można z niej wnioskować, że OLRD leków z grupy NOAC jest ogółem rzeczywiście szkodliwe – nie mówiąc już o tym, że korzystne. Trzeba jednak pamiętać, że leki z grupy NOAC różnią się między sobą. Po pierwsze, stężenia w osoczu mogą być przy niektórych NOAC stabilniejsze niż przy innych ze względu na dawkowanie raz na dobę (rywaroksaban i edoksaban) albo dwa razy na dobę (dabigatran i apiksaban). Po drugie, leki z grupy NOAC różnią się odsetkiem, o jaki należy zmniejszyć dawkę (50% dla apiksabanu i edoksabanu; 25–33% dla dabigatranu i rywaroksabanu).",
+      "en": "Although all point estimates in our meta-analysis lie above 1, indicating a possible harmful effect, it cannot be concluded from our meta-analysis that OLRD of NOACs overall in fact is harmful, not to mention beneficial. However, it should be realised that NOACs differ. First, plasma levels may be more stable for some NOACs than for others due to once daily (rivaroxaban and edoxaban) versus two times daily (dabigatran and apixaban) dosing. Second, NOACs vary in the percentage by which the dose should be reduced (50% for apixaban and edoxaban; 25%–33% for dabigatran and rivaroxaban)."
+    },
+    {
+      "t": "p",
+      "pl": "Wreszcie niektóre NOAC mają szersze kryteria zmniejszenia dawki niż inne, co mogłoby sugerować, że OLNRD leków o szerszych kryteriach jest lepiej dopasowane do indywidualnego chorego, a OLRD tych leków może wyrządzać więcej szkody. Może to tłumaczyć, dlaczego dane w naszym badaniu sugerują szkodliwość OLRD szczególnie w przypadku **apiksabanu** (w badaniach z apiksabanem niemal wszystkie HR dla udaru/zatorowości, krwawienia i zgonu z jakiejkolwiek przyczyny leżą powyżej 1). Nie możemy jednak tego potwierdzić, ponieważ zbyt mało badań spełniało nasze kryteria, by wykonać metaanalizę osobno dla każdego z czterech leków.",
+      "en": "Finally, some NOACs have more extensive dose reduction criteria than others, which might suggest that OLNRD of NOACs with more extensive dose reduction criteria is more tailored to the individual patient and that OLRD of these NOACs might cause more harm. This may explain why data in our study suggest a harmful effect of OLRD specifically for apixaban (of the apixaban studies, almost all HRs for stroke/thromboembolism, bleeding and all-cause mortality are above 1). However, we cannot confirm this, because there were not sufficient studies meeting our inclusion criteria for meta-analysis stratified by the four different NOACs."
+    },
+    {
+      "t": "h3",
+      "pl": "Porównanie z dotychczasowym piśmiennictwem",
+      "en": "Comparison with existing literature"
+    },
+    {
+      "t": "p",
+      "pl": "W niedawnej metaanalizie Caso i wsp. porównali OLRD z dawkowaniem zgodnym z charakterystyką (tj. zarówno zmniejszonym, jak i niezmniejszonym zgodnie z charakterystyką). Wykazali, że OLRD zwiększało ryzyko zgonu z jakiejkolwiek przyczyny (HR 1,28 (95% CI 1,10–1,49)) bez wpływu na poważne krwawienia (HR 1,04 (95% CI 0,90–1,19)).",
+      "en": "In a recent meta-analysis, Caso et al compared OLRD to on-label dosing (ie, both on-label reduced and on-label non-reduced). This showed that OLRD increased the risk of all-cause mortality (HR 1.28 (95% CI 1.10 to 1.49)) with a null effect on major bleeding (HR 1.04 (95% CI 0.90 to 1.19))."
+    },
+    {
+      "t": "p",
+      "pl": "W innej wcześniejszej metaanalizie autorzy również porównywali OLRD – ponownie – z dawkowaniem zgodnym z charakterystyką i stosowali mniej rygorystyczne kryteria włączenia, co pozwoliło włączyć więcej badań i ocenić każdy lek z grupy NOAC osobno. Wykazano, że OLRD rywaroksabanu może zwiększać ryzyko udaru/zatorowości (HR 1,31 (95% CI 1,05–1,63)) w porównaniu z dawkowaniem rywaroksabanu zgodnym z charakterystyką, a OLRD apiksabanu może zwiększać częstość zgonów z jakiejkolwiek przyczyny (HR 1,21 (95% CI 1,05–1,40)) w porównaniu z dawkowaniem apiksabanu zgodnym z charakterystyką. Nie stwierdzono różnic w wynikach przy porównaniu OLRD z dawkowaniem zgodnym z charakterystyką dla dabigatranu i edoksabanu.",
+      "en": "In another previous meta-analysis, the authors also compared OLRD to, again, on-label dosing and used less stringent inclusion criteria, which allowed them to include more studies and examine each NOAC separately. This showed that OLRD of rivaroxaban may increase the risk of stroke/thromboembolism (HR 1.31 (95% CI 1.05 to 1.63)) compared with on-label dosing of rivaroxaban, whereas OLRD of apixaban may increase the incidence of all-cause mortality (HR 1.21 (95% CI 1.05 to 1.40)) compared with on-label dosing of apixaban. They reported no differences in outcomes when comparing OLRD versus on-label dosing of dabigatran and edoxaban."
+    },
+    {
+      "t": "p",
+      "pl": "Trzecia metaanaliza łączyła w analizach cztery leki z grupy NOAC i wykazała u chorych z OLRD w porównaniu z dawkowaniem zgodnym z charakterystyką większe ryzyko udaru/zatorowości systemowej (ryzyko względne (RR) 1,24 (95% CI 1,14–1,35)) bez zmniejszenia ryzyka krwawienia (RR 1,18 (95% CI 0,91–1,53)) oraz większe ryzyko zgonu z jakiejkolwiek przyczyny (RR 1,58 (95% CI 1,25–1,99)). W metaanalizie tej w dużej mierze zabrakło jednak środków zapobiegających zakłócaniu. Ponadto także ona porównywała OLRD z dawkowaniem zgodnym z charakterystyką (tj. zarówno zmniejszonym, jak i niezmniejszonym), a nie – jak my – z OLNRD.",
+      "en": "A third meta-analysis combined the four NOACs in their analyses and showed higher risk of stroke/systemic embolism (risk ratio (RR) 1.24 (95% CI 1.14 to 1.35)) without a reduction in bleeding risk (RR 1.18 (95% CI 0.91 to 1.53)) and a higher risk of all-cause mortality (RR 1.58 (95% CI 1.25 to 1.99)) in patients with OLRD compared with on-label dosing. However, this meta-analysis largely lacked measures to prevent confounding. Moreover, it also compared OLRD to on-label dosing (ie, both on-label reduced and on-label non-reduced) instead of comparing OLRD to OLNRD as we did."
+    },
+    {
+      "t": "p",
+      "pl": "W przeciwieństwie do tych wcześniejszych badań nie stwierdziliśmy zwiększonego ryzyka zgonu z jakiejkolwiek przyczyny u chorych z OLRD. Najbardziej oczywistym wyjaśnieniem może być wybrane przez nas porównanie. Inaczej niż w poprzednich metaanalizach ograniczyliśmy się do badań porównujących OLRD z OLNRD. To porównanie klinicznie najistotniejsze, ponieważ dotyczy grup chorych – bez wskazań do zmniejszenia dawki – u których lekarze najczęściej stają przed dylematem dawkowania.",
+      "en": "In contrast to these previous studies, we did not find an increased risk for all-cause mortality in patients with OLDR. The most obvious explanation could be the comparison we choose. Unlike previous meta-analyses, we restricted our included studies to those comparing OLRD to OLNRD. This is the most clinically relevant comparison, as it represents the patient groups—those without an indication for dose reduction—in whom clinicians face a dosing dilemma most often."
+    },
+    {
+      "t": "h3",
+      "pl": "Mocne strony i ograniczenia",
+      "en": "Strengths and limitations"
+    },
+    {
+      "t": "p",
+      "pl": "Główną mocną stroną naszego badania jest wybór badań porównujących OLRD wyłącznie z OLNRD. Po drugie, staraliśmy się jak najbardziej ograniczyć wpływ zakłócania przez wskazanie, włączając tylko badania spełniające wcześniej określone kryteria, w tym stosowanie metod skłonności. Wreszcie przeprowadziliśmy bardzo obszerne i dokładne wyszukiwanie, co dało dużą liczebność próby.",
+      "en": "This selection of studies comparing OLDR only with OLNRD is the major strength of our study. Second, we tried to minimise the influence of confounding by indication as best as possible by including only studies meeting predefined criteria, including applying propensity scoring methods. Finally, we conducted a very comprehensive and thorough search which resulted in a large sample size."
+    },
+    {
+      "t": "p",
+      "pl": "Ograniczenia naszego badania to: (1) włączenie głównie populacji azjatyckiej, u której wykazano odmienną farmakokinetykę – wyników nie można więc przenosić jeden do jednego np. na populację zachodnią; (2) zbyt mała liczba badań, by w metaanalizie rozdzielić wyniki według leku; (3) ryzyko błędnej klasyfikacji w obrębie badań (np. gdy kardiolog zmienił dawkę NOAC, ale nie odnotowano tego jeszcze w dokumentacji lekarza rodzinnego, z której korzystało badanie) oraz znaczna niejednorodność badań (np. pod względem czasu obserwacji – mediana od 4 do 24 miesięcy w naszych metaanalizach), co jest nieodłącznie związane z korzystaniem z danych z badań obserwacyjnych, oraz (4) prowadzenie analizy na poziomie badań, a nie poszczególnych chorych (nie mieliśmy danych indywidualnych).",
+      "en": "Limitations of our study are: (1) the inclusion of a predominantly Asian population who has shown to have different pharmacokinetics, meaning that our results cannot be generalised on a one-to-one basis to, for example, the Western population; (2) the fact that we could not include enough studies to stratify by NOAC in the meta-analysis; (3) risks of misclassification within studies (eg, when an NOAC dose has been changed by a cardiologist but is not yet recorded in the general practitioner’s file, while the latter has been requested by the study) and significant heterogeneity between studies (eg, in the duration of follow-up (with a median ranging from 4 to 24 months in our meta-analyses)) which is both inherent to using data from observational studies and(4) conducting our research at study level rather than at patient level (as we did not have data on individual patient level)."
+    },
+    {
+      "t": "h3",
+      "pl": "Znaczenie kliniczne i kierunki dalszych badań",
+      "en": "Clinical implications and areas for future research"
+    },
+    {
+      "t": "p",
+      "pl": "Wybór dawki NOAC to przede wszystkim równoważenie ryzyka udaru i ryzyka krwawienia. Nasze wyniki wskazują, że u chorych, którym przepisano NOAC w zmniejszonej dawce niezgodnej z charakterystyką, w porównaniu z chorymi otrzymującymi niezmniejszoną dawkę zgodną z charakterystyką ryzyko udaru może nie być większe, a **ryzyko krwawienia może nie być mniejsze**. Można to uznać za argument za trzymaniem się zaleceń dotyczących dawkowania u większości, jeśli nie u wszystkich chorych. Nasze wyniki mogą jednak również wskazywać, że w szczególnych przypadkach OLRD może nie być szkodliwe. Lekarze, w ścisłym porozumieniu z chorymi, mogą korzystać z naszych wyników przy wyborze schematu leczenia w konkretnej sytuacji każdego chorego. Dalsze badania mogą skupić się na takich sytuacjach i – co być może ważniejsze – na różnicach między lekami z grupy NOAC.",
+      "en": "Choosing an NOAC dose is all about balancing stroke risk against bleeding risk. Our results indicate that the risk of stroke may not be increased while the risk of bleeding may not be decreased in patients that are prescribed OLRD of NOACs compared with patients with OLNRD of NOACs. This may be considered as an argument to adhere to prescription guidelines in most, if not all, patients. However, our results may also indicate that OLRD of NOACs may not be harmful in specific cases. Physicians, in close discussion with their patients, may use our findings to decide on the treatment regimen in the specific situation of each patient. Future research may focus on these situations and, and perhaps more importantly, on differences between NOACs."
+    },
+    {
+      "t": "p",
+      "pl": "Podsumowując: ten przegląd systematyczny i metaanaliza wskazują, że u chorych z OLRD leków z grupy NOAC w porównaniu z chorymi z OLNRD nie ma statystycznie zwiększonego ryzyka udaru/zatorowości, zmniejszenia ryzyka krwawienia ani różnicy w ryzyku zgonu z jakiejkolwiek przyczyny. Dalsze badania mogą skupić się na różnicach między lekami z grupy NOAC.",
+      "en": "In conclusion, this systematic review and meta-analysis shows that there is no statistically increased risk of stroke/thromboembolism, nor a decreased bleeding risk, nor a difference in risk of all-cause mortality in patients with OLRD of NOACs compared with patients with OLNRD of NOACs. Future research may focus on differences between NOACs."
+    }
+  ]
+}
