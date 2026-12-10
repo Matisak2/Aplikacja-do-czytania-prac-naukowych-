@@ -32,10 +32,10 @@
  "longDay": 6,
  "weakFields": [],
  "feedback": {
-  "up": 1,
+  "up": 2,
   "down": 0,
   "easy": 0,
-  "ok": 1,
+  "ok": 2,
   "hard": 0,
   "byField": {
    "endokrynologia": {
@@ -43,7 +43,14 @@
     "down": 0,
     "easy": 0,
     "hard": 0
+   },
+   "chirurgia": {
+    "up": 1,
+    "down": 0,
+    "easy": 0,
+    "hard": 0
    }
   }
- }
+ },
+ "pause": ""
 }
