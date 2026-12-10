@@ -1,0 +1,516 @@
+{
+  "id": "2026-12-15-aki-i-zespol-watrobowo-nerkowy",
+  "date": "2026-12-15",
+  "kind": "podstawy",
+  "domain": "nefrologia",
+  "minutes": 31,
+  "long": false,
+  "lek": true,
+  "title": "Ostre uszkodzenie nerek i zespół wątrobowo-nerkowy u chorych z marskością – rozpoznanie i leczenie",
+  "titleOrig": "Acute Kidney Injury and Hepatorenal Syndrome in Patients with Cirrhosis",
+  "why": "Chory z marskością, wodobrzuszem i rosnącą kreatyniną to klasyka dyżuru na internie i pytań LEK. Ten przegląd porządkuje **nowe kryteria ICA** (HRS-AKI zamiast „HRS typu 1”, bez progu 2,5 mg/dl), pokazuje, **dlaczego kreatynina u marskich kłamie**, jak krok po kroku postępować (odstaw diuretyki i NLPZ, **albumina 1 g/kg przez 2 dni**, szukaj SBZO) i kiedy włączyć **terlipresynę z albuminą**. Krótko i praktycznie – idealne na powtórkę z nefrologii i hepatologii.",
+  "scope": {
+    "full": true,
+    "text": "Pełne tłumaczenie całej pracy (bez bibliografii), z tabelami 1–3 i opisem ryciny. Bez rozdziałów rozwijanych – całość mieści się w dziennym czasie."
+  },
+  "readerNotes": [
+    "**Czasopismo:** Journal of Clinical Medicine (MDPI) – wydawnictwo masowe z szybką recenzją; to przegląd narracyjny czterech autorów (bez systematycznego wyszukiwania). Zalecenia sprawdzaj z wytycznymi EASL (2018, dekompensowana marskość) i ICA-ADQI (2024).",
+    "**Jednostki:** kreatynina w mg/dl – w Polsce zwykle μmol/l (× 88,4): 0,3 mg/dl ≈ 26,5 μmol/l; 1,5 mg/dl ≈ 133 μmol/l; 2,5 mg/dl ≈ 221 μmol/l; 5 mg/dl ≈ 442 μmol/l.",
+    "**Dawkowanie terlipresyny w tekście jest niespójne:** „zwiększ o 2 mg co 6 h, jeśli do 4. dnia sCr nie spadło o 25%”, a zaraz potem „odstaw, jeśli do 4. dnia brak poprawy”. W wytycznych EASL: bolus 1 mg co 4–6 h, przy spadku sCr < 25% po 3 dniach zwiększenie do 2 mg co 4–6 h (lub wlew ciągły 2 mg/d, maks. 12 mg/d); pełna odpowiedź – sCr < 1,5 mg/dl. Sprawdzaj ChPL i lokalne protokoły.",
+    "**Błędy w oryginale:** „noradrenalina 0,5–0,3 mg/h” (prawdopodobnie 0,5–3 mg/h), „effector arteriole” (chodzi o tętniczkę odprowadzającą), „creatine” zamiast „creatinine”, „inne etiologie ATN” zamiast „inne przyczyny AKI”. Tabela 3 wymienia kryterium diurezy, choć tekst mówi, że ICA go nie stosuje (w ICA-AKI 2015 rzeczywiście go nie ma).",
+    "**Albumina po paracentezie:** tekst podaje 4–6 g na litr powyżej 5 l; EASL i AASLD zalecają 6–8 g na każdy usunięty litr (gdy > 5 l). W SBZO: 1,5 g/kg w 1. dniu i 1 g/kg w 3. dniu – zgodnie z wytycznymi.",
+    "**Midodryna** jest w Polsce dostępna w ograniczonym zakresie (głównie import docelowy) – w praktyce alternatywą dla terlipresyny jest noradrenalina na OIT."
+  ],
+  "source": {
+    "authors": "Nazli Begum Ozturk, Ece Janet Dinc, Abhishek Swami, Ahmet Gurakar",
+    "journal": "Journal of Clinical Medicine",
+    "year": 2023,
+    "doi": "10.3390/jcm13010199",
+    "pmid": "38202206",
+    "pmcid": "PMC10779857",
+    "citation": "Ozturk NB, Dinc EJ, Swami A, Gurakar A. Acute Kidney Injury and Hepatorenal Syndrome in Patients with Cirrhosis. J Clin Med. 2023;13(1):199."
+  },
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Zmiany: tłumaczenie na język polski; tabele przetłumaczone i uporządkowane (tabela 1 i 3 – komórki połączone, by mieściły się na telefonie); rycina opisana słownie; pominięcie streszczenia, bibliografii i numerów odnośników; dodanie podsumowania, uwag dla czytelnika, pytań i fiszek."
+  },
+  "keyPoints": [
+    "AKI ma do 50% hospitalizowanych chorych z marskością: ok. 50% – hipowolemia, ok. 30% – przyczyny wewnątrznerkowe (głównie ATN), 15–20% – HRS, < 1% – zanerkowe.",
+    "Kreatynina zawyża GFR w marskości (mniej wytwarzania w wątrobie, sarkopenia, bilirubina, rozcieńczenie) – wzory eGFR też zawyżają, zwłaszcza przy GFR < 40 lub wodobrzuszu.",
+    "ICA: AKI = wzrost sCr o ≥ 0,3 mg/dl w 48 h lub o ≥ 50% w 7 dni; HRS-AKI bez sztywnego progu sCr (dawniej HRS-1: sCr > 2,5 mg/dl w < 2 tyg.).",
+    "Rozpoznanie HRS-AKI: marskość z wodobrzuszem, brak odpowiedzi na 2 dni odstawienia diuretyków i albuminę 1 g/kg, bez wstrząsu, leków nefrotoksycznych, białkomoczu > 500 mg/d, krwinkomoczu > 50/pw i zmian w USG.",
+    "Leczenie: odstaw diuretyki, NSBB, NLPZ; szukaj zakażeń (paracenteza diagnostyczna u każdego z wodobrzuszem); albumina 1 g/kg/d (maks. 100 g) przez 2 dni.",
+    "HRS-AKI: terlipresyna + albumina 20–40 g/d (1. wybór); noradrenalina na OIT; midodryna + oktreotyd – gdy brak obu. Ryzyko obrzęku płuc – odstaw terlipresynę przy SpO₂ < 90%.",
+    "Wazokonstryktory nie poprawiają przeżycia bez przeszczepienia – to pomost; leczeniem ostatecznym jest przeszczepienie wątroby (ew. wątroby i nerki)."
+  ],
+  "practice": [
+    "U chorego z marskością licz zmianę kreatyniny, nie jej wartość: wzrost o 0,3 mg/dl (≈ 27 μmol/l) w 48 h to już AKI, nawet przy „prawidłowym” wyniku.",
+    "Pierwsze kroki przy AKI w marskości: odstaw diuretyki, NSBB, NLPZ i leki nefrotoksyczne, zmniejsz laktulozę przy biegunce, zrób paracentezę diagnostyczną i posiewy, podaj albuminę 1 g/kg przez 2 dni.",
+    "Przy dużej paracentezie (> 5 l) pamiętaj o albuminie; w SBZO – albumina 1,5 g/kg w 1. dniu i 1 g/kg w 3. dniu razem z antybiotykiem.",
+    "Przed terlipresyną zapytaj o chorobę wieńcową, niedokrwienie kończyn i jelit; codziennie oceniaj nawodnienie i saturację (odstaw przy SpO₂ < 90%).",
+    "Chorego z HRS-AKI zgłoś do ośrodka transplantacyjnego – przeszczepienie wątroby jest jedynym leczeniem poprawiającym przeżycie."
+  ],
+  "safety": [
+    "Terlipresyna: niedokrwienie (serce, jelita, kończyny), obrzęk płuc i niewydolność oddechowa – w CONFIRM zgony z niewydolności oddechowej 11% vs 2%, zwłaszcza w ACLF 3. stopnia.",
+    "Nie stosuj terlipresyny przy sCr > 5 mg/dl (≈ 442 μmol/l) – jest nieskuteczna.",
+    "Albumina w nadmiarze → przewodnienie i obrzęk płuc; długotrwałe podawanie albuminy (ATTIRE) nie poprawiło wyników, a zwiększyło AKI i obrzęk płuc.",
+    "Unikaj NLPZ, aminoglikozydów i jodowego kontrastu bez potrzeby u chorych z marskością i wodobrzuszem."
+  ],
+  "quiz": [
+    {
+      "q": "Która przyczyna AKI jest najczęstsza u chorych z marskością wątroby wg przeglądu Ozturk i wsp.?",
+      "options": [
+        "Zespół wątrobowo-nerkowy (HRS-AKI)",
+        "Ostra martwica cewek nerkowych",
+        "Hipoperfuzja z powodu hipowolemii",
+        "Ostre śródmiąższowe zapalenie nerek"
+      ],
+      "correct": 2,
+      "explain": "Hipowolemia (AKI przednerkowe) odpowiada za ok. 50% przypadków, przyczyny wewnątrznerkowe (głównie ATN) za ok. 30%, HRS za 15–20%, a zanerkowe za < 1%."
+    },
+    {
+      "q": "Jak kryteria ICA definiują AKI u chorego z marskością?",
+      "options": [
+        "Wzrost sCr o ≥ 0,3 mg/dl w 48 h lub o ≥ 50% w 7 dni",
+        "sCr > 2,5 mg/dl utrzymujące się krócej niż 2 tygodnie",
+        "Diureza < 0,5 ml/kg/h przez ≥ 6 h przy sCr > 1,5 mg/dl",
+        "sCr > 1,5 mg/dl po 2 dniach podawania albuminy"
+      ],
+      "correct": 0,
+      "explain": "ICA: wzrost sCr o ≥ 0,3 mg/dl w ciągu 48 h lub o ≥ 50% względem wartości wyjściowej w ciągu 7 dni; bez kryterium diurezy. Próg 2,5 mg/dl to dawna definicja HRS-1."
+    },
+    {
+      "q": "Jaką dawkę albuminy podaje się przez 2 dni, by zwiększyć objętość wewnątrznaczyniową u chorego z marskością i AKI?",
+      "options": [
+        "1,5 g/kg mc. w 1. dniu i 1 g/kg mc. w 3. dniu",
+        "20–40 g na dobę razem z terlipresyną",
+        "6–8 g na każdy litr usuniętego płynu",
+        "1 g/kg mc. na dobę, maksymalnie 100 g"
+      ],
+      "correct": 3,
+      "explain": "Do zwiększenia objętości: albumina 1 g/kg mc./d (maks. 100 g) przez 2 dni. 1,5 i 1 g/kg dotyczą SBZO, 20–40 g/d – leczenia z terlipresyną, a dawki na litr – paracentezy."
+    },
+    {
+      "q": "Przy jakiej saturacji należy odstawić terlipresynę u chorego leczonego z powodu HRS-AKI?",
+      "options": [
+        "SpO₂ < 94%",
+        "SpO₂ < 92%",
+        "SpO₂ < 90%",
+        "SpO₂ < 88%"
+      ],
+      "correct": 2,
+      "explain": "Terlipresyna może wywołać obrzęk płuc i niewydolność oddechową; należy monitorować SpO₂ i odstawić lek, gdy SpO₂ < 90%."
+    },
+    {
+      "q": "Co wykazało badanie CONFIRM (terlipresyna vs placebo w HRS-1)?",
+      "options": [
+        "Brak różnic w odzyskaniu czynności nerek i podobne zgony",
+        "Częstsze odzyskanie czynności nerek, ale więcej zgonów z niewydolności oddechowej",
+        "Lepsze przeżycie 28-dniowe bez zwiększenia działań niepożądanych",
+        "Mniej obrzęku płuc dzięki podawaniu leku we wlewie ciągłym"
+      ],
+      "correct": 1,
+      "explain": "CONFIRM (300 chorych): odzyskanie czynności nerek 30% vs 18%, ale zgony z niewydolności oddechowej 11% vs 2%, głównie w ACLF 3. stopnia. Lepsze przeżycie 28-dniowe opisano w innym badaniu (vs noradrenalina)."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Przyczyny AKI w marskości – odsetki?",
+      "back": "Hipowolemia ok. 50%, wewnątrznerkowe (ATN) ok. 30%, HRS 15–20%, zanerkowe < 1%."
+    },
+    {
+      "front": "Dlaczego kreatynina zawyża GFR w marskości?",
+      "back": "Mniej kreatyniny z wątroby, sarkopenia i niedożywienie, interferencja bilirubiny w pomiarze, opóźniony wzrost przy przewodnieniu."
+    },
+    {
+      "front": "Kryteria rozpoznania HRS-AKI (ICA)?",
+      "back": "Marskość + wodobrzusze; AKI wg ICA; brak odpowiedzi po 2 dniach bez diuretyków + albumina 1 g/kg; bez wstrząsu i leków nefrotoksycznych; białkomocz ≤ 500 mg/d, krwinkomocz ≤ 50/pw, prawidłowe USG nerek."
+    },
+    {
+      "front": "HRS-AKI, HRS-AKD, HRS-CKD – czym się różnią?",
+      "back": "HRS-AKI = dawny HRS-1 (kryteria AKI); HRS-AKD: eGFR < 60 przez < 3 mies.; HRS-CKD: eGFR < 60 przez ≥ 3 mies. (AKD i CKD = HRS-NAKI, dawny HRS-2)."
+    },
+    {
+      "front": "Leczenie HRS-AKI – kolejność wazokonstryktorów?",
+      "back": "1) terlipresyna + albumina 20–40 g/d; 2) noradrenalina (OIT, dostęp centralny); 3) midodryna 5–15 mg co 8 h + oktreotyd – gdy brak obu."
+    },
+    {
+      "front": "Albumina w SBZO – dawki?",
+      "back": "1,5 g/kg mc. w 1. dniu i 1 g/kg mc. w 3. dniu, razem z antybiotykiem – mniej uszkodzenia nerek i zgonów."
+    },
+    {
+      "front": "Kiedy terlipresyna jest nieskuteczna lub przeciwwskazana?",
+      "back": "Nieskuteczna przy sCr > 5 mg/dl; przeciwwskazana przy niedokrwieniu wieńcowym, krezkowym lub obwodowym w wywiadzie; odstaw przy SpO₂ < 90%."
+    },
+    {
+      "front": "FeNa w różnicowaniu AKI w marskości?",
+      "back": "Mało przydatne – prawie wszyscy z zaawansowaną marskością mają FeNa < 1%; HRS sugerują FeNa < 0,1% i FeUrea < 21%, ale bez dużej czułości i swoistości."
+    }
+  ],
+  "gloss": {
+    "HRS": "zespół wątrobowo-nerkowy (ang. hepatorenal syndrome)",
+    "HRS-AKI": "zespół wątrobowo-nerkowy z ostrym uszkodzeniem nerek (dawny HRS typu 1)",
+    "HRS-NAKI": "zespół wątrobowo-nerkowy bez ostrego uszkodzenia nerek (dawny HRS typu 2): HRS-AKD i HRS-CKD",
+    "ICA": "International Club of Ascites – międzynarodowe towarzystwo zajmujące się wodobrzuszem",
+    "ATN": "ostra martwica cewek nerkowych (ang. acute tubular necrosis)",
+    "ACLF": "ostra niewydolność wątroby nałożona na przewlekłą (ang. acute-on-chronic liver failure)",
+    "SBZO": "samoistne bakteryjne zapalenie otrzewnej",
+    "FeNa": "frakcyjne wydalanie sodu",
+    "FeUrea": "frakcyjne wydalanie mocznika",
+    "NGAL": "lipokalina związana z żelatynazą neutrofilów – biomarker uszkodzenia cewek",
+    "KIM-1": "cząsteczka uszkodzenia nerek 1 – biomarker uszkodzenia cewki proksymalnej",
+    "TIPS": "przezszyjne wewnątrzwątrobowe zespolenie wrotno-systemowe",
+    "SLK": "jednoczasowe przeszczepienie wątroby i nerki",
+    "RRT": "leczenie nerkozastępcze",
+    "AASLD": "American Association for the Study of Liver Diseases",
+    "EASL": "European Association for the Study of the Liver",
+    "AVP": "wazopresyna argininowa",
+    "sCr": "stężenie kreatyniny w surowicy",
+    "NSBB": "nieselektywne beta-adrenolityki (np. propranolol, karwedilol)",
+    "MAP": "średnie ciśnienie tętnicze"
+  },
+  "blocks": [
+    {
+      "t": "h",
+      "pl": "1. Wprowadzenie",
+      "en": "1. Introduction"
+    },
+    {
+      "t": "p",
+      "pl": "Ostre uszkodzenie nerek (ang. _acute kidney injury_, AKI) jest częste – występuje nawet u 50% hospitalizowanych chorych z marskością wątroby – i wiąże się z dużą chorobowością i śmiertelnością (tabela 1). AKI dzieli się według trzech głównych przyczyn: hipoperfuzja nerek (AKI przednerkowe), często z powodu hipowolemii; wewnątrznerkowe (strukturalne) uszkodzenie nerek; oraz uszkodzenie zanerkowe z powodu mechanicznej przeszkody. U chorych z marskością i AKI hipoperfuzja z powodu hipowolemii odpowiada za około 50% przypadków, przyczyny wewnątrznerkowe – za około 30%, zespół wątrobowo-nerkowy (ang. _hepatorenal syndrome_, HRS) – za 15–20%, a uszkodzenie zanerkowe – za < 1%. HRS to swoista dla marskości przyczyna AKI, wynikająca z hipoperfuzji spowodowanej skurczem naczyń nerkowych. HRS dzieli się na dwie kategorie: HRS-AKI i HRS-przewlekłą chorobę nerek (HRS-CKD). HRS-AKI występuje częściej po zmniejszeniu efektywnej objętości tętniczej (np. przez diuretyki, krwawienie z przewodu pokarmowego, nadmierne dawki laktulozy, paracentezę dużej objętości), przy uogólnionym rozszerzeniu naczyń (sepsa, wstrząs neurogenny) i po lekach powodujących skurcz naczyń wewnątrznerkowych (niesteroidowe leki przeciwzapalne, leki blokujące układ renina–angiotensyna–aldosteron); może jednak wystąpić bez oczywistych czynników ryzyka. Chorzy z wodobrzuszem mają 8-procentowe roczne ryzyko HRS, a HRS ma 1,2% hospitalizowanych chorych z marskością. Rokowanie po rozpoznaniu HRS-AKI jest złe – mediana przeżycia wynosi dwa tygodnie od rozpoznania.",
+      "en": "Acute kidney injury (AKI) is common and can be seen in up to 50% of hospitalized patients with cirrhosis, and is associated with high morbidity and mortality (Table 1). AKI can be categorized into three main causes: renal hypoperfusion (prerenal AKI), often due to hypovolemia; intrinsic/structural kidney injury; and postrenal injury, due to mechanical obstruction. In patients with cirrhosis and AKI, hypoperfusion due to hypovolemia accounts for approximately 50% of the cases, intrinsic causes account for approximately 30%, hepatorenal syndrome (HRS) accounts for 15–20%, and post-renal injury accounts for <1%. HRS is a unique cause of AKI in patients with cirrhosis resulting from hypoperfusion caused by renal vasoconstriction. HRS is classified into two categories: HRS-AKI and HRS-chronic kidney disease (HRS-CKD). HRS-AKI is more commonly seen after a decrease in effective arterial volume (e.g., diuretic-induced, gastrointestinal bleeding, excessive lactulose use, large-volume paracentesis), systemic vasodilation (sepsis, neurogenic shock), and medications causing intrarenal vasoconstriction (nonsteroidal anti-inflammatory drugs, renin–angiotensin–aldosterone system blockers); however, it can also be seen without obvious risk factors. Patients with ascites have an 8% annual risk for HRS, and 1.2% of hospitalized patients with cirrhosis have HRS. The prognosis is poor after the diagnosis of HRS-AKI, with a median survival of two weeks after the diagnosis."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 1. Nowe definicje ICA do rozpoznawania i leczenia AKI u chorych z marskością",
+      "head": [
+        "Zagadnienie",
+        "Definicja"
+      ],
+      "rows": [
+        [
+          "Wyjściowe sCr",
+          "Jako wyjściowe można przyjąć sCr oznaczone w ostatnich trzech miesiącach, jeśli jest dostępne. Gdy w tym czasie jest więcej niż jeden wynik – ten najbliższy dacie przyjęcia do szpitala. U chorych bez wcześniejszego wyniku – sCr przy przyjęciu."
+        ],
+        [
+          "Definicja AKI",
+          "Wzrost sCr o ≥ 0,3 mg/dl (26,5 μmol/l) w ciągu 48 h albo procentowy wzrost sCr o ≥ 50% względem wartości wyjściowej, o którym wiadomo lub można przypuszczać, że nastąpił w ciągu ostatnich siedmiu dni."
+        ],
+        [
+          "Stadia AKI",
+          "Stadium 1: wzrost sCr o ≥ 0,3 mg/dl (26,5 μmol/l) lub wzrost sCr 1,5–2-krotny względem wartości wyjściowej. Stadium 2: wzrost sCr > 2–3-krotny. Stadium 3: wzrost sCr > 3-krotny albo sCr ≥ 4,0 mg/dl (353,6 μmol/l) z ostrym wzrostem o ≥ 0,3 mg/dl (26,5 μmol/l) albo rozpoczęcie leczenia nerkozastępczego."
+        ],
+        [
+          "Przebieg AKI",
+          "Progresja: przejście AKI do wyższego stadium i (lub) potrzeba RRT. Regresja: przejście AKI do niższego stadium."
+        ],
+        [
+          "Odpowiedź na leczenie",
+          "Brak odpowiedzi: brak regresji AKI. Odpowiedź częściowa: regresja stadium AKI ze spadkiem sCr do wartości o ≥ 0,3 mg/dl (26,5 μmol/l) wyższej od wyjściowej. Odpowiedź pełna: powrót sCr do wartości w granicach 0,3 mg/dl (26,5 μmol/l) od wyjściowej."
+        ]
+      ],
+      "note": "AKI – ostre uszkodzenie nerek; RRT – leczenie nerkozastępcze; sCr – stężenie kreatyniny w surowicy. Na podstawie Angeli i wsp. (za zgodą Elsevier – w oryginale)."
+    },
+    {
+      "t": "h",
+      "pl": "2. Ocena czynności nerek u chorych z marskością",
+      "en": "2. Assessment of Kidney Function in Patients with Cirrhosis"
+    },
+    {
+      "t": "p",
+      "pl": "Ocena czynności nerek u chorych z marskością jest trudna. Stężenie kreatyniny w surowicy (sCr) z wielu powodów zawyża wskaźnik filtracji kłębuszkowej (GFR) u tych chorych. Po pierwsze, w marskości upośledzone jest wytwarzanie kreatyniny przez wątrobę (ściślej – jej prekursora, kreatyny). Po drugie, wielu chorych z marskością ma sarkopenię ze wzmożonym katabolizmem białek i niedożywienie białkowo-kaloryczne, co obniża stężenie sCr. Po trzecie, podwyższone stężenie bilirubiny w surowicy może zaburzać pomiar sCr. Ponadto u chorych z przewodnieniem i AKI wzrost kreatyniny może się opóźniać mimo rzeczywistego spadku GFR. eGFR oblicza się na podstawie kreatyniny, cystatyny C lub obu i opiera na stabilnych stężeniach w populacji ogólnej. Cystatyna C to białko o małej masie cząsteczkowej, eliminowane niemal wyłącznie przez filtrację kłębuszkową. U chorych z marskością eGFR oparty na cystatynie C sprawdzał się gorzej niż w populacji ogólnej. Co więcej, wzory na eGFR zawyżają rzeczywisty GFR u chorych z marskością, szczególnie przy GFR < 40 ml/min/1,73 m² lub wodobrzuszu, dlatego należy ich używać ostrożnie.",
+      "en": "Assessment of kidney function in patients with cirrhosis is challenging. Serum creatinine (sCr) overestimates the glomerular filtration rate (GFR) in patients with cirrhosis due to multiple reasons. First, sCr production from the liver is impaired in the setting of cirrhosis. Second, many patients with cirrhosis have sarcopenia with increased protein catabolism and protein-calorie malnutrition, which contributes to reduced levels of sCr. Third, the presence of elevated serum bilirubin can cause inaccurate measurement of sCr. In addition, an increase in creatine can lag in patients with fluid overload and AKI despite a true decrease in GFR. eGFR is calculated using creatine, cystatin C, or both and is based on stable levels in the general population. Cystatin C is a low molecular weight protein that is almost exclusively eliminated by glomerular filtration. In patients with cirrhosis, the performance of eGFR based on cystatin C was lower compared to the general population. Moreover, eGFR equations overestimate true GFR in patients with cirrhosis, in particular in patients with GFR < 40 mL/min/1.73 m² or ascites, and should be used cautiously."
+    },
+    {
+      "t": "h",
+      "pl": "3. Definicja i rozpoznanie zespołu wątrobowo-nerkowego",
+      "en": "3. Definition and Diagnosis of Hepatorenal Syndrome"
+    },
+    {
+      "t": "p",
+      "pl": "Definicję i kryteria rozpoznania HRS w ostatnich latach zmieniło Międzynarodowe Towarzystwo Wodobrzusza (ang. _International Club of Ascites_, ICA) (tabela 2). HRS dzieli się obecnie na dwie grupy: HRS-AKI (dawniej HRS typu 1 lub ostry HRS) i HRS-NAKI (HRS bez AKI, dawniej HRS typu 2 lub przewlekły HRS) (tabela 3). Amerykańskie Towarzystwo Badań nad Chorobami Wątroby (AASLD) również definiuje HRS-AKI wg kryteriów ICA: wzrost sCr o ≥ 0,3 mg/dl w ciągu 48 h lub wzrost sCr ≥ 1,5 raza względem wartości wyjściowej, o którym wiadomo lub można przypuszczać, że nastąpił w ciągu ostatnich 7 dni. HRS-NAKI dzieli się dalej na HRS-ostrą chorobę nerek (HRS-AKD), gdy eGFR < 60 ml/min/1,73 m² utrzymuje się < 3 miesięcy, i HRS-CKD, gdy eGFR < 60 ml/min/1,73 m² utrzymuje się > 3 miesiące.",
+      "en": "The definition and diagnosis of HRS have been revised in recent years by the International Club of Ascites (ICA) (Table 2). HRS is now classified into two groups: HRS-AKI (formerly known as HRS type 1 or acute HRS) and HRS-non-AKI (HRS-NAKI, formerly known as HRS type 2 or chronic HRS) (Table 3). American Association for the Study of Liver Diseases (AASLD) also defines HRS-AKI according to the ICA criteria: an increase in sCr ≥ 0.3 mg/dL within 48 h or an increase in sCr ≥ 1.5 times from baseline sCr that is known or presumed to have occurred within the preceding 7 days. HRS-NAKI is then further divided into HRS-acute kidney disease (HRS-AKD), which is defined when eGFR < 60 mL/min per 1.73 m² for <3 months, and HRS-CKD, which is defined when eGFR < 60 mL/min per 1.73 m² for >3 months."
+    },
+    {
+      "t": "p",
+      "pl": "Według dawnych definicji HRS-1 rozpoznawano przy szybkim pogorszeniu czynności nerek ze wzrostem sCr > 2,5 mg/dl w czasie < 2 tygodni, a HRS-2 – przy bardziej przewlekłym pogarszaniu się czynności nerek. Nowa definicja usuwa próg sCr z kryteriów rozpoznania HRS i pozwala na wcześniejsze rozpoznanie u chorych z prawidłowym sCr, ale obniżoną czynnością nerek – np. u kobiet, osób starszych i chorych z sarkopenią. Ponadto sztywny próg sCr w dawnej definicji, bez uwzględnienia dynamiki zmian, nie odróżniał ostrego uszkodzenia nerek od przewlekłego.",
+      "en": "Formerly used definitions/diagnoses for HRS were made when a rapid reduction in kidney function with an increase in sCr > 2.5 mg/dL was present for <2 weeks for HRS-1 and more chronic deterioration in kidney function for HRS-2. The new definition of HRS eliminates the threshold for sCr for the diagnosis of HRS and allows earlier diagnosis for patients with normal sCr but reduced kidney function, such as women, older patients, and patients with sarcopenia. In addition, a fixed sCr threshold in the former definition of HRS in the absence of dynamic changes does not differentiate acute vs. chronic kidney injury."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 2. Kryteria rozpoznania HRS-AKI u chorych z marskością",
+      "head": [
+        "Kryterium"
+      ],
+      "rows": [
+        [
+          "Rozpoznana marskość i wodobrzusze"
+        ],
+        [
+          "Rozpoznanie AKI wg kryteriów ICA-AKI"
+        ],
+        [
+          "Brak odpowiedzi po 2 kolejnych dniach odstawienia diuretyków i zwiększenia objętości osocza albuminą 1 g/kg mc."
+        ],
+        [
+          "Brak wstrząsu"
+        ],
+        [
+          "Brak obecnego lub niedawnego stosowania leków nefrotoksycznych (NLPZ, aminoglikozydy, jodowe środki kontrastowe itd.)"
+        ],
+        [
+          "Brak makroskopowych cech strukturalnego uszkodzenia nerek*: brak białkomoczu (> 500 mg/dobę), brak mikroskopowego krwinkomoczu (> 50 erytrocytów w polu widzenia przy dużym powiększeniu), prawidłowy obraz nerek w USG"
+        ]
+      ],
+      "note": "* Chorzy spełniający te kryteria nadal mogą mieć uszkodzenie strukturalne, np. cewek. Biomarkery w moczu staną się ważnym elementem dokładniejszego różnicowania HRS i ostrej martwicy cewek. Na podstawie Angeli i wsp. (za zgodą Elsevier – w oryginale)."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 3. Nowa klasyfikacja podtypów HRS",
+      "head": [
+        "Dawna nazwa",
+        "Nowa nazwa",
+        "Definicja"
+      ],
+      "rows": [
+        [
+          "HRS-1*",
+          "HRS-AKI",
+          "(a) Bezwzględny wzrost sCr o ≥ 0,3 mg/dl w ciągu 48 h i (lub) (b) diureza ≤ 0,5 ml/kg mc. przez ≥ 6 h** albo (c) procentowy wzrost sCr o ≥ 50% względem ostatniego ambulatoryjnego wyniku sCr z 3 miesięcy jako wartości wyjściowej"
+        ],
+        [
+          "HRS-2*",
+          "HRS-NAKI: HRS-AKD",
+          "(a) eGFR < 60 ml/min/1,73 m² przez < 3 miesiące bez innych (strukturalnych) przyczyn lub (b) procentowy wzrost sCr o < 50% względem ostatniego ambulatoryjnego wyniku sCr z 3 miesięcy"
+        ],
+        [
+          "HRS-2*",
+          "HRS-NAKI: HRS-CKD",
+          "eGFR < 60 ml/min/1,73 m² przez ≥ 3 miesiące bez innych (strukturalnych) przyczyn"
+        ]
+      ],
+      "note": "* Spełnione wszystkie nowe kryteria ICA rozpoznania HRS. ** Ocena tego parametru wymaga cewnika w pęcherzu moczowym. AKD – ostra choroba nerek; CKD – przewlekła choroba nerek; NAKI – bez ostrego uszkodzenia nerek. Uwaga: kryterium diurezy w tabeli 3 kłóci się z tekstem (rozdz. 5), wg którego kryteria ICA nie uwzględniają diurezy. Na podstawie Angeli i wsp."
+    },
+    {
+      "t": "h",
+      "pl": "4. Patofizjologia zespołu wątrobowo-nerkowego",
+      "en": "4. Pathophysiology of Hepatorenal Syndrome"
+    },
+    {
+      "t": "p",
+      "pl": "„Fizjologia wątrobowo-nerkowa” to skurcz naczyń nerkowych będący próbą zwiększenia perfuzji nerek w odpowiedzi na uogólnione rozszerzenie tętnic i kardiomiopatię związaną z marskością; podsumowuje to rycina 1. Poza zaburzeniami krążenia wykazano, że ogólnoustrojowy stan zapalny zwiększa podatność na HRS. Chorzy z marskością i wodobrzuszem, zwłaszcza opornym, mają największe ryzyko AKI, w szczególności HRS-AKI, z powodu zmian hemodynamicznych wywołanych nadciśnieniem wrotnym. Marskość zwiększa opór wewnątrzwątrobowy (zniekształcenie architektury wątroby przez włóknienie) i paradoksalnie rozszerza naczynia trzewne i obwodowe przez zwiększone wytwarzanie tlenku azotu, prostacyklin, tlenku węgla i endokannabinoidów. We wczesnych stadiach marskości kompensacyjne krążenie hiperkinetyczne początkowo utrzymuje efektywną objętość wewnątrznaczyniową. W miarę postępu marskości krążenie hiperkinetyczne nie wyrównuje już rozszerzenia naczyń trzewnych, co aktywuje układ renina–angiotensyna–aldosteron (RAA), układ współczulny, a w późniejszych stadiach – nieosmotyczne wydzielanie wazopresyny argininowej (AVP), by utrzymać efektywną objętość tętniczą. Te mechanizmy kompensacyjne powodują skurcz naczyń oraz zatrzymywanie sodu i wody w celu przeciwdziałania rozszerzeniu naczyń, co prowadzi do opornego wodobrzusza. Co więcej, te układy naczynioskurczowe (głównie renina i angiotensyna) obkurczają naczynia nerkowe, zmniejszają przepływ krwi przez nerki i prowadzą do ich uszkodzenia. Ponadto mechanizmy te często nie są w stanie utrzymać perfuzji i przyczyniają się do zaburzeń krążenia i pogarszania czynności nerek. Kolejnym mechanizmem jest kardiomiopatia marskościowa – chorzy z marskością mają krążenie hiperkinetyczne ze zwiększonym rzutem serca i zmniejszonym oporem obwodowym oraz średnim ciśnieniem tętniczym. Kardiomiopatia wywołana marskością może występować nawet u 50% chorych z marskością. W miarę pogarszania się czynności serca najpierw pojawia się dysfunkcja skurczowa (uszkodzenie miocytów przez nadmierną aktywność współczulną), a potem rozkurczowa. Zakażenia, takie jak samoistne bakteryjne zapalenie otrzewnej (SBZO; ang. _spontaneous bacterial peritonitis_, SBP), uwalniają czynnik martwicy nowotworów alfa (TNF), który może nasilać kardiomiopatię. Zmniejszony rzut serca istotnie przyczynia się do HRS, bo mniejsza stabilność układu krążenia decyduje o przepływie krwi przez nerki i ich czynności. Co więcej, choć u osób zdrowych mechanizmy kompensacyjne serca mogą utrzymać odpowiednią perfuzję, u chorych z marskością mogą zawodzić z powodu licznych obciążeń, takich jak zakażenia (szczególnie SBZO), krwawienie z przewodu pokarmowego czy leki, w tym beta-adrenolityki, diuretyki i inhibitory konwertazy angiotensyny.",
+      "en": "“Hepatorenal physiology” represents renal vasoconstriction in an attempt to increase renal perfusion due to systemic arterial vasodilation and cirrhosis-associated cardiomyopathy in patients with cirrhosis, summarized in Figure 1. In addition to circulatory dysfunction changes, a systemic inflammatory state has been shown to increase the susceptibility for HRS. Patients with cirrhosis who have ascites, particularly those who have refractory ascites, have the highest risk of AKI, in particular HRS-AKI, due to hemodynamic alterations caused by portal hypertension. Cirrhosis causes increased intrahepatic resistance due to distortions of the liver architecture resulting from fibrosis and a paradoxical splanchnic and systemic vasodilation due to increased production of nitric oxide, prostacyclins, carbon monoxide, and endocannabinoids. Compensatory hyperdynamic circulation initially preserves the effective intravascular volume in the early stages of cirrhosis. As cirrhosis progresses, hyperdynamic circulation cannot compensate for the splanchnic vasodilation and results in the activation of the renin–angiotensin–aldosterone system (RAAS), sympathetic nervous system (SNS), and at later stages, inducing non-osmotic secretion of arginine–vasopressin (AVP) to maintain increased effective arteriolar volume. These compensatory mechanisms cause vasoconstriction and sodium and water retention in an attempt to counteract vasodilation, resulting in refractory ascites. Moreover, these vasoconstrictive systems (mainly renin and angiotensin) cause renal vasoconstriction, decrease renal blood flow, and result in kidney injury. In addition, these mechanisms often cannot compensate to maintain perfusion and contribute to circulatory dysfunction and worsening renal function. Another mechanism is the presence of cirrhotic cardiomyopathy, as patients with cirrhosis are in a state of hyperdynamic circulation with increased cardiac output and decreased peripheral resistance and mean arterial pressure. Cirrhosis-induced cardiomyopathy can be seen in up to 50% of patients with cirrhosis. As cardiac function deteriorates, the first manifestation of systolic dysfunction due to myocyte damage from sympathetic overactivity followed by diastolic dysfunction is seen. Infections such as spontaneous bacterial peritonitis (SBP) release tumor necrosis factor alpha (TNF) that can exacerbate cardiomyopathy. The decreased cardiac output is an important contributor to HRS as reduced stability of the circulatory system determines renal blood flow and function. Moreover, although cardiac compensatory mechanisms may be able to maintain adequate perfusion in healthy individuals, they may not be efficient in patients with cirrhosis due to multiple stressors, including infections, in particular with SBP, gastrointestinal bleeding, or medications including beta blockers, diuretics, and angiotensin-converting enzyme inhibitors."
+    },
+    {
+      "t": "p",
+      "pl": "U chorych z marskością aktywują się układy neurohormonalne, by przeciwdziałać zmniejszeniu efektywnej objętości tętniczej spowodowanemu rozszerzeniem naczyń obwodowych. Układ RAA, układ współczulny i AVP odgrywają tu istotną rolę i przyczyniają się do postępu marskości. Początkowo, mimo zmniejszonego przepływu nerkowego, skurcz tętniczki odprowadzającej (w oryginale „effector”) wywołany przez angiotensynę II i rozkurcz tętniczki doprowadzającej zależny od tlenku azotu utrzymują GFR. Wraz z postępem marskości GFR stopniowo spada z powodu zaburzeń wytwarzania tlenku azotu i dochodzi do niedokrwienia kory nerek, które jest cechą charakterystyczną HRS. Jeśli zmniejszony przepływ nerkowy nie zostanie szybko przywrócony, utrzymujący się skurcz naczyń i niedokrwienie nerek mogą też doprowadzić do ostrej martwicy cewek nerkowych (ang. _acute tubular necrosis_, ATN) – najczęstszej postaci wewnątrznerkowego AKI.",
+      "en": "In patients with cirrhosis, neurohormonal systems are activated to counteract decreased effective arteriolar volume caused by peripheral vasodilation. The RAAS, SNS, and AVP play significant roles as part of these neurohormonal systems and lead to the progression of cirrhosis. Initially, despite decreased renal blood flow, angiotensin II-mediated effector arteriole vasoconstriction and nitric oxide-mediated afferent arteriole vasodilation preserve GFR. With the progression of cirrhosis, GFR progressively declines due to disruptions in nitric oxide production and gives rise to renal cortical ischemia, which is the hallmark of HRS. If the decrease in renal blood flow is not restored in a timely manner, continued vasoconstriction and resulting renal ischemia can also lead to ATN, which is the most common type of intrinsic AKI."
+    },
+    {
+      "t": "p",
+      "pl": "Rycina 1. Patofizjologia zespołu wątrobowo-nerkowego (schemat: nadciśnienie wrotne i rozszerzenie naczyń trzewnych przez NO, CO i inne mediatory → zmniejszenie efektywnej objętości tętniczej → aktywacja układu RAA, współczulnego i AVP → skurcz naczyń nerkowych i spadek GFR; do tego stan zapalny – PAMPs, IL, TNF – i kardiomiopatia marskościowa). Skróty: CO – tlenek węgla, GFR – wskaźnik filtracji kłębuszkowej, IL – interleukina, NO – tlenek azotu, PAMPs – wzorce molekularne związane z patogenami, TNF – czynnik martwicy nowotworów.",
+      "en": "Figure 1 Pathophysiology of hepatorenal syndrome. Abbreviations: CO: carbon monoxide, GFR: glomerular filtration rate, IL: interleukin, NO: nitric oxide, PAMPs: pathogen-associated molecular patterns, TNF: tumor necrosis factor."
+    },
+    {
+      "t": "h",
+      "pl": "5. Diagnostyka ostrego uszkodzenia nerek u chorych z marskością",
+      "en": "5. Diagnostic Workup of Acute Kidney Injury in Patients with Cirrhosis"
+    },
+    {
+      "t": "p",
+      "pl": "HRS-AKI rozpoznaje się u chorych z marskością i wodobrzuszem, a rozpoznanie AKI opiera się na kryteriach ICA-AKI. W przeciwieństwie do kryteriów AKI według KDIGO kryteria ICA nie uwzględniają zmniejszonej diurezy, bo chorzy z marskością mają wyjściowo mniejszą diurezę z powodu nasilonego zatrzymywania sodu i wody, a większość przyjmuje diuretyki. Muszą być spełnione: brak wstrząsu, brak obecnego lub niedawnego stosowania leków nefrotoksycznych, brak białkomoczu (> 500 mg/dobę), brak mikroskopowego krwinkomoczu (> 50 erytrocytów w polu widzenia przy dużym powiększeniu), brak aktywnego osadu w moczu, brak wałeczków leukocytarnych w moczu i prawidłowy obraz nerek w badaniach obrazowych.",
+      "en": "HRS-AKI is diagnosed in the setting of cirrhosis and ascites, and the diagnosis of AKI is based on the ICA-AKI criteria. In contrast to The Kidney Disease: Improving Global Outcomes criteria for AKI, ICA criteria do not consider decreased urinary output as part of the diagnostic criteria for AKI in patients with cirrhosis, as patients with cirrhosis are expected to have lower urine output at baseline due to avid sodium and water retention, and most patients being on diuretics. The absence of shock, no current or recent nephrotoxic drugs use, absence of proteinuria (>500 mg/day), absence of microhematuria (>50 RBCs/per high-power field), absence of active sediments in urine, absence of white blood cell casts in the urine, and normal renal imaging should be present."
+    },
+    {
+      "t": "h3",
+      "pl": "Klasyczne i nowe biomarkery",
+      "en": "Conventional and Emerging Biomarkers"
+    },
+    {
+      "t": "p",
+      "pl": "Klasyczne badania – sCr, diureza, frakcyjne wydalanie sodu (FeNa), frakcyjne wydalanie mocznika (FeUrea) i białkomocz > 500 mg – mają u chorych z marskością mniejszą wartość w określaniu fenotypu AKI niż w populacji ogólnej. FeNa służy zwykle do odróżnienia AKI przednerkowego od wewnątrznerkowego: u chorych bez choroby wątroby FeNa < 1% sugeruje AKI przednerkowe, a > 1% – wewnątrznerkowe. Niemal wszyscy chorzy z zaawansowaną marskością, zwłaszcza z wodobrzuszem, mają jednak nasilone zatrzymywanie sodu i FeNa < 1%, nawet bez AKI lub przy ATN. Ponadto diuretyki mogą sztucznie podwyższać FeNa.",
+      "en": "Conventional tests such as sCr, urine output, fractional excretion of sodium (FeNa), fractional excretion of urea (FeUrea), and proteinuria >500 mg to define the phenotypes of AKI have limited value in patients with cirrhosis compared to the general population. In general, FeNa is used to help differentiate prerenal and intrinsic AKI. FeNa < 1% suggests prerenal AKI, while >1% suggests intrinsic AKI in patients without liver disease. However, almost all patients with advanced cirrhosis, particularly those with ascites, already have avid sodium retention and have FeNa < 1%, even in the absence of AKI or in the setting of ATN. In addition, FeNa may be artificially elevated due to diuretics."
+    },
+    {
+      "t": "p",
+      "pl": "Odróżnienie HRS-AKI od ATN bywa trudne, ale w rozpoznaniu HRS-AKI mogą pomóc FeNa < 0,1%, frakcyjne wydalanie mocznika < 21% i frakcyjne wydalanie albuminy < 44 mg/dl. Trzeba pamiętać, że te punkty odcięcia nie zawsze mają dużą czułość i swoistość. Należy dołożyć wszelkich starań, by wykluczyć AKI przednerkowe próbą zwiększenia objętości wewnątrznaczyniowej i odstawieniem diuretyków. Przyczynę kłębuszkową należy wykluczyć brakiem krwinkomoczu i białkomoczu. W marskości często występuje obniżone stężenie białka w surowicy (upośledzona synteza w wątrobie lub niedożywienie), a próg niefizjologicznego białkomoczu u tych chorych nie został ustalony. Jeśli badanie moczu silnie sugeruje chorobę kłębuszków, do trafnego rozpoznania często potrzebna jest biopsja nerki.",
+      "en": "Differentiating HRS-AKI vs. ATN can be challenging, however FeNa < 0.1%, fractional excretion of urea < 21%, and fractional excretion of albumin < 44 mg/dL may aid in identifying HRS-AKI. It should be noted that these cut-off values do not have high sensitivity or specificity in all cases. All attempts should be made to exclude prerenal AKI by a trial of volume expansion and stopping diuretics. In addition, glomerular etiology should be excluded by the absence of hematuria and proteinuria. Decreased serum protein concentration is commonly seen in cirrhosis due to impaired liver synthetic function and/or malnutrition, and the cut-off value for non-physiologic proteinuria in patients with cirrhosis is not determined. If urine examination raises a high suspicion of a glomerular disease, a renal biopsy is often needed to establish an accurate diagnosis."
+    },
+    {
+      "t": "p",
+      "pl": "Poza standardowymi badaniami krwi i moczu wykazano, że w ATN i HRS-AKI podwyższone są różne biomarkery: lipokalina związana z żelatynazą neutrofilów (NGAL) w moczu, interleukina 18 (IL-18), cząsteczka uszkodzenia nerek 1 (KIM-1), białko wiążące kwasy tłuszczowe typu wątrobowego (L-FABP), czynnik koniczynowy 3 (ang. _trefoil factor 3_) i S-transferaza glutationowa π.",
+      "en": "In addition to standard blood and urine tests, several biomarkers, including urinary neutrophil gelatinase-associated lipocalin (NGAL), interleukin-18 (IL-18), kidney injury molecule 1 (KIM-1), liver-type fatty acid binding protein (L-FABP), trefoil factor 3, and glutathione-S-transferase-π have been shown to be elevated in ATN and HRS-AKI."
+    },
+    {
+      "t": "p",
+      "pl": "NGAL to najlepiej przebadany i najbardziej obiecujący biomarker uszkodzenia cewek w AKI. W badaniach na zwierzętach i u ludzi stężenie NGAL w moczu wyraźnie rosło (w ciągu 2 h) po niedokrwieniu. Badania u ludzi wskazują też, że NGAL w surowicy lub moczu pomaga wykryć AKI we wczesnym stadium w wielu sytuacjach klinicznych, m.in. w sepsie, wstrząsie septycznym i po operacjach kardiochirurgicznych, a także wcześnie rozpoznać AKI u chorych z marskością i odróżnić ATN od HRS. NGAL w moczu był wyższy u chorych z marskością i AKI niż z marskością bez AKI, a wśród chorych z AKI – wyraźnie wyższy w ATN niż w HRS, AKI przednerkowym czy przewlekłej chorobie nerek (PChN). NGAL w moczu może jednak rosnąć w ostrych i przewlekłych stanach zapalnych oraz w PChN. Co więcej, choć NGAL w moczu jest wyraźnie podwyższony w ATN, wartości istotnie nakładają się z HRS i innymi przyczynami AKI (w oryginale: „innymi etiologiami ATN”), szczególnie w przypadku NGAL w surowicy. Ponadto w sepsie wzrasta synteza NGAL w wątrobie.",
+      "en": "NGAL is the most extensively studied and promising biomarker of tubular injury in AKI. In animal and human studies, urinary concentrations of NGAL were observed to be markedly increased (within 2 h) following ischemia. In addition, human studies reported serum or urinary NGAL to be useful for detecting AKI at early stages in multiple clinical conditions, including sepsis, septic shock, and cardiac surgery, and also to identify AKI early in patients with liver cirrhosis and to differentiate ATN from HRS. Urinary NGAL has been shown to be higher in patients with cirrhosis and AKI compared to cirrhosis without AKI, and within those with AKI, it was found to be markedly higher in patients with ATN compared to HRS, prerenal AKI or CKD. However, urinary NGAL can be elevated in acute and chronic inflammation and also in the setting of CKD. Moreover, although urinary NGAL is markedly elevated in ATN, there is a significant overlap when compared to HRS and other etiologies of ATN, particularly with the serum NGAL levels. In addition, liver synthesis of NGAL increases if sepsis is present."
+    },
+    {
+      "t": "p",
+      "pl": "IL-18 to cytokina prozapalna, której ekspresja wzrasta w cewce proksymalnej i która przechodzi do moczu w AKI. U chorych z marskością stężenie IL-18 w moczu było wyższe w ATN niż w innych przyczynach AKI. Podobnie jak dla NGAL w moczu, wartości IL-18 w ATN i AKI innego pochodzenia się nakładają.",
+      "en": "IL-18 is a proinflammatory cytokine that is overexpressed in the proximal tubule and is released into urine during AKI. In patients with cirrhosis, higher urinary IL-18 levels have been shown in patients with ATN compared to other causes of AKI. However, like urine NGAL, there is an overlap between ATN and non-ATN AKI for IL-18."
+    },
+    {
+      "t": "p",
+      "pl": "KIM-1 to białko przezbłonowe, którego ekspresja rośnie w niedokrwiennym uszkodzeniu nerek; jest markerem uszkodzenia cewki proksymalnej. KIM-1 w moczu był podwyższony w ATN, a nie rósł w AKI przednerkowym ani w PChN. U chorych z marskością jego stężenie było wyższe w ATN niż w innych przyczynach AKI. Podobnie jak dla NGAL i IL-18, wartości KIM-1 w ATN i AKI innego pochodzenia istotnie się nakładają.",
+      "en": "KIM-1 is a transmembrane protein that is upregulated during ischemic kidney injury and is a marker for proximal tubular injury. Urinary KIM-1 has been shown to be elevated in patients with ATN compared to no increase in patients with prerenal AKI or CKD. However, in patients with cirrhosis, levels were increased in ATN compared to other causes of AKI. Similar to NGAL and IL-18, significant overlap exists for KIM-1 for patients with ATN compared to non-ATN-AKI."
+    },
+    {
+      "t": "p",
+      "pl": "Badania te mogą wykryć AKI wcześniej niż sCr i są obiecujące, ale nie są powszechnie dostępne i żadne nie jest swoiste. Większość badań porównujących ATN z innymi przyczynami nie miała potwierdzenia histologicznego ATN. Ponadto dla większości biomarkerów wartości w grupach znacznie się nakładają, co ogranicza przydatność tych testów.",
+      "en": "These tests may help identify AKI earlier compared to sCr and are promising; however, they are not widely available, and none of them are specific. The majority of the studies comparing ATN vs. other etiologies lack histological confirmation of ATN. In addition, with the majority of biomarkers, there remains a substantial overlap between the groups, which is a limitation for the tests."
+    },
+    {
+      "t": "h",
+      "pl": "6. Ostre uszkodzenie nerek w ostrej niewydolności wątroby nałożonej na przewlekłą (ACLF)",
+      "en": "6. Acute Kidney Injury in Patients with Acute-on-Chronic Liver Failure"
+    },
+    {
+      "t": "p",
+      "pl": "AKI jest częste u chorych z ostrą niewydolnością wątroby nałożoną na przewlekłą (ang. _acute-on-chronic liver failure_, ACLF) – według badania CANONIC występuje u 69% z nich – i jest jedną z cech definiujących ACLF. Stopień AKI i czynność nerek to najważniejsze czynniki rokownicze w ACLF. Niekontrolowany stan zapalny pogarsza hemodynamikę i nasila uszkodzenie nerek. Głęboki ogólnoustrojowy stan zapalny z wyraźnie podwyższonym stężeniem cytokin częściej występuje w ACLF niż w dekompensacji wątroby bez ACLF. Chorzy z ACLF mają nasilony ogólnoustrojowy stan zapalny, a dysfunkcja nerek korelowała ze stężeniem IL-6, IL-8 i ludzkiej niemerkaptoalbuminy. Ponadto podwyższone stężenie kwasów żółciowych, narastające nadciśnienie wrotne, dysfunkcja serca i wynikająca z niej hipoperfuzja nerek, konieczność stosowania wazopresorów oraz niewydolność innych narządów w ACLF mogą pogarszać czynność nerek.",
+      "en": "AKI is common in patients with acute-on-chronic liver failure (ACLF), and it is reported to be present in 69% of patients with ACLF, according to the CANONIC study, and is one of the defining features of ACLF. In addition, the degree of AKI and renal function are the most important factors in the prognosis of ACLF. Uncontrolled inflammation worsens the hemodynamics and aggravates kidney injury in patients with ACLF. A profound systemic inflammatory state with significantly elevated levels of cytokines is more commonly seen in ACLF compared to non-ALCF hepatic decompensation. Patients with ACLF have higher levels of systemic inflammation, and the presence of renal dysfunction was reported to be correlated with IL-6, IL-8, and human nonmercaptalbumin. Moreover, elevated bile acid levels, worsening portal hypertension, cardiac dysfunction and resulting renal hypoperfusion, requirement for vasopressors, and extrarenal organ failure in ACLF can worsen renal dysfunction."
+    },
+    {
+      "t": "h",
+      "pl": "7. Zapobieganie ostremu uszkodzeniu nerek i HRS-AKI",
+      "en": "7. Prevention of Acute Kidney Injury and Hepatorenal Syndrome-Acute Kidney Injury"
+    },
+    {
+      "t": "p",
+      "pl": "Aby zapobiegać dysfunkcji nerek u chorych z marskością, należy unikać czynników wywołujących AKI i HRS-AKI, takich jak krwawienie z przewodu pokarmowego, zakażenia bakteryjne i paracenteza dużej objętości bez odpowiedniej podaży albuminy. Ważne jest unikanie leków nefrotoksycznych i utrzymanie właściwego stanu nawodnienia. Nefrotoksyczność środków kontrastowych u chorych z marskością jest kwestią sporną. Napięte wodobrzusze może zwiększać ciśnienie śródbrzuszne, podnosić ciśnienie w żyłach nerkowych i prowadzić do AKI. Paracenteza dużej objętości (> 5 l) może nasilać rozszerzenie naczyń i pogarszać czynność nerek. Aby zapobiec zaburzeniom krążenia po paracentezie i hipowolemii, należy podać dożylnie 25% albuminę (4–6 g na każdy litr ponad 5 l usuniętego płynu). U chorych z SBZO razem z antybiotykami należy podać albuminę (1,5 g/kg mc. w 1. dniu i 1 g/kg mc. w 3. dniu), by zmniejszyć częstość uszkodzenia nerek i śmiertelność. Podawanie albuminy w zakażeniach bakteryjnych innych niż SBZO nie zapobiegało SBZO (tak w oryginale) ani nie poprawiało przeżycia chorych z marskością.",
+      "en": "To prevent kidney dysfunction in patients with cirrhosis, precipitating factors for AKI and HRS-AKI, including gastrointestinal bleeding, bacterial infections, and large-volume paracentesis without adequate albumin administration, should be avoided. Avoidance of nephrotoxic medications and maintaining appropriate volume status are important. The nephrotoxicity of contrast agents is controversial in patients with cirrhosis. The presence of tense ascites may increase intra-abdominal pressure, lead to increased renal venous pressure, and may lead to AKI. Large-volume paracentesis (>5 L) can increase vasodilatory state and can lead to worsening kidney function. Intravenous albumin 25% (4–6 g per L beyond 5 L of ascites removed) should be administered to prevent post-paracentesis circulatory dysfunction and hypovolemia. Albumin along with antibiotics should be administered in patients with SBP (1.5 g/kg of body weight daily on day one and 1 g/kg of body weight daily on day three) to reduce the incidence of renal impairment and mortality. It should be noted that administration of albumin in patients with bacterial infections other than SBP has not been shown to prevent SBP or improve survival in patients with cirrhosis."
+    },
+    {
+      "t": "h",
+      "pl": "8. Leczenie ostrego uszkodzenia nerek i HRS-AKI",
+      "en": "8. Management of Acute Kidney Injury and Hepatorenal Syndrome-Acute Kidney Injury"
+    },
+    {
+      "t": "p",
+      "pl": "Po rozpoznaniu AKI należy odstawić leki, które mogą je wywołać lub nasilić. HRS jest rozpoznaniem z wykluczenia, więc HRS-AKI leczy się po wykluczeniu innych przyczyn AKI. Należy niezwłocznie odstawić diuretyki, nieselektywne beta-adrenolityki, leki rozszerzające naczynia i niesteroidowe leki przeciwzapalne (NLPZ). Aminoglikozydy, wankomycyna i amfoterycyna B działają bezpośrednio toksycznie na cewki nerkowe, a antybiotyki beta-laktamowe, inhibitory pompy protonowej, cyprofloksacyna, NLPZ i acyklowir mogą wywołać ostre śródmiąższowe zapalenie nerek i trzeba je stosować ostrożnie. Przy współistniejącej niewydolności innych narządów można rozważyć leczenie na oddziale intensywnej terapii. Jeśli hipowolemia się utrzymuje, można wstrzymać laktulozę lub zmniejszyć jej dawkę. Należy też wykluczyć zakażenia, zwłaszcza SBZO – u wszystkich chorych z marskością i wodobrzuszem przy przyjęciu należy wykonać diagnostyczną paracentezę, bo większość z nich nie ma gorączki ani bólu brzucha wskazujących na SBZO. Trzeba wykluczyć także inne zakażenia: wykonać RTG klatki piersiowej oraz posiewy z dróg oddechowych, krwi i moczu. Przy dużym podejrzeniu zakażenia należy rozpocząć empiryczną antybiotykoterapię.",
+      "en": "Once AKI is diagnosed, medications that can precipitate or worsen AKI should be discontinued. As HRS is a diagnosis of exclusion, HRS-AKI should be treated when other causes of AKI have been excluded. Diuretics, nonselective beta blockers, vasodilators, and nonsteroidal anti-inflammatory drugs (NSAIDS) should be promptly discontinued. Aminoglycosides, vancomycin, and amphotericin B have direct renal tubule toxicity, and beta-lactam antibiotics, proton pump inhibitors, ciprofloxacin, NSAIDs, and acyclovir can cause acute interstitial nephritis and should be used with caution. If patients have other concomitant organ failures, management in an intensive care unit can be considered. If hypovolemia persists, lactulose can be held, or a dose reduction can be considered. In addition, infections, in particular, SBP, should be ruled out, and all patients with cirrhosis and ascites should undergo a diagnostic paracentesis on admission as most patients with cirrhosis do not have fever or abdominal pain to point toward SBP. Other infections should also be excluded, and a chest X-ray with respiratory, blood, and urine cultures should be collected. Empirical antibiotics should be started if there is a high suspicion of infection."
+    },
+    {
+      "t": "p",
+      "pl": "Zwiększenie objętości wewnątrznaczyniowej jest niezbędne w AKI z powodu hipowolemii, a odpowiedź na nie pomaga ustalić przyczynę AKI. Ponieważ AKI przednerkowe z hipowolemii jest najczęstszą przyczyną AKI w marskości, u chorych z hipowolemią lub normowolemią zaleca się uzupełnianie objętości przez 24 lub 48 h. Rodzaj płynów (krystaloidy czy albumina) i tempo ich podawania należy dobrać indywidualnie do stanu nawodnienia i przyczyny AKI. U większości chorych należy podać dożylnie albuminę w dawce 1 g/kg mc. na dobę (maksymalnie 100 g) przez dwa kolejne dni. Stan nawodnienia trzeba optymalizować, by nie pogorszyć czynności nerek i uniknąć przewodnienia, narastania wodobrzusza, niewydolności serca i obrzęku płuc. Ocena nawodnienia u chorych z marskością jest jednak trudna, bo nie ma zwalidowanego narzędzia monitorowania w tej populacji. Należy monitorować diurezę, bo oliguria wiąże się ze złym rokowaniem.",
+      "en": "Volume expansion is essential in patients with AKI due to hypovolemia, and response to volume expansion helps determine the cause of AKI. As prerenal AKI due to hypovolemia is the most common cause of AKI in patients with cirrhosis, a volume expansion for 24 or 48 h is recommended in patients who are hypo- or euvolemic. The type of fluids (crystalloids vs. albumin) and the rate should be individualized according to the patient’s volume status and cause of AKI. Intravenous albumin at the dose of 1 g/kg of body weight daily (maximum 100 g) should be given for two consecutive days for volume expansion in most patients. Volume status should be optimized to prevent worsening renal function and to avoid fluid overload, worsening ascites, heart failure, and pulmonary edema. However, assessing volume status in patients with cirrhosis is also challenging as there is no validated monitoring tool in this patient population. Urine output should be monitored as oliguria is associated with poor prognosis."
+    },
+    {
+      "t": "p",
+      "pl": "HRS jest potencjalnie odwracalny dzięki lekom obkurczającym naczynia i przeszczepieniu wątroby (ang. _liver transplantation_, LT). Kandydatami do leczenia wazokonstrykcyjnego są chorzy z AKI w stadium 2 lub 3 spełniający kryteria HRS-AKI. Zarówno wytyczne AASLD, jak i Europejskiego Towarzystwa Badań nad Wątrobą (EASL) zalecają terlipresynę z albuminą jako leczenie pierwszego wyboru HRS, a LT jest najlepszą opcją terapeutyczną niezależnie od odpowiedzi na leczenie zachowawcze. Podstawą leczenia HRS-AKI jest poprawa przepływu nerkowego przez zwiększenie efektywnej objętości krążącej za pomocą albuminy i ogólnoustrojowych wazokonstryktorów, które przeciwdziałają rozszerzeniu tętnic i naczyń trzewnych. W wielu badaniach stopień wzrostu średniego ciśnienia tętniczego korelował z poprawą czynności nerek. Trzeba jednak pamiętać, że wazokonstryktory nie poprawiają przeżycia odległego i należy je traktować nie jako wyleczenie, lecz jako pomost do przeszczepienia.",
+      "en": "HRS is potentially reversible by vasoconstrictor medications and liver transplantation (LT). Patients with stage 2 or 3 AKI meeting the criteria for HRS-AKI are candidates for vasoconstrictive therapy. Both AASLD and the European Association for the Study of Liver guidelines recommend terlipressin plus albumin as the first-line treatment for HRS, and LT is the best therapeutic option for patients with HRS, independent of the response to the medical therapy. The mainstay of the treatment of HRS-AKI is to improve renal blood flow by increasing effective circulation volume through the use of albumin and systemic vasoconstrictors to counteract arterial and splanchnic vasodilation. Multiple studies noted that the degree of improvement in mean arterial pressure is correlated with improvement in renal function. However, it should be noted that the use of vasoconstrictors has not been shown to improve long-term survival and should not be considered as a cure but rather as a bridge to transplantation."
+    },
+    {
+      "t": "h3",
+      "pl": "8.1. Terlipresyna",
+      "en": "8.1. Terlipressin"
+    },
+    {
+      "t": "p",
+      "pl": "Terlipresyna – analog działający na receptory wazopresynowe V1A w mięśniówce gładkiej naczyń – jest uznawana za lek pierwszego wyboru w HRS-AKI; działa głównie jako wazokonstryktor naczyń trzewnych i obniża ciśnienie wrotne i wewnątrzwątrobowe. W Europie terlipresyna jest dostępna i stosowana w leczeniu HRS od ponad 20 lat, ale w Stanach Zjednoczonych FDA zatwierdziła ją do leczenia HRS dopiero we wrześniu 2022 r. Można ją podawać we wlewie ciągłym lub w bolusach z podobną skutecznością, ale wlew ciągły powoduje mniej działań niepożądanych, bo wymaga mniejszych dawek. Ponadto wlew ciągły przy mniejszej dawce zapewnia trwałe obniżenie ciśnienia wrotnego w porównaniu z bolusami. W USA terlipresyna jest zatwierdzona tylko do podawania w bolusach. Można ją podawać przez wkłucie obwodowe i nie wymaga ciągłego monitorowania EKG. Leczenie można zacząć od bolusów 0,1–1 mg co 4–6 h. W zależności od odpowiedzi dawkę początkową można zwiększyć, utrzymać lub lek odstawić. Jeśli po trzech dniach leczenia sCr zmniejszyło się o ≥ 25%, dawkę należy utrzymać do uzyskania sCr < 1,5 mg/dl albo do 14 dni przy odpowiedzi częściowej lub jej braku. Odpowiedź częściową definiuje się jako poprawę sCr o > 50% bez osiągnięcia sCr < 1,5 mg/dl. Jeśli do 4. dnia sCr nie zmniejszyło się o 25%, dawkę terlipresyny można zwiększyć o 2 mg co 6 h. Jeśli do 4. dnia nie ma żadnej poprawy sCr, terlipresynę należy trwale odstawić.",
+      "en": "Terlipressin, a vasopressin 1A receptor analog on vascular smooth muscle cells, is considered a first-line agent for HRS-AKI and primarily acts as a splanchnic vasoconstrictor and decreases portal and intrahepatic pressures. Terlipressin has been available in Europe for more than 20 years and used for the treatment of HRS; however, it was approved in the United States of America (USA) by the Food and Drug Administration for the treatment of HRS in September 2022. Terlipressin can be administered as a continuous infusion or as a bolus with similar efficacy; however, adverse effects have been shown to be lower with continuous infusion due to lower doses needed. In addition, continuous infusions have been reported to lead to sustained suppression of portal pressure with a lower dose compared to bolus therapy. In the USA, terlipressin is only approved for bolus administrations. It can be administered through a peripheral intravenous line and does not require continuous cardiac monitoring. Terlipressin can be started as an initial bolus with 0.1–1 mg every 4–6 h. According to the response to treatment, the initial dose can be increased, maintained, or discontinued. After three days of treatment, if sCr has decreased by 25% or more, the treatment dosing should be maintained until sCr < 1.5 mg/dL or up to 14 days if partial or non-response. Partial response is defined as >50% sCr improvement without sCr < 1.5 mg/dL. If sCr has not improved by 25% by day four, the terlipressin dose can be increased by 2 mg every 6 h. If there is no improvement in sCr by day four, terlipressin should be permanently discontinued."
+    },
+    {
+      "t": "p",
+      "pl": "W badaniu CONFIRM (wieloośrodkowe, z randomizacją, kontrolowane placebo badanie z podwójnie ślepą próbą, potwierdzające skuteczność i bezpieczeństwo terlipresyny u chorych z HRS typu 1) – największym badaniu terlipresyny w Ameryce Północnej, obejmującym 300 chorych z marskością i HRS-1 – terlipresyna w porównaniu z placebo poprawiała odzyskanie czynności nerek (30% vs 18%), ale wiązała się też z częstszymi zgonami z powodu niewydolności oddechowej (11% vs 2%), głównie u chorych z ACLF 3. stopnia. Wadą badania było przyjęcie sCr > 2,25 mg/dl jako kryterium HRS-1. W innym badaniu z randomizacją, w którym stosowano kryteria HRS-AKI i porównano terlipresynę z noradrenaliną u chorych z ACLF i HRS-AKI, terlipresyna wiązała się z częstszym ustąpieniem HRS, mniejszą potrzebą leczenia nerkozastępczego (ang. _renal replacement therapy_, RRT) i lepszym przeżyciem 28-dniowym. We wcześniejszych badaniach z randomizacją porównujących terlipresynę z placebo (z albuminą) HRS-1 ustępował w 36–55% przypadków.",
+      "en": "CONFIRM (a multicenter, randomized, placebo-controlled, double-blind study to confirm efficacy and safety of terlipressin in subjects with hepatorenal syndrome type 1) trial, the largest North American trial of terlipressin, involving 300 patients with cirrhosis and HRS-1, compared terlipressin and placebo reported that terlipressin improved kidney recovery in 30% vs. 18% compared to placebo, however it was also associated with increased death due to respiratory failure, 11% vs. 2% compared to placebo, mainly in patients with grade 3 ACLF. One of the drawbacks was that the trial used sCr > 2.25 mg/dL to define HRS-1. Another RCT conducted using the HRS-AKI diagnostic criteria compared terlipressin and norepinephrine in patients with ACLF and HRS-AKI reported that terlipressin was associated with improved HRS reversal, need for RRT, and improved 28-day survival. Reversal rates for HRS-1 were reported to be 36–55% in previously published RCTs comparing terlipressin and placebo with albumin."
+    },
+    {
+      "t": "p",
+      "pl": "Razem z terlipresyną należy podawać albuminę w dawce 20–40 g/dobę. Rola albuminy polega nie tylko na działaniu onkotycznym (zwiększenie objętości wewnątrznaczyniowej), lecz także na działaniu pozaonkotycznym – przeciwutleniającym, immunomodulującym i ochronnym dla śródbłonka. Nie zaleca się długotrwałego podawania albuminy ani w szpitalu, ani ambulatoryjnie. W badaniu ATTIRE (Albumin to Prevent Infection in Chronic Liver Failure) podawanie albuminy dożylnie hospitalizowanym chorym do stężenia > 3 g/dl nie poprawiło wyników, a zwiększyło ryzyko AKI i obrzęku płuc.",
+      "en": "Albumin should be concurrently administered with terlipressin at a dose of 20–40 g/daily. The role of albumin, in addition to its oncotic property resulting in volume expansion, is also in its non-oncotic properties such as antioxidant, immunomodulating and endothelium protective functions. Long-term use of albumin in both inpatient and outpatient settings is not recommended. The ATTIRE (Albumin to Prevent Infection in Chronic Liver Failure) trial involving IV albumin administration in hospitalized patients targeting albumin >3 g/dL showed that it did not improve outcomes; however, it increased the risks of AKI and pulmonary edema."
+    },
+    {
+      "t": "p",
+      "pl": "Terlipresyna z albuminą jest w HRS skuteczniejsza niż sama terlipresyna. Dużą częstość odpowiedzi na terlipresynę obserwowano u chorych z sCr < 5 mg/dl, wyjściową bilirubiną < 10 mg/dl, niższym stopniem ACLF i trwałym wzrostem średniego ciśnienia tętniczego (MAP) o 5–10 mm Hg w trakcie leczenia. Nie zaleca się terlipresyny przy sCr > 5 mg/dl, bo jest wtedy nieskuteczna. Odstawienie terlipresyny jest konieczne u 4–22% chorych. Jako wazokonstryktor terlipresyna może wywołać niedokrwienie wieńcowe, trzewne lub kończyn i jest przeciwwskazana u chorych z niedokrwieniem wieńcowym, krezkowym lub obwodowym w wywiadzie. Może też zwiększać częstość niewydolności oddechowej z powodu obrzęku płuc. Codziennie trzeba starannie oceniać stan nawodnienia (hipoksja, poszerzenie żył szyjnych, zastój w krążeniu płucnym na RTG klatki piersiowej, podwyższone ciśnienie skurczowe w prawej komorze w echokardiografii), zwłaszcza przy jednoczesnym podawaniu albuminy. Należy monitorować SpO₂ i odstawić terlipresynę, jeśli SpO₂ < 90%.",
+      "en": "Administration of terlipressin and albumin is more effective in HRS than terlipressin alone. High rates of response to terlipressin have been reported in patients with sCr < 5 mg/dL, baseline bilirubin < 10 mg/dL, lower stage of ACLF, and sustained increase in mean arterial pressure (MAP) by 5–10 mm Hg with treatment. Terlipressin is not recommended in patients with sCR > 5 mg/dL as it is reported to be ineffective. Discontinuation of terlipressin is needed in 4–22% of patients. As terlipressin is a vasoconstrictor, it can cause coronary, splanchnic, or peripheral extremity ischemia and is contraindicated in patients with a history of coronary, mesenteric, and peripheral ischemia. Terlipressin can also lead to an increased incidence of respiratory failure due to pulmonary edema. Daily volume status should be carefully assessed (hypoxia, jugular venous distention, pulmonary vascular congestion on chest radiography, elevated right ventricular systolic pressure on echocardiography), especially in the setting of concurrent albumin administration. SpO2 should be monitored, and terlipressin should be discontinued if SpO2 < 90%."
+    },
+    {
+      "t": "h3",
+      "pl": "8.2. Noradrenalina",
+      "en": "8.2. Norepinephrine"
+    },
+    {
+      "t": "p",
+      "pl": "Noradrenalinę stosuje się, gdy terlipresyna jest niedostępna. Podaje się ją we wlewie ciągłym, zwykle na oddziale intensywnej terapii, dążąc do wzrostu MAP o ≥ 10 mm Hg lub zwiększenia diurezy o > 200 ml w ciągu 4 h. Danych porównujących skuteczność noradrenaliny i terlipresyny jest mało, ale w dwóch kontrolowanych badaniach klinicznych wydawały się równie skuteczne. Noradrenalina wymaga jednak wlewu ciągłego na oddziale intensywnej terapii i dostępu do żyły centralnej. W badaniu z randomizacją porównującym terlipresynę z noradrenaliną u 46 chorych z HRS-1 stężenie kreatyniny < 1,5 mg/dl uzyskano odpowiednio u 39,1% i 43,4%. W metaanalizie obejmującej 778 chorych noradrenalina 0,5–0,3 mg/h (tak w oryginale) nie była gorsza od terlipresyny. Noradrenalina może wywoływać tachyarytmie – w badaniach u 10% chorych trzeba było ją z tego powodu odstawić.",
+      "en": "Norepinephrine is preferred when terlipressin is not available. Norepinephrine can be used as a continuous intravenous infusion and is usually used in an intensive care setting with the goal of achieving an increase in MAP of 10 mm Hg or higher or an increase in urine output of >200 mL in 4 h. Data regarding the effectiveness of norepinephrine compared to terlipressin are scarce; however, they appear to be equally effective in two controlled clinical trials. However, norepinephrine requires continuous infusion in an intensive care unit setting and requires central venous access. An RCT comparing terlipressin vs. norepinephrine in 46 patients with HRS-1 reported that the rate of achieving Cr < 1.5 mg/dL was 39.1% vs. 43.4%. In a meta-analysis involving 778 patients, norepinephrine 0.5–0.3 mg/h was non-inferior to terlipressin. Norepinephrine can cause tachyarrhythmia, with 10% of the patients requiring discontinuation in studies."
+    },
+    {
+      "t": "h3",
+      "pl": "8.3. Midodryna i oktreotyd",
+      "en": "8.3. Midodrine and Octreotide"
+    },
+    {
+      "t": "p",
+      "pl": "Jeśli niedostępna jest ani terlipresyna, ani noradrenalina, można spróbować midodryny z oktreotydem. Midodryna, agonista receptorów α1, to doustny wazokonstryktor, który w leczeniu HRS można łączyć z oktreotydem (analogiem somatostatyny) podawanym podskórnie lub dożylnie. Midodrynę można podawać w dawce 5–15 mg co 8 h z oktreotydem (100–200 μg co 8 h podskórnie lub 50 μg na godzinę dożylnie). Połączenie midodryny z oktreotydem słabo obkurcza naczynia, a liczne doniesienia i metaanalizy badań z randomizacją wykazały, że w odwracaniu HRS-AKI jest gorsze od terlipresyny. Dlatego oktreotyd z midodryną należy stosować tylko wtedy, gdy terlipresyna jest niedostępna.",
+      "en": "If neither terlipressin nor norepinephrine is available, a trial of midodrine and octreotide can be used. Midodrine, an a1-agonist, is an orally available vasoconstrictor and can be used in combination with octreotide, a somatostatin analog, subcutaneously or intravenously for the treatment of HRS. Midodrine can be given 5 to 15 mg every 8 h with octreotide (100 to 200 μg every 8 h subcutaneously or 50 μg every hour intravenously). The combination of midodrine and octreotide has a weak vasoconstrictive effect, and multiple reports and meta-analyses of RCTs showed inferiority to terlipressin in the reversal of HRS-AKI. As a result, octreotide and midodrine should only be used when terlipressin is unavailable."
+    },
+    {
+      "t": "h",
+      "pl": "9. Przezszyjne wewnątrzwątrobowe zespolenie wrotno-systemowe (TIPS)",
+      "en": "9. Transjugular Intrahepatic Portosystemic Shunt"
+    },
+    {
+      "t": "p",
+      "pl": "Przezszyjne wewnątrzwątrobowe zespolenie wrotno-systemowe (ang. _transjugular intrahepatic portosystemic shunt_, TIPS) może poprawiać czynność nerek przez obniżenie ciśnienia wrotnego, redystrybucję objętości krwi i zwiększenie rzutu serca, ale dane są niewystarczające, by zalecać TIPS w HRS-AKI – obejmują mało chorych, a badania nie miały grupy kontrolnej. W metaanalizie 128 chorych leczonych TIPS z powodu HRS-AKI zespolenie odwracało HRS-AKI z poprawą u 93% chorych, ale nie było grupy kontrolnej, populacja była niejednorodna, a śmiertelność – duża. Ponadto założenie TIPS u chorych z AKI wiązało się z istotnym ryzykiem, w tym 90-dniową śmiertelnością 25–80%, choć trudno ustalić, w jakim stopniu wynikała ona z samego zabiegu.",
+      "en": "Transjugular intrahepatic portosystemic shunt (TIPS) may improve kidney function by reducing portal pressure, redistributing blood volume, and improving cardiac output; however, evidence is not sufficient to recommend TIPS for HRS-AKI, as data include a small number of patients, and studies are uncontrolled. A meta-analysis involving 128 patients treated with TIPS for HRS-AKI reported that TIPS can be effective in reversing HRS-AKI with improvement in 93% of the patients; however, there was no control group, the patient population was heterogenous, and a high mortality rate was observed. In addition, TIPS insertion was associated with significant risks in patients with AKI, including 90-day mortality of 25–80%; however, it is difficult to attribute what degree of high mortality was a result of the TIPS procedure."
+    },
+    {
+      "t": "h",
+      "pl": "10. Leczenie nerkozastępcze",
+      "en": "10. Renal Replacement Therapy"
+    },
+    {
+      "t": "p",
+      "pl": "Leczenie nerkozastępcze (RRT) jest wskazane u chorych z HRS-AKI bez odpowiedzi na leczenie zachowawcze oraz przy opornym przewodnieniu, objawach mocznicy, nietolerancji diuretyków i zaburzeniach elektrolitowych – w tym ciężkiej kwasicy, hiponatremii i hiperkaliemii – które nie ustępują mimo leczenia. Nie ma zgody, kiedy rozpoczynać RRT u chorych z marskością i AKI lub HRS-AKI, a optymalnego momentu w tej grupie nie badano. RRT traktuje się zwykle jako pomost do LT, a jego zasadność u chorych niekwalifikujących się do LT jest dyskusyjna z powodu ryzyka, powikłań i śmiertelności u chorych w stanie krytycznym. Jeśli leczenie zachowawcze zawiedzie, RRT nie poprawia przeżycia w HRS-AKI. Konsensus grupy Acute Dialysis Quality Initiative zaleca wstrzymanie się z RRT, chyba że występuje ostra, odwracalna składowa albo planowane jest LT, bo brakuje dowodów na korzyść RRT dla przeżycia w HRS-AKI.",
+      "en": "Renal replacement therapy (RRT) is indicated in patients with HRS-AKI who are non-responsive to medical therapy and those with refractory volume overload, uremic symptoms, diuretic intolerance, electrolyte derangements including severe acidosis, hyponatremia, hyperkalemia that are not improving despite medical management. There is no consensus on when to initiate RRT in patients with cirrhosis and AKI or HRS-AKI, and the optimal timing of RRT has not been studied in patients with cirrhosis. RRT has typically been considered a bridge to LT, and its utility is controversial in patients who are not LT candidates due to risks, complications, and mortality rates in critically ill patients. RRT does not improve survival in patients with HRS-AKI if medical therapy fails. A consensus report from the Acute Dialysis Quality Initiative group recommends withholding RRT unless there is an acute reversible component or plan for LT, as there is a lack of evidence for a survival benefit of RRT in HRS-AKI."
+    },
+    {
+      "t": "h",
+      "pl": "11. Przeszczepienie wątroby",
+      "en": "11. Liver Transplantation"
+    },
+    {
+      "t": "p",
+      "pl": "LT jest leczeniem z wyboru i ostatecznym w HRS, bo teoretycznie przywraca prawidłową fizjologię wątrobowo-nerkową. Nawet u 25% chorych z HRS dysfunkcja nerek utrzymuje się jednak po LT. Powrót czynności nerek po LT nie zawsze jest przewidywalny i zależy od wielu czynników: PChN, cukrzycy, wewnątrznerkowego uszkodzenia, zdarzeń okołozabiegowych i immunosupresji po LT. Najsilniejszym czynnikiem predykcyjnym braku powrotu czynności nerek jest czas RRT przed LT – każdy dodatkowy dzień RRT przed LT zwiększa ryzyko braku powrotu czynności nerek o 6%. Czynność nerek przed LT przewiduje wyniki – krótszy czas trwania HRS (< 4 tygodnie) wiąże się z lepszymi wynikami niż utrzymujące się AKI > 6 tygodni. U chorych z przedłużoną dysfunkcją nerek przed LT można rozważyć jednoczasowe przeszczepienie wątroby i nerki (ang. _simultaneous liver–kidney transplantation_, SLK), bo dłuższe trwanie HRS-AKI i wyższe sCr przed przeszczepieniem wiążą się z gorszymi wynikami. SLK może poprawiać wyniki po przeszczepieniu u chorych z marskością i współistniejącą dysfunkcją nerek. W 2017 r. amerykańska sieć pobierania i przeszczepiania narządów (OPTN) wprowadziła dla ośrodków transplantacyjnych jednolite kryteria kwalifikacji do SLK. Wprowadzono też „siatkę bezpieczeństwa”: czas na powrót czynności nerek po LT, a przy trwałej dysfunkcji nerek – pierwszeństwo tych chorych w przeszczepieniu nerki.",
+      "en": "LT is the treatment of choice and is the definitive treatment for patients with HRS, as it theoretically restores hepatorenal physiology. However, up to 25% of patients with HRS continue to have renal dysfunction after LT. Kidney recovery after LT is not always predictable and is dependent on multiple clinical factors, such as the presence of CKD, diabetes, intrinsic renal injuries, procedure-related events, and post-LT immunosuppression. The strongest predictor of no kidney recovery is the duration of pre-LT RRT, with each additional day of pre-LT RRT increasing the risk of no kidney recovery by 6%. Pre-LT kidney function is a predictor of outcomes, shorter duration of HRS (<4 weeks) with better outcomes compared to >6 weeks of sustained AKI. Simultaneous liver–kidney transplantation (SLK) can be considered for patients with prolonged renal dysfunction before LT, as the longer duration of HRS-AKI and higher pre-transplant sCr have been shown to be associated with worse outcomes. SLK may improve post-LT outcomes in patients with liver cirrhosis and concomitant kidney dysfunction. In the USA, the Organ Procurement Transplant Network implemented a new policy for SLK for transplant centers to use as a unified criteria for the selection of patients for SLK in 2017. This policy also implemented a safety net to allow time for kidney recovery post-LT and, in the event of persistent kidney dysfunction post-LT, to prioritize these patients for kidney transplantation."
+    },
+    {
+      "t": "h",
+      "pl": "12. Kierunki na przyszłość",
+      "en": "12. Future Directions"
+    },
+    {
+      "t": "p",
+      "pl": "Ponieważ nowa definicja i kryteria rozpoznania HRS-AKI nie wymagają już przekroczenia progu sCr 1,5 mg/dl, celem jest wczesne rozpoznanie HRS-AKI i rozpoczęcie leczenia, by zwiększyć szansę na jego ustąpienie. Choć wytyczne ICA stanowią ramy rozpoznawania HRS, nadal mają ograniczenia. HRS jest rozpoznaniem z wykluczenia, a do rozpoznania wymagane jest 48-godzinne empiryczne obciążenie płynami – może to opóźnić włączenie wazokonstryktora u chorych z HRS albo nasilić przewodnienie u chorych, którzy raczej nie odpowiedzą, np. z ATN. Potrzebny jest wiarygodny biomarker odróżniający HRS od ATN. Markery uszkodzenia cewek, takie jak NGAL, nie są dopuszczone do użytku klinicznego na całym świecie. Ponieważ żaden biomarker fenotypu AKI w marskości nie jest swoisty dla przyczyny AKI, połączenie biomarkerów w moczu i (lub) surowicy może być dokładniejsze niż pojedynczy biomarker. Dokładność diagnostyczną mogłoby też poprawić włączenie nowych biomarkerów i analiz genomowych.",
+      "en": "Given the recent changes in the definition and diagnosis of HRS-AKI no longer require a set sCr over 1.5 mg/dL threshold, the goal is to identify HRS-AKI early and initiate treatment to increase the chances of HRS-AKI reversal. Although ICA guidelines provide the framework for the diagnosis of HRS, several limitations still exist. As HRS is considered a diagnosis of exclusion, and a 48 h empirical fluid challenge is required for the diagnosis, this approach may delay the initiation of vasoconstrictor in patients with HRS or worsen the volume overload in patients who are unlikely to respond, such as ATN. There is a need for a reliable biomarker to distinguish HRS from ATN. Tubular injury markers such as NGAL are not approved for clinical use worldwide. As none of the biomarkers for phenotyping AKI in cirrhosis are specific for the etiology of AKI, a combination of urinary and/or serum biomarkers may be more accurate than a single biomarker. Incorporating emerging biomarkers and genomic analysis could also improve diagnostic accuracy."
+    },
+    {
+      "t": "p",
+      "pl": "Patofizjologia HRS jest złożona i nadal nie do końca poznana. Przyczyniają się do niej: rozszerzenie naczyń trzewnych, zmniejszenie efektywnej objętości krwi tętniczej i następcza aktywacja układów naczynioskurczowych powodująca zaburzenia krążenia; ogólnoustrojowy stan zapalny, translokacja bakterii, zaburzenia mikrokrążenia nerkowego, zapalenie w nerkach i dysfunkcja serca w przebiegu kardiomiopatii marskościowej. Choć za główny problem w HRS uważano rozszerzenie naczyń trzewnych z następczym zmniejszeniem efektywnej objętości krwi tętniczej, aktywacją układu RAA i współczulnego oraz zaburzeniami krążenia, nawet u 64% chorych nie ma poprawy po zwiększeniu objętości wewnątrznaczyniowej i leczeniu wazokonstryktorami naczyń trzewnych. Poznanie tych mechanizmów może ujawnić nowe cele terapeutyczne w tej złożonej chorobie.",
+      "en": "Pathophysiology of HRS is complex and still not completely understood, with contributions from splanchnic vasodilation and decreased effective arterial blood volume and subsequent activation of vasoconstrictor systems causing systemic circulatory dysfunction; systemic inflammation, bacterial translocation, renal microcirculatory dysfunction, renal inflammation, and cardiac dysfunction due to cirrhotic cardiomyopathy. Although splanchnic vasodilation and the resulting decrease in effective arterial blood volume and subsequent activation of RAAS, SNS, and circulatory dysfunction was believed to be the main issue for HRS, up to 64% of the patients do not have symptoms of improvement with volume expansion and treatment with splanchnic vasoconstrictors. Identification of the mechanisms of these pathophysiologies may reveal new potential therapeutic targets for this complex condition."
+    },
+    {
+      "t": "p",
+      "pl": "Brakuje wysokiej jakości badań z randomizacją dotyczących leczenia HRS-AKI – wiele zaleceń opiera się na danych obserwacyjnych lub małych badaniach z niejednorodnymi populacjami z ośrodków akademickich trzeciego stopnia oraz na opiniach ekspertów. Nadal nie wiadomo, jaka jest optymalna dawka, czy łączyć leki, jak monitorować leczenie i jak oceniać odpowiedź. Bezpośrednie badania porównawcze z randomizacją u chorych z dobrze zdefiniowanym HRS-AKI mogłyby wyjaśnić i doprecyzować optymalne postępowanie. Czynniki predykcyjne odpowiedzi na leczenie nie są ustandaryzowane ani solidne i nie zostały zwalidowane. Opracowanie i walidacja skal klinicznych mogłyby pomóc wskazać, kto najlepiej odpowie na leczenie. Ponadto działania niepożądane obecnych terapii są raportowane zbyt rzadko – niezbędne są staranniejsze monitorowanie i ustandaryzowane raportowanie. Wieloośrodkowe badania we współpracy pozostają ważne, bo pozwalają objąć wielu chorych i uzyskać szerzej uogólnialne dane.",
+      "en": "High-quality randomized controlled trials for the management of HRS-AKI are lacking, and many recommendations are based on observational data or small trials, including heterogeneous patient populations from tertiary academic centers, along with expert opinions. The optimal dose, use of combination medications, monitoring, and assessing the adequate response to medical management still remains unknown. Head-to-head randomized controlled trials in patients with well-defined HRS-AKI could unravel and refine the optimal management. The predictors of response to the medical therapy are not standardized or robust, and lack validation. Development and validation of clinical scoring systems could help determine who will respond best to treatment. In addition, adverse effects of the current therapies are underreported, and more rigorous monitoring and standardized reporting are essential. Multicenter, collaborative studies remain important to achieve a large patient volume and can achieve more generalizable and broader evidence."
+    },
+    {
+      "t": "p",
+      "pl": "Powrót czynności nerek po LT nadal trudno przewidzieć przed przeszczepieniem, a rozważenie SLK u chorych z utrwaloną dysfunkcją nerek ma kluczowe znaczenie. Optymalny moment LT u chorych z HRS-AKI jest niejasny. Modele uwzględniające czas oczekiwania na przeszczep i częstość odpowiedzi na leczenie mogłyby dać precyzyjniejsze zalecenia.",
+      "en": "Post-LT recovery of kidney function remains challenging to predict before the transplant period, and consideration of SLK for those with persistent kidney dysfunction is critical. The optimal timing for LT in patients with HRS-AKI is unclear. Models incorporating transplant waitlist times and treatment response rates could provide more precise recommendations."
+    },
+    {
+      "t": "h",
+      "pl": "13. Wnioski",
+      "en": "13. Conclusions"
+    },
+    {
+      "t": "p",
+      "pl": "AKI jest częstym powikłaniem marskości i wiąże się ze złym przeżyciem. Chorych z marskością i upośledzoną czynnością nerek należy rozważyć jako kandydatów do LT. Mimo spełnienia wszystkich kryteriów HRS chorzy nadal mogą mieć strukturalne uszkodzenie nerek. Uwzględnienie dynamiki zmian sCr pozwala na wcześniejsze rozpoznanie i wcześniejsze rozpoczęcie leczenia wazokonstryktorami, które są jego podstawą. Terlipresyna – jeśli jest dostępna – powinna być lekiem pierwszego wyboru w HRS, a noradrenalinę należy stosować u chorych leczonych na oddziale intensywnej terapii, bo wymaga dostępu centralnego. Midodrynę z oktreotydem można rozważyć, jeśli terlipresyna jest niedostępna, a chory nie przebywa na oddziale intensywnej terapii. Ostrożność jest potrzebna u chorych z ryzykiem przewodnienia, zwłaszcza przy terlipresynie. Żaden wazokonstryktor nie poprawia przeżycia bez przeszczepienia. RRT można stosować jako pomost do LT, ale chorzy nie powinni pozostawać na długotrwałym RRT, bo pogarsza to wyniki po LT. U chorych z przedłużonym RRT przed przeszczepieniem lub z PChN należy rozważyć SLK.",
+      "en": "AKI is a common complication and is associated with poor survival in patients with cirrhosis. Patients with renal impairment with cirrhosis should be considered for LT. Despite fulfilling all the criteria for HRS, patients can still have structural kidney damage. The inclusion of dynamic sCr changes allows earlier diagnosis and earlier initiation of treatment with vasoconstrictor medications, which is the mainstay of treatment for HRS. Terlipressin should be administered as the first-line when available for the treatment of HRS, and norepinephrine should be administered if the patient is being treated in an intensive care unit, given the need for central access. Midodrine plus octreotide can be considered if terlipressin is not available and if the patient is not in an intensive care unit. Caution is needed for patients at risk for fluid overload, specifically with terlipressin. No vasoconstrictor therapy improves LT-free survival. RRT may be used as a bridge to LT; however, patients should not be maintained on long-term RRT as it has a negative effect on post-LT outcomes. SLK should be considered in patients with prolonged pre-transplant RRT or CKD."
+    }
+  ]
+}

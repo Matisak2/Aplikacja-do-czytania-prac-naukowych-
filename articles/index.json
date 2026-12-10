@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-10",
  "articles": [
+  {
+   "id": "2026-12-16-krwawienie-z-gornego-odcinka-endoskopia",
+   "date": "2026-12-16",
+   "kind": "podstawy",
+   "domain": "gastroenterologia",
+   "minutes": 26,
+   "long": false,
+   "lek": true,
+   "title": "Nieżylakowe krwawienie z górnego odcinka przewodu pokarmowego – postępowanie wstępne i leczenie endoskopowe",
+   "titleOrig": "Non-variceal Upper Gastrointestinal Bleeding and Its Endoscopic Management",
+   "why": "Krwawienie z górnego odcinka to jeden z najczęstszych ostrych stanów na SOR i internie – i pewniak na LEK-u. Przegląd prowadzi od **segregacji (skala Glasgow-Blatchford, Rockall, AIMS65)**, przez **progi przetoczeń (Hb 7 / 8 g/dl)**, IPP, erytromycynę przed gastroskopią i **termin endoskopii**, po konkretne metody hemostazy (adrenalina zawsze + druga metoda, klipsy, koagulacja, APC, Hemospray) w wrzodzie, zespole Mallory’ego-Weissa, zmianie Dieulafoya i GAVE."
+  },
+  {
+   "id": "2026-12-15-aki-i-zespol-watrobowo-nerkowy",
+   "date": "2026-12-15",
+   "kind": "podstawy",
+   "domain": "nefrologia",
+   "minutes": 31,
+   "long": false,
+   "lek": true,
+   "title": "Ostre uszkodzenie nerek i zespół wątrobowo-nerkowy u chorych z marskością – rozpoznanie i leczenie",
+   "titleOrig": "Acute Kidney Injury and Hepatorenal Syndrome in Patients with Cirrhosis",
+   "why": "Chory z marskością, wodobrzuszem i rosnącą kreatyniną to klasyka dyżuru na internie i pytań LEK. Ten przegląd porządkuje **nowe kryteria ICA** (HRS-AKI zamiast „HRS typu 1”, bez progu 2,5 mg/dl), pokazuje, **dlaczego kreatynina u marskich kłamie**, jak krok po kroku postępować (odstaw diuretyki i NLPZ, **albumina 1 g/kg przez 2 dni**, szukaj SBZO) i kiedy włączyć **terlipresynę z albuminą**. Krótko i praktycznie – idealne na powtórkę z nefrologii i hepatologii."
+  },
+  {
+   "id": "2026-12-14-leki-hipotensyjne-dzialania-niepozadane",
+   "date": "2026-12-14",
+   "kind": "nowosci",
+   "domain": "poz",
+   "minutes": 19,
+   "long": false,
+   "lek": true,
+   "title": "Leki na nadciśnienie a działania niepożądane: upadki, omdlenia, ostre uszkodzenie nerek, potas. Metaanaliza 58 badań z randomizacją",
+   "titleOrig": "Association between antihypertensive treatment and adverse events: systematic review and meta-analysis",
+   "why": "Codziennie w POZ słyszysz: „po tych tabletkach na ciśnienie babcia się przewróci”. Ta metaanaliza z BMJ (**58 badań z randomizacją, 280 638 osób**) sprawdza, czego naprawdę można się spodziewać: **upadków – nie**, ale **omdleń, hipotensji, hiperkaliemii i ostrego uszkodzenia nerek – tak** (te dwa ostatnie głównie przy lekach działających na układ RAA). Świetny materiał do rozmowy z pacjentem o korzyściach i ryzyku leczenia oraz do pytań LEK o działaniach niepożądanych IKA/sartanów i diuretyków."
+  },
   {
    "id": "2026-12-12-wapn-witamina-d-zlamania-upadki",
    "date": "2026-12-12",

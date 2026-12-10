@@ -1,0 +1,1397 @@
+{
+  "id": "2026-12-14-leki-hipotensyjne-dzialania-niepozadane",
+  "date": "2026-12-14",
+  "kind": "nowosci",
+  "domain": "poz",
+  "minutes": 19,
+  "minutesFull": 37,
+  "long": false,
+  "lek": true,
+  "title": "Leki na nadciśnienie a działania niepożądane: upadki, omdlenia, ostre uszkodzenie nerek, potas. Metaanaliza 58 badań z randomizacją",
+  "titleOrig": "Association between antihypertensive treatment and adverse events: systematic review and meta-analysis",
+  "why": "Codziennie w POZ słyszysz: „po tych tabletkach na ciśnienie babcia się przewróci”. Ta metaanaliza z BMJ (**58 badań z randomizacją, 280 638 osób**) sprawdza, czego naprawdę można się spodziewać: **upadków – nie**, ale **omdleń, hipotensji, hiperkaliemii i ostrego uszkodzenia nerek – tak** (te dwa ostatnie głównie przy lekach działających na układ RAA). Świetny materiał do rozmowy z pacjentem o korzyściach i ryzyku leczenia oraz do pytań LEK o działaniach niepożądanych IKA/sartanów i diuretyków.",
+  "scope": {
+    "full": true,
+    "text": "Pełne tłumaczenie całej pracy (bez streszczenia, którego treść powtarzają wyniki, i bibliografii), z Tabelami 1–4 i opisem rycin. Metody, charakterystyka badań (Tabela 1), analizy wrażliwości oraz mocne strony i ograniczenia są w rozwijanych omówieniach (pełny tekst pod przyciskiem). Materiały uzupełniające (tabele i ryciny S) nie były dostępne."
+  },
+  "readerNotes": [
+    "**Niezgodność tekstu z tabelą 2:** w tekście wynik 1,54 (0,63–3,75; I² 94,3%; 12 badań) przypisano dnie moczanowej, a w tabeli 2 – hipokaliemii; dla dny tabela podaje 3,84 (0,95–15,57; 5 badań). Tabela 3 (diuretyki: dna 5 badań, hipokaliemia 3 badania) sugeruje, że pomylone są etykiety w tekście. Oba wyniki i tak są nieistotne.",
+    "**Brak związku z upadkami ≠ brak ryzyka upadków.** Tylko 7 badań podało upadki; do badań z randomizacją trafiają osoby mniej kruche, a chorych z hipotensją często wycofywano. Omdlenia (RR 1,28) i hipotensja (RR 1,97) są realne – u starszych z hipotensją ortostatyczną nadal ostrożnie.",
+    "**Ryzyko względne, nie bezwzględne.** RR 1,89 dla hiperkaliemii to wzrost względny; bezwzględne ryzyko zależy od wyjściowej czynności nerek, wieku i innych leków (np. spironolakton, NLPZ, suplementy potasu). Autorzy sami podkreślają, że trzeba je łączyć z ryzykiem indywidualnym.",
+    "**Różnorodne populacje:** wiele badań nie dotyczyło nadciśnienia, tylko np. niewydolności serca lub stanu po zawale (leki hipotensyjne jako leczenie kardiologiczne) – heterogeniczność była duża (I² do 94%).",
+    "**Hipokaliemia przy diuretykach:** wynik nieistotny (3 badania, CI 0,32–354,58) – to brak danych, nie dowód bezpieczeństwa. Polskie i europejskie zalecenia (ESH 2023, ESC 2024) nadal każą kontrolować elektrolity i kreatyninę (eGFR) po włączeniu/zwiększeniu dawki IKA, sartanu lub diuretyku.",
+    "Praca z 2021 r. (wyszukiwanie do 04.2020) – nie obejmuje nowszych badań (np. STEP, ESPRIT) ani finerenonu i inhibitorów SGLT2."
+  ],
+  "source": {
+    "authors": "Ali Albasri, Miriam Hattle, Constantinos Koshiaris, Anna Dunnigan, Ben Paxton, Sarah Emma Fox, Margaret Smith, Lucinda Archer, Brooke Levis, Rupert A. Payne, Richard D. Riley, Nia Roberts, Kym I. E. Snell, Sarah Lay-Flurrie, Juliet Usher-Smith, Richard Stevens, F. D. Richard Hobbs, Richard J. McManus, James P. Sheppard; STRATIFY investigators",
+    "journal": "BMJ",
+    "year": 2021,
+    "doi": "10.1136/bmj.n189",
+    "pmid": "33568342",
+    "pmcid": "PMC7873715",
+    "citation": "Albasri A, Hattle M, Koshiaris C, et al. Association between antihypertensive treatment and adverse events: systematic review and meta-analysis. BMJ. 2021;372:n189."
+  },
+  "license": {
+    "name": "CC BY-NC 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "changes": "Zmiany: tłumaczenie na język polski; tabele przetłumaczone i uporządkowane (kolumny połączone, by mieściły się na telefonie); ryciny opisane słownie; pominięcie streszczenia, bibliografii i numerów odnośników; dodanie podsumowania, uwag dla czytelnika, pytań i fiszek."
+  },
+  "keyPoints": [
+    "58 badań z randomizacją, 280 638 uczestników, mediana obserwacji 3 lata; leczenie hipotensyjne („więcej” vs „mniej”) a konkretne działania niepożądane.",
+    "Upadki: brak związku – RR 1,05 (0,89–1,24; 7 badań); złamania: RR 0,93 (0,58–1,48).",
+    "Zwiększone ryzyko: hipotensja RR 1,97, hiperkaliemia RR 1,89, omdlenie RR 1,28, ostre uszkodzenie nerek RR 1,18.",
+    "Leki działające na układ RAA: ostre uszkodzenie nerek RR 1,26 i hiperkaliemia RR 2,03 – to one odpowiadają głównie za te zdarzenia.",
+    "Korzyści: zgon sercowo-naczyniowy HR 0,92, zgon z dowolnej przyczyny HR 0,93, udar HR 0,84; zawał serca – bez wyraźnego efektu.",
+    "Zdarzenia prowadzące do wycofania z badania: hiperkaliemia RR 2,28, hipotensja 2,18, omdlenie 2,17; ostre uszkodzenie nerek 1,34 – nieistotne."
+  ],
+  "practice": [
+    "Rozmawiając o leczeniu nadciśnienia, możesz uczciwie powiedzieć: badania nie pokazują więcej upadków, ale częściej zdarzają się spadki ciśnienia i omdlenia.",
+    "Po włączeniu IKA/sartanu (lub zwiększeniu dawki) skontroluj kreatyninę (eGFR) i potas – to klasa leków najbardziej związana z hiperkaliemią i ostrym uszkodzeniem nerek.",
+    "Szczególna czujność: chorzy z wcześniejszymi działaniami niepożądanymi i ze słabą czynnością nerek – u nich decyzję o intensyfikacji podejmij wspólnie z pacjentem.",
+    "Pytaj o omdlenia, zawroty głowy przy wstawaniu i mierz ciśnienie także na stojąco – hipotensję trzeba aktywnie wyłapywać i korygować dawki."
+  ],
+  "safety": [
+    "Hiperkaliemia przy IKA/sartanach rośnie przy połączeniu z antagonistami aldosteronu, NLPZ, suplementami potasu i w przewlekłej chorobie nerek.",
+    "Odwodnienie (biegunka, wymioty, gorączka) u chorego na IKA/sartanie i diuretyku sprzyja ostremu uszkodzeniu nerek – rozważ czasowe wstrzymanie tych leków (tzw. zasady „sick day”).",
+    "Nie łącz IKA z sartanem ani z aliskirenem – w badaniach (ONTARGET, VA NEPHRON-D, ALTITUDE) to więcej hiperkaliemii i ostrego uszkodzenia nerek bez korzyści."
+  ],
+  "quiz": [
+    {
+      "q": "Jaki był związek leczenia hipotensyjnego z upadkami (główny punkt końcowy) w metaanalizie Albasri i wsp. (BMJ 2021)?",
+      "options": [
+        "RR 1,28 – istotny wzrost ryzyka upadków",
+        "RR 1,05 – brak istotnego związku z upadkami",
+        "RR 1,97 – blisko dwukrotny wzrost ryzyka",
+        "RR 0,84 – istotne zmniejszenie ryzyka upadków"
+      ],
+      "correct": 1,
+      "explain": "Siedem badań, 29 481 chorych, 1790 upadków: RR 1,05 (0,89–1,24) – brak związku. RR 1,28 dotyczy omdleń, 1,97 hipotensji, a 0,84 to HR udaru."
+    },
+    {
+      "q": "Które działanie niepożądane w analizie leków działających na układ RAA miało największe zbiorcze ryzyko względne?",
+      "options": [
+        "Ostre uszkodzenie nerek",
+        "Omdlenie",
+        "Hiperkaliemia",
+        "Dna moczanowa"
+      ],
+      "correct": 2,
+      "explain": "Leki RAA: hiperkaliemia RR 2,03 (1,67–2,48; 20 badań), ostre uszkodzenie nerek RR 1,26 (1,03–1,56; 9 badań). Dla omdleń i dny nie wykazano związku swoistego dla tej klasy."
+    },
+    {
+      "q": "Co się stało z wynikiem dla ostrego uszkodzenia nerek, gdy analizę ograniczono do zdarzeń prowadzących do trwałego wycofania z badania?",
+      "options": [
+        "Ryzyko wzrosło do RR 2,28 i pozostało istotne",
+        "Wynik się nie zmienił – RR 1,18 i nadal istotny",
+        "Ryzyko spadło poniżej 1 – efekt ochronny leków",
+        "RR 1,34 (0,99–1,81) – związek przestał być istotny"
+      ],
+      "correct": 3,
+      "explain": "W analizie wrażliwości ostre uszkodzenie nerek: RR 1,34 (0,99–1,81; 6 badań) – przedział obejmuje 1. RR 2,28 dotyczył w tej analizie hiperkaliemii."
+    },
+    {
+      "q": "Który punkt końcowy NIE zmniejszył się istotnie podczas leczenia hipotensyjnego w tej metaanalizie?",
+      "options": [
+        "Zawał serca",
+        "Udar",
+        "Zgon sercowo-naczyniowy",
+        "Zgon z dowolnej przyczyny"
+      ],
+      "correct": 0,
+      "explain": "Udar HR 0,84, zgon sercowo-naczyniowy HR 0,92, zgon z dowolnej przyczyny HR 0,93 – istotnie mniej; zawał serca HR 0,94 (0,85–1,03) – bez wyraźnego efektu."
+    },
+    {
+      "q": "Dlaczego autorzy nie analizowali działań niepożądanych w podgrupach według wieku?",
+      "options": [
+        "Wiek podawało za mało badań, by liczyć podgrupy",
+        "Analizy danych zagregowanych grożą błędem ekologicznym",
+        "Starszych chorych wykluczano z większości badań",
+        "Wiek nie wpływa na ryzyko działań niepożądanych"
+      ],
+      "correct": 1,
+      "explain": "Zależności między badaniami (np. wyższa średnia wieku) mogą wynikać z innych różnic (dłuższa obserwacja, większe dawki) – to błąd ekologiczny i agregacji. Starsi byli włączani (np. HYVET, SHEP)."
+    }
+  ],
+  "cards": [
+    {
+      "front": "Metaanaliza BMJ 2021 (Albasri) – ile badań i uczestników?",
+      "back": "58 badań z randomizacją, 280 638 uczestników, mediana obserwacji 3 lata (IQR 2–4)."
+    },
+    {
+      "front": "Leczenie hipotensyjne a upadki i złamania?",
+      "back": "Brak związku: upadki RR 1,05 (0,89–1,24; 7 badań), złamania RR 0,93 (0,58–1,48; 5 badań)."
+    },
+    {
+      "front": "Leczenie hipotensyjne – które działania niepożądane są częstsze?",
+      "back": "Hipotensja RR 1,97; hiperkaliemia RR 1,89; omdlenie RR 1,28; ostre uszkodzenie nerek RR 1,18."
+    },
+    {
+      "front": "Leki RAA – hiperkaliemia i ostre uszkodzenie nerek?",
+      "back": "Hiperkaliemia RR 2,03 (1,67–2,48); ostre uszkodzenie nerek RR 1,26 (1,03–1,56) – mniejsza heterogeniczność niż dla wszystkich leków."
+    },
+    {
+      "front": "Korzyści leczenia hipotensyjnego w tej metaanalizie?",
+      "back": "Zgon sercowo-naczyniowy HR 0,92; zgon z dowolnej przyczyny HR 0,93; udar HR 0,84; zawał serca – bez wyraźnego efektu (HR 0,94; 0,85–1,03)."
+    },
+    {
+      "front": "Diuretyki a hipokaliemia w tej metaanalizie?",
+      "back": "RR 10,73 (0,32–354,58) – tylko 3 badania, nieistotne; to brak danych, nie dowód bezpieczeństwa – potas nadal kontrolujemy."
+    },
+    {
+      "front": "U kogo autorzy radzą szczególną ostrożność przy leczeniu hipotensyjnym?",
+      "back": "U chorych z wcześniejszymi działaniami niepożądanymi i ze słabą czynnością nerek – decyzja wspólna z pacjentem."
+    }
+  ],
+  "gloss": {
+    "RAA": "układ renina–angiotensyna–aldosteron (leki: IKA, sartany, aliskiren)",
+    "REML": "metoda ograniczonej największej wiarygodności (ang. restricted maximum likelihood)",
+    "IQR": "rozstęp międzykwartylowy",
+    "PROSPERO": "międzynarodowy rejestr protokołów przeglądów systematycznych",
+    "PRISMA": "standard raportowania przeglądów systematycznych",
+    "KDIGO": "Kidney Disease: Improving Global Outcomes – międzynarodowe wytyczne nefrologiczne",
+    "ChSN": "choroba sercowo-naczyniowa",
+    "NYHA": "klasyfikacja niewydolności serca New York Heart Association"
+  },
+  "blocks": [
+    {
+      "t": "h",
+      "pl": "Wprowadzenie",
+      "en": "Introduction"
+    },
+    {
+      "t": "p",
+      "pl": "Nadciśnienie tętnicze jest na świecie jednym z głównych modyfikowalnych czynników ryzyka chorób sercowo-naczyniowych, a na obniżanie ciśnienia przeznacza się dużą część zasobów ochrony zdrowia. W ostatnich latach wytyczne leczenia nadciśnienia zalecają niższe wartości docelowe – na podstawie badań, które wykazały korzyść w postaci zmniejszenia ryzyka sercowo-naczyniowego. U chorych z zespołem kruchości (ang. _frailty_) i wielochorobowością te same wytyczne zalecają jednak indywidualną ocenę klinicysty ze względu na możliwe ryzyko działań niepożądanych leczenia.",
+      "en": "High blood pressure (hypertension) is one of the leading modifiable risk factors for cardiovascular disease worldwide, and much healthcare resource is given to reducing blood pressure. In recent years, guidelines for hypertension management have recommended lower treatment targets on the basis of trials that found benefit for cardiovascular risk reduction. In patients with frailty and multimorbidity, however, these guidelines recommend clinical judgment because of potential risks from adverse effects of treatment."
+    },
+    {
+      "t": "p",
+      "pl": "W Wielkiej Brytanii wytyczne postępowania u chorych z wielochorobowością proponują, by lekarz zestawił ryzyko chorób z korzyściami i ryzykiem leczenia i formułował zalecenia dopasowane do pacjenta. Takie podejście jest proste w odniesieniu do korzyści leczenia, bo istnieją dane z licznych metaanaliz badań z randomizacją. Gdy jednak próbuje się ocenić możliwe szkody leczenia, danych wspierających decyzję jest niewiele. Dotychczasowe metaanalizy skupiają się na ogólnym ryzyku działań niepożądanych, przez co trudno odróżnić zdarzenia uznawane za niezbyt poważne, takie jak przemijające zaburzenia elektrolitowe, od tych prowadzących do ciężkich powikłań i hospitalizacji, takich jak upadki czy ostre uszkodzenie nerek.",
+      "en": "In the UK, guidelines for managing patients with multimorbidity suggest doctors weigh the risk of diseases with the benefits and risks of treatments and make personalised treatment recommendations. Such an approach is straightforward for the benefits of treatment when data exist from numerous meta-analyses of randomised controlled trials. When attempting to judge the potential harms of treatment, however, few data are available to support decision making. Existing meta-analyses focus on the overall risk of adverse events, making it difficult to distinguish between those events that might not be considered particularly serious, such as transient electrolyte abnormalities, and those resulting in severe complications and hospital admission, such as falls or acute kidney injury."
+    },
+    {
+      "t": "p",
+      "pl": "Obecnie metaanalizy badań z randomizacją dostarczają niewiele rozstrzygających danych o ryzyku konkretnych szkód, które można by wykorzystać do indywidualizacji decyzji u chorych z nadciśnieniem. Systematycznie przeanalizowaliśmy dane z badań klinicznych i dużych badań obserwacyjnych, aby określić związek między leczeniem hipotensyjnym a konkretnymi działaniami niepożądanymi, takimi jak upadki, ostre uszkodzenie nerek i zaburzenia elektrolitowe.",
+      "en": "Currently few definitive data are available from meta-analyses of randomised controlled trials on the risks of specific harm outcomes that could be used to facilitate personalised decision making in patients with hypertension. We systematically reviewed evidence from trials and large observational studies to determine the association between antihypertensive treatment and specific adverse events such as falls, acute kidney injury, and electrolyte abnormalities."
+    },
+    {
+      "t": "more",
+      "title": "Metody",
+      "sum": "Przegląd systematyczny i metaanaliza zgodne z PRISMA, protokół w PROSPERO (CRD42018116860). Przeszukano Embase, Medline, CENTRAL i Science Citation Index od początku istnienia baz do 14 kwietnia 2020 r., bez ograniczeń językowych. Ostatecznie włączono tylko badania z randomizacją (badań obserwacyjnych znaleziono mało i mają ograniczenia).\n\nKryteria: dorośli (≥ 18 lat); lek hipotensyjny vs placebo lub brak leczenia, więcej vs mniej leków albo jedna docelowa wartość ciśnienia vs inna (zawsze „więcej” vs „mniej” leczenia); co najmniej 50 zdarzeń w danej kategorii lub ≥ 650 pacjentolat obserwacji (przy założonej częstości upadków 7,8/100 pacjentolat daje to ≥ 50 zdarzeń). Wykluczono dzieci, kobiety w ciąży, opisy i serie przypadków oraz badania „przed i po”. Selekcję prowadziły niezależnie co najmniej dwie osoby, spory rozstrzygała trzecia.\n\nGłówny punkt końcowy: upadki (dowolna definicja). Drugorzędowe: ostre uszkodzenie nerek (definicja KDIGO), złamania, dna moczanowa, zaburzenia stężenia potasu, hipotensja, omdlenia; dodatkowo zgon sercowo-naczyniowy, zawał serca, udar, zgon z dowolnej przyczyny. Dane wpisywały niezależnie dwie osoby (Excel 2016), po kontroli spójności na 10 artykułach; ryzyko błędu – narzędzie Cochrane.\n\nAnaliza: metaanaliza z efektami losowymi (REML, przedziały ufności Hartunga-Knappa); dla rzadkich zdarzeń (< ok. 10% populacji) ilorazy częstości, szans i hazardów łączono jako „ryzyko względne”, dla częstych zdarzeń sercowo-naczyniowych – osobno; w badaniach z trzema ramionami grupę kontrolną dzielono na pół. Heterogeniczność: τ², I² i 95% przedział predykcji. Analizy wrażliwości: zdarzenia prowadzące do wycofania z badania; metaregresja względem jakości; wykresy lejkowe dla punktów z ≥ 10 badań; podgrupy według klasy leku. Bez podgrup według cech pacjentów (np. wieku) – ryzyko błędu ekologicznego. Stata 16. W pracach nad badaniem uczestniczył doradca-pacjent i grupa fokusowa 7 starszych osób.",
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Przeprowadziliśmy przegląd systematyczny i metaanalizę badań z randomizacją oraz dużych badań obserwacyjnych dotyczących związku między leczeniem hipotensyjnym a działaniami niepożądanymi. Badanie opisano zgodnie z wytycznymi PRISMA (ang. _preferred reporting items for systematic reviews and meta-analyses_). Protokół zarejestrowano w PROSPERO (międzynarodowy prospektywny rejestr przeglądów systematycznych) i jest dostępny online (www.crd.york.ac.uk/prospero, CRD42018116860).",
+          "en": "We performed a systematic review and meta-analysis of randomised controlled trials and large observational studies examining the association between antihypertensive treatment and adverse events. The study is reported according to the preferred reporting items for systematic reviews and meta-analyses (PRISMA) guidelines. The study protocol was registered on PROSPERO (international prospective register of systematic reviews) and is available online (www.crd.york.ac.uk/prospero , CRD42018116860)."
+        },
+        {
+          "t": "h3",
+          "pl": "Strategia wyszukiwania",
+          "en": "Search strategy"
+        },
+        {
+          "t": "p",
+          "pl": "Aby uchwycić wszystkie badania z randomizacją opisujące związek leczenia hipotensyjnego z działaniami niepożądanymi, przeszukaliśmy bazy Embase (OvidSP), Medline (OvidSP), Cochrane Central Register of Controlled Trials (CENTRAL, Cochrane Library) i Science Citation Index (Web of Science Core Collection). Przeszukiwano je od początku istnienia baz do 14 kwietnia 2020 r., bez ograniczeń językowych. W tym przeglądzie skupiliśmy się na badaniach z randomizacją, mniej podatnych na błąd wynikający z zakłócenia przez wskazanie (ang. _confounding by indication_). Szukaliśmy też dużych badań obserwacyjnych, przeglądając bibliografie baz elektronicznej dokumentacji medycznej, ale ponieważ znaleziono niewiele odpowiednich danych, a badania obserwacyjne mają swoje ograniczenia, zdecydowaliśmy nie włączać ich do tej pracy. Kolejne badania znaleziono, przeglądając piśmiennictwo kwalifikujących się pełnych tekstów i wcześniejszych metaanaliz. Pełną strategię wyszukiwania przedstawia tabela uzupełniająca 1.",
+          "en": "To capture all randomised controlled trials reporting the association between antihypertensive treatment and adverse events we searched Embase(OvidSP), Medline(OvidSP), Cochrane Central Register of Controlled Trials (CENTRAL, Cochrane Library), and the Science Citation Index (Web of Science Core Collection). Searches were undertaken from inception of the databases until 14 April 2020, and no language restrictions were applied. In this review we focused on randomised controlled trials, which are less prone to bias from confounding by indication. We also searched for large observational studies by interrogating the bibliographies of databases of electronic health records, but as few relevant data were identified and given the limitations of observational study designs we decided not to include them in the present study. Further studies were identified through searching the references of eligible full text articles and previous meta-analyses. Supplementary table 1 shows the full search strategy."
+        },
+        {
+          "t": "h3",
+          "pl": "Wybór badań, kryteria włączenia i wykluczenia",
+          "en": "Selection of studies and inclusion and exclusion criteria"
+        },
+        {
+          "t": "p",
+          "pl": "Kwalifikowały się badania obejmujące uczestników w wieku 18 lat lub starszych, porównujące osoby otrzymujące leczenie hipotensyjne (pojedyncze leki) z osobami otrzymującymi placebo lub bez leczenia, większą liczbę leków hipotensyjnych z mniejszą albo jedną docelową wartość ciśnienia z inną. Choć te schematy badań dotyczą różnych rodzajów interwencji, we wszystkich porównywano więcej leczenia hipotensyjnego z mniejszym, co pozwala ocenić możliwy związek z działaniami niepożądanymi. Badania musiały też przedstawiać dane o związku leczenia hipotensyjnego z co najmniej jednym działaniem niepożądanym. Włączano badania z randomizacją, które opisywały co najmniej 50 działań niepożądanych w danej kategorii albo miały co najmniej 650 pacjentolat obserwacji.",
+          "en": "Eligible studies included participants aged 18 years or older, compared individuals receiving antihypertensive treatment (single agents) with those receiving placebo or no treatment, more antihypertensive drugs compared with fewer antihypertensive drugs, or one blood pressure target compared with another. Although these study designs examine different types of intervention, all compared more antihypertensive treatment with less antihypertensive treatment, enabling the potential association with adverse events to be determined. Trials were also required to present data describing the association between antihypertensive treatment and at least one adverse event. Randomised controlled trials were included if they reported 50 or more adverse events in each specific category or had at least 650 patient years of follow-up."
+        },
+        {
+          "t": "p",
+          "pl": "Aby wybór badań i analiza danych pozostały wykonalne – przez pominięcie małych, wczesnych badań mechanistycznych – z góry określiliśmy minimalną liczbę pacjentolat obserwacji i zdarzeń. Kryteria dobrano tak, by każde włączone badanie było wystarczająco duże, aby zgromadzić zdarzenia i dać wiarygodne oszacowania efektu. Założono częstość głównego punktu końcowego (upadków) 7,8 zdarzenia na 100 pacjentolat obserwacji, co dawałoby co najmniej 50 zdarzeń w każdym badaniu.",
+          "en": "To ensure study selection and data analysis remained manageable by avoiding small, early phase mechanistic studies, we specified a priori the limit on patient years of follow-up and number of outcome events. We chose the specific criteria to ensure each included study was large enough to accrue outcome events and provide reliable effect estimates. These criteria assumed an incidence of the primary outcome (falls) of 7.8 events per 100 patient years of follow-up, which would accrue at least 50 outcome events in each study."
+        },
+        {
+          "t": "p",
+          "pl": "Wykluczaliśmy badania w populacjach szczególnych (dzieci, kobiety w ciąży) oraz opisy przypadków, serie przypadków i badania typu „przed i po”. Co najmniej dwóch członków zespołu (AA, MS, BP, SF, CK, AD, JPS) niezależnie oceniało tytuły, streszczenia i pełne teksty. Na każdym etapie cały zespół przeglądał część artykułów, aby zapewnić spójność decyzji. Rozbieżności rozstrzygał trzeci recenzent (JPS).",
+          "en": "We excluded studies in specialist populations (children, pregnant women), and case reports, case series, or before and after studies. At least two members of the review team (AA, MS, BP, SF, CK, AD, JPS) independently reviewed study titles, abstracts, and full text articles. At each stage, the entire review team screened a proportion of articles to ensure consistency of decision making. Disagreements were resolved by a third reviewer (JPS)."
+        },
+        {
+          "t": "h3",
+          "pl": "Punkty końcowe",
+          "en": "Outcome measures"
+        },
+        {
+          "t": "p",
+          "pl": "Interesujące nas punkty końcowe określono z góry na podstawie tych opisywanych w ostatnich dużych badaniach leczenia obniżającego ciśnienie. Głównym punktem końcowym były upadki – w dowolnym czasie i według dowolnej definicji z oryginalnego badania. Drugorzędowe punkty końcowe to ostre uszkodzenie nerek, złamania, dna moczanowa, zaburzenia elektrolitowe (zmiany stężenia potasu), hipotensja i omdlenia w dowolnym momencie obserwacji. Ostre uszkodzenie nerek definiowano jako każdy wynik opisany zgodnie z definicją KDIGO (ang. _kidney disease: improving global outcomes_). Pozostałe punkty końcowe definiowano tak jak w oryginalnych badaniach. Dodatkowymi punktami końcowymi skuteczności były zgon z przyczyn sercowo-naczyniowych, zawał serca, udar i zgon z dowolnej przyczyny.",
+          "en": "Outcomes of interest were prespecified based on those reported in recent large scale trials of blood pressure lowering treatment. The primary outcome was falls, at any time point and by any definition given in the original study. Secondary outcomes were acute kidney injury, fractures, gout, electrolyte abnormalities (changes in potassium), hypotension, and syncope (eg, fainting) at any time point during trial follow-up. Acute kidney injury was defined as any outcome reported according to the KDIGO (kidney disease: improving global outcomes) definition. All other outcomes were defined according to definitions given in the original study. Additional treatment efficacy outcomes of interest included cardiovascular death, myocardial infarction, stroke, and all cause mortality."
+        },
+        {
+          "t": "h3",
+          "pl": "Wydobycie danych i ocena jakości",
+          "en": "Data extraction and quality assessment"
+        },
+        {
+          "t": "p",
+          "pl": "Dane z kwalifikujących się badań wydobywali AA, MH, LA, AD i BL. Dwóch recenzentów niezależnie wprowadzało dane o punktach końcowych do arkusza Microsoft Excel (wersja 2016, Redmond, WA). Drugi recenzent ręcznie je sprawdzał, wracając do danych źródłowych w razie rozbieżności. Po wstępnej kontroli spójności obejmującej wydobycie danych z 10 artykułów dane opisowe badań wydobywał jeden recenzent.",
+          "en": "AA, MH, LA, AD, and BL extracted data from eligible studies. Two reviewers independently entered outcome data into a Microsoft Excel spreadsheet (2016 version, Redmond, WA). A second reviewer then manually cross checked these, referring to the original source data when discrepancies were identified. After an initial consistency check involving extraction of data from 10 articles, one reviewer extracted study descriptive data."
+        },
+        {
+          "t": "p",
+          "pl": "Wydobywano dane o badanych populacjach, ocenianych interwencjach, czasie obserwacji, miarach efektu (oszacowania i przedziały ufności ilorazów częstości, ilorazów szans i hazardów względnych) oraz liczbie chorych z działaniami niepożądanymi i zdarzeniami sercowo-naczyniowymi lub zgonami.",
+          "en": "Data were extracted on populations studied, interventions tested, length of follow-up, effect measures (estimates and confidence intervals for rate ratios, odds ratios, and hazard ratios), and numbers of patients experiencing adverse events and cardiovascular or mortality outcomes."
+        },
+        {
+          "t": "p",
+          "pl": "Jakość metodologiczną i ryzyko błędu poszczególnych badań oceniano narzędziem Cochrane do oceny ryzyka błędu (dla badań z randomizacją).",
+          "en": "The methodological quality and risk of bias of individual studies was assessed using the Cochrane risk of bias tool (for randomised controlled trials)."
+        },
+        {
+          "t": "h3",
+          "pl": "Synteza danych",
+          "en": "Data synthesis"
+        },
+        {
+          "t": "p",
+          "pl": "Zbiorcze oszacowania związku wszystkich klas leków hipotensyjnych (łącznie) z działaniami niepożądanymi uzyskano w metaanalizie z efektami losowymi. Dla rzadkich działań niepożądanych (występujących u mniej więcej < 10% populacji) ilorazy częstości (dla wskaźników), ilorazy szans (dla zmiennych dwuwartościowych) i hazardy względne (dla czasu do zdarzenia) uznano za wystarczająco podobne i łączono je, o ile miały ten sam kierunek interpretacji. Zbiorcze oszacowania dla rzadkich punktów końcowych nazywamy ryzykiem względnym. Dla częstszych zdarzeń sercowo-naczyniowych ilorazy częstości, ilorazy szans i hazardy względne łączono osobno. Model efektów losowych dopasowano metodą ograniczonej największej wiarygodności (ang. _restricted maximum likelihood_), a 95% przedziały ufności wyznaczono metodą Hartunga-Knappa, by uwzględnić niepewność oszacowania heterogeniczności. W badaniach z trzema ramionami wyniki dwuwartościowe i wskaźniki grupy kontrolnej dzielono na dwie równe grupy. Nie jest to możliwe dla wyników typu czas do zdarzenia, dlatego zastosowano przybliżoną korektę błędów standardowych.",
+          "en": "Summary effect estimates describing the association between all antihypertensive drug classes (combined) and adverse events were derived using a random effects meta-analysis. For uncommon adverse events (approximately less than 10% of the population experience an event), rate ratios (for rate outcomes), odds ratios (for binary outcomes), and hazard ratios (for time-to-event outcomes) were considered reasonably similar and combined provided they had the same directional interpretation. For uncommon outcomes, we label summary effect estimates as risk ratios. For more common cardiovascular disease outcomes, we synthesised rate ratios, odds ratios, and hazard ratios separately. We used restricted maximum likelihood estimation to fit the random effects model, with 95% confidence intervals derived using the Hartung-Knapp approach to account for uncertainty in heterogeneity estimates. For studies with three treatment arms, we split binary and rate outcomes for the control arm into two equal groups. This approach is not possible for the time-to-event outcomes, and therefore we made an approximate adjustment to the standard errors."
+        },
+        {
+          "t": "p",
+          "pl": "Heterogeniczność opisano za pomocą oszacowania wariancji między badaniami (τ²) i 95% przedziałów predykcji efektu leczenia w nowym badaniu. Odsetek zmienności oszacowań wynikający z heterogeniczności między badaniami opisano wskaźnikiem I².",
+          "en": "Heterogeneity was summarised using the estimate of between study variance (τ²) and 95% prediction intervals for the treatment effect in a new study. The proportion of variability in effect estimates due to between study heterogeneity was summarised using I²."
+        },
+        {
+          "t": "p",
+          "pl": "Przeprowadzono analizy wrażliwości ograniczone do działań niepożądanych podawanych jako przyczyna wycofania z badania. Metaregresją oceniano związek między obserwowanymi efektami leczenia a jakością badań. Efekty małych badań (możliwy błąd publikacji) badano wykresami lejkowymi z konturami dla punktów końcowych opisanych w 10 lub więcej badaniach. Z góry zaplanowane analizy podgrup oceniały związek leczenia z działaniami niepożądanymi w zależności od klasy leku hipotensyjnego.",
+          "en": "Sensitivity analyses were undertaken focusing on adverse events reported as a reason for study withdrawal. Meta-regression was used to examine the association between observed treatment effects and study quality. Small study effects (potential publication bias) were explored using contour enhanced funnel plots for outcomes reported in 10 or more studies. Prespecified subgroup analyses were conducted to examine the association between treatment and adverse events by antihypertensive drug class."
+        },
+        {
+          "t": "p",
+          "pl": "Nie wykonywano innych analiz podgrup według cech pacjentów (np. wieku) ze względu na ryzyko błędu ekologicznego. Dane zagregowane pozwalają badać zależności tylko między badaniami, a te często nie odzwierciedlają zależności wewnątrz badań (na poziomie uczestników) z powodu błędu agregacji i zakłóceń na poziomie badań. Na przykład badania z wyższą średnią wieku mogą też mieć dłuższą średnią obserwację lub większą dawkę leku – trudno więc rozdzielić te zależności, a interpretowanie związków między badaniami jako interakcji na poziomie pojedynczego chorego może wprowadzać w błąd.",
+          "en": "No other subgroup analyses were undertaken by patient level characteristics (eg, age), owing to the risk of ecological bias. Aggregate data only allow relationships across studies to be examined, but these often do not reflect within study (participant level) relationships, because of aggregation bias and study level confounding. For example, those studies with a higher mean age might also have a longer mean follow-up or a higher dose of the drug; hence it is difficult to disentangle these different associations, and interpreting across study associations as if they were interactions at the individual level is potentially misleading."
+        },
+        {
+          "t": "p",
+          "pl": "Wszystkie analizy wykonano w programie Stata, wersja 16 (StataCorp, College Station, TX).",
+          "en": "All analyses were undertaken using Stata version 16 (StataCorp, College Station, TX)."
+        },
+        {
+          "t": "h3",
+          "pl": "Udział pacjentów i społeczeństwa",
+          "en": "Patient and public involvement"
+        },
+        {
+          "t": "p",
+          "pl": "Badanie opracowano z pomocą naszego doradcy z grona pacjentów i społeczeństwa. Jako członek grupy doradczej skomentował on protokół badania. W trakcie badania przeprowadziliśmy też grupę fokusową z siedmioma starszymi osobami, by omówić szersze kwestie leków w zapobieganiu chorobom sercowo-naczyniowym i ich działań niepożądanych, co wpłynęło na interpretację tej pracy.",
+          "en": "This study was developed with the help of our patient and public advisor. As a member of our study advisory group, they commented on the study protocol. We also held a focus group with seven older adults during the study to discuss broader issues related to drugs for cardiovascular disease prevention and adverse events, which informed the interpretation of this work."
+        }
+      ],
+      "min": 7
+    },
+    {
+      "t": "h",
+      "pl": "Wyniki",
+      "en": "Results"
+    },
+    {
+      "t": "more",
+      "title": "Wybór badań, ich charakterystyka i jakość (z tabelą 1)",
+      "sum": "Znaleziono 15 023 unikalne artykuły (119 z bibliografii); włączono 63 artykuły z 58 badań z randomizacją. Najczęstsze przyczyny wykluczenia pełnych tekstów: brak danych o działaniach niepożądanych (n = 108) i za mało pacjentolat obserwacji (n = 104).\n\nŁącznie 280 638 uczestników; 48 badań – pojedynczy lek vs placebo, 10 – wyższa vs niższa wartość docelowa ciśnienia, 5 – leczenie vs brak leczenia lub kilka leków vs jeden. Mediana obserwacji 3 lata (IQR 2–4); większość chorych miała co najmniej jeden czynnik ryzyka sercowo-naczyniowego poza nadciśnieniem. Tabela 1 wymienia wszystkie 58 badań (m.in. SPRINT, ACCORD, HYVET, HOPE-3, ONTARGET, SHEP, ADVANCE, PROGRESS) – w wielu z nich badano leki hipotensyjne u chorych po zawale lub z niewydolnością serca.\n\nJakość: małe ryzyko błędu w 40 badaniach (69%); 8 (14%) bez właściwego zaślepienia oceny działań niepożądanych, 12 (21%) bez właściwego opisu randomizacji; pełne raportowanie wyników w 52 badaniach (90%).",
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "W wyszukiwaniu znaleziono łącznie 15 023 unikalne artykuły, z czego 119 rekordów pochodziło z przeglądu bibliografii włączonych artykułów i wcześniejszych metaanaliz. Po ocenie tytułów, streszczeń i pełnych tekstów do włączenia kwalifikowały się 63 artykuły pochodzące z 58 badań z randomizacją (ryc. 1). Najczęstszymi przyczynami wykluczenia na etapie pełnego tekstu były brak danych o działaniach niepożądanych (n = 108) lub zbyt mała liczba pacjentolat obserwacji (n = 104).",
+          "en": "A total of 15 023 unique articles were identified from the literature searches, of which 119 records were screened from reference lists of included articles and previous meta-analyses. After screening of the title, abstract, and full text, 63 articles originating from 58 randomised controlled trials were eligible for inclusion (fig 1). The most common reason for exclusion at full text screening was lack of adverse event reporting (n=108) or inclusion of too few patient years of follow-up (n=104)."
+        },
+        {
+          "t": "p",
+          "pl": "Rycina 1 (schemat PRISMA) przedstawia wybór badań do przeglądu – kolejne etapy od rekordów znalezionych w bazach (oraz ręcznego przeszukania bibliografii włączonych badań i ostatnich metaanaliz badań obniżania ciśnienia) do 58 włączonych badań.",
+          "en": "Fig 1 Selection of studies for inclusion in review. *Hand searches of reference lists of included studies and recent meta-analyses of blood pressure lowering trials"
+        },
+        {
+          "t": "p",
+          "pl": "Do analiz głównych włączono łącznie 280 638 uczestników z 58 unikalnych badań z randomizacją. W 48 badaniach porównywano pojedynczy lek z placebo, a w 10 – wyższą docelową wartość ciśnienia z niższą (tabela 1). Pozostałe pięć badań porównywało leczenie z brakiem leczenia lub kilka leków z jednym. Mediana czasu obserwacji wynosiła 3 lata (rozstęp międzykwartylowy 2–4). Większość badań prowadzono u chorych z co najmniej jednym czynnikiem ryzyka chorób sercowo-naczyniowych poza nadciśnieniem.",
+          "en": "A total of 280 638 participants were included in the primary analyses from 58 unique randomised controlled trials. Forty eight studies compared a single drug treatment with placebo and 10 studies compared a high blood pressure target with a lower blood pressure target in the intervention and control groups (table 1). The remaining five studies either compared treatment with no treatment or compared multiple drugs with a single drug. The median duration of follow-up in the trials was 3 (interquartile range 2-4) years. Most studies were conducted in patients with at least one risk factor for cardiovascular disease in addition to hypertension."
+        },
+        {
+          "t": "table",
+          "cap": "Tabela 1. Włączone badania z randomizacją",
+          "head": [
+            "Badanie, rok",
+            "Populacja",
+            "Liczebność",
+            "Obserwacja",
+            "Średni (SD) wiek, lata: interwencja; kontrola",
+            "Średnie (SD) wyjściowe SBP, mm Hg: interwencja; kontrola",
+            "Interwencja",
+            "Porównanie"
+          ],
+          "rows": [
+            [
+              "AASK 2002",
+              "Afroamerykanie z chorobą nerek",
+              "1094",
+              "3,8 roku",
+              "54,5 (10,9); 54,7 (10,4)",
+              "152 (25); 149 (23)",
+              "Docelowe średnie ciśnienie tętnicze ≤ 92 mm Hg",
+              "Docelowe średnie ciśnienie tętnicze 102–107 mm Hg"
+            ],
+            [
+              "ACCORD 2010",
+              "Cukrzyca typu 2",
+              "4733",
+              "5,6 roku",
+              "62,2 (6,8); 62 (6,9)",
+              "139,0 (16,1) 139,4 (15,5)",
+              "Docelowe ciśnienie < 120 mm Hg",
+              "Docelowe ciśnienie < 140 mm Hg"
+            ],
+            [
+              "Grupa badawcza ACEI w postępującej niewydolności nerek 1996",
+              "Upośledzona czynność nerek",
+              "583",
+              "3 lata",
+              "51 (13); 51 (12)",
+              "142 (17); 144 (17)",
+              "Benazepryl",
+              "Placebo"
+            ],
+            [
+              "ADVANCE 2014",
+              "Cukrzyca typu 2",
+              "11 140",
+              "4,3 roku",
+              "66 (6); 66 (7)",
+              "145 (22); 145 (21)",
+              "Peryndopryl + indapamid",
+              "Placebo"
+            ],
+            [
+              "AIRE 1993",
+              "Ostry zawał serca + cechy niewydolności serca",
+              "1986",
+              "15 mies.",
+              "64,9 (10); 65,1 (10,8)",
+              "b.d. (28% z nadciśnieniem)",
+              "Ramipryl",
+              "Placebo"
+            ],
+            [
+              "ALTITUDE 2012",
+              "Cukrzyca typu 2",
+              "8561",
+              "2,6 roku",
+              "64,6 (9,6); 64,4 (9,9)",
+              "137,3 (16,2); 137,3 (16,7)",
+              "Aliskiren",
+              "Placebo"
+            ],
+            [
+              "ASPIRE 2011",
+              "Po zawale serca",
+              "820",
+              "36 tyg.",
+              "61 (12); 59 (12)",
+              "121,6 (16,1); 121,7 (16,2)",
+              "Aliskiren",
+              "Placebo"
+            ],
+            [
+              "BEST 2001",
+              "Niewydolność serca, klasa NYHA III lub IV",
+              "2708",
+              "2 lata",
+              "60 (12,6); 60 (12,3)",
+              "117 (18,2); 117 (17,8)",
+              "Bucyndolol",
+              "Placebo"
+            ],
+            [
+              "BHAT 1982",
+              "Przyjęci do szpitala z ostrym zawałem serca",
+              "3837",
+              "2 lata",
+              "54,7 (b.d.); 54,9 (b.d.)",
+              "112,3 (b.d.); 111,7 (b.d.)",
+              "Propranolol",
+              "Placebo"
+            ],
+            [
+              "Cardio-Sis 2009",
+              "Nadciśnienie bez cukrzycy",
+              "1111",
+              "2 lata",
+              "67 (7); 67 (7)",
+              "163,3 (11,3); 163,3 (11,1)",
+              "Docelowe ciśnienie < 120 mm Hg",
+              "Docelowe ciśnienie < 130 mm Hg"
+            ],
+            [
+              "CCS-I 1997",
+              "Ostry zawał serca",
+              "14 962",
+              "4 tyg.",
+              "61,2 (10,7); 61 (10,6)",
+              "127 (24); 126 (24)",
+              "Kaptopryl",
+              "Placebo"
+            ],
+            [
+              "CHARM -Preserved 2003",
+              "Niewydolność serca, klasa NYHA II–IV",
+              "3023",
+              "mediana 36,6 mies.",
+              "67,2 (11,1); 67,1 (11,1)",
+              "136,0 (18,6); 136,3 (18,3)",
+              "Kandesartan",
+              "Placebo"
+            ],
+            [
+              "CHARM-ADDED 2003",
+              "Niewydolność serca, klasa NYHA II–IV",
+              "2548",
+              "3,5 roku",
+              "64 (10,7); 64,1 (11,3)",
+              "124,7 (18,6); 125,6 (18,6)",
+              "Kandesartan",
+              "Placebo"
+            ],
+            [
+              "CHARM-Alternative 2003",
+              "Niewydolność serca",
+              "2028",
+              "2,7 roku",
+              "66,3 (11); 66,8 (10,5)",
+              "129,9 (19,0); 130,3 (18,5)",
+              "Kandesartan",
+              "Placebo"
+            ],
+            [
+              "Collaborative Study Group 2001",
+              "Cukrzyca typu 2 z nefropatią",
+              "1715",
+              "2,6 roku",
+              "59,3 (7,1), 59,7 (7,9); 58,3 (8,2)",
+              "160 (20); 159 (19); 158 (20)",
+              "Irbesartan lub amlodypina",
+              "Placebo"
+            ],
+            [
+              "CONSENSUS II 1992",
+              "Po zawale serca",
+              "6090",
+              "6 mies.",
+              "65,7 (b.d.); 65,8 (b.d.)",
+              "133 (b.d.); 134 (b.d.)",
+              "Enalapryl",
+              "Placebo"
+            ],
+            [
+              "DIME 2014",
+              "Bez cukrzycy, nadciśnienie",
+              "1130",
+              "4,4 roku",
+              "63 (10); 63 (10)",
+              "154 (11); 154 (10)",
+              "Diuretyk tiazydowy",
+              "Bez diuretyku tiazydowego"
+            ],
+            [
+              "Dutch TIA Trial 1993",
+              "Przebyty przemijający napad niedokrwienny",
+              "1473",
+              "2,6 roku",
+              "50 (b.d.); 54 (b.d.)",
+              "157 (25) i 158 (24)",
+              "Atenolol",
+              "Placebo"
+            ],
+            [
+              "EMPHASIS-HF 2011",
+              "Niewydolność serca, klasa NYHA II",
+              "2737",
+              "1,75 roku",
+              "68,6 (7,7); 68,6 (7,6)",
+              "124 (17); 124 (17)",
+              "Eplerenon",
+              "Placebo"
+            ],
+            [
+              "EUROPA 2003",
+              "Stabilna choroba wieńcowa bez niewydolności serca",
+              "12 218",
+              "4,2 roku",
+              "60 (9); 60 (9)",
+              "137 (16); 137 (15)",
+              "Peryndopryl",
+              "Placebo"
+            ],
+            [
+              "EWPHE 1991",
+              "> 60 lat, podwyższone ciśnienie",
+              "822",
+              "5 lat",
+              "72 (8); 72 (8)",
+              "183 (16); 183 (16)",
+              "Hydrochlorotiazyd + triamteren",
+              "Placebo"
+            ],
+            [
+              "GISSI-3 1994",
+              "Zawał serca w ciągu 24 godzin",
+              "9442",
+              "6 tyg.",
+              "b.d.",
+              "b.d.",
+              "Lizynopryl",
+              "Brak leczenia"
+            ],
+            [
+              "GISSI-AF 2009",
+              "Migotanie przedsionków i choroba sercowo-naczyniowa",
+              "1442",
+              "1 rok",
+              "67,5 (9,5); 68,2 (8,9)",
+              "138,2 (16,7); 139,0 (16,9)",
+              "Walsartan",
+              "Placebo"
+            ],
+            [
+              "Hypertension in Diabetes Study IV 1996",
+              "Cukrzyca typu 2",
+              "758",
+              "5 lat",
+              "57 (7,9) wszyscy chorzy",
+              "160 (19); 160 (20)",
+              "Atenolol lub kaptopryl z docelowym ciśnieniem < 150/< 85 mm Hg",
+              "Docelowe ciśnienie < 180/< 105 mm Hg"
+            ],
+            [
+              "HOPE Trial",
+              "> 55 lat, duże ryzyko ChSN",
+              "9297",
+              "5 lat",
+              "66 (7); 66 (7)",
+              "139 (20); 139 (20)",
+              "Ramipryl",
+              "Placebo"
+            ],
+            [
+              "HOPE-3 2016",
+              "Mężczyźni > 55 lat i kobiety > 65 lat z ≥ 1 czynnikiem ryzyka ChSN",
+              "12 705",
+              "5,5 roku",
+              "65,7 (6,4); 65,8 (6,4)",
+              "138,2 (14,7); 137,9 (14,8)",
+              "Kandesartan + hydrochlorotiazyd",
+              "Placebo"
+            ],
+            [
+              "HYVET Trial",
+              "> 80 lat, nadciśnienie",
+              "3845",
+              "2,1 roku",
+              "84/84",
+              "173 i 173",
+              "Indapamid i (lub) peryndopryl",
+              "Placebo"
+            ],
+            [
+              "INFINITY 2019",
+              "> 75 lat, nadciśnienie, zmiany w istocie białej",
+              "199",
+              "3 lata",
+              "80,9 (4,4); 80,3 (3,8)",
+              "149,7 (15,4); 152,0 (17,5)",
+              "Docelowe SBP ≤ 130 mm Hg",
+              "Docelowe SBP ≤ 145 mm Hg"
+            ],
+            [
+              "Intensywne leczenie hipotensyjne u osób starszych 2013",
+              "> 70 lat, nadciśnienie",
+              "724",
+              "4 lata",
+              "76,6 (4,6); 76,5 (4,5)",
+              "158,8 (16,0); 160,3 (16,9)",
+              "Docelowe ciśnienie < 140/90 mm Hg",
+              "Docelowe ciśnienie < 150/90 mm Hg"
+            ],
+            [
+              "I-PRESERVE 2008",
+              "Niewydolność serca",
+              "4128",
+              "4,1 roku",
+              "72 (7); 72 (7)",
+              "137 (15); 136 (15)",
+              "Irbesartan",
+              "Placebo"
+            ],
+            [
+              "MACB 1995",
+              "Skierowani na pomostowanie aortalno-wieńcowe",
+              "967",
+              "2 lata",
+              "mediana wieku 64 w obu grupach",
+              "mediana SBP 120 mm Hg w obu grupach",
+              "Metoprolol",
+              "Placebo"
+            ],
+            [
+              "MERIT-HF 2000",
+              "Niewydolność serca, klasa NYHA II–IV",
+              "3991",
+              "1 rok",
+              "63,9 (b.d.); 63,7 (b.d.)",
+              "nie podano (44% kohorty z nadciśnieniem)",
+              "Metoprolol",
+              "Placebo"
+            ],
+            [
+              "MRC 1985",
+              "Chorzy z łagodnym nadciśnieniem",
+              "17 354",
+              "5,5 roku",
+              "51 (b.d.); 53 (b.d.)",
+              "158 (mężczyźni); 165 (kobiety)",
+              "Bendroflumetiazyd lub propranolol",
+              "Placebo"
+            ],
+            [
+              "Multicentre Diltiazem Postinfarction Trial 1988",
+              "Przyjęci do szpitala z ostrym zawałem serca",
+              "2466",
+              "25 mies.",
+              "58 (10); 58 (10)",
+              "b.d.",
+              "Diltiazem",
+              "Placebo"
+            ],
+            [
+              "NAVIGATOR 2010",
+              "Cukrzyca typu 2",
+              "9306",
+              "6,3 roku",
+              "63,7 (6,8) 63,8 (6,8)",
+              "139,4 (17,8) i 139,9 (17,1)",
+              "Walsartan",
+              "Placebo"
+            ],
+            [
+              "NICOLE 2003",
+              "< 75 lat, po skutecznej angioplastyce",
+              "819",
+              "3 lata",
+              "60,4 (b.d.); 60,2 (b.d.)",
+              "b.d. (40% kohorty z nadciśnieniem)",
+              "Nizoldypina",
+              "Placebo"
+            ],
+            [
+              "NILVAD 2018",
+              "Choroba Alzheimera",
+              "511",
+              "1,5 roku",
+              "73,1 (8,7); 72,8 (7,8)",
+              "138 (14); 137 (14)",
+              "Nilwadypina",
+              "Placebo"
+            ],
+            [
+              "ONTARGET 2008",
+              "Rozpoznana choroba naczyń lub cukrzyca",
+              "25 620",
+              "4,5 roku",
+              "66,4 (7,2) 66,4 (7,1) 66,5 (7,3)",
+              "141,8 (17,4); 141,7 (17,2); 141,9 (17,6)",
+              "Ramipryl lub telmisartan",
+              "Ramipryl + telmisartan (połączenie)"
+            ],
+            [
+              "ORIENT 2011",
+              "Cukrzyca typu 2 ze złą czynnością nerek",
+              "566",
+              "3,4 roku",
+              "59,1 (8,1)/; 59,2 (8,1)",
+              "141,7 (17,0) 140,8 (18,0)",
+              "Olmesartan",
+              "Placebo"
+            ],
+            [
+              "PEACE 2004",
+              "Zawał serca lub pomostowanie w ostatnich 3 miesiącach",
+              "8290",
+              "4,8 roku",
+              "64 (8); 64 (8)",
+              "134 (17) i 133 (17)",
+              "Trandolapryl",
+              "Placebo"
+            ],
+            [
+              "PRoFESS 2008",
+              "> 55 lat, udar niedokrwienny",
+              "20 332",
+              "2,5 roku",
+              "66,1 (8,6); 66,2 (8,6)",
+              "144,1 (16,4) 144,2 (16,7)",
+              "Telmisartan",
+              "Placebo"
+            ],
+            [
+              "PROGRESS 2001",
+              "Przebyty udar lub przemijający napad niedokrwienny",
+              "6105",
+              "4 lata",
+              "64 (10); 64 (10)",
+              "147 (19); 147 (19)",
+              "Peryndopryl + indapamid",
+              "Placebo"
+            ],
+            [
+              "ROADMAP Trial",
+              "Cukrzyca typu 2",
+              "4447",
+              "3,2 roku",
+              "57,7 (8,8); 57,8 (8,6)",
+              "137 (16); 136 (15)",
+              "Olmesartan",
+              "Placebo"
+            ],
+            [
+              "SANDS 2009",
+              "Rdzenni Amerykanie z cukrzycą typu 2",
+              "548",
+              "3 lata",
+              "55,8 (9,3); 57,4 (9,3)",
+              "128,7 (14,7) 132,6 (16,4)",
+              "Docelowe ciśnienie < 115/75 mm Hg",
+              "Docelowe ciśnienie < 130/80 mm Hg"
+            ],
+            [
+              "SENIORS 2005",
+              "> 70 lat, niewydolność serca",
+              "2128",
+              "1,5 roku",
+              "76,1 (4,8); 76,1 (4,6)",
+              "138,6 (20,1) 139,5 (21,1)",
+              "Nebiwolol",
+              "Placebo"
+            ],
+            [
+              "SHEP 1991",
+              "> 60 lat, izolowane nadciśnienie skurczowe",
+              "4736",
+              "5 lat",
+              "71,6 (6,7); 71,5 (6,7)",
+              "170,5 (9,5) 170,1 (9,2)",
+              "Chlortalidon z atenololem lub rezerpiną albo bez nich",
+              "Placebo"
+            ],
+            [
+              "SOLVD 1992",
+              "Niewydolność serca z frakcją wyrzutową < 0,35",
+              "2569",
+              "41,4 mies.",
+              "60,7 (b.d.); 61,0 (b.d.)",
+              "125,3 (b.d.); 124,5 (b.d.)",
+              "Enalapryl",
+              "Placebo"
+            ],
+            [
+              "Spironolakton w łagodnej niewydolności serca 2016",
+              "Niewydolność serca, klasa NYHA II",
+              "139",
+              "10 lat",
+              "66,7 (1,3); 65,5 (1,3)",
+              "120,6 (1,3); 121,3 (1,4)",
+              "Spironolakton + leczenie standardowe",
+              "Leczenie standardowe"
+            ],
+            [
+              "SPRINT 2015",
+              "> 50 lat, zwiększone ryzyko ChSN, bez cukrzycy",
+              "9361",
+              "3,26 roku",
+              "67,9 (9,4); 67,9 (9,5)",
+              "139,7 (15,8); 139,7 (15,4)",
+              "Docelowe ciśnienie < 120 mm Hg",
+              "Docelowe ciśnienie < 140 mm Hg"
+            ],
+            [
+              "SPS3 2013",
+              "Udar w ostatnich 6 miesiącach",
+              "3020",
+              "3,7 roku",
+              "63 (11); 63 (11)",
+              "142 (19); 144 (19)",
+              "Docelowe ciśnienie < 130 mm Hg",
+              "Docelowe ciśnienie 130–149 mm Hg"
+            ],
+            [
+              "Norweskie badanie wieloośrodkowe 1981",
+              "Przyjęci do szpitala z ostrym zawałem serca",
+              "1884",
+              "17 mies.",
+              "60,3 (b.d.); 61,4 (b.d.)",
+              "b.d.",
+              "Tymolol",
+              "Placebo"
+            ],
+            [
+              "TRACE 1995",
+              "Przyjęci do szpitala z ostrym zawałem serca",
+              "1749",
+              "24–50 mies.",
+              "67,7 (b.d.); 67,3 (b.d.)",
+              "122 (b.d.); 120 (b.d.)",
+              "Trandolapryl",
+              "Placebo"
+            ],
+            [
+              "TRANSCEND 2008",
+              "ChSN lub cukrzyca z uszkodzeniem narządowym",
+              "5926",
+              "mediana 56 mies.",
+              "66,9 (7,3); 66,9 (7,4)",
+              "140,7 (16,8); 141,3 (16,4)",
+              "Telmisartan",
+              "Placebo"
+            ],
+            [
+              "TROPHY 2006",
+              "Osoby ze stanem przednadciśnieniowym",
+              "772",
+              "4 lata",
+              "48,6 (7,9); 48,3 (8,2)",
+              "133,9 (4,3); 134,1 (4,2)",
+              "Kandesartan",
+              "Placebo"
+            ],
+            [
+              "VA NEPHRON-D 2013",
+              "Cukrzyca typu 2 + umiarkowany do ciężkiego białkomocz",
+              "1448",
+              "2,2 roku",
+              "64,5 (7,9); 64,7 (7,7)",
+              "136,9 (16,5); 137,0 (16,0)",
+              "Losartan + lizynopryl",
+              "Losartan + placebo"
+            ],
+            [
+              "Val-HeFT 2001",
+              "Niewydolność serca",
+              "5010",
+              "23 mies.",
+              "62,4 (11,1) 63,0 (11)",
+              "123,0 (18,4) 124,0 (18,6)",
+              "Walsartan",
+              "Placebo"
+            ],
+            [
+              "VALIANT 2003",
+              "Zawał serca z dysfunkcją skurczową lewej komory",
+              "11 703",
+              "2 lata",
+              "65,0 (11,8) 64,9 (11,8) 64,6 (11,9)",
+              "123 (b.d.) średnia ogółem",
+              "Walsartan lub kaptopryl",
+              "Walsartan + kaptopryl (leczenie podwójne)"
+            ],
+            [
+              "VA-NHLBI 1978",
+              "21–50 lat, łagodne nadciśnienie",
+              "1012",
+              "2 lata",
+              "37,5 (b.d.); 37,5 (b.d.)",
+              "średnie DBP 93 mm Hg",
+              "Chlortalidon i rezerpina",
+              "Placebo"
+            ]
+          ],
+          "note": "ChSN – choroba sercowo-naczyniowa; NYHA – klasyfikacja New York Heart Association; b.d. – brak danych (nie podano); SBP – skurczowe ciśnienie tętnicze. W AASK w oryginale „mean atrial pressure” – chodzi o średnie ciśnienie tętnicze (MAP). Liczby przepisano bez zmian (w niektórych wierszach w oryginale brak średnika)."
+        },
+        {
+          "t": "h3",
+          "pl": "Ocena jakości",
+          "en": "Quality assessment"
+        },
+        {
+          "t": "p",
+          "pl": "Ocenę ryzyka błędu poszczególnych badań przedstawia tabela uzupełniająca 2. Większość badań (n = 40, 69%) miała małe ryzyko błędu (ryc. 2). Osiem badań (14%) nie zapewniło właściwego zaślepienia oceny działań niepożądanych (lub nie opisało tego wystarczająco), a 12 (21%) nie opisało właściwie procesu randomizacji. Pełne raportowanie wyników stwierdzono w 52 badaniach (90%).",
+          "en": "Supplementary table 2 presents the risk of bias assessment for individual trials. Most of the trials (n=40, 69%) had a low risk of bias (fig 2). Eight trials (14%) did not adequately blind outcome assessment of adverse events (or did not describe this adequately) and 12 (21%) did not adequately describe the randomisation process. Outcome reporting was complete in 52 trials (90%) trials."
+        },
+        {
+          "t": "p",
+          "pl": "Rycina 2 podsumowuje ocenę ryzyka błędu we wszystkich włączonych badaniach z randomizacją (odsetek badań z małym, niejasnym i dużym ryzykiem w poszczególnych domenach).",
+          "en": "Fig 2 Summary of risk of bias assessment across all included randomised controlled trials"
+        }
+      ],
+      "min": 11
+    },
+    {
+      "t": "h3",
+      "pl": "Główny punkt końcowy: upadki",
+      "en": "Primary outcome"
+    },
+    {
+      "t": "p",
+      "pl": "Siedem badań z randomizacją podało dane o głównym punkcie końcowym – upadkach (ryc. 3). Dane dotyczyły 29 481 chorych, u których doszło do 1790 zdarzeń. Ogólnie nie stwierdzono związku między leczeniem hipotensyjnym a upadkami (zbiorcze ryzyko względne 1,05; 95% przedział ufności 0,89–1,24). Heterogeniczność między badaniami była niewielka (τ² = 0,009; I² = 31,5%; p = 0,372). Analizy podgrup według rodzaju leku nie wykazały związku upadków z poszczególnymi klasami leków hipotensyjnych, z wyjątkiem diuretyków tiazydowych, choć opierało się to na danych tylko z jednego badania (rycina uzupełniająca 1). Bardziej intensywne leczenie (tj. do niższych wartości docelowych) nie wiązało się z upadkami w czterech badaniach (rycina uzupełniająca 1).",
+      "en": "Seven randomised controlled trials reported data for the primary outcome of falls (fig 3). Data were available from 29 481 patients experiencing 1790 events. Overall, no evidence was found of an association between antihypertensive treatment and falls (summary risk ratio 1.05, 95% confidence interval 0.89 to 1.24). Little evidence was found of between study heterogeneity in this association (τ²=0.009; I²=31.5%; P=0.372). Subgroup analyses by drug type did not reveal any evidence of associations between falls and specific antihypertensive drug classes, except for thiazide diuretics, although this was based on data from just one trial (supplementary figure 1). More intensive treatment (ie, to lower blood pressure targets) was not associated with falls across four trials (supplementary figure 1)."
+    },
+    {
+      "t": "p",
+      "pl": "Rycina 3 (wykres leśny) przedstawia metaanalizę z efektami losowymi badań z randomizacją oceniających związek leczenia hipotensyjnego z upadkami – wynik zbiorczy podano wyżej.",
+      "en": "Fig 3 Random effects meta-analysis of randomised controlled trials examining the association between antihypertensive treatment and falls"
+    },
+    {
+      "t": "h3",
+      "pl": "Drugorzędowe punkty końcowe",
+      "en": "Secondary outcomes"
+    },
+    {
+      "t": "p",
+      "pl": "W analizach działań niepożądanych obejmujących wszystkie klasy leków leczenie hipotensyjne wiązało się ze zwiększonym ryzykiem ostrego uszkodzenia nerek (zbiorcze ryzyko względne 1,18; 95% przedział ufności 1,01–1,39; n = 15 badań; ryc. 4), hiperkaliemii (1,89; 1,56–2,30; n = 26 badań), hipotensji (1,97; 1,67–2,32; n = 35 badań) i omdleń (1,28; 1,03–1,59; n = 16 badań) (tabela 2; ryciny uzupełniające 2–4), choć heterogeniczność statystyczna była istotna dla większości punktów końcowych (τ² = 0,037–1,374; I² = 42,9–85,1%). Nie było jasnych danych o związku leczenia hipotensyjnego ze złamaniami (0,93; 0,58–1,48; τ² = 0,062; I² = 53,8%; n = 5 badań; rycina uzupełniająca 5) i dną moczanową (1,54; 0,63–3,75; τ² = 1,612; I² = 94,3%; n = 12 badań; rycina uzupełniająca 7), choć przedziały ufności były szerokie, częściowo z powodu dużej heterogeniczności między badaniami.",
+      "en": "In analyses examining adverse events across all drug classes, antihypertensive treatment was associated with an increased risk of acute kidney injury (summary risk ratio 1.18, 95% confidence interval 1.01 to 1.39, n=15 studies; fig 4), hyperkalaemia (1.89, 1.56 to 2.30, n=26 studies), hypotension (1.97, 1.67 to 2.32, n=35 studies), and syncope (1.28, 1.03 to 1.59, n=16 studies) (table 2; supplementary figures 2-4), although statistical heterogeneity was significant for most outcomes (τ²=0.037 to 1.374; I²=42.9% to 85.1%). Evidence was unclear of an association between antihypertensive treatment and fractures (0.93, 0.58 to 1.48, τ²=0.062, I²=53.8%, n=5 studies; supplementary figure 5) and gout (1.54, 0.63 to 3.75, τ²=1.612, I²=94.3%, n=12 studies; supplementary figure 7), although confidence intervals were wide, partly reflecting large between study heterogeneity."
+    },
+    {
+      "t": "p",
+      "pl": "Rycina 4 (wykres leśny) przedstawia metaanalizę z efektami losowymi badań z randomizacją oceniających związek leczenia hipotensyjnego z ostrym uszkodzeniem nerek.",
+      "en": "Fig 4 Random effects meta-analysis of randomised controlled trials examining the association between antihypertensive treatment and acute kidney injury"
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 2. Główne analizy: leczenie hipotensyjne a działania niepożądane oraz zdarzenia sercowo-naczyniowe i zgony",
+      "head": [
+        "Punkt końcowy",
+        "Liczba badań",
+        "Liczebność: interwencja / kontrola",
+        "Zdarzenia: interwencja / kontrola",
+        "Efekt (95% CI)",
+        "I² (%) / τ²",
+        "95% przedział predykcji"
+      ],
+      "rows": [
+        [
+          "Działania niepożądane",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Upadki (główny punkt końcowy)",
+          "7",
+          "14 719 / 14 762",
+          "913 / 877",
+          "1,05 (0,89–1,24)",
+          "31,5 / 0,009",
+          "0,77–1,43"
+        ],
+        [
+          "Ostre uszkodzenie nerek",
+          "15",
+          "43 467 / 52 133",
+          "909 / 785",
+          "1,18 (1,01–1,39)",
+          "48,1 / 0,037",
+          "0,76–1,85"
+        ],
+        [
+          "Złamania",
+          "5",
+          "6447 / 6466",
+          "230 / 267",
+          "0,93 (0,58–1,48)",
+          "53,8 / 0,062",
+          "0,36–2,41"
+        ],
+        [
+          "Dna moczanowa",
+          "5",
+          "16 524 / 16 137",
+          "249 / 26",
+          "3,84 (0,95–15,57)",
+          "84,3 / 1,374",
+          "0,11–138,91"
+        ],
+        [
+          "Hiperkaliemia",
+          "26",
+          "57 604 / 61 795",
+          "2749 / 1880",
+          "1,89 (1,56–2,30)",
+          "71,8 / 0,121",
+          "0,90–3,98"
+        ],
+        [
+          "Hipokaliemia",
+          "12",
+          "19 748 / 19 528",
+          "517 / 274",
+          "1,54 (0,63–3,75)",
+          "94,3 / 1,612",
+          "0,08–29,98"
+        ],
+        [
+          "Hipotensja",
+          "35",
+          "88 575 / 93 547",
+          "5390 / 3121",
+          "1,97 (1,67–2,32)",
+          "85,1 / 0,132",
+          "0,92–4,18"
+        ],
+        [
+          "Omdlenie",
+          "16",
+          "51 072 / 51 189",
+          "644 / 543",
+          "1,28 (1,03–1,59)",
+          "42,9 / 0,050",
+          "0,75–2,17"
+        ],
+        [
+          "Zdarzenia sercowo-naczyniowe i zgony",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Zgon z dowolnej przyczyny",
+          "32",
+          "128 619 / 128 729",
+          "11 831 / 13 018",
+          "0,93 (0,88–0,98)",
+          "50,4 / 0,008",
+          "0,77–1,12"
+        ],
+        [
+          "Zgon sercowo-naczyniowy",
+          "21",
+          "92 676 / 92 733",
+          "6341 / 6890",
+          "0,92 (0,86–0,99)",
+          "54,6 / 0,011",
+          "0,73–1,16"
+        ],
+        [
+          "Zawał serca",
+          "19",
+          "75 002 / 75 301",
+          "2900 / 3255",
+          "0,94 (0,85–1,03)",
+          "40,7 / 0,013",
+          "0,73–1,21"
+        ],
+        [
+          "Udar",
+          "17",
+          "104 153 / 104 366",
+          "3220 / 3733",
+          "0,84 (0,76–0,93)",
+          "44,8 / 0,013",
+          "0,64–1,09"
+        ]
+      ],
+      "note": "Działania niepożądane podano jako ryzyko względne, a zdarzenia sercowo-naczyniowe i zgony – jako hazard względny (w badaniach z analizą czasu do zdarzenia). Wyniki dwuwartościowe i wskaźniki dla zdarzeń sercowo-naczyniowych i zgonów – ryciny uzupełniające 15–17. **Uwaga:** wiersze „Dna moczanowa” i „Hipokaliemia” są w tabeli inne niż w tekście (patrz „Czytaj krytycznie”)."
+    },
+    {
+      "t": "p",
+      "pl": "Analizy według klasy leku wykazały, że leki działające na układ renina–angiotensyna–aldosteron (RAA) wiązały się z ostrym uszkodzeniem nerek (1,26; 1,03–1,56; τ² = 0,030; I² = 39,0%; n = 9 badań; tabela 3, rycina uzupełniająca 8) i hiperkaliemią (2,03; 1,67–2,48; τ² = 0,063; I² = 51,0%; n = 20 badań; tabela 3, rycina uzupełniająca 9). Efekty te były większe, a heterogeniczność między badaniami mniejsza niż w analizach związku wszystkich leków hipotensyjnych z tymi samymi punktami końcowymi (tabele 2 i 3). Związek diuretyków z hipokaliemią (trzy badania) i dną moczanową (pięć badań) oceniało tylko kilka badań, a ich wyniki były nierozstrzygające (tabela 3; ryciny uzupełniające 10 i 11). W analizach warstwowych nie stwierdzono innych związków działań niepożądanych z konkretnymi klasami leków (ryciny uzupełniające 12–14).",
+      "en": "Analyses of outcomes by specific drug class showed that drugs affecting the renin angiotensin-aldosterone system were associated with acute kidney injury (1.26, 1.03 to 1.56, τ²=0.030, I²=39.0%; n=9 studies; table 3, supplementary figure 8) and hyperkalaemia (2.03, 1.67 to 2.48, τ²=0.063, I²=51.0%; n=20 studies; table 3, supplementary figure 9). These effects were larger and had less between study heterogeneity than in analyses examining the association between all antihypertensive treatments and the same outcomes (table 2 and table 3). Only a small number of studies assessed the association between diuretics and hypokalaemia (three studies) or gout (five studies), and the results of these were inconclusive (table 3; supplementary figures 10 and 11). No other drug class specific associations with adverse events were observed in the stratified analyses (supplementary figures 12-14)."
+    },
+    {
+      "t": "table",
+      "cap": "Tabela 3. Analizy wrażliwości: ważne związki działań niepożądanych z klasą leku",
+      "head": [
+        "Punkt końcowy",
+        "Liczba badań",
+        "Liczebność: interwencja / kontrola",
+        "Zdarzenia: interwencja / kontrola",
+        "Efekt (95% CI)",
+        "I² (%) / τ²",
+        "95% przedział predykcji"
+      ],
+      "rows": [
+        [
+          "Ostre uszkodzenie nerek – leki RAA",
+          "9",
+          "33 686 / 42 316",
+          "514 / 468",
+          "1,26 (1,03–1,56)",
+          "39,0 / 0,030",
+          "0,80–1,99"
+        ],
+        [
+          "Hiperkaliemia – leki RAA",
+          "20",
+          "47 122 / 51 787",
+          "2282 / 1541",
+          "2,03 (1,67–2,48)",
+          "51,0 / 0,063",
+          "1,16–3,57"
+        ],
+        [
+          "Hipokaliemia – diuretyki",
+          "3",
+          "3154 / 3114",
+          "259 / 25",
+          "10,73 (0,32–354,58)",
+          "80,9 / 1,385",
+          "–"
+        ],
+        [
+          "Dna moczanowa – diuretyki",
+          "5",
+          "12 121 / 12 190",
+          "237 / 29",
+          "4,48 (0,79–26,54)",
+          "85,0 / 1,547",
+          "0,05–388,68"
+        ]
+      ],
+      "note": "Leki RAA – działające na układ renina–angiotensyna–aldosteron (np. inhibitory konwertazy angiotensyny, antagoniści receptora angiotensyny II, bezpośrednie inhibitory reniny); diuretyki – tiazydowe i tiazydopodobne. Efekt = ryzyko względne."
+    },
+    {
+      "t": "p",
+      "pl": "Inne ogólne działania niepożądane, takie jak upadki, hipotensja, omdlenia i złamania, oceniano według klasy leku, ale nie stwierdzono istotnych efektów swoistych dla leku (ryciny uzupełniające 1 i 12–14).",
+      "en": "Other generic adverse events such as falls, hypotension, syncope, and fractures were examined by drug class, but no significant drug specific effects were observed (supplementary figures 1 and 12-14)."
+    },
+    {
+      "t": "h3",
+      "pl": "Zdarzenia sercowo-naczyniowe i zgony",
+      "en": "Cardiovascular and mortality outcomes"
+    },
+    {
+      "t": "p",
+      "pl": "Średnio w badaniach analizujących punkty końcowe metodą czasu do zdarzenia leczenie hipotensyjne wiązało się ze zmniejszeniem ryzyka zgonu sercowo-naczyniowego (hazard względny 0,92; 95% przedział ufności 0,86–0,99; τ² = 0,011; I² = 54,6%; n = 21 badań; ryc. 5), zgonu z dowolnej przyczyny (0,93; 0,88–0,98; τ² = 0,008; I² = 50,4%; n = 32 badania; rycina uzupełniająca 15) i udaru (0,84; 0,76–0,93; τ² = 0,013; I² = 44,8%; n = 17; rycina uzupełniająca 16) (tabela 2). Nie stwierdzono wyraźnego związku leczenia hipotensyjnego z zawałem serca (rycina uzupełniająca 17).",
+      "en": "On average across studies examining outcomes using time-to-event analyses, antihypertensive treatment was associated with a reduction in cardiovascular death (hazard ratio 0.92, 95% confidence interval 0.86 to 0.99, τ²=0.011, I²=54.6%, n=21 studies; fig 5), all cause mortality (0.93, 0.88 to 0.98, τ²=0.008, I²=50.4%, n=32 studies; supplementary figure 15), and stroke (0.84, 0.76 to 0.93, τ²=0.013, I²=44.8%, n=17; supplementary figure 16) (table 2). No clear evidence was found of an association between antihypertensive treatment and myocardial infarction (supplementary figure 17)."
+    },
+    {
+      "t": "p",
+      "pl": "Rycina 5 (wykres leśny) przedstawia metaanalizę z efektami losowymi badań z randomizacją oceniających związek leczenia hipotensyjnego ze zgonem sercowo-naczyniowym.",
+      "en": "Fig 5 Random effects meta-analysis of randomised controlled trials examining the association between antihypertensive treatment and cardiovascular death"
+    },
+    {
+      "t": "more",
+      "title": "Analizy wrażliwości (z tabelą 4)",
+      "sum": "Metaregresja nie wykazała związku efektów z jakością badań. Wykresy lejkowe były asymetryczne (możliwy błąd publikacji) dla hiperkaliemii i hipotensji – brakowało mniejszych badań z mniejszymi efektami.\n\nGdy ograniczono się do działań niepożądanych, które doprowadziły do trwałego wycofania z badania: hiperkaliemia RR 2,28 (1,70–3,05; 13 badań), hipotensja 2,18 (1,84–2,58; 18 badań), omdlenie 2,17 (1,20–3,90; 6 badań) – więcej niż w analizie głównej; ostre uszkodzenie nerek 1,34 (0,99–1,81; 6 badań) – już nieistotne; dna moczanowa 3,41 (0,08–148,47; 2 badania).",
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Metaregresja związku między obserwowanymi efektami leczenia dla każdego działania niepożądanego a jakością badań nie wykazała wyraźnej zależności (tabela uzupełniająca 3). Wykresy lejkowe były asymetryczne (możliwy błąd publikacji) dla hiperkaliemii i hipotensji – brakowało mniejszych badań z mniejszymi oszacowaniami efektu – czego nie obserwowano dla pozostałych działań niepożądanych (ryciny uzupełniające 18–22).",
+          "en": "Meta-regression examining the relation between the observed treatment effects for each adverse event outcome and study quality found no clear evidence of an association (supplementary table 3). Funnel plots showed asymmetry (potential publication bias) for hyperkalaemia and hypotension events, with smaller studies missing for smaller effect estimates, but this was not evident for other adverse events examined (supplementary figures 18-22)."
+        },
+        {
+          "t": "p",
+          "pl": "Ryciny uzupełniające 23–27 przedstawiają wyniki analiz wrażliwości ograniczonych do badań opisujących działania niepożądane, które doprowadziły do wycofania uczestnika z badania (podsumowanie w tabeli 4). Ze względu na dostępność danych analizy te ograniczono do ostrego uszkodzenia nerek, dny moczanowej, hiperkaliemii, hipotensji i omdleń. W tych analizach zbiorcze ryzyko względne hiperkaliemii, hipotensji i omdleń było większe niż w analizie głównej obejmującej wszystkie badania. Nie było już natomiast dowodów na związek ostrego uszkodzenia nerek z leczeniem hipotensyjnym (tabela 4).",
+          "en": "Supplementary figures 23-27 show the results of sensitivity analyses focusing on studies reporting adverse events that led to participant withdrawal from each trial (summarised in table 4). These analyses were limited to studies reporting acute kidney injury, gout, hyperkalaemia, hypotension, and syncope owing to availability of data. In these analyses, summary risk ratios for hyperkalaemia, hypotension, and syncope were increased compared with the primary analysis including all studies. However, there was no longer evidence that acute kidney injury was associated with antihypertensive treatment (table 4)."
+        },
+        {
+          "t": "table",
+          "cap": "Tabela 4. Analizy wrażliwości: działania niepożądane, które doprowadziły do trwałego wycofania z badania",
+          "head": [
+            "Punkt końcowy",
+            "Liczba badań",
+            "Liczebność: interwencja / kontrola",
+            "Zdarzenia: interwencja / kontrola",
+            "Efekt (95% CI)",
+            "I² (%) / τ²",
+            "95% przedział predykcji"
+          ],
+          "rows": [
+            [
+              "Ostre uszkodzenie nerek",
+              "6",
+              "30 672 / 39 350",
+              "128 / 146",
+              "1,34 (0,99–1,81)",
+              "0,0 / 0,000",
+              "0,97–1,84"
+            ],
+            [
+              "Dna moczanowa",
+              "2",
+              "15 998 / 15 959",
+              "179 / 38",
+              "3,41 (0,08–148,47)",
+              "86,4 / 1,903",
+              "–"
+            ],
+            [
+              "Hiperkaliemia",
+              "13",
+              "34 580 / 38 953",
+              "398 / 189",
+              "2,28 (1,70–3,05)",
+              "22,8 / 0,053",
+              "1,28–4,06"
+            ],
+            [
+              "Hipotensja",
+              "18",
+              "51 063 / 56 030",
+              "1042 / 541",
+              "2,18 (1,84–2,58)",
+              "34,0 / 0,033",
+              "1,43–3,32"
+            ],
+            [
+              "Omdlenie",
+              "6",
+              "34 146 / 34 289",
+              "62 / 28",
+              "2,17 (1,20–3,90)",
+              "0,0 / 0,000",
+              "1,15–4,09"
+            ]
+          ],
+          "note": "Efekt = ryzyko względne."
+        }
+      ],
+      "min": 1
+    },
+    {
+      "t": "h",
+      "pl": "Dyskusja",
+      "en": "Discussion"
+    },
+    {
+      "t": "p",
+      "pl": "Dane z metaanaliz z efektami losowymi 58 badań z randomizacją i ponad 280 000 chorych z nadciśnieniem potwierdzają znaną korzyść leczenia hipotensyjnego w postaci zmniejszenia ryzyka chorób sercowo-naczyniowych. Potwierdzają też związek leczenia hipotensyjnego z działaniami niepożądanymi i pokazują, jak ten związek różni się między niektórymi klasami leków oraz między łagodnymi (np. hipotensja bez upadku) i cięższymi (np. ostre uszkodzenie nerek, omdlenie) działaniami niepożądanymi. Wbrew szeroko rozpowszechnionemu przekonaniu nie stwierdzono związku leczenia z upadkami, ale zaobserwowano związek z omdleniami, co jest ważne, bo omdlenia mogą mocno wpływać na jakość życia i korzystanie z opieki zdrowotnej, a nawet prowadzić do zgonu.",
+      "en": "Data from random effects meta-analyses of 58 randomised controlled trials and more than 280 000 patients with hypertension confirm the known benefit of antihypertensive treatment in reducing the risk of cardiovascular disease. These data also confirm the association between antihypertensive treatment and adverse events and show how this association varies across some drug classes and for mild (eg, hypotension without falls) and more severe (eg, acute kidney injury, syncope) adverse events. Despite a widely held belief, no association was found between treatment and falls, but an association with syncope was observed, which is important as this can have a major impact on quality of life and health service use and could even result in death."
+    },
+    {
+      "t": "p",
+      "pl": "Dane te posłużą do wspólnego podejmowania decyzji (ang. _shared decision making_) o rozpoczęciu i kontynuowaniu leczenia hipotensyjnego, zwłaszcza u chorych z dużym bezwzględnym ryzykiem niektórych działań niepożądanych z powodu wcześniejszych zdarzeń lub słabej czynności nerek. Takie rozmowy będą coraz ważniejsze, w miarę jak pacjenci starzeją się i rozwija się u nich kruchość i wielochorobowość, które mogą zwiększać ryzyko działań niepożądanych.",
+      "en": "These data will inform shared decision making around initiation and continuation of antihypertensive treatment, especially in patients with a high absolute risk of certain adverse outcomes as a result of previous events or poor renal function. Such discussions will become increasingly important as patients age and develop frailty and multimorbidity that could put them at increased risk of adverse events."
+    },
+    {
+      "t": "more",
+      "title": "Mocne strony i ograniczenia",
+      "sum": "Mocne strony: ponad 15 000 przejrzanych artykułów, 58 dużych badań z randomizacją i dużo zdarzeń – moc prawdopodobnie wystarczająca.\n\nOgraniczenia: istotna heterogeniczność i szerokie przedziały predykcji – wyniki interpretować ostrożnie (dla ostrego uszkodzenia nerek i hiperkaliemii heterogeniczność malała po zawężeniu do leków RAA; dla innych zdarzeń wynikała zapewne z różnic populacji, interwencji i schematów badań). Wybiórcze raportowanie i błąd publikacji (hiperkaliemia, hipotensja); nie pytano autorów o dodatkowe dane. Próg ≥ 50 zdarzeń / 650 pacjentolat mógł wykluczyć część przydatnych badań. Działania niepożądane były słabo definiowane (np. rodzaj omdlenia, brak progów hipotensji i ostrego uszkodzenia nerek); włączano tylko jednoznacznie nazwane zdarzenia (np. bez „hipotensji lub zawrotów głowy”), a różnice w wykrywaniu zdarzeń nie powinny dotyczyć ramion w obrębie badania. Nie oceniano m.in. przyrostu masy ciała, zaburzeń seksualnych, zmęczenia i nietolerancji wysiłku. Do badań trafiają osoby mniej kruche – w populacji ogólnej działań niepożądanych może być więcej. Wyniki łączą różne okresy obserwacji; hazardy względne podawano rzadko.",
+      "blocks": [
+        {
+          "t": "p",
+          "pl": "Do przeglądu oceniono ponad 15 000 artykułów i znaleziono 58 badań z randomizacją z dużą liczbą uczestników i działań niepożądanych. Choć moc statystyczna prawdopodobnie wystarczała do wykrycia związków między leczeniem hipotensyjnym a działaniami niepożądanymi, obserwowaliśmy istotną statystycznie heterogeniczność między badaniami, a wynikające z niej przedziały predykcji były szerokie. Taka heterogeniczność może podważać zasadność łączenia niektórych efektów leczenia, dlatego wyniki należy interpretować ostrożnie. W przypadku ostrego uszkodzenia nerek i hiperkaliemii heterogeniczność częściowo wyjaśniało łączenie różnych klas leków i zmniejszała się ona po ograniczeniu analizy do leków działających na układ RAA. Dla pozostałych punktów końcowych heterogeniczności nie dało się wyjaśnić jakością badań ani różnicami w klasie ocenianego leku; populacje, interwencje, porównania i schematy badań bardzo się jednak różniły, co mogło przyczynić się do obserwowanej zmienności.",
+          "en": "More than 15 000 articles were screened for inclusion in this review and 58 randomised controlled trials including a large number of participants and adverse events were identified. Although power was likely to be sufficient to detect associations between antihypertensive treatment and adverse events, we observed statistically significant heterogeneity across studies, and the resulting prediction intervals were wide. Such heterogeneity might preclude pooling of some treatment effects, so caution should be exercised when interpreting the results. For acute kidney injury and hyperkalaemia events, the observed heterogeneity was partly explained by pooling of different drug classes, and heterogeneity was reduced when we focused on drugs that affect the renin angiotensin-aldosterone system. For other outcomes, the observed heterogeneity could not be explained by study quality or differences in the drug class examined in individual trials; however, populations of interest, interventions, comparators, and study designs varied widely across studies, which could have contributed to the observed variation."
+        },
+        {
+          "t": "p",
+          "pl": "Ponieważ przegląd dotyczył działań niepożądanych, problemem mogło być też wybiórcze raportowanie wyników. Stwierdzono cechy błędu publikacji dla niektórych punktów końcowych (hiperkaliemia i hipotensja), co potwierdza wcześniejsze obserwacje, że działania niepożądane są częściej raportowane w badaniach z randomizacją, gdy są istotne statystycznie. W raporcie pojedynczego badania jest to zrozumiałe, ale dla bazy danych naukowych lepiej byłoby, gdyby w badaniach klinicznych raportowano wszystkie działania niepożądane – umożliwiłoby to pełniejsze metaanalizy w przyszłości. Ograniczeniem tego przeglądu jest to, że nie kontaktowano się z autorami oryginalnych badań w celu uzyskania tych dodatkowych danych.",
+          "en": "As this review focused on adverse events, selective outcome reporting might also have been a problem. Evidence was found of publication bias for certain outcomes (hyperkalaemia and hypotension), confirming the findings of previous studies that showed adverse events are more likely to be reported in randomised controlled trials when they are statistically significant. This is understandable in the context of single trial reporting, but it would be better for the evidence base if all adverse events were reported in clinical trials to enable more complete meta-analyses in the future. It is a limitation of this review that original study authors were not contacted for these additional data."
+        },
+        {
+          "t": "p",
+          "pl": "Przegląd skupił się na dużych badaniach z randomizacją, tak by obejmował badania z co najmniej 50 działaniami niepożądanymi (a zatem 650 pacjentolatami obserwacji). Ograniczenie wielkości badań wybrano, by przegląd był wykonalny pod względem selekcji i analizy oraz by uniknąć włączania licznych małych, wczesnych badań mechanistycznych o różnej jakości metodologicznej. Próg dobrano tak, by badania dawały oszacowania związku leczenia z punktami końcowymi o odpowiedniej mocy. Możliwe, że wykluczono niektóre przydatne badania, choć do włączenia nadal pozostało wiele istotnych badań.",
+          "en": "This review focused on large randomised controlled trials with the aim of including those with at least 50 adverse events (and therefore 650 patient years of follow-up). This restriction on study size was chosen to make the review more manageable in terms of screening and analysis and avoid inclusion of numerous small early phase mechanistic studies of varying methodological quality. The cut-off for this inclusion was chosen to ensure studies provided adequately powered estimates of association between treatment and outcomes. It is possible that some useful trials could have been excluded, although many relevant trials were still available for inclusion."
+        },
+        {
+          "t": "p",
+          "pl": "We wszystkich włączonych badaniach działania niepożądane były słabo zdefiniowane i prawdopodobnie różniły się między badaniami. Na przykład wiele badań wymieniało omdlenie jako punkt końcowy, ale nie podawało, jakiego rodzaju zdarzenia omdleniowe obejmowało. Tam, gdzie to możliwe, przyjmowano zachowawcze podejście do włączania punktów końcowych – uwzględniano tylko te jednoznacznie nazwane. Na przykład włączano badania podające hipotensję lub ostre uszkodzenie nerek, ale wykluczano te podające „hipotensję lub zawroty głowy” albo „pogorszenie czynności nerek”. Mimo to włączono niektóre badania, które nie podawały progów użytych do definiowania hipotensji lub ostrego uszkodzenia nerek. Mogło to spowodować pominięcie części istotnych danych dla niektórych punktów końcowych, ale dzięki temu włączone dane były prawdopodobnie na tyle podobne, by można je było łączyć w metaanalizie. Choć jakość wykrywania działań niepożądanych zapewne różniła się między badaniami, nie powinna różnić się między ramionami w obrębie badania. Dlatego różnice w jakości wykrywania działań niepożądanych raczej nie wpłynęły na przedstawione względne efekty leczenia.",
+          "en": "Across all included trials, adverse events were poorly defined and probably varied across studies. For instance, many studies referred to syncope as an outcome, but did not say what type of syncopal event this might have included. A conservative approach to inclusion of outcomes was taken when possible, and only those explicitly stating the outcome of interest were included. For example, trials reporting hypotension or acute kidney injury were included, but those reporting hypotension or dizziness or renal impairment were excluded. Despite this approach, some studies were included that did not specify the thresholds used to define hypotension or acute kidney injury. This could have resulted in some relevant data for certain outcomes being missed, but this meant those that were included were likely to be sufficiently similar to enable pooling in a meta-analysis. Although the quality of adverse event ascertainment is likely to have varied between trials, it would not be expected to vary between treatment arms within trials. Thus it is unlikely that differences in the quality of adverse event ascertainment would have affected the relative treatment effects presented in this review."
+        },
+        {
+          "t": "p",
+          "pl": "Interesujące nas działania niepożądane określiliśmy z góry na podstawie tych opisywanych w ostatnich dużych badaniach leczenia obniżającego ciśnienie. Mogą istnieć inne ważne dla pacjentów szkody, takie jak przyrost masy ciała, zaburzenia seksualne, zmęczenie i nietolerancja wysiłku, opisane w oryginalnych badaniach, ale nieujęte w tym przeglądzie. Ich raportowanie prawdopodobnie jednak się różni, bo wiele z nich nie ma ustandaryzowanych definicji. Niektóre mogą być rejestrowane, ale nieraportowane. Trzeba też pamiętać, że do badań z randomizacją często dobiera się populacje z mniejszą kruchością i wielochorobowością, które lepiej tolerują leczenie. Dlatego we włączonych badaniach mogło zostać opisanych mniej działań niepożądanych, niż można by oczekiwać w populacji ogólnej.",
+          "en": "We prespecified adverse events of interest based on those reported in recent large scale trials of blood pressure lowering treatment. Other patient focused harm outcomes, such as weight gain, sexual dysfunction, fatigue, and exercise intolerance might exist that were reported in the original trials but not captured as part of this review. However, the reporting of these events is likely to vary because many have no standardised definitions. Some might be captured but not reported. It is also important to note that randomised controlled trials often select populations with less frailty and multimorbidity who are more likely to tolerate treatment. Therefore, fewer adverse events might have been reported in the included trials than would be expected in the general population."
+        },
+        {
+          "t": "p",
+          "pl": "Czas wystąpienia punktów końcowych uwzględnionych w metaanalizach różnił się między badaniami, więc podane ryzyka względne i ilorazy szans są podsumowaniem dla różnych okresów. Tam, gdzie to było możliwe, łączyliśmy hazardy względne, ale podawano je rzadko.",
+          "en": "For outcomes included in meta-analyses, the time points at which they occurred varied across studies, and so the risk ratios and odds ratios provided relate to a summary across different times. We did synthesise hazard ratios when available, but these were rarely reported."
+        }
+      ],
+      "min": 4
+    },
+    {
+      "t": "h3",
+      "pl": "Porównanie z innymi badaniami",
+      "en": "Comparison with other studies"
+    },
+    {
+      "t": "p",
+      "pl": "Niewiele wcześniejszych metaanaliz ilościowo oceniało związek leczenia hipotensyjnego z działaniami niepożądanymi. Thomopoulos i wsp. badali związek leczenia hipotensyjnego z trwałym przerwaniem leczenia z powodu działań niepożądanych i stwierdzili niemal dwukrotny wzrost ryzyka (standaryzowane ryzyko względne 1,89; 95% przedział ufności 1,51–2,39). Było to zbliżone do wyników naszych analiz wrażliwości ograniczonych do trwałego wycofania z badania z powodu hiperkaliemii, hipotensji i omdleń. Związki te były silniejsze niż w analizie głównej obejmującej wszystkie zgłoszone działania niepożądane. Możliwe, że zdarzenia te częściej raportowano w grupie interwencji, gdy uznano je za na tyle poważne, by prowadziły do wycofania. Choć przegląd dotyczył działań niepożądanych, stwierdziliśmy korzystny wpływ leczenia na umieralność ogólną, umieralność sercowo-naczyniową i udar, ale nie na zawał serca – co opisywano już wcześniej.",
+      "en": "Few previous meta-analyses have quantified the association between antihypertensive treatment and adverse events. Thomopoulos and colleagues examined the association between antihypertensive treatment and permanent discontinuation of treatment because of adverse events and found that antihypertensives were associated with a near doubling of risk (standardised relative risk 1.89, 95% confidence interval 1.51 to 2.39). This was similar to findings from our sensitivity analyses focusing on permanent withdrawal as a result of hyperkalaemia, hypotension, and syncope events. These associations were stronger than those observed in the primary analysis focusing on all adverse event reporting. It is possible that these events were more likely to be reported in the intervention group when they were considered serious enough to lead to withdrawal. Although the focus of this review was on adverse events, we found evidence for the beneficial effects of treatment on all cause mortality, cardiovascular mortality, and stroke, but not on myocardial infarction, as has been reported previously."
+    },
+    {
+      "t": "p",
+      "pl": "Frey i wsp. skupili się na danych z siedmiu oryginalnych badań oceniających szkody intensywnego obniżania ciśnienia (≤ 130 mm Hg) w porównaniu z leczeniem standardowym (< 140 mm Hg). Choć tylu badań było za mało, by wykonać metaanalizę, opisowe podsumowanie sugerowało, że intensywne obniżanie ciśnienia może wiązać się z częstszymi poważnymi działaniami niepożądanymi. Obecna analiza objęła wszystkie badania leczenia obniżającego ciśnienie, co pozwoliło na metaanalizy związku leczenia hipotensyjnego z działaniami niepożądanymi i ocenę, jak ten związek różni się dla łagodnych i cięższych działań niepożądanych. Stwierdziliśmy zwiększone ryzyko ostrego uszkodzenia nerek, hiperkaliemii, hipotensji i omdleń podczas leczenia hipotensyjnego.",
+      "en": "Frey and colleagues focused on data from seven original studies investigating the harms of intensive blood pressure lowering targets (≤130 mm Hg) versus usual care (<140 mm Hg). Although this number of studies was insufficient to conduct a meta-analysis, the descriptive summary suggested that intensive blood pressure lowering might be associated with higher rates of serious adverse events. The present analysis included all trials of blood pressure lowering treatment enabling meta-analyses of the association between antihypertensive treatment and adverse events and how this association varies across mild and more severe adverse events. We identified an increased risk of acute kidney injury, hyperkalaemia, hypotension, and syncope with antihypertensive treatment."
+    },
+    {
+      "t": "p",
+      "pl": "Analizy warstwowe według klasy leku sugerowały, że związek z ostrym uszkodzeniem nerek i hiperkaliemią wynikał głównie ze stosowania leków działających na układ RAA (np. inhibitorów konwertazy angiotensyny, antagonistów receptora angiotensyny II i bezpośrednich inhibitorów reniny). Nie stwierdzono natomiast związku tej klasy leków z upadkami, złamaniami, dną moczanową ani hipokaliemią. W analizach u chorych leczonych diuretykami obserwowano 10-krotny wzrost ryzyka hipokaliemii, ale wynik ten pochodził tylko z trzech badań o dużej heterogeniczności. Zbiorczy efekt miał szerokie przedziały ufności i nie był istotny statystycznie. Ten zerowy wynik kontrastował z wcześniejszymi pracami, które zalecają rutynowe monitorowanie stężenia potasu w celu wykrycia hipokaliemii u chorych leczonych diuretykami. Może to wynikać z małej liczby włączonych badań dotyczących tej klasy leków.",
+      "en": "Stratified analyses by drug class suggested that associations with acute kidney injury and hyperkalaemia were mostly driven by the use of drugs that affect the renin angiotensin-aldosterone system (eg, angiotensin converting enzyme inhibitors, angiotensin II receptor blockers, and direct renin inhibitors). However, no evidence was found of an association with this class of drug and falls, fractures, gout, or hypokalaemia. In analyses that focused on patients prescribed diuretics, a 10-fold increase in the risk of hypokalaemia was observed, but this association was derived from only three trials, with high between study heterogeneity. The pooled effect had large confidence intervals and was not statistically significant. This null finding contrasted with previous studies that recommend routine monitoring of potassium to detect hypokalaemia in patients prescribed diuretics. This could be explained by the small number of included trials examining this drug class."
+    },
+    {
+      "t": "p",
+      "pl": "W piśmiennictwie toczy się duża dyskusja o związku leczenia hipotensyjnego z upadkami. Większość danych wskazujących na taki związek pochodzi z badań obserwacyjnych, podatnych na zakłócenie przez wskazanie. Mimo sprzecznych danych nadal powszechne jest przekonanie, że leczenie hipotensyjne zwiększa ryzyko upadków. W tym badaniu nie stwierdzono związku leczenia ani niższych wartości docelowych ciśnienia z upadkami, ale stwierdzono związek z omdleniami. Choć omdlenie jest częstą przyczyną upadków, nie wszystkie upadki są spowodowane omdleniem, a więc nie wszystkie upadki będą związane z leczeniem obniżającym ciśnienie. Ponadto zgłaszanie upadków może różnić się między uczestnikami (nie każdy po upadku trafi do szpitala lub do lekarza rodzinnego), a uczestników mogą częściej wycofywać z badania po zdarzeniach, które można uznać za zapowiedź upadków i złamań (np. hipotensji). Jeśli tak jest, a lekarze prowadzący nie reagują na epizody hipotensji, częstość poważnych upadków i złamań związanych z leczeniem hipotensyjnym w codziennej praktyce może być większa.",
+      "en": "Much debate exists in the literature on the association between antihypertensive treatment and falls. Most data showing an association originate from observational studies, which are prone to bias from confounding by indication. Despite conflicting evidence, a wide held belief remains that antihypertensive treatment increases the risk of falls. This study found no evidence for an association between treatment or lower blood pressure targets and falls, but an association was found with syncope. Although syncope is a common cause of falls, not all falls are caused by syncope and therefore not all falls will be related to blood pressure lowering treatment. In addition, reporting of falls might vary among participants (ie, not all participants will be admitted to hospital or see their primary care doctor after a fall) and participants might be more likely to be withdrawn from a trial when experiencing events that could be considered precursors to falls and fractures (eg, hypotension). If this were the case and hypotension events are not dealt with by treating doctors, the incidence of serious falls and fractures associated with antihypertensive treatment could be greater in routine clinical practice."
+    },
+    {
+      "t": "h3",
+      "pl": "Znaczenie dla praktyki i polityki zdrowotnej",
+      "en": "Policy implications"
+    },
+    {
+      "t": "p",
+      "pl": "Przedstawione dane jasno pokazują korzyści i szkody leczenia hipotensyjnego w odniesieniu do konkretnych zdarzeń sercowo-naczyniowych i działań niepożądanych. Podkreślają też, że niektóre działania niepożądane mogą być swoiste dla klasy leku (np. leki działające na układ RAA a ostre uszkodzenie nerek lub hiperkaliemia). Ten szczegół jest ważny, bo część działań niepożądanych opisywanych w badaniach z randomizacją można uznać za stosunkowo łagodne i warte ryzyka w zestawieniu z dużymi korzyściami leczenia. Nowe dane pozwolą pacjentom i lekarzom uwzględnić te korzyści i ryzyka, jak zalecają wytyczne kliniczne. Jest to szczególnie ważne teraz, gdy wytyczne leczenia nadciśnienia na całym świecie coraz częściej zalecają intensywniejsze leczenie, ale z różnymi wartościami docelowymi – co oznacza, że u każdego chorego potrzebne jest podejście indywidualne.",
+      "en": "The present data clearly show the benefits and harms of antihypertensive treatment for specific cardiovascular outcomes and adverse events. The data also highlight that certain adverse events might be specific to certain drug classes (eg, renin angiotensin-aldosterone system drugs and acute kidney injury or hyperkalaemia). This detail is important because some adverse events reported in randomised controlled trials might be considered relatively mild and worth the risk when weighed against the substantial benefits of treatment. These new data will allow patients and clinicians to take into consideration these benefits and risks, as has been recommended in clinical guidelines. This is particularly important now that guidelines for the management of hypertension across the world increasingly recommend more intensive treatment, but with conflicting blood pressure targets, meaning a personalised approach is required for each patient."
+    },
+    {
+      "t": "p",
+      "pl": "Te dane najlepiej łączyć z informacją o bezwzględnym ryzyku każdej szkody u danej osoby, by podejmować świadome, zindywidualizowane decyzje terapeutyczne. Ten proces jest złożony i wymaga danych w czasie rzeczywistym, co sugeruje, że przyszłością będą narzędzia wbudowane w elektroniczną dokumentację medyczną. Potrzebne są dalsze prace, by lepiej zrozumieć wyniki tej metaanalizy (podsumowującej przeciętne ryzyka względne u wszystkich uczestników i we wszystkich badaniach) w kontekście indywidualnego ryzyka bezwzględnego – tak, by rozpoczynanie i odstawianie leczenia kierować do tych, którzy zyskają najwięcej. Dopóki takich informacji brakuje, lekarze powinni zwracać szczególną uwagę na chorych, u których wystąpiły już działania niepożądane, lub ze słabą czynnością nerek.",
+      "en": "The present data should ideally be combined with information about an individual’s absolute risk of each harm outcome to make informed, personalised treatment decisions. This process is complex and requires real time data, which suggests that tools embedded in electronic health records will be the way forward. Further work is needed to understand better the results of this meta-analysis (which summarises average risk ratios across all participants and studies) in the context of individualised absolute risks so that treatment initiation and discontinuation can be targeted at those with the most to gain. In the absence of such information, doctors should focus on patients who have experienced previous adverse events or have poor renal function."
+    },
+    {
+      "t": "h",
+      "pl": "Wnioski",
+      "en": "Conclusions"
+    },
+    {
+      "t": "p",
+      "pl": "Przegląd nie wykazał związku leczenia hipotensyjnego z upadkami (główny punkt końcowy) ani złamaniami, ale pokazał zróżnicowany związek leczenia hipotensyjnego z łagodnymi (np. hipotensja bez upadku) i cięższymi (np. ostre uszkodzenie nerek, omdlenie) działaniami niepożądanymi. Niektóre efekty okazały się swoiste dla klasy stosowanego leku. U chorych z dużym ryzykiem szkód polekowych z powodu wcześniejszych działań niepożądanych lub słabej czynności nerek dane te powinny wspierać wspólne podejmowanie decyzji przez lekarza i pacjenta o rozpoczęciu i kontynuowaniu leczenia hipotensyjnego.",
+      "en": "This review found no evidence of an association between antihypertensive treatment and falls (primary outcome) or fractures but did show a variation in the association between antihypertensive treatment and mild (eg, hypotension without falls) and more severe (eg, acute kidney injury, syncope) adverse events. Some effects were found to be specific to the drug class used. In patients at high risk of drug harms because of previous adverse events or poor renal function, these data should be used to inform shared decision making between doctors and patients around initiation and continuation of antihypertensive treatment."
+    },
+    {
+      "t": "h3",
+      "pl": "Co już wiadomo",
+      "en": "What is already known on this topic"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "Istnieje wiele metaanaliz badań z randomizacją oceniających skuteczność leczenia hipotensyjnego, ale niewiele z nich badało możliwe szkody.",
+        "Dotychczasowe metaanalizy oceniały związek leczenia hipotensyjnego ze wszystkimi działaniami niepożądanymi łącznie, grupując łagodne i poważniejsze zdarzenia.",
+        "Związek leczenia hipotensyjnego z konkretnymi działaniami niepożądanymi jest niejasny."
+      ],
+      "en": [
+        "Many meta-analyses exist of randomised controlled trials that examine the efficacy of antihypertensive treatment, but few have studied potential harms",
+        "Existing meta-analyses have focused on the association between antihypertensive treatment and all adverse events, grouping mild and more serious outcomes",
+        "The association between antihypertensive treatment and specific adverse events is unclear"
+      ]
+    },
+    {
+      "t": "h3",
+      "pl": "Co wnosi to badanie",
+      "en": "What this study adds"
+    },
+    {
+      "t": "ul",
+      "pl": [
+        "W metaanalizie 58 badań z randomizacją obejmujących 280 638 uczestników nie stwierdzono związku leczenia hipotensyjnego z upadkami (główny punkt końcowy) ani złamaniami.",
+        "Stwierdzono natomiast związek leczenia hipotensyjnego zarówno z łagodnymi (hipotensja), jak i z cięższymi (ostre uszkodzenie nerek, omdlenie) działaniami niepożądanymi.",
+        "Dane te mogą wspierać wspólne podejmowanie decyzji przez lekarza i pacjenta o korzyściach i szkodach rozpoczęcia i kontynuowania leczenia hipotensyjnego, zwłaszcza u osób z dużym ryzykiem szkód z powodu wcześniejszych działań niepożądanych lub słabej czynności nerek."
+      ],
+      "en": [
+        "In a meta-analysis of 58 randomised controlled trials, including 280 638 participants, no evidence was found of an association between antihypertensive treatment and falls (primary outcome) or fractures",
+        "Evidence was, however, found of an association between antihypertensive treatment and potentially both mild (hypotension) and more severe (acute kidney injury, syncope) adverse events",
+        "These data might be used to inform shared decision making between doctors and patients about the benefits and harms of initiation and continuation of antihypertensives, especially in those at high risk of harm because of previous adverse events or poor renal function"
+      ]
+    }
+  ]
+}
