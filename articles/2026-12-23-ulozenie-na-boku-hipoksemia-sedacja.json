@@ -1,0 +1,1073 @@
+{
+ "id": "2026-12-23-ulozenie-na-boku-hipoksemia-sedacja",
+ "date": "2026-12-23",
+ "kind": "nowosci",
+ "domain": "ratunkowa",
+ "minutes": 26,
+ "minutesFull": 34,
+ "long": false,
+ "lek": true,
+ "title": "Na bok czy na plecy? Ułożenie na boku po ekstubacji zmniejsza hipoksemię o ⅔ – badanie z randomizacją (BMJ 2025)",
+ "titleOrig": "Effect of lateral versus supine positioning on hypoxaemia in sedated adults: multicentre randomised controlled trial",
+ "why": "Zapadanie się języka u chorego w sedacji to codzienność na SOR-ze, sali wybudzeń i przy endoskopii. To duże badanie z randomizacją (**2143 chorych**) pokazuje, że samo **ułożenie na boku** – bez sprzętu i kosztów – zmniejsza hipoksemię z **15,0% do 5,4%** (NNT 11) i ciężką hipoksemię z 4,8% do 0,7%. Przy okazji powtórzysz skalę Ramsaya, klasę Mallampatiego i rękoczyny udrażniające.",
+ "scope": {
+  "full": true,
+  "text": "Pełne tłumaczenie całej pracy (bez streszczenia – jego treść powtarza się w tekście – bibliografii i materiałów uzupełniających). W tekście głównym: ramki „co wiadomo / co wnosi”, wstęp, metody, wszystkie wyniki z tabelą 2, główna część dyskusji, ograniczenia i wnioski. W omówieniach (pełny tekst pod przyciskiem): liczebność próby i statystyka, tabela 1 (cechy wyjściowe), porównanie z innymi badaniami i mechanizmy w podgrupach. Ryciny opisane słownie."
+ },
+ "readerNotes": [
+  "To **sala pooperacyjna po znieczuleniu ogólnym z intubacją**, a nie sedacja proceduralna na SOR-ze czy przy endoskopii – chorzy byli „w sedacji” resztkowej po ekstubacji (Ramsay 2–4). Przenoszenie wyników na inne sytuacje to ekstrapolacja.",
+  "Badanie **otwarte** (nie da się zaślepić pozycji) – personel wiedział, kto leży na boku; częściowo równoważy to obiektywny pomiar SpO₂, ale już decyzje o „proaktywnych” interwencjach i o wypisie z sali mogły być stronnicze.",
+  "Grupa kontrolna leżała **płasko (0°)**, bez poduszki. W wielu ośrodkach standardem jest wezgłowie uniesione o ok. 30° – z tym ułożeniem nie porównywano, więc przewaga nad pozycją półsiedzącą jest nieznana (autorzy to przyznają).",
+  "Populacja chińska: młodsza (średnio 53 lata) i szczuplejsza (BMI 23,9), tylko 1,8% zabiegów pilnych, OSAS u 0,2% – u otyłych, starszych i z bezdechem sennym efekt może być inny. W podgrupach (palacze, Mallampati 3–4, laryngologia, ginekologia) korzyści nie było widać.",
+  "Obserwacja trwała tylko **10 minut** przy tlenie 2 l/min przez cewnik donosowy. Liczebność przekroczono (2143 zamiast 1752) – autorzy zapewniają, że bez wglądu w wyniki.",
+  "Skrócenie pobytu na sali o 2,2 minuty jest istotne statystycznie, ale klinicznie niewielkie. Różnica częstości serca i ciśnienia między pozycjami nie jest „bezpieczeństwem” samym w sobie – zdarzeń poważnych (intubacji, rurek) nie było w żadnej grupie.",
+  "Ułożenie na boku u chorego nieprzytomnego z zachowanym oddechem (pozycja bezpieczna) zalecają wytyczne pierwszej pomocy ERC – to badanie wspiera tę samą zasadę w szpitalu, ale **nie zastępuje** rękoczynów udrażniających, monitorowania ani tlenu."
+ ],
+ "source": {
+  "authors": "Hui Ye, Li-Hua Chu, Guo-Hao Xie, Ye-Jing Hua, Yi Lou, Qiao-Hong Wang, Zhi-Xin Xu, Meng-Yan Tang, Bing-Duo Wang, Hui-Yi Hu, Jing Ying, Tian Yu, Hai-Ying Wang, Yuan Wang, Zhi-Jian Ye, Xiao-Fang Bao, Ming-Cang Wang, Ling-Yang Chen, Xiao-Xia Wang, Xing-Bo Zhang, Chang-Shun Huang, Jun Wang, Ya-Ping Lu, Fo-Quan Luo, Wang Zhou, Chuan-Guang Wang, Hao Cheng, Wen-Jie Liu, Jie Luo, Yan-Qin Wu, Ru-Ru Li, Dong Wang, Ling-Qian Hou, Lu Shi, Jun Zhang, Kun Wang, Xin Pi, Rong Zhou, Qin-Qin Yang, Pei-Ling Wan, Hui Li, Shui-Jing Wu, Sheng-Wen Song, Ping Cui, Liqi Shu, Nazrul Islam, Xiang-Ming Fang",
+  "journal": "BMJ",
+  "year": 2025,
+  "doi": "10.1136/bmj-2025-084539",
+  "pmid": "40829895",
+  "pmcid": "PMC12362200",
+  "citation": "Ye H, Chu LH, Xie GH, et al. Effect of lateral versus supine positioning on hypoxaemia in sedated adults: multicentre randomised controlled trial. BMJ. 2025;390:e084539. ClinicalTrials.gov NCT06459167."
+ },
+ "license": {
+  "name": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "changes": "Zmiany: tłumaczenie na język polski; tabele 1 i 2 przetłumaczone i przeformatowane (tabela 2 – efekty w jednej kolumnie); ryciny 1–2 opisane słownie; pominięcie streszczenia, bibliografii, materiałów uzupełniających, linków i numerów odnośników; część rozdziałów jako omówienia z pełnym tekstem pod przyciskiem; dodanie uwag dla czytelnika, podsumowania, pytań i fiszek."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Co już wiadomo na ten temat",
+   "en": "What is already known on this topic"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Hipoksemia to częste i potencjalnie zagrażające życiu powikłanie u chorych w sedacji.",
+    "Opóźnienie interwencji z powodu braku personelu wyszkolonego w postępowaniu z drogami oddechowymi może zwiększać chorobowość i umieralność.",
+    "Choć ułożenie na boku jest szeroko zalecane w pierwszej pomocy u nieprzytomnych oddychających samodzielnie, jego rola w zapobieganiu hipoksemii lub jej łagodzeniu u chorych w sedacji pozostaje niejasna."
+   ],
+   "en": [
+    "Hypoxaemia is a common and potentially life threatening complication in sedated patients",
+    "Delays in intervention, owing to a shortage of skilled respiratory clinicians, can increase morbidity and mortality",
+    "Although lateral positioning is widely recommended as a first aid manoeuvre for unresponsive patients with spontaneous breathing, its role in preventing or mitigating hypoxaemia in sedated patients remains unclear"
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Co wnosi to badanie",
+   "en": "What this study adds"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "W tym dużym, wieloośrodkowym badaniu z randomizacją ułożenie na boku istotnie zmniejszyło zarówno częstość, jak i ciężkość hipoksemii u dorosłych w sedacji na sali pooperacyjnej (wybudzeniowej).",
+    "Wyniki przemawiają za ułożeniem na boku jako prostą, tanią i skuteczną metodą postępowania oddechowego u dorosłych w sedacji, zwłaszcza tam, gdzie dostęp do specjalistycznej opieki oddechowej jest ograniczony."
+   ],
+   "en": [
+    "In this large, multicentre, randomised controlled trial, lateral positioning significantly reduced both the incidence and the severity of hypoxaemia in sedated adults in the post-anaesthesia care unit",
+    "These findings support the use of lateral positioning as a simple, low cost, and effective respiratory management strategy for sedated adults, especially in resource constrained settings where access to specialised respiratory care is limited"
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Wprowadzenie",
+   "en": "Introduction"
+  },
+  {
+   "t": "p",
+   "pl": "Hipoksemia to krytyczne i potencjalnie zagrażające życiu powikłanie u chorych w sedacji – jej częstość wynosi od 4% do 71%. Może wystąpić w wielu sytuacjach, m.in. w szpitalnym oddziale ratunkowym, podczas endoskopii oraz zabiegów u chorych hospitalizowanych i ambulatoryjnych. Jest też problemem w sedacji paliatywnej, w której duszność odczuwa duża część chorych. Hipoksemia może prowadzić do zaburzeń rytmu, dekompensacji hemodynamicznej i niedotlenieniowego uszkodzenia mózgu. Dłuższe niedotlenienie może wywołać zdarzenia zagrażające życiu, takie jak zatrzymanie krążenia czy przetrwały stan wegetatywny. Potrzebne są więc mniej uciążliwe metody postępowania oddechowego – niezależnie od sposobu podawania tlenu czy stosowania sztucznych dróg oddechowych. Hipoksemia u chorych w sedacji często wynika z depresji oddechowej wywołanej lekami sedacyjnymi i niedrożności górnych dróg oddechowych. Standardowe postępowanie to tlenoterapia i manewry udrażniające drogi oddechowe. Opóźnienie interwencji, np. z powodu braku lekarzy wyszkolonych w postępowaniu z drogami oddechowymi, może jednak pogorszyć wyniki leczenia i zwiększyć koszty opieki. Dlatego konieczne jest doskonalenie metod zapobiegania hipoksemii u chorych w sedacji.",
+   "en": "Hypoxaemia is a critical and potentially life threatening complication in sedated patients, with incidence rates ranging from 4% to 71%. It can occur across a wide range of settings, including the emergency department and during endoscopy and inpatient and outpatient procedures. It is also troublesome in palliative sedation, with a high proportion of patients experiencing dyspnoea. Hypoxaemia can lead to adverse outcomes, such as arrhythmias, haemodynamic decompensation, and hypoxic brain injury. Further prolonged oxygen deprivation can precipitate life threatening events like cardiac arrest or persistent vegetative state. Therefore, less burdensome respiratory strategies are needed, regardless of oxygen delivery or the use of artificial airways. Hypoxaemia frequently occurs in sedated patients due to sedative induced respiratory depression and upper airway obstruction. Conventional management typically involves oxygen supplementation and airway rescue manoeuvre. Delays in intervention, however, such as a shortage of skilled airway management clinicians, can worsen patient outcomes, and can also increase healthcare costs. Therefore, optimising strategies to prevent hypoxaemia in sedated patients is imperative."
+  },
+  {
+   "t": "p",
+   "pl": "Wiele prac opisuje, że standardowe ułożenie na plecach nasila grawitacyjne przemieszczanie się tkanek miękkich gardła, zwiększając prawdopodobieństwo niedrożności, zwłaszcza w sedacji. Inne pozycje, np. półsiedząca lub na brzuchu, mogą poprawić stosunek wentylacji do perfuzji, ale nie rozwiązują bezpośrednio problemu niedrożności górnych dróg oddechowych. Ułożenie na boku teoretycznie zmniejsza te efekty grawitacji, ale dane przemawiające za jego rutynowym stosowaniem są ograniczone – pochodzą głównie z małych badań lub dotyczą konkretnych zabiegów. Niektóre mniejsze badania wskazują, że ułożenie na boku może zmniejszać zapadanie się dróg oddechowych i poprawiać utlenowanie przez ograniczenie sił grawitacji upośledzających ich drożność. Inne badania wykazały, że ułożenie na boku w porównaniu z ułożeniem na plecach wiązało się z rzadszymi bezdechami podczas różnych zabiegów. Ponadto taka zmiana pozycji jest już rutynowo zalecana w pierwszej pomocy u chorych niebędących na czczo i u nieprzytomnych oddychających samodzielnie – w celu zmniejszenia ryzyka zachłyśnięcia.",
+   "en": "Conventional supine positioning of patients has been broadly reported to exacerbate gravitational displacement of soft tissues in the pharyngeal airway, increasing the likelihood of obstruction, especially during sedation. Although alternative positions, such as semi-recumbent or prone, can enhance ventilation-perfusion matching, they do not deal directly with upper airway obstruction. Lateral positioning theoretically mitigates these gravitational effects, but evidence supporting its application in routine clinical care is limited, derived mainly from small studies or in the context of specific procedures. Some smaller scale studies indicate that lateral positioning may alleviate airway collapse and improve oxygenation by reducing gravitational forces that compromise airway patency. Other studies also found that the lateral position, compared with supine position, was associated with lower rates of apnoea during different procedures. Additionally, such positional adjustments are already routinely recommended as a first aid measure for non-fasted patients and unresponsive patients with spontaneous breathing to reduce aspiration risk."
+  },
+  {
+   "t": "p",
+   "pl": "Mimo tych obiecujących obserwacji wpływ ułożenia na boku na zapobieganie hipoksemii u dorosłych w sedacji pozostaje niejasny. W tym wieloośrodkowym badaniu z randomizacją na dużej grupie uczestników chcieliśmy wypełnić tę lukę w wiedzy.",
+   "en": "Despite these promising observations, the effect of lateral positioning on prevention of hypoxaemia in sedated adults remains unclear. In this multicentre randomised controlled trial with a large sample of participants, we aimed to address this gap in knowledge."
+  },
+  {
+   "t": "h",
+   "pl": "Metody",
+   "en": "Methods"
+  },
+  {
+   "t": "h3",
+   "pl": "Plan badania",
+   "en": "Study design"
+  },
+  {
+   "t": "p",
+   "pl": "Było to zainicjowane przez badaczy, wieloośrodkowe, otwarte, ogólnokrajowe badanie z randomizacją, prowadzone w 14 ośrodkach w Chinach od lipca do listopada 2024 r. (zob. tabela uzupełniająca 1).",
+   "en": "This trial was an investigator initiated, multicentre, open label, nationwide, randomised controlled trial conducted across 14 centres in China from July to November 2024 (see supplementary table 1)."
+  },
+  {
+   "t": "p",
+   "pl": "Porównano ułożenie na boku z ułożeniem na plecach u dorosłych w sedacji na sali pooperacyjnej (ang. _post-anaesthesia care unit_, PACU). Protokół zatwierdziła komisja bioetyczna Pierwszego Szpitala Klinicznego Wydziału Lekarskiego Uniwersytetu Zhejiang oraz komisje etyczne wszystkich ośrodków przed rozpoczęciem badania. Protokół był zgodny z Deklaracją Helsińską. Wszyscy uczestnicy przed operacją wyrazili pisemną świadomą zgodę. Po rozpoczęciu rekrutacji nie wprowadzono istotnych zmian w protokole. Z powodu tłumaczenia z chińskiego na angielski istnieją jednak pewne rozbieżności między protokołem zarejestrowanym w ClinicalTrials.gov a tym artykułem; wyjaśniliśmy je w materiałach uzupełniających i dla przejrzystości dołączyliśmy oryginalny chiński protokół z uwierzytelnionym tłumaczeniem angielskim. Niezależna komisja monitorowania danych i bezpieczeństwa nadzorowała przebieg badania i stan chorych.",
+   "en": "The trial compared lateral positioning with supine positioning in sedated adults in the post-anaesthesia care unit. The protocol was approved by the institutional review board of the First Affiliated Hospital, School of Medicine, Zhejiang University and corresponding ethics committees at each participating centre before commencement of the study. The protocol adhered to the Declaration of Helsinki. All participants provided written informed consent preoperatively. No substantive changes were made to the protocol after the initiation of patient enrolment. Owing to the translation from Chinese to English, however, some discrepancies between the registered trial protocol on ClinicalTrials.gov and this manuscript exist. We have clarified these further in the supplementary material and enclosed the original Chinese trial protocol and a certified English translation for transparency. An independent data and safety monitoring board supervised the conduct of the trial and patient wellbeing throughout."
+  },
+  {
+   "t": "h3",
+   "pl": "Uczestnicy",
+   "en": "Participants"
+  },
+  {
+   "t": "p",
+   "pl": "Do badania kolejno włączano dorosłych (≥ 18 lat) operowanych w znieczuleniu ogólnym z intubacją. Po przyjęciu na salę pooperacyjną chorych ekstubowano pod nadzorem specjalisty anestezjologa według określonych kryteriów (zob. tabela uzupełniająca 2). Minutę po ekstubacji oceniano głębokość sedacji w skali Ramsaya; kwalifikowano chorych z wynikiem 2–4 (1 – niespokojny; 2 – w pełni przytomny, spokojny, współpracujący; 3 – senny, ale reaguje na polecenia słowne; 4 – płytko śpi, ale reaguje na dotyk lub ból; 5 – śpi, wolno reaguje na dotyk lub ból; 6 – głęboko śpi, nie reaguje). Szerokie kryteria włączenia celowo obejmowały chorych po różnych operacjach (także dużego ryzyka – klatki piersiowej, płuc, dużych operacjach brzusznych i w trybie pilnym), z różnymi schematami sedacji i różnym czasem zabiegu, by zwiększyć możliwość uogólnienia wyników. Kryteria wyłączenia: wcześniejsze niedociśnienie (ciśnienie skurczowe < 80 mm Hg) lub bradykardia (< 50/min); hipoksemia przed operacją (niezależnie od tlenoterapii); zmiany anatomiczne (np. deformacje kręgosłupa) lub zabiegi uniemożliwiające zmianę pozycji; ciężkie choroby serca i naczyń, naczyń mózgowych, ciężkie choroby płuc i nadciśnienie wewnątrzczaszkowe; zaburzenia krzepnięcia lub skłonność do krwawień z nosa (szczegóły w tabeli uzupełniającej 3).",
+   "en": "Eligible participants were consecutively enrolled adults (≥18 years) undergoing general anaesthesia with intubation intraoperatively. On admission to the post-anaesthesia care unit, the patients were extubated under the supervision of a consultant anaesthetist following predefined criteria (see supplementary table 2). One minute after extubation, patients’ sedation levels were assessed using the Ramsay sedation scale; those scoring 2 to 4 were considered eligible (score 1, restless; 2, completely awake, quiet, and cooperative; 3, drowsy but responding to verbal commands; 4, lightly asleep but responding to touch or pain; 5, asleep but slowly responding to touch or pain; and 6, deeply asleep and does not respond). Our broad inclusion criteria intentionally encompassed patients from diverse surgical procedures (including high risk procedures, such as thoracic, lung, major abdominal surgeries, and emergency procedures), different sedation regimens, and different durations of procedure to enhance the generalisability and applicability of our results across varied clinical practices. Exclusion criteria included pre-existing hypotension (systolic blood pressure <80 mm Hg) or bradycardia (heart rate <50 beats/min); pre-existing hypoxaemia (defined as hypoxaemia before surgery, regardless of supplemental oxygen use); anatomical variations (eg, spinal deformity) or procedures prohibiting change of position; coexisting conditions, such as severe cardiovascular or cerebrovascular diseases, severe pulmonary diseases, and intracranial hypertension; and coagulation disorders or a tendency for nose bleeding (see supplementary table 3 for details)."
+  },
+  {
+   "t": "h3",
+   "pl": "Randomizacja i zaślepienie",
+   "en": "Randomisation and masking"
+  },
+  {
+   "t": "p",
+   "pl": "Po potwierdzeniu kwalifikacji uczestników losowo przydzielano w stosunku 1 : 1 do ułożenia na boku lub na plecach, w permutowanych blokach po cztery, ze stratyfikacją według ośrodka. Sekwencję randomizacji z kodów generowanych komputerowo przygotował niezależny statystyk niezaangażowany w prowadzenie badania. Ukrycie przydziału zapewniały kolejno numerowane, nieprzezroczyste, zaklejone koperty otwierane tuż przed interwencją. Zaślepienie nie było możliwe ze względu na charakter interwencji, ale punkty końcowe oceniano obiektywnie, by ograniczyć błąd systematyczny.",
+   "en": "After confirmation of participants’ eligibility, they were randomly assigned in a 1:1 ratio to receive either lateral positioning or supine positioning using permuted blocks of four, stratified by study centre. An independent statistician not involved in study implementation provided randomisation sequences using computer generated codes. Allocation concealment was maintained through sequentially numbered, opaque, sealed envelopes opened immediately before implementation of the intervention. Blinding was not feasible owing to the nature of the intervention; however, outcomes were objectively assessed to minimise bias."
+  },
+  {
+   "t": "h3",
+   "pl": "Przebieg",
+   "en": "Procedures"
+  },
+  {
+   "t": "p",
+   "pl": "Podczas zabiegu i znieczulenia monitorowano indeks bispektralny (BIS), utrzymując wartości 40–60. Po zabiegu chorych przekazywano na salę pooperacyjną jeszcze zaintubowanych (zob. tabela uzupełniająca 4) i stale monitorowano: EKG, ciśnienie tętnicze, częstość oddechów i saturację krwi obwodowej (SpO₂) (lista producentów monitorów w poszczególnych ośrodkach – tabela uzupełniająca 5). Czujnik pulsoksymetru zakładano na rękę z dostępem dożylnym, a mankiet do nieinwazyjnego pomiaru ciśnienia – na drugą rękę. O czasie ekstubacji, podaniu leku odwracającego blokadę i wypisie z sali decydował specjalista anestezjolog (zob. tabele uzupełniające 2 i 6). Po ekstubacji podawano tlen przez cewnik donosowy z przepływem 2 l/min. Badacz oceniał głębokość sedacji w skali Ramsaya; chorych z wynikiem 2–4 od razu randomizowano do ułożenia na boku lub na plecach. Chorych spoza tego zakresu oceniano ponownie i po osiągnięciu 2–4 niezwłocznie randomizowano i układano. Przed włączeniem do badania wszyscy chorzy leżeli na plecach (wezgłowie 0°) (zob. rycina uzupełniająca 1).",
+   "en": "The patients were monitored with the Bispectral index, maintaining values between 40 and 60 during procedures and anaesthesia. After the procedures, patients were transferred to the post-anaesthesia care unit while still intubated (see supplementary table 4) and continuously monitored, including electrocardiography, blood pressure, respiratory rate, and peripheral oxygen saturation (SpO2) by monitor (see supplementary table 5 for list of manufacturers by study site). The pulse oximeter probe was applied to the arm with intravenous access and the non-invasive blood pressure cuff to the other arm. The consultant anaesthetist in the post-anaesthesia care unit decided on timing of extubation, administration of reversal agent, and discharge (see supplementary tables 2 and 6). After extubation, supplemental oxygen was administered at a flow rate of 2 L/min through a nasal cannula. An investigator assessed sedation levels using the Ramsay sedation scale; patients with a score between 2 and 4 were immediately randomised to receive either lateral or supine positioning. Those outside this range were reassessed with the Ramsay sedation scale and on reaching a score of 2-4 were promptly randomised and positioned. Before enrolment in our study, all patients remained in the supine position (0° head-of-bed elevation) (see supplementary figure 1)."
+  },
+  {
+   "t": "h3",
+   "pl": "Interwencja",
+   "en": "Intervention"
+  },
+  {
+   "t": "p",
+   "pl": "Chorych przydzielonych do ułożenia na boku układano pod kątem 90° na poziomym łóżku, podpierając poduszką, by utrzymać neutralne ustawienie kręgosłupa i uniknąć przeprostu lub zgięcia szyi do przodu. Nie określono, czy na lewym, czy na prawym boku – decydowały wygoda chorego i wymogi chirurgiczne. Chorych przydzielonych do ułożenia na plecach układano płasko, bez uniesienia głowy i bez poduszki (wezgłowie 0°) (zob. rycina uzupełniająca 2).",
+   "en": "Patients allocated to lateral positioning were placed at 90° on a horizontal bed, supported with a pillow to maintain neutral alignment of the spine and avoid hyperextension or forward flexion of the neck. No preference was specified for left or right lateral decubitus positioning, allowing flexibility based on patient comfort and surgical requirements. Patients allocated to supine positioning were placed flat without head elevation or pillows (0° head-of-bed elevation) (see supplementary figure 2)."
+  },
+  {
+   "t": "p",
+   "pl": "Personel miał zachować ciszę i nie dotykać chorego, by ograniczyć bodźce z otoczenia. By zapewnić ścisłe przestrzeganie interwencji, niezależny badacz stale obserwował i okresowo sprawdzał ułożenie chorego. Natychmiastowa korekta była wymagana tylko przy istotnych odchyleniach, np. przechyleniu na bok o mniej niż 45° lub niezamierzonym obróceniu się chorego. Drobne, nieistotne odchylenia celowo pozostawiano bez korekty, by ograniczyć czynniki zewnętrzne. Chorych z SpO₂ > 90% monitorowano nieprzerwanie przez 10 minut po ułożeniu. Jeśli w tym czasie SpO₂ spadła do ≤ 90%, rozpoczynano interwencje udrażniające według protokołu, dążąc do przywrócenia SpO₂ ≥ 98% utrzymującej się co najmniej 5 minut.",
+   "en": "Clinicians were required to remain silent and avoid touching the patient to minimise environmental stimuli. To ensure strict adherence to the intervention, an independent investigator continuously monitored and periodically verified positioning of the patient. Immediate corrective action was mandated only for important deviations, such as lateral tilting to less than 45° or unintentional turning of patients. Minor deviations deemed unimportant were deliberately left uncorrected to minimise environmental factors that might influence outcomes. Patients with SpO2 >90% were continuously monitored for 10 minutes after positioning. If SpO2 decreased to ≤90% during the 10 minutes of observation, airway rescue interventions were initiated in accordance with the airway rescue protocol, aiming to restore SpO2 to ≥98% for a sustained period of at least five minutes."
+  },
+  {
+   "t": "p",
+   "pl": "Protokół udrażniania dróg oddechowych uruchamiano przy spadku SpO₂ do ≤ 90%. Po wykryciu hipoksemii pielęgniarki powiadamiały anestezjologa i rozpoczynały określone w protokole interwencje, chyba że saturacja przed interwencją samoistnie wróciła do 90%. Przy przemijającej desaturacji (SpO₂ 75–90% przez < 60 s) zwiększano przepływ tlenu do 10 l/min i jednocześnie wykonywano wysunięcie żuchwy (ang. _jaw thrust_). Przy poważnej desaturacji (SpO₂ 75–90% przez ≥ 60 s lub SpO₂ < 75% przez dowolny czas) anestezjolog prowadził wentylację przez maskę i w razie potrzeby zakładał rurkę ustno-gardłową lub nosowo-gardłową. W razie konieczności wykonywano pilną intubację dotchawiczą. Interwencje mogły być podjęte z wyprzedzeniem, według oceny anestezjologa, zwłaszcza u chorych zagrożonych szybkim pogorszeniem (np. skurczem dróg oddechowych) – zgodnie z praktyką kliniczną, bo pomiar SpO₂ może opóźniać się względem rzeczywistych zmian fizjologicznych.",
+   "en": "The airway rescue protocol was initiated when SpO2 decreased to ≤90%. If hypoxaemia was detected, nurses would notify the consultant anaesthetist and initiate predefined airway interventions according to protocol, unless oxygen saturation spontaneously returned to 90% before intervention. The predefined protocol for transient desaturation (SpO2 75-90% for <60 seconds) was increased oxygen flow to 10 L/min and simultaneous jaw thrust manoeuvre. For serious desaturation (SpO2 75-90% for ≥60 seconds, or SpO2 <75% for any duration), the consultant anaesthetist provided mask ventilation and placed oropharyngeal or nasopharyngeal airways as necessary. Emergency tracheal intubation was performed when required. Airway interventions were proactively initiated based on the consultant anaesthetist’s judgment, particularly in patients at risk of rapid deterioration, such as airway spasm. Proactive initiation of airway interventions reflected the understanding that SpO2 measurements may lag behind actual physiological changes, prompting pre-emptive action, in alignment with established clinical practices."
+  },
+  {
+   "t": "h3",
+   "pl": "Punkty końcowe i zbieranie danych",
+   "en": "Outcomes and data collection"
+  },
+  {
+   "t": "p",
+   "pl": "Zapisywano dane wyjściowe: cechy chorego, stan wg Amerykańskiego Towarzystwa Anestezjologów (ASA), choroby przewlekłe, przedoperacyjne parametry życiowe i istotne informacje z zabiegu. Ocena dróg oddechowych obejmowała klasę Mallampatiego (zob. rycina uzupełniająca 3), obwód szyi, ruchomość kręgosłupa szyjnego, odległość tarczowo-bródkową oraz tyłożuchwie lub rozwarcie ust ≤ 3,5 cm. Zdarzenia niepożądane zapisywano w trakcie i po interwencji na sali pooperacyjnej. Po interwencji oceniano ból w wizualnej skali analogowej (VAS).",
+   "en": "We recorded the patients’ baseline data, including personal characteristics, American Society of Anesthesiologists’ health status, chronic comorbidities, preoperative vital signs, and relevant information during procedures or surgery. Airway examination included Mallampati class (see supplementary figure 3), neck circumference, cervical mobility, thyromental distance, and retrognathia or mouth opening of ≤3.5 cm. Adverse events were recorded during and after the intervention procedure in the post-anaesthesia care unit. After intervention, the patients’ pain score was assessed with a visual analogue scale."
+  },
+  {
+   "t": "p",
+   "pl": "Pierwszorzędowym punktem końcowym była częstość hipoksemii – każdy spadek saturacji (SpO₂) do ≤ 90% trwający co najmniej 5 sekund w ciągu pierwszych 10 minut po ułożeniu, przy standardowej tlenoterapii (2 l/min przez cewnik donosowy, ok. 28–30% tlenu w mieszaninie wdechowej).",
+   "en": "The primary outcome was incidence of hypoxaemia, defined as any occurrence of oxygen saturation (SpO2) ≤90% for at least five seconds during the initial 10 minute period after positioning, meanwhile receiving standardised oxygen supplementation (2 L/min through nasal cannula, about 28-30% fractional inspired oxygen)."
+  },
+  {
+   "t": "p",
+   "pl": "Drugorzędowe punkty końcowe: częstość interwencji udrażniających (np. zwiększenie przepływu tlenu, wysunięcie żuchwy, wentylacja przez maskę), częstość ciężkiej hipoksemii (≤ 85%), najniższa saturacja (najniższa wartość w ciągu 10 minut ciągłego pomiaru) i czas pobytu na sali pooperacyjnej do spełnienia standardowych kryteriów wypisu.",
+   "en": "Secondary outcomes included frequency of airway rescue interventions (eg, increased oxygen flow, jaw thrust manoeuvre, mask ventilation), incidence of severe hypoxaemia (≤85%), lowest oxygen saturation (defined as the oxygenation nadir during 10 minutes of continuous measurement), and duration of stay in the post-anaesthesia care unit until standard criteria for discharge were met."
+  },
+  {
+   "t": "p",
+   "pl": "Punkty końcowe bezpieczeństwa: tachykardia (> 100/min), bradykardia (< 50/min), niedociśnienie (ciśnienie skurczowe < 80 mm Hg), nowe zaburzenia rytmu, kaszel, nudności lub wymioty, zarzucanie treści i zachłyśnięcie.",
+   "en": "Safety outcomes assessed were tachycardia (heart rate >100 beats/min), bradycardia (heart rate <50 beats/min), hypotension (systolic blood pressure <80 mm Hg), new onset arrhythmia, cough, nausea or vomiting, reflux, and aspiration."
+  },
+  {
+   "t": "more",
+   "title": "Liczebność próby, analiza statystyczna i udział pacjentów",
+   "sum": "Liczebność wyliczono dla mocy 90% i dwustronnego α = 5%, zakładając hipoksemię u 8% chorych na plecach i 4% na boku: 1576 chorych (po 788), a po doliczeniu 10% utraty – 1752. Włączono jednak 2143, bo ośrodki z opóźnieniem raportowały rekrutację; stało się to bez wglądu w wyniki i bez analizy pośredniej.\n\nAnaliza zgodnie z zamiarem leczenia (ITT). Ryzyko względne – regresja Poissona z uwzględnieniem ośrodka; bezwzględna różnica ryzyka – binarny model z łącznikiem tożsamościowym; najniższa SpO₂ i czas pobytu – regresja liniowa (najniższa SpO₂ dodatkowo skorygowana o wartość wyjściową). Zaplanowane podgrupy: wiek, płeć, BMI, palenie, obwód szyi, Mallampati, hemoglobina, skala Ramsaya, ból (VAS), lek odwracający blokadę, czas i rodzaj zabiegu, dawka opioidów (MME). NNT obliczono z różnicy ryzyka dla hipoksemii i interwencji udrażniających. Program STATA/MP 16.0. Pacjenci nie uczestniczyli w planowaniu badania (brak funduszy).",
+   "min": 2,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "Wyliczenie liczebności próby",
+     "en": "Sample size estimation"
+    },
+    {
+     "t": "p",
+     "pl": "Liczebność próby wyliczono dla mocy 90% przy dwustronnym poziomie istotności 5%, by wykryć 50-procentową różnicę częstości hipoksemii (8% w grupie na plecach i 4% w grupie na boku). Przy przydziale 1 : 1 potrzeba było 1576 chorych (po 788 w grupie). Zakładając 10% utraty z obserwacji, ostateczna liczebność miała wynosić 1752 chorych. Mimo planowanych 1752 włączono łącznie 2143 uczestników z powodu opóźnionego raportowania stanu rekrutacji przez ośrodki. To niezamierzone nadmierne włączenie nastąpiło bez dostępu do wyników i bez analizy pośredniej.",
+     "en": "We estimated the required study sample size with 90% power at a two sided significance level of 5% to detect a 50% difference in incidence of hypoxaemia (8% in supine group and 4% in lateral group). With an allocation ratio of 1:1, we determined that we needed 1576 patients (788 patients in each group). Assuming a 10% drop out rate, we estimated a final sample size of 1752 patients. Although the planned sample size was 1752, a total of 2143 participants were enrolled owing to delayed reporting of recruitment status across study sites. This unintentional over-enrolment occurred without access to outcome data and in the absence of any interim analysis."
+    },
+    {
+     "t": "h3",
+     "pl": "Analiza statystyczna",
+     "en": "Statistical analysis"
+    },
+    {
+     "t": "p",
+     "pl": "Pierwszo- i drugorzędowe punkty końcowe analizowano zgodnie z zamiarem leczenia (ITT), obejmując wszystkich zrandomizowanych chorych z dostępnymi danymi o wynikach.",
+     "en": "Primary and secondary outcomes were analysed on an intention-to-treat basis, including all patients who underwent randomisation and had available outcome data."
+    },
+    {
+     "t": "p",
+     "pl": "Zmienne ciągłe przedstawiono jako średnie i odchylenia standardowe (SD), a jakościowe jako liczebności i odsetki – łącznie i w grupach. Zgodnie z wytycznymi raportowania nie przeprowadzono formalnej analizy statystycznej [różnic wyjściowych].",
+     "en": "Continuous variables are presented as means and standard deviations (SDs) and categorical variables as counts and percentages, overall and by study arms. No formal statistical analysis was conducted in accordance with established reporting guidelines."
+    },
+    {
+     "t": "p",
+     "pl": "Dla pierwszorzędowego punktu końcowego zastosowano model regresji Poissona z uwzględnieniem ośrodka, by oszacować ryzyko względne i 95% przedziały ufności (CI). Podobne modele zastosowano dla innych drugorzędowych punktów końcowych (np. interwencji udrażniających, ciężkiej hipoksemii). Bezwzględną różnicę ryzyka dla pierwszorzędowego punktu końcowego obliczono w binarnym modelu regresji z łącznikiem tożsamościowym. Dla dwóch ciągłych punktów drugorzędowych (najniższa SpO₂ i czas pobytu na sali pooperacyjnej) zastosowano regresję liniową. Wszystkie modele uwzględniały ośrodek. W analizie najniższej SpO₂ uwzględniono dodatkowo wartość wyjściową SpO₂, by skorygować regresję do średniej. Zaplanowane analizy podgrup badały niejednorodność efektu względem wieku, płci, wskaźnika masy ciała (BMI), palenia, obwodu szyi, klasy Mallampatiego, stężenia hemoglobiny, wyniku w skali Ramsaya, bólu w skali VAS, użycia leku odwracającego blokadę nerwowo-mięśniową, czasu zabiegu, rodzaju zabiegu (np. brzuszny, ortopedyczny) i dawki opioidów w ekwiwalentach morfiny (MME). Użyto tego samego modelu Poissona z uwzględnieniem ośrodka i interakcji tych zmiennych z grupą. Liczbę chorych, których trzeba leczyć (NNT), obliczono z bezwzględnej różnicy ryzyka dla hipoksemii i interwencji udrażniających.",
+     "en": "For the primary outcome, we used a Poisson regression model adjusting for study sites to estimate risk ratios and corresponding 95% confidence intervals (CIs). Similar models were used for other secondary outcomes (eg, airway rescue, incidence of severe hypoxaemia). We used a binary regression model with identity link to report the absolute risk difference for the primary outcome. A linear regression model was used for two continuous secondary outcomes (lowest SpO2 and length of stay in the post-anaesthesia care unit). All the models were adjusted for study sites. We further adjusted the baseline values of SpO2 for the lowest SpO2 analysis to address regression towards the mean. Prespecified subgroup analyses were conducted to explore any heterogeneous effects on the primary outcome across various patient subgroups, including age, sex, body mass index (BMI), current smoker, neck circumference, Mallampati class, haemoglobin level, Ramsay sedation scale score, visual analogue scale pain score, use of neuromuscular reversal agent, procedure duration, procedure category (eg, abdominal, orthopaedic), and morphine milligram equivalents. These analyses were undertaken using the same regression model as was used for the primary outcome, with Poisson regression models adjusting for study sites and interaction between these variables and the intervention arms. The number needed to treat (NNT) was estimated from the absolute risk difference and calculated for the primary outcome incidence of hypoxaemia and airway rescue."
+    },
+    {
+     "t": "p",
+     "pl": "Obliczenia wykonano w programie STATA/MP 16.0 (StataCorp).",
+     "en": "Statistical analyses were conducted using STATA/MP version 16.0 (StataCorp)."
+    },
+    {
+     "t": "h3",
+     "pl": "Udział pacjentów i społeczeństwa",
+     "en": "Patient and public involvement"
+    },
+    {
+     "t": "p",
+     "pl": "Doceniamy ogromne znaczenie udziału pacjentów i społeczeństwa w badaniach, ale nie mieliśmy na to funduszy ani zasobów. Z tego powodu pacjenci i przedstawiciele społeczeństwa nie uczestniczyli bezpośrednio w planowaniu ani prowadzeniu badania.",
+     "en": "We appreciate the immense importance of patient and public involvement in research, but we did not have funding or resources available to support this activity. Thus, patients and members of the public were not directly involved in the design or conduct of the study owing to resource constraints."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Wyniki",
+   "en": "Results"
+  },
+  {
+   "t": "h3",
+   "pl": "Charakterystyka chorych i interwencja",
+   "en": "Patient characteristics and study intervention"
+  },
+  {
+   "t": "p",
+   "pl": "Od lipca do listopada 2024 r. w ośrodkach oceniono 2471 chorych, a 2159 zrandomizowano po równo do ułożenia na boku lub standardowego ułożenia na plecach na 10 minut. Spośród nich 16 chorych (4 w grupie interwencji i 12 w grupie kontrolnej) okazało się później niekwalifikujących się (zob. tabela uzupełniająca 7), więc analizowano 2143 chorych: 1073 w grupie na boku i 1070 w grupie na plecach – wszystkich w analizie ITT. Liczebność była większa niż planowano, bo ośrodki rekrutowały dalej, nie wiedząc, ilu chorych włączyły pozostałe. Analizowano wszystkich zrandomizowanych. Trzech chorych nie ukończyło obserwacji (ryc. 1).",
+   "en": "Between July and November 2024 across the study sites, 2471 patients were screened for eligibility and 2159 were randomised equally to either lateral positioning or conventional supine positioning for 10 minutes. Among them, 16 patients (four in intervention arm and 12 in control arm) were later found to be ineligible (see supplementary table 7), and therefore 2143 patients were analysed: 1073 in the lateral group and 1070 in the supine group, all of whom were included in the intention-to-treat analysis. The recruited sample size was higher than originally estimated because study sites continued to recruit patients without knowledge of the number of patients recruited in the other study sites. We analysed all patients who were randomised. Three patients did not complete follow-up (fig 1)."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 1 (opis słowny): schemat przepływu uczestników przez badanie – oceniono 2471, zrandomizowano 2159, wykluczono później 16 (4 + 12), analizowano 2143 (1073 na boku, 1070 na plecach); 3 chorych nie ukończyło obserwacji. ICU – oddział intensywnej terapii.",
+   "en": "Fig 1 Flow of participants through trial. ICU=intensive care unit"
+  },
+  {
+   "t": "p",
+   "pl": "Średni wiek chorych wynosił 53,1 roku (SD 14,9), średnie BMI 23,9 (SD 3,4), a 53,7% (1150/2143) stanowiły kobiety. 43,4% (930/2143) chorych miało 2 pkt w skali Ramsaya, 47,7% (1023/2143) – 3 pkt, a pozostali – 4 pkt (8,9%, 190/2143). Średnia częstość oddechów wynosiła 15,1 (SD 3,5)/min, bez wspomagania wentylacji. Cechy wyjściowe były podobne w obu grupach (tabela 1, tabele uzupełniające 8 i 9). Szczegóły znieczulenia ogólnego i czas od oceny sedacji do ułożenia również były podobne (zob. tabele uzupełniające 10 i 11).",
+   "en": "The mean age of the patients was 53.1 years (SD 14.9) years, mean BMI was 23.9 (SD 3.4), and 53.7% (1150/2143) were women. A total of 43.4% (930/2143) of patients had a Ramsay sedation scale score of 2, 47.7% (1023/2143) had a score of 3, and the remainder had a score of 4 (8.9%, 190/2143). The mean respiratory rate was 15.1 (SD 3.5) breaths/min, without any ventilation support. Baseline characteristics were similar between the two groups (table 1, supplementary tables 8 and 9). The details of general anaesthesia and duration from sedation assessment to positioning were also similar between the two groups (see supplementary tables 10 and 11)."
+  },
+  {
+   "t": "more",
+   "title": "Tabela 1 – cechy wyjściowe chorych",
+   "sum": "Grupy były dobrze zrównoważone. Średnio: wiek 53,1 roku, BMI 23,9, kobiety 53,7%, palacze 10,1%, ASA 2 – 89,6%, Mallampati 3–4 – 13,9% (11,4% + 2,5%), wyjściowa SpO₂ 99,1%, częstość oddechów 15,1/min, choroby przewlekłe 30,5% (nadciśnienie 24,0%, cukrzyca 7,1%, POChP 1,4%, OSAS 0,2%). Zabiegi: brzuszne 45,9%, ortopedyczne 15,6%, laryngologiczne 12,8%, ginekologiczne 9,0%, oddechowe 7,5%; małoinwazyjne 59,4%; pilne tylko 1,8%. Średni czas zabiegu 90,9 min, opioidy średnio 130,9 mg MME, lek odwracający blokadę u 25,7%.",
+   "min": 3,
+   "blocks": [
+    {
+     "t": "table",
+     "cap": "Tabela 1. Cechy wyjściowe dorosłych w sedacji przydzielonych do ułożenia na boku lub na plecach; liczba (%), o ile nie podano inaczej",
+     "head": [
+      "Cecha",
+      "Razem (n = 2143)",
+      "Na boku (n = 1073)",
+      "Na plecach (n = 1070)"
+     ],
+     "rows": [
+      [
+       "Wiek, lata, średnia (SD)",
+       "53,1 (14,9)",
+       "52,7 (14,9)",
+       "53,5 (15,0)"
+      ],
+      [
+       "Kobiety",
+       "1150 (53,7)",
+       "567 (52,8)",
+       "583 (54,5)"
+      ],
+      [
+       "Mężczyźni",
+       "993 (46,3)",
+       "506 (47,2)",
+       "487 (45,5)"
+      ],
+      [
+       "Masa ciała, kg, średnia (SD)",
+       "63,5 (11,4)",
+       "63,8 (11,9)",
+       "63,2 (11,0)"
+      ],
+      [
+       "Wzrost, cm, średnia (SD)",
+       "162,8 (8,2)",
+       "163,0 (8,2)",
+       "162,5 (8,1)"
+      ],
+      [
+       "BMI, średnia (SD)",
+       "23,9 (3,4)",
+       "23,9 (3,5)",
+       "23,9 (3,4)"
+      ],
+      [
+       "Obwód szyi*, cm, średnia (SD)",
+       "38,0 (3,7)",
+       "38,0 (3,7)",
+       "37,9 (3,7)"
+      ],
+      [
+       "Obecnie palący",
+       "216 (10,1)",
+       "100 (9,3)",
+       "116 (10,8)"
+      ],
+      [
+       "Nadużywanie alkoholu",
+       "149 (7,0)",
+       "66 (6,2)",
+       "83 (7,8)"
+      ],
+      [
+       "ASA 1",
+       "114 (5,3)",
+       "65 (6,1)",
+       "49 (4,6)"
+      ],
+      [
+       "ASA 2",
+       "1920 (89,6)",
+       "948 (88,4)",
+       "972 (90,8)"
+      ],
+      [
+       "ASA 3",
+       "109 (5,1)",
+       "60 (5,6)",
+       "49 (4,6)"
+      ],
+      [
+       "Mallampati 1",
+       "781 (36,4)",
+       "384 (35,8)",
+       "397 (37,1)"
+      ],
+      [
+       "Mallampati 2",
+       "1063 (49,6)",
+       "528 (49,2)",
+       "535 (50,0)"
+      ],
+      [
+       "Mallampati 3",
+       "245 (11,4)",
+       "129 (12,0)",
+       "116 (10,8)"
+      ],
+      [
+       "Mallampati 4",
+       "54 (2,5)",
+       "32 (3,0)",
+       "22 (2,1)"
+      ],
+      [
+       "Choroby utrudniające drożność dróg oddechowych",
+       "305 (14,2)",
+       "153 (14,3)",
+       "152 (14,2)"
+      ],
+      [
+       "Odległość tarczowo-bródkowa ≤ 65 mm",
+       "81 (3,8)",
+       "37 (3,4)",
+       "44 (4,1)"
+      ],
+      [
+       "Rozwarcie ust ≤ 3,5 cm",
+       "14 (0,7)",
+       "8 (0,7)",
+       "6 (0,6)"
+      ],
+      [
+       "Obwód szyi ≥ 43 cm (mężczyźni), ≥ 41 cm (kobiety)",
+       "227 (10,6)",
+       "117 (10,9)",
+       "110 (10,3)"
+      ],
+      [
+       "Tlen przed włączeniem: brak",
+       "2107 (98,3)",
+       "1054 (98,2)",
+       "1053 (98,4)"
+      ],
+      [
+       "Tlen przed włączeniem: cewnik donosowy",
+       "31 (1,4)",
+       "16 (1,5)",
+       "15 (1,4)"
+      ],
+      [
+       "Tlen przed włączeniem: inny sposób",
+       "5 (0,2)",
+       "3 (0,3)",
+       "2 (0,2)"
+      ],
+      [
+       "Zgłębnik żołądkowy",
+       "21 (1,0)",
+       "10 (0,9)",
+       "11 (1,0)"
+      ],
+      [
+       "Hemoglobina, g/l, średnia (SD)",
+       "134,0 (17,6)",
+       "134,9 (17,6)",
+       "133,0 (17,5)"
+      ],
+      [
+       "Choroby przewlekłe",
+       "654 (30,5)",
+       "315 (29,4)",
+       "339 (31,7)"
+      ],
+      [
+       "– nadciśnienie tętnicze",
+       "514 (24,0)",
+       "254 (23,7)",
+       "260 (24,3)"
+      ],
+      [
+       "– cukrzyca",
+       "153 (7,1)",
+       "80 (7,5)",
+       "73 (6,8)"
+      ],
+      [
+       "– choroba serca",
+       "42 (2,0)",
+       "25 (2,3)",
+       "17 (1,6)"
+      ],
+      [
+       "– udar",
+       "27 (1,3)",
+       "12 (1,1)",
+       "15 (1,4)"
+      ],
+      [
+       "– POChP",
+       "30 (1,4)",
+       "12 (1,1)",
+       "18 (1,7)"
+      ],
+      [
+       "– astma",
+       "4 (0,2)",
+       "3 (0,3)",
+       "1 (0,1)"
+      ],
+      [
+       "– OSAS",
+       "4 (0,2)",
+       "2 (0,2)",
+       "2 (0,2)"
+      ],
+      [
+       "– przebyte zakażenie płuc",
+       "29 (1,4)",
+       "11 (1,0)",
+       "18 (1,7)"
+      ],
+      [
+       "SpO₂, %, średnia (SD)",
+       "99,1 (1,8)",
+       "99,1 (1,8)",
+       "99,1 (1,8)"
+      ],
+      [
+       "Częstość oddechów /min, średnia (SD)",
+       "15,1 (3,5)",
+       "15,2 (3,5)",
+       "15,0 (3,6)"
+      ],
+      [
+       "Średnie ciśnienie tętnicze, mm Hg, średnia (SD)",
+       "99,2 (14,8)",
+       "99,1 (14,2)",
+       "99,3 (15,4)"
+      ],
+      [
+       "Częstość serca /min, średnia (SD)",
+       "79,1 (15,7)",
+       "78,6 (15,1)",
+       "79,5 (16,4)"
+      ],
+      [
+       "Skala Ramsaya†, mediana (IQR)",
+       "3 (2–3)",
+       "3 (2–3)",
+       "3 (2–3)"
+      ],
+      [
+       "Zabieg małoinwazyjny‡",
+       "1273 (59,4)",
+       "660 (61,5)",
+       "613 (57,3)"
+      ],
+      [
+       "Zabieg: oddechowy",
+       "161 (7,5)",
+       "80 (7,5)",
+       "81 (7,6)"
+      ],
+      [
+       "Zabieg: brzuszny",
+       "983 (45,9)",
+       "516 (48,1)",
+       "467 (43,6)"
+      ],
+      [
+       "Zabieg: ortopedyczny",
+       "334 (15,6)",
+       "150 (14,0)",
+       "184 (17,2)"
+      ],
+      [
+       "Zabieg: ginekologiczny",
+       "192 (9,0)",
+       "104 (9,7)",
+       "88 (8,2)"
+      ],
+      [
+       "Zabieg: laryngologiczny (głowa i szyja)",
+       "274 (12,8)",
+       "133 (12,4)",
+       "141 (13,2)"
+      ],
+      [
+       "Zabieg: inny",
+       "199 (9,3)",
+       "90 (8,4)",
+       "109 (10,2)"
+      ],
+      [
+       "Przyjęcie planowe (elective)",
+       "1575 (73,5)",
+       "797 (74,3)",
+       "778 (72,7)"
+      ],
+      [
+       "Przyjęcie zaplanowane (scheduled)",
+       "530 (24,7)",
+       "254 (23,7)",
+       "276 (25,8)"
+      ],
+      [
+       "Przyjęcie pilne",
+       "38 (1,8)",
+       "22 (2,1)",
+       "16 (1,5)"
+      ],
+      [
+       "Czas zabiegu, min, średnia (SD)",
+       "90,9 (65,0)",
+       "89,3 (62,3)",
+       "92,4 (67,6)"
+      ],
+      [
+       "Opioidy, MME§ (mg), średnia (SD)",
+       "130,9 (69,1)",
+       "129,3 (68,7)",
+       "132,5 (69,4)"
+      ],
+      [
+       "Lek odwracający blokadę nerwowo-mięśniową",
+       "550 (25,7)",
+       "272 (25,3)",
+       "278 (26,0)"
+      ],
+      [
+       "Płyny, ml, mediana (IQR)",
+       "1000 (600–1200)",
+       "1000 (600–1200)",
+       "1000 (600–1200)"
+      ],
+      [
+       "Utrata krwi, ml, mediana (IQR)",
+       "10 (5–30)",
+       "10 (5–20)",
+       "10 (5–30)"
+      ],
+      [
+       "Przetoczenie krwi",
+       "57 (2,7)",
+       "28 (2,6)",
+       "29 (2,7)"
+      ]
+     ],
+     "note": "ASA – Amerykańskie Towarzystwo Anestezjologów; IQR – rozstęp międzykwartylowy; MME – ekwiwalenty morfiny w mg; OSAS – zespół obturacyjnego bezdechu sennego; SD – odchylenie standardowe; SpO₂ – wynik pulsoksymetrii. * Mierzony poziomo na górnym brzegu wyniosłości krtaniowej taśmą nierozciągliwą. † 1 – niespokojny; 2 – całkowicie przytomny, spokojny, współpracujący; 3 – senny, reaguje na polecenia słowne; 4 – płytko śpi, reaguje na dotyk lub ból; 5 – śpi, reaguje powoli na dotyk lub ból; 6 – głęboko śpi, nie reaguje. ‡ Zabiegi technikami endoskopowymi, np. torakoskopia, laparoskopia, artroskopia. § Dawki MME oszacowano, by porównać zużycie opioidów."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Pierwszorzędowy punkt końcowy",
+   "en": "Primary outcomes"
+  },
+  {
+   "t": "p",
+   "pl": "Hipoksemia (SpO₂ ≤ 90% co najmniej raz) występowała istotnie rzadziej w grupie na boku niż na plecach (5,4% [58/1073] vs 15,0% [161/1070]; skorygowane ryzyko względne 0,36; 95% CI 0,27–0,49; p < 0,001). Skorygowana bezwzględna różnica ryzyka wyniosła −9,15% (95% CI od −11,65% do −6,65%; p < 0,001) (tabela 2 i rycina uzupełniająca 4). NNT, by zapobiec jednemu epizodowi hipoksemii dzięki ułożeniu na boku zamiast na plecach, wyniósł 11 (95% CI 9–16).",
+   "en": "The incidence of hypoxaemia was significantly lower in the lateral group (SpO2 ≤90% at least once) compared with supine group (5.4% (58/1073) v 15.0% (161/1070); adjusted risk ratio 0.36, 95% CI 0.27 to 0.49; P<0.001). The absolute adjusted risk difference between the two groups was −9.15%, 95% CI −11.65% to −6.65%; P<0.001 (table 2 and supplementary figure 4). The NNT to prevent one episode of hypoxaemia using lateral instead of supine positioning was 11 (95% CI 9 to 16)."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 2. Pierwszo- i drugorzędowe punkty końcowe oraz eksploracyjne punkty bezpieczeństwa; liczba (%), o ile nie podano inaczej",
+   "head": [
+    "Punkt końcowy",
+    "Razem (n = 2143)",
+    "Na boku (n = 1073)",
+    "Na plecach (n = 1070)",
+    "Efekt (95% CI)*",
+    "p",
+    "NNT (95% CI)†"
+   ],
+   "rows": [
+    [
+     "**Hipoksemia‡**",
+     "219 (10,2)",
+     "58 (5,4)",
+     "161 (15,0)",
+     "RR 0,36 (0,27–0,49); RD −9,15% (od −11,65 do −6,65)",
+     "< 0,001",
+     "11 (9–16)"
+    ],
+    [
+     "Interwencja udrażniająca",
+     "216 (10,1)",
+     "68 (6,3)",
+     "148 (13,8)",
+     "RR 0,46 (0,34–0,61); RD −6,96% (od −9,38 do −4,55)",
+     "< 0,001",
+     "15 (11–22)"
+    ],
+    [
+     "Pobyt na sali pooperacyjnej, min, średnia (SD)",
+     "39,4 (18,5)",
+     "38,2 (18,0)",
+     "40,5 (19,0)",
+     "MD −2,22 (od −3,63 do −0,80)",
+     "0,002",
+     "–"
+    ],
+    [
+     "Ciężka hipoksemia§",
+     "59 (2,8)",
+     "8 (0,7)",
+     "51 (4,8)",
+     "RR 0,16 (0,07–0,33)",
+     "< 0,001",
+     "–"
+    ],
+    [
+     "Najniższa SpO₂, %, średnia (SD)",
+     "96,3 (4,2)",
+     "96,9 (3,1)",
+     "95,7 (5,1)",
+     "MD 1,20 (0,87–1,54)",
+     "< 0,001",
+     "–"
+    ],
+    [
+     "Tachykardia¶",
+     "183 (8,5)",
+     "72 (6,7)",
+     "111 (10,4)",
+     "RR 0,65 (0,48–0,87)",
+     "0,004",
+     "–"
+    ],
+    [
+     "Bradykardia**",
+     "103 (4,8)",
+     "51 (4,8)",
+     "52 (4,9)",
+     "RR 0,98 (0,67–1,45)",
+     "0,93",
+     "–"
+    ],
+    [
+     "Niedociśnienie††",
+     "20 (0,9)",
+     "11 (1,0)",
+     "9 (0,8)",
+     "RR 1,26 (0,52–3,04)",
+     "0,61",
+     "–"
+    ],
+    [
+     "Nowe zaburzenia rytmu",
+     "17 (0,8)",
+     "9 (0,8)",
+     "8 (0,7)",
+     "RR 1,12 (0,43–2,91)",
+     "0,81",
+     "–"
+    ],
+    [
+     "Kaszel",
+     "210 (9,8)",
+     "102 (9,5)",
+     "108 (10,1)",
+     "RR 0,94 (0,71–1,23)",
+     "0,64",
+     "–"
+    ],
+    [
+     "Nudności lub wymioty",
+     "41 (1,9)",
+     "18 (1,7)",
+     "23 (2,1)",
+     "RR 0,78 (0,42–1,44)",
+     "0,42",
+     "–"
+    ],
+    [
+     "Zarzucanie i zachłyśnięcie",
+     "1 (0)",
+     "0 (0)",
+     "1 (0,1)",
+     "nie dotyczy",
+     "–",
+     "–"
+    ]
+   ],
+   "note": "Pierwszy wiersz – punkt pierwszorzędowy; dalej drugorzędowe; od tachykardii – eksploracyjne punkty bezpieczeństwa. CI – przedział ufności; MD – różnica średnich; RD – różnica ryzyka; RR – ryzyko względne; NNT – liczba chorych, których trzeba leczyć. * Skorygowane względem ośrodka. † Z bezwzględnej różnicy ryzyka, tylko dla hipoksemii i interwencji udrażniających. ‡ SpO₂ ≤ 90% przez co najmniej 5 s. § SpO₂ ≤ 85% przez co najmniej 5 s. ¶ Częstość serca > 100/min. ** Częstość serca < 50/min. †† Ciśnienie skurczowe < 80 mm Hg."
+  },
+  {
+   "t": "h3",
+   "pl": "Drugorzędowe punkty końcowe",
+   "en": "Secondary outcomes"
+  },
+  {
+   "t": "p",
+   "pl": "Drugorzędowe punkty końcowe podsumowują tabela 2, rycina uzupełniająca 4 i tabela uzupełniająca 12. Interwencje udrażniające – zwiększenie przepływu tlenu, rękoczyny udrażniające (np. wysunięcie żuchwy) i wentylacja przez maskę – były istotnie rzadsze w grupie na boku (6,3% [68/1073] vs 13,8% [148/1070]; skorygowane RR 0,46; 95% CI 0,34–0,61; p < 0,001). Przez cały okres badania żaden chory nie wymagał rurki ustno- lub nosowo-gardłowej ani pilnej intubacji. NNT, by uniknąć jakiejkolwiek interwencji udrażniającej (zwiększenia przepływu tlenu, wysunięcia żuchwy lub wentylacji przez maskę) dzięki ułożeniu na boku, wyniósł 15 (95% CI 11–22).",
+   "en": "Table 2, supplementary figure 4, and supplementary table 12 summarise the secondary outcomes. The airway rescue interventions—including increased oxygen flow, open airway manoeuvres such as jaw thrust and mask ventilation—were significantly lower in the lateral group compared with supine group (6.3% (68/1073) v 13.8% (148/1070); adjusted risk ratio 0.46, 95% CI 0.34 to 0.61; P<0.001). During the entire study period, no patient required the placement of oropharyngeal or nasopharyngeal airways or emergency tracheal intubation. The NNT to avoid any airway intervention (increased oxygen flow, jaw thrust, or mask ventilation) through lateral positioning was 15 (95% CI 11 to 22)."
+  },
+  {
+   "t": "p",
+   "pl": "Średni pobyt na sali pooperacyjnej był krótszy w grupie na boku (38,2 vs 40,5 minuty; skorygowana bezwzględna różnica średnich −2,22; 95% CI od −3,63 do −0,80; p = 0,002). Ciężka hipoksemia była istotnie rzadsza w grupie na boku (0,7% [8/1073] vs 4,8% [51/1070]; skorygowane RR 0,16; 95% CI 0,07–0,33; p < 0,001) (tabela 2 i rycina uzupełniająca 4). Ponadto w grupie na boku średnia najniższa SpO₂ była wyższa (96,9% vs 95,7%; skorygowana bezwzględna różnica średnich 1,20%; 95% CI 0,87–1,54%; p < 0,001) (tabela 2 i rycina uzupełniająca 5).",
+   "en": "The mean length of stay in the post-anaesthesia care unit was shorter in the lateral group compared with supine group (38.2 v 40.5 minutes; absolute adjusted mean difference −2.22, 95% CI −3.63 to −0.80; P=0.002). The incidence of severe hypoxaemia was significantly lower in the lateral group compared with supine group (0.7% (8/1073) v 4.8% (51/1070); adjusted risk ratio 0.16, 95% CI 0.07 to 0.33; P<0.001) (table 2 and supplementary figure 4). Additionally, the lateral group had a higher mean lowest SpO2 level compared with the supine group (96.9% v 95.7%; absolute adjusted mean difference 1.20%, 95% CI 0.87% to 1.54%; P<0.001) (table 2 and supplementary figure 5)."
+  },
+  {
+   "t": "h3",
+   "pl": "Wskaźniki utlenowania",
+   "en": "Oxygenation outcomes"
+  },
+  {
+   "t": "p",
+   "pl": "Saturacja < 80% nie wystąpiła u żadnego chorego w grupie na boku, a w grupie na plecach – u 9. Saturacja < 70% nie wystąpiła u nikogo w grupie na boku, a w grupie na plecach – u 3. Średni spadek saturacji od wartości wyjściowej wyniósł 2,0% w grupie na boku i 3,2% w grupie na plecach. Spadek saturacji > 3% wystąpił u 230 chorych (21,4%) w grupie na boku i u 317 (29,6%) w grupie na plecach. Szczegóły – tabela uzupełniająca 13.",
+   "en": "Oxygen saturation <80% occurred in no patients in the lateral group compared with nine patients in the supine group. Oxygen saturation <70% occurred in no patients in the lateral group compared with three patients in the supine group. Mean decrease in oxygen saturation from baseline was 2.0% in the lateral group and 3.2% in the supine group. A decrease in oxygen saturation >3% occurred in 230 patients (21.4%) in the lateral group and 317 patients (29.6%) in the supine group. Supplementary table 13 describes the oxygenation outcomes."
+  },
+  {
+   "t": "h3",
+   "pl": "Bezpieczeństwo",
+   "en": "Safety outcomes"
+  },
+  {
+   "t": "p",
+   "pl": "Wyjściowe parametry życiowe były w obu grupach podobne (tabela 1). W trakcie interwencji tachykardia była rzadsza w grupie na boku (6,7% [72/1073] vs 10,4% [111/1070]; skorygowane RR 0,65; 95% CI 0,48–0,87; p = 0,004). Bradykardia, niedociśnienie, zaburzenia rytmu, nudności lub wymioty i zachłyśnięcie nie różniły się istotnie (p > 0,05 we wszystkich porównaniach) (tabela 2). Średnie ciśnienie tętnicze było niższe w grupie na boku. Chorzy na boku mieli niższą częstość serca tuż po ułożeniu. Średnia częstość oddechów była podobna w obu grupach we wszystkich punktach czasowych (zob. rycina uzupełniająca 6).",
+   "en": "Baseline vital signs were similar overall in both groups (table 1). During intervention, tachycardia was less common in the lateral group (6.7% (72/1073) v 10.4% (111/1070); adjusted risk ratio 0.65, 95% CI 0.48 to 0.87; P=0.004). Bradycardia, hypotension, arrhythmias, nausea or vomiting, and aspiration did not differ significantly between the two groups (P>0.05 for all comparisons) (table 2). Mean arterial pressure was lower in the lateral group compared with supine group. Patients in the lateral group had a lower heart rate immediately after positioning, compared with patients in the supine group. The mean respiratory rate of the two groups was similar across different time points (see supplementary figure 6)."
+  },
+  {
+   "t": "p",
+   "pl": "Dokumentowano oddechowe zdarzenia niepożądane po ułożeniu. Tylko 5 chorych (1 w grupie na boku i 4 w grupie na plecach) miało hipoksemię po zakończeniu interwencji (zob. tabela uzupełniająca 14).",
+   "en": "Adverse respiratory events after positioning were documented. Only five patients (one in lateral group and four in supine group) experienced hypoxaemia post-intervention (see supplementary table 14)."
+  },
+  {
+   "t": "h3",
+   "pl": "Analiza wrażliwości (złożony punkt końcowy)",
+   "en": "Sensitivity analysis (composite outcome)"
+  },
+  {
+   "t": "p",
+   "pl": "Analiza wrażliwości złożonego punktu końcowego (hipoksemia lub jakakolwiek interwencja udrażniająca) zgodnie wykazała istotnie mniejszą częstość w grupie na boku (77/1073 [7,2%] vs 173/1070 [16,2%]; skorygowane RR 0,45; 95% CI 0,34–0,58; p < 0,001), co potwierdza solidność głównych wyników (zob. tabela uzupełniająca 15).",
+   "en": "Sensitivity analysis of the composite outcome (either occurrence of hypoxaemia or any airway intervention) consistently showed a significantly lower incidence in the lateral group compared with supine group (77/1073 (7.2%) v 173/1070 (16.2%); adjusted risk ratio 0.45, 95% CI 0.34 to 0.58; P<0.001), reinforcing the robustness of the main results (see supplementary table 15)."
+  },
+  {
+   "t": "h3",
+   "pl": "Analizy podgrup",
+   "en": "Subgroup analyses"
+  },
+  {
+   "t": "p",
+   "pl": "Rycina 2 przedstawia analizy podgrup wpływu ułożenia na boku na częstość hipoksemii. Jako punkt odniesienia przyjęto medianę śródoperacyjnej dawki opioidów – 130 mg ekwiwalentu morfiny. Testy interakcji nie osiągnęły istotności w zaplanowanych podgrupach wyróżnionych wg wieku, BMI, palenia, dużego obwodu szyi, klasy Mallampatiego, stężenia hemoglobiny, wyniku w skali Ramsaya, bólu w VAS, użycia leku odwracającego blokadę nerwowo-mięśniową, czasu i rodzaju zabiegu oraz śródoperacyjnej dawki opioidów (ryc. 2) – co statystycznie wskazuje na spójność efektu, choć liczbowo wyniki w podgrupach się różniły. Ułożenie na boku nie okazało się korzystne w podgrupach: obecni palacze, klasa Mallampatiego 3 lub 4, ból w VAS ≥ 3, zabiegi otorynolaryngologiczne (głowy i szyi) i ginekologiczne. Stwierdzono istotną interakcję z płcią (p = 0,04 dla interakcji) – silniejszy efekt ochronny u mężczyzn, choć ułożenie na boku pozostawało korzystne u obu płci. Analizy podgrup post hoc dodatkowo potwierdziły główne wyniki: spójne zmniejszenie częstości hipoksemii niezależnie od rodzaju leków przeciwbólowych, podawania opioidów na sali pooperacyjnej i rodzaju znieczulenia (zob. rycina uzupełniająca 7).",
+   "en": "Figure 2 shows results of the subgroup analyses for the effect of lateral positioning on incidence of hypoxaemia in sedated patients. The median intraoperative opioid dose was established at 130 morphine milligram equivalents as a standard reference. The interaction tests did not reach statistical significance in prespecified subgroups defined by age, BMI, smoking status, large neck circumference, Mallampati class, haemoglobin level, Ramsay sedation scale score, visual analogue scale pain score, use of neuromuscular reversal agent, procedure duration, procedure category, and intraoperative opioid dosages (fig 2), suggesting consistency in the effect across subgroups from a statistical perspective, even though individual subgroup results varied numerically. Lateral positioning was not favourable for the subgroups of patients with current smoking status, Mallampati class 3 or 4, visual analogue scale score ≥3, otorhinolaryngology head and neck procedure, and gynaecological procedure. A significant interaction by sex was noted (P=0.04 for interaction), with a stronger protective effect of lateral positioning in men; however, the lateral position remained beneficial in both men and women. The post hoc subgroup analyses further supported the primary findings, showing consistent reductions in incidence of hypoxaemia across varying analgesic types, postoperative opioid use in the post-anaesthesia care unit, and different types of anaesthetic (see supplementary figure 7)."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 2 (opis słowny): wykres drzewkowy (ang. _forest plot_) analiz podgrup dla pierwszorzędowego punktu końcowego – wpływ ułożenia na boku vs na plecach na częstość hipoksemii u dorosłych w sedacji. MME – ekwiwalenty morfiny w miligramach.",
+   "en": "Fig 2 Subgroup analyses of primary outcome. Effect of lateral versus supine positioning on incidence of hypoxaemia in sedated adults. MME=morphine milligram equivalents."
+  },
+  {
+   "t": "h",
+   "pl": "Dyskusja",
+   "en": "Discussion"
+  },
+  {
+   "t": "p",
+   "pl": "W tym dużym, wieloośrodkowym badaniu z randomizacją obejmującym ponad 2100 dorosłych w sedacji na sali pooperacyjnej ułożenie na boku wyraźnie zmniejszyło częstość i nasilenie hipoksemii w porównaniu ze standardowym ułożeniem na plecach. Pierwszorzędowy punkt końcowy – hipoksemia w ciągu 10 minut od ułożenia – wystąpił tylko u 5,4% chorych na boku wobec 15,0% na plecach (ryzyko względne 0,36). Oznacza to bezwzględne zmniejszenie ryzyka o prawie 10%, większe, niż zakładaliśmy. Ułożenie na boku zmniejszyło też o połowę potrzebę interwencji udrażniających (6,3% vs 13,8%) i znacznie zmniejszyło częstość ciężkiej hipoksemii (SpO₂ ≤ 85%: 0,7% vs 4,8%). Co ważne, korzyści te nie odbyły się kosztem bezpieczeństwa – zdarzenia niepożądane były rzadkie i podobne w obu grupach, a tachykardia była przy ułożeniu na boku nawet rzadsza. Wyniki podkreślają potencjał prostej, taniej i skutecznej interwencji poprawiającej wyniki oddechowe u chorych w sedacji i uzasadniają rozważenie ułożenia na boku jako zalecanej strategii postępowania oddechowego w tej populacji.",
+   "en": "In this large multicentre, randomised controlled trial including more than 2100 sedated adults in the post-anaesthesia care unit, we found that lateral positioning substantially decreased the incidence and severity of hypoxaemia compared with conventional supine positioning. The primary outcome—hypoxaemia within 10 minutes of positioning—occurred in only 5.4% of patients in the lateral group compared with 15.0% in the supine group (relative risk 0.36). This finding translated into a substantial absolute risk reduction of nearly 10%, exceeding our initial expectations. Lateral positioning also halved the need for airway rescue interventions (6.3% v 13.8%) and greatly decreased severe hypoxaemia events (SpO2 ≤85%: 0.7% v 4.8%). Notably, these benefits were achieved without any compromise in safety—the incidence of adverse events was low and similar between groups, and tachycardia was even less frequent with lateral positioning. These findings underscore the potential of a simple, low cost, and effective intervention to improve respiratory outcomes in sedated patients. Such results merit further consideration of lateral positioning as a recommended respiratory management strategy for this population."
+  },
+  {
+   "t": "more",
+   "title": "Porównanie z innymi badaniami i możliwe mechanizmy",
+   "sum": "Zakładano 8% hipoksemii na plecach (z wcześniejszych badań na salach pooperacyjnych) i jej zmniejszenie o ok. 50% do ok. 4% na boku. W badaniu było 15,0% na plecach i 5,4% na boku – prawdopodobnie dlatego, że włączono też chorych wyższego ryzyka (torakochirurgia, operacje płuc, duże operacje brzuszne, zabiegi pilne), których nie było w badaniach użytych do wyliczeń. Wynik zgadza się z badaniami fizjologicznymi (pozycja na boku poszerza górne drogi oddechowe) i z zaleceniem ekspertów, by podczas wybudzania układać chorych półsiedząco lub na boku (zwłaszcza otyłych).\n\nPodgrupy: korzyść podobna w każdym wieku (także ≥ 60 lat; średni wiek 53,1 roku – mniej niż 56–59 lat w kohortach zachodnich). Przy BMI ≥ 25 (i przy progu 28) korzyść istotna, ale względnie nie większa – u osób z nadwagą hipoksemia ma wiele przyczyn (mniejsze objętości płuc i FRC, większa zapadalność dróg). Bez różnic zależnych od anestetyków, leków zwiotczających i ich odwracania, sedacji i opioidów na sali. Brak wyraźnej korzyści u palaczy (mała grupa albo choroba małych dróg oddechowych i rozedma, na które pozycja nie działa). Większa korzyść przy Mallampati 1–2 niż 3–4: wysoka klasa to duży język i wielopoziomowa niedrożność, a niska – głównie zapadanie nasady języka, które pozycja na boku łatwo znosi.",
+   "min": 5,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "Porównanie z innymi badaniami",
+     "en": "Comparison with other studies"
+    },
+    {
+     "t": "p",
+     "pl": "Nasze wyniki zarówno opierają się na wcześniejszych badaniach, jak i od nich odbiegają. Wcześniejsze badania na salach pooperacyjnych wskazywały ok. 8% częstość hipoksemii u chorych w sedacji leżących na plecach. Dlatego założyliśmy, że ułożenie na boku może wyraźnie zmniejszyć to ryzyko (do ok. 4%), na podstawie danych z zabiegów w sedacji, w których ułożenie na boku zmniejszało hipoksemię o ok. 50% względem ułożenia na plecach. W naszym badaniu częstość w grupie na plecach była wyższa (15,0%), a w grupie na boku (5,4%) przekroczyła wstępne założenia. Rozbieżność wynika prawdopodobnie z szerszego zakresu chorych chirurgicznych i czynników ryzyka. Włączaliśmy chorych po zabiegach wysokiego ryzyka, które są znanymi niezależnymi czynnikami powikłań oddechowych – zwłaszcza po operacjach klatki piersiowej, płuc i dużych operacjach brzusznych oraz po zabiegach pilnych. Natomiast badania, na których oparto wyliczenie mocy, dotyczyły głównie planowych populacji niższego ryzyka (bez torakochirurgii, laryngologii i chorych z trudnymi drogami oddechowymi). W efekcie włączenie operacji i chorych wyższego ryzyka zwiększyło ogólną częstość hipoksemii w porównaniu z wcześniejszymi doniesieniami. Co ważne, mimo wyższego ryzyka wyjściowego ułożenie na boku konsekwentnie przynosiło korzyść, potwierdzając wyniki mniejszych badań, w których poprawiało utlenowanie podczas głębokiej sedacji.",
+     "en": "Our results are both built upon and differ from those reported in previous studies. Earlier studies implemented in the post-anaesthesia care unit suggested a roughly 8% incidence of hypoxaemia in sedated patients managed in the supine position. Accordingly, we hypothesised that lateral positioning might noticeably reduce this risk (to ~4%), based on evidence from procedures requiring sedation where lateral positioning reduced hypoxaemia by about 50% relative to supine positioning. In our trial, incidence in the supine group was higher (15.0%), and in the lateral group (5.4%) it exceeded initial projections. This discrepancy is likely explained by the broader range of surgical patients and risk factors included in our study. We enrolled patients undergoing high risk procedures that are known independent contributors to respiratory complications—notably thoracic, lung, and major abdominal surgeries, as well as emergency procedures. In contrast, the literature informing our power calculation mostly examined elective, lower risk populations (excluding thoracic surgery, otorhinolaryngological surgery, and patients with difficult airways). As a result, the inclusion of higher risk surgeries and patients in our trial increased the overall incidence of hypoxaemia compared with previous reports. Importantly, despite the higher baseline risk, lateral positioning consistently showed benefit, reaffirming findings from smaller studies that found lateral positioning improved oxygenation during deep sedation."
+    },
+    {
+     "t": "p",
+     "pl": "Wyniki uzupełniają też wiedzę o optymalnym ułożeniu po ekstubacji. Eksperci często zalecają podczas wybudzania ułożenie półsiedzące lub na boku, by zwiększyć czynnościową pojemność zalegającą (FRC) i ograniczyć niedrożność dróg oddechowych, zwłaszcza u chorych z otyłością. Nasze badanie poszerza te dane, rzetelnie porównując ułożenie na boku z ułożeniem na plecach. Istotna przewaga ułożenia na boku zgadza się z badaniami fizjologicznymi, według których pozycja na boku poszerza górne drogi oddechowe i ogranicza ich zapadanie się w sedacji. Wyniki dostarczają więc dowodów klinicznych wysokiej jakości potwierdzających wieloletnią naukę kliniczną: ułożenie ma znaczenie w zapobieganiu wczesnej hipoksemii u chorych w sedacji.",
+     "en": "These results also complement existing knowledge on optimal positioning after extubation. Experts often encourage semi-recumbent or lateral positioning during emergence to increase functional residual capacity and reduce airway obstruction, especially in patients with obesity. Our trial extends this evidence by rigorously comparing lateral positioning with supine positioning. The significant advantage observed with lateral positioning aligns with physiological studies showing that lateral postures can enlarge the upper airway and mitigate collapse during sedation. Thus, our findings provide high level clinical evidence that validates longstanding clinical teaching: positioning matters in the prevention of immediate hypoxaemia in sedated patients."
+    },
+    {
+     "t": "h3",
+     "pl": "Możliwe mechanizmy",
+     "en": "Possible mechanisms"
+    },
+    {
+     "t": "p",
+     "pl": "Analizy podgrup dają dalszy wgląd w solidność i uogólnialność wyników. Po pierwsze, korzyść była podobna w różnych grupach wiekowych dorosłych – bez istotnej interakcji z wiekiem. Średni wiek uczestników wynosił 53,1 roku, czyli populacja była stosunkowo młoda w porównaniu z typowymi zachodnimi kohortami chirurgicznymi (średnio ok. 56–59 lat). U starszych chorych (≥ 60 lat) hipoksemia zmniejszała się podobnie jak u młodszych, co potwierdza przydatność ułożenia na boku niezależnie od wieku. To uspokajające, bo starsi chorzy są zwykle grupą wyższego ryzyka z powodu związanego z wiekiem zmniejszenia rezerwy oddechowej i odruchów ochronnych dróg oddechowych.",
+     "en": "Our subgroup analyses provide further insights into the robustness and generalisability of lateral positioning. Firstly, the benefit of lateral positioning was consistent across different adult age groups, showing no significant interaction effect with age. The average age of participants was 53.1 years, which reflects a relatively younger patient population compared with typical western surgical cohorts, which generally report higher mean ages (about 56-59 years). Older patients (≥60 years) experienced comparable reductions in hypoxaemia to younger individuals, reinforcing the clinical utility of lateral positioning irrespective of a patient’s age. This finding is reassuring, as older patients typically represent a higher risk group owing to age related declines in respiratory reserve and airway protective reflexes."
+    },
+    {
+     "t": "p",
+     "pl": "Co ciekawe, choć można by oczekiwać, że chorzy z nadwagą (BMI ≥ 25) skorzystają z ułożenia na boku bardziej, wyniki tego nie potwierdziły. Ułożenie na boku nadal istotnie zmniejszało u nich częstość hipoksemii, ale względna korzyść nie była większa niż u osób z mniejszą masą ciała. Tę nieco sprzeczną z intuicją obserwację mogą tłumaczyć wieloczynnikowe mechanizmy hipoksemii przy nadwadze: zmniejszone objętości płuc, mniejsza czynnościowa pojemność zalegająca i większa zapadalność dróg oddechowych. Same te zaburzenia mogą ograniczać zdolność ułożenia na boku do pełnego przeciwdziałania niedrożności i poprawy utlenowania, osłabiając względną skuteczność w tej podgrupie. Wynik jest taki sam przy podziale BMI na progu 28 – średnim BMI w krajach zachodnich.",
+     "en": "Interestingly, although it might be anticipated that patients in the overweight category (BMI ≥25) would gain greater benefit from lateral positioning, our results showed otherwise. Although lateral positioning still significantly reduced the rate of hypoxaemia among such patients, the relative magnitude of this benefit was not greater compared with individuals in lower weight categories. This somewhat counterintuitive observation may be explained by the multifactorial mechanisms underlying hypoxaemia in patients in the overweight category. These individuals (patients with higher BMI) often experience reduced lung volumes, decreased functional residual capacity, and increased airway collapsibility. Such physiological challenges may limit the ability of lateral positioning alone to fully counteract airway obstruction and improve oxygenation, thus attenuating its relative effectiveness in this subgroup. This result is consistent when BMI is dichotomised at the threshold of 28, which is the average BMI of people in western countries."
+    },
+    {
+     "t": "p",
+     "pl": "Ze względu na wpływ czynników anestezjologicznych przeanalizowano też leki śródoperacyjne, głębokość sedacji i opioidy podane na sali pooperacyjnej. Nie stwierdzono istotnych różnic między grupami w rodzaju anestetyków dożylnych, ich połączeń, anestetyków wziewnych, leków przeciwbólowych, użyciu antagonistów leków zwiotczających, schematach analgezji, głębokości sedacji (skala Ramsaya) ani podawaniu opioidów na sali pooperacyjnej. Analizy post hoc także wykazały spójną korzyść. Wskazuje to, że korzyści ułożenia na boku pozostają istotne niezależnie od czynników anestezjologicznych.",
+     "en": "Considering the influence of anaesthetic factors, we further analysed intraoperative drugs and sedation level as well as opioids administered in the post-anaesthesia care unit. No significant differences were found between the two study groups for type of intravenous anaesthetics, combination of anaesthetics, inhalational anaesthetics, analgesics, use of muscle relaxant antagonists, analgesic regimens, sedation level (Ramsay sedation scale), or opioid use in the post-anaesthesia care unit. Furthermore, post hoc analyses also showed consistent advantages. These results indicate that the benefits of lateral positioning observed in our main analyses remain significant irrespective of anaesthetic factors."
+    },
+    {
+     "t": "p",
+     "pl": "Badano też inne podgrupy, m.in. czas i rodzaj zabiegu. Ogólnie ułożenie na boku przynosiło spójne korzyści w tych różnych sytuacjach klinicznych, bez istotnych interakcji. Uwagę zwraca jednak brak wyraźnej korzyści u obecnych palaczy. Może to wynikać z małej liczebności lub przede wszystkim z charakteru choroby płuc u palaczy – choroby małych dróg oddechowych i rozedmy, które słabiej reagują na zmianę pozycji ukierunkowaną na niedrożność górnych dróg oddechowych.",
+     "en": "We also explored other subgroups, including procedure duration and type. Overall, lateral positioning provided consistent benefits across these varied clinical contexts, with no significant interactions detected. However, a notable finding was the absence of clear benefit among current smokers. This may relate to the small sample size or predominantly the characteristics of intrapulmonary disease in smokers, such as small airway disease and emphysema—conditions less responsive to positional interventions targeting upper airway obstruction."
+    },
+    {
+     "t": "p",
+     "pl": "Wreszcie można by przypuszczać, że chorzy z wyższą klasą Mallampatiego (3 lub 4), wskazującą na większe anatomiczne ryzyko niedrożności, skorzystają z pozycji bardziej. Wbrew temu chorzy z niższą klasą (1 lub 2) odnieśli istotnie większą korzyść. Anatomicznie wyższa klasa Mallampatiego odzwierciedla większą objętość języka i stłoczenie struktur części ustnej gardła, co daje złożoną, wielopoziomową niedrożność, słabo reagującą na prostą zmianę pozycji. Niższe klasy wiążą się natomiast głównie z niedrożnością na poziomie nasady języka, którą ułożenie na boku łatwiej znosi.",
+     "en": "Finally, it might be hypothesised that patients with higher Mallampati scores (3 or 4), indicative of increased anatomical risk for airway obstruction, would derive greater benefit from positional strategies. Contrary to this expectation, our data showed that patients with lower Mallampati scores (1 or 2) benefited significantly more. Anatomically, higher Mallampati scores reflect increased tongue volume and crowding of oropharyngeal structures, creating complex, multilevel obstruction patterns that may not respond effectively to simple positional adjustments. Conversely, lower Mallampati scores are associated primarily with tongue base obstruction, a scenario more readily alleviated by lateral positioning."
+    },
+    {
+     "t": "p",
+     "pl": "Podsumowując, ułożenie na boku zmniejszało hipoksemię u dorosłych w sedacji w różnych podgrupach. Zniuansowane wyniki – zwłaszcza dotyczące otyłości i klasy Mallampatiego – podkreślają jednak, że do optymalnego doboru pozycji w praktyce trzeba rozumieć mechanizmy niedrożności dróg oddechowych.",
+     "en": "In summary, lateral positioning broadly reduced hypoxaemia in sedated adults across diverse subgroups. The nuanced findings, however, especially for obesity and Mallampati classification, underscore the importance of understanding the underlying mechanisms of airway obstruction to optimise positioning strategies in clinical practice."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Znaczenie wyników",
+   "en": "Implication of findings"
+  },
+  {
+   "t": "p",
+   "pl": "Wyniki mają bezpośrednie, praktyczne znaczenie kliniczne. Ułożenie na boku to prosta interwencja o minimalnym koszcie, niewymagająca specjalnego sprzętu – tylko przeszkolenia i staranności personelu – więc możliwa także przy ograniczonych zasobach. Przy NNT wynoszącym tylko 11, by zapobiec jednemu epizodowi hipoksemii, i 15, by uniknąć jednej interwencji udrażniającej, rutynowe stosowanie ułożenia na boku mogłoby wyraźnie zmniejszyć liczbę powikłań oddechowych. Mniej hipoksemii może też oznaczać mniej dalszych zdarzeń, takich jak obciążenie serca czy nieplanowane przyjęcia na OIT – wymaga to dalszych badań.",
+   "en": "The findings of this trial have immediate and practical clinical implications. Lateral positioning is a simple intervention that can be implemented at minimal cost, requiring no specialised equipment beyond staff training and diligence, and thus it is feasible even in resource limited settings. With a NNT of only 11 to prevent one hypoxaemia event and 15 to avoid an airway intervention, the routine adoption of lateral positioning could substantially reduce airway complications. This reduction in hypoxaemia might also decrease downstream events such as cardiac stress or unplanned intensive care admissions—outcomes warranting further exploration."
+  },
+  {
+   "t": "h3",
+   "pl": "Mocne strony i ograniczenia",
+   "en": "Strengths and limitations of this study"
+  },
+  {
+   "t": "p",
+   "pl": "Mocne strony badania zwiększają zaufanie do jego przydatności klinicznej. Przede wszystkim było duże (> 2100 chorych) i wieloośrodkowe (14 szpitali), co poprawia uogólnialność. Celowo dobrano niejednorodną populację – różne rodzaje operacji i cechy chorych, odpowiadające rzeczywistemu profilowi sali pooperacyjnej. Spójność korzyści w tych różnych podgrupach świadczy o solidności i szerokim znaczeniu interwencji. Badanie prowadzono w warunkach rutynowej opieki (standardowe monitorowanie, zwykła tlenoterapia), co zwiększa trafność zewnętrzną. Sama interwencja – obrócenie chorego na bok – jest z natury pragmatyczna; wykazanie jej skuteczności w codziennych warunkach zwiększa szansę bezpośredniego przeniesienia wyników do praktyki. Wszystkie punkty końcowe analizowano zgodnie z zamiarem leczenia, w wielu ośrodkach i ze stratyfikowaną randomizacją, co zapewniło zrównoważone porównanie i ograniczyło błąd. Wreszcie to duże badanie z randomizacją porównujące ułożenie na boku i na plecach na sali pooperacyjnej wypełnia ważną lukę i dostarcza dowodów wysokiej jakości dla praktyki dotąd zdroworozsądkowej, lecz niepotwierdzonej.",
+   "en": "The strengths of this study enhance confidence in its clinical applicability. Foremost, the trial was large (>2100 patients) and multicentre, spanning 14 hospitals, which improves the generalisability of the results. We intentionally selected participants to ensure a heterogeneous patient population, including a wide variety of surgical types and patient characteristics reflecting real world case mix in the post-anaesthesia care unit. The consistency of the benefit across these diverse subgroups shows the intervention’s robustness and broad relevance. Additionally, the study was conducted under routine care conditions (eg, standard monitoring, usual oxygen supplementation), improving its external validity. The intervention itself—turning a patient into the lateral position—is inherently pragmatic; by showing it is effective under everyday clinical circumstances increased the likelihood that our findings can be translated directly into practice. Another notable strength is that all outcomes were analysed on an intention-to-treat basis across multiple centres with stratified randomisation, which together ensured a balanced comparison and minimised bias. Finally, this large randomised controlled trial to compare lateral positioning with supine positioning in post-anaesthesia care fills a critical knowledge gap and provides a high level of evidence to support what has largely been a commonsense but unproven practice."
+  },
+  {
+   "t": "p",
+   "pl": "Badanie ma kilka ograniczeń. Po pierwsze, otwarty charakter może wprowadzać błąd obserwatora lub wykonania. Choć kluczowe decyzje kliniczne, w tym wypis chorych, podejmowali niezależni anestezjolodzy, pewien błąd resztkowy jest możliwy. Pierwszorzędowy punkt końcowy rejestrowano jednak obiektywnie pulsoksymetrem, co zmniejsza to ryzyko.",
+   "en": "This trial has several limitations. Firstly, the open label design could introduce observer or performance bias. Although independent consultant anaesthetists made key clinical decisions, including discharge of patients, some residual bias remains possible. However, the primary endpoint of hypoxaemia was objectively recorded by pulse oximetry, mitigating this risk."
+  },
+  {
+   "t": "p",
+   "pl": "Po drugie, okno obserwacji obejmowało pierwsze 10 minut po ułożeniu we wczesnym okresie po ekstubacji. Wybrano je, bo wtedy ryzyko hipoksemii z powodu resztkowego działania anestetyków jest największe – wcześniejsze badania wskazywały, że większość desaturacji występuje w tych pierwszych minutach. Pozwoliło to uchwycić natychmiastowy efekt interwencji, ale nie wiadomo, czy ułożenie na boku daje korzyści (lub ryzyko) później. Po 10 minutach hipoksemia zmniejszyła się w obu grupach (tylko ok. 0,3% chorych miało epizod po okresie interwencji), więc brak dłuższej obserwacji prawdopodobnie nie pominął ważnych zdarzeń na sali pooperacyjnej. Nie można jednak ocenić odległych wyników oddechowych, np. późniejszych powikłań płucnych – wyjaśnią to badania z dłuższą obserwacją.",
+   "en": "Secondly, our observation window was the initial 10 minutes after positioning in the early period of post-extubation. This period was chosen because it carries the highest risk of hypoxaemia events due to residual anaesthesia effects, and indeed previous studies indicated that most desaturation episodes occurred in those initial minutes. Focusing on this critical window allowed us to capture the intervention’s immediate impact, but it also meant we could not ascertain whether lateral positioning confers benefits (or risks) beyond this timeframe. We did note that hypoxaemia diminished after 10 minutes in both groups (only ~0.3% of patients had any episode beyond the intervention period), suggesting that the lack of later observation may not have missed important events in the post-anaesthesia care unit. However, we cannot ascertain long term respiratory outcomes, such as later pulmonary complications. Future studies with extended follow-up could clarify these longer term effects."
+  },
+  {
+   "t": "p",
+   "pl": "Po trzecie, w porównaniu z typowymi populacjami chirurgicznymi w krajach zachodnich nasi chorzy byli młodsi i mieli niższe średnie BMI, co może ograniczać uogólnialność. Analizy podgrup potwierdziły jednak spójne korzyści u starszych i z nadwagą, co częściowo łagodzi te obawy. Trafność zewnętrzną wzmocniłyby badania w kohortach z wyższym BMI lub u osób starszych.",
+   "en": "Thirdly, compared with typical surgical populations in western countries, our patient population was younger and with a lower average BMI, potentially limiting generalisability. Nevertheless, subgroup analyses confirmed consistent benefits across older and overweight subpopulations, partially mitigating these concerns. Further trials in higher BMI or elderly cohorts would strengthen external validity."
+  },
+  {
+   "t": "p",
+   "pl": "Po czwarte, choć ułożenie na boku (90°) istotnie zmniejszało hipoksemię względem ułożenia na plecach (0°), nie uwzględniono grupy w pozycji półsiedzącej (wezgłowie uniesione o 30°). W wielu ośrodkach rutynowo układa się chorych w sedacji z wezgłowiem uniesionym o ok. 30°, co zwiększa czynnościową pojemność zalegającą, ale nie w pełni zapobiega grawitacyjnemu zapadaniu się nasady języka. Grupa kontrolna leżała płasko na plecach, więc nie można rozstrzygnąć, czy ułożenie na boku ma przewagę nad pozycją półsiedzącą. Przyszłe badania powinny to sprawdzić.",
+   "en": "Fourthly, although our trial found that lateral (90°) positioning significantly reduces hypoxaemia compared with supine (0°) positioning, we did not include a semi-recumbent (head elevated 30°) comparator. Many centres routinely position sedated patients with the head of the bed elevated to about 30°, which increases functional residual capacity but does not fully address gravitational collapse of the tongue base. In the current trial our control arm remained in the supine position, therefore we could not definitively determine whether lateral positioning confers an advantage over semi-recumbent positioning. Future studies should include a semi-recumbent group to establish whether lateral positioning provides incremental benefit beyond that achieved by head elevation alone."
+  },
+  {
+   "t": "p",
+   "pl": "Po piąte, w pomiarach fizjologicznych – w tym przy wyborze boku – pragmatycznie, bez standaryzacji wybierano kończynę do założenia czujnika pulsoksymetru, a ośrodki używały różnych pulsoksymetrów. Mogło to wprowadzić niewielką zmienność pomiarów lub błąd. Randomizację stratyfikowano jednak według ośrodka, by ograniczyć ten wpływ; odzwierciedla to rzeczywistą praktykę i zwiększa uogólnialność.",
+   "en": "Fifthly, physiological measurements, including lateral side selection, utilised pragmatic, non-standardised limb selections for placement of the pulse oximetry probe and different pulse oximeter devices across centres. This could introduce minor variability in measurements, or bias. However, randomisation was stratified by study centre to minimise such effects, reflecting real world practice and enhancing generalisability."
+  },
+  {
+   "t": "p",
+   "pl": "Wreszcie nie zapisywano systematycznie szczegółów wentylacji śródoperacyjnej (np. poziomu dodatniego ciśnienia końcowowydechowego, PEEP, i odwracania blokady nerwowo-mięśniowej), co ogranicza analizę wpływu czynników śródoperacyjnych na utlenowanie. Wyniki dotyczą konkretnie umiarkowanej tlenoterapii (2 l/min przez cewnik donosowy) i ekstubacji na sali pooperacyjnej.",
+   "en": "Lastly, granular details on intraoperative ventilation (such as positive end expiratory pressure levels and reversal of neuromuscular blockade) were not systematically recorded, limiting detailed analysis of intraoperative influences on oxygenation. Our findings apply specifically to modest supplemental oxygen (2 L/min through nasal cannula) and extubation practices in the post-anaesthesia care unit."
+  },
+  {
+   "t": "p",
+   "pl": "Mimo tych ograniczeń badanie dostarcza przekonujących, solidnych dowodów, że ułożenie na boku istotnie zmniejsza hipoksemię u dorosłych w sedacji, co podkreśla jego dużą przydatność kliniczną, prostotę i bezpieczeństwo przy szerokim wdrożeniu.",
+   "en": "Despite these limitations, our study provides compelling, robust evidence supporting lateral positioning to significantly reduce hypoxaemia in sedated adults, emphasising its strong clinical utility, simplicity, and safety for widespread implementation."
+  },
+  {
+   "t": "h",
+   "pl": "Wnioski",
+   "en": "Conclusion"
+  },
+  {
+   "t": "p",
+   "pl": "Wyniki tego wieloośrodkowego badania klinicznego z randomizacją wskazują, że ułożenie na boku zmniejsza częstość i nasilenie hipoksemii oraz potrzebę interwencji udrażniających, bez pogorszenia bezpieczeństwa, u dorosłych w sedacji na sali pooperacyjnej. Jako prosta, tania i łatwa do wdrożenia interwencja jest obiecującą strategią zapobiegania hipoksemii u dorosłych w sedacji, przydatną zwłaszcza w miejscach odległych lub o ograniczonych zasobach. Przed szerokim zaleceniem wskazane jest potwierdzenie w bardziej zróżnicowanych populacjach – np. u starszych chorych lub z otyłością olbrzymią.",
+   "en": "The findings of this multicentre, randomised clinical trial suggest that lateral positioning reduces the incidence and severity of hypoxaemia and the need for airway rescue interventions without compromising patient safety in sedated adults in the post-anaesthesia care unit. As a simple, low cost, and easily implementable intervention, lateral positioning represents a promising respiratory management strategy for preventing hypoxaemia in sedated adults, which could offer advantages in remote or resource constrained clinical settings. Further validation in more diverse populations—such as older patients or those with morbid obesity—is advisable before widespread recommendation."
+  }
+ ],
+ "keyPoints": [
+  "2143 dorosłych po znieczuleniu ogólnym, w sedacji resztkowej (Ramsay 2–4) po ekstubacji, tlen 2 l/min przez cewnik donosowy; 14 szpitali w Chinach.",
+  "Na boku (90°) vs płasko na plecach (0°) przez 10 minut: hipoksemia (SpO₂ ≤ 90% ≥ 5 s) 5,4% vs 15,0%; RR 0,36; różnica ryzyka −9,15%; NNT 11.",
+  "Ciężka hipoksemia (SpO₂ ≤ 85%): 0,7% vs 4,8% (RR 0,16). SpO₂ < 80%: 0 vs 9 chorych.",
+  "Interwencje udrażniające (tlen 10 l/min, wysunięcie żuchwy, wentylacja maską): 6,3% vs 13,8%; NNT 15. Nikt nie wymagał rurki ani intubacji.",
+  "Pobyt na sali krótszy o 2,22 min; tachykardia rzadsza (6,7% vs 10,4%); pozostałe zdarzenia niepożądane bez różnic.",
+  "Słabszy lub brak efektu u palaczy, przy Mallampati 3–4, w laryngologii i ginekologii; silniejszy u mężczyzn (interakcja p = 0,04).",
+  "Nie porównano z pozycją półsiedzącą (30°); badanie otwarte, krótka obserwacja."
+ ],
+ "practice": [
+  "Chory po ekstubacji lub w sedacji, który nie wymaga leżenia na plecach – rozważ ułożenie na boku z poduszką pod głową (neutralne ustawienie szyi).",
+  "Przy spadku SpO₂: zwiększ tlen i wysuń żuchwę; przy utrzymującej się desaturacji – wentylacja maską i rurka ustno- lub nosowo-gardłowa.",
+  "U chorego nieprzytomnego z zachowanym oddechem pozycja boczna to także ochrona przed zachłyśnięciem.",
+  "Oceniaj głębokość sedacji (np. skala Ramsaya) i drogi oddechowe (Mallampati, obwód szyi) – to oni częściej desaturują."
+ ],
+ "safety": [
+  "Pozycja nie zastępuje monitorowania SpO₂, tlenu ani gotowości do udrożnienia dróg oddechowych.",
+  "Wykluczeni byli chorzy z niedociśnieniem, bradykardią, hipoksemią przed zabiegiem, ciężkimi chorobami serca i płuc, nadciśnieniem śródczaszkowym i przeciwwskazaniem do zmiany pozycji (np. uraz kręgosłupa) – u nich wyniki nie obowiązują.",
+  "Pulsoksymetr może opóźniać się względem rzeczywistej hipoksji – przy ryzyku szybkiego pogorszenia (np. skurcz krtani) działaj z wyprzedzeniem."
+ ],
+ "quiz": [
+  {
+   "q": "W badaniu BMJ 2025 u dorosłych w sedacji po ekstubacji porównano ułożenie na boku (90°) z ułożeniem płasko na plecach. Ile wyniósł NNT, by zapobiec jednemu epizodowi hipoksemii?",
+   "options": [
+    "6",
+    "11",
+    "15",
+    "22"
+   ],
+   "correct": 1,
+   "explain": "Hipoksemia: 5,4% vs 15,0%, bezwzględna różnica ryzyka −9,15%, NNT 11 (95% CI 9–16). NNT 15 dotyczył uniknięcia interwencji udrażniającej."
+  },
+  {
+   "q": "Jak zdefiniowano pierwszorzędowy punkt końcowy – hipoksemię – w tym badaniu?",
+   "options": [
+    "SpO₂ ≤ 92% przez co najmniej 30 s",
+    "SpO₂ ≤ 88% przez co najmniej 10 s",
+    "SpO₂ ≤ 85% przez co najmniej 5 s",
+    "SpO₂ ≤ 90% przez co najmniej 5 s"
+   ],
+   "correct": 3,
+   "explain": "Hipoksemia: SpO₂ ≤ 90% przez ≥ 5 s w ciągu 10 minut od ułożenia, przy tlenie 2 l/min przez cewnik donosowy. Próg ≤ 85% oznaczał ciężką hipoksemię."
+  },
+  {
+   "q": "Chory po ekstubacji ma SpO₂ 86% od 20 sekund. Co przewidywał protokół badania jako pierwsze postępowanie?",
+   "options": [
+    "Zwiększenie tlenu do 10 l/min i wysunięcie żuchwy",
+    "Wentylacja przez maskę i rurka nosowo-gardłowa",
+    "Natychmiastowa reintubacja dotchawicza",
+    "Podanie naloksonu i obserwacja przez 5 minut"
+   ],
+   "correct": 0,
+   "explain": "Przemijająca desaturacja (SpO₂ 75–90% < 60 s): tlen 10 l/min i wysunięcie żuchwy. Wentylacja maską i rurki – przy desaturacji ≥ 60 s lub SpO₂ < 75%."
+  },
+  {
+   "q": "Którą grupę chorych w skali Ramsaya kwalifikowano do badania?",
+   "options": [
+    "1–3: od niespokojnego do sennego",
+    "3–5: od sennego do śpiącego",
+    "2–4: od spokojnego do płytko śpiącego",
+    "4–6: od płytko do głęboko śpiącego"
+   ],
+   "correct": 2,
+   "explain": "Włączano chorych z wynikiem 2–4: 2 – przytomny, spokojny; 3 – senny, reaguje na polecenia; 4 – płytko śpi, reaguje na dotyk lub ból."
+  },
+  {
+   "q": "W której podgrupie ułożenie na boku NIE przyniosło widocznej korzyści?",
+   "options": [
+    "Chorzy w wieku ≥ 60 lat",
+    "Chorzy z BMI ≥ 25",
+    "Chorzy po zabiegach brzusznych",
+    "Chorzy z klasą Mallampatiego 3–4"
+   ],
+   "correct": 3,
+   "explain": "Brak korzyści przy Mallampati 3–4 (wielopoziomowa niedrożność), u palaczy, w laryngologii i ginekologii. U starszych i z nadwagą efekt był istotny."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Ułożenie na boku vs na plecach po ekstubacji – częstość hipoksemii (BMJ 2025)?",
+   "back": "5,4% vs 15,0%; RR 0,36; NNT 11."
+  },
+  {
+   "front": "Ciężka hipoksemia (SpO₂ ≤ 85%) – na boku vs na plecach?",
+   "back": "0,7% vs 4,8% (RR 0,16)."
+  },
+  {
+   "front": "Skala sedacji Ramsaya – 6 stopni",
+   "back": "1 niespokojny; 2 przytomny, spokojny, współpracuje; 3 senny, reaguje na głos; 4 płytko śpi, reaguje na dotyk/ból; 5 śpi, reaguje powoli; 6 głęboko śpi, nie reaguje."
+  },
+  {
+   "front": "Postępowanie w przemijającej desaturacji (SpO₂ 75–90% < 60 s) wg protokołu badania?",
+   "back": "Tlen 10 l/min + wysunięcie żuchwy (jaw thrust)."
+  },
+  {
+   "front": "Poważna desaturacja (SpO₂ 75–90% ≥ 60 s lub < 75%) – postępowanie?",
+   "back": "Wentylacja przez maskę, w razie potrzeby rurka ustno- lub nosowo-gardłowa; ewentualnie intubacja."
+  },
+  {
+   "front": "Dlaczego pozycja na boku pomaga w sedacji?",
+   "back": "Zmniejsza grawitacyjne przemieszczenie tkanek gardła i zapadanie nasady języka – poszerza górne drogi oddechowe."
+  },
+  {
+   "front": "Komu ułożenie na boku nie pomogło w podgrupach?",
+   "back": "Palaczom, przy Mallampati 3–4, po zabiegach laryngologicznych i ginekologicznych."
+  },
+  {
+   "front": "Główne ograniczenia badania o ułożeniu na boku?",
+   "back": "Otwarte, tylko 10 minut, kontrola płasko 0° (bez 30°), młoda i szczupła populacja chińska."
+  }
+ ],
+ "gloss": {
+  "ASA": "American Society of Anesthesiologists – skala stanu fizycznego chorego przed znieczuleniem (1–6).",
+  "MME": "ekwiwalent morfiny w miligramach (ang. morphine milligram equivalents) – przelicznik dawek opioidów",
+  "OSAS": "zespół obturacyjnego bezdechu sennego (ang. obstructive sleep apnoea syndrome)",
+  "FRC": "czynnościowa pojemność zalegająca (ang. functional residual capacity)",
+  "PEEP": "dodatnie ciśnienie końcowowydechowe (ang. positive end-expiratory pressure)",
+  "BIS": "indeks bispektralny – monitorowanie głębokości znieczulenia na podstawie EEG (zakres 0–100, 40–60 = znieczulenie ogólne)",
+  "MD": "różnica średnich (ang. mean difference)",
+  "RD": "różnica ryzyka (ang. risk difference)"
+ }
+}

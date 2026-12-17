@@ -1,0 +1,599 @@
+{
+ "id": "2026-12-25-hydrokortyzon-ciezkie-zapalenie-pluc",
+ "date": "2026-12-25",
+ "kind": "nowosci",
+ "domain": "pulmonologia",
+ "minutes": 16,
+ "minutesFull": 18,
+ "long": false,
+ "lek": true,
+ "title": "Który steryd w ciężkim pozaszpitalnym zapaleniu płuc? Hydrokortyzon zmniejsza śmiertelność o połowę – metaanaliza",
+ "titleOrig": "Impact of different corticosteroids on severe community-acquired pneumonia: a systematic review and meta-analysis",
+ "why": "Czy podać steryd choremu z ciężkim zapaleniem płuc – i który? Ta metaanaliza 10 badań z randomizacją (1962 chorych) pokazuje, że korzyść daje **hydrokortyzon** (śmiertelność RR 0,48, mniej intubacji, ARDS i wstrząsu), a metyloprednizolon, deksametazon i prednizolon – nie. Przy okazji powtórzysz kryteria ciężkiego CAP (CURB-65, PSI, IDSA/ATS) i przeliczniki sterydów.",
+ "scope": {
+  "full": true,
+  "text": "Pełne tłumaczenie całej pracy (bez streszczenia, bibliografii i materiałów uzupełniających). W tekście głównym: ramki, wstęp, wszystkie wyniki z tabelą 1, dyskusja z ograniczeniami i wnioski. W omówieniach (pełny tekst pod przyciskiem): metody (wyszukiwanie, kryteria, statystyka) i porównanie z wcześniejszymi metaanalizami. Ryciny opisane słownie."
+ },
+ "readerNotes": [
+  "Wynik dla hydrokortyzonu opiera się głównie na **jednym dużym badaniu – CAPE COD** (795 z 985 chorych we wszystkich 5 badaniach hydrokortyzonu); pozostałe 4 badania hydrokortyzonu są małe (30–80 chorych) i starsze, część z zastrzeżeniami do randomizacji.",
+  "CAPE COD wykluczało chorych ze **wstrząsem septycznym** i z grypą; hydrokortyzon zaczynano w ciągu 24 h od wystąpienia kryterium ciężkości. Nie przenoś wyniku na wszystkich chorych z zapaleniem płuc, a zwłaszcza na lżejsze postaci – tu korzyść nie jest wykazana.",
+  "Porównanie leków jest **pośrednie** (żadne badanie nie porównywało hydrokortyzonu z metyloprednizolonem bezpośrednio). Deksametazon i prednizolon reprezentuje po jednym badaniu – brak efektu może wynikać z małej mocy. Przy wentylacji mechanicznej metyloprednizolon miał nawet niższe RR (0,44) niż hydrokortyzon, tylko z szerokim CI.",
+  "Wytyczne: ATS/IDSA 2019 nie zalecały rutynowo glikokortykosteroidów w CAP (poza wstrząsem septycznym opornym na leczenie). Nowsze wytyczne europejskie (ERS/ESICM/ESCMID/ALAT 2023) i aktualizacje po CAPE COD dopuszczają glikokortykosteroidy w ciężkim CAP – **sprawdź aktualne wytyczne i protokół oddziału**.",
+  "Usterki oryginału: „no publication detected on the funnel plot” (chodzi o brak błędu publikacji), „methylprednisone” zamiast „methylprednisolone”. W tabeli 1 legenda zawiera skróty nieużyte w tabeli (CORB, PEEP).",
+  "Przelicznik równoważnych dawek: deksametazon : hydrokortyzon 1 : 25 – więc hydrokortyzon 200 mg/d ≈ deksametazon 8 mg/d. Hydrokortyzon w tej dawce ma też działanie mineralokortykoidowe (retencja sodu, utrata potasu) – kontroluj elektrolity i glikemię."
+ ],
+ "source": {
+  "authors": "Xin Ya See, Tsu Hsien Wang, Yu-Cheng Chang, Juien Lo, Weitao Liu, Cheryn Yu Wei Choo, Yu-Che Lee, Kevin Sheng Kai Ma, Cho-Hsien Chiang, Yuan Ping Hsia, Cho-Hung Chiang, Cho-Han Chiang",
+  "journal": "BMJ Open Respiratory Research",
+  "year": 2024,
+  "doi": "10.1136/bmjresp-2023-002141",
+  "pmid": "38262670",
+  "pmcid": "PMC10806634",
+  "citation": "See XY, Wang TH, Chang YC, et al. Impact of different corticosteroids on severe community-acquired pneumonia: a systematic review and meta-analysis. BMJ Open Respir Res. 2024;11(1):e002141."
+ },
+ "license": {
+  "name": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "changes": "Zmiany: tłumaczenie na język polski; tabela 1 przetłumaczona i przeformatowana (liczby chorych w jednej kolumnie); ryciny 1–2 opisane słownie; pominięcie streszczenia, bibliografii, materiałów uzupełniających i numerów odnośników; część rozdziałów jako omówienia z pełnym tekstem pod przyciskiem; dodanie uwag dla czytelnika, podsumowania, pytań i fiszek."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Co już wiadomo na ten temat",
+   "en": "What is already known on this topic"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Glikokortykosteroidy mogą zmniejszać śmiertelność u chorych hospitalizowanych z powodu ciężkiego pozaszpitalnego zapalenia płuc."
+   ],
+   "en": [
+    "Corticosteroids may provide mortality benefits in patients hospitalised for severe community-acquired pneumonia."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Co wnosi to badanie",
+   "en": "What this study adds"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Z mniejszą śmiertelnością w ciężkim pozaszpitalnym zapaleniu płuc wiąże się hydrokortyzon, ale nie inne glikokortykosteroidy."
+   ],
+   "en": [
+    "Hydrocortisone, but not other corticosteroids, are associated with mortality benefits in patients hospitalised for severe community-acquired pneumonia."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Jak to badanie może wpłynąć na badania, praktykę i zalecenia",
+   "en": "How this study might affect research, practice or policy"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Hydrokortyzon może być stosowany w leczeniu chorych hospitalizowanych z powodu ciężkiego pozaszpitalnego zapalenia płuc."
+   ],
+   "en": [
+    "Hydrocortisone may be used to treat patients hospitalised for severe community-acquired pneumonia."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Wstęp",
+   "en": "Introduction"
+  },
+  {
+   "t": "p",
+   "pl": "Ciężkie pozaszpitalne zapalenie płuc (ang. _community-acquired pneumonia_, CAP) to zagrażająca życiu postać zapalenia płuc o dużej chorobowości i śmiertelności. Rozregulowany stan zapalny w płucach i w całym organizmie może prowadzić do sepsy, zespołu ostrej niewydolności oddechowej (ARDS) i uszkodzenia narządów. Glikokortykosteroidy ogólnoustrojowe hamują wytwarzanie cytokin prozapalnych; przypuszcza się, że łagodzą układowy stan zapalny i niewydolność narządów, poprawiając wyniki leczenia ciężkiego zapalenia płuc.",
+   "en": "Severe community-acquired pneumonia (CAP) is a life-threatening form of pneumonia with high morbidity and mortality. In these patients, dysregulated lung and systemic inflammation can lead to sepsis, acute respiratory distress syndrome (ARDS) and end-organ damage. Systemic corticosteroids downregulate proinflammatory cytokine production and have been hypothesised to mitigate systemic inflammation and organ dysfunction, leading to improved outcomes of severe pneumonia."
+  },
+  {
+   "t": "p",
+   "pl": "Wpływ wspomagającego leczenia glikokortykosteroidami na śmiertelność w ciężkim CAP badano w kilku badaniach z randomizacją (RCT), ale wyniki są niejednoznaczne. Na przykład w badaniach ESCAPe (metyloprednizolon) i Santeon-CAP (deksametazon) leczenie nie zmniejszyło ryzyka zgonu w ciężkim CAP. Natomiast badanie CAPE COD wykazało, że hydrokortyzon zmniejsza śmiertelność całkowitą u chorych z CAP przyjętych na oddział intensywnej terapii (OIT).",
+   "en": "Several randomised controlled trials (RCTs) have investigated the mortality benefits of adjunctive corticosteroids in patients with severe CAP, but the results have been inconclusive. For example, in the ESCAPe (Extended Steroid in Use in Community Acquired Pneumonia) and Santeon-CAP (dexamethasone in community-acquired pneumonia) trials, the use of methylprednisolone and dexamethasone did not improve mortality risk in patients with severe CAP. However, the CAPE COD (community-acquired pneumonia: evaluation of corticosteroids) trial showed that hydrocortisone reduces all-cause mortality in patients with CAP admitted to an intensive care unit (ICU)."
+  },
+  {
+   "t": "p",
+   "pl": "Wcześniejsze metaanalizy próbowały wyjaśnić te rozbieżności, ale dane są sprzeczne. W metaanalizach danych zbiorczych Siemieniuka i wsp. oraz Wu i wsp. glikokortykosteroidy wiązały się z mniejszą śmiertelnością w ciężkim CAP, natomiast metaanaliza danych indywidualnych pacjentów Briela i wsp. nie wykazała korzyści. W niedawnej metaanalizie Pitre i wsp. śmiertelność zmniejszał tylko hydrokortyzon, ale objęła ona zarówno ciężkie, jak i nieciężkie CAP, a według wcześniejszych danych efekt glikokortykosteroidów zależy od ciężkości choroby. Potrzebna jest więc zaktualizowana, ukierunkowana metaanaliza. Celem tego przeglądu systematycznego z metaanalizą była ocena skuteczności i bezpieczeństwa różnych glikokortykosteroidów u chorych hospitalizowanych z powodu ciężkiego CAP.",
+   "en": "Previous meta-analyses have attempted to address these inconsistencies by summarising evidence from RCTs, but the data have been conflicting. In aggregate-data meta-analyses conducted by Siemieniuk and colleagues and Wu and colleagues, corticosteroids were associated with a reduction in mortality in severe CAP. However, an individual patient data meta-analysis performed by Briel and colleagues showed no mortality benefits associated with corticosteroids in severe CAP. In a recent meta-analysis conducted by Pitre and colleagues, only hydrocortisone provided mortality benefits. However, this analysis included both severe and non-severe CAP. Based on prior data, corticosteroids were associated with subgroup effects based on disease severity. Therefore, an updated and focused meta-analysis is warranted to evaluate the effects of different corticosteroids on severe CAP. In this systematic review and meta-analysis, we aimed to evaluate the efficacy and safety of different types of corticosteroids in patients who were hospitalised for severe CAP."
+  },
+  {
+   "t": "h",
+   "pl": "Metody",
+   "en": "Methods"
+  },
+  {
+   "t": "more",
+   "title": "Wyszukiwanie, wybór badań i metody statystyczne",
+   "sum": "Przeszukano PubMed, Embase, CENTRAL, Web of Science i Scopus do maja 2023 r., bez ograniczeń językowych (PRISMA, rejestracja PROSPERO CRD42023431360). Włączano RCT u dorosłych hospitalizowanych z ciężkim CAP (hydrokortyzon, prednizolon, metyloprednizolon, deksametazon dożylnie lub doustnie); wykluczano zapalenia płuc związane z respiratorem, zachłystowe, pneumocystozowe i badania tylko w POChP lub cukrzycy.\n\nCiężkie CAP: PSI IV–V, CURB-65 > 2, 1 duże lub 3 małe kryteria IDSA/ATS 2007, ≥ 3 pkt wg BTS, PaO₂/FiO₂ < 300 lub przyjęcie na OIT. Selekcję, ekstrakcję i ocenę ryzyka błędu (narzędzie Cochrane) prowadziły niezależnie po dwie osoby.\n\nModel efektów losowych (DerSimonian–Laird; przy < 5 badaniach – Hartung-Knapp-Sidik-Jonkman), RR i różnica średnich; I² < 25% minimalna, 25–50% umiarkowana, 50–75% znaczna, > 75% duża niejednorodność; test Eggera. Podgrupy: ryzyko błędu, dawka skumulowana (granica 60 mg deksametazonu – jak w COVID-19: 6 mg/d przez 10 dni), region. Analizy wrażliwości: bez badań tylko z OIT i bez badań niewykluczających sepsy/wstrząsu. STATA 16.0, p < 0,05.",
+   "min": 3,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "Źródła danych i wyszukiwanie",
+     "en": "Data sources and searches"
+    },
+    {
+     "t": "p",
+     "pl": "Przeszukano PubMed, Embase, Cochrane Central Register of Controlled Trials, Web of Science i Scopus od początku baz do maja 2023 r., bez ograniczeń językowych, m.in. hasłami „zapalenie płuc” i „glikokortykosteroidy” (tabela uzupełniająca 1). Ręcznie przejrzano też piśmiennictwo włączonych badań i prace je cytujące. Artykuły w językach innych niż angielski tłumaczono za pomocą Google Translate. Przegląd przeprowadzono zgodnie z wytycznymi PRISMA; protokół zarejestrowano w PROSPERO (CRD42023431360).",
+     "en": "We conducted a systematic review through PubMed, Embase, Cochrane Central Register of Controlled Trials, Web of Science and Scopus, searching for studies published from inception to May 2023, without language restrictions, using an approach that incorporated keywords including pneumonia and corticosteroids (online supplemental table 1). Referenced citations of included studies as well as articles citing the included studies were manually searched to identify any other potentially relevant studies. Articles published in languages other than English were interpreted using Google Translate. This study was performed in accordance with the PRISMA guidelines. The review protocol is registered with PROSPERO (CRD42023431360)."
+    },
+    {
+     "t": "h3",
+     "pl": "Wybór badań",
+     "en": "Study selection"
+    },
+    {
+     "t": "p",
+     "pl": "Kwalifikowały się RCT oceniające skuteczność dożylnych lub doustnych glikokortykosteroidów u dorosłych hospitalizowanych z powodu ciężkiego CAP: hydrokortyzonu, prednizolonu, metyloprednizolonu i deksametazonu. Badania musiały podawać co najmniej jeden z wyników: śmiertelność całkowitą, potrzebę wentylacji mechanicznej, ciężkie powikłania CAP lub typowe działania niepożądane glikokortykosteroidów. Wykluczano badania dotyczące szczególnych postaci zapalenia płuc (związane z respiratorem, zachłystowe, pneumocystozowe – _Pneumocystis jirovecii_) i ograniczone do szczególnych grup (np. POChP, cukrzyca). Ciężkie CAP definiowano według powszechnych kryteriów: klasa IV lub V wg Pneumonia Severity Index (PSI), CURB-65 (splątanie, mocznik, częstość oddechów, ciśnienie tętnicze, wiek ≥ 65 lat) > 2, spełnienie 1 kryterium dużego lub 3 małych z konsensusu IDSA/ATS z 2007 r., ≥ 3 pkt wg kryteriów Brytyjskiego Towarzystwa Chorób Klatki Piersiowej (BTS), niewydolność oddechowa (PaO₂/FiO₂ < 300) lub przyjęcie na OIT (tabela uzupełniająca 2). Badania z chorymi o różnej ciężkości włączano, jeśli podawały dane podgrupy z ciężkim CAP; gdy ich nie opublikowano, kontaktowano się z autorami.",
+     "en": "Eligible studies were RCTs that investigated the effectiveness of intravenous or oral corticosteroid therapy in adults hospitalised for severe CAP. Corticosteroids included hydrocortisone, prednisolone, methylprednisolone and dexamethasone. Studies were required to report on at least one of the following outcomes: all-cause mortality, need for mechanical ventilation or development of serious complications of CAP or adverse events commonly associated with corticosteroids. Studies that focused on specific pneumonia populations, such as ventilator-associated pneumonia, aspiration pneumonia or Pneumocystis jirovecii pneumonia as well as those limited to specific patient populations such as chronic obstructive pulmonary disease or diabetes mellitus, were excluded from the analysis. Severe CAP was defined according to commonly used criteria: a Pneumonia Severity Index score of IV or V, a CURB-65 (Confusion, blood Urea nitrogen, Respiratory rate, Blood pressure, and age 65 or older) score greater than 2, fulfilment of one major or three minor criteria from the 2007 consensus guideline of the Infectious Diseases Society of America and the American Thoracic Society, a score of 3 or greater using British Thoracic Society criteria, development of respiratory failure defined by a PaO2:FiO2 <300 or admission to the ICU (online supplemental table 2). Studies that enrolled patients with different severity of CAP were included if they reported subgroup data on severe CAP. The primary authors were contacted when subgroup data were not available in the published article."
+    },
+    {
+     "t": "p",
+     "pl": "Kwalifikację oceniało niezależnie dwóch recenzentów (CHa Chiang i CHu Chiang), przeglądając tytuły i streszczenia oraz pełne teksty potencjalnie kwalifikujących się prac. Ostateczne włączenie ustalano w dyskusji z trzecim recenzentem (JL). Włączenia i wykluczenia podsumowuje tabela uzupełniająca 3.",
+     "en": "The eligibility of each study was determined through a rigorous screening process conducted by two reviewers (CHa Chiang and CHu Chiang), who independently screened titles and abstracts, and obtained full texts of articles that were considered potentially eligible. The final inclusion of studies was determined through discussion with a third reviewer (JL). The inclusion and exclusion of included studies are summarised in online supplemental table 3."
+    },
+    {
+     "t": "h3",
+     "pl": "Ekstrakcja danych i ocena jakości",
+     "en": "Data abstraction and quality assessment"
+    },
+    {
+     "t": "p",
+     "pl": "Dwóch recenzentów (CHa Chiang i Y-CC) niezależnie wyodrębniało dane demograficzne i wyniki: śmiertelność całkowitą, potrzebę wentylacji mechanicznej, czas pobytu na OIT oraz powikłania i działania niepożądane – wstrząs, ARDS, hiperglikemię wymagającą leczenia, wtórne zakażenie i krwawienie z przewodu pokarmowego. Dwóch recenzentów (XYS i THW) oceniało ryzyko błędu systematycznego narzędziem Cochrane dla badań z randomizacją; rozbieżności rozstrzygano z trzecim recenzentem (YPH).",
+     "en": "Two reviewers (CHa Chiang and Y-CC) independently extracted data on study demographics and outcomes of interest. The outcomes were all-cause mortality, requirement for mechanical ventilation, duration of stay in the ICU and development of complications or adverse events including shock, ARDS, hyperglycaemia requiring treatment, secondary infection and gastrointestinal bleeding. Two reviewers (XYS and THW) evaluated the risk of bias in individual studies using the Cochrane risk-of-bias tool for randomised trials. In cases of disagreements, a consensus was reached by discussing with a third reviewer (YPH)."
+    },
+    {
+     "t": "h3",
+     "pl": "Synteza i analiza danych",
+     "en": "Data synthesis and analysis"
+    },
+    {
+     "t": "p",
+     "pl": "Zastosowano model efektów losowych (metoda DerSimoniana i Lairda): ryzyko względne (RR) dla wyników dwudzielnych i różnicę średnich dla ciągłych. Dla wyników z mniej niż 5 badań użyto modelu Hartunga-Knappa-Sidika-Jonkmana. Gdy badanie podawało tylko medianę, rozstęp i liczebność, średnie i SD szacowano znanymi metodami. Niejednorodność oceniano wskaźnikiem I² (0–100%): I² < 25% – minimalna, 25% ≤ I² < 50% – umiarkowana, 50% ≤ I² < 75% – znaczna, I² > 75% – duża. Błąd publikacji oceniano na wykresie lejkowym i testem Eggera.",
+     "en": "We used a random-effects model based on the DerSimonian and Laird approach by using risk ratios (RRs) for dichotomous outcomes and mean differences for continuous outcomes. For outcomes with fewer than five studies, we used the Hartung-Knapp-Sidik-Jonkman model. In studies reporting only the median, range and size of the trial, we approximated the means and SD using previously established techniques. We used the inconsistency index (I2) statistic to evaluate the extent of interstudy heterogeneity. The I2 value ranges from 0% to 100%, where I2<25% signifies minimal heterogeneity, 25%≤I2<50% signifies moderate heterogeneity, 50%≤I2<75% signifies substantial heterogeneity and I2>75% indicates large heterogeneity. Publication bias was evaluated through inspection of the Funnel’s plot and statistical testing using the Egger’s test."
+    },
+    {
+     "t": "p",
+     "pl": "Dla wszystkich wyników porównano poszczególne leki: deksametazon, hydrokortyzon, metyloprednizolon i prednizolon. Dla śmiertelności wykonano dodatkowe analizy podgrup według możliwych źródeł niejednorodności: ryzyka błędu, dawki skumulowanej i regionu. Dawki skumulowane przeliczano na równoważne dawki deksametazonu; granicą między małą a dużą dawką była dawka deksametazonu zalecana w COVID-19 (6 mg/d do 10 dni, łącznie 60 mg). W analizach wrażliwości wykluczano badania obejmujące tylko chorych z OIT oraz badania, które nie wykluczały chorych z sepsą lub wstrząsem septycznym. Obliczenia wykonano w programie STATA 16.0; wszystkie wartości p były dwustronne, istotne przy p < 0,05.",
+     "en": "For all outcomes, we compared the effects of different types of corticosteroids: dexamethasone, hydrocortisone, methylprednisolone and prednisolone on CAP outcomes. For the outcome of all-cause mortality, we performed additional subgroup analyses on potential sources of heterogeneity: risk of bias, cumulative dose of corticosteroids administered and geographic location of study. To calculate the cumulative dosages of corticosteroids, we converted all types of corticosteroids to the equivalent dosages of dexamethasone. We used the recommended dose of dexamethasone for the treatment of COVID-19 (ie, 6 mg/day for up to 10 days with a cumulative dose of 60 mg) as a cut-off to distinguish between low-dose and high-dose corticosteroids. To address differences between studies that could contribute to biased results, we performed sensitivity analyses by excluding studies that only included patients admitted to the ICU and studies that did not exclude patients with sepsis or septic shock. All analyses were performed using STATA V.16.0 (StataCorp, College Station, Texas). All p values were two-tailed and were considered statistically significant if less than 0.05."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Wyniki",
+   "en": "Results"
+  },
+  {
+   "t": "p",
+   "pl": "Wyszukiwanie dało 7830 artykułów, po usunięciu duplikatów – 4878. Pełne teksty oceniono w 151 przypadkach. Wykluczono 3 badania z mieszaną populacją (ciężkie i nieciężkie CAP) bez osobnych danych dla ciężkiego CAP i 1 badanie, które nie podawało zaplanowanych wyników (autorzy nie odpowiedzieli na e-maile), 2 badania definiujące ciężkość tylko na podstawie wrażenia klinicznego, bez obiektywnych kryteriów, i 1 badanie, w którym glikokortykosteroid był częścią pakietu interwencji. Ostatecznie włączono 10 badań (ryc. 1).",
+   "en": "The initial search identified 7830 articles. After the removal of duplicates, 4878 articles remained. Of these articles, 151 studies underwent full-text review. Three trials were excluded because they included a mixed population of severe and non-severe CAP but did not report data on severe CAP. One trial was excluded because it did not report on prespecified study outcomes. We attempted to contact the authors of these trials through emails but did not obtain any responses. Two trials were excluded because they defined CAP severity based on clinical impression without the use of objective criteria. One study used corticosteroids as part of a bundled intervention and was excluded. Subsequently, a total of 10 studies were included in the final analysis (figure 1)."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 1 (opis słowny): schemat przeglądu – 7830 rekordów → 4878 po usunięciu duplikatów → 151 pełnych tekstów → 10 włączonych badań. CAP – pozaszpitalne zapalenie płuc.",
+   "en": "Figure 1 Flowchart showing the process of systematic review. CAP, community-acquired pneumonia."
+  },
+  {
+   "t": "h3",
+   "pl": "Charakterystyka badań",
+   "en": "Study characteristics"
+  },
+  {
+   "t": "p",
+   "pl": "Z 10 badań 6 przeprowadzono w Europie, 2 w USA i 2 na Bliskim Wschodzie (tabela 1). Włączono łącznie 1962 chorych, od ok. 30 do 800 w badaniu. Tylko jedno badanie finansował przemysł farmaceutyczny. Schematy były różne: deksametazon w 1 badaniu, prednizolon w 1, metyloprednizolon w 3 i hydrokortyzon w 5. We wszystkich grupa kontrolna otrzymywała placebo. Większość badań wykluczała chorych ze wskazaniami do glikokortykosteroidów przed włączeniem. Dwa badania wykluczały chorych z sepsą lub wstrząsem septycznym (tabela uzupełniająca 4).",
+   "en": "Among the 10 trials, 6 studies were conducted in Europe, 2 in the USA and 2 in the Middle East (table 1). A total of 1962 patients were enrolled, with sample sizes ranging from approximately 30 to 800 hospitalised patients. Only one study received pharmaceutical funding. The corticosteroid regimen varied across studies, including dexamethasone in one trial, prednisolone in one trial, methylprednisolone in three trials and hydrocortisone in five trials. All studies used a placebo in the control group. Most of the studies excluded patients who had conditions requiring corticosteroids prior to enrolment. Two trials excluded patients with sepsis or septic shock (online supplemental table 4)."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 1. Charakterystyka włączonych badań",
+   "head": [
+    "Badanie",
+    "Kraj",
+    "Projekt",
+    "Finansowanie przemysłu",
+    "Kryterium ciężkiego CAP",
+    "Chorzy: razem (kontrola/lek)",
+    "Glikokortykosteroid",
+    "Dawkowanie",
+    "Początek leczenia",
+    "Dawka skumulowana w ekwiwalencie deksametazonu*"
+   ],
+   "rows": [
+    [
+     "Marik 1993",
+     "USA",
+     "otwarte",
+     "brak danych",
+     "BTS i przyjęcie na OIT",
+     "30 (16/14)",
+     "hydrokortyzon",
+     "10 mg/kg i.v. 30 min przed antybiotykiem",
+     "30 min przed antybiotykiem",
+     "28 mg"
+    ],
+    [
+     "Confalonieri 2005",
+     "Włochy",
+     "podwójnie ślepe, placebo",
+     "brak danych",
+     "ATS 1993 i przyjęcie na OIT lub OIT oddechowy",
+     "46 (23/23)",
+     "hydrokortyzon",
+     "200 mg i.v. w bolusie, potem 10 mg/h i.v. przez 7 dni",
+     "brak danych",
+     "75 mg"
+    ],
+    [
+     "El Ghamrawy 2006",
+     "Arabia Saudyjska",
+     "podwójnie ślepe, placebo",
+     "brak danych",
+     "ATS 2001",
+     "34 (17/17)",
+     "hydrokortyzon",
+     "200 mg i.v. w bolusie, potem 10 mg/h przez 7 dni",
+     "brak danych",
+     "75 mg"
+    ],
+    [
+     "Snijders 2010",
+     "Holandia",
+     "podwójnie ślepe, placebo",
+     "nie",
+     "CURB-65 > 2 lub PSI IV–V",
+     "93 (45/48)",
+     "prednizolon",
+     "40 mg i.v. lub doustnie przez 7 dni",
+     "brak danych",
+     "42 mg"
+    ],
+    [
+     "Sabry 2011",
+     "Egipt",
+     "podwójnie ślepe, placebo",
+     "nie",
+     "ATS 2007",
+     "80 (40/40)",
+     "hydrokortyzon",
+     "200 mg i.v. w bolusie, potem 12,5 mg/h i.v. przez 7 dni",
+     "brak danych",
+     "92 mg"
+    ],
+    [
+     "Fernández-Serrano 2011",
+     "Hiszpania",
+     "podwójnie ślepe, placebo",
+     "nie",
+     "niewydolność oddechowa (PaO₂/FiO₂ < 300)",
+     "45 (22/23)",
+     "metyloprednizolon",
+     "200 mg i.v. w bolusie, potem wlew w malejących dawkach przez 9 dni (20 mg/6 h przez 3 dni, 20 mg/12 h przez 3 dni, 20 mg/d przez 3 dni)",
+     "30 min przed antybiotykiem",
+     "117 mg"
+    ],
+    [
+     "Torres 2015",
+     "Hiszpania",
+     "podwójnie ślepe, placebo",
+     "nie",
+     "zmodyfikowane kryteria ATS lub PSI V",
+     "120 (59/61)",
+     "metyloprednizolon",
+     "0,5 mg/kg i.v. 2 razy dziennie przez 5 dni",
+     "w ciągu 36 h od przyjęcia",
+     "70 mg"
+    ],
+    [
+     "Wittermans 2021",
+     "Holandia",
+     "podwójnie ślepe, placebo",
+     "tak",
+     "PSI IV–V",
+     "156 (79/77)",
+     "deksametazon",
+     "6 mg doustnie raz dziennie przez 4 dni",
+     "w ciągu 24 h od zgłoszenia na SOR",
+     "24 mg"
+    ],
+    [
+     "Meduri 2022",
+     "USA",
+     "podwójnie ślepe, placebo",
+     "nie",
+     "zmodyfikowane kryteria ATS/IDSA i przyjęcie na OIT lub oddział pośredni",
+     "563 (277/286)",
+     "metyloprednizolon",
+     "40 mg w bolusie, potem 40 mg/d w dniach 1–7, 20 mg/d w dniach 8–14, 12 mg/d w dniach 15–17 i 4 mg/d w dniach 18–20",
+     "w dniu randomizacji",
+     "96 mg"
+    ],
+    [
+     "Dequin 2023 (CAPE COD)",
+     "Francja",
+     "podwójnie ślepe, placebo",
+     "nie",
+     "rozpoczęcie wentylacji mechanicznej lub HFNC, PaO₂/FiO₂ < 300 albo PSI V",
+     "795 (395/400)",
+     "hydrokortyzon",
+     "200 mg/d i.v. przez 4 dni, łącznie 8 lub 14 dni wg określonych kryteriów: 14 dni – 200 mg/d w dniach 1–7, 100 mg/d w dniach 8–11, 50 mg/d w dniach 12–14; 8 dni – 200 mg/d w dniach 1–4, 100 mg/d w dniach 5–6, 50 mg/d w dniach 7–8",
+     "w ciągu 24 h od wystąpienia kryterium ciężkości: wentylacja mechaniczna, HFNC z PaO₂/FiO₂ < 300 i FiO₂ > 50%, maska z rezerwuarem z PaO₂/FiO₂ < 300 i FiO₂ > 50%, PSI > 130",
+     "44 mg lub 78 mg"
+    ]
+   ],
+   "note": "* Przeliczenie na ekwiwalent deksametazonu dla dorosłego 70 kg; przeliczniki: deksametazon : hydrokortyzon 1 : 25; deksametazon : prednizolon 1 : 6,7; deksametazon : metyloprednizolon 1 : 5,3; zaokrąglono do pełnych mg. ATS – Amerykańskie Towarzystwo Chorób Klatki Piersiowej; BTS – Brytyjskie Towarzystwo Chorób Klatki Piersiowej; CURB-65 – splątanie, mocznik, częstość oddechów, ciśnienie tętnicze, wiek ≥ 65 lat; FiO₂ – frakcja tlenu w mieszaninie oddechowej; HFNC – tlenoterapia donosowa o wysokim przepływie; IDSA – Amerykańskie Towarzystwo Chorób Zakaźnych; i.v. – dożylnie; PaO₂ – ciśnienie parcjalne tlenu we krwi tętniczej; PSI – Pneumonia Severity Index. (W legendzie oryginału są też skróty CORB, PEEP i RICU, nieużyte w tabeli poza „OIT oddechowym”.)"
+  },
+  {
+   "t": "h3",
+   "pl": "Ryzyko błędu systematycznego",
+   "en": "Risk-of-bias assessment"
+  },
+  {
+   "t": "p",
+   "pl": "Z 10 badań 9 było podwójnie zaślepionych, a 1 otwarte (tabela 1). Sześć oceniono jako obarczone małym ryzykiem błędu, a w czterech budził pewne zastrzeżenia proces randomizacji. W dwóch istniało też pewne ryzyko błędu pomiaru wyniku (tabela uzupełniająca 5).",
+   "en": "Among the 10 studies included, 9 trials were double blinded and 1 trial was open labelled (table 1). Six studies were evaluated as having a low risk of bias, while four studies were determined to have some concerns over the risk of bias due to the randomisation process. Two studies also had some risk of bias in the measurement of the outcome (online supplemental table 5)."
+  },
+  {
+   "t": "h3",
+   "pl": "Śmiertelność całkowita",
+   "en": "All-cause mortality"
+  },
+  {
+   "t": "p",
+   "pl": "Śmiertelność całkowitą podawały wszystkie badania (1962 chorych). Glikokortykosteroidy wiązały się z o 30% mniejszą śmiertelnością niż placebo (RR 0,70; 95% CI 0,54–0,90; I² = 0,00%) (ryc. 2). Korzyść zależała od leku: hydrokortyzon zmniejszał ryzyko zgonu o ok. 50% (RR 0,48; 95% CI 0,32–0,72; I² = 0,00%), natomiast deksametazon, metyloprednizolon ani prednizolon nie zmniejszały śmiertelności. Na wykresie lejkowym nie wykryto [błędu] publikacji (ryc. uzupełniająca 1).",
+   "en": "All studies (1962 patients) reported on outcomes in all-cause mortality. Corticosteroids were associated with a 30% lower rate of all-cause mortality compared with placebo (RR, 0.70 (95% CI 0.54 to 0.90); I2=0.00%) (figure 2). The mortality benefits varied according to the type of corticosteroid used. Patients receiving hydrocortisone had an approximately 50% lower mortality risk as compared with placebo (RR, 0.48 (95% CI 0.32 to 0.72); I2=0.00%). On the other hand, patients receiving dexamethasone, methylprednisolone or prednisolone did not experience a reduction in mortality. There is no publication detected on the funnel plot (online supplemental figure 1)."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 2 (opis słowny): wykres drzewkowy wpływu glikokortykosteroidów na śmiertelność całkowitą, z podziałem na leki (hydrokortyzon – RR 0,48; pozostałe – przedziały ufności obejmujące 1; łącznie RR 0,70). Wskaźnik I² pokazuje stopień niejednorodności między badaniami.",
+   "en": "Figure 2 Forest plot summarising the effects of corticosteroids on all-cause mortality. Note: The inconsistency index (I2) statistic indicates the extent of inter-study heterogeneity."
+  },
+  {
+   "t": "h3",
+   "pl": "Wentylacja mechaniczna",
+   "en": "Mechanical ventilation"
+  },
+  {
+   "t": "p",
+   "pl": "Wentylację mechaniczną podawało 6 badań (763 chorych). Glikokortykosteroidy wiązały się z ok. 50% mniejszą potrzebą wentylacji (RR 0,54; 95% CI 0,43–0,67; I² = 0,00%) (ryc. uzupełniająca 2). Hydrokortyzon zmniejszał ją o ok. 50% (RR 0,54; 95% CI 0,43–0,69; I² = 0,00%), a metyloprednizolon – nieistotnie (RR 0,44; 95% CI 0,17–1,10; I² = 0,00%).",
+   "en": "Six studies (763 patients) reported on outcomes in mechanical ventilation. Corticosteroids were associated with about 50% lower rate of mechanical ventilation compared with placebo (RR, 0.54 (95% CI 0.43 to 0.67); I2=0.00%) (online supplemental figure 2). Patients who received hydrocortisone experienced an approximately 50% reduction in the need for mechanical ventilation (RR, 0.54 (95% CI 0.43 to 0.69); I2=0.00%), whereas patients who received methylprednisolone did not experience this reduction (RR, 0.44 (95% CI 0.17 to 1.10); I2=0.00%)."
+  },
+  {
+   "t": "h3",
+   "pl": "Zespół ostrej niewydolności oddechowej",
+   "en": "Acute respiratory distress syndrome"
+  },
+  {
+   "t": "p",
+   "pl": "ARDS podawały 4 badania (666 chorych). Glikokortykosteroidy wiązały się z o 55% mniejszą częstością ARDS, ale nieistotnie (RR 0,45; 95% CI 0,14–1,43; I² = 40,49%) (ryc. uzupełniająca 3). Hydrokortyzon zmniejszał ARDS o 77% (RR 0,23; 95% CI 0,07–0,82; I² = 3,46%), metyloprednizolon – nie (RR 1,14; 95% CI 0,46–2,83).",
+   "en": "Four studies (666 patients) reported on the outcome of ARDS. Corticosteroids were associated with a 55% lower rate of ARDS compared with placebo, but this risk reduction was not statistically significant (RR, 0.45 (95% CI 0.14 to 1.43); I2=40.49%) (online supplemental figure 3). Patients who received hydrocortisone experienced a 77% reduction in ARDS (RR, 0.23 (95% CI 0.07 to 0.82); I2=3.46%), whereas patients who received methylprednisolone did not experience this reduction (RR, 1.14 (95% CI 0.46 to 2.83))."
+  },
+  {
+   "t": "h3",
+   "pl": "Wstrząs",
+   "en": "Shock"
+  },
+  {
+   "t": "p",
+   "pl": "Wstrząs podawało 7 badań (1573 chorych). Glikokortykosteroidy wiązały się z o 60% mniejszą częstością wstrząsu (RR 0,40; 95% CI 0,21–0,77; I² = 53,03%) (ryc. uzupełniająca 4). Hydrokortyzon zmniejszał ją o 78% (RR 0,22; 95% CI 0,06–0,74; I² = 67,29%), metyloprednizolon – nie (RR 0,69; 95% CI 0,29–1,63; I² = 22,93%).",
+   "en": "Seven studies (1573 patients) reported on the outcome of shock. Corticosteroids were associated with a 60% lower rate of shock compared with placebo (RR, 0.40 (95% CI 0.21 to 0.77); I2=53.03%) (online supplemental figure 4). Patients who received hydrocortisone experienced a 78% reduction in shock (RR, 0.22 (95% CI 0.06 to 0.74); I2=67.29%), whereas patients who received methylprednisolone did not experience this reduction (RR, 0.69 (95% CI 0.29 to 1.63); I2=22.93%)."
+  },
+  {
+   "t": "h3",
+   "pl": "Czas pobytu na OIT",
+   "en": "Duration of ICU stay"
+  },
+  {
+   "t": "p",
+   "pl": "Czas pobytu na OIT podawało 5 badań (1808 chorych). Glikokortykosteroidy skracały pobyt (różnica średnich −0,92 dnia; 95% CI od −1,68 do −0,17; I² = 43,36%) (ryc. uzupełniająca 5). Skrócenie dotyczyło hydrokortyzonu (różnica średnich −1,27 dnia; 95% CI od −1,91 do −0,64; I² = 0,00%), a nie metyloprednizolonu.",
+   "en": "Five studies (1808 patients) reported on the duration of ICU stay. Corticosteroids were associated with a shorter duration of ICU stay compared with placebo (mean difference, −0.92 (95% CI −1.68 to −0.17) days; I2=43.36%) (online supplemental figure 5). Hydrocortisone, but not methylprednisolone, was associated with a shorter duration of ICU stay (mean difference, −1.27 (95% CI −1.91 to −0.64) days; I2=0.00%)."
+  },
+  {
+   "t": "h3",
+   "pl": "Działania niepożądane",
+   "en": "Adverse events"
+  },
+  {
+   "t": "p",
+   "pl": "Glikokortykosteroidy – niezależnie od rodzaju – nie zwiększały ryzyka krwawienia z przewodu pokarmowego ani wtórnych zakażeń. Przy metyloprednizolonie zaznaczyła się nieistotna tendencja do częstszej hiperglikemii (RR 1,40; 0,93–2,11; I² = 4,98%). Wyniki – ryciny uzupełniające 6–8.",
+   "en": "The use of corticosteroids was not associated with an increased risk of gastrointestinal bleeding or secondary infection regardless of the type of corticosteroids. There appeared to be a trend towards a higher risk of hyperglycaemia in patients treated with methylprednisolone compared with placebo, though this was not statistically significant (RR, 1.40 (0.93 to 2.11); I2=4.98%). The results are summarised in online supplemental figures 6–8."
+  },
+  {
+   "t": "h3",
+   "pl": "Analizy wrażliwości",
+   "en": "Sensitivity analyses"
+  },
+  {
+   "t": "p",
+   "pl": "W badaniach, w których przyjęcie na OIT nie było kryterium włączenia, glikokortykosteroidy wiązały się z mniejszą śmiertelnością, ale nieistotnie (RR 0,64; 0,35–1,16; I² = 0,00%); podobnie hydrokortyzon (RR 0,43; 0,17–1,11; I² = 0,00%). W badaniach wykluczających chorych z sepsą lub wstrząsem septycznym hydrokortyzon wiązał się z mniejszą śmiertelnością (RR 0,53; 0,33–0,84; I² = 0,00%). Wyniki – ryciny uzupełniające 9 i 10.",
+   "en": "In studies that did not use ICU admission as an inclusion criterion, corticosteroids appeared to be associated with a lower risk of all-cause mortality, though this effect was not statistically significant (RR, 0.64 (0.35 to 1.16); I2=0.00%). Similarly, hydrocortisone appeared to be associated with a lower risk of all-cause mortality, though this effect was not statistically significant (RR, 0.43 (0.17 to 1.11); I2=0.00%). In studies that excluded patients with sepsis or septic shock, hydrocortisone was associated with a lower risk of all-cause mortality (RR, 0.53 (0.33 to 0.84); I2=0.00%). These results are summarised in online supplemental figures 9 and 10."
+  },
+  {
+   "t": "h3",
+   "pl": "Analizy podgrup",
+   "en": "Subgroup analyses"
+  },
+  {
+   "t": "p",
+   "pl": "Śmiertelność nie różniła się istotnie między badaniami o małym i dużym ryzyku błędu, z dużą i małą dawką skumulowaną, prowadzonymi w Europie i poza nią ani z leczeniem krótszym i dłuższym niż 7 dni (ryciny uzupełniające 11–14).",
+   "en": "There was no statistical difference in the risk of mortality between studies that had low versus high risk of bias, used cumulative high-dose versus low-dose corticosteroids, performed in Europe versus outside of Europe and duration of corticosteroids less than versus more than 7 days (online supplemental figures 11–14)."
+  },
+  {
+   "t": "h",
+   "pl": "Dyskusja",
+   "en": "Discussion"
+  },
+  {
+   "t": "p",
+   "pl": "W tej zaktualizowanej metaanalizie 10 badań (1962 chorych) glikokortykosteroidy zmniejszały śmiertelność całkowitą w ciężkim CAP – zwłaszcza hydrokortyzon. Korzyści tych nie obserwowano dla innych glikokortykosteroidów.",
+   "en": "In this updated meta-analysis of 10 studies comprising 1962 patients, the use of corticosteroids results in a reduction in overall mortality in patients with severe CAP. In particular, hydrocortisone reduces the risk of all-cause mortality. These clinical benefits were not observed for other types of corticosteroids."
+  },
+  {
+   "t": "more",
+   "title": "Porównanie z wcześniejszymi metaanalizami",
+   "sum": "Siemieniuk 2015 (6 badań): śmiertelność mniejsza o ok. 60% (RR 0,39; 0,20–0,77), mniej wentylacji i ARDS. Briel 2018 (dane indywidualne, 5 badań): brak istotnej korzyści (RR 0,70; 0,44–1,13). Wu 2023 (7 badań): śmiertelność 30-dniowa mniejsza o ok. 40% (RR 0,61; 0,44–0,85). Pitre: korzyść hydrokortyzonu, ale razem ciężkie i nieciężkie CAP.\n\nNowość tej pracy: ok. 50% mniejsza śmiertelność dotyczy tylko hydrokortyzonu, który jako jedyny zmniejszał też potrzebę wentylacji, ARDS, wstrząs i czas pobytu na OIT – co sugeruje różny wpływ poszczególnych leków.",
+   "min": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Wcześniej trzy metaanalizy oceniały glikokortykosteroidy w ciężkim CAP, z niejednoznacznym wynikiem. W 2015 r. Siemieniuk i wsp. (dane zbiorcze, 6 badań) stwierdzili zmniejszenie śmiertelności o ok. 60% (RR 0,39; 95% CI 0,20–0,77) oraz mniejszą potrzebę wentylacji mechanicznej i rzadszy ARDS. W 2018 r. Briel i wsp. (dane indywidualne, 5 badań) nie wykazali istotnej korzyści (RR 0,70; 95% CI 0,44–1,13). W 2023 r. Wu i wsp. (dane zbiorcze, 7 badań) stwierdzili zmniejszenie śmiertelności 30-dniowej o ok. 40% (RR 0,61; 95% CI 0,44–0,85). Niedawna metaanaliza Pitre i wsp. wykazała korzyść hydrokortyzonu, ale wynik był prawdopodobnie zakłócony ciężkością choroby, bo objęła ciężkie i nieciężkie CAP, a efekt glikokortykosteroidów może zależeć od ciężkości. W tej zaktualizowanej metaanalizie 10 badań glikokortykosteroidy zmniejszały śmiertelność w ciężkim CAP. Nowym wynikiem jest to, że ok. 50% zmniejszenie śmiertelności dotyczyło hydrokortyzonu, a nie innych glikokortykosteroidów; tylko hydrokortyzon przynosił też korzyści w wynikach drugorzędowych – mniej wentylacji mechanicznej, ARDS, wstrząsu i krótszy pobyt na OIT. To ważne, bo sugeruje różny wpływ poszczególnych glikokortykosteroidów.",
+     "en": "Prior to this study, three meta-analyses have examined the use of corticosteroids in patients with severe CAP, but the results have been inconclusive. In 2015, in an aggregated-data meta-analysis of six trials, Siemieniuk and colleagues found that adjunctive corticosteroids reduced mortality in severe CAP by about 60% (RR 0.39 (95% CI 0.20 to 0.77)). The authors also reported that corticosteroids were associated with a reduction in mechanical ventilation and ARDS. In 2018, in an individual patient data meta-analysis of five trials, Briel and colleagues found that adjunctive corticosteroids did not provide significant mortality benefits for patients with severe CAP (RR 0.70 (95% CI 0.44 to 1.13)). Nevertheless, subsequently in 2023, in an aggregated-data meta-analysis of seven trials, Wu and colleagues reported that corticosteroids were associated with an approximately 40% reduction in 30-day mortality among patients hospitalised with severe CAP (RR 0.61 (95% CI 0.44 to 0.85)). One recent meta-analysis performed by Pitre and colleagues did report hydrocortisone to be associated with mortality benefits. However, these results were likely confounded by disease severity as the analysis included both severe and non-severe CAP. Prior data have demonstrated that corticosteroids can have subgroup effects depending on disease severity. In this updated meta-analysis of 10 trials, we found that corticosteroids were associated with a reduction in mortality among patients with severe CAP. The novel finding of this study was that hydrocortisone, but not other types of corticosteroids, was associated with an approximately 50% reduction in mortality among patients with severe CAP. Furthermore, hydrocortisone, but not other corticosteroids, was associated with concomitant benefits in secondary outcomes such as reductions in mechanical ventilation, ARDS, shock and duration of stay in the ICU. This result was critical because it suggests that there are differential effects of corticosteroids on severe CAP and only hydrocortisone was associated with improved outcomes among patients hospitalised for severe CAP."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Ogólnie korzyści glikokortykosteroidów w ciężkim CAP wydają się wynikać z działania hydrokortyzonu. Nie jest do końca jasne, czy to efekt samego leku, czy różnic między badaniami. W większości badań hydrokortyzon podawano w dawce 200 mg/d, czyli w dawce równoważnej podobnej jak w grupach innych leków, a w analizach podgrup śmiertelność nie zależała od dawki – różnice między lekami raczej nie wynikają więc z dawek. Nie stwierdzono też różnic zależnych od regionu ani ryzyka błędu. W analizie wrażliwości wykluczono badania z chorymi z OIT, bo przypuszczano, że chorzy przyjmowani od razu na OIT odnoszą większą korzyść niż chorzy z oddziałów ogólnych; glikokortykosteroidy, głównie hydrokortyzon, wykazywały tendencję do zmniejszenia śmiertelności także na oddziałach ogólnych, podobnie jak w analizie głównej. Korzyść hydrokortyzonu w ciężkim CAP można więc być może uogólnić na chorych poza OIT – chorych spełniających kryteria ciężkiego CAP, ale nieprzyjętych na OIT, można rozważyć do leczenia hydrokortyzonem.",
+   "en": "Overall, the clinical benefits associated with corticosteroids in patients with severe CAP appeared to be driven by the positive effects of hydrocortisone. Whether this finding represents a class effect in that only hydrocortisone provides outcome benefits in severe CAP or a difference between studies was not entirely clear. In most of the included studies, hydrocortisone was dosed at 200 mg/day, which was similar in terms of equivalent dosing in other corticosteroid groups. In our subgroup analyses, mortality outcomes did not differ based on the doses of corticosteroids given to patients. Therefore, the differences in mortality benefits between different corticosteroids were unlikely to be related to dose differences. We explored the effects of geography and risk of bias on all-cause mortality and did not find a difference in outcomes between studies performed in different geographical regions and studies with a low versus high risk of bias. We also performed a sensitivity analysis by excluding studies that focused on ICU patients as the clinical effects of corticosteroids were thought to have greater benefits in patients admitted immediately to the ICU than those admitted to the regular wards. In this sensitivity analysis, corticosteroids, and primarily hydrocortisone, showed a trend towards a reduction in all-cause mortality among patients admitted to the regular wards, similar to the primary analysis. Therefore, the mortality benefits of hydrocortisone on severe CAP may be generalised to the non-ICU population. Given these findings, patients who were not admitted to the ICU but fulfilling severe CAP criteria may be considered for hydrocortisone treatment."
+  },
+  {
+   "t": "p",
+   "pl": "Hydrokortyzon to krótko działający glikokortykosteroid o małej sile działania. Prednizolon, metyloprednizolon i deksametazon działają dłużej i silniej. Mechanistycznie hydrokortyzon może modulować odpowiedź immunologiczną i zmniejszać zapalenie bez nadmiernej aktywacji układu odpornościowego, a inne glikokortykosteroidy mogą powodować przedłużoną immunosupresję, utrudniając obronę przed zakażeniem. Krótsze działanie i mniejsza siła hydrokortyzonu mogą więc dawać efekt przeciwzapalny bez istotnej immunosupresji. Ponadto hydrokortyzon działa zarówno gluko-, jak i mineralokortykoidowo, a syntetyczne deksametazon i metyloprednizolon – głównie glikokortykoidowo, z minimalnym działaniem mineralokortykoidowym. Mineralokortykoidy regulują gospodarkę sodem i potasem; to podwójne działanie może dawać szczególne korzyści w ciężkim CAP, gdy w stanie dużego stresu kluczowe jest utrzymanie bilansu płynów i ciśnienia tętniczego.",
+   "en": "Hydrocortisone is a short-acting glucocorticoid with low potency. By contrast, prednisolone, methylprednisolone and dexamethasone are longer acting glucocorticoids with higher potency than hydrocortisone. Mechanistically, hydrocortisone may modulate the immune response and reduce inflammation without excessive immune activation, whereas other corticosteroids may lead to prolonged immunosuppression, potentially hindering the host response against infection. Thus, hydrocortisone’s shorter duration of action and lower potency may allow for anti-inflammatory effects without significant immunosuppression, contributing to its observed mortality benefits in severe CAP. Furthermore, hydrocortisone acts as a glucocorticoid with both glucocorticoid and mineralocorticoid effects, whereas dexamethasone and methylprednisone, being synthetic glucocorticoids, predominantly exert glucocorticoid effects with minimal mineralocorticoid activity. Mineralcorticoid plays a pivotal role in regulating sodium and potassium balance. This dual effect of hydrocortisone, encompassing both glucocorticoid and mineralocorticoid actions, may confer unique therapeutic advantages, particularly in the context of severe CAP, where maintaining fluid balance and blood pressure is crucial during heightened stress conditions."
+  },
+  {
+   "t": "p",
+   "pl": "Wcześniejsze metaanalizy w sepsie wykazały, że ustąpienie wstrząsu i mniejszą śmiertelność daje hydrokortyzon, a nie inne glikokortykosteroidy. Z 10 badań tej metaanalizy 2 wykluczały chorych z sepsą lub wstrząsem septycznym – i w nich hydrokortyzon nadal zmniejszał śmiertelność. Prawdopodobnie działa więc także innymi mechanizmami niż odwracanie wstrząsu; np. poprawia PaO₂/FiO₂ i wskaźnik uszkodzenia płuc w ARDS związanym z sepsą, a Sabry i Omar wykazali poprawę PaO₂/FiO₂ w CAP. Zgodnie z tym hydrokortyzon zmniejszał potrzebę wentylacji mechanicznej i częstość ARDS. Metyloprednizolon badano w 3 badaniach (ok. 750 chorych) i nie wiązał się z mniejszą śmiertelnością ani poprawą innych wyników – prawdopodobnie nie poprawia rokowania w ciężkim CAP. Deksametazon i prednizolon badano tylko w jednym badaniu każdy, więc ich wpływ pozostaje niejasny. Co ciekawe, deksametazon zmniejsza śmiertelność w ARDS i COVID-19, choć nie bardziej niż metyloprednizolon. Rozbieżność z badaniami w COVID-19 może wynikać z innej odpowiedzi na glikokortykosteroidy w zapaleniu płuc COVID-19 i w CAP oraz z tego, że deksametazon w CAP oceniało tylko jedno badanie (o niewystarczającej mocy).",
+   "en": "Previous meta-analyses focusing on sepsis showed that hydrocortisone, but not other corticosteroids, was associated with sepsis reversal and mortality benefits. Of the 10 studies included in this meta-analysis, 2 studies excluded patients with sepsis or septic shock. In the pooled analysis of studies that excluded sepsis or septic shock, hydrocortisone remained to be associated with a reduction in CAP mortality. Thus, hydrocortisone likely potentiates mortality benefits in severe CAP via mechanisms other than shock reversal. For example, hydrocortisone has been shown to improve the PaO2/FiO2 and lung injury score in patients with sepsis-associated ARDS. Similarly, Sabry and Omar reported that hydrocortisone improved PaO2/FiO2 in patients with CAP. Consistent with these observations, we found that hydrocortisone was associated with reductions in the need for mechanical ventilation and the occurrence of ARDS. There were three studies comprising approximately 750 patients that investigated the effects of methylprednisolone in severe CAP. In our pooled analyses, methylprednisolone was not associated with mortality benefits or improvements in pneumonia-related outcomes, suggesting that methylprednisolone likely does not improve overall outcomes in patients with severe CAP. Nevertheless, there was only one study each that investigated the effects of dexamethasone or prednisolone in severe CAP, and, therefore, it remained unclear if these two types of corticosteroids might provide clinical benefits for patients with severe CAP. Interestingly, dexamethasone has been demonstrated to reduce mortality in patients with ARDS and COVID-19, though the mortality benefits were not superior to methylprednisolone. It is unclear why there was a discrepancy between our study and prior COVID studies. Potential explanations include differences in response to corticosteroids between COVID pneumonia and CAP, and only a single study (and inadequate statistical power) investigating the effects of dexamethasone in CAP."
+  },
+  {
+   "t": "p",
+   "pl": "Badanie ma ograniczenia. Po pierwsze, badania różniły się kryteriami włączenia i wykluczenia, definicją ciężkiego CAP, drogą podania i dawkami, co może zwiększać niejednorodność. Np. u Marika i wsp. podano jedną dawkę hydrokortyzonu, a w innych badaniach leczenie trwało dłużej. Różny był też czas rozpoczęcia: u Dequina i wsp. hydrokortyzon podawano w ciągu 24 h od włączenia, a u Meduriego i wsp. metyloprednizolon – do 96 h od włączenia; w wielu badaniach czasu nie podano. Bez danych indywidualnych nie można ocenić wpływu tych różnic. Niejednorodność ograniczono jednak, analizując leki osobno – I² był nieznaczny w większości wyników – i wykonano wiele analiz podgrup (dawki, region, ryzyko błędu). Po drugie, uogólnialność ogranicza wykluczanie w większości badań chorych z immunosupresją, ciężarnych, po niedawnym krwawieniu z przewodu pokarmowego lub z dużym ryzykiem działań niepożądanych neuropsychiatrycznych – nie wiadomo, czy wyniki ich dotyczą. Po trzecie, w niektórych wynikach liczba badań i chorych była mała, a po podziale na leki moc prawdopodobnie niewystarczająca. Po czwarte, dane dotyczą tylko hospitalizowanych z ciężkim CAP, a nie lżejszych postaci – tam wpływ glikokortykosteroidów pozostaje niejasny. Po piąte, dla wyników ciągłych użyto różnic średnich, choć czas pobytu na OIT lub w szpitalu prawdopodobnie nie ma rozkładu normalnego. Wreszcie dla większości wyników nie można było ocenić błędu publikacji na wykresie lejkowym z powodu małej liczby badań.",
+   "en": "The current study is subjected to several limitations. First, there were differences in inclusion and exclusion criteria, the definition of severe CAP as well as administration routes and dosages of corticosteroids among the included studies, which might contribute to some degree of interstudy heterogeneity. For example, in the study conducted by Marik and colleagues, a single dose of hydrocortisone was used; in other studies, a prolonged duration of corticosteroids was used. The initiation time of corticosteroids also varied among studies. In the study performed by Dequin and colleagues, hydrocortisone was administered within 24 hours of enrolment; however, in the trial performed by Meduri and colleagues, methylprednisolone was administered up to 96 hours of enrolment. Furthermore, the initiation time of corticosteroids was unreported in many studies. Because we did not have access to individual patient data, we were unable to assess how these differences might influence the reported outcomes. Nevertheless, we were able to minimise potential interstudy heterogeneity by stratifying corticosteroids into their subtypes; accordingly, the measure of interstudy heterogeneity, I2, was non-substantial across most reported outcomes. We also performed multiple subgroup analyses to identify potential sources of heterogeneity, such as different corticosteroid dosages, geographical regions and risk of bias. Second, the generalisability of our findings may be limited due to the exclusion of certain patient populations in most primary studies. For example, most studies excluded patients who were immunosuppressed, pregnant, with recent gastrointestinal bleeding or at high risk for neuropsychiatric adverse effects. It is unclear how the results of this study apply to these populations. Third, the number of studies and sample size in some of the reported outcomes were small and likely underpowered for some types of corticosteroids after stratification. Fourth, the data presented in this study were limited to hospitalised patients with severe CAP and do not apply to patients with less severe CAP. Therefore, the effects of corticosteroids on less severe CAP remain unclear. Fifth, we used mean differences for continuous outcomes, even though reductions in the duration of ICU or hospital stay were probably not normally distributed. Finally, we were not able to evaluate for publication bias through the funnel plot for most of the outcomes due to the small number of studies available."
+  },
+  {
+   "t": "h",
+   "pl": "Wnioski",
+   "en": "Conclusion"
+  },
+  {
+   "t": "p",
+   "pl": "Podsumowując: hydrokortyzon wiązał się z mniejszą śmiertelnością całkowitą i lepszymi wynikami leczenia u chorych z ciężkim CAP. Inne glikokortykosteroidy nie wydawały się dawać tych korzyści, choć analizy ograniczała mała liczba badań. Potrzebne są kolejne RCT oceniające deksametazon i prednizolon w ciężkim CAP.",
+   "en": "In conclusion, the use of hydrocortisone was associated with a reduction in overall mortality and improvement in pneumonia-related outcomes among patients with severe CAP. Other types of corticosteroids did not appear to provide these benefits though these analyses were limited by the number of studies available. Further RCTs are needed to evaluate the effects of dexamethasone and prednisolone on severe CAP."
+  }
+ ],
+ "keyPoints": [
+  "10 RCT, 1962 dorosłych hospitalizowanych z ciężkim CAP; we wszystkich grupa kontrolna – placebo.",
+  "Glikokortykosteroidy ogółem: śmiertelność RR 0,70 (0,54–0,90), I² = 0%.",
+  "Hydrokortyzon: śmiertelność RR 0,48 (0,32–0,72); mniej wentylacji mechanicznej (RR 0,54), ARDS (RR 0,23), wstrząsu (RR 0,22) i krótszy pobyt na OIT (−1,27 dnia).",
+  "Metyloprednizolon, deksametazon i prednizolon – bez istotnego zmniejszenia śmiertelności.",
+  "Bez zwiększenia ryzyka krwawienia z przewodu pokarmowego i wtórnych zakażeń; przy metyloprednizolonie nieistotna tendencja do hiperglikemii (RR 1,40).",
+  "Efekt hydrokortyzonu utrzymywał się w badaniach wykluczających sepsę/wstrząs (RR 0,53) i nie zależał od dawki skumulowanej.",
+  "Typowa dawka: hydrokortyzon 200 mg/d i.v. (CAPE COD: 4 dni, potem zmniejszanie – łącznie 8 lub 14 dni)."
+ ],
+ "practice": [
+  "Oceń ciężkość CAP: CURB-65 > 2, PSI IV–V, kryteria IDSA/ATS (1 duże lub 3 małe), PaO₂/FiO₂ < 300 – to chorzy, u których rozważa się steryd.",
+  "Jeśli steryd w ciężkim CAP – w badaniach najlepiej wypadł hydrokortyzon 200 mg/d i.v., zaczęty w ciągu 24 h od spełnienia kryteriów ciężkości.",
+  "W lżejszym CAP leczonym na oddziale lub w domu glikokortykosteroidy nie są zalecane rutynowo.",
+  "Podczas sterydoterapii monitoruj glikemię, potas i sód."
+ ],
+ "safety": [
+  "Większość badań wykluczała chorych z immunosupresją, ciężarne, po niedawnym krwawieniu z przewodu pokarmowego i z ryzykiem powikłań neuropsychiatrycznych – u nich brak danych.",
+  "CAPE COD wykluczało grypę – w grypowym zapaleniu płuc glikokortykosteroidy mogą szkodzić.",
+  "Hiperglikemia to częste działanie niepożądane – zwłaszcza u chorych z cukrzycą."
+ ],
+ "quiz": [
+  {
+   "q": "Który glikokortykosteroid w metaanalizie 10 RCT wiązał się z istotnym zmniejszeniem śmiertelności w ciężkim pozaszpitalnym zapaleniu płuc?",
+   "options": [
+    "Metyloprednizolon",
+    "Deksametazon",
+    "Hydrokortyzon",
+    "Prednizolon"
+   ],
+   "correct": 2,
+   "explain": "Hydrokortyzon: RR 0,48 (0,32–0,72). Pozostałe leki nie zmniejszały istotnie śmiertelności (choć deksametazon i prednizolon badano tylko w jednym badaniu)."
+  },
+  {
+   "q": "Jaką dawkę hydrokortyzonu stosowano w badaniu CAPE COD na początku leczenia ciężkiego CAP?",
+   "options": [
+    "50 mg i.v. co 6 h przez 7 dni",
+    "100 mg i.v. na dobę przez 5 dni",
+    "300 mg i.v. na dobę przez 3 dni",
+    "200 mg i.v. na dobę przez 4 dni"
+   ],
+   "correct": 3,
+   "explain": "CAPE COD: hydrokortyzon 200 mg/d i.v. przez 4 dni, potem zmniejszanie dawki – łącznie 8 lub 14 dni wg kryteriów klinicznych."
+  },
+  {
+   "q": "Jaki jest przelicznik równoważnych dawek deksametazonu do hydrokortyzonu przyjęty w tej metaanalizie?",
+   "options": [
+    "1 : 25",
+    "1 : 4",
+    "1 : 6,7",
+    "1 : 5,3"
+   ],
+   "correct": 0,
+   "explain": "Deksametazon : hydrokortyzon 1 : 25; deksametazon : prednizolon 1 : 6,7; deksametazon : metyloprednizolon 1 : 5,3."
+  },
+  {
+   "q": "Które kryterium NIE było jedną z definicji ciężkiego CAP w tej metaanalizie?",
+   "options": [
+    "CURB-65 powyżej 2 punktów",
+    "CRB-65 równe 1 punkt",
+    "PSI w klasie IV lub V",
+    "PaO₂/FiO₂ poniżej 300"
+   ],
+   "correct": 1,
+   "explain": "Ciężkie CAP: PSI IV–V, CURB-65 > 2, 1 duże lub 3 małe kryteria IDSA/ATS 2007, ≥ 3 pkt BTS, PaO₂/FiO₂ < 300 lub przyjęcie na OIT. CRB-65 = 1 to postać łagodna."
+  },
+  {
+   "q": "Którego wyniku NIE poprawiał istotnie hydrokortyzon w tej metaanalizie?",
+   "options": [
+    "Częstości wstrząsu",
+    "Częstości wtórnych zakażeń",
+    "Potrzeby wentylacji mechanicznej",
+    "Częstości ARDS"
+   ],
+   "correct": 1,
+   "explain": "Hydrokortyzon zmniejszał wstrząs (RR 0,22), wentylację mechaniczną (RR 0,54) i ARDS (RR 0,23). Wtórnych zakażeń glikokortykosteroidy nie zmieniały – ani na plus, ani na minus."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Hydrokortyzon w ciężkim CAP – wpływ na śmiertelność (metaanaliza 10 RCT)",
+   "back": "RR 0,48 (0,32–0,72) – ok. 50% mniej zgonów."
+  },
+  {
+   "front": "Glikokortykosteroidy ogółem w ciężkim CAP – śmiertelność",
+   "back": "RR 0,70 (0,54–0,90); metyloprednizolon, deksametazon, prednizolon osobno – bez istotnej korzyści."
+  },
+  {
+   "front": "Kryteria ciężkiego CAP (5 przykładów)",
+   "back": "PSI IV–V; CURB-65 > 2; 1 duże lub 3 małe kryteria IDSA/ATS; PaO₂/FiO₂ < 300; przyjęcie na OIT."
+  },
+  {
+   "front": "CAPE COD – schemat hydrokortyzonu",
+   "back": "200 mg/d i.v. przez 4 dni, potem zmniejszanie; łącznie 8 lub 14 dni; start ≤ 24 h od kryterium ciężkości."
+  },
+  {
+   "front": "Przeliczniki: deksametazon do hydrokortyzonu / prednizolonu / metyloprednizolonu",
+   "back": "1 : 25 / 1 : 6,7 / 1 : 5,3."
+  },
+  {
+   "front": "Dlaczego hydrokortyzon może działać lepiej niż inne sterydy?",
+   "back": "Krótko działa, słabszy (mniej immunosupresji) i ma działanie mineralokortykoidowe – pomaga utrzymać bilans płynów i ciśnienie."
+  },
+  {
+   "front": "Kogo wykluczało CAPE COD?",
+   "back": "Chorych ze wstrząsem septycznym i z grypą (oraz m.in. z immunosupresją)."
+  }
+ ],
+ "gloss": {
+  "CAP": "pozaszpitalne zapalenie płuc (ang. community-acquired pneumonia)",
+  "ARDS": "zespół ostrej niewydolności oddechowej (ang. acute respiratory distress syndrome)",
+  "PSI": "Pneumonia Severity Index – skala ciężkości zapalenia płuc (klasy I–V)",
+  "HFNC": "tlenoterapia donosowa o wysokim przepływie (ang. high-flow nasal cannula)",
+  "ATS": "American Thoracic Society – Amerykańskie Towarzystwo Chorób Klatki Piersiowej",
+  "BTS": "British Thoracic Society – Brytyjskie Towarzystwo Chorób Klatki Piersiowej",
+  "I²": "wskaźnik niejednorodności wyników badań w metaanalizie (0–100%)",
+  "PRISMA": "standard raportowania przeglądów systematycznych i metaanaliz",
+  "PROSPERO": "międzynarodowy rejestr protokołów przeglądów systematycznych",
+  "CAPE COD": "badanie z randomizacją hydrokortyzonu w ciężkim CAP (Dequin i wsp., NEJM 2023)",
+  "ERS": "European Respiratory Society – Europejskie Towarzystwo Oddechowe",
+  "ESICM": "European Society of Intensive Care Medicine"
+ }
+}

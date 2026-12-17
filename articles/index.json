@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-17",
  "articles": [
+  {
+   "id": "2026-12-26-niedroznosc-zrostowa-jelita-cienkiego-wses",
+   "date": "2026-12-26",
+   "kind": "podstawy",
+   "domain": "chirurgia",
+   "minutes": 21,
+   "long": false,
+   "lek": true,
+   "title": "Niedrożność jelita cienkiego na tle zrostów – wytyczne bolońskie WSES (TK z kontrastem, 72 h leczenia zachowawczego, kiedy operować)",
+   "titleOrig": "Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update of the evidence-based guidelines from the world society of emergency surgery ASBO working group",
+   "why": "Niedrożność zrostowa to jeden z najczęstszych powodów przyjęcia na chirurgię z SOR-u i klasyk LEK-u. Wytyczne WSES porządkują wszystko: **kiedy operować od razu** (zapalenie otrzewnej, zadzierzgnięcie, niedokrwienie), jak prowadzić leczenie zachowawcze (nic doustnie, zgłębnik, płyny, potas), po co **TK z kontrastem Gastrografin** i zdjęcie po 24 h oraz dlaczego **72 h** to granica. Plus pułapki: biegunka przy niepełnej niedrożności i mało objawów u starszych."
+  },
+  {
+   "id": "2026-12-25-hydrokortyzon-ciezkie-zapalenie-pluc",
+   "date": "2026-12-25",
+   "kind": "nowosci",
+   "domain": "pulmonologia",
+   "minutes": 16,
+   "long": false,
+   "lek": true,
+   "title": "Który steryd w ciężkim pozaszpitalnym zapaleniu płuc? Hydrokortyzon zmniejsza śmiertelność o połowę – metaanaliza",
+   "titleOrig": "Impact of different corticosteroids on severe community-acquired pneumonia: a systematic review and meta-analysis",
+   "why": "Czy podać steryd choremu z ciężkim zapaleniem płuc – i który? Ta metaanaliza 10 badań z randomizacją (1962 chorych) pokazuje, że korzyść daje **hydrokortyzon** (śmiertelność RR 0,48, mniej intubacji, ARDS i wstrząsu), a metyloprednizolon, deksametazon i prednizolon – nie. Przy okazji powtórzysz kryteria ciężkiego CAP (CURB-65, PSI, IDSA/ATS) i przeliczniki sterydów."
+  },
+  {
+   "id": "2026-12-24-antybiotyk-po-nacieciu-krocza-repair",
+   "date": "2026-12-24",
+   "kind": "nowosci",
+   "domain": "ginekologia",
+   "minutes": 16,
+   "long": false,
+   "lek": true,
+   "title": "Antybiotyk po nacięciu lub pęknięciu krocza II stopnia? Badanie REPAIR (BMJ 2025)",
+   "titleOrig": "Risk of infection and wound dehiscence after use of prophylactic antibiotics in episiotomy or second degree tear (REPAIR study): single centre, double blind, placebo controlled randomised trial",
+   "why": "Szycie krocza po porodzie to codzienność stażu na położnictwie, a powikłania gojenia ma co **czwarta** kobieta. Duńskie badanie z placebo pokazuje, że **3 tabletki amoksycyliny z klawulanianem** w pierwszej dobie zmniejszają klinicznie istotne powikłania gojenia z **17% do 9%** (NNT 12) – choć główny punkt końcowy nie osiągnął istotności. Dobra lekcja czytania badań: punkt pierwszo- vs drugorzędowy."
+  },
+  {
+   "id": "2026-12-23-ulozenie-na-boku-hipoksemia-sedacja",
+   "date": "2026-12-23",
+   "kind": "nowosci",
+   "domain": "ratunkowa",
+   "minutes": 26,
+   "long": false,
+   "lek": true,
+   "title": "Na bok czy na plecy? Ułożenie na boku po ekstubacji zmniejsza hipoksemię o ⅔ – badanie z randomizacją (BMJ 2025)",
+   "titleOrig": "Effect of lateral versus supine positioning on hypoxaemia in sedated adults: multicentre randomised controlled trial",
+   "why": "Zapadanie się języka u chorego w sedacji to codzienność na SOR-ze, sali wybudzeń i przy endoskopii. To duże badanie z randomizacją (**2143 chorych**) pokazuje, że samo **ułożenie na boku** – bez sprzętu i kosztów – zmniejsza hipoksemię z **15,0% do 5,4%** (NNT 11) i ciężką hipoksemię z 4,8% do 0,7%. Przy okazji powtórzysz skalę Ramsaya, klasę Mallampatiego i rękoczyny udrażniające."
+  },
+  {
+   "id": "2026-12-22-guzki-tarczycy-wytyczne-eta",
+   "date": "2026-12-22",
+   "kind": "podstawy",
+   "domain": "endokrynologia",
+   "minutes": 31,
+   "long": false,
+   "lek": true,
+   "title": "Guzki tarczycy krok po kroku: TSH, USG wg EU-TIRADS, biopsja i Bethesda – wytyczne ETA 2023",
+   "titleOrig": "2023 European Thyroid Association Clinical Practice Guidelines for thyroid nodule management",
+   "why": "Guzek tarczycy ma nawet **60% dorosłych**, a rak to tylko 1–5% z nich – więc każdy lekarz musi wiedzieć, kiedy guzek zostawić, a kiedy biopsjonować. Europejskie wytyczne dają gotowe progi: **EU-TIRADS 5 > 10 mm, 4 > 15 mm, 3 > 20 mm**, postępowanie w każdej kategorii Bethesda, kiedy scyntygrafia (obniżone TSH = nie biopsjonuj guzka „gorącego”) i dlaczego nie leczyć guzków lewotyroksyną."
+  },
+  {
+   "id": "2026-12-21-choroba-kawasaki-wytyczne",
+   "date": "2026-12-21",
+   "kind": "podstawy",
+   "domain": "pediatria",
+   "minutes": 33,
+   "long": false,
+   "lek": true,
+   "title": "Choroba Kawasaki: definicja, rozpoznanie i leczenie ostrej fazy – wytyczne Włoskiego Towarzystwa Pediatrycznego (cz. I)",
+   "titleOrig": "Kawasaki disease: guidelines of the Italian Society of Pediatrics, part I – definition, epidemiology, etiopathogenesis, clinical expression and management of the acute phase",
+   "why": "Choroba Kawasaki to **najczęstsza przyczyna nabytych chorób serca u dzieci** w krajach rozwiniętych i klasyk LEK-u: kryteria (gorączka ≥ 5 dni + 4 z 5 objawów), postać niepełna u niemowląt, IVIG 2 g/kg do 10. dnia, aspiryna i jej odstawianie, tętniaki wieńcowe w echo (wskaźnik z). Do tego praktyczny rozdział o szczepieniach po IVIG (MMR dopiero po 10 miesiącach) i na aspirynie."
+  },
   {
    "id": "2026-12-19-wses-ostre-zapalenie-uchylkow",
    "date": "2026-12-19",

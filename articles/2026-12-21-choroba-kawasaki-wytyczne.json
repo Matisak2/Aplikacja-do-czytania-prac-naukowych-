@@ -1,0 +1,1524 @@
+{
+ "id": "2026-12-21-choroba-kawasaki-wytyczne",
+ "date": "2026-12-21",
+ "kind": "podstawy",
+ "domain": "pediatria",
+ "minutes": 33,
+ "minutesFull": 51,
+ "long": false,
+ "lek": true,
+ "title": "Choroba Kawasaki: definicja, rozpoznanie i leczenie ostrej fazy – wytyczne Włoskiego Towarzystwa Pediatrycznego (cz. I)",
+ "titleOrig": "Kawasaki disease: guidelines of the Italian Society of Pediatrics, part I – definition, epidemiology, etiopathogenesis, clinical expression and management of the acute phase",
+ "why": "Choroba Kawasaki to **najczęstsza przyczyna nabytych chorób serca u dzieci** w krajach rozwiniętych i klasyk LEK-u: kryteria (gorączka ≥ 5 dni + 4 z 5 objawów), postać niepełna u niemowląt, IVIG 2 g/kg do 10. dnia, aspiryna i jej odstawianie, tętniaki wieńcowe w echo (wskaźnik z). Do tego praktyczny rozdział o szczepieniach po IVIG (MMR dopiero po 10 miesiącach) i na aspirynie.",
+ "scope": {
+  "full": true,
+  "text": "Pełne tłumaczenie części I wytycznych (bez bibliografii). W tekście głównym: definicje, objawy, różnicowanie, powikłania, badania, echokardiografia i leczenie ze wszystkimi 23 zaleceniami. W rozwijanych omówieniach (z pełnym tekstem pod przyciskiem): metodyka, epidemiologia z tabelą 3, etiopatogeneza, inne objawy, dyslipidemia i stan prozakrzepowy, uwagi o echokardiografii, tabela 8, TK i MR serca (zalecenia 9–10), bezpieczeństwo IVIG i uzasadnienie zaleceń o szczepieniach. Część II (leczenie postaci opornych i obserwacja odległa) to osobna praca."
+ },
+ "readerNotes": [
+  "Wytyczne z 2018 r. (konsensus z lat 2015–2017). Najważniejszy punkt odniesienia na świecie to dziś **wytyczne AHA 2017** (McCrindle i wsp.) – w większości zgodne, ale z różnicami opisanymi niżej.",
+  "**Aspiryna w fazie ostrej:** Włosi zalecają 30–50 mg/kg/d (dawka „japońska”), AHA dopuszcza 80–100 mg/kg/d **albo** 30–50 mg/kg/d. Obie wytyczne przechodzą na 3–5 mg/kg/d, a włoska wersja – po 48 h bez gorączki (w AHA czas zmiany różni się między ośrodkami).",
+  "**Wskaźnik z:** tabela 7 nazywa „poszerzeniem” z ≥ 2,5, a tekst kilka akapitów dalej mówi o „poszerzeniu” przy z < 2,5 – to niespójność oryginału. W AHA 2017: z < 2 – brak zmian, 2 do < 2,5 – samo poszerzenie, ≥ 2,5 do < 5 – mały tętniak, ≥ 5 do < 10 – średni, ≥ 10 lub ≥ 8 mm – olbrzymi.",
+  "W numeracji zaleceń **brakuje zalecenia 4** (po 3 jest od razu 5) – tak jest w oryginale; łącznie wytyczne mają 23 zalecenia w tej części (40 w obu częściach).",
+  "Drobne usterki oryginału: „multi-slide CT” zamiast multi-slice; w tabeli 6 „disseminated intravascular dissemination” zamiast „coagulation”; w części o VAERS (dane z USA) porównanie z „epidemiologią KD we Włoszech” – przetłumaczono dosłownie. Klasy danych (I–VI) i stopnie (A–E) to własny system autorów, nie GRADE.",
+  "Zalecenie 16 (sterydy u dużego ryzyka) ma w oryginale klasę I – B; zalecenie 11 mówi „w ciągu 7 dni, a w każdym razie do 10. dnia” – w praktyce: **jak najszybciej po rozpoznaniu**, ale nie odmawiać leczenia po 10. dniu przy gorączce lub CRP ↑ z tętniakami (zalecenie 12).",
+  "Odstęp po IVIG 2 g/kg przed MMR i szczepionką przeciw ospie w tabelach ACIP (z których korzysta się też w Polsce) to **11 miesięcy** – Włosi podają 10. Zespół Reye’a – dlatego dziecko na ASA szczepimy przeciw grypie szczepionką inaktywowaną (donosowa żywa LAIV jest u dzieci przyjmujących salicylany przeciwwskazana w ChPL – inaczej niż sugeruje zalecenie 18 o IVIG).",
+  "MIS-C (wieloukładowy zespół zapalny u dzieci po COVID-19) daje obraz podobny do KD – w 2018 r. jeszcze nie istniał, a dziś trzeba go uwzględnić w różnicowaniu."
+ ],
+ "source": {
+  "authors": "Alessandra Marchesi, Isabella Tarissi de Jacobis, Donato Rigante, Alessandro Rimini, Walter Malorni, Giovanni Corsello, Grazia Bossi, Sabrina Buonuomo, Fabio Cardinale, Elisabetta Cortis, Fabrizio De Benedetti, Andrea De Zorzi, Marzia Duse, Domenico Del Principe, Rosa Maria Dellepiane, Livio D’Isanto, Maya El Hachem, Susanna Esposito, Fernanda Falcini, Ugo Giordano, Maria Cristina Maggio, Savina Mannarino, Gianluigi Marseglia, Silvana Martino, Giulia Marucci, Rossella Massaro, Christian Pescosolido, Donatella Pietraforte, Maria Cristina Pietrogrande, Patrizia Salice, Aurelio Secinaro, Elisabetta Straface, Alberto Villani",
+  "journal": "Italian Journal of Pediatrics",
+  "year": 2018,
+  "doi": "10.1186/s13052-018-0536-3",
+  "pmid": "30157897",
+  "pmcid": "PMC6116535",
+  "citation": "Marchesi A, Tarissi de Jacobis I, Rigante D, et al. Kawasaki disease: guidelines of the Italian Society of Pediatrics, part I – definition, epidemiology, etiopathogenesis, clinical expression and management of the acute phase. Ital J Pediatr. 2018;44(1):102."
+ },
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Zmiany: tłumaczenie na język polski; tabele przetłumaczone (tabela 7 rozpisana na kolumny, tabela 3 z polskim zapisem liczb); zalecenia z klasą danych wyróżnione pogrubieniem; pominięcie streszczenia, bibliografii i numerów odnośników; część rozdziałów jako omówienia z pełnym tekstem pod przyciskiem; dodanie uwag dla czytelnika, podsumowania, pytań i fiszek."
+ },
+ "blocks": [
+  {
+   "t": "more",
+   "title": "Metodyka i zakres wytycznych",
+   "sum": "Aktualizacja włoskich wytycznych z 2008 r. (etiopatogeneza, rozpoznanie, leczenie fazy ostrej) dla pediatrów, lekarzy rodzinnych i rodzin; zespół wielospecjalistyczny bez sponsorów, zatwierdzone w 2017 r., przegląd PubMed i Cochrane z 8 lat, bez metaanaliz. Przy zaleceniach: klasa danych I–VI (I – metaanalizy RCT … VI – opinia ekspertów) i stopień A–E (A – zdecydowanie zalecane, B – zalecane, C – dane niepewne, D – niezalecane, E – przeciwwskazane).",
+   "min": 3,
+   "blocks": [
+    {
+     "t": "h",
+     "pl": "Tło",
+     "en": "Background"
+    },
+    {
+     "t": "p",
+     "pl": "W 2008 r. opublikowano pierwsze włoskie wytyczne dotyczące choroby Kawasaki (ang. _Kawasaki disease_, KD). W kolejnych latach zebrano nowe dane i opublikowano zaktualizowane doniesienia o leczeniu.",
+     "en": "In 2008 the first Italian Kawasaki disease (KD) Guidelines were published. During the subsequent years new data have been collected and updated treatment reports have been published."
+    },
+    {
+     "t": "h",
+     "pl": "Zakres",
+     "en": "Scope"
+    },
+    {
+     "t": "p",
+     "pl": "Celem tych zaktualizowanych wytycznych jest uaktualnienie danych naukowych w następujących zagadnieniach:",
+     "en": "Scope of these revised guidelines is to update evidence on the following topics:"
+    },
+    {
+     "t": "ul",
+     "pl": [
+      "możliwa etiopatogeneza KD;",
+      "definicja objawów podmiotowych i przedmiotowych oraz badań laboratoryjnych i obrazowych przydatnych w rozpoznawaniu KD;",
+      "skuteczność leczenia KD w ostrej fazie choroby."
+     ],
+     "en": [
+      "potential etiopathogenesis of KD;",
+      "definition of clinical signs and symptoms, laboratory, and instrumental tests useful for KD diagnosis;",
+      "efficacy of therapy for KD in the acute phase of the illness."
+     ]
+    },
+    {
+     "t": "h",
+     "pl": "Adresaci",
+     "en": "Users"
+    },
+    {
+     "t": "p",
+     "pl": "Wytyczne są skierowane do pediatrów pracujących w szpitalu, pediatrów rodzinnych i lekarzy rodzinnych zajmujących się dziećmi z KD oraz do rodzin chorych na KD.",
+     "en": "These guidelines are directed to pediatricians who work in hospital, family pediatricians, and general practitioners who work with children affected by KD and for families of KD patients."
+    },
+    {
+     "t": "h",
+     "pl": "Uwaga dla użytkowników",
+     "en": "Note for users"
+    },
+    {
+     "t": "p",
+     "pl": "Postępowanie kliniczne u każdego chorego na KD wymaga stosowania tych zaleceń z uwzględnieniem indywidualnego stanu chorego. Z przyjemnością publikujemy zaktualizowane wskazania diagnostyczne i terapeutyczne zarówno dla personelu medycznego, jak i paramedycznego, a także najrzetelniejsze informacje dla rodzin.",
+     "en": "The clinical management of each patient with KD requires the application of these recommendations based on the peculiar patient’s condition. We are pleased to publish updated diagnostic and therapeutic indications for both medical and paramedical staff as well as the most accurate information for families."
+    },
+    {
+     "t": "h",
+     "pl": "Sponsorowanie",
+     "en": "Sponsorships"
+    },
+    {
+     "t": "p",
+     "pl": "Żadna z osób uczestniczących w opracowaniu tych wytycznych nie była sponsorowana.",
+     "en": "No person who participated in the drafting of these guidelines has been sponsored."
+    },
+    {
+     "t": "h",
+     "pl": "Rozpowszechnianie",
+     "en": "Dissemination"
+    },
+    {
+     "t": "p",
+     "pl": "Tekst został wstępnie omówiony podczas konferencji uzgodnieniowej „Choroba Kawasaki: wytyczne włoskie” w Rzymie we wrześniu 2015 r. Ten sam tekst ponownie omówiono na 71. Krajowym Kongresie Włoskiego Towarzystwa Pediatrycznego w Rzymie w czerwcu 2015 r., a ostatecznie zatwierdzono na 73. Krajowym Kongresie Włoskiego Towarzystwa Pediatrycznego w Neapolu w czerwcu 2017 r.",
+     "en": "The text has been initially discussed during the Consensus Conference “Kawasaki Disease: Italian Guidelines” in Rome during September 2015. The same text has been rediscussed in the 71st National Congress of the Italian Society of Pediatrics in Rome during June 2015, and finally approved in the 73th National Congress of the Italian Society of Pediatrics in Naples during June 2017."
+    },
+    {
+     "t": "h",
+     "pl": "Aktualizacje",
+     "en": "Updates"
+    },
+    {
+     "t": "p",
+     "pl": "Kolejne aktualizacje planuje się w ciągu najbliższych 5 lat lub wcześniej, jeśli piśmiennictwo medyczne przyniesie dane wskazujące, że wytyczne stały się nieaktualne.",
+     "en": "Future updates are planned within the next 5 years, or sooner, if the medical literature will reveal evidence showing that these guidelines have become obsolete."
+    },
+    {
+     "t": "h",
+     "pl": "Metody",
+     "en": "Methods"
+    },
+    {
+     "t": "p",
+     "pl": "W pisaniu wytycznych uczestniczyli eksperci z zakresu pediatrii ogólnej, kardiologii, chorób zakaźnych, reumatologii, immunologii i alergologii, dermatologii, radiologii oraz biolodzy specjalizujący się w stresie oksydacyjnym komórek. Wspierali ich przedstawiciele stowarzyszeń rodzin. Zespół poproszono o systematyczną analizę najnowszego piśmiennictwa o KD w celu ustalenia danych dotyczących etiopatogenezy, definicji objawów, badań laboratoryjnych i obrazowych w rozpoznawaniu, skuteczności leczenia dożylnymi immunoglobulinami i kwasem acetylosalicylowym oraz skuteczności innych metod leczenia w ostrej fazie KD.",
+     "en": "Different experts in general pediatric medicine, cardiology, infectious diseases, rheumatology, immuno-allergology, dermatology, radiology, or biologists experts in cell oxidative stress have participated in writing these guidelines. They have been supported by representatives of family associations. The team has been requested to systematically analyze the most recent literature about KD to define the following evidences dealing with etiopathogenesis, definition of clinical signs and symptoms, laboratory, and instrumental tests for diagnosis, efficacy of therapy with intravenous immunoglobulin and aspirin, efficacy of other therapies in the acute phase of KD."
+    },
+    {
+     "t": "p",
+     "pl": "Dokumentem wyjściowym były włoskie wytyczne dotyczące KD opublikowane w 2008 r. (Marchesi A i wsp. Malattia di Kawasaki: Linee Guida italiane. Prospettive in Pediatria. 2008;38:266–83). Dodatkowo przeszukano bazy PubMed i Cochrane pod kątem piśmiennictwa z ostatnich 8 lat.",
+     "en": "The basic document was the Italian KD Guidelines, published in 2008 (Marchesi A, et al. Malattia di Kawasaki: Linee Guida italiane. Prospettive in Pediatria. 2008;38:266–83). Additionally, further references from the last 8 years were searched, using PubMed and Cochrane databases."
+    },
+    {
+     "t": "p",
+     "pl": "Użyto następujących słów kluczowych: „child”, „Kawasaki disease” lub „Kawasaki syndrome”, „coronary arteries aneurysm” i „ectasia”, „echocardiography”, „multi-slide computed tomography”, „angiography”, „intravenous immunoglobulin”, „aspirin”, „corticosteroids”, z ograniczeniem do prac dotyczących ludzi, napisanych po angielsku lub po włosku. Niejednorodność dostępnych badań i ich mała liczba nie pozwoliły na przeprowadzenie metaanalizy w żadnym z zagadnień. Zalecenia opierają się na najlepszych dostępnych danych. Silniejsze zalecenia opierają się na danych o wysokiej jakości naukowej albo na uzgodnieniu ekspertów. Wytyczne kliniczne zwykle podają poziomy danych naukowych zależne od rodzaju badania (tabela 1) i deklarowanej skuteczności (tabela 2).",
+     "en": "The following key-words were used: “child”, “Kawasaki disease” or “Kawasaki syndrome”, “coronary arteries aneurysm” and “ectasia”, “echocardiography”, “multi-slide computed tomography”, “angiography”, “intravenous immunoglobulin”, “aspirin”, “corticosteroids”, limiting the search to documents on humans, written in English or Italian. Heterogeneity of the available researches and their low number did not allow to perform a meta-analysis of each item. The recommendations of these guidelines are based on the best evidences available. Stronger recommendations are based on high scientific quality data or, alternatively, on the consensus of experts. Clinical guidelines typically provide evidence levels based on the study design (Table 1) and reported effectiveness (Table 2)."
+    },
+    {
+     "t": "table",
+     "cap": "Tabela 1. Poziom (klasa) danych zależny od rodzaju badania",
+     "head": [
+      "Klasa",
+      "Rodzaj badania"
+     ],
+     "rows": [
+      [
+       "I",
+       "metaanalizy lub przeglądy systematyczne badań z randomizacją"
+      ],
+      [
+       "II",
+       "pojedyncze badania z randomizacją i grupą kontrolną"
+      ],
+      [
+       "III",
+       "badania z grupą kontrolną bez randomizacji"
+      ],
+      [
+       "IV",
+       "retrospektywne badania kliniczno-kontrolne"
+      ],
+      [
+       "V",
+       "serie przypadków bez grupy kontrolnej"
+      ],
+      [
+       "VI",
+       "opinie komitetów ekspertów i autorytetów"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "cap": "Tabela 2. Klasyfikacja (stopień) zależna od skuteczności",
+     "head": [
+      "Stopień",
+      "Znaczenie"
+     ],
+     "rows": [
+      [
+       "A",
+       "zdecydowanie zalecane"
+      ],
+      [
+       "B",
+       "zalecane"
+      ],
+      [
+       "C",
+       "zalecane, ale dane są niepewne"
+      ],
+      [
+       "D",
+       "niezalecane"
+      ],
+      [
+       "E",
+       "przeciwwskazane"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Wprowadzenie",
+   "en": "Introduction"
+  },
+  {
+   "t": "p",
+   "pl": "Minęło dziewięć lat od pierwszego ogłoszenia włoskich wytycznych rozpoznawania i leczenia choroby Kawasaki (KD) w krajowym czasopiśmie, a w ostatnim czasie pojawiło się wiele nowych danych i publikacji dotyczących tego ostrego układowego zapalenia naczyń wieku dziecięcego. Zgodnie z „Poprawioną międzynarodową nomenklaturą zapaleń naczyń z konferencji uzgodnieniowej w Chapel Hill” z 2012 r. KD zajmuje małe i średnie naczynia w każdym narządzie i tkance. Pierwsze przypadki KD zaobserwowano w Japonii w 1962 r., a opisał je dr Tomisaku Kawasaki w artykule „Ostry gorączkowy zespół śluzówkowo-skórny z zajęciem węzłów chłonnych i swoistym złuszczaniem palców rąk i stóp u dzieci” w czasopiśmie Arerugi w 1967 r. Ogólnie KD można uważać za samoograniczającą się, niejednorodną chorobę o nieznanej etiologii, dotyczącą głównie niemowląt i dzieci poniżej 5. roku życia.",
+   "en": "Nine years have passed since the first announcement of the Italian Guidelines for diagnosis and management of Kawasaki disease (KD) in a national journal, but recently many novel data and publications have become available in relationship with this acute systemic vasculitis of childhood. According to the 2012 “Revised International Chapel Hill Consensus Conference Nomenclature of Vasculitides”, KD involves small and medium-sized vessels in each organ and tissue. The first KD cases were observed in Japan in 1962, and described by dr. Tomisaku Kawasaki in the article “Acute febrile mucocutaneous syndrome with lymphoid involvement with specific desquamation of the finger and the toes in children” in the 1967 journal Arerugi. In general terms, we can consider KD as a self-limited heterogeneous disease with unknown etiology, which mostly affects infants and children under 5 years of age."
+  },
+  {
+   "t": "p",
+   "pl": "Najważniejszym powikłaniem KD są tętniaki tętnic wieńcowych (ang. _coronary artery aneurysms_, CAA), ale ich ogólna częstość wyraźnie zmniejszyło leczenie dożylnymi immunoglobulinami (ang. _intravenous immunoglobulin_, IVIG) w ciągu 10 dni od początku gorączki. Rozpoznanie KD jest wyłącznie kliniczne, oparte na klinicznych kryteriach diagnostycznych, ale mogą je wspierać wyniki różnych badań krwi i badań obrazowych. W rzeczywistości żaden objaw ani badanie nie jest swoiste dla KD, co szczególnie utrudnia rozpoznanie. Trudności diagnostyczne mają wiele przyczyn: objawy mogą pojawiać się w różnym czasie, trudno je odróżnić od innych chorób zakaźnych i niezakaźnych, obraz kliniczny jest bardzo zmienny, występują objawy nietypowe, niepełne postacie choroby, brak swoistych wyników badań laboratoryjnych, a nawet zdarza się niewielki wzrost wskaźników ostrej fazy. Jednocześnie szybkie rozpoznanie KD jest kluczowe, ponieważ rokowanie zależy od tego, jak szybko podejmie się decyzję o leczeniu.",
+   "en": "The most significant complications in KD are coronary artery aneurysms (CAA), but their overall incidence has been consistently reduced by treatment with intravenous immunoglobulin (IVIG) within 10 days of fever onset. Diagnosis of KD is merely clinic, based on the diagnostic clinical criteria, but may be supported by the results of various blood and instrumental exams. Actually, no clinical findings or tests can be considered specific for KD, and this circumstance makes diagnosis especially challenging. Diagnostic difficulties depend on several causes, such as the different times at which clinical findings might appear, difficult discrimination with other infectious and non-infectious illnesses, protean clinical expression of the disease, occurrence of non-typical clinical findings, incomplete forms of the disease, absence of specific laboratory data, and even association with low acute phase reactants. Concurrently, a prompt recognition of KD is essential as its prognosis depends on the rapidity of treatment decision."
+  },
+  {
+   "t": "p",
+   "pl": "Celem wytycznych jest zalecenie najlepszej praktyki w rozpoznawaniu i leczeniu dzieci z KD na podstawie najaktualniejszych danych naukowych oraz poprawa ogólnego rokowania w tej chorobie. Wytyczne powstały dla pediatrów pracujących w szpitalu, pediatrów rodzinnych oraz lekarzy rodzinnych lub pielęgniarek opiekujących się dziećmi z KD, a także dla rodzin chorych na KD.",
+   "en": "Goal of these guidelines is to recommend the best practice in both diagnosis and management of children with KD, based on the most actual scientific evidence, and improve the overall prognosis of this disease. These guidelines have been created for pediatricians working in hospital, family pediatricians, and general practitioners or nurses managing children affected by KD and for families of KD patients."
+  },
+  {
+   "t": "h",
+   "pl": "Definicja choroby Kawasaki",
+   "en": "Definition of Kawasaki disease"
+  },
+  {
+   "t": "h3",
+   "pl": "Typowa KD",
+   "en": "Typical KD"
+  },
+  {
+   "t": "p",
+   "pl": "Typową, czyli klasyczną KD charakteryzuje gorączka trwająca ≥ 5 dni i ≥ 4 z następujących głównych objawów klinicznych: obustronne niewysiękowe zapalenie spojówek, zaczerwienienie warg i błony śluzowej jamy ustnej, zmiany na kończynach, wysypka skórna i powiększenie węzłów chłonnych szyjnych. Należy uwzględniać także przypadki, w których gorączka ustąpiła do 5. dnia od początku choroby. Rozpoznanie KD opiera się na obecności powyższych kryteriów klinicznych: nie ma ani objawów typowych tylko dla niej, ani swoistych badań diagnostycznych. Kryteria kliniczne pojawiają się w ciągu 1–2 tygodni, dlatego podejrzenie KD może być początkowo trudne. Najgroźniejszym powikłaniem KD są CAA, które rozwijają się u 15–25% nieleczonych chorych, ale tylko u 5% leczonych IVIG w ciągu 10 dni od początku choroby. W piśmiennictwie medycznym opisuje się ostatnio coraz więcej chorych z niepełną i nietypową KD.",
+   "en": "Typical or classic KD is characterized by the presence of ≥5 days of fever and ≥ 4 of the following main clinical features: bilateral non-exudative conjunctivitis, erythema of lips and oral mucosa, changes in the extremities, skin rash, and cervical lymphadenopathy. Cases with defervescence within the fifth day since disease onset should be included. Diagnosis of KD is based on the presence of the above clinical criteria: there are neither typical diagnostic features, nor specific diagnostic tests. These clinical criteria appear within 1–2 weeks, therefore the suspicion of KD may be initially problematic. The most fearful KD complications are CAA, which develop in 15-to-25% of untreated patients, but only in 5% of those treated with IVIG within 10 days following disease onset. The medical literature has recently reported an increasing number of patients with incomplete and atypical KD."
+  },
+  {
+   "t": "h3",
+   "pl": "Niepełna KD",
+   "en": "Incomplete KD"
+  },
+  {
+   "t": "p",
+   "pl": "Niepełna KD występuje u chorych z typową gorączką bez wystarczającej liczby głównych kryteriów klinicznych, z CAA lub bez nich. Ta postać jest częsta u dzieci poniżej 12–24 miesięcy i należy ją podejrzewać u każdego dziecka poniżej 6. miesiąca życia z gorączką trwającą ponad 7 dni i udokumentowanym zapaleniem układowym bez innej możliwej przyczyny.",
+   "en": "Incomplete KD occurs in patients presenting a typical fever without a sufficient number of main clinical criteria, with or without CAA. This kind of KD is frequent in children younger than 12–24 months and should be suspected in every child younger than 6 months affected by fever for more than 7 days and a documented systemic inflammation, without any other possible cause."
+  },
+  {
+   "t": "h3",
+   "pl": "Nietypowa KD",
+   "en": "Atypical KD"
+  },
+  {
+   "t": "p",
+   "pl": "Nietypowa KD występuje u chorych z typową gorączką oraz objawami innymi niż główne objawy KD (np. zapalenie opon mózgowo-rdzeniowych, drgawki, porażenie nerwu twarzowego, ostry brzuch, ostre zapalenie trzustki, żółtaczka cholestatyczna, zapalenie stawów, uszkodzenie nerek, zapalenie płuc itd.), z CAA lub bez nich.",
+   "en": "Atypical KD occurs in patients presenting a typical fever and signs or symptoms different from the main KD clinical features (i.e. meningeal inflammation, seizures, facial paralysis, acute abdomen, acute pancreatitis, cholestatic jaundice, arthritis, renal injury, pneumonia, etc.), with or without CAA."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie 1 (III – A):** Typową, czyli klasyczną KD rozpoznaje się przy gorączce ≥ 5 dni z ≥ 4 kryteriami diagnostycznymi, z CAA lub bez nich, albo przy gorączce trwającej co najmniej 4 dni z ≥ 4 kryteriami diagnostycznymi i ewentualnym wykazaniem CAA w echokardiografii.",
+   "en": "Recommendation 1 (III - A): Typical or classic KD is diagnosed if fever ≥5 days associated with ≥4 diagnostic criteria, with or without CAA, or if fever lasts at least for 4 days with ≥4 diagnostic criteria and eventual demonstration of CAA on echocardiography."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie 2 (III – A):** Niepełną KD można rozpoznać, gdy u chorego z gorączką trwającą ≥ 5 dni brakuje wystarczającej liczby kryteriów klinicznych (≤ 3), by spełnić poprzednie zalecenie, z CAA lub bez nich.",
+   "en": "Recommendation 2 (III - A): Incomplete KD can be diagnosed when patients with fever for ≥5 days lack a sufficient number of clinical criteria (≤3) to fulfill the previous recommendation, with or without CAA."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie 3 (III – A):** Nietypową KD rozpoznaje się, gdy niewyjaśniona inaczej gorączka trwająca ≥ 5 dni współistnieje z klasycznymi kryteriami diagnostycznymi i nieklasycznymi objawami, z CAA lub bez nich.",
+   "en": "Recommendation 3 (III - A): Atypical KD is diagnosed if fever, not otherwise explained, lasting for ≥5 days is associated with classic diagnostic criteria and non-classic manifestations, with or without CAA."
+  },
+  {
+   "t": "more",
+   "title": "Epidemiologia (z tabelą 3)",
+   "sum": "Zapadalność: od 3,4 do 218,6/100 000 dzieci < 5 lat (Japonia 2011–2012: 243,1–264,8; Europa zwykle 4,9–15,2; Włochy 1981–1982: 14,7). Chłopcy 1,4–1,9 : 1. Wzrost zapadalności (Australia 2,82 → 9,34) dzięki lepszemu rozpoznawaniu – KD to główna przyczyna nabytych chorób serca u dzieci w krajach rozwiniętych. Ponad 80% chorych < 5 lat, szczyt < 24 miesięcy; szczyt sezonowy pod koniec zimy i wiosną–latem. Postaci niepełne/nietypowe 15–36% (częściej < 1 roku i > 5 lat). Rodzeństwo – ryzyko 10 razy większe; nawroty ok. 3%. \n\nCAA: 15–25% bez leczenia, < 5% po IVIG do 10. dnia; większe ryzyko u dzieci < 12 miesięcy i > 5 lat, chłopców, w nawrotach, przy późnym IVIG; niemowlęta < 6 miesięcy – do 65%. Oporność na IVIG 15–18% (predyktor: bardzo duże CRP). Zgony głównie 15.–45. dnia; śmiertelność w Japonii spadła z > 1% (do 1974 r.) do 0,01%; bez CAA – umieralność jak w populacji.",
+   "min": 6,
+   "blocks": [
+    {
+     "t": "h",
+     "pl": "Epidemiologia choroby Kawasaki",
+     "en": "Epidemiology of Kawasaki disease"
+    },
+    {
+     "t": "p",
+     "pl": "Dane epidemiologiczne o KD pochodzą głównie z Azji, Europy i Ameryki Północnej, ale istnieją też szacunki dla Australii, Ameryki Południowej, Bliskiego Wschodu i nieliczne dane z Afryki. Najnowsze dane włoskie pochodzą z 1984 r. Badania rozpowszechnienia choroby wykazały znaczne różnice między obszarami geograficznymi (tabela 3) – zapadalność od 3,4 do 218,6 przypadków na 100 000 dzieci poniżej 5 lat. Ogólna zapadalność w Azji jest średnio co najmniej 3–4 razy większa w niektórych krajach (Japonia, Korea, Chiny, Tajwan) niż w innych (Indie, Tajlandia); różnice są jeszcze wyraźniejsze w porównaniu z Europą i USA. Prawdopodobnie wynikają one z czynników etnicznych w połączeniu ze środowiskowymi, ale trzeba też brać pod uwagę różną zdolność rozpoznawania i zgłaszania choroby. Zapadalność na KD wśród Japończyków mieszkających na Hawajach jest bowiem podobna jak wśród mieszkających w Japonii. Zapadalność różni się w zależności od płci – chłopcy chorują częściej, a stosunek chłopców do dziewczynek wynosi w wielu badaniach 1,4–1,9 : 1.",
+     "en": "Epidemiologic data for KD are mainly available for Asia, Europe and North America, but there are also estimates for Australia, South America, Middle East, along with few data also from Africa. The latest Italian data were produced in 1984. Studies on the spread of the disease have shown considerable differences between different geographical areas (Table 3), with incidence from 3.4 up to 218.6 cases per 100.000 children less than 5 years. The overall incidence in Asia is, on average, at least 3–4 times higher in certain countries (Japan, Korea, China, Taiwan) rather than other (India, Thailand); these differences are even more significant in comparison with Europe and USA. It is likely that these differences are due to ethnic factors combined with environmental factors, but the different ability to recognize and report the disease should also be taken into account. In fact, KD incidence in the Japanese population living in Hawaii is similar to those living in Japan. The incidence of KD is different according to gender, as males are more prone to develop the disease, with a M:F ratio of 1,4-1,9:1 emerging from many studies."
+    },
+    {
+     "t": "table",
+     "cap": "Tabela 3. Zapadalność na chorobę Kawasaki w Azji, Europie i Ameryce Północnej",
+     "head": [
+      "Region",
+      "Okres",
+      "Zapadalnośćᵃ",
+      "Źródło danych",
+      "Piśmiennictwo"
+     ],
+     "rows": [
+      [
+       "Azja",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Japonia",
+       "2011–2012",
+       "243,1–264,8",
+       "badanie ogólnokrajowe",
+       "Makino i wsp. 2015"
+      ],
+      [
+       "Japonia",
+       "2007–2008",
+       "215,3–218,6",
+       "badanie ogólnokrajowe",
+       "Nakamura i wsp. 2010"
+      ],
+      [
+       "Korea",
+       "2009–2011",
+       "115,4–134,4",
+       "badanie ogólnokrajowe",
+       "Kim i wsp. 2014"
+      ],
+      [
+       "Korea",
+       "2006–2008",
+       "113,1",
+       "badanie ogólnokrajowe",
+       "Park i wsp. 2011"
+      ],
+      [
+       "Tajwan",
+       "2003–2006",
+       "69,0",
+       "baza krajowego systemu ochrony zdrowia",
+       "Huang i wsp. 2009"
+      ],
+      [
+       "Chiny – Pekin",
+       "2004",
+       "55,1",
+       "badanie w szpitalach Pekinu",
+       "Du i wsp. 2007"
+      ],
+      [
+       "Chiny – Szanghaj",
+       "2007",
+       "53,3",
+       "badanie na oddziałach pediatrycznych",
+       "Ma i wsp. 2010"
+      ],
+      [
+       "Chiny – Hongkong",
+       "1997–2000",
+       "39,0",
+       "analiza retrospektywna i prospektywna",
+       "Ng i wsp. 2005"
+      ],
+      [
+       "Chiny – Syczuan",
+       "2001",
+       "9,81",
+       "badanie szpitalne",
+       "Li i wsp. 2008"
+      ],
+      [
+       "Indie",
+       "2007",
+       "4,5",
+       "analiza retrospektywna, Czandigarh (północne Indie)",
+       "Singh i wsp. 2011"
+      ],
+      [
+       "Tajlandia",
+       "2002",
+       "3,4",
+       "krajowy rejestr KD",
+       "Durongpisitkul i wsp. 2006"
+      ],
+      [
+       "Ameryka Północna",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Hawaje",
+       "1996–2006",
+       "50,4",
+       "stanowa baza hospitalizacji",
+       "Holman i wsp. 2010"
+      ],
+      [
+       "Kanada",
+       "2004–2006",
+       "26,2",
+       "przegląd dokumentacji w Ontario",
+       "Lin i wsp. 2010"
+      ],
+      [
+       "Ameryka Południowa",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Chile",
+       "2001–2007",
+       "6,8",
+       "badanie ogólnokrajowe",
+       "Borzutzky i wsp. 2012"
+      ],
+      [
+       "Australia",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Australia Zachodnia",
+       "1980–1989 / 1990–1999 / 2000–2009",
+       "2,82 / 7,96 / 9,34",
+       "przegląd kodów ICD-9 w szpitalu referencyjnym",
+       "Saundankar i wsp. 2014"
+      ],
+      [
+       "Bliski Wschód",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Izrael",
+       "1996–2009",
+       "6,4",
+       "baza krajowego systemu ochrony zdrowia",
+       "Bar-Meir 2011"
+      ],
+      [
+       "Europa",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Wielka Brytania",
+       "1998–2003",
+       "8,4",
+       "dane szpitalne",
+       "Harnden i wsp. 2009"
+      ],
+      [
+       "Irlandia",
+       "1996–2000",
+       "15,2",
+       "baza hospitalizacji Irlandii",
+       "Lynch i wsp. 2003"
+      ],
+      [
+       "Finlandia",
+       "1992",
+       "7,2",
+       "rejestr",
+       "Salo i wsp. 1993"
+      ],
+      [
+       "Dania",
+       "1999–2004",
+       "4,9",
+       "duński krajowy rejestr szpitalny",
+       "Fischer i wsp. 2007"
+      ],
+      [
+       "Szwecja",
+       "1990–1992",
+       "6,2",
+       "dokumentacja kliniczna",
+       "Schiller i wsp. 1995"
+      ],
+      [
+       "Francja",
+       "2005–2006",
+       "9,0",
+       "badanie prospektywne na oddziałach pediatrycznych północnej Francji",
+       "Heuclin i wsp. 2009"
+      ],
+      [
+       "Włochy",
+       "1981–1982",
+       "14,7",
+       "przegląd dokumentacji i wywiady z rodzinami w północnych Włoszech",
+       "Tamburlini i wsp. 1984"
+      ]
+     ],
+     "note": "ᵃ Zapadalność podano na 100 000 dzieci < 5 lat, z wyjątkiem Indii, dla których podano ją na 100 000 dzieci < 15 lat."
+    },
+    {
+     "t": "p",
+     "pl": "Najnowsze dane epidemiologiczne wskazują na wzrost zapadalności na KD w ostatnich dziesięcioleciach, zarówno w krajach zachodnich, jak i azjatyckich – prawdopodobnie dzięki lepszej umiejętności rozpoznawania KD przez lekarzy, zwłaszcza postaci niepełnej. Na przykład w Australii zapadalność wzrosła z 2,82 przypadku na 100 000 dzieci < 5 lat w dekadzie 1980–1989 do 9,34 przypadku w dekadzie 2000–2009. W wyniku tej poprawy KD stała się główną przyczyną nabytych chorób serca u dzieci w krajach rozwiniętych.",
+     "en": "Recent epidemiologic data showed an increased incidence of KD during the last decades, both into Western and Asiatic countries: this is probably due to an improved ability for practitioners to recognize and diagnose KD, especially in its incomplete form. For instance, in Australia the incidence has increased from 2.82 cases for 100.000 children of age < 5 years during the decade 1980–1989 up to 9.34 cases during the decade 2000–2009. Due to this improvement, KD has become the leading cause of acquired heart disease in children living in developed countries."
+    },
+    {
+     "t": "p",
+     "pl": "Jeśli chodzi o wiek, ponad 80% przypadków KD dotyczy dzieci poniżej 5 lat, ze szczytem zachorowań w pierwszych 24 miesiącach życia. Opisano jednak również nieliczne przypadki KD u noworodków, nastolatków, a nawet dorosłych. W takich przypadkach istnieje skłonność do powstawania CAA, prawdopodobnie z powodu późnego rozpoznania.",
+     "en": "With regards to age, KD is mostly observed in children less than 5 years in over 80% of cases, with a peak incidence in the first 24 months of life. However, there are also a few reports of KD in neonates, teenagers, and even in adults. Such cases show a tendency to develop CAA, probably as a consequence of a late diagnosis."
+    },
+    {
+     "t": "p",
+     "pl": "Wiele badań wskazuje na sezonowość KD ze szczytem zachorowań pod koniec zimy i w okresie wiosenno-letnim, choć związek ten w różnych obszarach geograficznych jest słaby. Badanie z 25 krajów obejmujące dużą liczbę chorych wykazało istotny wzrost liczby przypadków zimą w regionach pozazwrotnikowych półkuli północnej, bez istotnej zależności na półkuli południowej. Według nowej teorii epidemiczne szerzenie się KD wiąże się z prądami powietrza w troposferze, które przenoszą mykotoksyny z Chin i innych obszarów kontynentu azjatyckiego.",
+     "en": "Several studies demonstrate a seasonality pattern for KD, with a peak incidence in late winter and during the spring-summer period, though this link into different geographical areas is weak. The study of 25 different countries related to a large number of KD patients has shown a significant increase of cases during wintertime in extra-tropical regions of the Boreal hemisphere, with no significant correlation in the Austral hemisphere. A recent theory suggests a link between tropospheric air currents and the epidemic diffusion of KD, due to the transportation of mycotoxins from China and other areas of the Asian continent."
+    },
+    {
+     "t": "p",
+     "pl": "Średnia częstość nietypowej i niepełnej KD wynosi 15–36%, z większym udziałem na krańcach rozkładu wieku (tj. u dzieci < 1 roku i > 5 lat).",
+     "en": "The average incidence for atypical and incomplete KD is between 15 and 36%, with a higher distribution at the ends of the age distribution curve (i.e. for children < 1 year and > 5 years)."
+    },
+    {
+     "t": "p",
+     "pl": "Ryzyko nawrotu KD i występowanie postaci rodzinnych są dobrze udokumentowane w piśmiennictwie japońskim, a także w badaniach północnoamerykańskich. W Japonii ryzyko zachorowania rodzeństwa chorego na KD jest 10 razy większe niż w populacji ogólnej, a prawdopodobieństwo, że dziecko z KD ma rodzeństwo z KD, wynosi 0,17–1,6%. U bliźniąt odsetek ten rośnie do 13%; 50% przypadków rodzinnych występuje średnio do 10 dni po przypadku wskaźnikowym. Ponadto 0,7% japońskich chorych na KD ma co najmniej jednego rodzica, który przebył KD. W Japonii i Korei ogólne ryzyko nawrotu wynosi 3%, a głównymi czynnikami ryzyka są wiek < 3 lat i obecność następstw kardiologicznych.",
+     "en": "KD recurrence risk and incidence of familiar forms are well-documented in the Japanese medical literature and also in North-American studies. In Japan the risk of illness for a sibling of a patient with KD is increased by 10 times in comparison with the general population, and the probability for children with KD to have a sibling with KD is between 0.17 and 1.6%. This percentage is increased up to 13% for twins; 50% of familiar cases occur, on average, up to 10 days later than the index case. Furthermore, 0.7% of Japanese cases with KD has at least one parent with a past history of KD. In Japan and Korea the overall recurrence risk is 3%, and the main risk factors are age < 3 years and existence of cardiac sequelae."
+    },
+    {
+     "t": "p",
+     "pl": "Jeśli chodzi o powikłania KD, częstość CAA wynosi ok. 15–25% u nieleczonych i poniżej 5% u leczonych IVIG w ciągu 10 dni od początku gorączki. Ryzyko CAA jest większe u dzieci < 12 miesięcy i > 5 lat, u chłopców, w postaciach nawrotowych KD oraz w przypadkach leczonych IVIG zbyt późno. W szczególności u niemowląt poniżej 6. miesiąca życia CAA mogą się rozwinąć nawet w 65% przypadków, mimo prawidłowego leczenia IVIG. KD oporna na IVIG stanowi 15–18% wszystkich przypadków, a jej głównym czynnikiem predykcyjnym wydaje się bardzo duże stężenie białka C-reaktywnego (CRP) w ostrej fazie KD.",
+     "en": "In regards with KD complications, the incidence of CAA is approximately 15–25% in untreated patients and less than 5% in patients treated with IVIG within 10 days after the onset of fever. The risk of developing CAA is greater in children aged < 12 months and > 5 years, in males, and in the recurring forms of KD, as well as in the cases treated too late with IVIG. In particular, infants younger than 6 months can develop CAA up to 65% of cases, even if correctly treated with IVIG. The incidence of IVIG-resistant KD is 15–18% in relationship with the total number of cases and seems to have its main predictor in the presence of very high values ​​of C-reactive protein (CRP) during KD acute phase."
+    },
+    {
+     "t": "p",
+     "pl": "Zgony związane z KD wynikają głównie z następstw kardiologicznych – zarówno krótkoterminowych, ze szczytem umieralności między 15. a 45. dniem od początku gorączki, jak i odległych, nawet w wieku dorosłym. Śmiertelność chorych na KD w Japonii wynosiła ponad 1% do 1974 r., zmniejszyła się do 0,1–0,2% w latach 1974–1993, dalej do 0,02–0,09% w latach 1993–2002 i do 0,01% w najnowszych przypadkach. Japońskie badanie chorych, którzy zachorowali na KD w latach 1982–1992 i byli obserwowani do 2009 r., wykazało, że chorzy bez CAA mają standaryzowany współczynnik umieralności taki jak populacja ogólna. Natomiast chorzy z zajęciem układu sercowo-naczyniowego mają istotnie większy standaryzowany współczynnik umieralności.",
+     "en": "Death related to KD is mostly due to cardiac sequelae, both in the short-term, with a peak of mortality between 15 and 45 days after the onset of fever, and in the long-term, even in adulthood: the mortality rate in patients with KD in Japan was more than 1% up to 1974, and has decreased to 0.1 to 0.2% from 1974 to 1993, with a further reduction between 1993 and 2002 to 0.02–0.09% and down to 0.01% in the most recent cases. A Japanese survey in patients who developed KD between 1982 and 1992, followed up until 2009, has documented that those patients without CAA have a standardized mortality rate equivalent to the general population. On the other hand, those patients with cardiovascular involvement have a significantly higher standardized mortality rate."
+    }
+   ]
+  },
+  {
+   "t": "more",
+   "title": "Etiopatogeneza",
+   "sum": "Przyczyna nieznana (w ścianie tętnic – komórki plazmatyczne z IgA, w oskrzelach – wtręty wirusopodobne). Zapalenie tętnic od 8.–9. dnia → tętniaki. Fazy: ostra (ok. 2 tygodnie, neutrofile i makrofagi, odporność wrodzona, płytki prozakrzepowe), podostra/przewlekła (od 15. dnia, limfocyty, komórki plazmatyczne, eozynofile – odporność nabyta), zdrowienia (miofibroblasty zamykają światło; IL-4, IL-13). Polimorfizmy ITPKC, BLK, FcGR2A.",
+   "min": 2,
+   "blocks": [
+    {
+     "t": "h",
+     "pl": "Etiopatogeneza choroby Kawasaki",
+     "en": "Etiopathogenesis of Kawasaki disease"
+    },
+    {
+     "t": "p",
+     "pl": "Ostateczna etiologia KD jest nieznana; poznanie mechanizmów etiopatogenetycznych byłoby kluczowe dla opracowania strategii zapobiegania i ukierunkowanego leczenia. W badaniach materiału autopsyjnego w ścianie tętnic osób z KD stwierdzono komórki plazmatyczne wytwarzające IgA. Ponadto z użyciem syntetycznych IgA w nienaruszonych skrawkach tkanek dzieci z KD wykryto wewnątrzcytoplazmatyczne ciała wtrętowe z cząstkami przypominającymi wirusy, konkretnie w nabłonku migawkowym oskrzeli średniej wielkości.",
+     "en": "The definite etiology of KD is unknown: the identification of etiopathogenic mechanisms behind KD would be essential to develop preventive strategies and focused therapeutic strategies. Analyzing autoptic samples, plasma cells producing IgA have been identified in the wall of arteries of subjects with KD. Moreover, using synthetic IgA, intra-cytoplasmic inclusion bodies with virus-like particles have been found in intact tissue sections from children with KD, specifically in the ciliated epithelium of medium-sized bronchi."
+    },
+    {
+     "t": "h3",
+     "pl": "Z punktu widzenia patofizjologii",
+     "en": "From the pathophysiological point of view"
+    },
+    {
+     "t": "p",
+     "pl": "Zapalenie tętnic rozwija się około 8.–9. dnia od początku KD, a CAA zaczynają się od obrzęku błony wewnętrznej i środkowej tętnic oraz częściowego przerwania blaszki sprężystej wewnętrznej i zewnętrznej. Ściana tętnicy nie wytrzymuje ciśnienia wewnątrz naczynia, zwłaszcza rozkurczowego, ulega rozciągnięciu i odkształceniu, co prowadzi do powstania tętniaków. Gdy tętniaki zaczynają się wapnić, w ciągu 2–3 lat może dojść do dalszego patologicznego poszerzenia.",
+     "en": "Arteritis develops around the eighth-ninth day after KD onset, and CAA start with edema formation in the intima and media of arteries and partial rupture of the internal and external elastic lamina. The arterial wall does not support the internal pressure, especially diastolic, and undergoes distension and deformation, leading to the formation of aneurysms. When aneurysms begin to calcify a further pathological distension may develop within 2–3 years."
+    },
+    {
+     "t": "h3",
+     "pl": "Z punktu widzenia patomorfologii",
+     "en": "From the pathological point of view"
+    },
+    {
+     "t": "p",
+     "pl": "W KD wyróżnia się trzy fazy:",
+     "en": "There are three phases in KD:"
+    },
+    {
+     "t": "ul",
+     "pl": [
+      "Faza ostra. Trwa średnio 2 tygodnie; charakteryzuje się martwiczym zapaleniem naczyń z przewagą neutrofilów i makrofagów.",
+      "Faza podostra/przewlekła. Zaczyna się po 15 dniach; charakteryzuje się obecnością limfocytów, komórek plazmatycznych i eozynofilów, które migrują do światła i zmieniają przydankę.",
+      "Faza zdrowienia. Charakteryzuje się proliferacją miofibroblastów, które tworzą koncentryczną masę stopniowo zamykającą światło naczynia."
+     ],
+     "en": [
+      "Acute phase. It has a mean duration of 2 weeks and is characterized by a necrotizing vasculitis with a predominance of neutrophils and macrophages.",
+      "Subacute/chronic phase. It starts after 15 days and is characterized by the presence of lymphocytes, plasma cells and eosinophils, which migrate to the lumen and alter the adventitia.",
+      "Convalescence phase. It is characterized by the proliferation of myofibroblasts that form a concentric mass, which progressively obliterates the lumen."
+     ]
+    },
+    {
+     "t": "h3",
+     "pl": "Faza ostra a odporność wrodzona",
+     "en": "Acute phase and innate immunity"
+    },
+    {
+     "t": "p",
+     "pl": "Faza ostra odpowiada aktywacji odporności wrodzonej: zmiany zaczynają się od śródbłonka i postępują do przydanki; martwica może stopniowo niszczyć przydankę, prowadząc do poszerzenia (ektazji) lub powstania tętniaka, a płytki krwi w drugim tygodniu wykazują fenotyp prozakrzepowy. Dalsze badania wykazały, że interakcja z aktywowanymi płytkami jest konieczna, by neutrofile „zdecydowały”, czy wniknąć do ściany naczynia, czy ulec śmierci z wytworzeniem „zewnątrzkomórkowych pułapek”.",
+     "en": "The acute phase corresponds to the activation of innate immunity: changes begin from endothelium and progress to the adventitia; necrosis can gradually destroy the adventitia, resulting in ectasia or aneurysm formation, while platelets display a pro-coagulant phenotype in the second week. Further studies have shown that the interaction with activated platelets is necessary for the decision by neutrophils to migrate into the vessel wall or run into cell death with the formation of “extracellular traps”."
+    },
+    {
+     "t": "h3",
+     "pl": "Faza podostra/przewlekła a odporność nabyta",
+     "en": "Subacute/chronic phase and acquired immunity"
+    },
+    {
+     "t": "p",
+     "pl": "Głównymi „aktorami” tej fazy są makrofagi i limfocyty. Naciek tych komórek zaczyna się od błony sprężystej wewnętrznej lub błony środkowej. Po ustąpieniu zapalenia może nastąpić późniejszy etap z przewagą makrofagów o innym fenotypie (komórki supresorowe pochodzenia szpikowego lub komórki dendrytyczne pochodzenia monocytarnego), które wyzwalają szczególny rodzaj odporności nabytej, wytwarzają inne cytokiny i prowadzą do fazy końcowej z proliferacją miofibroblastów i wytwarzaniem silnie profibrotycznych cytokin (interleukiny 4 i interleukiny 13). Udział odporności wrodzonej i nabytej w KD potwierdza też domniemany związek z polimorfizmami różnych genów o funkcjach regulacyjnych (ITPKC, BLK, FcGR2A).",
+     "en": "The main actors of this phase are macrophages and lymphocytes. The infiltration of these cells starts from the internal elastic membrane or from the media. The resolution of inflammation may be followed by a later stage dominated by macrophages with a different phenotype (myeloid-derived suppressor cells or monocyte-derived dendritic cells), which trigger a particular aspect of acquired immunity, producing different cytokines, and progress to a final phase characterized by proliferation of myofibroblasts and production of strongly pro-fibrotic cytokines (interleukin-4 and interleukin-13). The involvement of innate and acquired immunity in KD is also confirmed by the presumed association with different genetic polymorphisms in different genes (ITPKC; BLK; FcGR2A) with regulatory functions."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Obraz kliniczny i przebieg choroby Kawasaki",
+   "en": "Presentation and clinical course of Kawasaki disease"
+  },
+  {
+   "t": "h3",
+   "pl": "Objawy ogólne",
+   "en": "General signs and symptoms"
+  },
+  {
+   "t": "p",
+   "pl": "Objawy przydatne w rozpoznaniu KD nazywa się „klinicznymi kryteriami diagnostycznymi”. Są to:",
+   "en": "Signs and symptoms useful to the diagnosis of KD are defined “diagnostic clinical criteria” and are represented by:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "gorączka trwająca ≥ 5 dni (łącznie z przypadkami, w których gorączka ustąpiła po leczeniu przed 5. dniem),",
+    "obustronne niewysiękowe zapalenie spojówek,",
+    "zaczerwienienie warg i błony śluzowej jamy ustnej,",
+    "zmiany na kończynach,",
+    "wysypka skórna,",
+    "powiększenie węzłów chłonnych szyjnych."
+   ],
+   "en": [
+    "presence of ≥5 days of fever (including cases of therapy-induced defervescence before day 5),",
+    "bilateral non-exudative conjunctivitis,",
+    "erythema of the lips and oral mucosa,",
+    "changes in the extremities,",
+    "skin rash,",
+    "cervical lymphadenopathy."
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Gorączka jest zwykle wysoka, z wyraźnymi skokami, o charakterze remitującym. Bez odpowiedniego leczenia może się utrzymywać średnio 11 dni, ale też 3–4 tygodnie, a rzadko nawet dłużej. Obustronne przekrwienie spojówek dotyczy zwykle spojówki gałkowej z oszczędzeniem rąbka – beznaczyniowej strefy wokół tęczówki; jest zwykle niebolesne i pojawia się zaraz po wystąpieniu gorączki. W lampie szczelinowej można stwierdzić łagodne ostre zapalenie tęczówki i ciała rzęskowego lub zapalenie przedniego odcinka błony naczyniowej; szybko ustępuje i rzadko towarzyszą mu światłowstręt lub ból oka; jest łagodne, obustronne i ustępuje w ciągu 2–8 tygodni. Zmiany na wargach i w jamie ustnej obejmują zaczerwienienie, suchość, bruzdy, złuszczanie, pękanie i krwawienie warg oraz „język truskawkowy” z rozlanym zaczerwienieniem błony śluzowej jamy ustnej i gardła. Wysypka jest zwykle wielopostaciowa i nieswoista; może przybierać różne formy, najczęstsza jest rozlana wysypka plamisto-grudkowa, występująca w ponad 90% przypadków, typowo w ciągu 3–5 dni od początku gorączki. Nie obserwuje się pęcherzy ani pęcherzyków. Niekiedy występują: wysypka pokrzywkowa, płoniczopodobna, erytrodermia, wysypka przypominającą rumień wielopostaciowy, wykwity drobnokrostkowe i krostkowe. Zaczerwienieniu dłoni i podeszw może czasem towarzyszyć bolesne stwardnienie obrzękowe rąk lub stóp. Złuszczanie palców rąk i stóp zaczyna się zwykle wokół paznokci w ciągu 2–3 tygodni od początku gorączki i może obejmować dłonie i podeszwy. Złuszczanie, zwykle „rękawiczkowe”, nie jest swoiste dla KD, bo może występować w niektórych chorobach zakaźnych. Głębokie poprzeczne bruzdy na paznokciach (linie Beau) mogą się pojawić ok. 1–2 miesięcy od początku choroby. W fazie ostrej można stwierdzić zaczerwienienie okolicy krocza, gdzie może dochodzić do wczesnego złuszczania – to typowy objaw KD, ostatnio proponowany jako jedno z kryteriów klinicznych. Powiększenie węzłów chłonnych szyjnych jest najrzadszym z głównych objawów KD; zwykle jednostronne, w przednim trójkącie szyi, obejmuje ≥ 1 węzeł o średnicy > 1,5 cm, twardy, bez chełbotania, bez wyraźnego zaczerwienienia skóry nad nim i niereagujący na antybiotyki.",
+   "en": "Fever is typically high-spiking and remittent. In the absence of appropriate therapy, fever might persist for a mean of 11 days, but it may continue for 3 to 4 weeks and, rarely, even longer. Bilateral conjunctival injection usually involves the bulbar conjunctivae, sparing the limbus, the avascular zone around the iris; it is usually painless, and appears immediately following the onset of fever. Mild acute iridocyclitis or anterior uveitis may be noted by slit-lamp; it resolves rapidly and rarely is associated with photophobia or eye pain; it is mild, bilateral, and resolves within 2–8 weeks. Changes of the lips and oral cavity include erythema, dryness, fissuring, peeling, cracking, bleeding of lips, “strawberry tongue” with diffuse erythema of the oropharyngeal mucosa. Rash is usually polymorphic and nonspecific: it may show various forms, and the most common is a diffuse maculopapular eruption, appearing in over 90% of cases, typically within 3–5 days of fever onset. Bullae or vesicles are not seen. Occasionally seen are urticarial exanthema, scarlatiniform rashes, erythroderma, erythema multiform-like rash, micropustular and pustular eruptions. Erythema of the palms and soles may sometimes accompanied by painful induration of both hands or feet. Desquamation of fingers and toes usually begins in the periungueal region within 2 to 3 weeks after the onset of fever and may extend to the palms and soles. Desquamation, usually with a “glove finger” pattern, is not KD-specific, because it might appear in some infectious diseases. Deep transverse grooves across the nails (Beau’s lines) may appear approximately 1 to 2 months after the disease onset. In the acute phase, erythema of the perineal region can be observed, where early desquamation may occur: this is a typical sign of KD, recently proposed among the clinical criteria. Cervical lymphadenopathy is the least common of KD principal clinical features, usually unilateral, in the anterior cervical triangle, and involving ≥1 lymph node that is > 1,5 cm in diameter, firm, non-fluctuant, not associated with marked erythema of the overlying skin, and nonresponsive to antibiotic therapy."
+  },
+  {
+   "t": "more",
+   "title": "Inne objawy KD (serce, naczynia, stawy, układ nerwowy, przewód pokarmowy…)",
+   "sum": "KD to układowe zapalenie naczyń, więc objawy mogą dotyczyć wielu narządów: serce (zapalenie tętnic wieńcowych, osierdzia, mięśnia sercowego, wsierdzia, zaburzenia rytmu, niedomykalność zastawek w fazie ostrej, poszerzenie aorty później, niewydolność serca, wstrząs); naczynia (objaw Raynauda, zgorzel obwodowa); stawy (zapalenie lub bóle); układ nerwowy (drażliwość – bardzo sugerująca, ale niepatognomoniczna; aseptyczne zapalenie opon, encefalopatia, drgawki, ataksja, niedosłuch odbiorczy, przemijające porażenie nerwu twarzowego); przewód pokarmowy (biegunka, wymioty, ból brzucha, ostry brzuch, powiększenie wątroby, żółtaczka, wodniak pęcherzyka żółciowego, zapalenie trzustki, ropnie zagardłowe w 3,6%); układ moczowy (jałowy ropomocz, białkomocz, zapalenie cewki, obrzęk jąder); skóra (zaczerwienienie i stwardnienie w miejscu szczepienia BCG); układ oddechowy (kaszel, katar, wolno ustępujące zapalenie płuc, guzki i nacieki).",
+   "min": 1,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "Inne objawy choroby Kawasaki",
+     "en": "Other clinical findings of Kawasaki disease"
+    },
+    {
+     "t": "p",
+     "pl": "Ponieważ KD jest ostrym układowym zapaleniem naczyń, które może dotyczyć tętnic średnich i małych, mogą występować liczne inne objawy (w oryginale najczęstsze wyróżniono kursywą).",
+     "en": "As KD is an acute systemic vasculitis, which can affect medium-small arteries, more clinical findings can be present (the most frequent are in italic)."
+    },
+    {
+     "t": "ul",
+     "pl": [
+      "Serce: zapalenie tętnic wieńcowych, zapalenie osierdzia, zapalenie mięśnia sercowego, zapalenie wsierdzia, zaburzenia rytmu, niedomykalność mitralna, aortalna i trójdzielna (w fazie ostrej), poszerzenie aorty (w fazie późniejszej), niewydolność serca, wstrząs.",
+      "Układ naczyniowy: objaw Raynauda, zgorzel obwodowa.",
+      "Stawy: zapalenie stawów lub bóle stawów.",
+      "Układ nerwowy: drażliwość (objaw szczególnie sugerujący KD, ale jeszcze nieuznawany za patognomoniczny), aseptyczne zapalenie opon mózgowo-rdzeniowych, encefalopatia, drgawki, ataksja, niedosłuch odbiorczy, przemijające jednostronne obwodowe porażenie nerwu twarzowego.",
+      "Przewód pokarmowy: biegunka, wymioty, ból brzucha, ostry brzuch, powiększenie wątroby i żółtaczka, ostre bezkamicze rozdęcie pęcherzyka żółciowego (wodniak), ostre zapalenie trzustki, żółtaczka cholestatyczna; ropnie zagardłowe opisano w 3,6% przypadków.",
+      "Układ moczowy: jałowy ropomocz, białkomocz, zapalenie cewki moczowej, obrzęk jąder.",
+      "Skóra: zaczerwienienie i stwardnienie w miejscu wcześniejszego szczepienia BCG.",
+      "Układ oddechowy: kaszel, wodnisty katar, wolno ustępujące zapalenie płuc, guzki w płucach i nacieki w płucach."
+     ],
+     "en": [
+      "Heart: coronaritis, pericarditis, myocarditis, endocarditis, arrhythmia, mitral regurgitation/aortic and tricuspidal regurgitation (in the acute phase), aortic dilation (in a later phase), cardiac failure, shock.",
+      "Vascular system: Raynaud’s phenomenon, peripheral gangrene.",
+      "Joints: arthritis or arthralgia.",
+      "Nervous System: irritability (a particularly suggestive symptom of KD, but not yet considered as pathognomonic), aseptic meningitis, encephalopathy, seizures, ataxia, sensorineural hearing loss, transient unilateral peripheral facial nerve palsy.",
+      "Gastrointestinal tube: diarrhea, vomiting, abdominal pain, acute abdomen, hepatic enlargement and jaundice, acute acalculous distention of the gallbladder (hydrops), acute pancreatitis, cholestatic jaundice, retropharyngeal abscesses are described in 3.6% of cases.",
+      "Urinary system: aseptic pyuria, proteinuria, urethritis, testicular swelling.",
+      "Skin: erythema and induration at the site of a previous bacillus Calmette-Guérin vaccination.",
+      "Respiratory system: cough, rhinorrea, slow-resolution pneumonia, pulmonary nodules, and lung infiltrates."
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Przebieg kliniczny choroby Kawasaki",
+   "en": "Clinical course of Kawasaki disease"
+  },
+  {
+   "t": "p",
+   "pl": "Przebieg kliniczny KD można podzielić na trzy fazy: ostrą, podostrą i zdrowienia (tabela 4).",
+   "en": "KD clinical course can be divided into three clinical phases: acute, subacute, and convalescence phase (Table 4)."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 4. Fazy kliniczne choroby Kawasaki",
+   "head": [
+    "Faza",
+    "Cechy"
+   ],
+   "rows": [
+    [
+     "Ostra (1. i 2. tydzień)",
+     "gorączka i inne ostre, klasyczne objawy"
+    ],
+    [
+     "Podostra (3. i 4. tydzień)",
+     "zaczyna się wraz z ustąpieniem gorączki i innych ostrych objawów; nadal mogą występować drażliwość, brak apetytu i zapalenie spojówek; złuszczanie skóry palców; nadpłytkowość; mogą się pojawić tętniaki tętnic wieńcowych; w tej fazie istnieje ryzyko nagłego zgonu"
+    ],
+    [
+     "Zdrowienia (5.–8. tydzień)",
+     "ustępują wszystkie objawy choroby; wskaźniki zapalenia całkowicie wracają do normy; zaburzenia czynności śródbłonka mogą powodować ostre zdarzenia sercowo-naczyniowe"
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Rozpoznanie różnicowe choroby Kawasaki",
+   "en": "Differential diagnosis of Kawasaki disease"
+  },
+  {
+   "t": "p",
+   "pl": "Tabela 5 przedstawia najczęstsze choroby, które należy uwzględnić w różnicowaniu z KD, podzielone na zakaźne i niezakaźne. Zaleca się wykluczenie wszystkich możliwych chorób zakaźnych. Nie można wykluczyć współistniejącego zakażenia wirusowego lub bakteryjnego, dlatego wykrycie wirusa lub bakterii nie wyklucza rozpoznania KD ani leczenia IVIG. Współistniejące zakażenie bakteryjne trzeba dodatkowo leczyć antybiotykami. Należy też podkreślić, że dobra odpowiedź na IVIG nie potwierdza automatycznie rozpoznania KD, ponieważ tym samym leczeniem można leczyć także inne choroby (np. sepsę). Wreszcie poszerzenie tętnic wieńcowych nie jest patognomoniczne dla KD – może występować w ostrej, gorączkowej fazie zarówno chorób zakaźnych (zakażenie wirusem Epsteina–Barr, gorączka plamista Gór Skalistych), jak i zapalnych (układowa postać młodzieńczego idiopatycznego zapalenia stawów, choroba Takayasu, guzkowe zapalenie tętnic, toczeń rumieniowaty układowy).",
+   "en": "Table 5 shows the most frequent illnesses to consider in the differential diagnosis with KD, subdivided into infectious and non-infectious. Excluding all possible infectious diseases is recommended. A simultaneous viral or bacterial infection cannot be excluded, and consequently the identification of viral or bacterial agents cannot exclude KD diagnosis and also IVIG treatment. A concomitant bacterial infection must additionally be treated with antibiotics. It is also important to emphasize that a positive response to IVIG does not automatically confirm diagnosis of KD, as other diseases (e.g. sepsis) can be also treated with this same therapy. Finally, coronary artery dilation is not pathognomonic of KD, and indeed it can be present in the acute febrile phase of both infectious (Epstein-Barr virus infection, and Rocky mountain spotted fever) and inflammatory diseases (systemic onset-juvenile idiopathic arthritis, Takayasu disease, polyarteritis nodosa, and systemic lupus erythematosus)."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 5. Choroby wchodzące w rozpoznanie różnicowe choroby Kawasaki",
+   "head": [
+    "Choroby zakaźne",
+    "Choroby niezakaźne"
+   ],
+   "rows": [
+    [
+     "wirusowe (różyczka, adenowirusy, enterowirusy, cytomegalowirus, wirus Epsteina–Barr, parwowirus B19, ludzki herpeswirus 6)",
+     "reakcja nadwrażliwości na lek"
+    ],
+    [
+     "płonica",
+     "zespół Stevensa–Johnsona"
+    ],
+    [
+     "zakażenie _Mycoplasma pneumoniae_",
+     "młodzieńcze idiopatyczne zapalenie stawów"
+    ],
+    [
+     "zespół wstrząsu toksycznego",
+     "guzkowe zapalenie tętnic"
+    ],
+    [
+     "gronkowcowy zespół oparzonej skóry",
+     "zespoły autozapalne"
+    ],
+    [
+     "bartoneloza",
+     "sarkoidoza"
+    ],
+    [
+     "gorączka plamista Gór Skalistych",
+     "akrodynia"
+    ],
+    [
+     "tularemia",
+     ""
+    ],
+    [
+     "leptospiroza",
+     ""
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Powikłania sercowo-naczyniowe choroby Kawasaki",
+   "en": "Cardiovascular complications of Kawasaki disease"
+  },
+  {
+   "t": "p",
+   "pl": "Najważniejszym powikłaniem KD są CAA, a ich rokowanie zależy od różnych zjawisk przebudowy. Poszerzenie tętnic wieńcowych może się zaczynać jako ektazja, niewielkie poszerzenie (średnica poniżej 5 mm), umiarkowane poszerzenie (od 5 do poniżej 8 mm), aż po tętniaki olbrzymie (średnica powyżej 8 mm). Większość tętniaków tętnic wieńcowych powstaje w odcinkach proksymalnych i w miejscach odejścia gałęzi. Chorzy na KD z prawidłowymi tętnicami wieńcowymi lub z niewielką ektazją po 6 tygodniach od początku choroby mają ogólnie dobre rokowanie. Natomiast chorzy z utrzymującymi się tętniakami są zagrożeni zwężeniem lub zakrzepicą tych tętnic. Tętniaki olbrzymie nie wracają do prawidłowej morfologii (szczegóły w tabelach 7 i 8). Naprawa zajętych naczyń zachodzi przez przebudowę ściany bez pełnego „restitutio ad integrum”, z postępującym rozrostem błony wewnętrznej i włóknieniem, które prowadzą do zwężeń tętnicy wieńcowej z ryzykiem zakrzepicy, zawału serca, a czasem nawet nagłego zgonu. Rzadko u chorych z istniejącymi tętniakami pojawiają się później nowe tętniaki – są to wtedy poszerzenia pozwężeniowe. W rzadkich przypadkach tętniaki mogą powstać w tętnicach pachowych lub w pniu trzewnym. Rzadziej w ostrej KD występują inne powikłania sercowo-naczyniowe: zapalenie mięśnia sercowego, zapalenie osierdzia lub płyn w osierdziu z zapaleniem mięśnia sercowego i osierdzia, niedomykalność zastawek i rzadko zaburzenia rytmu. Mogą one wymagać swoistego leczenia, podobnie jak zaburzenia czynności serca lub niewydolność serca (zob. część II).",
+   "en": "The most relevant complications in KD are represented by CAA, and different remodeling phenomena will affect their prognosis. The coronary artery dilation may start as ectasia, slight expansion (up to less than 5 mm in diameter), moderate dilation (from 5 to less than 8 mm) up to giant aneurysms (more than 8 mm in diameter). The majority of coronary artery aneurysms occur in the proximal segments and at the branch level. KD patients with normal coronary arteries or with mild ectasia at 6 weeks since disease onset have an overall good prognosis. On the contrary, patients with persistent aneurysms are at risk of stenosis and/or thrombosis of the same arteries. Giant coronary aneurysms do not revert to a normal morphology (see Tables 7 and 8 for details). The repair of affected vessels occur by wall remodeling without total “restitutio ad integrum”, but with progressive intimal hyperplasia and fibrosis, that lead to stenotic changes of the coronary artery, with risk of thrombosis, myocardial heart attack, and sometimes even sudden death. Rarely new aneurysms appear later in patients with pre-existing aneurysms and, if this occurs, they represent post-stenotic dilations. In rare cases aneurysms can develop in the axillary or celiac arteries. Other different cardiovascular complications may develop less frequently in patients with acute KD, and include myocarditis, pericarditis or pericardial effusion with myopericarditis, valvular insufficiency, and, rarely, arrhythmias. A specific treatment may be required for these manifestations as well as for cardiac dysfunction or heart failure (see part II)."
+  },
+  {
+   "t": "h3",
+   "pl": "Inne powikłania choroby Kawasaki",
+   "en": "Other complications of Kawasaki disease"
+  },
+  {
+   "t": "p",
+   "pl": "Mogą wystąpić niedokrwistość, hipoalbuminemia, zaburzenia elektrolitowe, zaburzenia czynności wątroby, zapalenie pęcherzyka żółciowego, drgawki, biegunka, wymioty, odwodnienie i niewydolność serca, wymagające swoistego leczenia. Opisano też występowanie zespołu aktywacji makrofagów, a innym możliwym powikłaniem jest zespół wstrząsu w KD (zob. część II).",
+   "en": "Anemia, hypoalbuminemia, electrolyte imbalance, liver dysfunction, cholecystitis, seizures, diarrhea, vomiting, dehydration, and heart failure might occur and specific treatments may be required. The occurrence of macrophage activation syndrome has also been reported, while another potential complication is KD shock syndrome (see part II)."
+  },
+  {
+   "t": "h3",
+   "pl": "Nawrót choroby Kawasaki",
+   "en": "Recurrence of Kawasaki disease"
+  },
+  {
+   "t": "p",
+   "pl": "Nawroty KD występują w 1,4–3% przypadków (odpowiednio w dostępnych badaniach epidemiologicznych z Chin i Japonii). Objawy są często takie same jak w pierwszym epizodzie. Czynnikami ryzyka nawrotu są długo utrzymująca się gorączka, oporność na IVIG, zwiększona aktywność AST i zmniejszone stężenie hemoglobiny. Nawrotowa KD wiąże się z większym ryzykiem powstania CAA. W pełnej diagnostyce różnicowej u dzieci należy uwzględnić zespoły autozapalne.",
+   "en": "Recurrence of KD ranges from 1.4 to 3% (respectively from the Chinese and Japanese epidemiologic studies available). Often KD symptoms are the same as for the first episode. A longlasting fever, IVIG resistance, elevated AST levels, reduced hemoglobin are all risk factors related to KD recurrence. A recurring KD is associated with a higher risk of development of CAA. Autoinflammatory syndromes should be considered for a comprehensive differential diagnosis in childhood."
+  },
+  {
+   "t": "h",
+   "pl": "Badania w chorobie Kawasaki",
+   "en": "Investigations in Kawasaki disease"
+  },
+  {
+   "t": "p",
+   "pl": "Rozpoznanie KD opiera się wyłącznie na klinicznych kryteriach diagnostycznych, ponieważ nie ma ani patognomonicznych objawów, ani swoistych badań. Szybkie rozpoznanie jest kluczowe, bo rokowanie zależy od szybkości leczenia. Dlatego przy podejrzeniu KD ważne jest zalecenie hospitalizacji w celu dokładnej oceny i potwierdzenia rozpoznania. Niestety badania laboratoryjne są nieswoiste, choć u chorych z objawami sugerującymi KD mogą wspierać rozpoznanie (zob. tabela 6).",
+   "en": "Diagnosis of KD is based on the sole clinical diagnostic criteria, because neither pathognomonic clinical features nor specific diagnostic tests exist. A prompt diagnosis is crucial because prognosis relies on the rapidity of treatment. Consequently, in case of suspected KD, it is important to recommend patient’s hospitalization to perform a thorough evaluation and confirm diagnosis. Unfortunately, laboratory tests are nonspecific, though they can support KD diagnosis (see Table 6) in patients with suggestive clinical features of KD."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 6. Główne nieprawidłowości w badaniach laboratoryjnych u chorych na chorobę Kawasaki",
+   "head": [
+    "Badanie",
+    "Typowy wynik"
+   ],
+   "rows": [
+    [
+     "MORFOLOGIA KRWI",
+     ""
+    ],
+    [
+     "leukocyty",
+     "↑, największy wzrost granulocytów obojętnochłonnych; rzadko ↓"
+    ],
+    [
+     "erytrocyty",
+     "↓, prawidłowa średnia objętość krwinki (MCV)"
+    ],
+    [
+     "płytki krwi",
+     "↑, typowo w 2. i 3. tygodniu, normalizacja w ciągu 4–8 tygodni; przy ↓ podejrzewać rozsiane wykrzepianie wewnątrznaczyniowe"
+    ],
+    [
+     "WSKAŹNIKI ZAPALENIA",
+     ""
+    ],
+    [
+     "OB",
+     "↑, powolna normalizacja"
+    ],
+    [
+     "CRP",
+     "↑, szybka normalizacja"
+    ],
+    [
+     "PRÓBY WĄTROBOWE",
+     ""
+    ],
+    [
+     "aminotransferazy",
+     "↑"
+    ],
+    [
+     "bilirubina",
+     "↑"
+    ],
+    [
+     "gamma-glutamylotranspeptydaza",
+     "↑"
+    ],
+    [
+     "albumina",
+     "przy ↓ cięższa i dłuższa choroba"
+    ],
+    [
+     "INNE BADANIA",
+     ""
+    ],
+    [
+     "mocz",
+     "leukocyty > 10 w polu widzenia (duże powiększenie)"
+    ],
+    [
+     "płyn mózgowo-rdzeniowy",
+     "aseptyczne zapalenie opon (komórki jednojądrzaste, prawidłowe stężenie glukozy i białka)"
+    ],
+    [
+     "płyn stawowy",
+     "płyn o wyglądzie ropnym, leukocyty 125 000–300 000/mm³, prawidłowe stężenie glukozy"
+    ]
+   ],
+   "note": "W oryginale przy małopłytkowości błędnie napisano „disseminated intravascular dissemination” – chodzi o rozsiane wykrzepianie wewnątrznaczyniowe (DIC)."
+  },
+  {
+   "t": "h3",
+   "pl": "Wyniki badań laboratoryjnych",
+   "en": "Laboratory findings"
+  },
+  {
+   "t": "p",
+   "pl": "W fazie ostrej typowa jest leukocytoza z przewagą niedojrzałych i dojrzałych granulocytów. Często występuje niedokrwistość normochromiczna normocytowa, która ustępuje wraz z wygaśnięciem zapalenia. Często zwiększone są wskaźniki ostrej fazy, takie jak OB i CRP, choć czasem tylko nieznacznie. Ponadto OB zwiększa się po leczeniu IVIG, dlatego zmniejszenia OB w czasie obserwacji nie należy wykorzystywać do oceny odpowiedzi na IVIG. Nadpłytkowość jest charakterystyczna dla drugiego tygodnia choroby, osiąga szczyt w trzecim tygodniu i w większości przypadków normalizuje się po 4–6 tygodniach od początku; małopłytkowość jest rzadka, ale może wystąpić w pierwszych 1–2 tygodniach choroby – może być objawem rozsianego wykrzepiania wewnątrznaczyniowego i jest czynnikiem ryzyka zmian w tętnicach wieńcowych. U chorych z zapaleniem stawów nakłucie stawu daje zwykle płyn o wyglądzie ropnym z liczbą leukocytów 125 000–300 000/mm³, prawidłowym stężeniem glukozy i ujemnymi posiewami. Niewielkie lub umiarkowane zwiększenie aktywności aminotransferaz lub gamma-glutamylotranspeptydazy występuje u 40–60% chorych, a niewielka hiperbilirubinemia u 10%. Hipoalbuminemia jest częsta i wiąże się z cięższym i dłuższym przebiegiem ostrej fazy. W badaniu ogólnym moczu ropomocz stwierdza się nawet u 80% dzieci. Spośród dzieci, u których wykonano nakłucie lędźwiowe, 30% ma pleocytozę z przewagą komórek jednojądrzastych, prawidłowe stężenie glukozy i zwykle prawidłowe stężenie białka.",
+   "en": "Leukocytosis is typical during the acute phase of this disease with predominance of immature and mature granulocytes. Anemia occurs commonly and is normochromic normocytic: it resolves with the resolution of inflammation. Elevation of acute-phase reactants as ESR and CRP is frequent, but sometimes they are only slightly increased. Moreover, ESR is elevated by IVIG therapy, and therefore, a decreased ESR during follow-up should not be used to assess response to treatment with IVIG. Thrombocytosis is characteristic in the second week of the disease, peaking in the third week and normalizing by 4 to 6 weeks after onset in most cases; thrombocytopenia is rare, but may occur in the first 1 to 2 weeks of illness: thrombocytopenia can be a sign of disseminated intravascular coagulation and is a risk factor for the development of coronary artery abnormalities. In patients with arthritis, arthrocentesis typically yields purulent-appearing fluid with a white blood cell count of 125,000 to 300,000 per mm^3^, a normal glucose level and negative culture tests. Mild to moderate elevations in serum transaminases or gamma-glutamyl transpeptidase occur in 40 to 60% of patients, and mild hyperbilirubinemia occurs in 10%. Hypoalbuminemia is common and associated with more severe and more prolonged acute disease. Urinalysis may show pyuria in up to 80% of children. In children who undergo lumbar puncture, 30% demonstrate pleiocytosis with a mononuclear cell predominance, normal glucose levels and generally normal protein levels."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie 5 (V – B):** Wyniki badań laboratoryjnych w KD są nieswoiste i mogą jedynie wspierać rozpoznanie u chorych z objawami sugerującymi KD.",
+   "en": "Recommendation 5 (V - B): Laboratory data are nonspecific in KD and can only support diagnosis in patients with suggestive clinical features."
+  },
+  {
+   "t": "more",
+   "title": "Dyslipidemia i stan prozakrzepowy w KD",
+   "sum": "W ostrej fazie KD zmniejsza się cholesterol całkowity, zwłaszcza HDL, a rosną triglicerydy; zmiany mogą się utrzymywać do 3 lat. Wpływ na ryzyko sercowo-naczyniowe jest niejasny – część badań wykazała u młodych dorosłych po KD mniejszą elastyczność i nieprawidłową grubość kompleksu błony wewnętrznej i środkowej tętnic szyjnych, kolejne tego nie potwierdziły; zaburzenia lipidowe silniej wiążą się z obecnością CAA. \n\nReaktywne formy tlenu i azotu (RONS) tworzą stan prooksydacyjny krwi, który zaburza homeostazę erytrocytów i płytek i sprzyja powikłaniom zakrzepowym oraz ogniskowemu uszkodzeniu śródbłonka; w ostrej fazie RONS są zwiększone, a ich wychwytywanie osłabione. Nadpłytkowość może wynikać z zaburzonej śmierci płytek (badania z aneksyną V), co może się wiązać ze skłonnością do uszkodzenia tętnic wieńcowych.",
+   "min": 2,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "Dyslipidemia i ryzyko miażdżycy u chorych na chorobę Kawasaki",
+     "en": "Dyslipidemia and risk of atherogenesis in patients with Kawasaki disease"
+    },
+    {
+     "t": "p",
+     "pl": "Faza ostra KD może przebiegać z zaburzeniami gospodarki lipidowej, które prowadzą do zmniejszenia stężenia cholesterolu całkowitego, zwłaszcza HDL, i zwiększenia stężenia triglicerydów. Według niektórych badań te zaburzenia mogą się utrzymywać do 3 lat od rozpoznania KD. Wpływ dyslipidemii na ryzyko sercowo-naczyniowe nie jest w pełni jasny: niektóre badania wykazały u młodych dorosłych po KD wczesne ultrasonograficzne cechy zmniejszonej elastyczności i nieprawidłowej grubości kompleksu błony wewnętrznej i środkowej tętnic szyjnych, ale kolejne badania tego nie potwierdziły. Obecność CAA wydaje się silniej związana z zaburzeniami lipidowymi, natomiast u chorych bez CAA ta zależność pozostaje sporna.",
+     "en": "A disrupted lipid metabolism may characterize the acute phase of KD, and finally give a reduction of serum total cholesterol, particularly HDL, and increase of triglyceridemia. Some studies have reported that this altered lipid state might persist over a period of 3 years after KD diagnosis. The effect of dyslipidemia on the cardiovascular risk is not completely clear: while some studies proved early ultrasound signs of reduced elasticity and abnormal carotid intima-media thickness in young adults with history of KD, subsequent studies were not confirmatory. The presence of CAA seems also to correlate more significantly with lipid metabolism disorders, whereas this finding remains controversial in patients without CAA."
+    },
+    {
+     "t": "h3",
+     "pl": "Stan prozapalny i aktywność prozakrzepowa krwi obwodowej u chorych na chorobę Kawasaki",
+     "en": "Pro-inflammatory conditions and pro-coagulant activity of the peripheral blood in patients with Kawasaki disease"
+    },
+    {
+     "t": "p",
+     "pl": "Wiadomo, że powstawanie reaktywnych form tlenu i azotu w KD wywołuje ogólnoustrojowy stan prooksydacyjny krwi, który może zaburzać homeostazę erytrocytów i płytek krwi, sprzyjając kaskadzie powikłań prozakrzepowych i ogniskowemu uszkodzeniu śródbłonka. W szczególności zapalenie związane z ogólnoustrojowym stanem prooksydacyjnym może odgrywać kluczową rolę w patogenezie i postępie KD. Reaktywne formy tlenu i azotu (łącznie RONS) wywołują we krwi stan prooksydacyjny, który sprzyja stresowi oksydacyjnemu i nitracyjnemu oraz zaburzeniu równowagi redoks, co zmienia sygnalizację i czynność komórek. Pełna krew chorych na KD wykazuje zwiększone stężenia RONS, a zdolność ich wychwytywania może być w ostrej fazie KD istotnie zmniejszona. Wreszcie nadpłytkowość może wynikać z zaburzenia śmierci komórek, na co wskazują badania płytek aneksyno-V-dodatnich i aneksyno-V-ujemnych, a skłonność do uszkodzenia tętnic wieńcowych może się wiązać z zaburzoną homeostazą płytek.",
+     "en": "The formation of reactive oxygen and nitrogen species in KD is known to generate a systemic pro-oxidant status in the blood, which might lead to altered red blood cell and platelet homeostasis with propensity to develop a cascade of procoagulant complications and focal endothelial damage. Particularly, inflammation associated with systemic pro-oxidant state can play a key role in the pathogenesis and progression of KD. Reactive oxygen and nitrogen species (collectively called RONS) generate a pro-oxidant status in the blood that promote an oxidative and nitrative stress as well as a redox imbalance, leading to altered cell signaling and functions. Whole blood from patients with KD show increased levels of RONS, while scavenger activity of RONS might be significantly decreased during the acute phase of KD. Finally, thrombocytosis might result from a defect of cell death, as suggested by studies about annexin V positive and negative platelets, and the propensity to develop coronary damage may be associated with altered platelet homeostasis."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Echokardiografia",
+   "en": "Echocardiography"
+  },
+  {
+   "t": "p",
+   "pl": "Echokardiografię powinien wykonywać kardiolog doświadczony w badaniu dzieci, a uwidocznić należy: lewą tętnicę wieńcową, gałąź zstępującą, gałąź okalającą, gałąź przednią lewej tętnicy wieńcowej, prawą tętnicę wieńcową i gałąź zstępującą tylną. Wyraźne wzmocnienie echa wokół naczyń, brak fizjologicznego stopniowego zwężania się światła tętnic wieńcowych i niewielka ektazja – każde z osobna – nie wskazują na KD; można je jednak uznać za dodatni objaw echokardiograficzny sugerujący KD, gdy wszystkie trzy występują jednocześnie (opinia ekspertów). W fazie ostrej KD mogą występować zmiany czynności lewej komory, niewielka niedomykalność mitralna lub aortalna i płyn w osierdziu, ale nie należy ich uznawać za wystarczające do potwierdzenia KD. Zwężenia i zakrzepica mogą się pojawić w późniejszych fazach lub u starszych chorych, gdy tętnice wieńcowe trudniej uwidocznić w rutynowym badaniu USG. Echokardiografia obciążeniowa z podaniem leku (dobutaminy) jest obecnie szeroko stosowana w rozpoznawaniu i monitorowaniu wtórnej choroby niedokrwiennej serca u chorych na KD.",
+   "en": "Echocardiography should be performed by a cardiologist with experience in the pediatric age, and the coronary artery districts to visualize include left coronary artery, descending coronary artery, circumflex artery, left anterior artery, right coronary artery, and posterior descending coronary artery. The presence of marked perivascular brightness, the absence of the physiological gradual reduction of coronary artery caliber, and a mild ectasia, if isolated, are not indicative of KD; however, these findings could be considered a positive echocardiographic sign when they are all three simultaneously present (expert opinion) to suggest KD diagnosis. Changes in the left ventricular function, presence of mild mitral or aortic regurgitation, and pericardial effusion may be present in the KD acute phase, though they should not be considered sufficient for confirming KD diagnosis. Stenosis and thrombosis might appear in later phases and/or in older patients, when the coronary arteries are more difficult to see on routine ultrasound investigations. Stress echo with the administration of drugs (dobutamine) is now widely used for the diagnosis and follow-up of secondary ischemic heart disease in patients with KD."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie 6 (V – A):** Echokardiografia dwuwymiarowa i z kolorowym Dopplerem i/lub techniki towarzyszące (doppler tkankowy, echokardiografia trójwymiarowa) są podstawowymi metodami oceny serca u chorych na KD, ponieważ są nieinwazyjne, powtarzalne i cechują się zarówno dużą czułością, jak i dużą swoistością.",
+   "en": "Recommendation 6 (V - A): Bidimensional and color-Doppler echocardiography and/or associated techniques (tissue-Doppler imaging, 3D echocardiography imaging) are pivotal modalities to perform cardiac assessment of patients with KD, as they are non-invasive repeatable investigations, characterized by both high sensitivity and high specificity."
+  },
+  {
+   "t": "p",
+   "pl": "Kryteria rozpoznawania CAA związanych z KD określiło japońskie Ministerstwo Zdrowia na podstawie bezwzględnych wymiarów tętnic wieńcowych u chorych w różnych grupach wiekowych. Jednak u chorych, którzy nie spełniali tych kryteriów, opisywano większą częstość CAA w różnych fazach choroby w porównaniu z chorymi z jednorodnych i porównywalnych grup pod względem wieku i powierzchni ciała.",
+   "en": "Criteria for the recognition of KD-related CAA have been defined by the Japanese Ministry of Health, based on the absolute values ​​of coronary arteries size among patients of different age groups. However, in cases that did not meet these criteria it was reported an increased incidence of CAA at different phases of the disease, compared to patients belonging to homogeneous and comparable groups for age and body surface area."
+  },
+  {
+   "t": "p",
+   "pl": "Kilka lat temu wprowadzono pojęcie wskaźnika z (ang. _z-score_), by odnieść średnicę tętnicy wieńcowej do powierzchni ciała i mierzyć odchylenie od średniej w jednostkach odchylenia standardowego (SD, wskaźnik z) z użyciem swoistych siatek centylowych (www.parameterZ.com). Zaleca się to dla prawej tętnicy wieńcowej, gałęzi przedniej zstępującej i pnia lewej tętnicy wieńcowej, a także dla innych struktur naczyniowych, takich jak pierścień aortalny i aorta wstępująca. Wskaźnik z < 2,5 uznajemy za prawidłowy, a ≥ 2,5 za patologiczny, z cechami „ektazji” lub „tętniaka” zależnie od stwierdzonej morfologii. Ten system odchyleń standardowych należy stosować we wstępnym rozpoznawaniu CAA przy podejrzeniu KD, gdy selekcja może być „grubsza”, by nie przeoczyć chorych zagrożonych w najbliższej przyszłości; natomiast kryteria wymiarowe należy stosować w obserwacji chorych na KD, zwłaszcza jeśli stwierdzono miejscowe zmiany w tętnicach wieńcowych (zob. tabela 7).",
+   "en": "The concept of z-score was introduced several years ago to compare the coronary artery diameter to the body surface area and measure the standard deviation from the average in Z units (SD, z-score), using specific nomograms (www.parameterZ.com). This is recommended for the right coronary, left anterior descending, left main coronary arteries, and also for other vascular structures such as the aortic ring and ascending aorta. We define a z -score < 2.5 normal, viceversa pathological if ≥2.5, with features of “ectasia” or “aneurysm” depending on the morphological characteristics observed. This standard deviation system should be used in the initial diagnosis of CAA when there is a suspicion of KD, when the selection may be more “coarse” to avoid losing patients that may be at risk in the near future; conversely, size criteria should be used in the follow-up of KD patients, particularly if localized coronary artery injuries have been found (see Table 7)."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 7. Klasyfikacja tętniaków tętnic wieńcowych w ostrej fazie choroby Kawasaki i ich ciężkość",
+   "head": [
+    "Kategoria",
+    "Średnica wewnętrzna",
+    "U dzieci ≥ 5 lat",
+    "Wskaźnik z"
+   ],
+   "rows": [
+    [
+     "Poszerzenie",
+     "–",
+     "–",
+     "≥ 2,5 SD"
+    ],
+    [
+     "Mały tętniak (miejscowe poszerzenie)",
+     "≤ 4 mm",
+     "odcinek < 1,5 raza szerszy niż sąsiedni",
+     "≥ 2,5 do < 5"
+    ],
+    [
+     "Średni tętniak",
+     "> 4 i < 8 mm",
+     "odcinek 1,5–4 razy szerszy niż sąsiedni",
+     "≥ 5 do < 10"
+    ],
+    [
+     "Olbrzymi tętniak",
+     "≥ 8 mm",
+     "odcinek > 4 razy szerszy niż sąsiedni",
+     "≥ 10"
+    ]
+   ]
+  },
+  {
+   "t": "more",
+   "title": "Klasyfikacja ciężkości zmian wieńcowych (tabela 8)",
+   "sum": "Pięć grup ciężkości: I – bez poszerzenia; II – przemijające poszerzenie, ustępuje do 30 dni; III – regresja (zmiany w 30. dniu, ale ustępują w 1. roku); IV – tętniak utrzymujący się w koronarografii od 2. roku; V – zwężenia tętnic wieńcowych (a – bez cech niedokrwienia, b – z cechami niedokrwienia).",
+   "min": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Ciężkość choroby Kawasaki klasyfikuje się w 5 stopniach na podstawie echokardiografii i selektywnej koronarografii lub innych metod (zob. tabela 8).",
+     "en": "The severity of Kawasaki disease is classified into the following 5 grades on the basis of findings of echocardiography and selective coronary angiography or other methods (see Table 8)."
+    },
+    {
+     "t": "table",
+     "cap": "Tabela 8. Klasyfikacja ciężkości zmian w tętnicach wieńcowych w chorobie Kawasaki",
+     "head": [
+      "Grupa",
+      "Opis"
+     ],
+     "rows": [
+      [
+       "I. Bez poszerzenia tętnic wieńcowych",
+       "chorzy bez poszerzenia tętnic wieńcowych, także w fazie ostrej"
+      ],
+      [
+       "II. Przemijające poszerzenie w fazie ostrej",
+       "chorzy z niewielkim i przemijającym poszerzeniem, które zwykle ustępuje w ciągu 30 dni od początku choroby"
+      ],
+      [
+       "III. Regresja",
+       "chorzy, u których w 30. dniu od początku nadal stwierdza się tętniaki spełniające kryteria poszerzenia lub cięższe zmiany, mimo całkowitego ustąpienia zmian w obu układach tętnic wieńcowych w pierwszym roku od początku choroby, i którzy nie spełniają kryteriów grupy V"
+      ],
+      [
+       "IV. Utrzymujący się tętniak",
+       "chorzy, u których w koronarografii w drugim roku lub później stwierdza się jedno- lub obustronne tętniaki i którzy nie spełniają kryteriów grupy V"
+      ],
+      [
+       "V. Zwężenia tętnic wieńcowych",
+       "chorzy ze zwężeniami widocznymi w koronarografii: (a) bez cech niedokrwienia w badaniach laboratoryjnych i innych; (b) z cechami niedokrwienia w badaniach laboratoryjnych i innych"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Nawet u 80% chorych z istotnym poszerzeniem lub tętniakami w późniejszych badaniach echokardiograficznych pewną nieprawidłowość widać już w pierwszym badaniu, wykonanym w pierwszych 10 dniach choroby. Największa część chorych ze zmianami w tętnicach wieńcowych ma jedynie poszerzenie, tj. wymiary światła poza zakresem normy, ale z maksymalnym wskaźnikiem z < 2,5. W większości przypadków poszerzenie ustępuje w ciągu 4–8 tygodni.",
+   "en": "In up to 80% of patients with significant dilation or aneurysms at later echocardiograms some abnormality is evident on the initial echocardiogram obtained in the first 10 days of illness. The largest proportion of patients with coronary artery abnormalities will have dilation only, characterized by luminal measurements outside the normal range, but with a maximal z-score < 2.5. Dilation resolves within 4 to 8 weeks in most cases.."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie 7 (VI – B):** Echokardiografię trzeba wykonać u wszystkich chorych z rozpoznaniem KD, a w przypadkach niepowikłanych powtórzyć po 2, 4 i 8 tygodniach od początku KD, ponieważ CAA mogą się ujawnić w kolejnych tygodniach po rozpoznaniu.",
+   "en": "Recommendation 7 (VI - B): Echocardiogram must be performed in all patients with a diagnosis of KD; then after 2, 4, and 8 weeks since KD onset in the uncomplicated cases, as CAA can be detected in the subsequent weeks after diagnosis."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie 8 (VI – A):** Chorzy na KD z utrzymującą się gorączką, nieodpowiadający na leczenie, z CAA, upośledzoną czynnością lewej komory, niewielką/umiarkowaną niedomykalnością mitralną lub istotnym płynem w osierdziu wymagają częstszych kontroli echokardiograficznych (co najmniej dwa razy w tygodniu).",
+   "en": "Recommendation 8 (VI - A): Persistently febrile non-responders KD patients with CAA, impaired left ventricular function, mild/moderate mitral regurgitation or significant pericardial effusion need a more frequent echocardiogram check-up (at least twice per week)."
+  },
+  {
+   "t": "more",
+   "title": "Echokardiografia – uwagi uzupełniające",
+   "sum": "Autorzy powtarzają: wzmocnienie echa wokół naczyń, brak stopniowego zwężania się tętnic i niewielka ektazja osobno nie wskazują na KD, razem – tak (opinia ekspertów); zmiany czynności lewej komory, niewielka niedomykalność i płyn w osierdziu nie wystarczają do rozpoznania (występują też w innych chorobach zapalnych). Zapalenie osierdzia, niedomykalność mitralna, upośledzona czynność skurczowa i pośrednie cechy zapalenia mogą zapowiadać (często nietrwałe) zmiany w tętnicach wieńcowych. Czułość i swoistość echa w wykrywaniu zwężeń i skrzeplin są niepewne – zmiany te pojawiają się później i u starszych dzieci, gdy tętnice trudniej uwidocznić.",
+   "min": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Wyraźne wzmocnienie echa wokół naczyń, brak fizjologicznego stopniowego zwężania się światła tętnic wieńcowych i niewielka ektazja – każde z osobna – nie wskazują na KD. Można je uznać za dodatni objaw echokardiograficzny KD, gdy wszystkie trzy występują jednocześnie (opinia ekspertów). Zmiany czynności lewej komory, niewielka niedomykalność mitralna lub aortalna i płyn w osierdziu mogą występować w ostrych stadiach KD, ale nie należy ich uznawać za wystarczające do rozpoznania, bo mogą występować także w innych chorobach zapalnych.",
+     "en": "The presence of marked perivascular brightness, the absence of the physiological gradual reduction of coronary artery caliber and mild ectasia, if isolated, are not indicative of KD. These findings could be considered a positive echocardiographic KD sign when they are all three simultaneously present (expert opinion). Changes in left ventricular function, presence of mild mitral or aortic regurgitation, pericardial effusion may be present in the KD acute stages but should not be considered sufficient for the diagnosis, as they can also be found in other inflammatory disease."
+    },
+    {
+     "t": "p",
+     "pl": "Ponadto zapalenie osierdzia, niedomykalność mitralna, upośledzenie czynności skurczowej i pośrednie cechy zapalenia mogą zapowiadać zmiany w tętnicach wieńcowych, które mogą być nietrwałe. W rzeczywistości czułość i swoistość echokardiografii w rozpoznawaniu zwężeń i skrzeplin nie są dobrze określone.",
+     "en": "Moreover, pericarditis, mitral insufficiency, impairment of systolic function, indirect signs of inflammation, can be predictive of coronary lesions, which could be non permanent. Actually echocardiographic sensibility and specificity is not so clear in diagnosis of stenosis and thrombi."
+    },
+    {
+     "t": "p",
+     "pl": "Zmiany te pojawiają się zwykle w późniejszych fazach i u starszych chorych, gdy układ tętnic wieńcowych trudniej uwidocznić.",
+     "en": "These lesions appear usually in later phases and in older patients, when coronary arteries system is more difficult to see."
+    }
+   ]
+  },
+  {
+   "t": "more",
+   "title": "TK i MR serca (zalecenia 9–10)",
+   "sum": "Echo – metoda z wyboru do 6. tygodnia; angio-TK/angio-MR do dokładnej oceny ryzyka (ograniczenia TK: promieniowanie, znieczulenie, beta-adrenolityk, kontrast; DSCT – mała dawka, lepiej widzi obwodowe CAA; MR 1,5 T, gadolin 0,1 mmol/kg; speckle-tracking – subkliniczne zaburzenia czynności). **Zalecenie 9 (VI – C):** TK (najlepiej DSCT) – potwierdzenie CAA, CAA obwodowe, średnica i kształt, zakrzepica/niedrożność, inne tętniaki, niedokrwienie; później kontrola po stentach. **Zalecenie 10 (VI – C):** angio-MR u dzieci > 8 lat – CAA, inne tętniaki, czynność komór, blizna; później niedokrwienie w próbie z adenozyną.",
+   "min": 4,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Echokardiografia pozostaje metodą z wyboru w wykrywaniu CAA w ostrej fazie KD – do 6 tygodni od początku choroby. Jednak do dokładnej stratyfikacji ryzyka przez ocenę układu naczyniowego, zwłaszcza u rosnących dzieci, może być potrzebna angiografia tomografii komputerowej (TK) lub rezonansu magnetycznego (MR). Zaawansowanymi metodami obrazowania układu sercowo-naczyniowego do dokładniejszej oceny następstw KD są angio-TK i angio-MR. Wielorzędowa TK jest ugruntowanym narzędziem mniej inwazyjnej oceny układu sercowo-naczyniowego u dorosłych, ale jej stosowanie do badania tętnic wieńcowych u dzieci z KD jest wciąż ograniczone. Wynika to głównie z narażenia na promieniowanie, konieczności znieczulenia ogólnego, konieczności podania beta-adrenolityków (by uzyskać miarową czynność serca, najlepiej poniżej 65–70/min) i podania kontrastu. Dwuźródłowa TK (ang. _dual-source CT_, DSCT) zapewnia doskonałą jakość obrazów przy małych dawkach promieniowania w rozpoznawaniu CAA związanych z KD u niemowląt i dzieci. Ponadto DSCT przewyższa echokardiografię w wykrywaniu CAA w obwodowych odcinkach naczyń. Aparaty nowej generacji pozwalają na bardzo szybkie badanie TK ciała (poniżej 1 s), wykrywanie tętniaków centralnych i obwodowych oraz zmniejszają potrzebę znieczulenia ogólnego. Większość badań angio-MR w KD wykonano na aparatach 1,5 T w pełni wyposażonych do badań serca i z zapleczem do znieczulenia ogólnego, z użyciem pełnego protokołu obejmującego obrazowanie czynnościowe na wstrzymanym oddechu z bramkowaniem EKG (2D steady-state free precession), badanie z kontrastem do wykrywania w całym ciele centralnych i obwodowych poszerzeń tętniakowatych podczas dożylnego wlewu kontrastu (gadolin w dawce 0,1 mmol/kg masy ciała) albo obrazowanie perfuzji mięśnia sercowego w spoczynku i po obciążeniu farmakologicznym. Zaawansowane obrazowanie TK lub MR serca i naczyń może być uzasadnione u wybranych chorych jako pomoc w decyzjach terapeutycznych, ponieważ cewnikowanie serca w ostrej fazie KD wiąże się z większą częstością niepożądanych zdarzeń naczyniowych. Natomiast danych o czynności serca po ostrej fazie KD jest niewiele. Przy ocenie czynności skurczowej lewej komory w klasycznej echokardiografii można przeoczyć subkliniczne zaburzenia. Ostatnio echokardiografia z oceną odkształcenia (ang. _speckle-tracking_) okazuje się skutecznym narzędziem oceny globalnego odkształcenia podłużnego i okrężnego oraz deformacji mięśnia sercowego u chorych na KD, zwłaszcza w obserwacji średnio- i długoterminowej.",
+     "en": "Echocardiography remains the instrument of choice to identify CAA during the acute phase of KD up to the first 6 weeks after onset. However, computed tomography (CT) or magnetic resonance (MR) angiography can be required for an accurate risk stratification via evaluation of the vascular system, especially in growing children. Advanced cardiovascular imaging techniques for a more specific assessment of cardiovascular sequelae in KD are CT and MR angiography. Multi-slice CT is an established tool for a less-invasive assessment of the cardiovascular system in adults: the diffusion of such a technique for coronary artery studies in children with KD is still limited. This is mainly due to radiation exposure issues, need for general anesthesia, need for beta-blockers (to obtain regular heart rates ideally lower than 65–70 beats per minute), and enhancement contrast infusion. A dual-source CT (DSCT) provides excellent quality images and low radiation doses for diagnosing KD-related CAA in infants and children. Moreover, DSCT is superior to echocardiography in the detection of CAA located in the peripheral parts of vessels. New generation scanners enable a very rapid body CT scan (less than 1 s), permit central/peripheral aneurysm detection, and reduce the need for general anesthesia. The majority of magnetic resonance (MR) angiography studies on KD have been performed using 1.5 Tesla magnets fully equipped for cardiac investigation with a set up for general anesthetic support, using a comprehensive scan protocol which includes functional imaging with breath-hold, ECG-gated, 2D steady-state free precession, contrast-enhanced study for whole body detection of central and peripheral aneurysmal dilations during intravenous infusion of contrast (gadolinium at a dose of 0.1 mmol/kg of body weight), or myocardial perfusion imaging at rest and after pharmacological stress. Advanced imaging studies with cardiovascular CT or MR may be reasonable in selected patients to help in the management decisions, as cardiac catheterization in the acute phase of KD has been associated with a greater incidence of adverse vascular events. Conversely, there are limited data regarding cardiac function after the acute phase of KD. Subclinical dysfunctions may be missed when assessing left ventricular systolic function using conventional echocardiography. Recently, speckle-tracking echocardiography is emerging as an effective tool for determining global longitudinal and circumferential strain and myocardial deformation in patients with KD, especially in mid-long term follow-up."
+    },
+    {
+     "t": "p",
+     "pl": "**Zalecenie 9 (VI – C):** TK serca i naczyń, najlepiej aparatem DSCT, należy stosować u chorych na KD, by:",
+     "en": "Recommendation 9 (VI - C): Cardiovascular CT scan, ideally with a DSCT scanner, should be used in patients with KD to:"
+    },
+    {
+     "t": "ul",
+     "pl": [
+      "potwierdzić CAA (i wykluczyć wyniki fałszywie dodatnie wynikające z anomalii lub wariantów anatomicznych tętnic wieńcowych),",
+      "wykryć CAA w odcinkach środkowych i dystalnych (zwykle niewidoczne w rutynowej echokardiografii),",
+      "dokładniej określić średnicę i morfologię CAA,",
+      "wykryć zakrzepicę lub niedrożność tętnic wieńcowych,",
+      "ocenić inne tętniaki, centralne i obwodowe, w całym ciele,",
+      "wykazać niedokrwienie mięśnia sercowego lub ponownie ocenić średnicę i morfologię CAA i lepiej zaplanować ich leczenie."
+     ],
+     "en": [
+      "confirm CAA (and rule out false positive cases due to coronary artery anomalies or anatomical variants)",
+      "detect middle-distal CAA (not usually seen at routine echocardiograms)",
+      "more accurately define caliber and morphology of CAA",
+      "identify coronary artery thrombosis or occlusions",
+      "evaluate other aneurysms, both central or peripheral, in the entire body",
+      "reveal myocardial ischemia or reassess caliber and morphology of CAAs and better define their treatment."
+     ]
+    },
+    {
+     "t": "p",
+     "pl": "W dalszej obserwacji TK serca i naczyń można stosować do kontroli wyników wcześniejszego leczenia tętnic wieńcowych (np. po wszczepieniu stentu) (szczegóły w części II).",
+     "en": "Cardiovascular CT scan in the further follow-up phases can be used to monitor the results of previously treated coronary arteries (e.g., after stenting) (see Part II for details)."
+    },
+    {
+     "t": "p",
+     "pl": "**Zalecenie 10 (VI – C):** Angio-MR serca i naczyń należy stosować u chorych na KD powyżej 8. roku życia, by:",
+     "en": "Recommendation 10 (VI - C): Cardiovascular MR angiography should be used in patients over 8 years with KD to:"
+    },
+    {
+     "t": "ul",
+     "pl": [
+      "potwierdzić CAA (i wykluczyć wyniki fałszywie dodatnie wynikające z anomalii lub wariantów anatomicznych tętnic wieńcowych),",
+      "wykryć inne poszerzenia tętniakowate, centralne lub obwodowe, w układzie naczyniowym,",
+      "ocenić globalną i odcinkową czynność skurczową obu komór,",
+      "uwidocznić bliznę w mięśniu sercowym w badaniu z kontrastem i zobrazować ogólną anatomię tętnic wieńcowych."
+     ],
+     "en": [
+      "confirm CAA (and rule out false positive cases due to coronary artery anomalies or anatomical variants).",
+      "identify other aneurysmal dilations, either central or peripheral, in the vascular system.",
+      "assess biventricular global/regional systolic function.",
+      "depict any myocardial scar with contrast-enhancement and visualize gross coronary artery anatomy."
+     ]
+    },
+    {
+     "t": "p",
+     "pl": "W dalszej obserwacji angio-MR serca i naczyń można stosować do wykrywania obszarów niedokrwienia indukowanego obciążeniem farmakologicznym (np. badanie perfuzji z obciążeniem adenozyną) (szczegóły w części II).",
+     "en": "In the further follow-up phases cardiovascular MR angiography can be used to detect areas of inducible myocardial ischemia during pharmacological stress (e.g., adenosine stress perfusion test) (see Part II for details)."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Leczenie choroby Kawasaki",
+   "en": "Treatment of Kawasaki disease"
+  },
+  {
+   "t": "p",
+   "pl": "W tej pierwszej części wytycznych omówione zostanie wyłącznie leczenie fazy ostrej.",
+   "en": "In this first part of the Guidelines the only treatment of the acute phase will be discussed."
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie ostrej fazy choroby Kawasaki",
+   "en": "Treatment of the acute phase of Kawasaki disease"
+  },
+  {
+   "t": "p",
+   "pl": "Głównym celem leczenia w ostrej fazie KD jest wyhamowanie reakcji zapalnej i zminimalizowanie ryzyka powstania CAA. Liczne dane o podawaniu dożylnych immunoglobulin (IVIG) jako początkowego leczenia „pierwszego rzutu” u dzieci z KD potwierdziły skuteczność i bezpieczeństwo tej terapii. Od wprowadzenia IVIG na początku lat 80. ogólna częstość CAA stopniowo się zmniejsza. IVIG należy rozpocząć przed 7. dniem choroby: badania histologiczne wykazały, że zapalenie tętnic w KD rozwija się typowo około 8.–9. dnia od początku choroby. W ok. 80% przypadków gorączka ustępuje w ciągu 48 h od wlewu IVIG. Utrzymywanie się lub nawrót gorączki po 48 h od pierwszego podania IVIG oznacza KD oporną na IVIG (ok. 15–20% chorych). Obecnie nadal nie ma skutecznego i powszechnie przyjętego leczenia tych chorych, dlatego leczenie w tych trudnych przypadkach trzeba dobierać indywidualnie. Ponadto nie ma powszechnie przyjętego systemu oceny ciężkości KD ani możliwości dostosowania leczenia: zaproponowano wiele skal punktowych, ale w populacjach zachodnich wykazały one mniejszą czułość niż w populacji japońskiej.",
+   "en": "The main goal of treatment in the acute phase of KD is suppressing the inflammatory reaction and minimizing the risk of developing CAA. A host of data about the administration of intravenous immunoglobulin (IVIG) as initial “first-line” treatment in children with KD has confirmed the efficacy and safety of this therapy. In fact, following IVIG introduction since the early 1980s, the overall incidence of CAA is gradually decreased. IVIG should be started before the 7th day of illness: in fact, histological studies have shown that KD arteritis typically develops around the 8-9th day after disease onset. In about 80% of cases, defervescence occurs within 48 h after IVIG infusion.A persistent or reoccurring fever after 48 h since a first administration of IVIG configures the framework of IVIG-resistant KD (approximately 15–20% of patients). Nowadays there is no still effective and universally accepted treatment for these patients, and therefore treatment of these challenging patients will have to be cut out ad hoc. In addition, there is no universally accepted classification system for evaluating the severity of KD or possibility to modulate therapy: many scoring systems have been proposed, but they have shown little sensitivity in the Western populations than in Japanese one."
+  },
+  {
+   "t": "p",
+   "pl": "Początkowe leczenie ostrej fazy KD obejmuje skojarzenie IVIG i kwasu acetylosalicylowego (ASA, aspiryna).",
+   "en": "The initial treatment of KD acute phase includes the combined use of IVIG and aspirin (acetylsalicylic acid, ASA)."
+  },
+  {
+   "t": "h3",
+   "pl": "Dożylne immunoglobuliny (IVIG)",
+   "en": "Intravenous immunoglobulin (IVIG)"
+  },
+  {
+   "t": "p",
+   "pl": "IVIG w dużej dawce to najskuteczniejsze leczenie przeciwzapalne zmniejszające ryzyko CAA u chorych na KD, co potwierdził przegląd systematyczny Cochrane. IVIG są otrzymywane z osocza ludzkiego i przed podaniem wymagają świadomej zgody.",
+   "en": "High-dose IVIG is the most effective anti-inflammatory treatment to reduce the risk of CAA in patients with KD, as confirmed by a systematic Cochrane review. IVIG is derived from human plasma and requires an informed consent before use."
+  },
+  {
+   "t": "p",
+   "pl": "Ponieważ przyczyny KD są nieznane, mechanizmy działania IVIG pozostają hipotetyczne. Zakłada się głównie działanie przeciwzapalne, zależne od receptora Fc, limfocytów B i T oraz komórek dendrytycznych.",
+   "en": "Since KD causes are unknown, the mechanisms of action of IVIG remain speculative. The hypothesized action mechanisms mainly are anti-inflammatory and mediated by the Fc receptor, B and T cells, and dendritic cells."
+  },
+  {
+   "t": "p",
+   "pl": "IVIG są wskazane w ostrej fazie typowej, niepełnej i nietypowej KD; nie należy ich podawać, jeśli gorączka ustąpiła samoistnie, nie stwierdza się CAA lub wskaźniki zapalenia (OB i CRP) są w normie.",
+   "en": "IVIG is indicated in the acute phase of typical, incomplete and atypical KD; IVIG should not be administered if fever spontaneously disappears, if CAA are not shown, or if inflammatory markers (ESR and CRP) are within normal limits."
+  },
+  {
+   "t": "p",
+   "pl": "Dawka 2 g/kg masy ciała w jednym wlewie istotnie zmniejsza częstość CAA i hamuje zarówno zapalenie, jak i gorączkę. Szybkość wlewu nieco się różni dla poszczególnych preparatów; w Ameryce Północnej IVIG podaje się zwykle w ciągu 12 h, a w Japonii w ciągu 24 h. Obecnie nie widać różnic w skuteczności między preparatami różnych producentów. W ciągu pierwszych 30–60 min konieczne są ścisłe monitorowanie i wolniejszy wlew, by zmniejszyć ryzyko anafilaksji. Gorączka lub dalszy wzrost temperatury w czasie podawania IVIG nie są przeciwwskazaniem i nie należy przerywać wlewu. IVIG należy rozpocząć w ciągu 7 dni od początku KD, by szybko zmniejszyć zapalenie, ponieważ w 8.–9. dniu mogą się pojawić CAA. W jednym badaniu porównano chorych leczonych IVIG do 5. dnia choroby z otrzymującymi IVIG między 6. a 9. dniem: grupy nie różniły się częstością oporności na leczenie ani liczbą dni hospitalizacji, ale po roku u leczonych wcześniej rzadziej występowała choroba tętnic wieńcowych. Trzeba też pamiętać, że KD wchodzi w różnicowanie z wieloma chorobami, więc leczenie przypadków podejrzanych przed 5. dniem gorączki może objąć chorych z innym rozpoznaniem. Ponadto IVIG są drogie i mogą wywoływać działania niepożądane – rzadkie, ale nawet ciężkie. Leczenie przed 5. dniem gorączki należy zarezerwować dla wyjątkowych przypadków jednoznacznego rozpoznania KD.",
+   "en": "A dose of 2 g/kg of body weight in a single infusion significantly reduces the incidence of CAA, and is able to suppress both inflammation and fever. The rate of infusion of IVIG varies slightly for different products, though IVIG is usually administered in 12 h in North America and in 24 h in Japan. Currently there is no apparent difference for efficacy among different brands of IVIG.Close monitoring and reduced rate of infusion are necessary during the first 30–60 min in order to reduce the risk of anaphylaxis. During the administration of IVIG, presence of fever or a further rise in temperature do not contraindicate the administration which should not be withdrawn. IVIG should be started within 7 days since KD onset to rapidly reduce inflammation, as in the 8-9th day CAA might appear. One study compared patients treated with IVIG within the 5th day of illness with those who received IVIG between the 6th and 9th day: the groups did not differ in the incidence of resistance to therapy or number of days of hospitalization, though 1 year later those who received IVIG earlier had a lower incidence of coronary artery disease. In addition, we must consider that KD enters a differential diagnosis with many diseases, therefore treatment of suspected cases before the 5th day of fever could intercept patients with other diagnoses. Furthermore, the administration of IVIG is expensive and might be related to even severe, although infrequent, side effects. Treatment before the 5th day of fever should be reserved to exceptional cases of unequivocal diagnosis of KD."
+  },
+  {
+   "t": "p",
+   "pl": "IVIG są dość bezpieczne i obecnie stanowią najskuteczniejsze leczenie KD.",
+   "en": "IVIG is quite safe and, at present, are the most effective therapy in KD."
+  },
+  {
+   "t": "more",
+   "title": "Bezpieczeństwo IVIG – szczegóły",
+   "sum": "Krew dawców bada się na HBsAg, anty-HCV, anty-HIV-1/2, anty-HTLV-1 oraz materiał genetyczny HIV, HBV, HCV, HAV i parwowirusa B19; nie opisano zakażeń przeniesionych przez IVIG. Rzadkie działania niepożądane: dreszcze, niedociśnienie, anafilaksja, aseptyczne zapalenie opon, niedokrwistość hemolityczna, nieprawidłowe próby wątrobowe, żółtaczka, ostra niewydolność nerek, małopłytkowość, obrzęk płuc. Monitorować zwłaszcza na początku wlewu i przy zwiększaniu szybkości; unikać nagłego zwiększenia objętości krwi (ryzyko niewydolności serca). Ostrożnie przy niedoborze IgA (reakcje alergiczne), uszkodzeniu nerek oraz chorobach serca i naczyń mózgowych (zawał, udar).",
+   "min": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Oddaną krew starannie bada się, by potwierdzić brak HBsAg, przeciwciał anty-HCV, anty-HIV-1/2 i anty-HTLV-1 oraz brak kwasów nukleinowych HIV, wirusa zapalenia wątroby typu B, C i A oraz parwowirusa B19. Przy obecnych procesach produkcji nie można ze 100-procentową pewnością stwierdzić braku wirusów, ale nie opisano zakażeń wirusowych spowodowanych wlewem IVIG. Działania niepożądane są więc rzadkie; należą do nich dreszcze, niedociśnienie, reakcje anafilaktyczne, aseptyczne zapalenie opon mózgowo-rdzeniowych, niedokrwistość hemolityczna, nieprawidłowe wyniki prób wątrobowych, żółtaczka, ostra niewydolność nerek, małopłytkowość i obrzęk płuc. Chorych trzeba ściśle monitorować, zwłaszcza zaraz po rozpoczęciu wlewu IVIG i przy zwiększaniu jego szybkości. Może też wystąpić zaburzenie czynności serca lub ostra niewydolność serca, dlatego trzeba zapobiegać nagłemu zwiększeniu objętości krwi krążącej. Stosując IVIG, należy brać pod uwagę reakcje alergiczne na IVIG u chorych z niedoborem IgA, ryzyko dalszego pogorszenia czynności nerek u chorych z wcześniejszym uszkodzeniem nerek oraz zdarzenia zakrzepowo-zatorowe, takie jak udar niedokrwienny mózgu lub zawał serca, u chorych z przebytym lub obecnym uszkodzeniem układu sercowo-naczyniowego lub mózgu.",
+     "en": "The donated blood is carefully screened to confirm the absence of HBsAg, anti-HCV antibodies, anti-HIV-1/2 and anti-HTLV-1 antibodies, and to verify the absence of nucleic acid from HIV, hepatitis B virus, hepatitis C virus, hepatitis A virus, and human parvovirus B19. Using the existing pharmaceutical production processes, the absence of viruses cannot be determined with 100% certainty, but there have been no reports of viral infections caused by IVIG infusion. Therefore, side effects are rare, and include chills, hypotension, anaphylactic reactions, aseptic meningitis, hemolytic anemia, abnormal liver function tests, jaundice, acute renal failure, thrombocytopenia, and pulmonary edema. Patients should be closely monitored, particularly immediately after the start of IVIG infusion and when increasing the infusion rate. Patients may also develop cardiac dysfunction or acute heart failure, and therefore it is necessary to prevent a sudden increase of circulating blood volume. When using IVIG, it is necessary to consider allergic reactions in response to IVIG in patients with IgA deficiency, the risk of a further deterioration of renal function in patients with a previous kidney damage, thromboembolic events such as cerebral infarction or myocardial infarction in patients with previous or present cardiovascular or cerebral damage."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie 11 (I – A):** IVIG trzeba podać w dawce 2 g/kg masy ciała w jednym wlewie w ciągu pierwszych 7 dni choroby, a w każdym razie do 10. dnia. Wlew powinien trwać 12 h, jeśli czynność serca jest prawidłowa, albo 16–24 h u chorych z niewydolnością serca.",
+   "en": "Recommendation 11 (I - A): IVIG must be administered at dose 2 g/kg of body weight in a single infusion, within the first 7th day of illness, anyway within the 10th day. Administration should be performed in 12 h if patient’s cardiac function is normal, or in 16–24 h for patients displaying cardiac failure."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie 12 (V – B):** IVIG należy podać także dzieciom zgłaszającym się po 10. dniu choroby, jeśli:",
+   "en": "Recommendation 12 (V- B): IVIG should also be administered to children presenting after the 10th day of illness in case of:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "utrzymuje się gorączka,",
+    "gorączki już nie ma, ale są tętniaki i trwa zapalenie układowe, na co wskazuje zwiększone stężenie CRP."
+   ],
+   "en": [
+    "persistent fever",
+    "no more fever but aneurysms and ongoing systemic inflammation, as shown by elevation of CRP."
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Kwas acetylosalicylowy (ASA, aspiryna)",
+   "en": "Aspirin (acetylsalicylic acid, ASA)"
+  },
+  {
+   "t": "p",
+   "pl": "Mechanizm działania aspiryny zależy od dawki: średnie i duże dawki stosuje się ze względu na działanie przeciwzapalne w ostrej, gorączkowej fazie KD, a mniejsze – ze względu na działanie przeciwpłytkowe w fazie podostrej, gdy ryzyko CAA jest większe.",
+   "en": "The mechanism of action of aspirin differs according to the dosage: medium-high dosages are used for the anti-inflammatory effect in the acute febrile phase of KD, while lower dosages are used for the antiplatelet effect in the subacute phase, when the risk of CAA is higher."
+  },
+  {
+   "t": "p",
+   "pl": "ASA hamuje syntezę prostaglandyny E2 z kwasu arachidonowego, dzięki czemu działa przeciwzapalnie, a także hamuje agregację płytek, blokując syntezę tromboksanu A2 przez cyklooksygenazę.",
+   "en": "ASA blocks the synthesis of prostaglandin E2 from arachidonic acid, thereby exerts its anti-inflammatory effect, but also inhibits platelet aggregation by blocking the synthesis of thromboxane A2 by cyclooxygenase."
+  },
+  {
+   "t": "p",
+   "pl": "ASA jest zalecany u wszystkich chorych na KD.",
+   "en": "ASA is approved for all patients with KD."
+  },
+  {
+   "t": "p",
+   "pl": "W skojarzeniu z IVIG w leczeniu początkowym przeciwzapalna dawka ASA wynosi od 80–100 mg/kg/d w USA do 30–50 mg/kg/d w Japonii, w czterech dawkach podzielonych. Następnie, 48 h po ustąpieniu gorączki, aspirynę można stosować w dawce przeciwpłytkowej: 3–5 mg/kg/d. U chorych na KD bez CAA leczenie trwa 6–8 tygodni. Natomiast u chorych z CAA leczenie przeciwpłytkowe kontynuuje się do ustąpienia zmian, a gdy się utrzymują – bezterminowo.",
+   "en": "Associated with IVIG in the initial treatment, ASA anti-inflammatory dosage varies from 80 to 100 mg/kg/day in the USA to 30–50 mg/kg/day in Japan, subdivided into four doses. Then, 48 h after defervescence, aspirin can be used at an antiplatelet dosage: 3–5 mg/kg/day. The duration of treatment is 6–8 weeks in KD patients without CAA. However, in patients with CAA, antiplatelet therapy is continued until resolution of the lesions or indefinitely in case of persistence."
+  },
+  {
+   "t": "p",
+   "pl": "Wiele badań nie wykazało, by przeciwzapalne działanie aspiryny zmniejszało powstawanie CAA; ponadto nowsze badania sugerują, by w ostrej fazie KD od razu zaczynać od dawki przeciwpłytkowej, z uwagi na prozakrzepowy stan płytek w KD.",
+   "en": "Many studies do not demonstrate that the anti-inflammatory effect of aspirin reduces the development of CAA; furthermore, recent studies suggest to start immediately with an antiplatelet dosage in the acute phase of KD, in consideration of the procoagulant state of platelets in KD."
+  },
+  {
+   "t": "p",
+   "pl": "Stosowanie ASA w średnich i dużych dawkach może się wiązać z ryzykiem krwawienia, astmy, niewydolności wątroby, owrzodzeń przewodu pokarmowego, pokrzywki, wysypki, niewydolności nerek i utraty apetytu. Niewydolność wątroby jest częsta, dlatego oznaczanie aktywności aminotransferaz jest obowiązkowe; w razie nieprawidłowości trzeba zmniejszyć dawkę ASA lub przerwać leczenie. W przypadku ospy wietrznej i grypy należy brać pod uwagę możliwość zespołu Reye’a; przy małych dawkach ASA zespół ten występuje rzadko.",
+   "en": "The use of ASA at medium-high dosage can be associated with risk of hemorrhage, asthma, liver failure, gastrointestinal ulcers, hives, rash, kidney failure, and loss of appetite. Liver failure is frequent, therefore assessment of transaminase level is mandatory; in case of changes it is necessary to reduce ASA dosage or stop treatment. In case of chickenpox (varicella) and flu the possibility of Reye’s syndrome should be considered, while at low dosage of ASA the occurrence of this syndrome is rare."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie 13 (I – A):** W ostrej fazie KD ASA trzeba podawać w dawce dobowej 30–50 mg/kg w 4 dawkach podzielonych do 48 h po ustąpieniu gorączki.",
+   "en": "Recommendation 13 (I - A): In the KD acute phase ASA must be administered at a daily dosage of 30–50 mg/kg divided into 4 doses until 48 h after disappearance of fever."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie 14 (I – A):** Po odstawieniu dużej dawki ASA trzeba rozpocząć ASA w małej dawce (3–5 mg/kg/d).",
+   "en": "Recommendation 14 (I- A): When high-dose ASA is discontinued, low-dose ASA (3-to-5 mg/kg per day) must be started."
+  },
+  {
+   "t": "p",
+   "pl": "W piśmiennictwie trwa dyskusja o odstawianiu aspiryny w zależności od wielkości CAA.",
+   "en": "In the medical literature there is an ongoing debate about discontinuation of aspirin depending on the size of CAA."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie 15 (V – B):** U chorych bez CAA małą dawkę ASA należy odstawić 8 tygodni od początku KD. U dzieci, u których powstały CAA, małą dawkę ASA można kontynuować do ustąpienia zmian naczyniowych, a gdy się utrzymują – bezterminowo.",
+   "en": "Recommendation 15 (V - B): In patients without CAA low-dose ASA is to be discontinued 8 weeks after KD onset. In children who develop CAA low-dose ASA may be continued until the resolution of vascular lesions or indefinitely in case of its persistence."
+  },
+  {
+   "t": "p",
+   "pl": "Ustalenie, którzy chorzy na KD nie odpowiedzą na IVIG, i przewidzenie, u których istnieje istotne ryzyko następstw kardiologicznych, to dwa zagadnienia o najwyższym priorytecie. Podjęto wiele prób, by jak najwcześniej wyodrębnić grupę chorych nieodpowiadających na IVIG i od początku KD zastosować bardziej agresywne leczenie: różne skale uwzględniały wiele czynników, takich jak wiek, płeć, czas trwania choroby, liczba leukocytów, hematokryt, liczba płytek, CRP, aminotransferazy, bilirubina całkowita, albumina i sód, ale żadna nie wykazała dużej czułości w populacjach rasy białej.",
+   "en": "Attempting to identify which KD patients should be unresponsive to treatment with IVIG or predicting the ones who might display a significant risk of developing cardiologic sequels are two issues of outstanding priority. Many efforts have been made to discriminate as soon as possible the cohort of IVIG nonresponder patients in order to undertake a more aggressive treatment since KD onset: different scores have considered multiple factors, such as patient’s age, sex, duration of disease, white blood cell count, hematocrit, platelet count, C-reactive protein, transaminases, total bilirubin, albumin, sodium, however none of them has shown high sensitivity in Caucasian populations."
+  },
+  {
+   "t": "p",
+   "pl": "Chorzy na KD z grupy dużego ryzyka to dzieci poniżej 12. miesiąca życia, z dużym stężeniem CRP, zwiększoną aktywnością aminotransferaz, hipoalbuminemią, ciężką niedokrwistością na początku choroby; mogą u nich wcześnie powstawać CAA, objawy zespołu aktywacji makrofagów lub wstrząs.",
+   "en": "High-risk KD patients are younger than 12 months, show elevated CRP, elevated aminotransferase level, hypoalbuminemia, severe anemia at disease onset and might display early development of CAA, signs of macrophage activation syndrome or shock."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie 16 (I – B):** Chorzy na KD z grupy dużego ryzyka powinni otrzymać leczenie początkowe IVIG + ASA + glikokortykosteroid (1 pulsu metyloprednizolonu dożylnie: 30 mg/kg/d w jednym podaniu albo prednizon dożylnie: 2 mg/kg/d, następnie stopniowo zmniejszany doustnie).",
+   "en": "Recommendation 16 (I - B): High-risk KD patients should receive initial therapy with IVIG + ASA + corticosteroid (1 pulse of intravenous methylprednisolone: 30 mg/kg/day as a single administration or intravenous prednisone: 2 mg/kg/day, then tapered orally)."
+  },
+  {
+   "t": "h3",
+   "pl": "Szczepienia: możliwe interakcje z IVIG i ASA",
+   "en": "Vaccines: The potential interactions with IVIG and ASA"
+  },
+  {
+   "t": "more",
+   "title": "Szczepienia a IVIG i ASA – uzasadnienie",
+   "sum": "Szczepienia nie zwiększają ryzyka KD (VAERS; badanie 1 721 186 dzieci – w ciągu 42 dni po szczepieniu KD nawet rzadsza). IVIG nie przeszkadzają szczepionkom inaktywowanym, rotawirusowej, doustnej przeciw durowi, donosowej przeciw grypie, BCG i przeciw żółtej gorączce; przed MMR/V/MMRV – 10 miesięcy. Na ASA – szczepienie przeciw grypie (zespół Reye’a); przed szczepionką z V można zamienić ASA na klopidogrel (szczegóły w zaleceniu 21). Przed leczeniem biologicznym – 2 dawki MMR i ochrona przed ospą co najmniej miesiąc wcześniej.",
+   "min": 3,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Analiza przypadków KD zgłoszonych do amerykańskiego systemu zgłaszania niepożądanych zdarzeń poszczepiennych (VAERS) do 2007 r. wykazała, że zapadalność na tę chorobę u dzieci, które otrzymały wszystkie zarejestrowane szczepionki, była podobna lub nawet mniejsza od oczekiwanej na podstawie znanej epidemiologii KD we Włoszech. Przeciwnie – szczepienia wiążą się z rzadszym występowaniem KD co najmniej w ciągu 42 dni po szczepieniu, bez różnic między preparatami. Niedawne badanie obejmujące dane 1 721 186 dzieci w wieku 0–6 lat obserwowanych przez długi czas wykazało, że u chorych na KD szczepienia w ciągu 42 dni przed początkiem choroby występowały rzadziej niż w grupie kontrolnej nieszczepionej.",
+     "en": "The analysis of KD cases reported by the Vaccine Adverse Event Reporting System (VAERS) of USA up to 2007 showed that the incidence of this disease in children who received all registered vaccines was similar or even less than the incidence expected on the basis of the known epidemiology of KD in Italy. On the contrary, the administration of vaccines is associated with a lower frequency of occurrence of KD at least for the 42 days following vaccine administration without differences among the various preparations. A recent study, reporting data of 1.721.186 children between 0 and 6 years old, followed by a long period of time, shows that in KD patients the frequency of administration of vaccines in the 42 days preceding the onset of the syndrome was lower than controls non-vaccinated."
+    },
+    {
+     "t": "p",
+     "pl": "Leczenie KD za pomocą IVIG nie wpływa istotnie na żadne szczepionki inaktywowane, doustne szczepionki żywe atenuowane (przeciw rotawirusom, przeciw durowi brzusznemu), donosowe szczepionki żywe (przeciw grypie), szczepionkę BCG ani szczepionkę przeciw żółtej gorączce. Dlatego szczepionki te można podawać jednocześnie z IVIG albo w dowolnym czasie po podaniu IVIG w KD. Zwykle zaleca się odczekanie 10 miesięcy przed podaniem szczepionki przeciw odrze, śwince i różyczce (MMR), przeciw ospie wietrznej (V) oraz MMRV, ponieważ IVIG mogą zaburzać odpowiedź immunologiczną na antygeny MMR, V i MMRV, co może zmniejszać immunogenność.",
+     "en": "KD treatment with IVIG does not significantly interfere with all inactivated vaccines, oral attenuated live virus vaccines (rotavirus, typhoid vaccination), live virus nasal vaccines (flu), bacillus Calmette-Guérin (BCG) vaccine, and yellow fever vaccine. Consequently, these vaccines can be administered concurrently with the administration of IVIG or at any time after administration of IVIG in KD. It is usually recommended to wait 10 months before administration of vaccine against measles, mumps, rubella (MMR), varicella (V), and MMRV vaccines, as this could interfere with the immune response to MMR, V and MPRV antigens, which may result in a reduced immunogenicity."
+    },
+    {
+     "t": "p",
+     "pl": "U chorych na KD przyjmujących ASA szczepienie przeciw grypie jest zdecydowanie zalecane z powodu znanego związku zakażenia wirusem grypy z rozwojem zespołu Reye’a u dzieci i młodzieży leczonych salicylanami; z tego samego powodu dyskutuje się o szczepieniu przeciw ospie wietrznej dzieci z KD otrzymujących profilaktycznie ASA. Producenci szczepionek zawierających antygen V (jednoskładnikowych lub MMRV) podają w ulotce, że osoby przyjmujące salicylany powinny je odstawić na 6 tygodni po szczepieniu. Tego podejścia nie podziela wiele autorytetów naukowych z powodu braku danych wskazujących na rzeczywiste ryzyko szczepionki u tych chorych. Niektórzy eksperci proponują, by o szczepieniu przeciw ospie decydować na podstawie dokładnej oceny ryzyka szczepienia i ryzyka choroby u konkretnego chorego. Jeśli zdecyduje się zaszczepić szczepionką V lub MMRV dziecko z KD przyjmujące ASA, ASA można zastąpić klopidogrelem w dawce 1 mg/kg/d w jednej dawce (maksymalnie 75 mg/d u dzieci > 2 lat albo 0,2 mg/kg masy ciała u dzieci < 24 miesięcy). Szczepionkę V lub MMRV można podać 48 h po odstawieniu ASA, a ASA wznowić, odstawiając klopidogrel 6 tygodni po szczepieniu. Jeśli chory na KD wymaga leczenia biologicznego, należy liczyć się z możliwymi problemami ze zmniejszoną immunogennością i bezpieczeństwem szczepionek. Co do szczepionek żywych atenuowanych – choć w nielicznych dostępnych badaniach nie wykazano zdarzeń niepożądanych, uważa się, że ich bezpieczeństwo musi potwierdzić więcej badań; dlatego ważne jest, by chory otrzymał dwie dawki MMR i był odpowiednio chroniony także przed ospą wietrzną (jeśli jej nie przechorował) co najmniej 1 miesiąc przed rozpoczęciem leczenia biologicznego.",
+     "en": "In KD patients who are receiving ASA flu vaccination is strongly recommended for the known relationship between the influenza virus infection and the development of Reye’s syndrome in children and adolescents treated with salicylates; for the same reason it is discussed about the administration of V vaccine in children with KD on ASA prophylaxis. Pharmaceutical companies producing vaccines containing V (as a monovalent preparation or as MPRV formulation) indicate on the package that subjects who receive salicylates should discontinue these medications for 6 weeks following the administration of this vaccine. This attitude is not shared by several scientific authorities for the lack of data indicating an actual risk of the vaccine in these patients. Some experts suggest deciding whether or not to vaccinate against chickenpox based on an accurate assessment of the risk of vaccination and those of the disease in the individual patient. If you decide to vaccinate KD children on ASA with V or MPRV vaccines, ASA might be replaced by clopidogrel: its dosage is 1 mg/kg/day in a single dose (up to a maximum of 75 mg/day in children > 2 years, or 0.2 mg/kg of body weight in children < 24 months). Vaccination against V or MPRV could be given after 48 h of stopping ASA, and ASA should be restarted by suspending clopidogrel 6 weeks after vaccination. If a KD patient requires treatment with biologic drugs, it should be assumed that there may be problems of reduced immunogenicity and safety of vaccines. As for the live-virus attenuated vaccines, even if there is no evidence of adverse events in the few studies available, it is believed that further studies are needed to confirm their safety; therefore, it is important that the patient receives two doses of MMR vaccine and is adequately protected even against varicella in case of no history of a natural disease for at least 1 month before the start of biological drugs."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie 17 (III – A):** Ponieważ żadna szczepionka nie zwiększa ryzyka ponownego wystąpienia KD, chorych na KD należy szczepić.",
+   "en": "Recommendation 17 (III - A): As the administration of every type of vaccine does not increase the risk of reappearance of KD, vaccinations are to be administered in KD patients."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie 18 (V – A):** Wszystkie szczepionki inaktywowane oraz szczepionki przeciw rotawirusom, doustna przeciw durowi brzusznemu, donosowa przeciw grypie, BCG i przeciw żółtej gorączce można u chorych na KD podawać jednocześnie z IVIG albo w dowolnym czasie po podaniu IVIG.",
+   "en": "Recommendation 18 (V - A): All inactivated vaccines, rotavirus, oral typhoid, intranasal anti-flu, BCG vaccines and the vaccine against yellow fever may be administered concurrently with the administration of IVIG or at any time after administration of IVIG in KD patients."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie 19 (VI – B):** Szczepionki MMR, V i MMRV należy u chorych na KD podawać 10 miesięcy po podaniu IVIG, by uniknąć osłabionej odpowiedzi immunologicznej wskutek dużego miana swoistych przeciwciał przeciw antygenom zawartym w IVIG.",
+   "en": "Recommendation 19 (VI - B): The MMR, V and MPRV vaccines should be administered 10 months after the administration of IVIG in KD patients to avoid a reduced immune response as result of the specific high antibody titer against the antigens contained in IVIG."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie 20 (III – A):** Szczepienie przeciw grypie jest bardzo zalecane u chorych na KD przyjmujących ASA ze względu na zwiększone ryzyko zespołu Reye’a.",
+   "en": "Recommendation 20 (III - A): Influenza vaccination is highly recommended in KD patients assuming ASA due to the increased risk of Reye’s syndrome."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie 21 (VI – C):** Jeśli chory na KD przyjmujący ASA ma być zaszczepiony szczepionką V lub MMRV, ASA można zastąpić klopidogrelem z powodu teoretycznego ryzyka zespołu Reye’a związanego z atenuowanym wirusem ospy wietrznej i półpaśca w tych szczepionkach. Dawka: 1 mg/kg/d w jednym podaniu, maksymalnie 75 mg/d (dawka dorosłych), albo 0,2 mg/kg masy ciała u dzieci < 24 miesięcy. Szczepionkę V lub MMRV można podać 48 h po odstawieniu ASA, a ASA wznowić po odstawieniu klopidogrelu 6 tygodni po szczepieniu.",
+   "en": "Recommendation 21 (VI - C): If a KD patient assuming ASA has to be vaccinated with V or MPRV vaccines, ASA can be replaced by clopidogrel because of a theoretical risk of Reye’s syndrome associated with the attenuated varicella-zoster virus contained in these vaccines. Its dosage is 1 mg/kg/day in a daily administration, up to a maximum 75 mg/day (adult dose), or 0.2 mg/kg of body weight in children < 24 months. Additionally, V or MPRV vaccination can be given after 48 h of stopping ASA, and ASA can be restarted after suspending clopidogrel 6 weeks after vaccination."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie 22 (V – B):** U chorych na KD otrzymujących leki biologiczne zaleca się podawanie wszystkich szczepionek inaktywowanych zgodnie z rutynowym kalendarzem.",
+   "en": "Recommendation 22 (V - B): It is recommended to administer all inactivated vaccines following the routine schedule in patients with KD receiving biological drugs."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie 23 (VI – C):** U chorych na KD szczepionki żywe atenuowane należy podać 1 miesiąc przed rozpoczęciem leczenia biologicznego; w czasie leczenia biologicznego nie są zalecane.",
+   "en": "Recommendation 23 (VI - C): Attenuated live virus vaccines should be administered 1 month before beginning therapy with biologics in patients with KD, but they are not recommended during treatment with biologics."
+  },
+  {
+   "t": "h",
+   "pl": "Wnioski",
+   "en": "Conclusion"
+  },
+  {
+   "t": "p",
+   "pl": "Celem wytycznych jest zalecenie najlepszej praktyki w rozpoznawaniu i leczeniu dzieci z KD na podstawie najaktualniejszych danych naukowych oraz poprawa ogólnego rokowania w tej chorobie. W tej pierwszej części przedstawiliśmy hipotezy dotyczące etiologii KD, ponieważ poznanie mechanizmów etiopatogenetycznych byłoby kluczowe dla opracowania strategii zapobiegania i ukierunkowanego leczenia. Doprecyzowaliśmy definicję niepełnej i nietypowej KD, by nie przeoczyć potencjalnych chorych. Spróbowaliśmy też ocenić, jak dyslipidemia, stan prozapalny i aktywność prozakrzepowa mogą działać jako czynniki ryzyka sercowo-naczyniowego w KD. Jeśli chodzi o badania obrazowe, mocno podkreśliliśmy zalecenie stosowania w echokardiografii systemu odchyleń standardowych (wskaźnika z), by nie przeoczyć chorych w ostrej fazie KD. Omówiliśmy inne zaawansowane metody obrazowania układu sercowo-naczyniowego – angio-TK i angio-MR – które mogą być potrzebne do dokładnej stratyfikacji ryzyka w układzie naczyniowym. Jeśli chodzi o leczenie, zrewidowaliśmy czas podania IVIG i dawki aspiryny. Próbując ustalić, którzy chorzy na KD nie odpowiedzą na IVIG lub u których mogą wystąpić następstwa kardiologiczne, wprowadziliśmy podział na chorych małego i dużego ryzyka z różnymi wskazaniami terapeutycznymi. Wreszcie omówiliśmy możliwe interakcje szczepionek z IVIG i ASA.",
+   "en": "Goal of these guidelines is to recommend the best practice in both diagnosis and management of children with KD, based on the most actual scientific evidence, and improve the overall prognosis of this disease. In this first part of guidelines we carried out hypothesis about etiology of KD, because the identification of its etiopathogenic mechanisms would be essential to develop preventive and focused therapeutic strategies. We improved definition of incomplete and atypical KD, avoiding the loss of potential patients. We tried also to evaluate as dyslipidemia, proinflammatory conditions and procoagulant activity might act as cardiovascular risk factors in KD. Concerning instrumental techniques, we strongly emphasized the suggestion of implementing the use of standard deviation system of z-score in echocardiography, to avoid losing patients during the acute phase of KD. We explained other advanced cardiovascular imaging techniques, i.e. computed tomography (CT) or magnetic resonance (MR) angiography, which can be required for an accurate risk stratification of the vascular system. Concerning therapies, we revised timing if IVIG infusion as well as dosages of aspirin. Attempting to identify which KD patients should be unresponsive to treatment with IVIG or predicting the ones who might display cardiologic sequels, we introduced a stratification in low and high-risk patients with different therapeutic indications. Finally we investigated the potential interactions between vaccines and both IVIG and ASA."
+  }
+ ],
+ "keyPoints": [
+  "Typowa KD: gorączka ≥ 5 dni + ≥ 4 z 5 kryteriów – obustronne niewysiękowe zapalenie spojówek (z oszczędzeniem rąbka), zmiany warg i jamy ustnej („język truskawkowy”), zmiany na kończynach (rumień, obrzęk, potem złuszczanie), wielopostaciowa wysypka bez pęcherzy, węzeł szyjny > 1,5 cm.",
+  "Niepełna KD (≤ 3 kryteria) jest częsta u dzieci < 12–24 miesięcy; myśl o niej u każdego niemowlęcia < 6 miesięcy z gorączką > 7 dni i zapaleniem bez innej przyczyny.",
+  "CAA: 15–25% bez leczenia vs < 5% po IVIG do 10. dnia; największe ryzyko u niemowląt < 6 miesięcy (do 65%), dzieci > 5 lat, chłopców, w nawrotach i przy późnym leczeniu.",
+  "Laboratorium nieswoiste: leukocytoza, niedokrwistość normocytowa, OB i CRP ↑, nadpłytkowość od 2. tygodnia (szczyt w 3.), hipoalbuminemia, aminotransferazy ↑, jałowy ropomocz. OB rośnie po IVIG – nie służy do oceny odpowiedzi.",
+  "Echo przy rozpoznaniu, potem po 2, 4 i 8 tygodniach; wskaźnik z ≥ 2,5 – patologiczny; tętniak olbrzymi ≥ 8 mm lub z ≥ 10.",
+  "IVIG 2 g/kg w jednym wlewie przez 12 h (16–24 h przy niewydolności serca), najlepiej do 7. dnia, w każdym razie do 10.; po 10. dniu – gdy gorączka lub tętniaki z CRP ↑. Oporność: gorączka > 48 h po IVIG (15–20%).",
+  "ASA 30–50 mg/kg/d w 4 dawkach do 48 h po spadku gorączki, potem 3–5 mg/kg/d przez 6–8 tygodni (bez CAA) lub do ustąpienia tętniaków. Duże ryzyko (< 12 miesięcy, CRP ↑, hipoalbuminemia, ciężka niedokrwistość, wczesne CAA, MAS, wstrząs): od początku + metyloprednizolon 30 mg/kg albo prednizon 2 mg/kg/d.",
+  "Szczepionki MMR/ospa/MMRV – 10 miesięcy po IVIG (wg autorów); dziecko na ASA – szczepienie przeciw grypie (zespół Reye’a)."
+ ],
+ "practice": [
+  "Gorączka ≥ 5 dni bez ogniska u małego dziecka? Sprawdź oczy, usta, dłonie i stopy, skórę, szyję i krocze – i zapisz dzień gorączki: od niego zależy czas na IVIG.",
+  "Przy podejrzeniu KD – skierowanie do szpitala (hospitalizacja i echo), nie obserwacja w domu.",
+  "Dodatni wynik wymazu czy wykrycie wirusa nie wyklucza KD; dobra odpowiedź na IVIG nie potwierdza KD.",
+  "Po wypisie: ASA 3–5 mg/kg/d do 8. tygodnia (bez tętniaków), kontrole echo po 2, 4 i 8 tygodniach, szczepienie przeciw grypie, przesunięcie MMR i szczepienia przeciw ospie.",
+  "Dziecko na aspirynie z ospą lub grypą – myśl o zespole Reye’a (wymioty, zaburzenia świadomości, uszkodzenie wątroby)."
+ ],
+ "safety": [
+  "IVIG: pierwsze 30–60 min wolny wlew i ścisła obserwacja (anafilaksja); ostrożnie przy niedoborze IgA, chorobie nerek i niewydolności serca (przeciążenie objętością).",
+  "Duże dawki ASA: kontrola aminotransferaz (uszkodzenie wątroby), ryzyko krwawienia i owrzodzeń.",
+  "Klopidogrel zamiast ASA (przy szczepieniu przeciw ospie): 1 mg/kg/d, maks. 75 mg/d; u dzieci < 24 miesięcy 0,2 mg/kg."
+ ],
+ "quiz": [
+  {
+   "q": "Czteromiesięczne niemowlę od 8 dni gorączkuje, CRP 120 mg/l, bez ogniska zakażenia; ma tylko zaczerwienione wargi. Co zalecają włoskie wytyczne?",
+   "options": [
+    "Obserwować, bo do rozpoznania KD brakuje co najmniej 4 kryteriów",
+    "Podejrzewać niepełną KD i pilnie wykonać echokardiografię",
+    "Rozpoznać nietypową KD i zacząć od samej aspiryny",
+    "Poczekać na złuszczanie palców jako potwierdzenie choroby"
+   ],
+   "correct": 1,
+   "explain": "Niepełną KD należy podejrzewać u każdego dziecka < 6 miesięcy z gorączką > 7 dni i udokumentowanym zapaleniem bez innej przyczyny; to grupa z największym ryzykiem tętniaków (do 65%)."
+  },
+  {
+   "q": "Jaka jest dawka i czas wlewu IVIG w ostrej fazie KD u dziecka z prawidłową czynnością serca?",
+   "options": [
+    "1 g/kg/d przez 2 kolejne dni, każdy wlew w ciągu 8 h",
+    "2 g/kg w jednym wlewie w ciągu 24 h, niezależnie od serca",
+    "2 g/kg w jednym wlewie w ciągu 12 h",
+    "0,4 g/kg/d przez 5 dni, wlewy po 4–6 h"
+   ],
+   "correct": 2,
+   "explain": "Zalecenie 11: 2 g/kg w jednym wlewie – w 12 h przy prawidłowej czynności serca, w 16–24 h przy niewydolności serca; najlepiej do 7. dnia, w każdym razie do 10."
+  },
+  {
+   "q": "Który wynik NIE nadaje się do oceny odpowiedzi na IVIG w chorobie Kawasaki?",
+   "options": [
+    "Temperatura ciała w ciągu 48 h",
+    "Stężenie CRP w kolejnych dniach",
+    "Obraz tętnic wieńcowych w echo",
+    "Wartość OB w czasie obserwacji"
+   ],
+   "correct": 3,
+   "explain": "IVIG same zwiększają OB, więc spadek OB nie świadczy o odpowiedzi na leczenie; CRP normalizuje się szybko i lepiej odzwierciedla wygasanie zapalenia."
+  },
+  {
+   "q": "Chłopiec po KD bez tętniaków skończył fazę gorączkową. Jak długo powinien przyjmować małą dawkę ASA (3–5 mg/kg/d)?",
+   "options": [
+    "Do 8 tygodni od początku choroby",
+    "Do 12 miesięcy od początku choroby",
+    "Tylko do normalizacji liczby płytek",
+    "Bezterminowo, jak po zawale serca"
+   ],
+   "correct": 0,
+   "explain": "Zalecenie 15: bez CAA małą dawkę ASA odstawia się 8 tygodni od początku KD; przy tętniakach – do ich ustąpienia albo bezterminowo."
+  },
+  {
+   "q": "Dziecko otrzymało IVIG 2 g/kg z powodu KD. Które szczepienie wg autorów trzeba odroczyć o 10 miesięcy?",
+   "options": [
+    "Przeciw błonicy, tężcowi i krztuścowi",
+    "Przeciw odrze, śwince i różyczce",
+    "Przeciw rotawirusom (doustne)",
+    "Przeciw gruźlicy (BCG)"
+   ],
+   "correct": 1,
+   "explain": "Przeciwciała z IVIG neutralizują żywe szczepionki pozajelitowe: MMR, przeciw ospie i MMRV podaje się 10 miesięcy po IVIG. Szczepionki inaktywowane, rotawirusową i BCG można podać w dowolnym czasie."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Kryteria typowej choroby Kawasaki",
+   "back": "Gorączka ≥ 5 dni + ≥ 4 z 5: obustronne niewysiękowe zapalenie spojówek, zmiany warg i jamy ustnej, zmiany na kończynach, wysypka wielopostaciowa, węzeł szyjny > 1,5 cm."
+  },
+  {
+   "front": "Kiedy podejrzewać niepełną KD u niemowlęcia?",
+   "back": "Dziecko < 6 miesięcy z gorączką > 7 dni i udokumentowanym zapaleniem układowym bez innej przyczyny."
+  },
+  {
+   "front": "Częstość tętniaków wieńcowych w KD z leczeniem i bez",
+   "back": "Bez leczenia 15–25%; po IVIG do 10. dnia < 5%; niemowlęta < 6 miesięcy – do 65% mimo leczenia."
+  },
+  {
+   "front": "IVIG w KD – dawka, czas wlewu, termin",
+   "back": "2 g/kg w jednym wlewie; 12 h (16–24 h przy niewydolności serca); najlepiej do 7. dnia, w każdym razie do 10."
+  },
+  {
+   "front": "Oporność na IVIG w KD",
+   "back": "Gorączka utrzymująca się lub nawracająca > 48 h po pierwszym IVIG; 15–20% chorych; predyktor – bardzo duże CRP."
+  },
+  {
+   "front": "Aspiryna w KD (wytyczne włoskie)",
+   "back": "30–50 mg/kg/d w 4 dawkach do 48 h bez gorączki → 3–5 mg/kg/d przez 6–8 tygodni (bez CAA) lub do ustąpienia tętniaków."
+  },
+  {
+   "front": "Klasyfikacja tętniaków wieńcowych (wskaźnik z)",
+   "back": "Mały ≥ 2,5 do < 5 (≤ 4 mm); średni ≥ 5 do < 10 (> 4 i < 8 mm); olbrzymi ≥ 10 lub ≥ 8 mm."
+  },
+  {
+   "front": "Kontrole echo w niepowikłanej KD",
+   "back": "Przy rozpoznaniu, potem po 2, 4 i 8 tygodniach od początku choroby; przy powikłaniach – co najmniej 2 razy w tygodniu."
+  }
+ ],
+ "gloss": {
+  "KD": "choroba Kawasaki (ang. Kawasaki disease)",
+  "CAA": "tętniaki tętnic wieńcowych (ang. coronary artery aneurysms)",
+  "IVIG": "dożylne immunoglobuliny (ang. intravenous immunoglobulin)",
+  "ASA": "kwas acetylosalicylowy (aspiryna)",
+  "DSCT": "dwuźródłowa tomografia komputerowa (ang. dual-source CT)",
+  "RONS": "reaktywne formy tlenu i azotu",
+  "VAERS": "amerykański system zgłaszania niepożądanych zdarzeń poszczepiennych",
+  "MMRV": "szczepionka przeciw odrze, śwince, różyczce i ospie wietrznej",
+  "MAS": "zespół aktywacji makrofagów",
+  "AHA": "American Heart Association – Amerykańskie Towarzystwo Kardiologiczne",
+  "ACIP": "amerykański Komitet Doradczy ds. Szczepień (Advisory Committee on Immunization Practices)",
+  "LAIV": "żywa atenuowana szczepionka przeciw grypie (donosowa)",
+  "MIS-C": "wieloukładowy zespół zapalny u dzieci związany z COVID-19"
+ }
+}

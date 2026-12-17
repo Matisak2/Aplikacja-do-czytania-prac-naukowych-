@@ -1,0 +1,1330 @@
+{
+ "id": "2026-12-22-guzki-tarczycy-wytyczne-eta",
+ "date": "2026-12-22",
+ "kind": "podstawy",
+ "domain": "endokrynologia",
+ "minutes": 31,
+ "minutesFull": 45,
+ "long": false,
+ "lek": true,
+ "title": "Guzki tarczycy krok po kroku: TSH, USG wg EU-TIRADS, biopsja i Bethesda – wytyczne ETA 2023",
+ "titleOrig": "2023 European Thyroid Association Clinical Practice Guidelines for thyroid nodule management",
+ "why": "Guzek tarczycy ma nawet **60% dorosłych**, a rak to tylko 1–5% z nich – więc każdy lekarz musi wiedzieć, kiedy guzek zostawić, a kiedy biopsjonować. Europejskie wytyczne dają gotowe progi: **EU-TIRADS 5 > 10 mm, 4 > 15 mm, 3 > 20 mm**, postępowanie w każdej kategorii Bethesda, kiedy scyntygrafia (obniżone TSH = nie biopsjonuj guzka „gorącego”) i dlaczego nie leczyć guzków lewotyroksyną.",
+ "scope": {
+  "full": true,
+  "text": "Pełne tłumaczenie całych wytycznych (bez bibliografii i załącznika ze słownikiem pojęć USG). W tekście głównym: tabela 1 ze wszystkimi zaleceniami i ich siłą, ocena wstępna, EU-TIRADS (tabela 3), wskazania do biopsji (tabela 4), Bethesda (tabela 5), scyntygrafia, obserwacja, radiojod, techniki małoinwazyjne i operacja. W omówieniach (pełny tekst pod przyciskiem): ryciny 1–2 (opis słowny), metodyka, technika i opis USG (tabela 2), Doppler/elastografia/CEUS i ograniczenia TIRADS, opis cytologii i immunocytochemia, diagnostyka molekularna (tabela 6), konflikty interesów."
+ },
+ "readerNotes": [
+  "W Polsce obowiązują też **polskie rekomendacje** (m.in. dotyczące raka zróżnicowanego tarczycy i diagnostyki guzków, z własną wersją klasyfikacji ultrasonograficznej, np. EU-TIRADS-PL) – progi biopsji i nazewnictwo mogą się nieco różnić, a opis USG w Twoim szpitalu może używać innego systemu. Zasady ogólne są wspólne.",
+  "Tabela 5 pochodzi z **Bethesda 2017**; w 2023 r. ukazało się 3. wydanie – kategoria III to już jedna „AUS” (bez FLUS), a szacowane ryzyko raka zmieniono (autorzy sami to zaznaczają). Liczby w tabeli traktuj jako orientacyjne.",
+  "Usterka oryginału: w akapicie o TIRADS napisano „EU-TIRADS (tabela 2)” – kategorie EU-TIRADS są w **tabeli 3** (w tabeli 2 jest schemat opisu USG).",
+  "Większość zaleceń to **słabe zalecenia przy niskiej lub bardzo niskiej jakości danych** (siła 2; ØOOO–ØØOO), np. same progi biopsji. Postępowanie w Bethesda I ma najsłabszą zgodę panelu (7/9, 77,8%, druga runda) – formalnie poniżej przyjętego progu 80%.",
+  "Czas obserwacji (3–5 lat) to opinia autorów oparta na tempie wzrostu guzków, a nie na badaniach z randomizacją – sami piszą, że nie ma tu zgody ani mocnych danych.",
+  "Kalcytonina: progi > 30 pg/ml (kobiety) i > 34 pg/ml (mężczyźni) zależą od metody laboratoryjnej – sprawdź normy swojego laboratorium. Panel nie zaleca ani nie odradza rutynowego oznaczania kalcytoniny u każdego chorego z guzkiem.",
+  "Biopsja przy leczeniu przeciwkrzepliwym: według wytycznych dopuszczalna przy INR < 3; leki przeciwpłytkowe nie są bezwzględnym przeciwwskazaniem. Postępowanie z NOAC nie jest opisane – kieruj się lokalnymi procedurami.",
+  "Testy molekularne (tabela 6) są w Polsce praktycznie niedostępne i nierefundowane; dane o ich skuteczności pochodzą z badań producentów."
+ ],
+ "source": {
+  "authors": "Cosimo Durante, Laszlo Hegedüs, Agnieszka Czarniecka, Ralf Paschke, Gilles Russ, Fernando Schmitt, Paula Soares, Tamas Solymosi, Enrico Papini",
+  "journal": "European Thyroid Journal",
+  "year": 2023,
+  "doi": "10.1530/ETJ-23-0067",
+  "pmid": "37358008",
+  "pmcid": "PMC10448590",
+  "citation": "Durante C, Hegedüs L, Czarniecka A, Paschke R, Russ G, Schmitt F, Soares P, Solymosi T, Papini E. 2023 European Thyroid Association Clinical Practice Guidelines for thyroid nodule management. Eur Thyroid J. 2023;12(5):e230067."
+ },
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Zmiany: tłumaczenie na język polski; tabele przetłumaczone i przeformatowane (tabela 1 jako wiersze zaleceń z siłą, jakością danych i zgodą; przypisy tabel w notach); ryciny 1–3 opisane słownie; pominięcie streszczenia, bibliografii, załącznika i numerów odnośników; część rozdziałów jako omówienia z pełnym tekstem pod przyciskiem; dodanie uwag dla czytelnika, podsumowania, pytań i fiszek."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Wprowadzenie",
+   "en": "Introduction"
+  },
+  {
+   "t": "p",
+   "pl": "Guzek tarczycy to odrębna zmiana w obrębie tarczycy, ultrasonograficznie odróżniająca się od otaczającego miąższu. Wraz z upowszechnieniem czułych metod obrazowania obejmujących szyję wykrywa się bardzo wiele guzków tarczycy, które wymagają uwagi. Nawet 60% dorosłych w populacji ogólnej ma jeden guzek tarczycy lub więcej. Prawdopodobieństwo złośliwości to główna obawa, ale rzeczywista częstość raka w niewyselekcjonowanych populacjach z guzkami tarczycy wynosi zwykle 1–5%, zależnie od kryteriów doboru i badanej populacji, np. od tego, czy uwzględnia się mikroraki brodawkowate. Większość zmian jest więc łagodna, bezobjawowa i nie wymaga leczenia. Gdy rozpozna się raka, w większości są to małe, ograniczone do tarczycy, powolnie rosnące nowotwory (do 53,6% w jednym współczesnym dużym badaniu w niewyselekcjonowanej populacji), które można bezpiecznie leczyć zachowawczo. Choć nie wszystkie powody operacji są ujawniane w dostępnym piśmiennictwie, w krajach europejskich część takich zmian kieruje się na operację niepotrzebnie, co daje niekorzystny bilans ryzyka i kosztów do korzyści. Bardziej zachowawcze podejście zmniejsza koszty i ryzyko powikłań. Wdrażanie aktywnej obserwacji i technik małoinwazyjnych (ang. _minimally invasive techniques_, MIT) jest dotąd ograniczone i ostrożne.",
+   "en": "A thyroid nodule is a discrete lesion within the thyroid gland that is ultrasonographically distinct from the surrounding thyroid parenchyma. With the widespread use of sensitive imaging techniques, which include neck visualization, a conspicuous number of thyroid nodules emerge and demand attention. Up to 60% of adults in the general population harbor one or more thyroid nodules. The likelihood of malignancy is an overriding concern, but the actual prevalence of cancer in unselected thyroid nodule populations generally ranges from 1 to 5%, with variation related to selection criteria and the population under evaluation, for example, whether papillary micro-carcinomas are included or not. Thus, most lesions are benign, asymptomatic, and do not warrant treatment. In the case of cancer diagnosis, most are small, intrathyroidal and indolent neoplasms (up to 53.6%, as shown in one contemporary large-scale study, in an unselected population) that can safely be managed conservatively. Accepting that not all reasons for surgery are disclosed in the available literature, in European countries a proportion of such lesions are superfluously referred for surgery, leading to an unfavorable risk and cost–benefit ratio. A more conservative approach results in reduced cost as well as a lower risk of complications. Implementation of active surveillance and minimally invasive techniques (MITs) has been limited and measured."
+  },
+  {
+   "t": "p",
+   "pl": "Wszystko to budzi obawy przed niepotrzebnymi kosztami i nadmierną chorobowością związaną z nadrozpoznawaniem i nadmiernym leczeniem guzków tarczycy. Dobrze to ilustruje wielokrotnie wykazane nadrozpoznawanie łagodnych i złośliwych zmian tarczycy bez istotnego zmniejszenia umieralności z powodu raka tarczycy. Istnieje wyraźna potrzeba bardziej opłacalnego, dostosowanego do ryzyka postępowania w tym bardzo częstym schorzeniu, z uwzględnieniem woli chorego. Z tego powodu odradza się przesiewowe badania ultrasonograficzne (USG) bezobjawowych dorosłych. Niniejsze wytyczne mają być praktycznym przewodnikiem dla wstępnej diagnostyki i dalszego postępowania u dorosłych z guzkami tarczycy. W tym dokumencie choroba guzkowa tarczycy obejmuje zarówno guzek pojedynczy, czynny lub nieczynny, jak i wole wieloguzkowe – niezależnie od tego, czy chory ma wole widoczne klinicznie. Co ważne, wytyczne nie obejmują leczenia nowotworów złośliwych tarczycy. Wszystkie zalecenia należy stosować z uwzględnieniem warunków klinicznych, doświadczenia, dostępnej technologii i preferencji chorego. W konsekwencji wytyczne krajowe mogą w niektórych obszarach odbiegać od wytycznych Europejskiego Towarzystwa Tarczycowego (ETA). W ostatnich latach ETA opracowało wytyczne dotyczące ultrasonograficznej stratyfikacji ryzyka guzków i węzłów chłonnych, diagnostyki molekularnej w cytologii oraz MIT w zmianach łagodnych i złośliwych. Niniejszy dokument włącza i, tam gdzie trzeba, aktualizuje ich elementy. Po szczegóły odsyłamy do tych wytycznych.",
+   "en": "Overall, these observations cause concern for unwarranted expense and excess morbidity associated with thyroid nodule over-diagnosis and -treatment. This is exemplified by the abundantly demonstrated overdiagnosis of benign and malignant thyroid lesions without this leading to a significant lowering of thyroid cancer mortality. There is a pronounced need for more cost-effective, risk-adapted approaches to the management of this highly prevalent condition, taking the wishes of the patient into consideration. Based on the aforementioned, ultrasound (US) screening of asymptomatic adults is discouraged. Thus, the present guidelines aim at providing a clinical practice guide for the initial workup and the subsequent management of adult individuals harboring thyroid nodules. In the present manuscript, nodular thyroid disease includes both the solitary nodule, whether functioning or non-functioning, and multinodular goiter, independent of the patient having clinical goiter or not. Importantly, these guidelines are not intended to cover the management of thyroid malignancy. Notably, all recommendations should take into consideration the clinical setting, medical expertise, available technology, and patient preference. As a consequence, nationally adapted guidelines may well, in certain areas, deviate from this European Thyroid Association (ETA) guideline. Over the past years, the ETA has produced guidelines on the topics of US risk stratifications of thyroid nodules and lymph nodes, molecular cytology diagnostics, as well as MIT for benign and malignant nodules. The present document incorporates and updates aspects of these guidelines, where appropriate. For more in-depth information the reader is referred to the guidelines in question."
+  },
+  {
+   "t": "p",
+   "pl": "Zalecenia dotyczące postępowania z guzkami tarczycy podsumowano w tabeli 1 oraz na rycinach 1 i 2.",
+   "en": "Recommendations for thyroid nodule management are summarized in Table 1 and Figs. 1 and 2."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 1. Podsumowanie zaleceńᵃ",
+   "head": [
+    "Obszar",
+    "Zalecenie",
+    "Siła; jakość danych",
+    "Zgoda; runda"
+   ],
+   "rows": [
+    [
+     "Ocena wstępna",
+     "Ocena wstępna powinna obejmować wywiad osobniczy i rodzinny, badanie przedmiotowe, badania czynności tarczycy i USG szyi",
+     "niestopniowane stwierdzenie dobrej praktyki",
+     "9/9 (100%); runda 1"
+    ],
+    [
+     "Ocena wstępna",
+     "Rozważ użycie swoistego dla choroby kwestionariusza wyników zgłaszanych przez chorego (PRO) do oceny objawów",
+     "1; ØØØO",
+     "8/9 (88,9%); runda 1"
+    ],
+    [
+     "USG tarczycy",
+     "USG szyi obejmujące tarczycę oraz centralne i boczne przedziały szyi należy wykonać u wszystkich chorych z podejrzeniem choroby guzkowej tarczycy",
+     "1; ØØOO",
+     "9/9 (100%); runda 1"
+    ],
+    [
+     "USG tarczycy",
+     "Opisz wielkość, położenie i cechy guzka w USG oraz przewidywane ryzyko złośliwości wg EU-TIRADS",
+     "1; ØØOO",
+     "9/9 (100%); runda 1"
+    ],
+    [
+     "USG tarczycy",
+     "W wolu wieloguzkowym opisz szczegółowo wszystkie guzki z podejrzanymi cechami",
+     "1; ØØOO",
+     "9/9 (100%); runda 1"
+    ],
+    [
+     "USG tarczycy",
+     "Badanie doplerowskie, elastografię i CEUS można rozważyć jako techniki pomocnicze",
+     "2; ØOOO",
+     "9/9 (100%); runda 1"
+    ],
+    [
+     "USG tarczycy",
+     "CEUS można rozważyćᵇ do określenia wielkości i granic obszaru zablowanego po zabiegach małoinwazyjnych",
+     "2; ØØOO",
+     "8/9 (88,9%); runda 1"
+    ],
+    [
+     "Biopsja tarczycy",
+     "Przy ustalaniu wskazań do BAC łącz czynniki kliniczne, badania laboratoryjne i ocenę ryzyka w USG, we wspólnej decyzji z chorym",
+     "niestopniowane stwierdzenie dobrej praktyki",
+     "9/9 (100%); runda 1"
+    ],
+    [
+     "Biopsja tarczycy",
+     "BAC guzka tarczycy zaleca się wykonywać pod kontrolą USG, techniką kapilarną lub z aspiracją",
+     "1; ØØØO",
+     "9/9 (100%); runda 1"
+    ],
+    [
+     "Biopsja tarczycy",
+     "Wskazania do BAC wg progów wielkości: EU-TIRADS 5 – > 10 mm; EU-TIRADS 4 – > 15 mm; EU-TIRADS 3 – > 20 mm",
+     "2; ØOOO",
+     "9/9 (100%); runda 1"
+    ],
+    [
+     "Biopsja tarczycy",
+     "Powtórną BAC należy rozważyć przy pierwszym materiale niediagnostycznym (z wyjątkiem pojedynczej torbieli), cytologii Bethesda III, rozbieżności między oceną ryzyka w USG (duże ryzyko) a cytologią (wynik łagodny) i istotnym wzroście guzkaᶜ",
+     "1; ØØØO",
+     "8/9 (88,9%); runda 1"
+    ],
+    [
+     "Biopsja tarczycy",
+     "BAC zaleca się w podejrzanych węzłach chłonnych, z oznaczeniem tyreoglobuliny lub kalcytoniny w popłuczynach zależnie od fenotypu",
+     "1; ØØØO",
+     "9/9 (100%); runda 1"
+    ],
+    [
+     "Biopsja tarczycy",
+     "Biopsji gruboigłowej nie należy stosować jako pierwszego badania po USG, ale można ją rozważyć jako zabieg drugiego rzutu w szczególnych sytuacjach",
+     "1; ØØOO",
+     "8/9 (88,9%); runda 1"
+    ],
+    [
+     "Guzki bezobjawowe bez BAC",
+     "EU-TIRADS 2: 5–10 mm – bez dalszej oceny; > 10 mm – ponowna ocena po 3–5 latachᵈ",
+     "1; ØØOO",
+     "9/9 (100%); runda 1"
+    ],
+    [
+     "Guzki bezobjawowe bez BAC",
+     "EU-TIRADS 3 (≤ 20 mm): 5–10 mm – bez dalszej oceny; 10–20 mm – ponowna ocena po 3–5 latachᵈ",
+     "2; ØOOO",
+     "9/9 (100%); runda 1"
+    ],
+    [
+     "Guzki bezobjawowe bez BAC",
+     "EU-TIRADS 4 (≤ 15 mm): ponowna ocena po roku",
+     "2; ØØOO",
+     "8/9 (88,9%); runda 1"
+    ],
+    [
+     "Guzki bezobjawowe bez BAC",
+     "EU-TIRADS 5 (≤ 10 mm)ᵉ: ponowna ocena co 6–12 miesięcy",
+     "2; ØØØO",
+     "8/9 (88,9%); runda 1"
+    ],
+    [
+     "Postępowanie wg cytologii",
+     "Wynik cytologii zestawiaj z obrazem klinicznym, USG i badaniami laboratoryjnymi",
+     "niestopniowane stwierdzenie dobrej praktyki",
+     "9/9 (100%); runda 1"
+    ],
+    [
+     "Postępowanie wg cytologii",
+     "Bethesda I: EU-TIRADS 3 (> 20 mm) – powtórz BAC; jeśli nadal niediagnostyczna – rozważ CNB; jeśli nadal niediagnostyczna – ponowna ocena w ciągu roku albo zaproponuj operację. EU-TIRADS 4 (> 15 mm) i 5 (> 10 mm) – powtórz BAC; jeśli nadal niediagnostyczna – rozważ CNB albo badanie molekularne (jeśli dostępne i materiału jest dość); jeśli nadal niediagnostyczna – zaproponuj aktywną obserwację albo operację",
+     "2; ØOOO",
+     "7/9 (77,8%); runda 2"
+    ],
+    [
+     "Postępowanie wg cytologii",
+     "Bethesda II: EU-TIRADS 3 (> 20 mm) i 4 (> 15 mm) – ponowna ocena po 3–5 latachᵈ; EU-TIRADS 5 (> 10 mm) – powtórz BACᶠ",
+     "2; ØOOO",
+     "9/9 (100%); runda 2"
+    ],
+    [
+     "Postępowanie wg cytologii",
+     "Bethesda III: powtórz BAC niezależnie od kategorii EU-TIRADS. EU-TIRADS 3 (> 10 mm) z powtórnym Bethesda III – ponowna ocena w ciągu roku, rozważ badanie molekularne (jeśli dostępne) albo zaproponuj operację. EU-TIRADS 4 i 5 (> 10 mm) z powtórnym Bethesda III – zaproponuj operację albo aktywną obserwację; badanie molekularne, jeśli dostępne",
+     "2; ØOOO",
+     "9/9 (100%); runda 2"
+    ],
+    [
+     "Postępowanie wg cytologii",
+     "Bethesda IV: wszystkie guzki niezależnie od kategorii EU-TIRADS – zaproponuj operacjęᵍ; badanie molekularne, jeśli dostępne",
+     "2; ØØOO",
+     "8/9 (88,9%); runda 1"
+    ],
+    [
+     "Postępowanie wg cytologii",
+     "Bethesda V i VI: wszystkie guzki niezależnie od kategorii EU-TIRADS – zalecaj operacjęʰ. Aktywną obserwację i MIT można rozważyć u chorych z guzkami 5–10 mm bez podejrzanych węzłów chłonnych i bez ryzyka naciekania poza tarczyceⁱ. W zaawansowanym raku konieczna jest diagnostyka wielodyscyplinarna",
+     "1; ØØØO",
+     "8/9 (88,9%); runda 1"
+    ],
+    [
+     "Diagnostyka molekularna",
+     "Badanie molekularne można rozważyć w guzkach z nieokreśloną cytologią, jeśli jest dostępne",
+     "1; ØØØO",
+     "9/9 (100%); runda 1"
+    ],
+    [
+     "Inne obrazowanie",
+     "Scyntygrafię tarczycy należy wykonać przy obniżonym TSH, by rozpoznać guzki czynne i/lub wole wieloguzkowe, uniknąć BAC i ustalić kwalifikację do RAI jako alternatywy operacji",
+     "1; ØØØO",
+     "9/9 (100%); runda 1"
+    ],
+    [
+     "Inne obrazowanie",
+     "TK i MR w badaniu guzków tarczycy należy ograniczyć do oceny szerzenia się miejscowego lub zamostkowego wzrostu wola guzkowego",
+     "1; ØØOO",
+     "9/9 (100%); runda 1"
+    ],
+    [
+     "Leczenie nieoperacyjne",
+     "Łagodne guzki niewymagające leczenia obserwuj wg schematu z części „Guzki bezobjawowe bez BAC” i ryc. 1",
+     "zob. odpowiednie wiersze",
+     "–"
+    ],
+    [
+     "Leczenie nieoperacyjne",
+     "Leczenie hormonami tarczycy nie jest wskazane u osób z eutyreozą i chorobą guzkową tarczycy",
+     "1; ØØØO",
+     "9/9 (100%); runda 1"
+    ],
+    [
+     "Leczenie nieoperacyjne",
+     "Suplementacja jodu i/lub selenu nie jest wskazana, jeśli nie ma ich niedoboru",
+     "1; ØØOO",
+     "9/9 (100%); runda 1"
+    ],
+    [
+     "Leczenie nieoperacyjne",
+     "RAI zaleca się jako alternatywę operacji i MIT w pojedynczych guzkach nadczynnych",
+     "1; ØØØO",
+     "9/9 (100%); runda 1"
+    ],
+    [
+     "Leczenie nieoperacyjne",
+     "Rozważ RAI jako alternatywę operacji w łagodnym, normoczynnym wolu wieloguzkowym",
+     "2; ØØOO",
+     "9/9 (100%); runda 1"
+    ],
+    [
+     "Leczenie nieoperacyjne",
+     "Rozważ EA jako leczenie pierwszego wyboru zmian torbielowatych lub w przewadze torbielowatych",
+     "1; ØØØO",
+     "9/9 (100%); runda 1"
+    ],
+    [
+     "Leczenie nieoperacyjne",
+     "Rozważ TA w leczeniu litych łagodnych guzków powodujących objawy miejscowe – jako alternatywę operacji – oraz torbieli nawracających po EAˡ",
+     "1; ØØOO",
+     "8/9 (88,9%); runda 1"
+    ],
+    [
+     "Leczenie nieoperacyjne",
+     "Przed MIT uzyskaj powtórny łagodny wynik cytologii (z wyjątkiem guzków EU-TIRADS 2), sprawdź ruchomość fałdów głosowych i uwzględnij zaburzenia krzepnięcia",
+     "1; ØØOO",
+     "8/9 (88,9%); runda 1"
+    ],
+    [
+     "Leczenie nieoperacyjne",
+     "Po MIT oceniaj chorych klinicznie, biochemicznie i w USG po 6 i 12 miesiącach; ponowna ocena po 3–5 latach",
+     "1; ØØOO",
+     "9/9 (100%); runda 1"
+    ],
+    [
+     "Leczenie operacyjne",
+     "Operację można zastosować w sytuacjach: objawowa choroba guzkowa tarczycy; guzki łagodne w cytologii i/lub USG, które z czasem stały się objawowe; kalcytonina powyżej ustalonych progów; kalcytonina reagująca na test stymulacyjny u nosicieli mutacji RET; guzki z nieokreśloną cytologią (Bethesda III i IV) nienadające się do aktywnej obserwacji; guzki z cytologią Bethesda V i VI",
+     "1; ØØØO",
+     "8/9 (88,9%); runda 1"
+    ]
+   ],
+   "note": "ᵃ Każde zalecenie należy stosować z uwzględnieniem dostępnego doświadczenia i technologii, przepisów, czynników związanych z chorym (np. oczekiwana długość życia, choroby współistniejące, preferencje, PRO) i z guzkiem (np. wielkość i objawy miejscowe). W nawiasach podano: siłę zalecenia, jakość danych, liczbę i odsetek osób, które zgodziły się z zaleceniem, oraz rundę głosowania, w której osiągnięto zgodę. ᵇ Stosowanie jest ograniczone, bo środki kontrastowe są drogie, wymagają podania dożylnego i nie wszędzie są zarejestrowane w tym wskazaniu. ᶜ Zwiększenie o ≥ 20% co najmniej dwóch wymiarów guzka, o co najmniej 2 mm, albo zwiększenie objętości > 50%, albo objawy miejscowego ucisku. Taka definicja wzrostu zmniejsza rozbieżności między badającymi i skupia uwagę na postępowaniu – niezależnie od tego, czy zmiana jest łagodna, czy złośliwa. ᵈ Nie ma mocnych danych co do czasu i sposobu obserwacji ani zgody wśród autorów. Biorąc pod uwagę tempo wzrostu (średnio 4,9 mm największego wymiaru w 5 lat [95% CI 4,2–5,5 mm]), zmiany kategorii TIRADS (6,3–8,3% w 5 lat) i ryzyko przeoczenia raka (0,6% w 5 lat), proponujemy ponowną ocenę po 3–5 latach z możliwością przeklasyfikowania i zakończenia obserwacji. ᵉ Jeśli przez 2 lata nie ma zmian, można rozważyć rzadsze kontrole. ᶠ Powtórny łagodny wynik cytologii znacznie zmniejsza prawdopodobieństwo raka i przemawia za obserwacją. ᵍ W guzkach EU-TIRADS 5 o wymiarze 5–10 mm, w których wykonano biopsję z wynikiem Bethesda IV, alternatywą może być obserwacja. Rozważ ścisłą obserwację kliniczną guzków < 15 mm o korzystnych cechach w USG. ʰ W systemie Bethesda chłoniak będzie zwykle opisywany jako Bethesda V – wtedy operacja może nie być zalecana. ⁱ Ta sytuacja zachodzi, gdy biopsję wykonano mimo braku wskazań, po wspólnej decyzji chorego i lekarza. ˡ W wolu wieloguzkowym ablację termiczną należy ograniczyć do chorych z wyraźnym guzkiem dominującym albo do niekwalifikujących się do operacji lub leczenia radiojodem – jako opcję paliatywną. Skróty: CEUS – USG z kontrastem; CNB – biopsja gruboigłowa; CT – tomografia komputerowa; EA – ablacja etanolem; FNA – biopsja aspiracyjna cienkoigłowa; MIT – techniki małoinwazyjne; MRI – rezonans magnetyczny; PRO – wyniki zgłaszane przez chorego; RAI – jod promieniotwórczy; TA – ablacja termiczna; TIRADS – system opisu i oceny wyników USG tarczycy; US – ultrasonografia. Siła: 1 – silne, 2 – słabe; jakość: ØØØØ wysoka, ØØØO umiarkowana, ØØOO niska, ØOOO bardzo niska. Zalecenia z tabeli są w tekście omówione ponownie (bez powtarzania stopni)."
+  },
+  {
+   "t": "more",
+   "title": "Ryciny 1 i 2 – algorytmy (opis słowny)",
+   "sum": "Ryc. 1 (ocena wstępna): zawsze TSH; przy obniżonym TSH – FT4, a gdy prawidłowe – FT3, ewentualnie TRAb, scyntygrafia; przy podwyższonym – FT4 i anty-TPO (gdy ujemne, a obraz sugeruje Hashimoto – anty-Tg); kalcytonina tylko w wybranych sytuacjach; na terenach niedoboru jodu scyntygrafię można rozważyć też przy prawidłowym TSH. \n\nRyc. 2A (wg USG): obserwacja – ponowna ocena po 3–5 latach (wzrost średnio 4,9 mm w 5 lat, zmiana kategorii TIRADS 6,3–8,3%, ryzyko przeoczenia raka 0,6%); guzki objawowe bez leczenia – kontrola w ciągu roku; wzrost = ≥ 20% w dwóch wymiarach (min. 2 mm) lub objętość > 50% lub objawy ucisku; bez zmian przez 2 lata – rzadsze kontrole. EU-TIRADS 5 o wymiarze 5–10 mm – BAC tylko przy podejrzanych węzłach, ryzyku naciekania lub niebezpiecznym położeniu. \n\nRyc. 2B (wg cytologii): dwa wyniki Bethesda II – koniec biopsji; powtórny łagodny wynik przemawia za obserwacją; małe guzki (5–10 mm) z Bethesda IV, V lub VI – alternatywnie obserwacja lub MIT, jeśli nie ma zajęcia węzłów ani naciekania.",
+   "min": 4,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "**Rycina 1 (opis słowny).** Wstępna ocena w diagnostyce przyczyny choroby guzkowej tarczycy. 1) Na podstawie obecnych danych panel nie może zalecić ani odradzić rutynowego oznaczania kalcytoniny we wstępnej ocenie chorego z chorobą guzkową tarczycy; oznaczenie kalcytoniny należy rozważyć w wybranych sytuacjach (szczegóły w tekście). 2) Jeśli FT4 jest prawidłowe, należy oznaczyć FT3. 3) Zależnie od sytuacji klinicznej można rozważyć oznaczenie przeciwciał przeciw receptorowi TSH, by ustalić przyczynę nadczynności tarczycy. 4) Rozważ oznaczenie przeciwciał anty-TPO przy klinicznym i ultrasonograficznym podejrzeniu tyreotoksykozy w przebiegu zapalenia tarczycy. 5) Na obszarach obecnego lub wcześniejszego niedoboru jodu można rozważyć scyntygrafię w wolu guzkowym, także u osób z prawidłowym TSH. 6) Postępowanie – zob. tekst (akapit „Leczenie radiojodem”). 7) Przy klinicznym lub ultrasonograficznym podejrzeniu przewlekłego limfocytowego zapalenia tarczycy i ujemnych anty-TPO można rozważyć oznaczenie przeciwciał przeciw tyreoglobulinie (anty-Tg). Skróty: EU-TIRADS – europejski system opisu i oceny wyników USG tarczycy; FNA – biopsja aspiracyjna cienkoigłowa; FT3 – wolna trijodotyronina; FT4 – wolna tyroksyna; Tg – tyreoglobulina; TPO – peroksydaza tarczycowa; TRAB – przeciwciała przeciw receptorowi TSH; TSH – hormon tyreotropowy; US – ultrasonografia.",
+     "en": "Figure 1 Initial evaluation for the investigation and diagnosis of the etiology of nodular thyroid disease. 1) Based on current evidence, the guideline panel cannot recommend for or against the routine use of calcitonin determination in the initial evaluation of a patient with thyroid nodule disease. Calcitonin determination should be considered in selected conditions (for details see the guideline text). 2) If the FT4 is normal, FT3 should be measured. 3) Based on the clinical context TSH receptor antibody determination may be considered to define the etiology of hyperthyroidism. 4) Consider TPOAb determination in case of clinical and US suspicion of thyrotoxicosis related to thyroiditis. 5) In current or previous iodine-deficient areas, the use of scintigraphy may be considered for nodular goiter and also for individuals with normal TSH. 6) See main text for management (paragraph ‘Radioiodine therapy’). 7) In case of clinical or US suspicion of chronic lymphocytic thyroiditis and negative TPOAb, Tg antibody determination may be considered. EU-TIRADS, European Thyroid Imaging and Reporting Data System; FNA, fine-needle aspiration; FT3, free tri-iodothyronine; FT4, free thyroxine; Tg, thyroglobulin; TPO, thyroid peroxidase; TRAB, TSH receptor antibody; TSH, thyroid-stimulating hormone; US, ultrasound."
+    },
+    {
+     "t": "p",
+     "pl": "**Rycina 2 (opis słowny).** Diagnostyka i zalecenia wobec nowo rozpoznanego guzka tarczycy. Część A – postępowanie pierwszego rzutu, w którym decyzja zależy od ultrasonograficznej stratyfikacji ryzyka. 1) Nie ma danych co do czasu i sposobu obserwacji ani zgody wśród autorów. Biorąc pod uwagę możliwość przewidzenia tempa wzrostu (średnia zmiana największego wymiaru w ciągu 5 lat: 4,9 mm [95% CI 4,2–5,5 mm]), zmiany kategorii TIRADS kwalifikujące do dalszej diagnostyki (odsetek zmian w ciągu 5 lat: 6,3–8,3%) i ryzyko przeoczenia raka w ciągu kolejnych 5 lat (0,6%), uznajemy za właściwe proponowanie ponownej oceny po 3–5 latach. Niezależnie od kategorii Bethesda guzki objawowe, którym z jakiegokolwiek powodu nie zaproponowano leczenia, należy ponownie ocenić w ciągu roku. 2) Zwiększenie o ≥ 20% co najmniej dwóch wymiarów guzka, o co najmniej 2 mm, albo zwiększenie objętości > 50%, albo objawy miejscowego ucisku. 3) Nieregularny kształt, nieregularne granice, mikrozwapnienia, znaczna hipoechogeniczność. 4) W guzkach EU-TIRADS 5 o wymiarze 5–10 mm biopsję cienkoigłową zaleca się przy podejrzanych węzłach chłonnych, ryzyku naciekania poza tarczycę lub położeniu w niebezpiecznym miejscu (np. przy tchawicy, w okolicy nerwu krtaniowego). 5) Jeśli przez 2 lata nie ma zmian, można rozważyć rzadsze kontrole. Część B – postępowanie drugiego rzutu, w którym decyzja zależy od wyniku cytologii i ultrasonograficznej stratyfikacji ryzyka. 1) Gdy ponowna biopsja jest wskazana, adekwatność materiału wydaje się niezależna od odstępu między zabiegami. 2) Nie ma danych co do czasu i sposobu obserwacji ani zgody wśród autorów. Biorąc pod uwagę tempo wzrostu (średnia zmiana największego wymiaru w ciągu 5 lat: 4,9 mm [95% CI 4,2–5,5 mm]), zmiany kategorii TIRADS kwalifikujące do dalszej diagnostyki (6,3–8,3% w ciągu 5 lat) i ryzyko przeoczenia raka w ciągu kolejnych 5 lat (0,6%), proponujemy ponowną ocenę po 3–5 latach z możliwością przeklasyfikowania i zakończenia obserwacji. 3) Po dwóch wynikach Bethesda II nie trzeba powtarzać biopsji. 4) Wzrost – definicja jak wyżej (≥ 20% w dwóch wymiarach, min. 2 mm, albo objętość > 50%, albo objawy ucisku). 5) Powtórny łagodny wynik cytologii znacznie zmniejsza prawdopodobieństwo raka i przemawia za obserwacją. 6) W guzkach EU-TIRADS 5 o wymiarze 5–10 mm z wynikiem Bethesda IV alternatywą może być obserwacja; rozważ ścisłą obserwację kliniczną guzków < 15 mm o korzystnych cechach w USG. 7) W guzkach EU-TIRADS 3, 4 i 5 o wymiarze 5–10 mm z wynikiem Bethesda V lub VI alternatywą może być obserwacja lub leczenie małoinwazyjne, jeśli nie ma podejrzenia zajęcia węzłów chłonnych ani naciekania poza tarczycę. Skróty: CNB – biopsja gruboigłowa; FNA – biopsja aspiracyjna cienkoigłowa; ROM – ryzyko złośliwości; US – ultrasonografia.",
+     "en": "Figure 2 Diagnostic workup and the recommendations faced with a newly diagnosed thyroid nodule. Panel (A) describes the first-line approach, where clinical action is based on the US risk stratification. 1) There is no evidence for the length and modalities of follow-up and no consensus among the authors. Based on the ability to predict growth rate (mean change in the largest diameter over 5 years: 4.9 mm (95% CI, 4.2–5.5 mm)), changes in TIRADS category which qualify for further workup (rate of change over 5 years: 6.3–8.3%), risk of overlooking malignancy over the next 5 years (rate: 0.6%), we find it appropriate to offer re-evaluation in 3–5 years. Independent of the Bethesda class, symptomatic nodules not offered treatment, for whatever reason, should be re-evaluated within 1 year. 2) An increase ≥20% in at least two nodule diameters with a minimum increase of 2 mm, or nodule volume increase >50%, or in case of local compression symptoms. 3) Irregular shape, irregular margins, microcalcifications, marked hypoechogenicity. 4) For 5–10 mm EU-TIRADS 5 nodules, FNA is recommended if there are suspicious lymph nodes, risk of extra-thyroidal extension, or location in worrisome areas (e.g. close to trachea, laryngeal nerve area). 5) If no changes are observed after 2 years, decreasing the intensity of follow-up may be considered. Panel (B) describes second-line approach, where the clinical action is based on the cytological report and US risk stratification. 1) When re-biopsy is considered relevant, the adequacy of the sample seems independent of the time interval between procedures. 2) There is no evidence for the length of and modalities with which to follow-up and no consensus among the authors. Based on the ability to predict growth rate (mean change in the largest diameter over 5 years: 4.9 mm (95% CI, 4.2–5.5 mm)), changes in TIRADS category which qualify for further workup (rate of change over 5 years: 6.3–8.3%), risk of overlooking malignancy over the next 5 years (rate: 0.6%), we find it appropriate to offer re-evaluation in 3-5 years, with the potential of classifying/reclassifying and thereby allow stopping further follow-up. 3) No need to repeat the biopsy after two Bethesda class II results. 4) An increase ≥20% in at least two nodule diameters with a minimum increase of 2 mm, or nodule volume increase >50%, or in case of local compression symptoms. 5) A repeat benign cytology strongly reduces the likelihood of malignancy and favors surveillance. 6) In the case of 5–10 mm EU-TIRADS 5 nodules undergoing FNA and coming out as Bethesda class IV, surveillance may be offered as an alternative option. Consider close clinical follow-up in nodules smaller than 15 mm, with favorable ultrasound features. 7) In the case of 5–10 mm EU-TIRADS 3, 4, and 5 nodules undergoing FNA and classified as Bethesda class V or VI, surveillance or minimally invasive treatment may be offered as alternative options in the absence of suspected lymph node involvement or extra-thyroidal extension. CNB, core-needle biopsy; FNA, fine-needle aspiration; ROM, risk of malignancy; US, ultrasound."
+    }
+   ]
+  },
+  {
+   "t": "more",
+   "title": "Metodyka i ocena jakości danych",
+   "sum": "Zespół ETA: 4 endokrynologów, internista-cytolog, chirurg endokrynologiczny, radiolog, patolog i biolog (uwagi specjalistów medycyny nuklearnej uwzględniono później). Przegląd MEDLINE, system GRADE: jakość ØØØØ–ØOOO, siła 1 (silne) lub 2 (słabe) oraz „niestopniowane stwierdzenia dobrej praktyki”. Zmodyfikowana metoda delficka, 2 rundy; konsensus = ≥ 80% (≥ 8 z 9) głosujących „za” lub neutralnie; projekt przez 4 tygodnie konsultowany z członkami ETA.",
+   "min": 2,
+   "blocks": [
+    {
+     "t": "h",
+     "pl": "Metodyka i ocena jakości danych",
+     "en": "Methodology and grading of evidence"
+    },
+    {
+     "t": "p",
+     "pl": "Komitet Wykonawczy ETA, po konsultacji z Radą ds. Wytycznych, zlecił opracowanie wytycznych wielodyscyplinarnemu zespołowi kierowanemu przez dwoje przewodniczących (C D, L H). Zespół tworzyło czworo endokrynologów (C D, L H, R P, E P), internista i cytolog kliniczny (T S), chirurg endokrynologiczny (A C), radiolog (G R), patolog (F S) i biolog (P S). Wszyscy członkowie panelu musieli należeć do ETA i być ekspertami w chorobie guzkowej tarczycy. Z perspektywy czasu dokument mógłby zyskać na udziale jeszcze innych specjalistów, np. specjalisty medycyny nuklearnej; uzupełniliśmy to, uwzględniając uwagi ekspertów medycyny nuklearnej z ETA.",
+     "en": "The Executive Committee of the ETA, upon consultation with its Guideline Board, commissioned the development of this guideline to a multidisciplinary team led by two chairpersons (C D, L H). The task force consisted of four endocrinologists (C D, L H, R P, E P), one internist/clinical cytologist (T S), one endocrine surgeon (A C), a radiologist (G R), one pathologist (F S), and a biologist (P S). All panelists had to be members of the ETA and be experts in nodular thyroid disease. In hindsight, the document could have benefitted from including even more specialists, for example, a nuclear medicine physician. However, we have attained this by incorporating the comments from nuclear medicine experts within the ETA."
+    },
+    {
+     "t": "p",
+     "pl": "Piśmiennictwo zebrano w systematycznym przeszukiwaniu bazy MEDLINE przez wyszukiwarkę PubMed. Tekst i zalecenia powstały przez połączenie najlepszych dostępnych danych naukowych z wiedzą i doświadczeniem klinicznym członków panelu. Do oceny jakości danych i formułowania zaleceń zastosowano system GRADE. Jakość danych oceniano jako wysoką (ØØØØ), umiarkowaną (ØØØO), niską (ØØOO) lub bardzo niską (ØOOO), a siłę zalecenia jako silną (zalecane u wszystkich lub prawie wszystkich chorych; oznaczenie 1) lub słabą (u części chorych i w części warunków właściwe mogą być różne wybory; oznaczenie 2). Stwierdzenia, które członkowie panelu uznali za warte przedstawienia, ale niewłaściwe do oceny danych mimo znacznej i przekonującej ilości danych pośrednich, opisano jako „niestopniowane stwierdzenie dobrej praktyki”. Zgodę co do wszystkich zaleceń osiągnięto zmodyfikowaną metodą delficką: dwie rundy głosowania w ankiecie internetowej (Google Forms). Członkowie panelu oceniali każde zalecenie w 5-stopniowej skali: zdecydowanie się zgadzam, zgadzam się, neutralnie, nie zgadzam się, zdecydowanie się nie zgadzam. Konsensus zdefiniowano jako ≥ 80% głosujących (czyli co najmniej ośmioro z dziewięciorga) zdecydowanie zgadzających się, zgadzających się lub neutralnych. Liczbę i odsetek zgadzających się oraz rundę, w której osiągnięto zgodę, podano w tabeli 1. Ostateczny projekt przesłano do Rady ds. Wytycznych, a następnie na cztery tygodnie zamieszczono na stronie ETA do krytycznej oceny członków. Wszystkie propozycje zmian i uwagi rozważył zespół, a wynikające z nich zmiany włączono do ostatecznej wersji przesłanej do European Thyroid Journal po zatwierdzeniu przez Radę ds. Wytycznych.",
+     "en": "The literature considered was retrieved based on a systematic search on the MEDLINE database, through the PubMed search engine. The manuscript and the specific recommendations were developed by reconciling the best available research evidence with the knowledge and clinical experience of the panelists. The grading of recommendations, assessment, development, and evaluation (GRADE) framework was used for grading the quality of evidence and making clinical practice recommendations. The quality of a body of evidence was rated as high (ØØØØ), moderate (ØØØO), low (ØØOO), or very low (ØOOO), while the strength of a recommendation was categorized as either strong (recommended for all or almost all patients; indicated by 1) or weak (different choices may be appropriate for some patients and settings; indicated by 2). The statements that panelists considered worthy of being presented, but inappropriate for rating the evidence despite a considerable and compelling amount of indirect evidence, are described as ‘ungraded good practice statement’. Consensus on all the recommendations was reached following a modified Delphi process, which involved two rounds of voting using an online survey tool (Google Forms platform). Panelists rated each recommendation on a 5-point scale: strongly agree, agree, neutral, disagree, or strongly disagree. Consensus was defined as ≥80% of voters (that is a minimum of eight out of nine voters) strongly agreeing, agreeing or being neutral with a statement. The total number and percent of individuals who agreed with each recommendation and the round in which agreement was achieved are reported in Table 1. The final draft of the manuscript was sent to the Guideline Board for comments and thereafter posted on the ETA website for four weeks for critical evaluation by the ETA members. All proposed changes and comments were taken into consideration within the guideline task force, and the resulting changes were incorporated into the final document submitted to the European Thyroid Journal, after approval by the Guideline Board."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Ocena wstępna",
+   "en": "Initial evaluation"
+  },
+  {
+   "t": "p",
+   "pl": "Wstępna ocena każdego chorego z podejrzeniem choroby guzkowej tarczycy obejmuje wywiad osobniczy i rodzinny, badanie przedmiotowe, ocenę czynności tarczycy i USG szyi. Należy przy tym uwzględnić objawy przed leczeniem, najlepiej za pomocą swoistego dla tarczycy kwestionariusza wyników zgłaszanych przez chorego (ang. _patient-reported outcome_, PRO), zwalidowanego międzykulturowo i z określoną minimalną istotną zmianą jakości życia, co pozwala go stosować do oceny efektu leczenia.",
+   "en": "The initial evaluation of any patient suspected of nodular thyroid disease includes the combination of personal and family history, physical examination, evaluation of thyroid function, and US of the neck. This should take into consideration pre-treatment symptomatology, ideally including a thyroid specific patient-reported outcome (PRO), which has been cross-culturally validated and for which instrument minimally important change in the quality of life has been determined, allowing the use for treatment effect evaluation."
+  },
+  {
+   "t": "p",
+   "pl": "Ocena laboratoryjna musi obejmować co najmniej oznaczenie hormonu tyreotropowego (TSH). Jeśli TSH jest obniżone, zalecamy oznaczenie wolnej tyroksyny (FT4). Jeśli FT4 jest prawidłowe, należy oznaczyć wolną trijodotyroninę. Zależnie od sytuacji klinicznej można rozważyć oznaczenie przeciwciał przeciw receptorowi TSH, by ustalić przyczynę nadczynności. Jeśli TSH jest podwyższone, należy oznaczyć FT4 i przeciwciała przeciw peroksydazie tarczycowej (anty-TPO), by ustalić przyczynę zaburzenia czynności tarczycy. Przy klinicznym lub ultrasonograficznym podejrzeniu przewlekłego limfocytowego zapalenia tarczycy i ujemnych anty-TPO można rozważyć oznaczenie przeciwciał przeciw tyreoglobulinie (Tg) (ryc. 1).",
+   "en": "As a minimum, laboratory assessment needs to include thyroid-stimulating hormone (TSH) measurement. If TSH is decreased, we recommend determining free thyroxine (FT4). If the latter is normal, free tri-iodothyronine should be measured. Based on the clinical context, TSH receptor antibody determination may be considered to define the etiology of hyperthyroidism. If TSH is elevated, FT4 and anti-thyroid peroxidase (TPO) antibodies should be measured to aid in the classification of the etiology of thyroid dysfunction. In case of clinical or US suspicion of chronic lymphocytic thyroiditis and negative anti-TPO antibodies, measurement of anti-thyroglobulin (Tg) antibodies may be considered (Fig. 1)."
+  },
+  {
+   "t": "p",
+   "pl": "Oznaczanie kalcytoniny w celu wykrywania raka rdzeniastego tarczycy (ang. _medullary thyroid carcinoma_, MTC) w niewyselekcjonowanych populacjach z guzkami pozwala na wczesne rozpoznanie i przez to potencjalnie poprawia rokowanie. Wartość takiego badania przesiewowego jest jednak nadal przedmiotem dyskusji, bo MTC ma najwyżej 1 na 200 badanych, a część z nich zostałaby rozpoznana także bez rutynowych badań. Oznaczenie kalcytoniny jest właściwe w następujących sytuacjach: guzki tarczycy kwalifikowane do operacji lub MIT; guzki z nieokreśloną cytologią lub podejrzanym obrazem USG. Kalcytoninę należy oznaczyć przy dodatnim wywiadzie osobniczym lub rodzinnym w kierunku raka rdzeniastego lub zespołu mnogiej gruczolakowatości wewnątrzwydzielniczej typu 2. Ustalono punkty odcięcia oddzielające pozarakowe przyczyny podwyższonej kalcytoniny od raka rdzeniastego (> 30 pg/ml u kobiet i > 34 pg/ml u mężczyzn, choć na ten próg może wpływać wiele czynników).",
+   "en": "Using calcitonin for medullary thyroid carcinoma (MTC) screening in unselected thyroid nodule populations provides an early diagnosis and thereby potentially improves prognosis. However, the value of such screening is still under debate, based on the fact that at most 1 in 200 screened individuals will have MTC and that some might also have been diagnosed without routine screening. In the following scenarios, calcitonin evaluation is appropriate: patients with thyroid nodules scheduled for surgery or MIT; thyroid nodules with indeterminate cytology or suspicious US findings. Calcitonin determination should be performed in case of personal or family history of medullary thyroid cancer or multiple endocrine neoplasia type 2. Cut-off points to separate non-medullary reasons for increased calcitonin from medullary thyroid carcinoma have been established (>30 pg/mL in females and >34 pg/mL in males, even if several variables may affect this threshold)."
+  },
+  {
+   "t": "p",
+   "pl": "Oznaczanie tyreoglobuliny i przeciwciał anty-Tg w surowicy nie ma znaczenia we wstępnej ocenie choroby guzkowej tarczycy.",
+   "en": "Serum Tg and Tg antibody determination has no role in the initial evaluation of nodular thyroid disease."
+  },
+  {
+   "t": "more",
+   "title": "USG tarczycy – technika, opis i obserwacja (z tabelą 2)",
+   "sum": "USG jest lepsze od badania palpacyjnego; wykonuj je przy każdym podejrzeniu choroby guzkowej i przy guzku wykrytym przypadkiem (np. w USG tętnic szyjnych, TK). Badaj lożę tarczycy od kości gnykowej do wcięcia mostka oraz węzły poziomów II–VI (VII połączono z VI); głowica liniowa do ok. 14 MHz, konweksowa 2,5–5,0 MHz do wola zamostkowego. \n\nOpis (tabela 2): płaty (echogeniczność, 3 wymiary i objętość, ucisk), guzki > 10 mm oraz 5–10 mm z cechami podejrzanymi (wielkość, położenie, echogeniczność, budowa, cechy podejrzane: mikrozwapnienia, nieregularne granice, orientacja nierównoległa, znaczna hipoechogeniczność; niepodejrzane: cienkie halo, makrozwapnienia), przy > 3 guzkach w płacie – największy i podejrzane; węzły patologiczne (torbielowate obszary, mikrozwapnienia, wygląd tkanki tarczycy, chaotyczne unaczynienie bez wnęki). W obserwacji: wzrost (≥ 20% w 2 wymiarach, min. 2 mm, lub objętość > 50%), zmiana cech, węzły boczne, nowe objawy ucisku lub zmiana głosu.",
+   "min": 2,
+   "blocks": [
+    {
+     "t": "h",
+     "pl": "USG tarczycy",
+     "en": "Thyroid ultrasound"
+    },
+    {
+     "t": "p",
+     "pl": "USG jest czulsze i swoistsze od badania palpacyjnego w ocenie choroby guzkowej tarczycy.",
+     "en": "US is more sensitive and specific than palpation for the evaluation of nodular thyroid disease."
+    },
+    {
+     "t": "p",
+     "pl": "Diagnostyczne USG tarczycy i szyi należy wykonać u wszystkich chorych z klinicznym podejrzeniem choroby guzkowej tarczycy albo gdy guzek przypadkowo wykryto innym badaniem obrazowym (np. USG tętnic szyjnych, tomografią komputerową [TK] szyi).",
+     "en": "Diagnostic thyroid and neck US should be performed in all patients clinically suspected of having nodular thyroid disease, or if a nodule is incidentally detected using another imaging modality (e.g. US scan of carotid arteries, computed tomography (CT) of the neck)."
+    },
+    {
+     "t": "h3",
+     "pl": "Okolice do oceny",
+     "en": "Anatomical regions to be evaluated"
+    },
+    {
+     "t": "ul",
+     "pl": [
+      "Loża tarczycy i przednia część szyi od kości gnykowej do wcięcia mostka i niżej, jeśli to możliwe.",
+      "Węzły chłonne od poziomu II do V w bocznej części szyi i poziom VI w centralnej części szyi (ryc. 3)."
+     ],
+     "en": [
+      "The thyroid bed and anterior neck from hyoid bone to sternal notch and below, if accessible.",
+      "From levels II to V in the lateral neck and level VI in the central neck for lymph nodes (Fig. 3)."
+     ]
+    },
+    {
+     "t": "p",
+     "pl": "**Rycina 3 (opis słowny).** Schemat lokalizacji węzłów chłonnych według nomenklatury poziomów. Tylko niewielką część poziomu VII można uwidocznić w USG, dlatego poziom VII połączono z poziomem VI.",
+     "en": "Figure 3 Diagram for making the location of lymph nodes using the levels nomenclature. Only a small portion of level VII can be visualized by US. For this reason, level VII was merged into level VI (modified from reference)."
+    },
+    {
+     "t": "p",
+     "pl": "Do badania tych okolic wystarcza głowica liniowa wysokiej częstotliwości (np. do 14 MHz). Do uwidocznienia dolnego bieguna tarczycy zamostkowej przydatna może być głowica konweksowa (2,5–5,0 MHz).",
+     "en": "A high-frequency linear probe (e.g. up to 14 MHz) is adequate for exploring these regions. To visualize the inferior pole of an intrathoracic thyroid a convex probe (frequency range: 2.5–5.0 MHz) may be useful."
+    },
+    {
+     "t": "h3",
+     "pl": "Zastosowanie USG w ocenie choroby guzkowej tarczycy",
+     "en": "Applying thyroid ultrasound in the evaluation of nodular thyroid disease"
+    },
+    {
+     "t": "h3",
+     "pl": "Pierwsze badanie",
+     "en": "First examination"
+    },
+    {
+     "t": "ul",
+     "pl": [
+      "Oceń obecność, położenie, wielkość i cechy guzka (guzków) oraz płatów tarczycy. Elementy oczekiwane w opisie USG podano w tabeli 2. Do opisu cech guzków należy używać odpowiedniego słownika pojęć (załącznik w materiałach uzupełniających)."
+     ],
+     "en": [
+      "Assess the presence, location, size, and features of nodule(s) and thyroid lobes. Details of what is expected in the US report are provided in Table 2. For a description of thyroid nodule features, the use of an appropriate lexicon is warranted (Appendix, see section on supplementary materials given at the end of this article)."
+     ]
+    },
+    {
+     "t": "table",
+     "cap": "Tabela 2. Elementy opisu USG tarczycy w chorobie guzkowej",
+     "head": [
+      "Element",
+      "Co opisać"
+     ],
+     "rows": [
+      [
+       "Płaty tarczycy",
+       "echogeniczność; wielkość (trzy wymiary i objętość); zamostkowe przedłużenie lub ucisk na struktury szyi"
+      ],
+      [
+       "Guzek",
+       "wielkość (trzy wymiary i objętość); położenie (w trzech osiach); echogeniczność; budowa; cechy podejrzane i niepodejrzane, jeśli występująᵃ; ewentualne naciekanie poza tarczycę"
+      ],
+      [
+       "Które zmiany opisywać?",
+       "guzki > 10 mm; guzki 5–10 mm z cechami podejrzanymi"
+      ],
+      [
+       "Ile guzków opisywać szczegółowo?",
+       "największy i te z cechami podejrzanymi, jeśli guzków w płacie jest > 3ᵇ"
+      ],
+      [
+       "Patologiczneᶜ węzły chłonne, jeśli są",
+       "położenie, trzy wymiary, cechy"
+      ]
+     ],
+     "note": "ᵃ Podejrzane cechy w USG: mikrozwapnienia, nieregularne granice, orientacja nierównoległa („wyższy niż szerszy”), znaczna hipoechogeniczność części litej. Cechy niepodejrzane: cienka otoczka (halo), makrozwapnienia (określ, czy obwodowe – skorupkowe). ᵇ Skłonność do proponowania operacji rośnie z liczbą podejrzanych guzków. ᶜ Cechy dużego podejrzenia: obszary torbielowate, mikrozwapnienia, wygląd podobny do tkanki tarczycy i chaotyczne unaczynienie przy braku widocznej wnęki."
+    },
+    {
+     "t": "ul",
+     "pl": [
+      "Uwidocznij ewentualne zamostkowe przedłużenie i jego relację ze strukturami szyi.",
+      "Oceń ryzyko z użyciem europejskiego systemu opisu i oceny wyników USG tarczycy (ang. _European Thyroid Imaging and Reporting Data System_, EU-TIRADS) (tabela 3)."
+     ],
+     "en": [
+      "Visualize any intrathoracic extension and its relationship with the cervical structures.",
+      "Stratify the risk with the use of the European Thyroid Imaging and Reporting Data System (EU-TIRADS) (Table 3)."
+     ]
+    },
+    {
+     "t": "ul",
+     "pl": [
+      "Poszukaj podejrzanych węzłów chłonnych.",
+      "Wybierz guzki do biopsji aspiracyjnej cienkoigłowej (BAC; ang. _fine-needle aspiration_, FNA)."
+     ],
+     "en": [
+      "Investigate for the presence of suspicious lymph nodes.",
+      "Select nodules to be addressed to fine-needle aspiration (FNA) biopsy."
+     ]
+    },
+    {
+     "t": "h3",
+     "pl": "Obserwacja nieleczonych guzków tarczycy",
+     "en": "Follow-up of untreated thyroid nodule(s)"
+    },
+    {
+     "t": "ul",
+     "pl": [
+      "Monitoruj wzrost guzka (guzków) – zwiększenie o ≥ 20% co najmniej dwóch wymiarów, o co najmniej 2 mm, albo zwiększenie objętości > 50% przy ponownej ocenie (ryc. 2).",
+      "Monitoruj zmiany obrazu USG, które mogą zmienić ocenę ryzyka.",
+      "Monitoruj węzły chłonne bocznej części szyi.",
+      "Oceń ponownie przy pojawieniu się objawów miejscowego ucisku lub zmiany głosu."
+     ],
+     "en": [
+      "Monitor growth (an increase ≥20% in at least two nodule diameters with a minimum increase of 2 mm, or nodule volume increase >50% at the time of re-evaluation) of thyroid nodule(s) (Fig. 2).",
+      "Monitor US feature changes that may modify risk stratification.",
+      "Monitor lateral neck lymph nodes.",
+      "Re-evaluate in case of the appearance of local pressure symptoms and/or voice changes."
+     ]
+    }
+   ]
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 3. Kategorie EU-TIRADS, ryzyko złośliwości i wskazania do BAC",
+   "head": [
+    "Kategoria",
+    "Cechy w USGᵃ",
+    "Szacowane ryzyko raka wg ETA (%)",
+    "Ryzyko obserwowane vs operacja (%)",
+    "BACᵇ"
+   ],
+   "rows": [
+    [
+     "EU-TIRADS 1: prawidłowy",
+     "brak guzka",
+     "brak",
+     "–",
+     "nie"
+    ],
+    [
+     "EU-TIRADS 2: łagodny",
+     "czysta torbiel; guzek w całości gąbczasty",
+     "0",
+     "1,4",
+     "nie, chyba że planuje się leczenie"
+    ],
+    [
+     "EU-TIRADS 3: małe ryzyko",
+     "izo- lub hiperechogeniczny; brak cech dużego podejrzenia",
+     "2–4",
+     "3,5",
+     "jeśli > 20 mm"
+    ],
+    [
+     "EU-TIRADS 4: pośrednie ryzyko",
+     "lekko hipoechogeniczny; brak cech dużego podejrzenia",
+     "6–17",
+     "17",
+     "jeśli > 15 mm"
+    ],
+    [
+     "EU-TIRADS 5: duże ryzyko",
+     "co najmniej jedna cecha dużego podejrzenia: nieregularny kształt, nieregularne granice, mikrozwapnienia, znaczna hipoechogeniczność",
+     "26–87",
+     "87,7",
+     "jeśli > 10 mmᶜ"
+    ]
+   ],
+   "note": "ᵃ Gdy trudno ustalić obecność cech dużego podejrzenia, proponujemy zaklasyfikować guzek jako EU-TIRADS 4. ᵇ Biopsję należy wykonać niezależnie od kategorii EU-TIRADS, jeśli są patologiczne węzły chłonne lub guzek budzi podejrzenie naciekania poza tarczycę. ᶜ W guzkach dużego podejrzenia o wymiarze 5–10 mm biopsję należy rozważyć, jeśli są podejrzane węzły chłonne lub podejrzenie naciekania poza tarczycę."
+  },
+  {
+   "t": "more",
+   "title": "Doppler, elastografia, CEUS i ograniczenia TIRADS",
+   "sum": "Doppler – rola w ocenie ryzyka sporna, ale pomaga odróżnić zmiany nieunaczynione (gęsty koloid, torbiel, martwica) od litych i prowadzić biopsję. Elastografia – nieustalona (warianty PTC inne niż klasyczny i FTC bywają miękkie), nie rutynowo. CEUS – dobre wartości predykcyjne w metaanalizach, ale niespójność badań, koszt, podanie dożylne i brak rejestracji; przydatna do oceny obszaru po ablacji termicznej. \n\nWszystkie systemy TIRADS (punktowe i oparte na wzorcu) są podobnie dobre i zmniejszają liczbę zbędnych biopsji; w Europie – EU-TIRADS. Pułapki: zaprojektowane dla PTC (gorzej wykrywają wariant pęcherzykowy i FTC, rak rdzeniasty – sporne); błędy w guzkach torbielowatych i zapaleniach tarczycy; budowa lita zwiększa ryzyko, choć nie jest główną cechą; cechy naciekania torebki – zawsze opisać i biopsjonować; w razie wątpliwości co do cech dużego podejrzenia → EU-TIRADS 4; węzły opisuj osobno (prawidłowe / nieokreślone / podejrzane, poziomy I–VI).",
+   "min": 4,
+   "blocks": [
+    {
+     "t": "h",
+     "pl": "Uzupełniające techniki ultrasonograficzne",
+     "en": "Complementary ultrasound techniques"
+    },
+    {
+     "t": "h3",
+     "pl": "Badanie doplerowskie",
+     "en": "Doppler imaging"
+    },
+    {
+     "t": "p",
+     "pl": "Przydatność wzorca unaczynienia w badaniu doplerowskim do określania ryzyka złośliwości (ang. _risk of malignancy_, ROM) guzków jest sporna. Mimo dostępności czulszych technik (np. superrozdzielczość, obrazowanie mikronaczyniowe) ich rola pozostaje niejasna. Poza dostarczaniem informacji uzupełniających badanie doplerowskie może jednak pomóc odróżnić zmiany o zmniejszonym lub braku unaczynienia (np. gęsty koloid, guzki torbielowate lub martwicze) od guzków litych. Może więc pośrednio pomagać w ocenie ryzyka oraz w kierowaniu biopsją i zabiegami małoinwazyjnymi w zmianach mieszanych.",
+     "en": "The usefulness of the Doppler vascular pattern for defining the risk of malignancy (ROM) of thyroid nodules is controversial. Even if more sensitive techniques are now available (e.g. super-resolution, microvascular imaging), their role remains unclarified. However, besides providing complementary information, Doppler imaging may be indicated in order to differentiate between cases where vascularization is diminished or absent (e.g. thick colloid, cystic or necrotic nodules) from solid nodules. So, it may indirectly be useful for risk stratification and for guiding FNA and minimally invasive procedures in mixed thyroid lesions."
+    },
+    {
+     "t": "h3",
+     "pl": "Elastografia",
+     "en": "Elasto-sonography"
+    },
+    {
+     "t": "p",
+     "pl": "Rola elastografii pozostaje nieustalona. Badania jej przydatności nie doprowadziły do zgody co do jej stosowania ani opisywania. Co ważne, klasyczny wariant raka brodawkowatego tarczycy (ang. _papillary thyroid carcinoma_, PTC) wykazuje dużą sztywność, ale inne warianty PTC i rak pęcherzykowy (ang. _follicular thyroid carcinoma_, FTC) mogą mieć prawidłową sztywność. Wkład tej metody do standardowego USG nie uzasadnia więc jej rutynowego stosowania ani włączenia do systemów stratyfikacji ryzyka.",
+     "en": "The role of elastography remains unsettled. The studies concerning the usefulness of these techniques have not resolved a consensus on their use or reporting. Importantly, while the classical variant of papillary thyroid carcinoma (PTC) has demonstrated high stiffness, other variants of PTC and follicular thyroid carcinoma (FTC) may show a normal stiffness. Thus, the contribution of this method to the standard US imaging does not justify its routine use and inclusion in the risk-stratification systems (RSSs)."
+    },
+    {
+     "t": "h3",
+     "pl": "USG z kontrastem",
+     "en": "Contrast-enhanced ultrasound"
+    },
+    {
+     "t": "p",
+     "pl": "Kilka metaanaliz wskazuje, że USG z kontrastem (ang. _contrast-enhanced ultrasound_, CEUS) ma dość dużą dodatnią i ujemną wartość predykcyjną w ocenie ROM. Autorzy opisują jednak niespójność między badaniami i błąd publikacji. Choć metoda może więc dodać pewne informacje do badania w skali szarości, jej stosowanie jest ograniczone, bo środki kontrastowe są drogie, wymagają podania dożylnego i nie wszędzie są zarejestrowane w tym wskazaniu. CEUS dobrze uwidacznia natomiast obszary zablowane po ablacji termicznej (TA) i pomaga decydować o konieczności ponownego zabiegu.",
+     "en": "A few meta-analyses report that contrast-enhanced ultrasound (CEUS) has a rather high positive and negative predictive value for the assessment of the ROM. However, authors have reported inconsistency across studies and publication bias. Thus, even if these methods may add some information to gray-scale US examination, their use is limited because contrast agents are expensive, invasive, and not universally licensed for this purpose. However, CEUS provides a clear depiction of the ablated areas after thermal ablation (TA) of thyroid nodules and offers an advantage for guiding the need for repeat treatments."
+    },
+    {
+     "t": "h3",
+     "pl": "System TIRADS",
+     "en": "Thyroid Imaging and Reporting Data System"
+    },
+    {
+     "t": "p",
+     "pl": "Skale TIRADS zaproponowano, by poprawić powtarzalność opisu cech w USG między badającymi i ilościowo określać ryzyko złośliwości guzków. Dodatkowymi celami są ujednolicenie opisów, ułatwienie ich zrozumienia i standaryzacja zaleceń. Obecnie istnieje kilka systemów stratyfikacji: „oparte na wzorcu”, gdy do oceny ryzyka bierze się pod uwagę wszystkie cechy guzka, albo „punktowe”, gdy każdej cesze przypisuje się punkty. Żaden system nie okazał się konsekwentnie lepszy od innych, a powtarzalność ocen między badającymi jest podobna. Każdy system podaje wskazania do biopsji zależne od kategorii i wielkości guzka. Ponieważ wszystkie TIRADS zmniejszają liczbę niepotrzebnych biopsji, wszystkie właściwe towarzystwa naukowe popierają ich stosowanie. W Europie preferowanym systemem jest EU-TIRADS (tabela 2).",
+     "en": "TIRADS scores have been proposed for improving inter-observer reproducibility in the description of US features and quantifying malignancy risk of thyroid nodules. Additional goals are to unify the reports, to facilitate their understanding and to standardize the management recommendations. Currently, there are several stratification systems, either ‘pattern-based’ – when all the features of the nodule are taken into account to analyse its risk – or ‘point-based,’ when points are assigned to each US sign. No system has consistently demonstrated superiority over another, and the inter-observer reproducibility of the scores is similar. Each system provides recommendations for FNA, based on the score and size of the nodules. As all TIRADS reduce the number of unnecessary FNAs, all relevant specialty societies endorse using TIRADS. In Europe, the preferred system is the EU-TIRADS (Table 2)."
+    },
+    {
+     "t": "p",
+     "pl": "Choć skale TIRADS ilościowo stratyfikują ryzyko złośliwości, należy pamiętać, że:",
+     "en": "Even if TIRADS scores provide quantitative malignancy risk stratification, users should be aware of the following:"
+    },
+    {
+     "t": "ul",
+     "pl": [
+      "TIRADS opracowano i testowano głównie dla PTC, choć proponuje się je do oceny ryzyka każdego nowotworu tarczycy. Czułość w wykrywaniu wariantu klasycznego jest doskonała, ale wyraźnie mniejsza dla wariantu pęcherzykowego, a jeszcze mniejsza dla FTC. Trafność w rozpoznawaniu raka rdzeniastego jest sporna.",
+      "Błędy zdarzają się zwłaszcza w guzkach torbielowatych oraz w podostrym i przewlekłym zapaleniu tarczycy.",
+      "Budowa guzka nie należy do głównych cech EU-TIRADS. Należy jednak pamiętać, że ROM jest większe w guzkach całkowicie litych niż w głównie torbielowatych.",
+      "Cechy w USG sugerujące naciekanie poza tarczycę (uwypuklenie lub przerwanie torebki, przyleganie guzka do torebki) nie należą do głównych cech EU-TIRADS. Należy je jednak opisać, bo wiążą się z większym ROM i powinny skłonić do biopsji niezależnie od kategorii EU-TIRADS.",
+      "Stosując EU-TIRADS, gdy trudno ustalić obecność cech dużego podejrzenia, proponujemy zaklasyfikować guzek jako EU-TIRADS 4.",
+      "Skale TIRADS nie obejmują oceny węzłów chłonnych. Węzły szyjne należy opisywać zgodnie z terminologią wytycznych ETA z 2013 r. jako prawidłowe, nieokreślone lub podejrzane i lokalizować według sześciu poziomów szyi (ryc. 3). Cechy dużego podejrzenia: obszary torbielowate, mikrozwapnienia, wygląd podobny do tkanki tarczycy i chaotyczne unaczynienie przy braku widocznej wnęki."
+     ],
+     "en": [
+      "TIRADS have been designed and mainly tested for PTCs, although they are proposed to estimate the malignancy risk of any thyroid neoplasm. The sensitivity for the detection of the classical variant is excellent but decreases substantially for the follicular variant and even more for FTCs. Accuracy in identifying medullary thyroid carcinomas is debated.",
+      "Misdiagnoses may occur, especially in cystic nodules and in sub-acute as well as chronic thyroiditis.",
+      "Composition of the nodule is not included in the cardinal features of the EU-TIRADS. However, the users should consider that the ROM is higher in completely solid than mainly cystic ones.",
+      "Ultrasound features suggestive of extra-thyroidal extension (i.e. capsular bulging, disruption, or abutment by the thyroid nodule) are not included in the cardinal features of the EU-TIRADS. However, they should be described in the report as they are associated with a higher ROM and should prompt FNA irrespectively of EU-TIRADS score.",
+      "When using EU-TIRADS and in case of difficulties with ascertaining the presence of features of high suspicion, we suggest classifying these nodules as EU-TIRADS 4.",
+      "TIRADS scores do not include lymph node evaluation. Cervical lymph nodes should be described according to the 2013 ETA guidelines terminology as normal, indeterminate, or suspicious, and located using the six cervical levels nomenclature (Fig. 3). Features of high suspicion are the presence of cystic areas, microcalcifications, thyroid tissue-like appearance, and anarchic vascularity in the absence of a visible hilum."
+     ]
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Biopsja tarczycy",
+   "en": "Thyroid biopsy"
+  },
+  {
+   "t": "h3",
+   "pl": "Biopsja aspiracyjna cienkoigłowa",
+   "en": "Fine-needle aspiration"
+  },
+  {
+   "t": "p",
+   "pl": "Po ocenie klinicznej, biochemicznej i ultrasonograficznej, w rozmowie z chorym, można podjąć decyzję o wskazaniu do biopsji. Technika wykonywania biopsji wykracza poza zakres wytycznych – odsyłamy do niedawno opublikowanego filmu. Zasadniczo biopsję należy wykonywać pod kontrolą USG. Każdy system stratyfikacji ryzyka w USG ma własne punkty odcięcia wskazań do biopsji i trwa dyskusja o optymalnym progu. Wykazano, że zalecenia te zmniejszają liczbę zbędnych biopsji. Na przykład w prospektywnym porównaniu u 477 chorych pięciu międzynarodowo uznanych systemów (Amerykańskiego Towarzystwa Tarczycowego [ATA], AACE–ACE–AME, Amerykańskiego Kolegium Radiologii [ACR], ETA i Koreańskiego Towarzystwa Radiologii Tarczycy) zastosowanie ich kryteriów biopsji zmniejszyłoby liczbę biopsji o 17,1–53,4% (17,1% w K-TIRADS, 30,7% w EU-TIRADS, 34,9% w AACE/ACE/AME, 43,8% w ATA i 53,4% w ACR TIRADS). Odsetek przeoczonych raków w guzkach > 1 cm był mały – od 2,2% w ACR TIRADS do 4,1% w ATA TIRADS. Wszystkie systemy wydają się więc skutecznie zmniejszać liczbę niepotrzebnych biopsji kosztem czasowego odroczenia rozpoznania znikomej części raków. Rozpoznanie takich raków zostanie odroczone do czasu, aż urosną i przekroczą próg biopsji właściwy dla ich kategorii ryzyka w USG. Nie ma danych, by taka strategia wiązała się z istotnym pogorszeniem jakości życia albo zwiększeniem chorobowości i umieralności.",
+   "en": "Having obtained clinical, biochemical and US evaluation, and in a dialogue with the patient, a decision regarding the indication for FNA can be made. How to perform the FNA is beyond the scope of this guideline and we refer to a recent video. As a rule, FNA should be performed under US guidance. Each US RSS has its own cut-offs for guiding indications for FNA cytology, and there is a continuous debate on the optimum threshold. These recommendations have been shown to reduce the number of superfluous FNAs. For instance, compared prospectively in 477 patients, the performances of five internationally endorsed sonographic classification systems (those of the American Thyroid Association (ATA), American Association of Clinical Endocrinologists (AACE)-American College of Endocrinology (ACE)-Associazione Medici Endocrinologi (AME), American College of Radiology (ACR), ETA, and Korean Society of Thyroid Radiology), application of the FNA criteria would have reduced the number of biopsies performed by 17.1–53.4% (17.1% using K-TIRADS, 30.7% using EU-TIRADS, 34.9% applying AACE/ACE/AME, 43.8% for ATA, and 53.4% with ACR TIRADS). The percentage of missed carcinomas in nodules >1 cm was low comprising between 2.2% for ACR TIRADS and 4.1% for ATA TIRADS. Thus, all RSSs seem effective to reduce the number of unnecessary FNAs, at the expense of temporarily postponing the diagnosis of a minute proportion of carcinomas. The diagnosis of such carcinomas will be postponed until they eventually grow and are diagnosed after reaching the cut-off threshold defined for FNA, according to their US risk category. There is no evidence of this strategy implying a significant loss of quality of life or an increase in morbidity and mortality."
+  },
+  {
+   "t": "p",
+   "pl": "Wskazania do biopsji oparte na EU-TIRADS i czynniki, które mogą wpływać na tę decyzję, przedstawiono odpowiednio w tabelach 3 i 4. Ciężkie zaburzenia krzepnięcia są przeciwwskazaniem do biopsji, ale leczenie przeciwkrzepliwe nie, o ile INR jest poniżej 3. Leczenie przeciwpłytkowe nie jest bezwzględnym przeciwwskazaniem do biopsji.",
+   "en": "The indications for FNA, based on EU-TIRADS, and the factors that may influence this choice are described in Tables 3 and 4, respectively. Severe coagulation disorders represent a contraindication to FNA, while the use of anticoagulant therapy does not, as long as INR is below 3. Antiaggregant therapy is not an absolute contraindication to FNA."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 4. Czynniki inne niż wielkość i ryzyko w USG, które wzmacniają lub osłabiają wskazanie do BAC",
+   "head": [
+    "Rodzaj",
+    "Wzmacniają wskazanie",
+    "Osłabiają wskazanie"
+   ],
+   "rows": [
+    [
+     "Czynniki kliniczne",
+     "płeć męska; młody wiek; guzek pojedynczy; objawy ucisku przez guzek; rodzinny rak rdzeniasty lub MEN2 w wywiadzie; napromienianie głowy i szyi w dzieciństwie; planowana operacja tarczycy lub przytarczyc; preferencja chorego",
+     "długi wywiad stabilnego lub powoli rosnącego wola wieloguzkowego; ograniczona oczekiwana długość życia; istotne choroby współistniejące; preferencja chorego; łagodna choroba guzkowa tarczycy w rodzinie"
+    ],
+    [
+     "Czynniki genetyczne",
+     "jednogenowe zespoły z predyspozycją do chorób tarczycy; silnie obciążający wywiad rodzinny raka tarczycy (> 2 krewnych)",
+     "–"
+    ],
+    [
+     "Badania biochemiczne",
+     "podwyższona kalcytonina w surowicy; kalcytonina reagująca na test stymulacyjny u nosicieli mutacji RET",
+     "obniżone TSH"
+    ],
+    [
+     "Medycyna nuklearna",
+     "wychwyt 18-FDG; wychwyt MIBI",
+     "guzki autonomiczne w scyntygrafii"
+    ]
+   ],
+   "note": "Skróty: FDG – fluorodeoksyglukoza; MEN2 – zespół mnogiej gruczolakowatości wewnątrzwydzielniczej typu 2; MIBI – metoksyizobutyloizonitryl; MNG – wole wieloguzkowe."
+  },
+  {
+   "t": "p",
+   "pl": "Jeśli nie budzą dużego podejrzenia złośliwości, guzków nadczynnych nie należy biopsjonować. Scyntygrafię należy wykonać przy obniżonym TSH, niezależnie od tego, czy wolne hormony tarczycy są podwyższone. W pewnych sytuacjach scyntygrafia może być uzasadniona także przy prawidłowym TSH (np. na obszarach obecnego lub wcześniejszego niedoboru jodu i w wolu wieloguzkowym). Chodzi głównie o decyzję o kwalifikacji do biopsji lub leczenia jodem promieniotwórczym (RAI).",
+   "en": "Unless highly suspicious for malignancy, hyperfunctioning thyroid nodules should not be biopsied. Scintigraphy should be performed in case of subnormal serum TSH, with or without elevated free thyroid hormones. In certain situations, scintigraphy may be warranted also when TSH is normal (e.g. in current or formerly iodine deficient regions and in case of a multinodular goiter). The reasons mainly being to decide eligibility for FNA and/or radioactive iodine (RAI) treatment."
+  },
+  {
+   "t": "p",
+   "pl": "Biopsję należy powtórzyć w przypadku:",
+   "en": "FNA should be repeated in case of:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "pierwszego materiału niediagnostycznego;",
+    "cytologii Bethesda III;",
+    "rozbieżności między oceną ryzyka w USG (np. duże ryzyko) a wynikiem cytologii (np. łagodna cytologia)."
+   ],
+   "en": [
+    "a first non-diagnostic sample;",
+    "a Bethesda class III cytology;",
+    "discrepancy between US risk score (i.e. high risk) and cytological findings (i.e. benign cytology)."
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Biopsja gruboigłowa",
+   "en": "Core-needle biopsy"
+  },
+  {
+   "t": "p",
+   "pl": "Biopsja gruboigłowa (ang. _core-needle biopsy_, CNB), wykonywana sprężynowym urządzeniem z igłą o dużej średnicy, może dostarczyć mikrohistologiczny wycinek zmiany tarczycy. W analizie kosztów oraz ryzyka i korzyści nie widać wyraźnych zalet CNB – zabiegu bardziej inwazyjnego i droższego niż BAC.",
+   "en": "Core-needle biopsy (CNB), performed with a large bore spring-activated device, may provide a micro-histological sample from thyroid lesions. There are no clear advantages of using CNB, a more invasive and expensive procedure compared to FNA, based on cost and risk–benefit analysis."
+  },
+  {
+   "t": "p",
+   "pl": "CNB można rozważyć w następujących sytuacjach:",
+   "en": "CNB may be considered in the following situations:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "powtórnie nieadekwatna BAC – jako alternatywa dla operacji diagnostycznej;",
+    "powtórna cytologia Bethesda III;",
+    "gdy ocena histologiczna może poprawić rozpoznanie przedoperacyjne (np. podejrzenie raka nisko zróżnicowanego lub niezróżnicowanego, chłoniaka tarczycy, przerzutów do tarczycy)."
+   ],
+   "en": [
+    "repeat inadequate FNA as an alternative to diagnostic surgery;",
+    "repeat Bethesda class III cytology;",
+    "when histological assessment can improve pre-operative diagnosis (e.g. suspicion of poorly differentiated or undifferentiated thyroid cancer, thyroid lymphoma, thyroid metastases)."
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Jedyny dostępny system opisu wyników zaproponowała koreańska grupa badawcza ds. CNB tarczycy.",
+   "en": "The only available pathology reporting system has been proposed by the Korean thyroid CNB study group."
+  },
+  {
+   "t": "h3",
+   "pl": "Oznaczanie tyreoglobuliny, kalcytoniny i parathormonu w popłuczynach",
+   "en": "Wash-out thyroglobulin, calcitonin, and parathyroid hormone determination"
+  },
+  {
+   "t": "p",
+   "pl": "U chorych z podejrzeniem przerzutów do węzłów chłonnych rozpoznanie należy potwierdzić BAC pod kontrolą USG przed zaproponowaniem leczenia. W raku zróżnicowanym tarczycy należy dodać oznaczenie Tg w popłuczynach, a w raku rdzeniastym – kalcytoniny. Stężenie Tg w popłuczynach z przerzutowych węzłów jest zwykle znacznie większe niż we krwi i pozwala na pewne rozpoznanie. W niektórych przypadkach małych guzków z prawidłową kalcytoniną w surowicy, ale cytologicznym podejrzeniem raka rdzeniastego, albo przy podwyższonej kalcytoninie w surowicy pomocne może być oznaczenie kalcytoniny w popłuczynach z guzka. W rzadkich przypadkach gruczolaków przytarczyc położonych w tarczycy oznaczenie parathormonu w popłuczynach może potwierdzić podejrzenie kliniczne.",
+   "en": "In patients suspected of lymph node metastases, diagnostic confirmation should be obtained by US-guided FNA, before offering therapy. In the case of differentiated thyroid cancer, Tg washout determination should be added, and in the case of medullary thyroid cancer, calcitonin measurement. FNA-Tg washout levels in metastatic thyroid lymph nodes are usually much higher than in the circulation and allow a definitive diagnosis. In some cases of small nodules with normal serum calcitonin but cytological suspicion of medullary thyroid cancer, or in case of elevated serum calcitonin, calcitonin washout assessment of the nodule can be useful. In the rare cases of intranodular parathyroid adenomas, parathyroid hormone determination in FNA washout may confirm the clinical suspicion."
+  },
+  {
+   "t": "h",
+   "pl": "Patomorfologia",
+   "en": "Pathology"
+  },
+  {
+   "t": "h3",
+   "pl": "Cytopatologia",
+   "en": "Cytopathology"
+  },
+  {
+   "t": "p",
+   "pl": "Wyniki cytologii tarczycy należy opisywać w szeroko akceptowanym i uznanym systemie klasyfikacji. Obecnie najczęściej stosowany jest „System Bethesda opisywania cytopatologii tarczycy z 2017 r.” (TBSRTC), szeroko akceptowany na świecie. Jego zalety to dobrze określone wartości ROM, algorytmy postępowania powiązane z każdą kategorią i włączenie badań molekularnych do opisu. TBSRTC należy dostosować do warunków lokalnych, z lokalnym obliczeniem ROM na podstawie demografii, w tym lokalnej zapadalności na raka tarczycy. Istnieją jasno sformułowane wymogi kontroli jakości cytopatologii; szczegóły wykraczają poza zakres tego dokumentu. Tabela 5 pokazuje rozkład zmian łagodnych i złośliwych w poszczególnych kategoriach Bethesda.",
+   "en": "Thyroid cytopathology should be reported using a widely accepted and endorsed classification system. Currently, the most widely used system is ‘The 2017 Bethesda System for Reporting Thyroid Cytopathology’ (TBSRTC), enjoying wide acceptance internationally. Advantages include well-defined ROM rates, management algorithms linked to each diagnostic category, and integration of molecular tests in the reporting. TBSRTC should be integrated into the local setting, with local calculation of ROM based on demography, including local thyroid cancer incidence. There are clearly formulated requirements for cytopathology quality control. The details are beyond the scope of this document. Table 5 shows the distribution of benign and malignant entities across the different Bethesda categories."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 5. Rozkład rozpoznań w kategoriach Bethesda",
+   "head": [
+    "Kategoria",
+    "Definicja",
+    "Zmiany łagodne",
+    "Zmiany złośliwe",
+    "Oczekiwana częstość",
+    "Szacowane ryzyko raka (NIFTP nie jako rak)"
+   ],
+   "rows": [
+    [
+     "Bethesda I",
+     "niediagnostyczny",
+     "–",
+     "–",
+     "3–11%",
+     "5–10%"
+    ],
+    [
+     "Bethesda II",
+     "łagodny",
+     "guzek gruczolakowaty/rozrostowy/koloidowy; limfocytowe zapalenie tarczycy; podostre ziarniniakowe zapalenie tarczycy; ostre zapalenie tarczycy; choroba Gravesa-Basedowa",
+     "mikroraki brodawkowate w łagodnych guzkach",
+     "55–74%",
+     "0–3%"
+    ],
+    [
+     "Bethesda III",
+     "atypia o nieokreślonym znaczeniu lub zmiana pęcherzykowa o nieokreślonym znaczeniu (AUS/FLUS)",
+     "komórki wyściółki torbieli; choroba Hashimoto z atypią komórkową (pęcherzykową i limfocytową); guzek gruczolakowaty (komórkowy, z proliferacją mikropęcherzykową); gruczolak przytarczycy (struktury mikropęcherzykowe); rozrost z komórek Hürthle’a z brakiem koloidu",
+     "PTC, zwłaszcza wariant pęcherzykowy; wysoko zróżnicowany rak pęcherzykowy; rak z komórek Hürthle’a; chłoniak",
+     "5–15%",
+     "10–30%"
+    ],
+    [
+     "Bethesda IV",
+     "nowotwór pęcherzykowy lub podejrzenie nowotworu pęcherzykowego (FN/SFN)",
+     "guzek gruczolakowaty (komórkowy, z proliferacją mikropęcherzykową); gruczolak przytarczycy; rozrost z komórek Hürthle’a z brakiem koloidu; zmiany o utkaniu pęcherzykowym z niewielkimi zmianami jąder (powiększenie, nieregularny obrys, przejaśnienie chromatyny), bez prawdziwych brodawek i wewnątrzjądrowych pseudowtrętów",
+     "PTC, zwłaszcza wariant pęcherzykowy; wysoko zróżnicowany rak pęcherzykowy; rak z komórek Hürthle’a",
+     "2–25%",
+     "25–40%"
+    ],
+    [
+     "Bethesda V",
+     "podejrzenie nowotworu złośliwego",
+     "choroba Hashimoto z atypią komórkową",
+     "cechy podejrzane w kierunku PTC, MTC, chłoniaka lub innego nowotworu złośliwego",
+     "1–6%",
+     "50–75%"
+    ],
+    [
+     "Bethesda VI",
+     "nowotwór złośliwy",
+     "choroba Hashimoto z atypią komórkową",
+     "cechy rozstrzygające: PTC (prawdziwe brodawki, ciałka piaszczakowe, wewnątrzjądrowe pseudowtręty), MTC, rak nisko zróżnicowany/anaplastyczny, nowotwór nieendokrynny (płaskonabłonkowy, chłoniak, przerzut)",
+     "2–5%",
+     "97–99%"
+    ]
+   ],
+   "note": "Trzecie wydanie systemu Bethesda ukazało się po pierwszej publikacji online tego artykułu; podaje uaktualnione, nieco inne szacunki ryzyka. Skróty: ATC – rak anaplastyczny tarczycy; MTC – rak rdzeniasty; NA – nie dotyczy; NIFTP – nieinwazyjny nowotwór pęcherzykowy tarczycy z jądrami typu brodawkowatego; PTC – rak brodawkowaty."
+  },
+  {
+   "t": "more",
+   "title": "Opis cytologii i immunocytochemia",
+   "sum": "Minimalny opis cytologii: identyfikacja chorego, wyniki obrazowania i kategoria TIRADS, adekwatność materiału, opis mikroskopowy (komórki i koloid), badania dodatkowe, kategoria i podkategoria, lokalne ryzyko złośliwości. Immunocytochemia (HBME-1, galektyna-3, CK19, BRAF V600E, Pan-Trk, ALK) – nie rutynowo; kalcytonina, Tg, TTF1 – np. w BAC podejrzanych węzłów.",
+   "min": 1,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "Minimalne wymagania dla opisu cytologii BAC tarczycy",
+     "en": "Minimum requirements for a thyroid FNA cytopathology report"
+    },
+    {
+     "t": "ul",
+     "pl": [
+      "Identyfikacja chorego",
+      "Wyniki badań obrazowych i, jeśli dostępna, kategoria TIRADS",
+      "Adekwatność materiału",
+      "Opis mikroskopowy materiału, w tym składników komórkowych i koloidu",
+      "Badania dodatkowe (jeśli wykonano)",
+      "Kategoria opisu i podkategoria (konkretne rozpoznanie)",
+      "Lokalne ROM danej kategorii diagnostycznej"
+     ],
+     "en": [
+      "Identification of the patient",
+      "Imaging findings and, if available, TIRADS score",
+      "Adequacy of the sample",
+      "Microscopic description of the material including cellular and colloid components",
+      "Ancillary testing (if performed)",
+      "Reporting category and subclassification (specific diagnosis)",
+      "The local ROM of the diagnostic category"
+     ]
+    },
+    {
+     "t": "h3",
+     "pl": "Immunocytochemia",
+     "en": "Immunocytochemistry"
+    },
+    {
+     "t": "p",
+     "pl": "Podstawą odróżniania guzków łagodnych od złośliwych pozostaje morfologia. Barwienia immunocytochemiczne HBME-1, galektyna-3 i CK19 są częściej dodatnie w rakach tarczycy, ale ich ekspresja jest zmienna i żadne pojedyncze barwienie nie ma wystarczającej czułości i swoistości, by zalecać je rutynowo. Nowe badania stosują przeciwciała wykrywające zmiany genetyczne, takie jak BRAF V600E (VE1), Pan-Trk czy ALK, ale nie zaleca się ich rutynowo. W niektórych szczególnych sytuacjach przydatne mogą być barwienia na kalcytoninę, Tg i TTF1, np. w BAC podejrzanych przerzutowych węzłów szyjnych.",
+     "en": "The morphology remains the cornerstone to distinguish benign from malignant nodules. HBME-1, Galectin-3, and CK19 immunostaining are more frequently positive in thyroid carcinomas, but their expressions are variable, and no single stain has sufficient sensitivity and specificity to be recommended for routine practice. There are recent studies applying antibodies to detect genetic alterations such as BRAF V600E (VE1), Pan-Trk, and ALK among others. However, they are not recommended for routine use. In some special situations, stains for calcitonin, Tg, and TTF1 can be useful, for example, in FNA of suspicious metastatic cervical lymph nodes."
+    }
+   ]
+  },
+  {
+   "t": "more",
+   "title": "Diagnostyka molekularna (z tabelą 6)",
+   "sum": "Testy molekularne (mutacje somatyczne, ekspresja genów, mikroRNA) mogą wskazać, które guzki z nieokreśloną cytologią są najpewniej łagodne (uniknięcie do 13,4% operacji diagnostycznych dla ThyroSeq i Afirma GSC) albo bardzo podejrzane. Tabela 6: NPV 95–97%, PPV 47–78%, czułość 91–94%, swoistość 68–90% w badaniach rejestracyjnych; każdy test ma ograniczenia walidacji. Uwaga: zmiany łagodne często mają mutacje RAS (i rearanżacje PAX8/PPARG) – binarne decyzje „mutacja = operacja” grożą nadmiernym leczeniem. Poza USA testy są głównie badawcze lub lokalne (publiczny test w Albercie), nierefundowane, drogie i bez danych długoterminowych. Profile dużego ryzyka (BRAF V600E lub RAS + TERT, PIK3CA, TP53) wiążą się z przerzutami odległymi.",
+   "min": 5,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "Diagnostyka molekularna w cytologii",
+     "en": "Molecular diagnostics applied to cytology"
+    },
+    {
+     "t": "p",
+     "pl": "Przy podejściu zintegrowanym – łączącym staranną ocenę ryzyka klinicznego, ultrasonograficznego i cytologicznego z lokalnymi danymi o wynikach i skuteczności testów – badania molekularne mogą poprawić diagnostykę guzków tarczycy, wskazując chorych z nieokreśloną cytologią, u których zmiana jest najpewniej łagodna. Na podstawie lokalnych danych o wynikach zintegrowanej ścieżki diagnostycznej taka strategia może pozwolić uniknąć operacji diagnostycznej albo wskazać chorych z dużym prawdopodobieństwem raka, kwalifikując ich do leczenia operacyjnego.",
+     "en": "Using an integrated approach combining careful clinical, US, and cytology malignancy risk assessment with the local outcome and test performance data, molecular testing may improve diagnostic outcomes for thyroid nodules by identifying patients with indeterminate cytology as most likely benign. Based on local integrated diagnostic pathway outcome data, this strategy may obviate diagnostic surgery or identify patients with a high likelihood of malignancy, allowing surgical treatment."
+    },
+    {
+     "t": "p",
+     "pl": "Obecnie dostępne testy molekularne z materiału BAC opierają się na wykrywaniu mutacji somatycznych, ocenie ekspresji genów i klasyfikatorach opartych na mikroRNA. Szczegóły testów ThyroSeq, Afirma Genomic Sequencing Classifier (GSC) i ThyGeNEXT/ThyraMIR podano w tabeli 6. Dla ThyroSeq i Afirma GSC opisywano uniknięcie nawet 13,4% operacji diagnostycznych. ThyroidPrint to klasyfikator ekspresji genów oparty na badaniu tylko dziesięciu mRNA. ThyroSPEC™ to panel wykrywania mutacji metodą spektrometrii mas MALDI-TOF, wykrywający 117 najczęstszych mutacji punktowych i 23 fuzje genów w raku tarczycy.",
+     "en": "Currently, available molecular FNA tests are based on examining for somatic mutations, evaluation of gene expression, and microRNA-based classifiers. For details of the ThyroSeq, the Afirma Genomic Sequencing Classifier (GSC) and the ThyGeNEXT/ThyraMIR, see Table 6. Up to 13.4% avoided diagnostic surgeries have been reported for the ThyroSeq and the Afirma GSC. ThyroidPrint is a gene expression classifier based on the interrogation of only ten mRNAs. ThyroSPEC™ is a MALDI-TOF mass spectrometry-based mutation detection panel that detects the most prevalent 117 point mutations and 23 gene fusions in thyroid cancer."
+    },
+    {
+     "t": "table",
+     "cap": "Tabela 6. Testy genetyczne wspomagające rozpoznanie raka tarczycy w materiale z BAC",
+     "head": [
+      "Cecha",
+      "Afirma GSC",
+      "ThyroSeq v3",
+      "ThyGeNEXT/ThyraMIR",
+      "ThyroidPrint"
+     ],
+     "rows": [
+      [
+       "Rodzaj testu",
+       "RNA NGS (ekspresja mRNA)",
+       "celowane NGS DNA i RNA",
+       "celowane NGS + ekspresja miRNA",
+       "ilościowa PCR w czasie rzeczywistym (ekspresja mRNA)"
+      ],
+      [
+       "Biomarkery",
+       "1115 genów (ekspresja) + gorące punkty mutacji + fuzje + LOH",
+       "112 genów + > 120 fuzji + 10 CNA + 19 genów (ekspresja)",
+       "10 genów + 28 fuzji + 10 miRNA (ekspresja)",
+       "10 genów"
+      ],
+      [
+       "NPV w badaniu rejestracyjnym",
+       "96%",
+       "97%",
+       "95%",
+       "95%"
+      ],
+      [
+       "PPV w badaniu rejestracyjnym",
+       "47%",
+       "66%",
+       "74%",
+       "78%"
+      ],
+      [
+       "Czułość w badaniu rejestracyjnym",
+       "91%",
+       "94%",
+       "93%",
+       "91%"
+      ],
+      [
+       "Swoistość w badaniu rejestracyjnym",
+       "68%",
+       "82%",
+       "90%",
+       "88%"
+      ],
+      [
+       "Liczebność: Bethesda III, IV (n)",
+       "114, 76",
+       "154, 93",
+       "92, 86",
+       "117, 153"
+      ],
+      [
+       "Zalety",
+       "kilka niezależnych badań walidacyjnych",
+       "najpełniejsze pokrycie mutacji i CNA, najwyższa NPV w badaniu rejestracyjnym spośród testów komercyjnych",
+       "najlepsza stratyfikacja ROM w guzkach z mutacją RAS",
+       "badanie rejestracyjne obejmowało próbę w Ameryce Południowej i Północnej; najwyższa PPV spośród testów komercyjnych"
+      ],
+      [
+       "Wady",
+       "mniej czułe wykrywanie mutacji, bo sekwencjonuje RNA, a nie DNA",
+       "badanie jednoośrodkowe wykazało podwojenie rozpoznań guzków nieokreślonych po wprowadzeniu ThyroSeq",
+       "wynik „umiarkowany” w 21% próbek nie wyjaśnia rozpoznania, bo ta kategoria ma 39% ryzyka złośliwości",
+       "brak danych o mutacjach, dotąd brak niezależnej walidacji"
+      ],
+      [
+       "Badanie walidacyjne",
+       "Patel i wsp.",
+       "Steward i wsp.",
+       "Lupo i wsp.",
+       "Zafereo i wsp."
+      ],
+      [
+       "Zastrzeżenia do walidacji",
+       "badania porejestracyjne dają sprzeczne wyniki co do NPV, bo operowane guzki w kohorcie walidacyjnej nie reprezentują wszystkich guzków nieokreślonych – rzeczywista korzyść niejasna; podobny problem pojawiłby się zapewne dla pozostałych testów, gdyby miały podobne badania",
+       "nieliczne badania porejestracyjne, skupione w ośrodkach trzeciego stopnia niereprezentatywnych dla całej praktyki – rzeczywista korzyść niejasna",
+       "brak niezależnej walidacji, więc brak dowodu powtarzalności podanej skuteczności; retrospektywne badanie walidacyjne",
+       "brak niezależnej walidacji; forma „zestawu” zamiast badania centralnego grozi zmiennością wyników między laboratoriami"
+      ]
+     ],
+     "note": "Zastrzeżenie: argumenty, że dzięki NPV i odsetkowi łagodnych wyników unika się niepotrzebnych operacji, błędnie zakładają, że bez badań molekularnych wszystkie guzki nieokreślone byłyby operowane diagnostycznie. Gdyby każdy dodatni wynik badania molekularnego prowadził do operacji, wprowadzenie tych badań znacznie zwiększyłoby nadmierne leczenie. O mutacjach RAS – zob. tekst. Skróty: CNA – zmiana liczby kopii; LOH – utrata heterozygotyczności; miRNA – mikroRNA; NGS – sekwencjonowanie nowej generacji; NPV/PPV – ujemna/dodatnia wartość predykcyjna."
+    },
+    {
+     "t": "p",
+     "pl": "Choć pełny profil genomowy materiału z BAC tarczycy oferują scentralizowane laboratoria w Ameryce Północnej, w innych krajach starania skupiły się na opracowaniu lokalnych laboratoryjnych testów molekularnych w warunkach badawczych w kilku ośrodkach w Europie i Azji Wschodniej oraz testu finansowanego ze środków publicznych w Kanadzie – z obiecującymi wynikami.",
+     "en": "Although a fully comprehensive genomic profile of thyroid FNAs is offered by centralized laboratories in North America, recent efforts in other countries have concentrated on developing local laboratory-developed thyroid molecular tests in research settings of a few centers in Europe and East Asia and a publicly funded test in Canada with promising results."
+    },
+    {
+     "t": "p",
+     "pl": "Co ważne, zmiany łagodne często mają mutacje RAS i opisywano w nich także rearanżacje PAX8/PPARG. Duże różnice w doniesieniach o częstości tych i innych biomarkerów w zmianach łagodnych wskazują na potrzebę danych z odpowiednio dużych prób, z oceną histologiczną zgodną z wytycznymi WHO, oraz na ostrożność przy włączaniu tych markerów, zwłaszcza do decyzji zero-jedynkowych zamiast uzupełniających – by uniknąć nadmiernego leczenia chorych z łagodnymi guzami tarczycy. Znaczna zmienność ocen między patologami w odróżnianiu łagodnych guzów z komórek pęcherzykowych od minimalnie inwazyjnych FTC utrudnia badania translacyjne nad wartością markerów molekularnych, bo histologiczny punkt odniesienia może być niejednoznaczny lub rozbieżny.",
+     "en": "Notably, benign lesions frequently exhibit RAS mutations and have been reported positive for PAX8/PPARG rearrangements. The pronounced variation in reports of the prevalence of these and other biomarkers in benign lesions suggests the need for data with sufficient sample size and histologic evaluation according to WHO guidelines, and caution when including these markers especially in binary instead of complementary diagnostic decisions to avoid overtreatment of patients with benign thyroid tumors. Considerable inter-observer variation for differentiating benign follicular cell-derived tumors and minimally invasive FTCs hamper translational studies assessing the value of molecular markers that aim to improve presurgical diagnosis because the histological reference for these studies can be ambiguous or discrepant."
+    },
+    {
+     "t": "p",
+     "pl": "Obecnie poza USA badania molekularne nieokreślonych wyników BAC ograniczają się głównie do badawczego stosowania lokalnych testów laboratoryjnych i testu finansowanego publicznie w Albercie (Kanada). Testy sprzedawane w USA nie są poza USA refundowane. Możliwe przyczyny to różnice systemów ochrony zdrowia, brak niezależnych badań walidacyjnych, brak długoterminowych badań wyników dla „łagodnych” wyników testów molekularnych oraz wysoki koszt, który obecnie ogranicza ich stosowanie poza USA.",
+     "en": "Currently, molecular FNA testing of indeterminate FNA outside of the USA is limited to mainly research use of local laboratory-developed tests and a publically funded test in Alberta/Canada. Molecular tests marketed in the USA are currently not used as reimbursed tests outside of the USA. Possible reasons for this are health care system differences, issues pertaining to lack of independent validation studies, lack of long-term outcome studies for ‘benign’ molecular tests, and the high cost that currently limits their use outside the USA."
+    },
+    {
+     "t": "p",
+     "pl": "Nadal dyskutuje się, czy pełny profil molekularny guzków może dostarczyć informacji rokowniczych i wpływać na zakres operacji. Profile molekularne dużego ryzyka (np. współwystępowanie mutacji BRAF p.V600E lub RAS z późnymi mutacjami w promotorze TERT, PIK3CA lub TP53) silnie wiążą się jednak z obecnością przerzutów odległych u chorych na raka zróżnicowanego tarczycy (DTC), zwiększając szansę, że guzek z nieokreśloną cytologią i mutacjami dużego ryzyka jest agresywnym rakiem.",
+     "en": "Whether the comprehensive molecular profile of thyroid nodules can provide prognostic information and guide the extent of surgery is still debated. However, high-risk molecular profiles (e.g. coexistence of either BRAF p.V600E or RAS mutations with late-hit mutations like those in TERT promoter, PIK3CA or TP53 genes) have been strongly associated with the presence of distant metastases in DTC patients, thus increasing the odds of an indeterminate thyroid nodule with high-risk mutations being aggressive cancer."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Inne niż USG metody obrazowania",
+   "en": "Non-ultrasound imaging modalities"
+  },
+  {
+   "t": "h3",
+   "pl": "Scyntygrafia tarczycy",
+   "en": "Thyroid scintigraphy"
+  },
+  {
+   "t": "p",
+   "pl": "Scyntygrafia tarczycy pozwala ocenić regionalną czynność tarczycy i wykryć guzki czynne. Rutynowo najczęściej stosuje się 99mTc, ze względu na niski koszt, szeroką dostępność i małe narażenie na promieniowanie. U mniejszości chorych może to jednak prowadzić do błędnego zaklasyfikowania guzków hipofunkcyjnych jako nadczynnych. Scyntygrafię należy wykonać, gdy TSH jest zahamowane lub na dolnej granicy normy. Na obszarach obecnego lub wcześniejszego niedoboru jodu guzki nadczynne mogą występować także u osób z prawidłowym TSH, co uzasadnia scyntygrafię.",
+   "en": "Thyroid scintigraphy allows the assessment of regional thyroid function and the detection of functioning nodules. For routine use, most often 99mTc is used, based on a combination of low cost, wide availability, and low radiation burden. However, in a minority, this approach may lead to the misclassification of hypofunctioning as hyperfunctioning nodules. Thyroid scintigraphy should be performed when serum TSH is suppressed or at the lower normal limits. Of note, in areas of current or previous iodine deficiency, hyperfunctioning nodules may also be seen in individuals with normal TSH, meriting the use of thyroid scintigraphy."
+  },
+  {
+   "t": "p",
+   "pl": "Choć nie proponujemy rutynowo scyntygrafii z [99mTc]Tc-MIBI, może być ona wartościowa przy nieokreślonej cytologii ze względu na stosunkowo dużą ujemną wartość predykcyjną dla raka. Podobnie u chorych z nieokreśloną cytologią pozytonowa tomografia emisyjna z 18F-fluoro-2-deoksy-D-glukozą ([18F]FDG-PET)/TK, choć wciąż dyskutowana, daje obiecujące wyniki w wykluczaniu raka. Rutynowe stosowanie ograniczają jednak koszt i mała dostępność.",
+   "en": "While we do not suggest [99mTc]Tc-MIBI imaging for routine use, it may be of value in case of indeterminate cytology, based on its relatively high negative predictive value for malignancy. Similarly, in patients with indeterminate cytology, 18F-fluoro-2-deoxy-D-glucose positron emission tomography ([^18^F]FDG-PET)/CT, although still debated, has shown promising results for excluding malignancy. Routine use of this resource, however, is limited in clinical practice by cost and limited accessibility."
+  },
+  {
+   "t": "p",
+   "pl": "Scyntygrafia tarczycy dostarcza przydatnych informacji:",
+   "en": "Thyroid scintigraphy provides useful information in:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "w pojedynczych guzkach nadczynnych – pozwala uniknąć biopsji, bo guzki nadczynne rzadko są złośliwe;",
+    "w wolu wieloguzkowym – pozwala odróżnić guzki hipofunkcyjne, kwalifikujące się do biopsji, od nadczynnych, które nie wymagają oceny cytologicznej;",
+    "przy kwalifikacji do leczenia radiojodem."
+   ],
+   "en": [
+    "solitary hyperfunctioning nodules, to avoid FNA biopsy, as hyperfunctioning nodules are rarely malignant;",
+    "multinodular goiter, to differentiate hypofunctioning nodules suitable for FNA from hyperfunctioning lesions that do not need cytologic evaluation;",
+    "to determine the eligibility for radioiodine therapy."
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Inne metody obrazowania",
+   "en": "Other imaging modalities"
+  },
+  {
+   "t": "p",
+   "pl": "Choć nie ma wskazań do wstępnej oceny choroby guzkowej tarczycy badaniami przekrojowymi (TK z kontrastem i rezonans magnetyczny [MR]) ani czynnościowymi (np. [18F]FDG-PET/TK), przypadkowo wykryte zmiany tarczycy mają ROM 5–13% w TK i MR oraz ok. 35% w przypadku zmian o dużej aktywności w [18F]FDG-PET/TK. Takie guzki należy diagnozować zgodnie z postępowaniem proponowanym w tych wytycznych.",
+   "en": "While there is no indication for initial evaluation of nodular thyroid disease using cross-sectional (i.e. contrast-enhanced CT and magnetic resonance imaging (MRI)) or functional (e.g. [^18^F]FDG-PET/CT) studies, incidentally detected thyroid lesions do have a ROM of 5–13% when using CT and MRI and of about 35% of high activity lesions when using [^18^F]FDG-PET/CT. These types of nodules should be investigated according to the diagnostic workup proposed in this guideline."
+  },
+  {
+   "t": "p",
+   "pl": "TK szyi i górnego śródpiersia należy wykonać przy ultrasonograficznym lub klinicznym podejrzeniu zamostkowego przedłużenia wola. Stosując kontrast, trzeba uwzględnić ryzyko tyreotoksykozy. Celem jest ocena szerzenia się do górnego śródpiersia, położenia i wymiarów tchawicy oraz relacji wola do przełyku.",
+   "en": "Neck and upper mediastinal CT scan should be performed in case of US or clinical suspicion of substernal extension. If using contrast media, the risk of thyrotoxicosis should be considered. The aim is to assess the extension into the upper mediastinum, the location and dimensions of the trachea, and the anatomical relation of the goiter to the oesophagus."
+  },
+  {
+   "t": "h",
+   "pl": "Możliwości leczenia: metody nieoperacyjne",
+   "en": "Therapeutic options: non-surgical approaches"
+  },
+  {
+   "t": "h3",
+   "pl": "Obserwacja kliniczna",
+   "en": "Clinical surveillance"
+  },
+  {
+   "t": "p",
+   "pl": "Większość łagodnych guzków tarczycy wykrywa się przypadkowo i są bezobjawowe. Przy braku podwyższonego TSH należy odradzać stosowanie hormonów tarczycy w celu obniżenia TSH – by ograniczyć zwiększoną chorobowość i umieralność związaną z takim leczeniem, ale głównie dlatego, że nie zmniejsza ono skutecznie wielkości guzków objawowych. Niedobór jodu i selenu wiąże się z częstszym występowaniem wola. Suplementacja jodu i selenu nie jest jednak zalecana w populacjach z ich dostateczną podażą. W ciągu roku istotny wzrost – zwiększenie o ≥ 20% co najmniej dwóch wymiarów, o co najmniej 2 mm, albo objętości > 50% – następuje tylko u mniejszości (w ciągu 5 lat u ok. 16%). Guzki bezobjawowe należy więc obserwować zgodnie z obrazem USG i oceną cytologiczną (tabela 1, ryc. 2).",
+   "en": "Most benign thyroid nodules are incidentally diagnosed and asymptomatic. In the absence of elevated TSH, the use of thyroid hormone in order to decrease TSH should be discouraged in order to limit the increased morbidity and mortality seen with such therapy, but mainly because of its lack of efficacy in adequately decreasing size in symptomatic nodules. Iodine as well as selenium deficiency is associated with increased goiter prevalence. However, neither iodine nor selenium supplementation is recommended in iodine and selenium replete populations. During 1 year, significant growth, defined as an increase ≥20% in at least two nodule diameters with a minimum increase of 2 mm, or nodule volume increase >50%, occur only in a minority of cases (over a period of 5 years it is about 16%). Thus, asymptomatic nodules should be followed based on the sonographic pattern and cytological assessment (Table 1, Fig. 2)."
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie radiojodem",
+   "en": "Radioiodine therapy"
+  },
+  {
+   "t": "p",
+   "pl": "Szczegółowe omówienie zawierają osobne wytyczne. Ok. 5–10% pojedynczych lub dominujących guzków tarczycy jest czynnych w scyntygrafii, z zahamowaniem otaczającego miąższu. Takie guzki są, z niezwykle rzadkimi wyjątkami, łagodne, nie należy ich biopsjonować i kwalifikują się do leczenia RAI. Większość chorych w chwili rozpoznania ma eutyreozę lub subkliniczną nadczynność tarczycy. Poza ciężką nadczynnością lub chorobami serca rzadko trzeba przygotowywać chorych lekami przeciwtarczycowymi. RAI podaje się najczęściej w stałej aktywności (np. 185–370 MBq); najczęściej daje eutyreozę, może wywołać niedoczynność i zmniejsza guzek o 30–50% w ciągu 12 miesięcy. Zaleca się obserwację do końca życia.",
+   "en": "An in-depth account is given in. Approximately 5–10% of solitary/dominant thyroid nodules are functioning on thyroid scintigraphy, with suppression of the peri-nodular thyroid tissue. Such nodules are, with extremely rare exceptions, benign, should not be biopsied, and are eligible for RAI treatment. Most patients are euthyroid or subclinically hyperthyroid at the time of diagnosis. Unless severely hyperthyroid or with cardiac comorbidity, individuals rarely need pre-treatment with anti-thyroid drugs. RAI is most often given as a fixed activity (e.g. 185–370 MBq), most often achieves euthyroidism, may cause hypothyroidism, and reduces nodule size by 30–50% in 12 months. Life-long follow-up is recommended."
+  },
+  {
+   "t": "p",
+   "pl": "Diagnostyka nienadczynnego wola wieloguzkowego, w tym BAC, powinna przebiegać zgodnie z opisanym algorytmem (ryc. 1 i 2). Objawowe i łagodne guzki mogą, jako alternatywa operacji, kwalifikować się do RAI, zwłaszcza u chorych obciążonych ryzykiem operacyjnym. Większość chorych otrzymuje RAI w stałej aktywności, zależnie od lokalnych przepisów. Niedoczynność jest rzadka (10–20% po 10 latach), ale zaleca się obserwację do końca życia. Objętość tarczycy zmniejsza się zwykle o 40% w ciągu 12 miesięcy, a u większości łagodzi to objawy. Przy małym wychwycie RAI lub dużym wolu wstępna stymulacja rekombinowanym TSH (rhTSH) zwiększa zmniejszenie objętości tarczycy o 35%, zwiększa najmniejsze pole przekroju tchawicy, poprawia czynność płuc i zmniejsza objawy ucisku.",
+   "en": "The diagnostic workup of non-hyperfunctioning multinodular goiters, including FNA, should accord with the previously described algorithm (Figs. 1 and 2). When symptomatic and benign, thyroid nodules may, as an alternative to surgery, be eligible for RAI, especially in case of patients at surgical risk. Most patients are offered fixed activity RAI, dependent on local regulations. Hypothyroidism is rare (10–20% after 10 years), but life-long follow-up is recommended. Thyroid volume is typically reduced by 40% within 12 months and alleviates symptoms in most. In case of low RAI uptake and/or a large goiter, prestimulation with rhTSH has been demonstrated to augment thyroid volume reduction by 35% and increases the smallest cross-sectional area of the trachea, improves pulmonary function, and reduces pressure symptoms."
+  },
+  {
+   "t": "h3",
+   "pl": "Techniki małoinwazyjne",
+   "en": "Minimally invasive techniques"
+  },
+  {
+   "t": "p",
+   "pl": "MIT to zabiegi ambulatoryjne wykonywane pod kontrolą USG, służące nieoperacyjnemu leczeniu zmian tarczycy powodujących objawy miejscowego ucisku lub problem estetyczny. Obejmują ablację etanolem (EA), polegającą na wstrzyknięciu etanolu bezpośrednio do jamy torbieli, oraz techniki ablacji termicznej (TA) z użyciem różnych źródeł energii: lasera, fal radiowych, mikrofal lub skupionej wiązki ultradźwięków o dużej intensywności. MIT dają istotne i trwałe zmniejszenie objętości guzka (57–77% po 5 latach) z równoległą poprawą objawów miejscowych i jakości życia związanej z chorobą. Nie wymagają znieczulenia ogólnego, rzadko powodują powikłania, a jeszcze rzadziej zaburzenia czynności tarczycy. EA jest preferowana jako skuteczne, bezpieczne i tanie leczenie objawowych guzków torbielowatych (lub w przewadze torbielowatych), natomiast TA – dzięki geometrycznemu i przewidywalnemu obszarowi zniszczenia tkanki – jest leczeniem pierwszego wyboru zmian litych. Zabiegi TA powinny łączyć niemal całkowite zniszczenie guzka (by zapobiec późnemu odrostowi) z oszczędzeniem obszarów ryzyka (by zminimalizować powikłania). TA jest alternatywą RAI i operacji w małych guzkach nadczynnych (< 10 ml), a w większych daje gorsze wyniki; wtedy można ją rozważyć u chorych, którzy odmawiają RAI lub operacji albo się do nich nie kwalifikują. Obecnie główne ograniczenia TA to mała dostępność i brak danych długoterminowych.",
+   "en": "MITs are out-patient procedures, performed under US guidance, for non-surgical management of thyroid lesions that cause local pressure symptoms or esthetic concerns. MITs include ethanol ablation (EA), based on the direct injection of ethanol into a cystic cavity, and TA techniques, which use various energy sources: laser, radiofrequency, microwaves, or high-intensity focused ultrasound. MITs result in a relevant and long-lasting decrease of nodule volume (57–77% at 5 years) that is paralleled by improvement of local symptoms and disease-related quality of life. These treatments do not require general anesthesia, rarely cause complications, and even more rarely thyroid dysfunction. EA is preferred as an effective, safe, and inexpensive treatment for cystic (or predominantly cystic) symptomatic thyroid nodules while TA procedures, due to their geometric and predictable volume of tissue destruction, are the first-line treatment for solid thyroid lesions. TA treatments should aim at a balance between nearly complete nodule destruction, to prevent late regrowth, and sparing of at-risk areas, to minimize the risk of complications. TA is an alternative to RAI and surgery in small hyperfunctioning nodules (<10 mL), while it performs poorer in larger nodules. In such cases, TA may be considered for patients who decline or are not candidates for RAI therapy or surgery. Currently, a major limitation of TA procedures use is their limited availability and lack of long-term data."
+  },
+  {
+   "t": "p",
+   "pl": "Wskazania do MIT – zob. zalecenia (tabela 1). Szczegóły stosowania TA w guzkach łagodnych, a nawet w rakach tarczycy bardzo małego ryzyka, zawierają najnowsze wytyczne poświęcone temu zagadnieniu.",
+   "en": "For MIT procedure indications, refer to recommendations (Table 1). For a more detailed account of the use of TA in benign nodules or even very low-risk thyroid carcinomas, we refer to the recent pertinent guidelines."
+  },
+  {
+   "t": "h",
+   "pl": "Możliwości leczenia: leczenie operacyjne",
+   "en": "Therapeutic options: surgical approach"
+  },
+  {
+   "t": "p",
+   "pl": "Ten rozdział przedstawia wskazania do operacji w postępowaniu z guzkami tarczycy, a nie zakres operacji ani dostępne techniki chirurgiczne z ich zaletami i wadami.",
+   "en": "This section is focused on providing the indications for the use of surgery in the management of thyroid nodules, rather than defining the extent of surgery and exploring the currently available surgical techniques and their advantages and disadvantages."
+  },
+  {
+   "t": "p",
+   "pl": "Obecnie operacja jest jedną z możliwych opcji u chorych z chorobą guzkową tarczycy, bo czułe metody diagnostyczne (USG, BAC) umożliwiają aktywną obserwację i stosowanie MIT. Jak wspomniano, każda decyzja terapeutyczna – nie tylko o operacji – musi uwzględniać preferencje chorego i dostępne alternatywy, w rozmowie z chorym.",
+   "en": "Currently, surgery is one of the possible management options in patients with nodular thyroid disease due to the development of sensitive diagnostic tools (US, FNA) enabling active surveillance and use of MIT. As detailed previously, any treatment decision, not only restricted to surgery, needs to take into consideration patient preference and available alternatives in a dialogue with the patient."
+  },
+  {
+   "t": "p",
+   "pl": "Zgodnie z algorytmem tych wytycznych (ryc. 2) operacja może być właściwa w następujących sytuacjach:",
+   "en": "According to the management algorithm of the present guideline (Fig. 2), surgery may be appropriate in the following scenarios:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "objawowa choroba guzkowa tarczycy – jako alternatywa MIT i RAI;",
+    "guzki zaklasyfikowane jako łagodne w cytologii lub małego ryzyka w USG (EU-TIRADS 2 lub 3), które z czasem stały się objawowe;",
+    "guzki z nieokreśloną cytologią (Bethesda III i IV), które nie nadają się do aktywnej obserwacji (duży wymiar, duże podejrzenie złośliwości w USG, objawy);",
+    "guzki z cytologią Bethesda V i VI."
+   ],
+   "en": [
+    "Symptomatic nodular thyroid disease, as an alternative option to MIT and RAI therapy.",
+    "Nodules that have been classified as benign at cytology and/or low risk at US (i.e. EU-TIRADS 2 or 3) and become symptomatic over time.",
+    "Nodules with indeterminate cytology (Bethesda class III and IV) that are not suitable for active surveillance (i.e. large size, high suspicion of malignancy on US, symptomatology).",
+    "Nodules with a Bethesda class V and VI cytology."
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "W guzkach o niepewnym potencjale złośliwości (cytologia Bethesda III–V) operacja pozwala na ostateczne rozpoznanie. Przed operacją należy uwzględnić wyniki badań molekularnych (jeśli dostępne). W chorobie ograniczonej do jednego płata zaleca się lobektomię/hemityreoidektomię. Jeśli taką zmianę rozpoznano w wolu guzkowym, należy rozważyć tyreoidektomię prawie całkowitą. W zmianach łagodnych (Bethesda II), nawet bezobjawowych, leczenie operacyjne można rozważyć w guzkach ≥ 4 cm (ze względu na ROM i większe prawdopodobieństwo fałszywie ujemnej BAC), w guzkach objawowych (ucisk na drogi oddechowe lub przełyk), przy problemie estetycznym oraz przy szerzeniu się za obojczyk i do śródpiersia. Operacja jest jedną z opcji – obok RAI i MIT – w guzkach nadczynnych i wolu wieloguzkowym toksycznym.",
+   "en": "For nodules of uncertain malignant potential (Bethesda class III–V cytology), surgery allows for a definitive diagnosis. Molecular test results (if available) should be considered prior to operation. For diseases limited to one lobe, lobectomy/hemithyroidectomy is recommended. If such a disease is diagnosed in a nodular goiter, near-total thyroidectomy should be considered. In benign lesions (Bethesda class II cytology), even if asymptomatic, surgical treatment may be considered for nodules ≥4 cm (due to the ROM and increased probability of a false negative FNA), symptomatic nodules (airway or esophagus compression), in case of cosmetic concern, and retro-clavicular and mediastinal extension. Surgery is one of the available therapeutic options, besides RAI and MIT, for hyperfunctioning nodules and toxic multinodular goiter."
+  },
+  {
+   "t": "h",
+   "pl": "Algorytm diagnostyczno-terapeutyczny",
+   "en": "Diagnostic and therapeutic algorithm"
+  },
+  {
+   "t": "p",
+   "pl": "Ryciny 1 i 2 oraz tabela 1 podsumowują diagnostykę, zalecenia wobec nowo rozpoznanego guzka tarczycy i dalsze postępowanie.",
+   "en": "Figures 1 and 2 and Table 1 summarize the diagnostic workup, the recommendations facing a newly diagnosed thyroid nodule and the following management strategies."
+  },
+  {
+   "t": "h",
+   "pl": "Uwagi końcowe i perspektywy",
+   "en": "Concluding remarks and future perspectives"
+  },
+  {
+   "t": "p",
+   "pl": "Dokument daje klinicystom przewodnik racjonalnego postępowania w chorobie guzkowej tarczycy. Choć bardzo niewiele guzków jest złośliwych, możliwość raka jest główną obawą, gdy zmiany w tarczycy trafiają do nas. USG szyi jest centralnym elementem algorytmu diagnostycznego – służy stratyfikacji ROM, prowadzeniu BAC i indywidualizacji postępowania, które obecnie się zaleca. U zdecydowanej większości chorych oba narzędzia dają wiarygodną podstawę do określenia postępowania początkowego: obserwacji, operacji lub leczenia nieoperacyjnego MIT. W części przypadków ocena ROM pozostanie jednak niepewna, a dalsze wybory – nierozstrzygnięte. Wtedy drogą naprzód jest doświadczenie lekarza i indywidualne decyzje uwzględniające czynniki związane z chorym i jego preferencje. W praktyce pojawiają się nowe narzędzia, takie jak badania molekularne, które w Europie nie są jeszcze powszechnie dostępne. Choć ich trafność analityczną i kliniczną dobrze zbadano, nie wykazano jeszcze, by analiza molekularna poprawiała wyniki leczenia chorych na tyle, by uzasadnić jej wprowadzenie do codziennej praktyki – takie badania są potrzebne w nadchodzących latach. Obecnie skupiamy się na opracowaniu międzynarodowo uznanego słownika pojęć USG pozwalającego na wspólny system stratyfikacji ryzyka, doskonaleniu i wdrażaniu szybko rozwijających się technik nieoperacyjnych oraz włączaniu do opieki swoistych dla choroby kwestionariuszy PRO, np. ThyPRO.",
+   "en": "The present document offers clinicians a guide to the rational management of nodular thyroid disease. Although very few nodules are malignant, the possibility of cancer represents the overriding concern when thyroid gland lesions are brought to our attention. Neck US is the central hub in the diagnostic algorithm aimed at stratifying the ROM, allowing guided FNA, and promoting the individualized management currently advocated. For the vast majority of patients, both tools provide a reliable foundation for defining the initial management strategy, whether follow-up, surgery or non-surgical treatment with MIT. However, in a number of cases, the estimates of the ROM will remain uncertain and the subsequent choices unsettled. In such cases, the clinicians’ experience and individualized choices based on patient-related factors and preferences represent the way forward. New tools are emerging in clinical practice, such as molecular testing, which are not yet generally available in Europe. While the analytic and clinical validity have been extensively studied, the ability of the molecular analysis to improve patient outcomes sufficiently to justify its incorporation into real-world clinical practice has yet to be proven. Such studies are warranted for years to come. The current focus is on developing an internationally endorsed lexicon of US findings allowing a common RSS, refining and implementing the rapidly evolving technology of non-surgical techniques, and involving disease-specific PRO tools, for example, the ThyPRO, in the management of our patients."
+  },
+  {
+   "t": "more",
+   "title": "Konflikt interesów i finansowanie",
+   "sum": "Pięcioro autorów bez konfliktu interesów; C. Durante, L. Hegedüs, E. Papini i R. Paschke zgłosili honoraria doradcze, konsultacyjne lub licencyjne (m.in. ThyroSPEC™ u R. Paschkego). Praca bez celowego finansowania.",
+   "min": 1,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "Konflikt interesów",
+     "en": "Declaration of interest"
+    },
+    {
+     "t": "p",
+     "pl": "Agnieszka Czarniecka, Gilles Russ, Fernando Schmitt, Paula Soares i Tamas Solymosi nie zgłaszają konfliktu interesów. Cosimo Durante zgłosił honoraria za udział w radach doradczych od EISAI, Eli Lilly i Roche. Laszlo Hegedüs zgłosił honoraria za konsultacje od Berlin-Chemie, Horizon, IBSA, Lundbeck, Merck-Serono i Novo Nordisk Foundation. Enrico Papini zgłosił honoraria za udział w radach doradczych od IBSA i Terumo oraz za konsultacje od Novo Nordisk. Ralf Paschke zgłosił opłaty licencyjne za ThyroSPEC™, grant od Bayer oraz honoraria za udział w radach doradczych od Bayer, Eisai i Ipsen.",
+     "en": "Agnieszka Czarniecka, Gilles Russ, Fernando Schmitt, Paula Soares, and Tamas Solymosi have no conflicts of interest to disclose. Cosimo Durante has reported advisory board honoraria from EISAI, Eli Lilly, and Roche. Laszlo Hegedüs has reported consultancy fees from Berlin-Chemie, Horizon, IBSA, Lundbeck, Merck-Serono, and Novo Nordisk Foundation. Enrico Papini has reported advisory board honoraria from IBSA and Terumo and consultancy fees from Novo Nordisk. Ralf Paschke has reported ThyroSPEC™ license fees, received grant from Bayer, and advisory board honoraria from Bayer, Eisai, and Ipsen."
+    },
+    {
+     "t": "h3",
+     "pl": "Finansowanie",
+     "en": "Funding"
+    },
+    {
+     "t": "p",
+     "pl": "Praca nie otrzymała żadnego celowego grantu od instytucji finansujących z sektora publicznego, komercyjnego ani non-profit.",
+     "en": "This work did not receive any specific grant from any funding agency in the public, commercial, or not-for-profit sector."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Guzki ma do 60% dorosłych, rak – 1–5% z nich; przesiewowe USG u osób bez objawów jest odradzane.",
+  "Ocena wstępna: wywiad, badanie, TSH (↓ → FT4, potem FT3; ↑ → FT4 i anty-TPO) i USG szyi z węzłami. Tg w surowicy – bez znaczenia na tym etapie.",
+  "EU-TIRADS: 2 (torbiel, gąbczasty) – ryzyko 0%; 3 (izo-/hiperechogeniczny) 2–4%; 4 (lekko hipoechogeniczny) 6–17%; 5 (nieregularny kształt lub granice, mikrozwapnienia, znaczna hipoechogeniczność) 26–87%.",
+  "BAC: EU-TIRADS 5 > 10 mm, 4 > 15 mm, 3 > 20 mm; zawsze przy podejrzanych węzłach lub naciekaniu poza tarczycę; pod kontrolą USG; INR < 3 nie przeszkadza.",
+  "Obniżone TSH → scyntygrafia; guzek nadczynny („gorący”) prawie nigdy nie jest rakiem – nie biopsjonuj, leczenie: radiojod (zmniejsza guzek o 30–50% w 12 miesięcy), TA albo operacja.",
+  "Bethesda: I – powtórz BAC; II – obserwacja (EU-TIRADS 5 – powtórz BAC); III – powtórz BAC; IV – zaproponuj operację; V i VI – zalecaj operację (w guzkach 5–10 mm możliwa obserwacja lub MIT).",
+  "Nie leczyć guzków lewotyroksyną przy eutyreozie; jod i selen tylko przy niedoborze. Torbiele – ablacja etanolem; lite łagodne objawowe – ablacja termiczna lub operacja.",
+  "Wzrost guzka = ≥ 20% w dwóch wymiarach (min. 2 mm) albo > 50% objętości; w 5 lat rośnie ok. 16% guzków."
+ ],
+ "practice": [
+  "Przypadkowy guzek w TK/USG tętnic: zleć TSH i USG tarczycy, nie od razu biopsję.",
+  "Przy obniżonym TSH najpierw scyntygrafia, potem ewentualnie biopsja tylko guzków „zimnych”.",
+  "Kierując na BAC, podaj kategorię EU-TIRADS i wymiar – progi zależą od obu.",
+  "Guzek EU-TIRADS 2 lub mały EU-TIRADS 3 (5–10 mm) nie wymaga kontroli; większe łagodne – USG po 3–5 latach.",
+  "Przed planową operacją tarczycy lub zabiegiem MIT rozważ oznaczenie kalcytoniny."
+ ],
+ "safety": [
+  "Ciężkie zaburzenia krzepnięcia są przeciwwskazaniem do BAC; leczenie przeciwkrzepliwe – nie, jeśli INR < 3.",
+  "Kontrast jodowy w TK u chorego z wolem może wywołać tyreotoksykozę.",
+  "Przed MIT: powtórny łagodny wynik cytologii, ocena ruchomości fałdów głosowych i zaburzeń krzepnięcia.",
+  "Supresyjne leczenie lewotyroksyną zwiększa chorobowość i umieralność, a guzków nie zmniejsza – nie stosować."
+ ],
+ "quiz": [
+  {
+   "q": "Guzek tarczycy 12 mm, lekko hipoechogeniczny, bez cech dużego podejrzenia, TSH prawidłowe, węzły chłonne bez zmian. Co zalecają wytyczne ETA?",
+   "options": [
+    "BAC, bo każdy guzek powyżej 10 mm wymaga biopsji",
+    "Scyntygrafia przed decyzją o biopsji",
+    "Kontrola USG za rok, bez biopsji",
+    "Kontrola USG za 3–5 lat, bez biopsji"
+   ],
+   "correct": 2,
+   "explain": "To EU-TIRADS 4 (próg BAC > 15 mm). Guzki EU-TIRADS 4 ≤ 15 mm bez biopsji ocenia się ponownie po roku; kontrola po 3–5 latach dotyczy EU-TIRADS 2 i 3."
+  },
+  {
+   "q": "Kobieta z guzkiem 25 mm ma TSH 0,05 mIU/l i prawidłowe FT4. Jaki jest następny krok?",
+   "options": [
+    "Scyntygrafia tarczycy",
+    "BAC pod kontrolą USG",
+    "Oznaczenie kalcytoniny",
+    "TK szyi z kontrastem"
+   ],
+   "correct": 0,
+   "explain": "Przy obniżonym TSH wykonuje się scyntygrafię, by wykryć guzek nadczynny – takich guzków nie biopsjonuje się, bo prawie nigdy nie są złośliwe, a kwalifikują się do radiojodu."
+  },
+  {
+   "q": "Wynik BAC guzka 18 mm, EU-TIRADS 4: Bethesda IV (nowotwór pęcherzykowy). Jakie postępowanie proponują autorzy?",
+   "options": [
+    "Powtórzenie BAC za 3 miesiące",
+    "Kontrola USG po roku",
+    "Ablacja termiczna guzka",
+    "Zaproponowanie operacji"
+   ],
+   "correct": 3,
+   "explain": "W Bethesda IV, niezależnie od kategorii EU-TIRADS, proponuje się operację (diagnostyczną), z badaniem molekularnym, jeśli jest dostępne. Obserwacja to alternatywa tylko w guzkach EU-TIRADS 5 o wymiarze 5–10 mm."
+  },
+  {
+   "q": "Chory na warfarynie ma guzek EU-TIRADS 5 o wymiarze 14 mm. Kiedy można wykonać BAC według wytycznych?",
+   "options": [
+    "Dopiero po zamianie warfaryny na heparynę",
+    "Jeśli INR jest poniżej 3",
+    "Jeśli INR jest poniżej 1,5",
+    "Dopiero po 5 dniach przerwy w leczeniu"
+   ],
+   "correct": 1,
+   "explain": "Ciężkie zaburzenia krzepnięcia są przeciwwskazaniem, ale leczenie przeciwkrzepliwe nie – o ile INR < 3. Leki przeciwpłytkowe też nie są bezwzględnym przeciwwskazaniem."
+  },
+  {
+   "q": "Która cecha w USG NIE należy do cech dużego podejrzenia klasyfikujących guzek jako EU-TIRADS 5?",
+   "options": [
+    "Nieregularne granice guzka",
+    "Mikrozwapnienia w guzku",
+    "Obwodowe zwapnienie skorupkowe",
+    "Znaczna hipoechogeniczność guzka"
+   ],
+   "correct": 2,
+   "explain": "Cechy dużego podejrzenia to nieregularny kształt, nieregularne granice, mikrozwapnienia i znaczna hipoechogeniczność. Makrozwapnienia, w tym obwodowe (skorupkowe), oraz cienkie halo wymieniono jako cechy niepodejrzane."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Progi BAC wg EU-TIRADS",
+   "back": "EU-TIRADS 5 > 10 mm; 4 > 15 mm; 3 > 20 mm; EU-TIRADS 2 – nie (chyba że planuje się leczenie). Zawsze przy podejrzanych węzłach lub naciekaniu poza tarczycę."
+  },
+  {
+   "front": "Ryzyko raka w kategoriach EU-TIRADS (szacunek ETA)",
+   "back": "2 – 0%; 3 – 2–4%; 4 – 6–17%; 5 – 26–87%."
+  },
+  {
+   "front": "Cechy dużego podejrzenia (EU-TIRADS 5)",
+   "back": "Nieregularny kształt, nieregularne granice, mikrozwapnienia, znaczna hipoechogeniczność."
+  },
+  {
+   "front": "Badania hormonalne przy guzku tarczycy",
+   "back": "TSH; gdy ↓ – FT4 (a gdy prawidłowe – FT3) i scyntygrafia; gdy ↑ – FT4 i anty-TPO. Tg w surowicy – bez znaczenia."
+  },
+  {
+   "front": "Postępowanie wg Bethesda (ETA)",
+   "back": "I – powtórz BAC; II – obserwacja (EU-TIRADS 5 – powtórz); III – powtórz BAC; IV – zaproponuj operację; V/VI – zalecaj operację."
+  },
+  {
+   "front": "Definicja istotnego wzrostu guzka",
+   "back": "Zwiększenie o ≥ 20% co najmniej dwóch wymiarów (min. 2 mm) albo objętości > 50%, albo objawy ucisku."
+  },
+  {
+   "front": "Kiedy powtórzyć BAC?",
+   "back": "Materiał niediagnostyczny, Bethesda III, rozbieżność USG (duże ryzyko) z cytologią (łagodna), istotny wzrost guzka."
+  },
+  {
+   "front": "Leczenie nieoperacyjne guzków",
+   "back": "Guzek nadczynny – radiojod (lub TA, operacja); torbiel – ablacja etanolem; lity łagodny objawowy – ablacja termiczna; lewotyroksyna – nie."
+  }
+ ],
+ "gloss": {
+  "BAC": "biopsja aspiracyjna cienkoigłowa (ang. fine-needle aspiration, FNA)",
+  "FNA": "biopsja aspiracyjna cienkoigłowa",
+  "EU-TIRADS": "europejski system oceny ryzyka guzków tarczycy w USG (kategorie 1–5)",
+  "TIRADS": "system opisu i oceny ryzyka guzków tarczycy w USG",
+  "ETA": "European Thyroid Association – Europejskie Towarzystwo Tarczycowe",
+  "CNB": "biopsja gruboigłowa (ang. core-needle biopsy)",
+  "CEUS": "USG z kontrastem",
+  "MIT": "techniki małoinwazyjne (ablacja etanolem, ablacja termiczna)",
+  "TA": "ablacja termiczna (laser, fale radiowe, mikrofale, HIFU)",
+  "EA": "ablacja etanolem",
+  "RAI": "leczenie jodem promieniotwórczym (radiojodem)",
+  "ROM": "ryzyko złośliwości (ang. risk of malignancy)",
+  "PTC": "rak brodawkowaty tarczycy",
+  "FTC": "rak pęcherzykowy tarczycy",
+  "MTC": "rak rdzeniasty tarczycy",
+  "ATC": "rak anaplastyczny tarczycy",
+  "DTC": "rak zróżnicowany tarczycy",
+  "NIFTP": "nieinwazyjny nowotwór pęcherzykowy tarczycy z jądrami typu brodawkowatego",
+  "AUS/FLUS": "atypia lub zmiana pęcherzykowa o nieokreślonym znaczeniu (Bethesda III)",
+  "FN/SFN": "nowotwór pęcherzykowy lub jego podejrzenie (Bethesda IV)",
+  "TBSRTC": "System Bethesda opisywania cytologii tarczycy",
+  "PRO": "wyniki zgłaszane przez chorego (kwestionariusze)",
+  "MIBI": "metoksyizobutyloizonitryl (znacznik w scyntygrafii)",
+  "rhTSH": "rekombinowany ludzki TSH",
+  "TRAb": "przeciwciała przeciw receptorowi TSH",
+  "NPV": "ujemna wartość predykcyjna",
+  "PPV": "dodatnia wartość predykcyjna",
+  "NGS": "sekwencjonowanie nowej generacji",
+  "MEN2": "zespół mnogiej gruczolakowatości wewnątrzwydzielniczej typu 2"
+ }
+}

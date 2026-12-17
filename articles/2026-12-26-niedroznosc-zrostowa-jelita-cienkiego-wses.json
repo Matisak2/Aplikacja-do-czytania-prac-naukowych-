@@ -1,0 +1,840 @@
+{
+ "id": "2026-12-26-niedroznosc-zrostowa-jelita-cienkiego-wses",
+ "date": "2026-12-26",
+ "kind": "podstawy",
+ "domain": "chirurgia",
+ "minutes": 21,
+ "minutesFull": 26,
+ "long": false,
+ "lek": true,
+ "title": "Niedrożność jelita cienkiego na tle zrostów – wytyczne bolońskie WSES (TK z kontrastem, 72 h leczenia zachowawczego, kiedy operować)",
+ "titleOrig": "Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update of the evidence-based guidelines from the world society of emergency surgery ASBO working group",
+ "why": "Niedrożność zrostowa to jeden z najczęstszych powodów przyjęcia na chirurgię z SOR-u i klasyk LEK-u. Wytyczne WSES porządkują wszystko: **kiedy operować od razu** (zapalenie otrzewnej, zadzierzgnięcie, niedokrwienie), jak prowadzić leczenie zachowawcze (nic doustnie, zgłębnik, płyny, potas), po co **TK z kontrastem Gastrografin** i zdjęcie po 24 h oraz dlaczego **72 h** to granica. Plus pułapki: biegunka przy niepełnej niedrożności i mało objawów u starszych.",
+ "scope": {
+  "full": true,
+  "text": "Pełne tłumaczenie całych wytycznych (bez streszczenia i bibliografii). W tekście głównym: wprowadzenie, definicje, epidemiologia, diagnostyka (wywiad, badania, zdjęcia, kontrast, TK, USG/MR), tabela 5 ze wszystkimi zaleceniami, leczenie zachowawcze i operacyjne, szczególne grupy (młodzi, starsi, ciąża) i wnioski. W omówieniach (pełny tekst pod przyciskiem): metody z tabelami 1–2, klasyfikacje zrostów i skale ryzyka (tabela 3), zapobieganie zrostom i bariery (tabela 4). Rycina 1 opisana słownie; ryciny 2 (algorytm) nie ma w dostępnym tekście – opisano ją na podstawie zaleceń."
+ },
+ "readerNotes": [
+  "To **aktualizacja z 2017 r.** (opublikowana w 2018 r.) – część danych ma już kilka lat; m.in. zapowiadane badanie z randomizacją laparoskopii vs laparotomii w ASBO od tego czasu się ukazało. Sprawdź, czy WSES nie wydało nowszej wersji.",
+  "Wytyczne nie podają **dawki ani rodzaju kontrastu** rozpuszczalnego w wodzie (w praktyce najczęściej amidotrizoesan – Gastrografin – doustnie lub przez zgłębnik); stosuj protokół swojego szpitala. Kontrast hiperosmolarny jest przeciwwskazany przy ryzyku zachłyśnięcia bez zabezpieczenia dróg oddechowych.",
+  "Siła zaleceń jest **przeważnie słaba** (II) przy dowodach C – w tym kluczowe „leczenie zachowawcze z wyboru” (IIC) i „72 h” (IIB). Tabela 5 bywa niekonsekwentna (np. zdjęcia przeglądowe „IIC” przy dowodach B; sondy trójkanałowe „IIC” przy dowodach A2); w piśmiennictwie jest literówka „Kusunoki 205”.",
+  "Usterki oryginału: „1,4 (95% CI 1,0–1,8%)” bez znaku procentu przy wartości; „kontrakt” zamiast „kontrast” (_contract_); w opisie skali PAI podano zakres 1–3, choć w oryginalnej publikacji PAI ocenia się 0–3 (0 = brak zrostów). Ryciny 2 (algorytm) nie ma w tekście dostępnym w PMC.",
+  "Badanie z sondami trójkanałowymi (niepowodzenia 10,4% vs 53,3%) ma nietypowo wysoki odsetek niepowodzeń zgłębnika – autorzy sami ostrzegają przed interpretacją. W Polsce standardem pozostaje zgłębnik nosowo-żołądkowy.",
+  "Próg CRP > 75 podano bez jednostki (najpewniej mg/l); leukocytoza > 10 000/mm³ (= 10 G/l) – oba mają małą czułość i swoistość.",
+  "Dane o ciąży pochodzą z 46 opisów przypadków (odsetki dla badań obrazowych liczono z 12 opisów) – to bardzo słabe dowody, choć 94% niepowodzeń leczenia zachowawczego to ważny sygnał ostrzegawczy."
+ ],
+ "source": {
+  "authors": "Richard P. G. ten Broek, Pepijn Krielen, Salomone Di Saverio, Federico Coccolini, Walter L. Biffl, Luca Ansaloni, George C. Velmahos, Massimo Sartelli, Gustavo P. Fraga, Michael D. Kelly, Frederick A. Moore, Andrew B. Peitzman, Ari Leppaniemi, Ernest E. Moore, Johannes Jeekel, Yoram Kluger, Michael Sugrue, Zsolt J. Balogh, Cino Bendinelli, Ian Civil, Raul Coimbra, Mark De Moya, Paula Ferrada, Kenji Inaba, Rao Ivatury, Rifat Latifi, Jeffry L. Kashuk, Andrew W. Kirkpatrick, Ron Maier, Sandro Rizoli, Boris Sakakushev, Thomas Scalea, Kjetil Søreide, Dieter Weber, Imtiaz Wani, Fikri M. Abu-Zidan, Nicola De’Angelis, Frank Piscioneri, Joseph M. Galante, Fausto Catena, Harry van Goor",
+  "journal": "World Journal of Emergency Surgery",
+  "year": 2018,
+  "doi": "10.1186/s13017-018-0185-2",
+  "pmid": "29946347",
+  "pmcid": "PMC6006983",
+  "citation": "ten Broek RPG, Krielen P, Di Saverio S, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update of the evidence-based guidelines from the world society of emergency surgery ASBO working group. World J Emerg Surg. 2018;13:24."
+ },
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Zmiany: tłumaczenie na język polski; tabele 1–5 przetłumaczone i przeformatowane (z uwagami w notach); rycina 1 opisana słownie, rycina 2 opisana na podstawie tekstu; pominięcie streszczenia, bibliografii, linków i numerów odnośników; część rozdziałów jako omówienia z pełnym tekstem pod przyciskiem; dodanie uwag dla czytelnika, podsumowania, pytań i fiszek."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Wprowadzenie",
+   "en": "Background"
+  },
+  {
+   "t": "p",
+   "pl": "Niedrożność jelita cienkiego na tle zrostów (ang. _adhesive small bowel obstruction_, ASBO) to jedna z głównych przyczyn nagłych stanów chirurgicznych, zwłaszcza wymagających pilnej operacji. W Wielkiej Brytanii niedrożność jelita cienkiego była wskazaniem do 51% wszystkich pilnych laparotomii. Scott i wsp. opisali siedem pilnych zabiegów, które w USA odpowiadają za 80% wszystkich pilnych przyjęć chirurgicznych, powikłań, zgonów i kosztów; ASBO było najczęstszym rozpoznaniem zarówno w zabiegu nr 2 (resekcja jelita cienkiego), jak i nr 5 (adhezjoliza). Zrosty pooperacyjne są główną przyczyną niedrożności jelita cienkiego – odpowiadają za 60% przypadków.",
+   "en": "Adhesive small bowel obstruction (ASBO) is one of the leading causes of surgical emergencies and in particular of surgical emergencies that require an emergent operations. In the UK, small bowel obstruction was the indication for 51% of all emergency laparotomies. Scott et al. reported on seven emergency surgical procedures that account for 80% of all general surgery emergency admissions, morbidity, deaths, and healthcare expenditures in the USA. Adhesive small bowel obstruction was the most common diagnosis for both the top 2 (small bowel resection) and top 5 (adhesiolysis) procedures. Post-operative adhesions are the leading cause of small bowel obstructions, accounting for 60% of cases."
+  },
+  {
+   "t": "p",
+   "pl": "ASBO wyrządza duże szkody: średnio 8 dni hospitalizacji i 3% śmiertelności wewnątrzszpitalnej na epizod. Leczenia operacyjnego wymaga 20–30% chorych. Czas hospitalizacji i powikłania zależą od potrzeby operacji: średnio 16 dni po leczeniu operacyjnym wobec 5 dni po zachowawczym. W badaniu holenderskim z 2016 r. koszty oszacowano na 16 305 € przy leczeniu operacyjnym i 2227 € przy zachowawczym.",
+   "en": "ASBO causes considerable harm, resulting in 8 days of hospitalization on average and an in-hospital mortality rate of 3% per episode. Between 20 and 30% of patients with adhesive small bowel obstruction require operative treatment. Length of hospitalization and morbidity depend on the need for surgical intervention. Average hospitalization after surgical treatment of ASBO is 16 days, compared to 5 days following non-operative treatment. Associated costs in a Dutch study in 2016 were estimated at €16,305 for surgical and €2227 for non-operative treatment."
+  },
+  {
+   "t": "p",
+   "pl": "Choć ASBO jest częste, zapobieganie i leczenie często zależą od osobistych preferencji chirurga, a nie od standardowych protokołów opartych na dowodach. Publikacje o leczeniu ASBO zawierają wiele sprzecznych danych niskiej jakości.",
+   "en": "Although adhesive small bowel obstruction is a common condition, the prevention and treatment is often characterized by surgeons’ personal preferences rather than standardized evidence-based protocols. There is a large amount of conflicting and low-quality evidence in publications regarding treatment of adhesive small bowel obstruction."
+  },
+  {
+   "t": "p",
+   "pl": "Dlatego grupa robocza ds. ASBO Światowego Towarzystwa Chirurgii Ratunkowej (WSES) opracowała oparte na dowodach wytyczne wspierające decyzje w rozpoznawaniu i leczeniu ASBO. W tej aktualizacji wszystkie zalecenia uaktualniono według najnowszych danych i dodano dwa nowe rozdziały: zapobieganie ASBO i szczególne grupy chorych.",
+   "en": "Therefore, the World Society of Emergency Surgery (WSES) working group on ASBO has developed evidence-based guidelines to support clinical decision making in diagnosis and management of ASBO. In the present revision of these guidelines, all recommendations were updated according to the latest evidence available from the medical literature. Further, we have introduced two new sections: prevention of ASBO and special patient groups."
+  },
+  {
+   "t": "more",
+   "title": "Metody i klasyfikacja dowodów (tabele 1–2)",
+   "sum": "Wytyczne napisała grupa robocza WSES ds. ASBO; przeszukano MEDLINE i Embase (październik 2016), z filtrami SIGN dla badań z randomizacją i przeglądów oraz ręcznym przeglądem piśmiennictwa. Prace oceniano wg poziomów Oxford CEBM (A1 – metaanaliza ≥ 2 badań A2; A2 – dobre podwójnie zaślepione RCT; B – inne badania porównawcze; C – nieporównawcze; D – opinia ekspertów) i metodą GRADE.\n\nWnioski: A (przegląd lub ≥ 2 badania A2), B (1 badanie A2 lub ≥ 2 badania B), C (1 badanie B lub C), D (opinia ekspertów). Zalecenia: I – silne (gdy dowody A lub B pokazują, że korzyści wyraźnie przewyższają szkody), II – słabe (sugestia). Ostateczną wersję uzgodniono w grupie roboczej po rozesłaniu projektu.",
+   "min": 2,
+   "blocks": [
+    {
+     "t": "h",
+     "pl": "Metody",
+     "en": "Methods"
+    },
+    {
+     "t": "p",
+     "pl": "Wytyczne napisała grupa robocza ds. ASBO pod auspicjami WSES. W październiku 2016 r. systematycznie przeszukano MEDLINE i Embase słowami kluczowymi właściwymi dla każdego rozdziału, przypisanymi do haseł MeSH i wyszukiwanymi także jako tekst. Badania z randomizacją i przeglądy systematyczne wyszukiwano filtrami metodologicznymi Scottish Intercollegiate Guidelines Network (SIGN). Piśmiennictwo włączonych prac przeszukano ręcznie, a ekspertów zapytano, czy nie brakuje ważnych doniesień.",
+     "en": "The guideline was written under the auspices of the WSES by the ASBO working group. Systematic searches of the MEDLINE and Embase databases were carried out in October 2016 using the keywords relevant to each section. Terms relevant to each section of the guideline were mapped to MEDLINE Medical Subjects Headings (MeSH) terms, as well as searched for as text items. Articles describing randomized controlled trials and systematic reviews were searched for using the methodological filters of the Scottish Intercollegiate Guidelines Network. The bibliographies of included articles were subsequently hand-searched for other relevant references, and experts in the field were asked if they found any relevant reports missing."
+    },
+    {
+     "t": "h3",
+     "pl": "Krytyczna ocena",
+     "en": "Critical appraisal"
+    },
+    {
+     "t": "p",
+     "pl": "Prace wspierające zalecenia oceniano według poziomów dowodów Centre for Evidence-Based Medicine Uniwersytetu Oksfordzkiego (tabela 1). Klasyfikowano je według rodzaju i indywidualnie oceniano jakość metodą GRADE – wspólnym, rozsądnym i przejrzystym podejściem do oceny jakości danych i siły zaleceń. Przy każdym wniosku podano główne piśmiennictwo i poziom dowodów (tabela 2).",
+     "en": "Articles selected to support recommendations were assessed using the levels of evidence as published by the Centre for Evidence-Based Medicine of the University of Oxford (Table 1). Articles were classified according to the type of article and individually assessed for methodological quality using the GRADE method as proposed by the GRADE working group. That working group has developed a common, sensible, and transparent approach to grading the quality of evidence and strength of recommendations. The main literature on which the conclusion for each relevant topic is based is stated with the conclusion, accompanied by the level of evidence (Table 2)."
+    },
+    {
+     "t": "table",
+     "cap": "Tabela 1. Klasyfikacja dowodów dla pojedynczego artykułu",
+     "head": [
+      "Poziom",
+      "Badania interwencyjne",
+      "Badania dokładności diagnostycznej",
+      "Powikłania, działania niepożądane, etiologia, rokowanie"
+     ],
+     "rows": [
+      [
+       "A1",
+       "Przegląd systematyczny/metaanaliza co najmniej 2 niezależnych badań poziomu A2",
+       "",
+       ""
+      ],
+      [
+       "A2",
+       "Podwójnie zaślepione badanie z randomizacją dobrej jakości, z odpowiednią liczbą uczestników",
+       "Test porównany z testem referencyjnym; kryteria i wyniki określone z góry; ocena przez niezależnych obserwatorów; niezależna interpretacja; odpowiednia liczba kolejnych chorych; u wszystkich oba testy",
+       "Prospektywna kohorta z wystarczającą liczbą uczestników i obserwacją, odpowiednio kontrolowana pod kątem czynników zakłócających; wykluczony błąd selekcji w obserwacji"
+      ],
+      [
+       "B",
+       "Badania porównawcze bez wszystkich cech poziomu A2 (w tym badania kliniczno-kontrolne, kohortowe)",
+       "Test porównany z referencyjnym, ale bez wszystkich cech A2",
+       "Prospektywna kohorta bez wszystkich cech A2, retrospektywna kohorta lub badanie kliniczno-kontrolne"
+      ],
+      [
+       "C",
+       "Badania nieporównawcze",
+       "",
+       ""
+      ],
+      [
+       "D",
+       "Opinia ekspertów",
+       "",
+       ""
+      ]
+     ],
+     "note": ""
+    },
+    {
+     "t": "table",
+     "cap": "Tabela 2. Stopniowanie wniosków i zaleceń według poziomu dowodów i siły zalecenia",
+     "head": [
+      "Poziom",
+      "Podstawa"
+     ],
+     "rows": [
+      [
+       "A",
+       "Przegląd systematyczny (A1) lub co najmniej 2 niezależne badania poziomu A2 („istnieją dowody, że…”)"
+      ],
+      [
+       "B",
+       "Jedno badanie poziomu A2 lub co najmniej 2 niezależne badania poziomu B („prawdopodobne jest, że…”)"
+      ],
+      [
+       "C",
+       "Jedno badanie poziomu B lub C („istnieją przesłanki, że…”)"
+      ],
+      [
+       "D",
+       "Opinia ekspertów („grupa robocza zaleca…”)"
+      ],
+      [
+       "I",
+       "Silne zalecenie"
+      ],
+      [
+       "II",
+       "Słabe zalecenie (sugestia)"
+      ]
+     ],
+     "note": ""
+    },
+    {
+     "t": "p",
+     "pl": "Wnioski i zalecenia stopniowano według poziomu dowodów: od silnych („istnieją mocne dowody”, poziom A) do słabych („nie możemy być pewni”, poziom D). Zalecenia dzielono na silne (I) i słabe, czyli sugestie (II). Za silne uznawano je, gdy wystarczające dowody (poziom A lub B) pokazywały, że korzyści są klinicznie istotne i wyraźnie przewyższają szkody. Projekt wytycznych rozesłano wszystkim uczestnikom do komentarza i akceptacji, po czym osiągnięto konsensus w grupie roboczej; na podstawie uwag wprowadzono poprawki, tworząc ostateczną wersję.",
+     "en": "Conclusion and recommendations are graded according to the level of evidence from strong (“there is strong evidence for,” level A) to weak (“we cannot be confident,” level D). Recommendations were graded as strong recommendations (level I) or weak recommendation or suggestions (level II). Recommendations were considered strong recommendations if there is sufficient evidence (level A or B) demonstrating that the benefits of an intervention are of clinical importance and clearly outweigh the harm of the intervention. A concept guideline was sent to all involved for comment and approval after which internal consensus was reached between the members of the working group. Amendments were made based upon these comments, leading to the final version of this updated guideline."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Definicje",
+   "en": "Definitions"
+  },
+  {
+   "t": "h3",
+   "pl": "Zrosty otrzewnowe",
+   "en": "Peritoneal adhesions"
+  },
+  {
+   "t": "p",
+   "pl": "„Zrosty otrzewnowe” (lub po prostu „zrosty”) to tkanka włóknista łącząca powierzchnie lub narządy w jamie otrzewnej, które normalnie są oddzielone. Powstają w wyniku patologicznego gojenia uszkodzonej otrzewnej, w przeciwieństwie do prawidłowej naprawy _ad integrum_. Typowo tworzą się po urazie otrzewnej podczas operacji brzusznej. Inne przyczyny to radioterapia, endometrioza, stan zapalny i miejscowa reakcja na nowotwór. Zrosty nieoperacyjne są często częścią bardziej złożonej choroby, która może dawać przewlekły ból i powikłania – przez zrosty i inne mechanizmy. Leczenie przewlekłych dolegliwości brzusznych adhezjolizą jest kontrowersyjne. Te wytyczne dotyczą tylko rozpoznawania i leczenia ostrej niedrożności jelit.",
+   "en": "The term “peritoneal adhesions” or simply “adhesions” is defined as fibrous tissue that connects surfaces or organs within the peritoneal cavity that are normally separated. Such adhesions are the results of a pathological healing response of the peritoneum upon injury, as opposed to the normal “ad integrum” repair. Typical adhesions form after peritoneal injury from abdominal surgery. Other conditions that may cause peritoneal injury resulting in adhesion formation include radiotherapy, endometriosis, inflammation, and local response to tumors. Adhesions from a non-operative etiology are often part of a more complex pathology that can cause chronic pain and complications as the result of adhesions and other mechanisms. Management of chronic abdominal complications by adhesiolysis is controversial. The scope of the present guideline is limited to diagnosis and management of acute bowel obstructions."
+  },
+  {
+   "t": "h3",
+   "pl": "Niedrożność jelita cienkiego na tle zrostów",
+   "en": "Adhesive small bowel obstruction"
+  },
+  {
+   "t": "p",
+   "pl": "Niedrożność jelita cienkiego (ang. _small bowel obstruction_, SBO) to nagły stan chirurgiczny, w którym przeszkoda w jelicie cienkim utrudnia pasaż treści. Charakteryzują ją ból brzucha, wymioty, wzdęcie i zatrzymanie stolca. Zrosty są najczęstszą pojedynczą przyczyną SBO. Przyczyny niezrostowe to uwięźnięte przepukliny, zmiany zwężające (złośliwe i łagodne) oraz rzadsze – bezoary, nieswoiste zapalenia jelit i skręt. Ostatecznie zrostowe tło potwierdza się podczas operacji. Nieinwazyjnie można je uprawdopodobnić wywiadem wcześniejszych epizodów niedrożności zrostowej lub wykluczeniem innych przyczyn w badaniach obrazowych (najczęściej TK).",
+   "en": "Small bowel obstruction is a surgical emergency in which the obstruction of the small intestine hinders passage of intestinal contents. Small bowel obstruction is characterized by abdominal pain, vomiting, distention, and constipation. Adhesions are the single most common cause for small bowel obstruction. Nonadhesive etiologies of bowel obstruction include incarcerated hernias, obstructive lesions (malignant and benign), and a number of infrequent causes for bowel obstruction such as bezoars, inflammatory bowel disease, and volvulus. Definitive confirmation of the adhesive etiology of bowel obstruction is made during operative treatment. Methods to confirm the adhesive etiology of bowel obstruction non-invasively include a history of previous episodes of bowel obstruction by adhesions or exclusion of other causes of bowel obstruction by imaging (often CT scan)."
+  },
+  {
+   "t": "h3",
+   "pl": "Adhezjoliza",
+   "en": "Adhesiolysis"
+  },
+  {
+   "t": "p",
+   "pl": "Adhezjoliza to uwalnianie zrostów preparowaniem tępym lub ostrym podczas operacji. Może być głównym wskazaniem do zabiegu (np. reoperacja z powodu niedrożności zrostowej) albo wykonuje się ją podczas reoperacji z innych wskazań, by uzyskać dostęp do pola operacyjnego. Powikłana adhezjoliza oznacza niezamierzone uszkodzenie podczas uwalniania zrostów – najczęściej jelita. Uszkodzenia jelita dzielimy na:",
+   "en": "Adhesiolysis refers to releasing adhesions either by blunt or sharp dissection during surgery. It can be the primary indication for an operation, as in a reoperation for small bowel obstruction caused by adhesions. Adhesiolysis is also performed during reoperations for indications not related to adhesions in order to obtain sufficient access to the operative field. Complicated adhesiolysis refers to the event of inadvertent injury while performing adhesiolysis. Injuries during adhesiolysis are most frequently made to the bowel. These bowel injuries are classified as:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "**Uszkodzenie surowiczo-mięśniowe**: uszkodzenie otrzewnej trzewnej (błony surowiczej) i warstwy mięśni gładkich; światło jelita nie jest widoczne, brak wycieku treści.",
+    "**Enterotomia**: uszkodzenie pełnej grubości ściany; widoczna błona śluzowa lub światło jelita albo wyciek treści jelitowej.",
+    "**Perforacja rozpoznana z opóźnieniem**: uszkodzenie jelita podczas operacji, początkowo nierozpoznane – brzuch zamyka się z niezaopatrzonym uszkodzeniem, a stan chorego pogarsza się po operacji."
+   ],
+   "en": [
+    "Seromuscular injury: injury to the visceral peritoneum (serosa) and smooth muscle layer of the bowel. The lumen of the bowel or leakage of bowel contents is not visible.",
+    "Enterotomy: a full thickness injury to the bowel. The mucous layer or lumen of the bowel is visible, or there may be leakage of intestinal contents.",
+    "Delayed diagnosed perforation: bowel injuries made during surgery that initially go unrecognized. Typically, the abdomen is closed at the end of procedure with the bowel injury still in place, causing patients to deteriorate during the postoperative course."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Wyniki",
+   "en": "Results"
+  },
+  {
+   "t": "h3",
+   "pl": "Epidemiologia",
+   "en": "Epidemiology"
+  },
+  {
+   "t": "p",
+   "pl": "Ryzyko SBO jest największe po operacjach jelita grubego, ginekologicznych onkologicznych i u dzieci. Co dziesiąty chory ma co najmniej jeden epizod SBO w ciągu 3 lat po kolektomii. Reoperacje z powodu ASBO dotyczą 4,2–12,6% chorych po operacjach w wieku dziecięcym i 3,2% chorych po operacjach jelita grubego. Nawroty są częste: 12% chorych leczonych zachowawczo wraca do szpitala w ciągu roku, a 20% – w ciągu 5 lat. Po leczeniu operacyjnym ryzyko nawrotu jest nieco mniejsze: 8% po roku i 16% po 5 latach.",
+   "en": "The risk of SBO is highest following colorectal, oncologic gynecological, or pediatric surgery. One in ten patients develops at least one episode of SBO within 3 years after colectomy. Reoperations for ASBO occur in between 4.2 and 12.6% of patients after pediatric surgery patients, and 3.2% of colorectal patients. Recurrence of ASBO is also frequent; 12% of non-operatively treated patients are readmitted within 1 year, rising to 20% after 5 years. The risk of recurrence is slightly lower after operative treatment: 8% after 1 year and 16% after 5 years."
+  },
+  {
+   "t": "more",
+   "title": "Klasyfikacja zrostów i skale ryzyka (tabela 3)",
+   "sum": "Skala Zühlkego (stopnie 0–4) opisuje spoistość zrostów: 0 – brak, 1 – błoniaste, tępe preparowanie, 2 – częściowo ostre preparowanie, początki unaczynienia, 3 – tylko ostre preparowanie, wyraźne unaczynienie, 4 – narządy silnie zrośnięte, uszkodzenie trudne do uniknięcia. Nie mierzy rozległości. Skala AFS (ginekologia) ocenia jajniki i jajowody; wynik to strona z mniejszą sumą, więc AFS = 0 nie wyklucza zrostów, a powtarzalność jest mała.\n\nPAI (otrzewnowy wskaźnik zrostów) ocenia spoistość w 10 okolicach i jako jedyny przewiduje przebieg po operacji ASBO i ryzyko uszkodzeń przy adhezjolizie. Wszystkie te skale wymagają operacji i nie przewidują odległych powikłań.\n\nSkale przewidujące potrzebę operacji: Zielinski – obrzęk krezki, brak objawu „kału w jelicie cienkim” i całkowite zatrzymanie stolca i gazów (100 przypadków, wskaźnik zgodności 0,77); Baghdadi – radiologia, kryteria sepsy i choroby współistniejące (351 przypadków, AUC 0,80).",
+   "min": 2,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "Klasyfikacja zrostów",
+     "en": "Classification of adhesions"
+    },
+    {
+     "t": "p",
+     "pl": "W chirurgii ogólnej najczęściej używa się skali zrostów Zühlkego i wsp. (tabela 3), opartej na spoistości i niektórych cechach morfologicznych zrostów. Jest prosta i zrozumiała dla większości chirurgów i ginekologów, ale nie mierzy rozległości zrostów, a ich spoistość może być różna w różnych częściach brzucha. W ginekologii najczęściej stosuje się skalę American Fertility Society (AFS) do oceny zrostów w miednicy mniejszej: rozległość i nasilenie ocenia się w 4 miejscach – prawy jajnik, prawy jajowód, lewy jajnik, lewy jajowód. Sumuje się punkty dla strony prawej i lewej, a końcowym wynikiem AFS jest suma dla strony z mniejszą liczbą punktów (drugą pomija się). Chory z AFS = 0 może więc mieć zrosty. Skalę krytykuje się też za małą powtarzalność między badaczami, dlatego w nowszych badaniach popularność zyskała zmodyfikowana AFS.",
+     "en": "The most frequently used classification of adhesions in general surgery is the adhesion score according to Zühlke et al. (Table 3). The score is based on the tenacity and some morphologic aspects of the adhesions. The merits of this score are that it is easy to use and classifications are self-explanatory to most surgeons and gynecologists. The major drawback to the score is that it does not measure the extent of adhesions and that tenacity of adhesions can vary between different parts of the abdomen. The most used grading system in gynecological surgery is the American Fertility Society (AFS) score. The score is designed for grading adhesions in the small pelvis. Adhesions are scored for extent and severity at four sites: right ovary, right tube, left ovary, and left tube. The scores for the right and left side are summed, and the final AFS score is the score for the side with the lowest summed score while discarding the score for the other side. Thus, a patient with an AFS score of 0 can still have adhesions. Further critiques for this score include a relatively low inter-observer reproducibility. A modified AFS has therefore gained popularity in more recent studies."
+    },
+    {
+     "t": "table",
+     "cap": "Tabela 3. Klasyfikacja zrostów według Zühlkego i wsp.",
+     "head": [
+      "Stopień",
+      "Opis"
+     ],
+     "rows": [
+      [
+       "0",
+       "Brak zrostów lub zrosty nieistotne"
+      ],
+      [
+       "1",
+       "Zrosty błoniaste, łatwe do rozdzielenia preparowaniem tępym"
+      ],
+      [
+       "2",
+       "Preparowanie tępe możliwe, ale miejscami potrzebne ostre; początki unaczynienia"
+      ],
+      [
+       "3",
+       "Uwolnienie zrostów możliwe tylko preparowaniem ostrym; wyraźne unaczynienie"
+      ],
+      [
+       "4",
+       "Uwolnienie zrostów możliwe tylko preparowaniem ostrym; narządy silnie zrośnięte, uszkodzenie narządów trudne do uniknięcia"
+      ]
+     ],
+     "note": ""
+    },
+    {
+     "t": "p",
+     "pl": "Niedawno grupa robocza wprowadziła otrzewnowy wskaźnik zrostów (ang. _peritoneal adhesion index_, PAI): spoistość ocenia się w skali 1–3 w 10 określonych miejscach, łącząc spoistość i rozległość w jednym wyniku (ryc. 1). To jedyna skala zwalidowana jako czynnik rokowniczy rekonwalescencji po operacji ASBO i ryzyka uszkodzeń podczas adhezjolizy. Ograniczeniem wszystkich tych skal jest to, że wymagają oceny śródoperacyjnej, a żadnej nie zwalidowano względem odległego ryzyka powikłań zrostowych (lub ich nawrotu).",
+     "en": "A recently introduced score by the ASBO working group is the peritoneal adhesion index (PAI), which measures tenacity on a 1–3 scale at 10 predefined sites, to integrate tenacity and extent of adhesions in a single score (Fig. 1). This score is the only score that has been validated to be prognostic for convalescence after surgery for ASBO and the risk of injuries during adhesiolysis. A limitation to all these adhesion scores is that they are only applicable to operative cases because they require operative assessment. Furthermore, none of them has yet been validated to correlate with the long-term risk for (recurrence of) adhesion-related complications."
+    },
+    {
+     "t": "p",
+     "pl": "Ryc. 1 (opis słowny): otrzewnowy wskaźnik zrostów – schemat jamy brzusznej z 10 określonymi okolicami, w których ocenia się spoistość zrostów; wynik to suma punktów (rycina przedrukowana w oryginale za zgodą z innej publikacji).",
+     "en": "Fig. 1 Peritoneal adhesion index."
+    },
+    {
+     "t": "p",
+     "pl": "Innym rodzajem klasyfikacji jest stratyfikacja ryzyka przewidująca potrzebę operacji. Zielinski opisał trzy objawy radiologiczne i kliniczne związane z potrzebą eksploracji: obrzęk krezki, brak objawu „kału w jelicie cienkim” (ang. _small-bowel feces sign_) i całkowite zatrzymanie stolca i gazów. Skalę zwalidowano na 100 przypadkach ASBO (wskaźnik zgodności 0,77). Dokładniejszy model opisali Baghdadi i wsp. – obejmuje wyniki radiologiczne, kryteria sepsy i wskaźnik chorób współistniejących; choć bardziej złożony, osiągnął pole pod krzywą 0,80 w walidacji na 351 przypadkach.",
+     "en": "A different type of classification in the field of ASBO is risk stratification that predicts the need for surgery. Zielinski reported on three radiological and clinical signs that correlate with the need for surgical exploration: mesenteric edema, absence of the small-bowel feces sign, and obstipation. The score was validated in 100 cases of ASBO and predicted the risk with a concordance index of 0.77. A more accurate model was reported by Baghdadi et al. This score comprises radiological findings, sepsis criteria, and comorbidity index. Although the score is somewhat complex to assess, it correlates with an area under the curve of 0.80 in a validation study of 351 cases."
+    }
+   ]
+  },
+  {
+   "t": "more",
+   "title": "Zapobieganie zrostom: technika i bariery przeciwzrostowe (tabela 4)",
+   "sum": "Laparoskopia: reoperacje z powodu ASBO 1,4% vs 3,8% po operacjach otwartych (kohorty, różne wskazania); w chirurgii jelita grubego OR 0,62 (0,54–0,72), ale w 3 badaniach z randomizacją różnica nieistotna (OR 0,50; 0,20–1,2) – efekt umiarkowany. Zrosty nasilają: reakcja na ciało obce (rękawice pudrowane skrobią, siatki), diatermia monopolarna (mniej uszkodzeń przy bipolarnej i ultradźwiękowej); u zwierząt antybiotyki (zwłaszcza metronidazol) zmniejszają zrosty w sepsie.\n\nBariery przeciwzrostowe działają jak przekładka między uszkodzonymi powierzchniami otrzewnej. Hialuronian z karboksymetylocelulozą (Seprafilm®) zmniejsza reoperacje z powodu ASBO w chirurgii jelita grubego (3 badania, 1132 chorych, RR 0,49; 0,28–0,88) i jest opłacalny w operacjach otwartych; oksydowana celuloza (Interceed®) – badana tylko w ginekologii, niezalecana do zapobiegania ASBO; glikol polietylenowy – małe badania.\n\nZapobieganie wtórne: 4% ikodekstryna (Adept®) po operacji ASBO – nawroty 2,19% (2/91) vs 11,11% (10/90) po średnio 41,4 miesiąca (p < 0,05); tania i bezpieczna, można ją podać też laparoskopowo, choć hialuronian z karboksymetylocelulozą może być skuteczniejszy.",
+   "min": 4,
+   "blocks": [
+    {
+     "t": "h",
+     "pl": "Zapobieganie",
+     "en": "Prevention"
+    },
+    {
+     "t": "h3",
+     "pl": "Technika operacyjna",
+     "en": "Surgical technique"
+    },
+    {
+     "t": "p",
+     "pl": "Główne zasady zapobiegania zrostom i ich powikłaniom to minimalizowanie urazu operacyjnego i stosowanie środków wspomagających. Często uważa się, że laparoskopia zmniejsza tworzenie zrostów i ryzyko ASBO. W przeglądzie systematycznym badań kohortowych reoperacje z powodu ASBO dotyczyły 1,4% (95% CI 1,0–1,8%) chorych po laparoskopii i 3,8% (95% CI 3,1–4,4%) po operacji otwartej, ale grupy różniły się rodzajem i wskazaniami do operacji. W niedawnej metaanalizie SBO po operacjach jelita grubego ASBO po laparoskopii było nieco rzadsze niż po operacjach otwartych (OR 0,62; 95% CI 0,54–0,72), lecz w trzech włączonych badaniach z randomizacją różnica była nieistotna (OR 0,50; 95% CI 0,20–1,2). Podsumowując, są pewne dowody, że ASBO jest rzadsze po laparoskopii, ale po uwzględnieniu rodzaju i wskazań do operacji efekt wydaje się umiarkowany – laparoskopia nie rozwiązuje w pełni problemu niedrożności zrostowej.",
+     "en": "The main principles of prevention of adhesion and related complications are minimizing surgical trauma and the use of adjuvants to reduce adhesion formation. Laparoscopy is often believed to reduce adhesion formation and the risk for ASBO. In a systematic review of cohort studies, the incidence of reoperation for ASBO was 1.4 (95% CI 1.0–1.8%) after laparoscopic and 3.8% (95% CI 3.1–4.4%) after open surgery. However, there were differences in both the type and indications for surgery. In a recent meta-analysis of SBO after colorectal operations, the incidence of ASBO after laparoscopic surgery was somewhat lower than after open colorectal procedures (OR 0.62, 95% CI 0.54 to 0.72). However, no significant difference was found in the three randomized trials included in this review (OR 0.50, 95% CI 0.20 to 1.2). In summary, there is some evidence that the incidence of ASBO is lower after laparoscopy. However, the effect seems modest when correcting for type and indication of surgery. Thus, performing (colorectal) surgery by laparoscopy is not a complete solution to preventing adhesive SBO."
+    },
+    {
+     "t": "p",
+     "pl": "Z tworzeniem zrostów wiąże się wiele innych elementów techniki, choć danych epidemiologicznych o ich wpływie na częstość ASBO jest mało lub brak. Warto jednak pamiętać o kilku ważnych czynnikach ryzyka. Jednym z najważniejszych jest reakcja na ciało obce, np. na rękawice pudrowane skrobią i siatki do rekonstrukcji ściany brzucha. Znaczenie może mieć też rodzaj narzędzia energetycznego: diatermia bipolarna i narzędzia ultradźwiękowe uszkadzają otrzewną mniej niż monopolarna. Dane ze zwierząt sugerują, że antybiotyki podane ogólnie i dootrzewnowo, zwłaszcza metronidazol, mogą zmniejszać tworzenie zrostów w warunkach septycznych.",
+     "en": "Many other aspects of surgical technique have been associated with adhesion formation, although there are little or no epidemiological data concerning their impact on the incidence of ASBO. Nevertheless, a number of important risk factors for aggravated adhesion formation are worth considering. One of the most important risk factors is the foreign body reaction, for example as seen with starch-powdered gloves, and meshes used for abdominal wall reconstruction. The choice of energy device might also impact adhesion formation. Peritoneal injury is lower in bipolar electrocautery and ultrasonic devices as compared to monopolar electrocautery. Animal data suggest that both systemic and intraperitoneal application of antibiotics, and metronidazole in particular, can reduce adhesion formation in septic conditions."
+    },
+    {
+     "t": "h3",
+     "pl": "Bariery przeciwzrostowe",
+     "en": "Adhesion barriers"
+    },
+    {
+     "t": "p",
+     "pl": "Bariery przeciwzrostowe to środki podawane do jamy otrzewnej, które skutecznie zmniejszają tworzenie zrostów. Mają postać stałych błon, żeli lub płynów. Nie ingerują czynnie w zapalenie i gojenie, lecz działają jak przekładka oddzielająca uszkodzone powierzchnie otrzewnej, by mogły się zagoić bez włóknikowych połączeń, z których powstają zrosty. Idealnie powinny być obojętne dla układu odpornościowego i powoli się rozkładać.",
+     "en": "Adhesion barriers are adjuvants for peritoneal administration that can effectively reduce adhesion formation. Adhesion barriers are produced in several forms: solid membranes, gels, and liquids. The concept behind barriers is that they do not actively interfere with inflammation and wound healing. Rather, they act as a spacer which separates injured surfaces of the peritoneum, allowing these surfaces to heal without forming fibrinous attachments which eventually lead to adhesions. In order to accomplish this task, such barriers should ideally be inert to the human immune system and be slowly degradable."
+    },
+    {
+     "t": "p",
+     "pl": "Istnieją umiarkowane dowody, że bariera z hialuronianu i karboksymetylocelulozy zmniejsza częstość reoperacji z powodu ASBO w chirurgii jelita grubego: w trzech badaniach (1132 chorych) RR 0,49 (95% CI 0,28–0,88). W otwartej chirurgii jelita grubego wydaje się opłacalna. Przegląd najczęstszych barier i ich skuteczności – tabela 4.",
+     "en": "There is moderate evidence that a hyaluronate carboxymethylcellulose adhesion barrier can reduce the incidence of reoperations for ASBO in colorectal surgery. In three trials involving 1132 patients undergoing colorectal surgery, hyaluronate carboxymethylcellulose reduced the incidence of reoperations for adhesive small bowel obstruction (RR 0.49, 95% CI 0.28–0.88). The use of such barriers seems cost-effective in open colorectal surgery. An overview of common used adhesion barriers and their efficacy is found in Table 4."
+    },
+    {
+     "t": "table",
+     "cap": "Tabela 4. Najczęściej stosowane bariery przeciwzrostowe i ich wpływ na tworzenie zrostów i częstość ASBO",
+     "head": [
+      "Bariera",
+      "Nazwa handlowa",
+      "Uwagi"
+     ],
+     "rows": [
+      [
+       "Hialuronian z karboksymetylocelulozą",
+       "Seprafilm®",
+       "Bariera stała, najlepsza do operacji otwartych (opisano też założenie laparoskopowe). Badania w chirurgii ogólnej i ginekologii. Zmniejsza tworzenie zrostów i ryzyko reoperacji z powodu ASBO (RR 0,49; 95% CI 0,28–0,88)"
+      ],
+      [
+       "Oksydowana regenerowana celuloza",
+       "Interceed®",
+       "Bariera stała, najlepsza do operacji otwartych. Badana tylko w ginekologii. Zmniejsza częstość zrostów (RR 0,51; 95% CI 0,31–0,86). Brak badań dotyczących późniejszego ryzyka ASBO. Grupa robocza nie zaleca jej do zapobiegania ASBO w chirurgii ogólnej"
+      ],
+      [
+       "Ikodekstryna",
+       "Adept®",
+       "Bariera płynna, łatwa w użyciu w operacjach otwartych i laparoskopowych. Dobre bezpieczeństwo w chirurgii ogólnej i ginekologii. W jednym badaniu zmniejszała nawroty ASBO po operacji ASBO (RR 0,20; 95% CI 0,04–0,88)"
+      ],
+      [
+       "Glikol polietylenowy",
+       "Sprayshield®/Spraygel®",
+       "Bariera żelowa, łatwa w użyciu w operacjach otwartych i laparoskopowych. Zmniejsza nasilenie zrostów w badaniach w chirurgii ogólnej i ginekologii. Stosunkowo nieliczne i małe badania, wpływ na odległe powikłania zrostowe nieopisany"
+      ]
+     ],
+     "note": "Tabela zaadaptowana przez autorów z innej publikacji."
+    },
+    {
+     "t": "h3",
+     "pl": "Zapobieganie wtórne",
+     "en": "Secondary prevention"
+    },
+    {
+     "t": "p",
+     "pl": "Bariery mogą też zapobiegać nawrotom po operacji ASBO. W jedynym badaniu z randomizacją u chorych operowanych z powodu ASBO porównano płynną barierę z 4% ikodekstryny ze standardową operacją bez bariery: po średnio 41,4 miesiąca nawrót wystąpił u 2,19% (2/91) w grupie ikodekstryny i 11,11% (10/90) w grupie kontrolnej (p < 0,05). Barierę stosowano przy laparotomii, ale 4% ikodekstrynę można podać także w laparoskopii. Inne badania wskazują, że ikodekstryna może nie być najsilniejszą barierą przeciw ponownemu tworzeniu zrostów, któremu zwykle trudniej zapobiec niż zrostom _de novo_; za jej stosowaniem przemawiają niski koszt i dobre bezpieczeństwo. Na podstawie innych badań autorzy sugerują, że hialuronian z karboksymetylocelulozą może być skuteczniejszy, ale jest mniej praktyczny w laparoskopii.",
+     "en": "Adhesion barriers might also be useful to prevent recurrence after surgical treatment of ASBO. One randomized trial with an adhesion barrier included patients undergoing surgery for ASBO. In this trial, patients were randomized to a liquid 4% icodextrin adhesion barrier or standard operative treatment without an adhesion barrier. The ASBO recurrence rate was 2.19% (2/91) in the icodextrin groups versus 11.11% (10/90) in the control group after a mean follow-up period of 41.4 months (p < 0.05). In this trial, the barrier was applied in patients treated for ASBO by laparotomy. However, the icodextrin 4% adhesion barrier can also be administered in laparoscopic surgery. Other trials with icodextrin as an adhesion barrier indicated that it actually might not be the most potent barrier to prevent adhesion reformation, which is typically more challenging than prevention of de novo adhesions. Favoring the use of icodextrin are its low costs and good safety record. From the results of other trials, we suggest that a hyaluronate carboxymethylcellulose might be more efficacious, but this barrier is less practical in laparoscopic surgery."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Postępowanie z chorym z ASBO",
+   "en": "Approach to the patient with ASBO"
+  },
+  {
+   "t": "p",
+   "pl": "Algorytm diagnostyki i leczenia ASBO przedstawia ryc. 2. Wstępne rozpoznanie ma ogromne znaczenie: nierozpoznanie lub opóźnione rozpoznanie to 70% roszczeń z tytułu błędów lekarskich w ASBO.",
+   "en": "An algorithm for the diagnostic and therapeutic approach to the patient with ASBO is presented in Fig. 2. The initial diagnosis of ASBO is of utmost importance. Failure to diagnose or having a delayed diagnosis represents 70% of malpractice claims in ASBO."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 2 (opis słowny, na podstawie tekstu wytycznych): podejrzenie ASBO → wywiad, badanie, badania laboratoryjne i TK (najlepiej z doustnym kontrastem rozpuszczalnym w wodzie). Objawy zapalenia otrzewnej, zadzierzgnięcia lub niedokrwienia (pętla zamknięta, wolny płyn) → pilna operacja. Bez nich → leczenie zachowawcze (nic doustnie, odbarczenie zgłębnikiem, płyny, elektrolity) i zdjęcie przeglądowe po 24 h: kontrast w okrężnicy → niedrożność ustępuje; brak kontrastu lub brak poprawy do 72 h → operacja.",
+   "en": "Fig. 2 Algorithm to diagnosis and treatment of ASBO"
+  },
+  {
+   "t": "p",
+   "pl": "Główne cele wstępnej oceny chorego z podejrzeniem ASBO:",
+   "en": "The primary goals in the initial evaluation of patients in whom adhesive small bowel obstruction is suspected are:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "odróżnienie ASBO od innych przyczyn niedrożności,",
+    "ocena potrzeby pilnej eksploracji chirurgicznej,",
+    "rozpoznanie powikłań niedrożności i zapobieganie im."
+   ],
+   "en": [
+    "Differentiating between adhesive small bowel obstruction and other causes of bowel obstruction",
+    "Assessing the need for urgent surgical exploration",
+    "Identifying and preventing complications from bowel obstruction"
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Wywiad i badanie przedmiotowe",
+   "en": "History taking and physical examination"
+  },
+  {
+   "t": "p",
+   "pl": "Wywiad obejmuje możliwe przyczyny niedrożności (przebyte operacje, radioterapia) i stan odżywienia; trzeba też ocenić objawy odwodnienia. Klasycznie ASBO rozpoznaje się klinicznie u chorego z napadowym, kolkowym bólem brzucha, wzdęciem i nudnościami (z wymiotami lub bez), z zatrzymaniem stolca lub bez. Gdy obecne są wszystkie objawy, rozpoznanie jest dość pewne, ale istnieją pułapki prowadzące do opóźnionego lub błędnego rozpoznania. Przy niepełnej niedrożności może występować wodnista biegunka – i epizod ASBO bywa mylony z nieżytem żołądkowo-jelitowym. Stolce mogą być oddawane także przy stosunkowo wysokiej niedrożności, gdy chory zgłasza się wcześnie. Nie wszystkie objawy muszą występować – zwłaszcza u osób starszych, u których ból jest często słabiej wyrażony.",
+   "en": "History taking in a patient suspected for ASBO includes assessment of potential causes of bowel obstruction (previous operations, radiotherapy) and nutritional status. Signs of dehydration should also be assessed. Traditionally, ASBO is clinically diagnosed in a patient with intermittent colicky abdominal pain, distention, and nausea (with or without vomiting), with or without absence of stools. Although diagnosis of small bowel obstruction is fairly certain in a patient in whom all of these symptoms are present, there are some specific pitfalls that can result in delayed or misdiagnosis of bowel obstruction upon initial presentation. In patients with incomplete obstruction, watery diarrhea may be present. The presence of watery diarrhea can cause an episode of ASBO to be mistaken for gastro-enteritis. Stools might also be present in patients with a relatively high obstruction who are admitted early after onset of symptoms. Moreover, not all of these symptoms may be present, especially in the elderly in whom pain is often less prominent."
+  },
+  {
+   "t": "p",
+   "pl": "W badaniu przedmiotowym szuka się objawów zapalenia otrzewnej, które mogą wskazywać na zadzierzgnięcie lub niedokrwienie, oraz przepuklin brzusznych i pachwinowych (diagnostyka różnicowa). Wywiad i badanie mają małą czułość w wykrywaniu zadzierzgnięcia i niedokrwienia jelita – czułość badania przedmiotowego dla zadzierzgnięcia wynosi tylko 48%, nawet u doświadczonych lekarzy.",
+   "en": "During physical examination, signs of peritonitis that might reveal strangulation or ischemia should be evaluated. Differential diagnostic considerations that can be assessed during physical examination include the presence of any abdominal wall or groin hernias. The evaluation of ASBO by history taking and physical examination has a low sensitivity for detecting bowel strangulation and ischemia. Sensitivity of physical examination for detection of strangulation is only 48%, even in experienced hands."
+  },
+  {
+   "t": "h3",
+   "pl": "Badania laboratoryjne",
+   "en": "Laboratory tests"
+  },
+  {
+   "t": "p",
+   "pl": "Minimum badań laboratoryjnych to morfologia, mleczany, elektrolity, CRP oraz azot mocznika (BUN) i kreatynina. Na zapalenie otrzewnej mogą wskazywać CRP > 75 i leukocytoza > 10 000/mm³, choć czułość i swoistość tych badań są stosunkowo małe. Elektrolity są często zaburzone – zwłaszcza niskie stężenie potasu, które trzeba wyrównać. BUN i kreatyninę trzeba oznaczyć, bo chorzy z ASBO są często odwodnieni, co grozi ostrym uszkodzeniem nerek.",
+   "en": "The minimum of laboratory tests include blood count, lactate, electrolytes, CRP, and BUN/creatinine. Laboratory values that might indicate peritonitis are a CRP > 75 and white blood cell count > 10.000/mm3, although sensitivity and specificity of these tests are relatively low. Electrolytes are often disturbed in patients with a bowel obstruction; in particular, low values of potassium are frequently found and need to be corrected. BUN/creatinine needs to be assessed as patients with ASBO are frequently dehydrated which could result in acute kidney injury."
+  },
+  {
+   "t": "h3",
+   "pl": "Zdjęcia przeglądowe",
+   "en": "Plain X-rays"
+  },
+  {
+   "t": "p",
+   "pl": "Wartość zdjęć przeglądowych jako uzupełnienia badania jest ograniczona. Przy niedrożności dużego stopnia triada: liczne poziomy płynów, rozdęte pętle jelita cienkiego i brak gazu w okrężnicy jest patognomoniczna dla SBO, ale ogólna czułość i swoistość zdjęć są małe (czułość ok. 70%). Na zdjęciu – najlepiej klatki piersiowej w pozycji stojącej – można wykryć dużą odmę otrzewnową po perforacji jelita. Zdjęcia nie wykrywają jednak wczesnych objawów zapalenia otrzewnej ani zadzierzgnięcia i nie dają informacji anatomicznych pozwalających odróżnić przyczyny niedrożności.",
+   "en": "The value of plain X-rays complementary to physical examination is limited. In high-grade obstruction, a triad of multiple air-fluid levels, distention of small bowel loops, and absence of gas in the colon are pathognomonic for small bowel obstruction, but overall sensitivity and specificity of plain x-rays are low (sensitivity approximately 70%). A large volume pneumoperitoneum secondary to bowel perforation in ASBO can also be detected on plain X-rays, preferably by an erect chest X-ray. Plain X-rays, however, do not detect the more early signs of peritonitis or strangulation. Furthermore, a plain abdominal X-ray does not provide anatomical information that helps differentiate between the various causes of bowel obstruction."
+  },
+  {
+   "t": "h3",
+   "pl": "Badania z kontrastem rozpuszczalnym w wodzie",
+   "en": "Water-soluble contrast studies"
+  },
+  {
+   "t": "p",
+   "pl": "Kilka przeglądów systematycznych i metaanaliz potwierdziło przydatność środków kontrastowych rozpuszczalnych w wodzie w diagnostyce ASBO. Jeśli na zdjęciu brzucha 24 h po podaniu kontrast nie dotarł do okrężnicy, silnie wskazuje to na niepowodzenie leczenia zachowawczego. Wiele badań wykazało, że kontrast trafnie przewiduje potrzebę operacji i skraca hospitalizację; niektórzy autorzy sugerują też, że zmniejsza potrzebę operacji dzięki czynnemu działaniu leczniczemu kontrastu.",
+   "en": "Several systematic reviews and meta-analyses have established the usefulness of water-soluble contrast agents in the diagnostic work-up of ASBO. If the contrast has not reached the colon on an abdominal X-ray taken 24 h following administration of the contrast, this is highly indicative of failure of non-operative management. Multiple studies have shown that the use of water-soluble contrast agents accurately predicts the need for surgery and reduces hospital stay. Some authors also suggest that water-soluble contrast studies reduce the need for surgery, which is attributed to an active therapeutic role of the contrast."
+  },
+  {
+   "t": "h3",
+   "pl": "Tomografia komputerowa",
+   "en": "CT scans"
+  },
+  {
+   "t": "p",
+   "pl": "Współczesna spiralna TK nie tylko dobrze rozpoznaje SBO, ale z dokładnością ok. 90% przewiduje zadzierzgnięcie i potrzebę pilnej operacji. Jej wartość zwiększa kontrast rozpuszczalny w wodzie – podobnie jak w badaniu kontrastowym, postęp kontrastu ocenia się na zdjęciu 24 h po TK.",
+   "en": "Current helical CT scans not only have good test characteristics for diagnosing small bowel obstruction but also have approximately 90% accuracy in predicting strangulation and the need for urgent surgery. Diagnostic value of CT scan can be enhanced with the use of water-soluble contract. As with water-soluble contrast studies, progress of the contrast can be evaluated by X-ray at 24 h after CT scan."
+  },
+  {
+   "t": "p",
+   "pl": "Zrostów nie widać bezpośrednio nawet w TK, ale TK trafnie różnicuje przyczyny niedrożności, wykluczając inne. Grupa robocza uważa więc TK za preferowane badanie obrazowe przy wątpliwościach co do rozpoznania ASBO i do oceny potrzeby pilnej operacji.",
+   "en": "Although adhesions are not directly visible even on CT scan, a CT scan can differentiate accurately between different causes of bowel obstruction by excluding other causes. The workgroup therefore considers CT scan to be the preferred imaging technique if there is any doubt about the diagnosis of ASBO, and to assess the need for urgent surgery."
+  },
+  {
+   "t": "p",
+   "pl": "TK powinna pomóc odróżnić całkowitą niedrożność [od niepełnej] i ułatwić decyzję: próba leczenia zachowawczego czy operacja. Może też określić miejsce niedrożności (np. wysoko w jelicie czczym lub głęboko w miednicy). Objawy pętli zamkniętej, niedokrwienia jelita i wolny płyn wskazują na potrzebę operacji bez zwłoki. Potrzebę operacji można też przewidywać opisanymi wyżej skalami radiologiczno-klinicznymi.",
+   "en": "A CT scan should help to differentiate between a complete obstruction of the bowel and help facilitate the decision for a trial of non-operative management versus a decision to proceed to surgery. It may also help to define the location of the obstruction (e.g., high in the jejunum or deep in the pelvis). Signs of a closed loop, bowel ischemia, and free fluid are signs that suggest the need for surgery without delay. In addition, radiological and clinical scores can be used to predict the need for surgery as described above."
+  },
+  {
+   "t": "h3",
+   "pl": "USG i rezonans magnetyczny",
+   "en": "Ultrasound and MRI"
+  },
+  {
+   "t": "p",
+   "pl": "Choć preferowana jest TK, USG i MR mogą być przydatne w szczególnych sytuacjach. USG zależy od operatora, ale w doświadczonych rękach daje więcej informacji niż zdjęcie przeglądowe i jest dostępne także w krajach o niskich dochodach. Poza rozdęciem pętli pozwala wykryć wolny płyn (może wskazywać na potrzebę pilnej operacji) i ocenić stopień wstrząsu u odwodnionych chorych. Jest cenne, gdy promieniowanie jest niepożądane, np. w ciąży – wtedy po potwierdzeniu niedrożności można je uzupełnić MR dla dokładniejszej anatomii.",
+   "en": "Although the working group considered CT scan to be the preferred technique for diagnosis of ASBO, ultrasound and MRI might be useful in specific situations. Ultrasound is operator dependent but in experienced hands can provide more information than plain X-rays, and is also available in most low income settings. Apart from distension of bowel loops, ultrasound enables detection of free fluid (that might indicate the need for urgent surgery) and assessment of the degree of shock in dehydrated patients. Ultrasound can also be of value in situations in which exposure to radiation is undesirable, such as in pregnant patients. In these cases, ultrasound might be complemented with MRI for more anatomical information if the diagnosis of bowel obstruction is confirmed."
+  },
+  {
+   "t": "h3",
+   "pl": "Rozpoznanie – podsumowanie",
+   "en": "Diagnosis: summary"
+  },
+  {
+   "t": "p",
+   "pl": "Zalecenia – tabela 5. Podsumowując: w ocenie wstępnej preferowana jest TK z doustnym kontrastem rozpuszczalnym w wodzie; postęp kontrastu ocenia się zdjęciem po 24 h leczenia zachowawczego. Gdy rozpoznanie ASBO jest pewne (np. inne przyczyny wykluczono w niedawnym badaniu obrazowym) i nie ma objawów wskazujących na potrzebę natychmiastowej operacji, wystarczy samo badanie z kontrastem rozpuszczalnym w wodzie. USG i MR przydają się w szczególnych sytuacjach – w ciąży lub (w krajach o niskich dochodach) przy niedostępności TK.",
+   "en": "Recommendations can be found in Table 5. In summary, CT scan with oral water-soluble contrast is the preferred technique of imaging in the initial evaluation. Progress of the contrast should be monitored after 24 h of non-operative treatment by X-ray. If the diagnosis of ASBO is certain (e.g., because other causes have been excluded with recent imaging), and there are no signs that immediate surgery might be warranted, only a water-soluble contrast study is considered sufficient. Ultrasound and MRI can be useful in specific situations, such as pregnancy or (in low income countries) when CT scan is unavailable."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 5. Podsumowanie wniosków i zaleceń",
+   "head": [
+    "Poziom",
+    "Wniosek / zalecenie",
+    "Główne piśmiennictwo"
+   ],
+   "rows": [
+    [
+     "A",
+     "ASBO jest główną przyczyną chorobowości, zgonów i kosztów w chirurgii ratunkowej.",
+     "A2: Scott 2016; NELA 2016"
+    ],
+    [
+     "B",
+     "ASBO powoduje dużą chorobowość: średnio 8 dni hospitalizacji i 3% śmiertelności wewnątrzszpitalnej na epizod. Nawroty są częste. Ryzyko ASBO może być nieco mniejsze po laparoskopowej niż po otwartej operacji jelita grubego, ale nie potwierdziły tego badania z randomizacją.",
+     "A2: ten Broek 2013; Yamada 2016; B: Krielen 2016; Foster 2006"
+    ],
+    [
+     "IB",
+     "Laparoskopia zmniejsza tworzenie zrostów i może zmniejszać późniejszą częstość ASBO.",
+     "B: Lundorff 1992; ten Broek 2013; Yamada 2016"
+    ],
+    [
+     "IA",
+     "Hialuronian z karboksymetylocelulozą zmniejsza tworzenie zrostów i ryzyko reoperacji z powodu ASBO; w otwartej chirurgii jelita grubego wydaje się opłacalny.",
+     "A1: ten Broek 2014; A2: Fazio 2006; Park 2009; Kusunoki 205 [sic]"
+    ],
+    [
+     "IIC",
+     "Bez objawów wymagających pilnej eksploracji (zapalenie otrzewnej, zadzierzgnięcie, niedokrwienie jelita) leczenie zachowawcze jest strategią z wyboru.",
+     "C: Fevang 2002; Fevang 2004; ten Broek 2013; Jeppesen 2016"
+    ],
+    [
+     "IIB",
+     "Próbę leczenia zachowawczego można bezpiecznie prowadzić przez 72 h.",
+     "B: Keenan 2014; Sakakibara 2007"
+    ],
+    [
+     "IID",
+     "Ocenę wstępną należy uzupełnić oceną stanu odżywienia i badaniami: co najmniej morfologia, mleczany, elektrolity, BUN/kreatynina.",
+     "opinia ekspertów"
+    ],
+    [
+     "IIC",
+     "Zdjęcia przeglądowe mają ograniczoną wartość w diagnostyce SBO i nie są zalecane.",
+     "B: Maglinte 1996"
+    ],
+    [
+     "IB",
+     "Optymalna diagnostyka powinna obejmować TK i doustny kontrast rozpuszczalny w wodzie. Gdy nie ma potrzeby natychmiastowej operacji – kontrolne zdjęcie brzucha po 24 h; kontrast w okrężnicy wskazuje na ustępowanie niedrożności.",
+     "A2: Ceresoli 2016; Branco 2010; Abbas 2005; B: Goussous 2013; Zielinski 2011; Zielinski 2010; Daneshmat 1999; Makita 1999; Zalcman 2000"
+    ],
+    [
+     "IIC",
+     "Długie trójkanałowe sondy nosowo-jelitowe są skuteczniejsze od zgłębników nosowo-żołądkowych w leczeniu zachowawczym, ale wymagają założenia endoskopowego.",
+     "A2: Chen 2012"
+    ],
+    [
+     "IIC",
+     "Laparoskopowa adhezjoliza może zmniejszać powikłania w wybranych przypadkach ASBO wymagających operacji; czekamy na wyniki badania z randomizacją.",
+     "B: Sajid 2016; Farinella 2009; Sallinen 2014"
+    ],
+    [
+     "IIB",
+     "Bariery przeciwzrostowe zmniejszają ryzyko nawrotu ASBO po leczeniu operacyjnym.",
+     "A2: Catena 2012"
+    ],
+    [
+     "IIC",
+     "Młodsi chorzy, zwłaszcza dzieci, mają większe ryzyko powikłań zrostowych w ciągu życia, więc mogą najbardziej skorzystać z zapobiegania zrostom.",
+     "A1: ten Broek 2013; A2: Strik 2016; B: Fredriksson 2016"
+    ],
+    [
+     "C",
+     "Potrzeba badań nad wpływem chorób współistniejących u osób starszych na optymalne leczenie ASBO. Chorzy z cukrzycą mogą wymagać wcześniejszej operacji.",
+     "B: Karamanos 2016"
+    ]
+   ],
+   "note": "Niekonsekwencje oryginału: część wierszy ma tylko poziom dowodów (A, B, C), a część – siłę zalecenia i poziom (np. IB, IIC); zalecenie IA dla barier przy dowodach A1 jest zgodne, ale np. „IIC” dla zdjęć przeglądowych powołuje się na dowody poziomu B, a „IIC” dla sond trójkanałowych – na A2."
+  },
+  {
+   "t": "h",
+   "pl": "Leczenie",
+   "en": "Management"
+  },
+  {
+   "t": "h3",
+   "pl": "Wstępna decyzja",
+   "en": "Initial decision making"
+  },
+  {
+   "t": "p",
+   "pl": "U chorych z ASBO zawsze należy spróbować leczenia zachowawczego, chyba że występują objawy zapalenia otrzewnej, zadzierzgnięcia lub niedokrwienia jelita. Nieco mniejsze ryzyko nawrotu po operacji nie jest powodem, by od razu operować: powikłania pilnej eksploracji są częste, ryzyko uszkodzenia jelita duże, a operacja może istotnie pogorszyć jakość życia.",
+   "en": "Non-operative management should always be tried in patients with adhesive small bowel obstruction, unless there are signs of peritonitis, strangulation, or bowel ischemia. Although the risk of recurrence is slightly lower after operative treatment, this is not a reason to opt for a primary surgical approach. Morbidity from emergency surgical exploration is high; there is a considerable risk for bowel injury, and surgical treatment may significantly reduce post-operative quality of life."
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie zachowawcze",
+   "en": "Non-operative management"
+  },
+  {
+   "t": "p",
+   "pl": "Podstawą leczenia zachowawczego jest **nic doustnie** i odbarczenie zgłębnikiem nosowo-żołądkowym lub długą sondą jelitową; jest ono skuteczne u ok. 70–90% chorych z ASBO. W piśmiennictwie dyskutuje się, czy lepsza jest długa sonda jelitowa, czy zgłębnik nosowo-żołądkowy. W starszym badaniu z randomizacją nie było istotnej różnicy w odsetku niepowodzeń. W nowszym 186 chorych przydzielono do nowej, trójkanałowej długiej sondy lub zgłębnika nosowo-żołądkowego: niepowodzenia 10,4% vs 53,3%. Wynik trzeba interpretować ostrożnie, bo odsetek niepowodzeń przy zgłębniku był dużo większy niż w innych doniesieniach; ponadto sondę trójkanałową zakłada się endoskopowo. Leczenie zachowawcze obejmuje też nawodnienie, wyrównanie zaburzeń elektrolitowych, wsparcie żywieniowe i zapobieganie zachłyśnięciu.",
+   "en": "The cornerstone of non-operative management is nil per os and decompression using a naso-gastric tube or long intestinal tube. Non-operative management is effective in approximately 70–90% of patients with ASBO. There has been some debate in the literature over the use of long intestinal tubes or naso-gastric tubes. In an older trial, no significant difference in failure rates was found between naso-gastric tubes and long intestinal tubes. In a more recent trial, 186 patients were randomized between a newly designed trilumen long tube and a naso-gastric tube. Long tubes seemed more effective in this trial with a failure rate of 10.4% in this group compared with 53.3% in the naso-gastric tube group. Results from this trial should be interpreted with care, because the failure rate of naso-gastric tube compression is much higher than would be expected from other literature. Moreover, a drawback of trilumen tubes is the need for endoscopic placement. Non-operative management should further include fluid resuscitation, correction of electrolyte disturbances, nutritional support, and prevention of aspiration."
+  },
+  {
+   "t": "p",
+   "pl": "Jak długo można prowadzić leczenie zachowawcze – to przedmiot dyskusji. Kilka retrospektywnych serii i baz danych wykazało, że opóźnienie operacji zwiększa powikłania i śmiertelność. Brak dowodów na optymalny czas, ale większość autorów i panel uważa **72 h** za bezpieczne i właściwe. Kontynuowanie leczenia ponad 72 h przy utrzymującym się dużym wydzielaniu ze zgłębnika odbarczającego, ale bez innych objawów pogorszenia, pozostaje dyskusyjne. Częste powikłania internistyczne SBO to odwodnienie z uszkodzeniem nerek, zaburzenia elektrolitowe, niedożywienie i zachłyśnięcie.",
+   "en": "Duration of the period in which non-operative management can be tried is subject to debate. Several retrospective series and databases have shown that delays in surgery increase morbidity and mortality. Evidence for the optimal duration of non-operative treatment is absent, but most authors and the panel consider a 72-h period as safe and appropriate. Continuing non-operative treatment for more than 72 h in cases with persistent high output from a decompression tube, but no other signs of clinical deterioration, however, remains subject to debate. Common medical complications in patients with small bowel obstruction are dehydration with kidney injury, electrolyte disturbances, malnutrition, and aspiration."
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie zachowawcze – podsumowanie",
+   "en": "Non-operative management: summary"
+  },
+  {
+   "t": "p",
+   "pl": "Panel zaleca próbę leczenia zachowawczego u wszystkich chorych z ASBO, chyba że występują objawy zapalenia otrzewnej, zadzierzgnięcia lub niedokrwienia jelita. Brak dowodów co do optymalnego czasu, ale większość autorów i panel uważa 72 h za bezpieczne i właściwe. Dalsze zalecenia – tabela 5.",
+   "en": "The panel recommends a trial of non-operative management in all patients with ASBO, unless there are signs of peritonitis, strangulation, or bowel ischemia. Evidence for the optimal duration of non-operative is absent, but most authors and the panel consider a 72-h period as safe and appropriate. Further recommendations are found in Table 5."
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie operacyjne",
+   "en": "Operative treatment"
+  },
+  {
+   "t": "p",
+   "pl": "Tradycyjnie standardem leczenia ASBO była eksploracja przez laparotomię, ale w ostatnich latach wprowadzono laparoskopię. Jej potencjalne zalety to mniejsze (ponowne) tworzenie zrostów, wcześniejszy powrót perystaltyki, mniejszy ból i krótsza hospitalizacja. W niedawnym przeglądzie systematycznym z metaanalizą 14 badań bez randomizacji laparoskopowa adhezjoliza zmniejszała ryzyko powikłań, zgonu w szpitalu i zakażeń miejsca operowanego – ale w tych seriach był prawdopodobnie silny błąd selekcji (do laparoskopii kwalifikowano głównie lżejsze przypadki). W ankiecie 60% chirurgów wykonywało laparoskopową adhezjolizę w ASBO, ale połowa z nich – w mniej niż 15% przypadków.",
+   "en": "Historically, abdominal exploration through laparotomy has been the standard treatment for adhesive small bowel obstruction. In recent years, however, laparoscopic surgery for ASBO has been introduced. The potential benefits of laparoscopy include less extensive adhesion (re)formation, earlier return of bowel movements, reduced post-operative pain, and shorter length of stay. In a recent systematic review and meta-analysis of 14 non-randomized studies, laparoscopic adhesiolysis reduced risk of morbidity, in-hospital mortality, and surgical infections. However, there also seems strong selection bias in these series allocating mainly the less severe cases to laparoscopy. In a questionnaire among surgeons, 60% of the respondents reported to have performed laparoscopic adhesiolysis for ASBO in their practice, but half of them in less than 15% of cases."
+  },
+  {
+   "t": "p",
+   "pl": "Laparoskopia może przynieść korzyści niektórym chorym, ale kandydatów trzeba starannie dobierać. W brzuchu z bardzo rozdętymi pętlami i licznymi złożonymi zrostami może zwiększać ryzyko ciężkich powikłań – enterotomii i perforacji rozpoznanych z opóźnieniem; niektórzy autorzy opisują uszkodzenie jelita u 6,3–26,9% chorych po laparoskopowej adhezjolizie. W niedawnym badaniu populacyjnym resekcje jelita były istotnie częstsze przy laparoskopii (53,5% vs 43,4% przy operacjach otwartych). Według Farinelli i wsp. czynniki pomyślnej laparoskopii w ASBO to: ≤ 2 laparotomie w wywiadzie, przebyta appendektomia jako operacja w wywiadzie, brak wcześniejszej laparotomii pośrodkowej i pojedyncze pasmo zrostowe. Laparoskopowa adhezjoliza wydaje się też trudniejsza po radioterapii.",
+   "en": "Although laparoscopy might provide some benefits to some patients for ASBO, surgeons should carefully select candidates for laparoscopic treatment. Laparoscopy in an abdomen with very distended loops of bowel and multiple complex adhesions could increase the risk of severe complications such as enterotomies and delayed diagnosis of perforations. Indeed, some authors have reported bowel injury in 6.3 to 26.9% of patients treated with laparoscopic adhesiolysis for ASBO. In a recent population-based study, bowel resections were significantly more frequent in laparoscopic surgery. Incidence of bowel resection was 53.5 versus 43.4% in laparoscopic versus open procedures. Farinella et al. reported that predictors for a successful laparoscopic treatment of ASBO are the following: ≤ 2 laparotomies in history, appendectomy as the operation in history, no previous median laparotomy incision, and a single adhesive band. Laparoscopic adhesiolysis also seems more difficult in patients who have previously been treated by radiotherapy."
+  },
+  {
+   "t": "p",
+   "pl": "Mocniejsze dowody przyniesie trwające badanie z randomizacją, w którym ścisłymi kryteriami wybiera się chorych, u których spodziewane jest proste, pojedyncze pasmo zrostowe.",
+   "en": "More compelling evidence on the role of laparoscopy in surgery for ASBO is from an ongoing randomized trial and is still awaited. In this trial, strict inclusion and exclusion criteria have been used to select candidates in whom simple single band adhesions are expected."
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie operacyjne – podsumowanie",
+   "en": "Operative management: summary"
+  },
+  {
+   "t": "p",
+   "pl": "Laparoskopia, wprowadzona w ostatnich latach, może zmniejszać powikłania w wybranych podgrupach operowanych z powodu ASBO, ale ryzyko uszkodzenia jelita wydaje się przy niej większe – wymaga starannego doboru chorych. Dalsze zalecenia – tabela 5.",
+   "en": "Laparoscopic surgery has been introduced in recent years and might decrease morbidity in subgroups of patients undergoing surgery for ASBO. The risk of bowel injuries seems higher in laparoscopic surgery for ASBO. Therefore, careful selection of patients for laparoscopic surgery is required. Further recommendations are found in Table 5."
+  },
+  {
+   "t": "h",
+   "pl": "Szczególne grupy chorych",
+   "en": "Special patient groups"
+  },
+  {
+   "t": "h3",
+   "pl": "Młodzi chorzy",
+   "en": "Young patients"
+  },
+  {
+   "t": "p",
+   "pl": "Ryzyko powikłań zrostowych utrzymuje się przez całe życie. Większość SBO występuje w ciągu pierwszych 2 lat po operacji, ale nowe przypadki pojawiają się wiele lat później. U młodszych chorych większe jest też ryzyko przyszłej reoperacji z innych przyczyn. Dzieci mają duże ryzyko powikłań zrostowych – w niedawnej kohorcie operowanych w wieku dziecięcym ASBO wystąpiło u 12,6% po medianie obserwacji 14,7 roku.",
+   "en": "The risk of adhesion-related complications is life-long. Although most small bowel obstructions will occur within the first 2 years after surgery, new cases continue to develop many years after the primary operation. Also, the risk of requiring a future reoperation for unrelated causes is higher in younger patients. Pediatric patients, who are at the extreme of young age, have a high risk for adhesion-related complications. In a recent cohort of patients who underwent surgery at a pediatric age, the incidence of adhesive small bowel obstruction was 12.6% after a median follow-up of 14.7 years."
+  },
+  {
+   "t": "p",
+   "pl": "Młodzi chorzy mogą więc najwięcej zyskać na zapobieganiu zrostom. W chirurgii dziecięcej nie przeprowadzono badań z randomizacją barier, ale niedawne badanie kohortowe wykazało istotne zmniejszenie ASBO po zastosowaniu bariery z hialuronianu i karboksymetylocelulozy: po 24 miesiącach 2,0% vs 4,5% dzieci operowanych bez bariery.",
+   "en": "Young patients therefore might have the highest lifetime benefit from adhesion prevention. No trials with adhesion barriers have been performed in pediatric surgery, but a recent cohort study in pediatric patients showed a significant reduction in ASBO with the use of a hyaluronate carboxymethylcellulose adhesion barrier. After a follow-up of 24 months, 2.0% of pediatric patients operated with adhesion barrier versus 4.5% of patients operated on without adhesion barrier developed ASBO."
+  },
+  {
+   "t": "h3",
+   "pl": "Chorzy w podeszłym wieku",
+   "en": "Elderly patients"
+  },
+  {
+   "t": "p",
+   "pl": "U osób starszych jakość życia jest niezwykle ważna przy podejmowaniu decyzji. Chorzy z wysokim wskaźnikiem kruchości (ang. _frailty_) dłużej dochodzą do siebie po operacji i mogą nie wrócić do wcześniejszej sprawności i jakości życia.",
+   "en": "In elderly patients, quality of life considerations are extremely important in decision making. Patients with a high frailty index have a prolonged recovery after a surgical procedure and may not be able to return to their previous functional state and quality of life."
+  },
+  {
+   "t": "p",
+   "pl": "Zasady leczenia ASBO mogą kolidować z chorobami współistniejącymi i lekami osób starszych. Bardzo mało badań dotyczy skutków odstawienia leków doustnych, gdy chory w leczeniu zachowawczym ma „nic doustnie”. Niedawna kohorta wykazała, że chorzy z cukrzycą mogą wymagać wcześniejszej interwencji (dowody raczej słabe): przy opóźnieniu operacji ponad 24 h ostre uszkodzenie nerek wystąpiło u 7,5%, a zawał serca u 4,8% – istotnie częściej niż u chorych z cukrzycą operowanych w ciągu 24 h i u chorych bez cukrzycy z opóźnioną operacją.",
+   "en": "The principles of treatment for adhesive small bowel obstruction might interfere with comorbidities and medication in the elderly patients. There is a marked paucity of research on the consequences of stopping or withholding oral medications when a patient is put on nil per os for non-operative treatment of small bowel obstruction. A recent cohort showed that patients with diabetes might require earlier intervention although the level of evidence is rather low. Patients with diabetes were shown to suffer from a 7.5% incidence of acute kidney injury and 4.8% incidence of myocardial infarction if the operation was delayed more than 24 h. The incidence of these complications was significantly higher when compared to diabetic patients that were operated within 24 h and non-diabetic patients with delayed operation."
+  },
+  {
+   "t": "h3",
+   "pl": "Ciąża",
+   "en": "Pregnancy"
+  },
+  {
+   "t": "p",
+   "pl": "SBO w ciąży jest bardzo rzadka, ale to duże wyzwanie kliniczne ze znacznym ryzykiem utraty płodu. W niedawnym przeglądzie znaleziono w opisach serii i przypadków 46 przypadków niedrożności w ciąży; ok. połowa była spowodowana zrostami, najczęściej po przebytych operacjach brzusznych. W opisach przypadków SBO rozpoznawano za pomocą USG w 10 przypadkach (83%), zdjęcia brzucha u 4 chorych (33%), MR u 4 (33%) i TK u 3 (25%). Uderzająco często zawodziło leczenie zachowawcze: z 23 opisanych przypadków ASBO u 17 zaczęto od próby leczenia zachowawczego, a nie powiodło się ono w 16 (94%). Ryzyko utraty płodu wyniosło 17% (n = 8), a zgonu matki 2% (n = 1).",
+   "en": "Small bowel obstruction in pregnancy is very rare but represents an important clinical challenge with significant risk of fetal loss. In a recent review, 46 cases of bowel obstruction during pregnancy were found in literature from case series and case reports. Approximately half of cases were attributed to adhesions, most commonly from previous abdominal operations. Imaging studies performed to diagnose SBO in the case reports included ultrasound in ten cases (83%), abdominal X-ray in four patients (33%), MRI in four patients (33%), and a CT scan in three patients (25%). Strikingly, the failure rate of non-operative treatment in pregnant patients with ASBO was high. A total of 23 cases with ASBO were reported, in 17 of whom initial management was by a non-operative trial. Non-operative treatment failed in 16 cases (94%). Risk of fetal loss was 17% (n = 8) and risk of maternal death 2% (n = 1)."
+  },
+  {
+   "t": "h",
+   "pl": "Wnioski",
+   "en": "Conclusions"
+  },
+  {
+   "t": "p",
+   "pl": "Wnioski i zalecenia podsumowuje tabela 5. ASBO to częsty nagły stan chirurgiczny, z dużą chorobowością i pewną śmiertelnością. Zrosty powodujące niedrożność są zwykle „śladami” wcześniejszych operacji lub chorób brzucha. Części zrostów można zapobiec technikami małoinwazyjnymi i barierami przeciwzrostowymi. Większość przypadków ASBO można leczyć zachowawczo. Gdy potrzebna jest operacja, laparoskopia może być korzystna w prostych przypadkach, ale ryzyko konwersji do laparotomii jest duże i trzeba uważać, by nie uszkodzić jelita.",
+   "en": "The conclusions and recommendations of this guideline have been summarized in Table 5. ASBO is a common surgical emergency, causing high morbidity and even some mortality. Surgeons should be aware that the adhesions causing such bowel obstructions are typically the footprints of previous abdominal surgical procedures or disease. Part of the adhesion formation can be prevented by application of minimal invasive surgical techniques and the use of adhesion barriers. Most cases of ASBO can be treated non-operatively. If operative treatment is required, a laparoscopic approach might be beneficial for simple cases. However, there is a considerable risk for conversion to an open laparotomy and care needs to be taken not to make bowel injury."
+  }
+ ],
+ "keyPoints": [
+  "Zrosty to 60% przyczyn niedrożności jelita cienkiego; epizod ASBO = średnio 8 dni w szpitalu i 3% śmiertelności; operacji wymaga 20–30%.",
+  "Pilna operacja tylko przy objawach zapalenia otrzewnej, zadzierzgnięcia lub niedokrwienia (w TK: pętla zamknięta, niedokrwienie, wolny płyn). Pozostali – leczenie zachowawcze (skuteczne u 70–90%).",
+  "Leczenie zachowawcze: nic doustnie, odbarczenie zgłębnikiem nosowo-żołądkowym (lub długą sondą), płyny, elektrolity (zwłaszcza potas), żywienie, zapobieganie zachłyśnięciu; bezpiecznie do 72 h.",
+  "Badania: morfologia, mleczany, elektrolity, CRP, BUN/kreatynina; CRP > 75 i leukocyty > 10 000/mm³ mogą wskazywać na zapalenie otrzewnej.",
+  "Obrazowanie: TK z doustnym kontrastem rozpuszczalnym w wodzie (ok. 90% trafności dla zadzierzgnięcia); zdjęcie po 24 h – kontrast w okrężnicy = niedrożność ustępuje, brak = niepowodzenie leczenia zachowawczego.",
+  "Zdjęcie przeglądowe: czułość ok. 70% – niezalecane jako jedyne badanie; badanie przedmiotowe wykrywa zadzierzgnięcie tylko w 48%.",
+  "Laparoskopia tylko u wybranych (≤ 2 laparotomie, po appendektomii, bez cięcia pośrodkowego, pojedyncze pasmo) – uszkodzenie jelita w 6,3–26,9%.",
+  "Nawroty: po leczeniu zachowawczym 12% w rok i 20% w 5 lat; po operacji 8% i 16%. Bariera z ikodekstryny po operacji ASBO: nawroty 2,19% vs 11,11%."
+ ],
+ "practice": [
+  "Chory po operacjach brzusznych z kolkowym bólem, wzdęciem i wymiotami: zgłębnik, płyny, elektrolity, TK z kontrastem doustnym – i oceń objawy otrzewnowe.",
+  "Wodnista biegunka nie wyklucza niedrożności (niepełna niedrożność); u starszych ból bywa słaby.",
+  "Zawsze zbadaj wrota przepuklinowe (pachwiny, blizny) – uwięźnięta przepuklina to inna choroba i inne postępowanie.",
+  "Zleć zdjęcie brzucha 24 h po kontraście; brak kontrastu w okrężnicy lub brak poprawy do 72 h → konsultacja chirurgiczna i decyzja o operacji.",
+  "Chory z cukrzycą: nie zwlekaj z decyzją – opóźnienie operacji ponad 24 h wiązało się z częstszym AKI i zawałem."
+ ],
+ "safety": [
+  "Badanie przedmiotowe i laboratoryjne często nie wykrywa niedokrwienia – mleczany, TK i ponowna ocena kliniczna są kluczowe.",
+  "Wyrównuj hipokaliemię i odwodnienie; monitoruj diurezę i kreatyninę (ryzyko AKI).",
+  "W ciąży leczenie zachowawcze w opisach przypadków zawodziło w 94% – wcześnie konsultuj chirurga i położnika; preferuj USG i MR.",
+  "Opóźnienie operacji przy wskazaniach zwiększa powikłania i śmiertelność."
+ ],
+ "quiz": [
+  {
+   "q": "Chory po kolektomii, 2. doba niedrożności, stabilny, bez objawów otrzewnowych. W TK cechy niedrożności zrostowej bez pętli zamkniętej i wolnego płynu. Jakie postępowanie zalecają wytyczne WSES?",
+   "options": [
+    "Pilna laparotomia z adhezjolizą zrostów",
+    "Laparoskopia diagnostyczna w ciągu 24 h",
+    "Leczenie zachowawcze, zdjęcie po 24 h",
+    "Kolonoskopia odbarczająca i obserwacja"
+   ],
+   "correct": 2,
+   "explain": "Bez objawów zapalenia otrzewnej, zadzierzgnięcia i niedokrwienia leczenie zachowawcze jest z wyboru; postęp kontrastu ocenia się zdjęciem po 24 h."
+  },
+  {
+   "q": "Jak długo według wytycznych WSES można bezpiecznie prowadzić próbę leczenia zachowawczego niedrożności zrostowej?",
+   "options": [
+    "24 h",
+    "48 h",
+    "72 h",
+    "120 h"
+   ],
+   "correct": 2,
+   "explain": "Brak mocnych dowodów, ale większość autorów i panel uważa 72 h za bezpieczne i właściwe (zalecenie IIB)."
+  },
+  {
+   "q": "Co oznacza brak kontrastu rozpuszczalnego w wodzie w okrężnicy na zdjęciu wykonanym 24 h po jego podaniu?",
+   "options": [
+    "Niedrożność prawdopodobnie ustępuje samoistnie",
+    "Prawdopodobne niepowodzenie leczenia zachowawczego",
+    "Niedrożność dotyczy jelita grubego, nie cienkiego",
+    "Trzeba powtórzyć zdjęcie dopiero po 72 h"
+   ],
+   "correct": 1,
+   "explain": "Kontrast niedocierający do okrężnicy w ciągu 24 h silnie wskazuje na niepowodzenie leczenia zachowawczego; obecność kontrastu w okrężnicy – na ustępowanie niedrożności."
+  },
+  {
+   "q": "Jaka jest czułość badania przedmiotowego w wykrywaniu zadzierzgnięcia jelita w niedrożności zrostowej według wytycznych?",
+   "options": [
+    "ok. 90%",
+    "ok. 70%",
+    "ok. 63%",
+    "ok. 48%"
+   ],
+   "correct": 3,
+   "explain": "Tylko 48%, nawet u doświadczonych lekarzy. Ok. 90% to trafność TK w przewidywaniu zadzierzgnięcia, a ok. 70% – czułość zdjęcia przeglądowego."
+  },
+  {
+   "q": "Który czynnik przemawia za powodzeniem laparoskopowego leczenia niedrożności zrostowej według Farinelli i wsp.?",
+   "options": [
+    "Przebyta laparotomia pośrodkowa",
+    "Pojedyncze pasmo zrostowe",
+    "Co najmniej 3 laparotomie w wywiadzie",
+    "Przebyta radioterapia jamy brzusznej"
+   ],
+   "correct": 1,
+   "explain": "Czynniki powodzenia: ≤ 2 laparotomie, appendektomia jako przebyta operacja, brak cięcia pośrodkowego i pojedyncze pasmo zrostowe. Po radioterapii laparoskopia jest trudniejsza."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Wskazania do pilnej operacji w niedrożności zrostowej (WSES)",
+   "back": "Zapalenie otrzewnej, zadzierzgnięcie, niedokrwienie jelita (w TK: pętla zamknięta, niedokrwienie, wolny płyn)."
+  },
+  {
+   "front": "Filary leczenia zachowawczego ASBO",
+   "back": "Nic doustnie, odbarczenie zgłębnikiem (lub długą sondą), płyny i.v., wyrównanie elektrolitów (K⁺), żywienie, zapobieganie zachłyśnięciu."
+  },
+  {
+   "front": "Ile trwa bezpieczna próba leczenia zachowawczego ASBO?",
+   "back": "72 h (zalecenie IIB)."
+  },
+  {
+   "front": "Badanie z kontrastem rozpuszczalnym w wodzie – interpretacja po 24 h",
+   "back": "Kontrast w okrężnicy → niedrożność ustępuje; brak → duże ryzyko niepowodzenia leczenia zachowawczego."
+  },
+  {
+   "front": "Minimalne badania laboratoryjne w ASBO",
+   "back": "Morfologia, mleczany, elektrolity, CRP, BUN/kreatynina (+ ocena stanu odżywienia)."
+  },
+  {
+   "front": "Triada w zdjęciu przeglądowym przy niedrożności jelita cienkiego",
+   "back": "Liczne poziomy płynów, rozdęte pętle jelita cienkiego, brak gazu w okrężnicy (czułość zdjęcia ok. 70%)."
+  },
+  {
+   "front": "Ryzyko nawrotu ASBO po leczeniu zachowawczym vs operacyjnym",
+   "back": "Zachowawcze: 12% w rok, 20% w 5 lat; operacyjne: 8% i 16%."
+  },
+  {
+   "front": "Skala zrostów Zühlkego – stopień 4",
+   "back": "Uwolnienie tylko preparowaniem ostrym, narządy silnie zrośnięte, uszkodzenie narządów trudne do uniknięcia."
+  }
+ ],
+ "gloss": {
+  "ASBO": "niedrożność jelita cienkiego na tle zrostów (ang. adhesive small bowel obstruction)",
+  "SBO": "niedrożność jelita cienkiego (ang. small bowel obstruction)",
+  "BUN": "azot mocznika we krwi (ang. blood urea nitrogen)",
+  "PAI": "otrzewnowy wskaźnik zrostów (ang. peritoneal adhesion index)",
+  "AFS": "skala zrostów American Fertility Society (ginekologia)",
+  "NELA": "brytyjski krajowy audyt pilnych laparotomii (National Emergency Laparotomy Audit)",
+  "CEBM": "Centre for Evidence-Based Medicine (Oksford) – klasyfikacja poziomów dowodów",
+  "AUC": "pole pod krzywą ROC (ang. area under the curve) – miara trafności testu",
+  "MeSH": "słownik haseł przedmiotowych bazy MEDLINE/PubMed"
+ }
+}

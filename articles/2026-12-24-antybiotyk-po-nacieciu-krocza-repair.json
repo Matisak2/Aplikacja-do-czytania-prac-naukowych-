@@ -1,0 +1,784 @@
+{
+ "id": "2026-12-24-antybiotyk-po-nacieciu-krocza-repair",
+ "date": "2026-12-24",
+ "kind": "nowosci",
+ "domain": "ginekologia",
+ "minutes": 16,
+ "minutesFull": 21,
+ "long": false,
+ "lek": true,
+ "title": "Antybiotyk po nacięciu lub pęknięciu krocza II stopnia? Badanie REPAIR (BMJ 2025)",
+ "titleOrig": "Risk of infection and wound dehiscence after use of prophylactic antibiotics in episiotomy or second degree tear (REPAIR study): single centre, double blind, placebo controlled randomised trial",
+ "why": "Szycie krocza po porodzie to codzienność stażu na położnictwie, a powikłania gojenia ma co **czwarta** kobieta. Duńskie badanie z placebo pokazuje, że **3 tabletki amoksycyliny z klawulanianem** w pierwszej dobie zmniejszają klinicznie istotne powikłania gojenia z **17% do 9%** (NNT 12) – choć główny punkt końcowy nie osiągnął istotności. Dobra lekcja czytania badań: punkt pierwszo- vs drugorzędowy.",
+ "scope": {
+  "full": true,
+  "text": "Pełne tłumaczenie całej pracy (bez streszczenia, bibliografii i plików uzupełniających). W tekście głównym: ramki, wstęp, metody (uczestniczki, interwencja, punkty końcowe), wyniki z tabelą 2, dyskusja i wnioski. W omówieniach (pełny tekst pod przyciskiem): liczebność próby, statystyka, randomizacja, leczenie i działania niepożądane, odślepienie, udział pacjentek oraz tabela 1. Rycina 1 opisana słownie."
+ },
+ "readerNotes": [
+  "**Punkt pierwszorzędowy (wszystkie powikłania gojenia) był nieistotny** (22% vs 29%, p = 0,10). Istotny był punkt drugorzędowy „klinicznie istotne powikłania”, który zdefiniowano przed badaniem, ale wpisano do rejestru ClinicalTrials.gov już w trakcie – i bez ścisłego progu (ocena kliniczna). To słabszy dowód niż wynik pierwszorzędowy.",
+  "Moc dla punktu drugorzędowego wyniosła post hoc tylko **71%**, a 95% CI dla NNT jest bardzo szeroki (7–56) – efekt może być duży albo mały.",
+  "Jeden ośrodek w Danii, tylko kobiety mówiące po duńsku, wykluczone kobiety z antybiotykiem w porodzie (np. profilaktyka GBS) – w Polsce, gdzie profilaktykę GBS i epizjotomię stosuje się w innym odsetku, wyniki mogą się różnić.",
+  "Wytyczne: **WHO 2015** odradzało rutynową profilaktykę antybiotykową po epizjotomii (zalecając ją przy pęknięciu III/IV stopnia), a po badaniu ANODE WHO zaleca jednorazową dawkę dożylną przy porodzie zabiegowym (próżniociąg, kleszcze). REPAIR to pierwsze badanie, które sugeruje korzyść także po zwykłym pęknięciu II stopnia – na zmianę wytycznych trzeba jeszcze poczekać.",
+  "Usterki oryginału: w tabeli 1 utratę krwi opisano jako „czas trwania krwotoku (ml)”; w tabeli 2 przy „gorzej” granice CI podano w odwrotnej kolejności; dla „antybiotyk przed wizytą” p = 0,04 i CI różnicy ryzyka nie obejmuje 0, a CI ryzyka względnego (0,10–1,01) obejmuje 1 – wynik graniczny.",
+  "Antybiotyk podawano prawdopodobnie > 2 h po porodzie (dopiero po włączeniu do badania); dokładnego czasu nie zapisano. W ANODE wcześniejsze podanie działało lepiej.",
+  "Punkty eksploracyjne (samoocena gojenia, rozmiar rozejścia, ból) nie były zaplanowane i nie korygowano ich na wielokrotne testowanie – traktuj je jako hipotezy."
+ ],
+ "source": {
+  "authors": "Kathrine Perslev, Niels Klarskov, Thomas Bergholt, Hanna Jangö",
+  "journal": "BMJ",
+  "year": 2025,
+  "doi": "10.1136/bmj-2025-084312",
+  "pmid": "41161737",
+  "pmcid": "PMC12570273",
+  "citation": "Perslev K, Klarskov N, Bergholt T, Jangö H. Risk of infection and wound dehiscence after use of prophylactic antibiotics in episiotomy or second degree tear (REPAIR study): single centre, double blind, placebo controlled randomised trial. BMJ. 2025;391:e084312. ClinicalTrials.gov NCT05830162."
+ },
+ "license": {
+  "name": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "changes": "Zmiany: tłumaczenie na język polski; tabele 1 i 2 przetłumaczone i przeformatowane (z uwagami o usterkach w notach); rycina 1 opisana słownie; pominięcie streszczenia, bibliografii, plików uzupełniających i numerów odnośników; część rozdziałów jako omówienia z pełnym tekstem pod przyciskiem; dodanie uwag dla czytelnika, podsumowania, pytań i fiszek."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Co już wiadomo na ten temat",
+   "en": "What is already known on this topic"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Wiedza o powikłaniach gojenia u kobiet z pęknięciem krocza II stopnia jest ograniczona.",
+    "Światowa Organizacja Zdrowia zaleca profilaktyczny antybiotyk przy porodach zabiegowych drogą pochwową – na podstawie danych o zmniejszeniu liczby zakażeń, w tym powikłań gojenia rany."
+   ],
+   "en": [
+    "Knowledge about wound complications in women with second degree tears is limited",
+    "Use of prophylactic antibiotics in instrumental deliveries is recommended by the World Health Organization, based on evidence suggesting a reduction in infection including wound complications"
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Co wnosi to badanie",
+   "en": "What this study adds"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Doustny profilaktyczny antybiotyk istotnie zmniejsza ryzyko klinicznie istotnych powikłań gojenia rany u kobiet po nacięciu krocza (epizjotomii) lub pęknięciu krocza II stopnia.",
+    "Efekt ochronny jest istotny także w grupach małego ryzyka (np. BMI < 30, poród niezabiegowy, bez epizjotomii).",
+    "Wyniki przemawiają za aktualizacją wytycznych opieki poporodowej, by zmniejszyć ryzyko klinicznie istotnych powikłań gojenia po epizjotomii lub pęknięciu II stopnia."
+   ],
+   "en": [
+    "This study demonstrates that oral prophylactic antibiotics significantly reduce the risk of clinically relevant wound complications in women with episiotomy or second degree tear",
+    "The protective effect of prophylactic antibiotics is also significant in low risk populations (eg, body mass index <30, non-instrumental delivery, no episiotomy)",
+    "The findings provide evidence to support updating postpartum care guidelines to reduce the risk of clinically relevant wound complications for women with episiotomy or second degree tear"
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Wstęp",
+   "en": "Introduction"
+  },
+  {
+   "t": "p",
+   "pl": "Okołoporodowe urazy krocza po porodzie drogą pochwową są częste i dotyczą co roku milionów kobiet na świecie. Zapobieganie powikłaniom gojenia i ich leczenie nie są dokładnie zbadane, a częstość powikłań w badaniach bardzo się różni (0,1–25%). Przegląd Cochrane oceniał profilaktyczny antybiotyk przy okołoporodowym uszkodzeniu zwieracza odbytu (ang. _obstetric anal sphincter injury_, OASI), ale objął tylko jedno badanie z randomizacją, w którym pojedyncza dożylna dawka antybiotyku zmniejszyła powikłania gojenia z 24% do 8%. Utrata z obserwacji była duża, więc autorzy zalecili ostrożną interpretację. Jeszcze mniej wiadomo o profilaktyce antybiotykowej po najczęstszych urazach: epizjotomii i pęknięciu krocza II stopnia. Przegląd Cochrane z 2017 r. dotyczący antybiotyku po epizjotomii objął tylko jedno badanie z ograniczeniami metodologicznymi i uznał, że dane nie wystarczają, by zalecać profilaktykę. Przeglądu Cochrane o antybiotykach przy pęknięciu II stopnia obecnie nie ma.",
+   "en": "Obstetric tears after vaginal delivery are common and affect millions of women annually across the globe. Prevention and treatment of complications relating to healing are not thoroughly investigated, and incidence varies substantially across studies (0.1% to 25%). A Cochrane review evaluated prophylactic antibiotics for obstetric anal sphincter injury, but included only one randomised controlled trial, which reported a reduction in healing complications from 24% to 8% following a single intravenous dose of antibiotics. The loss to follow-up was high, prompting the authors to recommend cautious data interpretation. Even less data are available on the effect of prophylactic antibiotics after the most common obstetric tears: episiotomies and second degree tears. A 2017 Cochrane review evaluated antibiotic use after episiotomy but included only one study with methodological limitations. The review concluded that evidence was not sufficient to recommend prophylactic antibiotic use. No Cochrane review on antibiotic use for second degree tears currently exists."
+  },
+  {
+   "t": "p",
+   "pl": "Od przeglądu Cochrane z 2017 r. ukazało się kilka badań. Dwa badania z randomizacją z Indii nie wykazały efektu ochronnego 5-dniowej profilaktyki antybiotykowej; w jednym nie zdefiniowano rozejścia się rany, drugie nie miało grupy placebo, a w obu zakażeń było bardzo mało. Niedawne badanie tureckie wykazało, że płukanie rany ryfampicyną zmniejszało zakażenia po epizjotomii, ale nie opisano przydziału do interwencji i placebo. Duże wieloośrodkowe badanie z randomizacją ANODE wykazało, że pojedyncza dożylna dawka antybiotyku zmniejsza zakażenie lub rozejście się rany (albo oba) po porodach zabiegowych drogą pochwową – dlatego Światowa Organizacja Zdrowia (WHO) zaleca obecnie to postępowanie. Pierwszorzędowym punktem końcowym ANODE było podejrzenie zakażenia u matki na podstawie dokumentacji, kwestionariuszy i wywiadów telefonicznych 6 tygodni po porodzie, bez zaplanowanej wizyty lekarskiej. W niedawnym przeglądzie systematycznym rozważano, czy efekt antybiotyku w ANODE nie wynikał raczej z dużej liczby urazów krocza u uczestniczek niż z samego sposobu porodu.",
+   "en": "Since the 2017 Cochrane review, a few original studies have been published. Two randomised controlled trials from India found no protective effect from a prophylactic antibiotic treatment lasting five days. One trial did not define wound dehiscence, and the other trial was not placebo controlled. Both studies had very low infection numbers. A recent Turkish study found that rifampicin irrigation reduced infections after episiotomy but did not describe allocation of patients to the intervention or the placebo. The ANODE trial, a large multicentre randomised controlled trial, reported that a single dose of intravenous antibiotics reduced wound infection or wound dehiscence (or both) in instrumental deliveries. Accordingly, the World Health Organization (WHO) now recommends this treatment. The primary outcome of the ANODE trial was suspected maternal infection based on records, questionnaires, and telephone interviews conducted six weeks post partum, without scheduled clinical consultation. A recent systematic review discussed whether the effect of antibiotics seen in the ANODE trial was driven by the large number of obstetric tears in the individuals in the trial rather than mode of delivery."
+  },
+  {
+   "t": "p",
+   "pl": "Badanie REPAIR oceniało, czy trzy doustne dawki profilaktyczne amoksycyliny (500 mg) z kwasem klawulanowym (125 mg) w pierwszej dobie po porodzie zmniejszają rozejście się lub zakażenie rany (albo oba) po epizjotomii lub pęknięciu krocza II stopnia, niezależnie od sposobu porodu drogą pochwową.",
+   "en": "The REPAIR study evaluated whether three doses of prophylactic oral amoxicillin (500 mg) and clavulanic acid (125 mg) during the first day post partum could reduce wound dehiscence or infection (or both) following episiotomy or second degree tear regardless of mode of vaginal delivery."
+  },
+  {
+   "t": "h",
+   "pl": "Metody",
+   "en": "Methods"
+  },
+  {
+   "t": "h3",
+   "pl": "Projekt badania",
+   "en": "Study design"
+  },
+  {
+   "t": "p",
+   "pl": "REPAIR było podwójnie zaślepionym badaniem z randomizacją w grupach równoległych, porównującym profilaktyczny antybiotyk z placebo (1 : 1) po epizjotomii lub pęknięciu krocza II stopnia. Prowadzono je w jednym ośrodku – Klinice Ginekologii i Położnictwa Szpitala Herlev w Kopenhadze (Dania). Zatwierdzone 2 lutego 2023 r. (EU-CT 2022-501930-49-00) i zarejestrowane w ClinicalTrials.gov (NCT05830162), było monitorowane przez duńską krajową jednostkę Dobrej Praktyki Klinicznej (GCP). Szczegóły metodyki opublikowano w artykule z protokołem; niniejsza praca jest zgodna z wytycznymi CONSORT 2010.",
+   "en": "The REPAIR study was a double blind, parallel, placebo controlled randomised trial investigating the effect of prophylactic antibiotic versus placebo (1:1) following episiotomy or second degree tear. The study was conducted at one centre at the Department of Gynaecology and Obstetrics, Herlev Hospital, Copenhagen, Denmark. Approved on 2 February 2023 (EU-CT 2022-501930-49-00) and registered at ClinicalTrials.gov (NCT05830162), the study was monitored by the national Danish Good Clinical Practice Unit. Methodological details are published in the protocol paper, while the present study adheres to the CONSORT 2010 guidelines."
+  },
+  {
+   "t": "h3",
+   "pl": "Uczestniczki",
+   "en": "Participants"
+  },
+  {
+   "t": "p",
+   "pl": "Włączano duńskojęzyczne kobiety w wieku ≥ 18 lat z pęknięciem krocza II stopnia lub nacięciem pośrodkowo-bocznym (z wyłączeniem epizjotomii przedłużonej do zwieracza odbytu), zszyte w ośrodku badania. Wykluczano kobiety z alergią na lek (lub ryzykiem reakcji krzyżowej z pokrewnymi antybiotykami), po cięciu cesarskim i otrzymujące antybiotyk w ciągu 24 godzin od porodu, niezależnie od wskazania (paciorkowiec grupy B lub inne wskazania związane lub niezwiązane z porodem). Szpital Herlev stosuje ścisły protokół badań przesiewowych w kierunku paciorkowca grupy B, by ograniczać antybiotyki. „Kobiety” oznaczają tu osoby płci żeńskiej; włączać można było osoby każdej tożsamości płciowej. Wszystkie kobiety otrzymały w ciąży pisemną informację elektroniczną o badaniu i ustną w szkole rodzenia. W ciągu 6 godzin od porodu lekarz oddziału położniczego przekazywał ostateczną informację pisemną i ustną i uzyskiwał zgodę (przepływ uczestniczek – plik uzupełniający S1).",
+   "en": "Participants were included if they were Danish speaking women aged 18 years or older who had a second degree tear or mediolateral episiotomy (episiotomy with extension to the anal sphincter was excluded) and were sutured at our institution. We excluded women with treatment allergy (or risk of cross reactivity with related antibiotics), women who had undergone a caesarean section, and women who had been treated with antibiotics within 24 hours of delivery, regardless of indications (group B streptococcus or other delivery or non-delivery related indications). Herlev Hospital follows a strict screening protocol for group B streptococcus to minimise the use of antibiotics. In this study, “women” refers to people of female sex; all genders were eligible for inclusion. All women received written digital information about the study during pregnancy, and verbal information during prenatal classes. Within six hours of delivery, a maternity ward clinician provided final written and oral information and obtained consent from the participants (for participant flow through the study, see supplementary file S1)."
+  },
+  {
+   "t": "h3",
+   "pl": "Interwencja",
+   "en": "Intervention"
+  },
+  {
+   "t": "p",
+   "pl": "Grupa leczona otrzymywała trzy doustne dawki amoksycyliny (500 mg) z kwasem klawulanowym (125 mg). Pierwszą tabletkę przyjmowano w ciągu 6 godzin po porodzie, kolejne co 8 godzin – interwencja kończyła się więc najpóźniej 22 godziny po porodzie. Grupa placebo otrzymywała trzy tabletki placebo (wapń) o takim samym rozmiarze, kształcie i kolorze.",
+   "en": "The treatment group received three doses of oral antibiotics: amoxicillin (500 mg) with clavulanic acid (125 mg). The first tablet was taken within six hours post partum, and subsequently at eight hour intervals. Thus, the intervention stopped after a maximum of 22 hours post partum. The placebo group received three placebo tablets (calcium) matching the active drug in size, shape, and colour."
+  },
+  {
+   "t": "h3",
+   "pl": "Punkty końcowe",
+   "en": "Outcome"
+  },
+  {
+   "t": "p",
+   "pl": "Wizyty kontrolne prowadzone przez KP i HJ odbywały się 4–14 dni po porodzie, a obserwacja odległa – po 9–12 miesiącach. Ta praca przedstawia tylko wyniki pierwszych wizyt.",
+   "en": "Clinical consultations performed by KP and HJ were conducted four to 14 days post partum, with long term follow-up at nine to 12 months. This paper only provides results from the initial consultations."
+  },
+  {
+   "t": "p",
+   "pl": "Pierwszorzędowym punktem końcowym było rozejście się lub zakażenie rany (albo oba; dalej łącznie: powikłania gojenia rany), oceniane w pozycji ginekologicznej (litotomijnej). Za powikłanie uznawano rozejście się rany (rozstęp > 5 mm mierzony jednorazową taśmą) lub zakażenie rany (trwające zakażenie z obfitą wydzieliną ropną lub ropień), albo oba. W fazie przygotowawczej KP i HJ wspólnie badały pacjentki, by ujednolicić ocenę. Zauważyły, że przy definicji „rozstęp > 5 mm” do powikłań trafi wiele kobiet z powierzchownym rozejściem, które jest częścią prawidłowego gojenia, a nie powikłaniem. Dlatego przed włączeniem pierwszej uczestniczki wprowadzono drugorzędowy punkt końcowy – klinicznie istotne rozejście się rany. Rozejście > 5 mm uznawano dodatkowo za klinicznie istotne, jeśli wymagało dalszej kontroli z powodu rozległości (zwykle ≥ 10 mm), nasilenia bólu (zwykle ≥ 5 w skali VAS lub ból wpływający na codzienne życie według pacjentki) lub zakażenia. Była to ocena kliniczna bez ścisłego progu, bo brak dla niego podstaw w piśmiennictwie. Punkt końcowy wpisano do bazy REDCap przed rozpoczęciem badania (plik uzupełniający S2), a w ClinicalTrials.gov zaktualizowano przed zakończeniem i odślepieniem. Dla spójności z punktem pierwszorzędowym dalej nazywany jest klinicznie istotnymi powikłaniami gojenia rany. W razie wątpliwości jednego badacza zasięgano opinii drugiego współbadacza, a gdy był niedostępny – starszego lekarza z oddziału uroginekologii.",
+   "en": "The primary outcome was wound dehiscence or wound infection (or both; hereafter referred to collectively as wound complications) assessed in the lithotomy position. Wound complications were defined as wound dehiscence (diastasis exceeding 5 mm measured with a disposable measuring tape) or wound infection (ongoing infection with substantial purulent discharge or abscess), or both. During the preparatory phase, KP and HJ conducted joint clinical assessments to align evaluation practice. They observed that wound dehiscence defined as more than 5 mm would lead to the inclusion of a large number of women with superficial dehiscence considered part of normal healing, as opposed to a complication. Consequently, we introduced a secondary outcome—clinically relevant wound dehiscence—before the inclusion of the first participant. If wound dehiscence of more than 5 mm was observed, we secondarily categorised it as clinically relevant if it required clinical follow-up because of the extent of the dehiscence (typically ≥10 mm), severity of pain (typically visual analogue scale score ≥5 or patient reported affected daily life), or infection. The assessment was a clinical evaluation with no strict cut-off value, owing to a lack of support in the literature. The outcome was included in the REDCap database before initiation of the study (supplementary file S2) and updated in ClinicalTrials.gov before completion and unblinding. To align terminology with the primary outcome, the secondary outcome will hereafter be referred to as clinically relevant wound complications. In cases of diagnostic uncertainty by one investigator, a second opinion was obtained from another coinvestigator or, if unavailable, a senior physician from the urogynaecology department."
+  },
+  {
+   "t": "p",
+   "pl": "Dodatkowe punkty końcowe z kwestionariuszy wypełnianych dzień przed wizytą uznano za eksploracyjne, bo ich definicji i planu analizy nie określono z góry. Obejmowały: ból (tak/nie i skala VAS), przyjmowanie leków przeciwbólowych (tak/nie), karmienie piersią (wyłączne lub częściowe/nie), nietrzymanie moczu (tak/nie), dodatkowe antybiotyki (tak/nie), działania niepożądane leku/placebo (tak/nie i rodzaj), samoocenę zdrowia (lepiej niż oczekiwano, zgodnie z oczekiwaniami, gorzej) i nieplanowany kontakt z lekarzem. Wybrane odpowiedzi wyjaśniano podczas wizyty i weryfikowano w dokumentacji.",
+   "en": "Additional outcomes derived from questionnaires completed the day before consultation were considered exploratory, as the definitions and analysis plan were not prespecified. The additional outcomes included pain (yes/no and visual analogue scale), use of analgesics (yes/no), breastfeeding (full or partial/no), urinary incontinence (yes/no), additional antibiotic use (yes/no), side effects of treatment/placebo (yes/no and type), self-evaluated health status (better than expected, as expected, or worse than expected), and unplanned contact with a doctor. Selected responses were clarified during the consultation and verified in medical records."
+  },
+  {
+   "t": "more",
+   "title": "Liczebność próby, statystyka, randomizacja, odślepienie",
+   "sum": "Liczebność: założono 20% powikłań gojenia (na podstawie badania duńskiego: rozejście 18%, zakażenie 9%) i zmniejszenie o 50% (jak w ANODE); przy utracie 10%, α = 0,05 i mocy 80% – 442 kobiety (1 : 1). Analiza pośrednia po 50% wizyt, bez odślepienia: przy częstości powikłań ≥ 15% badanie toczy się dalej, przy wyraźnie niższej – przeliczenie liczebności.\n\nStatystyka (R 4.4.1): test Fishera, test t lub U Manna-Whitneya, p < 0,05; różnica ryzyka, RR i NNT z 95% CI. Analiza ITT oraz zgodna z protokołem (wszystkie 3 tabletki i wizyta w 4.–14. dniu). Post hoc: dwa skrajne scenariusze dla 9 utraconych kobiet (wszystkie z powikłaniem / żadna) i podgrupy bez czynników ryzyka (BMI ≥ 30, poród zabiegowy, epizjotomia).\n\nRandomizację (bloki 6, 8, 10, 12) prowadziła apteka; antybiotyk był w blistrach, placebo luzem, więc osoba spoza badania przepakowywała tabletki – lekarze, komitet i pacjentki nie znali przydziału. Amoksycylina z klawulanianem jest bezpieczna przy karmieniu piersią, a podanie w ciągu 22 h (przed laktacją) ogranicza ekspozycję dziecka. Odślepienie dwuetapowe: analizy i wnioski zapisano przed ujawnieniem leczenia (8 stycznia 2025). Pięć kobiet po urazie krocza pomogło zaplanować informację i kwestionariusze.",
+   "min": 5,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "Liczebność próby",
+     "en": "Sample size"
+    },
+    {
+     "t": "p",
+     "pl": "Częstość oszacowano na podstawie badania duńskiego: ryzyko rozejścia się rany 18%, zakażenia 9%. Na tej podstawie przyjęto łączną częstość powikłań gojenia po porodzie 20%. Wobec braku ustalonej minimalnej klinicznie istotnej różnicy przyjęto zmniejszenie o 50% – podobne jak w ANODE – jako znaczący klinicznie i osiągalny cel. Przy przewidywanej utracie 10%, poziomie istotności 0,05 i mocy 80% potrzeba było 442 kobiet (przydział 1 : 1).",
+     "en": "The incidence estimate was based on a Danish study that found 18% risk of wound dehiscence and 9% risk of wound infection. From these proportions, we established a combined incidence of 20% for wound complications post partum. Without a well established minimal clinically important difference for wound complications, we chose a 50% reduction, similar to the effect seen in the ANODE trial, as a clinically meaningful and achievable target for sample size estimation. Accounting for an anticipated drop-out rate of 10%, a significance level of 0.05, and a power of 80%, the study required 442 women for inclusion, with a 1:1 allocation ratio."
+    },
+    {
+     "t": "p",
+     "pl": "Po 50% wizyt wykonano analizę pośrednią bez odślepienia, by ocenić częstość powikłań. Oczekiwano średnio 15% (10% w grupie leczonej, 20% w grupie placebo). Przy częstości ≥ 15% badanie miało trwać zgodnie z planem, a przy częstości wyraźnie niższej niż 15% – liczebność miała być przeliczona, a badanie wydłużone. Po zakończeniu obliczono moc post hoc dla punktu drugorzędowego (klinicznie istotne powikłania).",
+     "en": "Once 50% of consultations were completed, we conducted an interim analysis without unblinding to evaluate the complication rate. We anticipated an average complication incidence of 15% (treatment group 10%; placebo group 20%). The study would proceed as planned with a complication incidence rate of 15% or more, but the sample size would be recalculated and the study extended if the complication rate was substantially lower than 15%. We performed a post hoc power calculation based on the results for the secondary outcome (clinically relevant wound complications)."
+    },
+    {
+     "t": "h3",
+     "pl": "Analiza statystyczna",
+     "en": "Statistical analysis"
+    },
+    {
+     "t": "p",
+     "pl": "Analizy wykonano w R Studio 4.4.1. Dla danych wyjściowych podano liczby i odsetki (zmienne jakościowe); normalność rozkładu zmiennych ciągłych oceniano wzrokowo (histogramy, wykresy Q-Q). Zmienne o rozkładzie normalnym opisano średnią i odchyleniem standardowym (SD), pozostałe – medianą i rozstępem międzykwartylowym. Zmienne jakościowe porównywano dokładnym testem Fishera, ciągłe – testem t (rozkład normalny) lub testem U Manna-Whitneya. Za istotne uznano p < 0,05. Obliczono różnicę ryzyka, ryzyko względne i NNT z 95% przedziałami ufności (CI). Analiza była zgodna z zamiarem leczenia (ITT) – niezależnie od przestrzegania protokołu. Wykonano też analizę zgodną z protokołem (PP), obejmującą tylko kobiety, które przyjęły wszystkie trzy tabletki i przyszły na wizytę 4–14 dni po porodzie.",
+     "en": "We used R Studio version 4.4.1 to perform statistical analyses. For baseline data, amount and percentages were provided for categorical data, while continuous data were evaluated for normal distribution with visual evaluation (histograms and Q-Q plots). Variables with normal distribution were summarised using means and standard deviations (SDs). Non-normally distributed data were presented as medians with interquartile ranges. We used Fisher’s exact test for categorical variables while continuous variables were analysed using the t test when normally distributed and using the Mann-Whitney U test when not normally distributed. P<0.05 was considered significant. We also calculated the risk difference, relative risk, and number needed to treat with 95% confidence intervals (CIs). Analysis followed the intention-to-treat principle, with participants included regardless of protocol adherence. A per protocol analysis was also conducted, only including women who took all three tablets and attended the consultation within four to 14 days post partum."
+    },
+    {
+     "t": "p",
+     "pl": "By ocenić odporność wyników ITT na utratę z obserwacji, wykonano analizę post hoc dwóch skrajnych scenariuszy: wszystkie 9 kobiet utraconych z obserwacji miało powikłania albo żadna.",
+     "en": "To assess the robustness of the intention-to-treat results in the women lost to follow-up, we performed post hoc analysis in two extreme case scenarios: one assuming that all nine women lost to follow-up had wound complications, and another assuming that none did."
+    },
+    {
+     "t": "p",
+     "pl": "W analizie podgrup post hoc sprawdzono, czy wynik dla klinicznie istotnych powikłań nie wynika wyłącznie z pacjentek dużego ryzyka (BMI ≥ 30, poród zabiegowy, epizjotomia) – oceniono efekt u kobiet bez tych czynników.",
+     "en": "We conducted a post hoc subgroup analysis to assess whether the overall results for clinically relevant wound complications were solely driven by patients at high risk of wound complications (women with a body mass index ≥30, women who had an instrumental delivery, women who had an episiotomy). We therefore evaluated the treatment effect in patients without these risk factors."
+    },
+    {
+     "t": "h3",
+     "pl": "Randomizacja",
+     "en": "Randomisation"
+    },
+    {
+     "t": "p",
+     "pl": "Randomizację przeprowadziła apteka Regionu Stołecznego – komputerowo generowana sekwencja liczb losowych (1 : 1) w blokach o zmiennej wielkości: 6, 8, 10 i 12. Sekwencję przez całe badanie bezpiecznie przechowywano w aptece. Apteka przygotowała zaklejone, oznaczone numerami pojemniki z trzema tabletkami antybiotyku w blistrach (dla trwałości) albo z trzema tabletkami placebo luzem (nie były dostępne w blistrach). Zgodnie z zaleceniem apteki osoba z personelu niezwiązana z badaniem wyjmowała tabletki z blistrów, przepakowywała je i oddawała pojemnik lekarzowi włączającemu, nie ujawniając zawartości. Randomizacja następowała więc przed włączeniem, a personel (poza osobami przepakowującymi), komitet sterujący (wszyscy autorzy) i pacjentki nie znali przydziału do odślepienia. Cechy wyjściowe i dane porodowe pobierano z elektronicznej dokumentacji położnych i lekarzy: wiek matki, rodność, BMI, cukrzycę ciążową, stan przedrzucawkowy oraz obecne lub przebyte trudności psychiczne (np. lęk, stres, depresja). Dane porodowe: sposób porodu (w tym zabiegowy), czas fazy aktywnej (rozwarcie > 4–6 cm z regularnymi skurczami), pęknięcie błon płodowych, czas aktywnego II okresu porodu (od rozpoczęcia parcia do urodzenia) i charakter urazu według opisu zabiegu (np. skóra krocza, powięź odbytniczo-pochwowa, mięśnie poprzeczne i opuszkowo-gąbczaste).",
+     "en": "The Capital Region Pharmacy conducted randomisation using a computer generated random number sequence (1:1 allocation) in variable block sizes of six, eight, 10, and 12. The sequence was securely stored at the pharmacy throughout the study. The pharmacy used sealed containers labelled with identification numbers containing either three antibiotic tablets in blister packs for shelf stability, or three placebo tablets stored loose, as they were unavailable in blister packs. The pharmacy advised that a healthcare provider not involved in the study remove the blister packs, repackage the tablets, and return the container to the enrolling doctor without revealing its contents. Randomisation therefore occurred before enrolment and remained blinded to the staff (except repacking individuals), the steering committee (comprising all authors), and the patients until unblinding. Baseline characteristics and delivery related parameters were extracted from electronic medical records, based on documentation from midwives and doctors. This information included maternal age, parity, body mass index, gestational diabetes, pre-eclampsia, and previous or current psychological difficulties (eg, anxiety, stress, depression). Delivery related variables included mode of delivery (including instrumental), duration of the active phase (defined as cervical dilation >4-6 cm with regular contractions), membrane rupture, duration of active second stage (from onset of pushing to birth), and tear characteristics based on procedural descriptions of affected structures (eg, perineal skin, rectovaginal fascia, transverse and bulbocavernosus muscles)."
+    },
+    {
+     "t": "h3",
+     "pl": "Leczenie i działania niepożądane",
+     "en": "Drug treatment and side effects"
+    },
+    {
+     "t": "p",
+     "pl": "Grupa interwencji otrzymała trzy dawki amoksycyliny (500 mg) z kwasem klawulanowym (125 mg) – dobrze znanego połączenia uważanego za bezpieczne podczas karmienia piersią. Podawano je w ciągu 22 godzin po porodzie, przed rozpoczęciem laktacji, co sugeruje minimalną ekspozycję dziecka. Z powodu krótkiego leczenia spodziewano się niewielu działań niepożądanych u matki. Według duńskich zasad przepisywania leków przy leczeniu krótszym niż tydzień nie trzeba zmieniać dawki niezależnie od czynności nerek. Na podstawie kwestionariuszy i wizyt działania niepożądane u matek klasyfikowano jako związane z lekiem (działanie niepożądane) lub niezwiązane (zdarzenie niepożądane) oraz jako ciężkie lub nieciężkie.",
+     "en": "Participants allocated to intervention received three doses of amoxicillin (500 mg) with clavulanic acid (125 mg), a well known combination considered to be safe for breastfeeding women. The intervention was given within 22 hours post partum, before lactation onset, suggesting minimal infant exposure. Owing to the short treatment duration, few maternal side effects were expected. According to Danish prescribing guidelines, no dose adjustment is required for treatment duration of less than one week regardless of kidney function. After assessment in questionnaires and consultations, we classified maternal side effects as drug related (adverse reaction) or unrelated (adverse event), as well as serious or non-serious."
+    },
+    {
+     "t": "h3",
+     "pl": "Odślepienie",
+     "en": "Unblinding"
+    },
+    {
+     "t": "p",
+     "pl": "Badanie zakończyło się wraz z ostatnimi wizytami odległymi (9–12 miesięcy po porodzie; wyniki nieujęte w tej pracy) w listopadzie 2024 r. W grudniu 2024 r. jednostka GCP zatwierdziła badanie wraz z zamkniętym planem analizy. Odślepienie było dwuetapowe: najpierw apteka ujawniła podział na grupy bez wskazania, która dostała lek. Wszystkie analizy i główne wnioski zapisano w nieedytowalnym pliku przed ostatecznym odślepieniem 8 stycznia 2025 r. Miało to ograniczyć stronniczość interpretacji. Uczestniczki zostaną poinformowane o przydziale i głównych wynikach po publikacji.",
+     "en": "The study was completed when the final long term consultations (9-12 months post partum; results not included in this article) were conducted in November 2024. The Good Clinical Practice Unit approved the study, including a locked analysis plan, in December 2024. The study was partially unblinded, with the pharmacy disclosing group allocation without revealing treatment. All analyses and main conclusions were completed and saved in a non-editable file before final unblinding on 8 January 2025. This two step process aimed to minimise bias when interpreting the results. The participants will be informed of their allocation and the main study results once these have been published."
+    },
+    {
+     "t": "h3",
+     "pl": "Udział pacjentek",
+     "en": "Patient and public involvement"
+    },
+    {
+     "t": "p",
+     "pl": "Na etapie planowania przeprowadzono wywiady z pięcioma kobietami po niedawnym urazie krocza. Opowiedziały, co sądzą o antybiotykach po porodzie i jak chciałyby otrzymywać informacje o badaniu, oceniły też kwestionariusze pod kątem czasu wypełniania i brakujących zagadnień. Ich sugestie uwzględniono; wszystkie pięć uznały proces włączania za akceptowalny.",
+     "en": "During the planning phase, we interviewed five women who recently experienced an obstetric tear. They shared their views on postpartum antibiotic use and how they would prefer to receive information about the study. They also evaluated the questionnaires to assess the time burden and identify missing aspects. Their suggestions were incorporated, and all five found the inclusion process acceptable."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Wyniki",
+   "en": "Results"
+  },
+  {
+   "t": "h3",
+   "pl": "Przepływ uczestniczek",
+   "en": "Participant flow"
+  },
+  {
+   "t": "p",
+   "pl": "Od 22 marca do 24 grudnia 2023 r. włączono kolejno przy porodzie 442 kobiety; rekrutację zakończono po osiągnięciu docelowej liczebności. Ryc. 1 przedstawia przepływ uczestniczek, a przebieg rekrutacji i częstość powikłań – plik uzupełniający S3. Analizę pośrednią wykonano po wizytach 230 kobiet: 53/230 (23%) miało powikłanie gojenia, a 30/230 (13%) – klinicznie istotne powikłanie. Utrata z obserwacji była mniejsza niż zakładano (5 kobiet, 2% vs oczekiwane 10%), a częstość punktu pierwszorzędowego większa (23% vs oczekiwane 15%). Wobec małej utraty i 13% klinicznie istotnych powikłań uznano moc za wystarczającą i kontynuowano badanie bez zmian. Po odślepieniu moc obliczona post hoc dla punktu klinicznie istotnego wyniosła 71%.",
+   "en": "We included 442 women between 22 March 2023 and 24 December 2023 (consecutively recruited at delivery), stopping enrolment in the study once the target sample size was reached. Figure 1 shows the inclusion flow. The continuous inclusion timeline and wound complication rates are shown in supplementary file S3. We performed the interim analysis after 230 women had completed the consultation: 53 of 230 (23%) had a wound complication and 30 of 230 (13%) had a clinically relevant wound. The drop-out rate was lower than expected (five women, 2% v expected 10%), and the primary outcome rate was higher than anticipated (23% v expected 15%). Based on the low drop-out rate and an event rate of 13% for clinically relevant complications, we assumed sufficient power, and the study continued without modifications. After unblinding, a post hoc power calculation based on the clinically relevant outcome found a power of 71%."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 1 (opis słowny): schemat CONSORT – włączono 442 kobiety, na wizytę kontrolną przyszło 433 (218 w grupie antybiotyku, 215 w grupie placebo); 9 utraconych z obserwacji.",
+   "en": "Fig 1 CONSORT flowchart of REPAIR study participants"
+  },
+  {
+   "t": "p",
+   "pl": "Pierwsze wizyty odbyły się od 30 marca 2023 r. do 4 stycznia 2024 r. Z 442 włączonych kobiet na wizytę przyszło 433 (utrata 2%): 218 w grupie leczonej i 215 w grupie placebo. Większość (427/433, 98,8%) zbadano w zaplanowanym czasie (4–14 dni po porodzie, mediana 8 dni). W grupie leczonej częściej indukowano poród (p = 0,06), ale nie wpłynęło to na łączny czas porodu. Innych różnic wyjściowych nie było (tabela 1). Wiek, rodność i rodzaj urazu u 9 kobiet utraconych z obserwacji były podobne jak w całej populacji. Badanie zakończyło się zgodnie z planem w grudniu 2024 r.",
+   "en": "The initial consultations presented in this paper were conducted between 30 March 2023 and 4 January 2024. Of 442 women included, 433 attended the consultation (2% drop-out rate): 218 participants in the treatment group and 215 participants in the placebo group. Most women (427/433, 98.8%) were seen within the prespecified timeframe (four to 14 days post partum, median eight days post partum). Baseline characteristics showed a higher incidence of induction in the treatment group (P=0.06), but this did not affect overall delivery time. No other baseline differences were found between groups (table 1). Age, parity, and type of tear in the nine women lost to follow-up were comparable to the main study population. The study ended as planned, in December 2024."
+  },
+  {
+   "t": "more",
+   "title": "Tabela 1 – cechy wyjściowe",
+   "sum": "Grupy podobne: wiek średnio 31–32 lata, pierworódki 67%, mediana BMI ok. 23, poród próżniociągiem 20,2% vs 16,3%, epizjotomia 17,0% vs 14,9%, samoistne pęknięcie II stopnia 83,0% vs 85,1%. Indukcję porodu częściej stosowano w grupie antybiotyku (27,5% vs 19,5%), znieczulenie zewnątrzoponowe – 42,7% vs 34,4%. Porodów kleszczowych nie było.",
+   "min": 2,
+   "blocks": [
+    {
+     "t": "table",
+     "cap": "Tabela 1. Cechy wyjściowe kobiet w badaniu REPAIR (n = 433); liczba (%), o ile nie podano inaczej",
+     "head": [
+      "Cecha",
+      "Brak danych*",
+      "Antybiotyk (n = 218)",
+      "Placebo (n = 215)"
+     ],
+     "rows": [
+      [
+       "Wiek, lata, średnia (SD)",
+       "0",
+       "31 (4,6)",
+       "32 (4,1)"
+      ],
+      [
+       "Pierworódki",
+       "0",
+       "147 (67)",
+       "144 (67)"
+      ],
+      [
+       "Przebyte okołoporodowe uszkodzenie zwieracza odbytu",
+       "0",
+       "8 (3,7)",
+       "4 (1,9)"
+      ],
+      [
+       "Przebyte cięcie cesarskie",
+       "0",
+       "7 (3,2)",
+       "5 (2,3)"
+      ],
+      [
+       "BMI, mediana (IQR)",
+       "20",
+       "22,8 (20,3–25,2)",
+       "23,1 (20,7–25,8)"
+      ],
+      [
+       "Cukrzyca ciążowa",
+       "0",
+       "9 (4,1)",
+       "10 (4,7)"
+      ],
+      [
+       "Nadciśnienie/stan przedrzucawkowy",
+       "0",
+       "14 (6,4)",
+       "6 (2,8)"
+      ],
+      [
+       "Obecne/przebyte trudności psychiczne",
+       "1",
+       "50 (23,0)",
+       "56 (26,0)"
+      ],
+      [
+       "Indukcja porodu (ogółem):",
+       "0",
+       "60 (27,5)",
+       "42 (19,5)"
+      ],
+      [
+       "– mizoprostol",
+       "0",
+       "40 (18,3)",
+       "30 (14,0)"
+      ],
+      [
+       "– dojrzewanie szyjki cewnikiem balonowym",
+       "0",
+       "5 (2,3)",
+       "2 (0,9)"
+      ],
+      [
+       "– oksytocyna",
+       "0",
+       "23 (10,6)",
+       "9 (4,2)"
+      ],
+      [
+       "Czas aktywnej fazy porodu, h, mediana (IQR)",
+       "34",
+       "5 (2–8)",
+       "5 (2–8)"
+      ],
+      [
+       "Stymulacja oksytocyną",
+       "0",
+       "67 (30,7)",
+       "70 (32,6)"
+      ],
+      [
+       "Czas aktywnego II okresu, min, mediana (IQR)",
+       "11",
+       "32 (16–60)",
+       "30 (15–53)"
+      ],
+      [
+       "Czas od pęknięcia błon płodowych, h, mediana (IQR)",
+       "13",
+       "6 (1–12)",
+       "5 (2–11)"
+      ],
+      [
+       "Znieczulenie zewnątrzoponowe",
+       "0",
+       "91 (42,7)",
+       "74 (34,4)"
+      ],
+      [
+       "Masa urodzeniowa, g, średnia (SD)",
+       "1",
+       "3574 (472)",
+       "3629 (427)"
+      ],
+      [
+       "Ułożenie potylicowe przednie",
+       "14",
+       "199 (93,9)",
+       "198 (95,6)"
+      ],
+      [
+       "Ułożenie potylicowe tylne",
+       "",
+       "11 (5,2)",
+       "8 (3,9)"
+      ],
+      [
+       "Położenie miednicowe",
+       "",
+       "2 (0,9)",
+       "1 (0,5)"
+      ],
+      [
+       "Poród próżniociągiem†",
+       "0",
+       "44 (20,2)",
+       "35 (16,3)"
+      ],
+      [
+       "Utrata krwi po porodzie, ml, mediana (IQR)",
+       "1",
+       "350 (250–500)",
+       "350 (250–450)"
+      ],
+      [
+       "Epizjotomia (ogółem), w tym uszkodzone:",
+       "0",
+       "37 (17,0)",
+       "32 (14,9)"
+      ],
+      [
+       "– mięśnie opuszkowo-gąbczasty i poprzeczny",
+       "7",
+       "15 (7,0)",
+       "16 (7,6)"
+      ],
+      [
+       "– powięź odbytniczo-pochwowa",
+       "4",
+       "4 (1,9)",
+       "2 (0,9)"
+      ],
+      [
+       "Samoistne pęknięcie II stopnia (ogółem), w tym uszkodzone:",
+       "0",
+       "181 (83,0)",
+       "183 (85,1)"
+      ],
+      [
+       "– mięśnie opuszkowo-gąbczasty i poprzeczny",
+       "12",
+       "111 (52,6)",
+       "99 (47,1)"
+      ],
+      [
+       "– skóra krocza",
+       "9",
+       "151 (71,6)",
+       "149 (70)"
+      ],
+      [
+       "– powięź odbytniczo-pochwowa",
+       "6",
+       "19 (8,9)",
+       "20 (9,4)"
+      ],
+      [
+       "Lekarz uczestniczący w szyciu",
+       "0",
+       "39 (17,9)",
+       "30 (14,0)"
+      ],
+      [
+       "Szycie na sali operacyjnej",
+       "0",
+       "4 (1,8)",
+       "2 (0,9)"
+      ]
+     ],
+     "note": "IQR – rozstęp międzykwartylowy; SD – odchylenie standardowe. * Liczba kobiet, u których nie udało się uzyskać danej informacji (niewłączonych do tej analizy). † W badaniu nie było porodów kleszczowych – w tym ośrodku kleszcze stosuje się tylko przy zakleszczeniu główki w porodzie miednicowym. W oryginale wiersz „utrata krwi” opisano jako „czas trwania krwotoku poporodowego (ml)” – to oczywista usterka; jednostka wskazuje na objętość."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Punkty końcowe",
+   "en": "Outcomes"
+  },
+  {
+   "t": "p",
+   "pl": "Spośród 433 kobiet, które ukończyły obserwację, 109 (25%) miało powikłania gojenia, w tym 19 zakażeń, a 55 (13%) – klinicznie istotne powikłanie. Powikłania gojenia były w grupie leczonej nieistotnie rzadsze (22% vs 29%, p = 0,10), a klinicznie istotne powikłania – istotnie rzadsze (9% vs 17%, p = 0,01; tabela 2). NNT wyniósł 12 (95% CI 7–56). Tabela 2 porównuje stan zdrowia uczestniczek tydzień po porodzie – punkty pierwszo-, drugorzędowy i eksploracyjne. Grupa leczona wymagała też mniej dodatkowych wizyt (32 vs 54, p = 0,03).",
+   "en": "Among the 433 women who completed follow-up, 109 (25%) had wound complications, including 19 infections, and 55 women (13%) had a clinically relevant wound complication. Wound complications were non-significantly lower in the treatment group (22% v 29%, P=0.10), while clinically relevant wound complications were significantly reduced (9% v 17%, P=0.01; table 2). The number needed to treat was 12 (95% CI 7 to 56). Table 2 compares the health status of participants one week post partum by group, covering primary, secondary, and exploratory outcomes. Further, the treatment group required fewer additional consultations (32 v 54, P=0.03)."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 2. Punkty końcowe tydzień po porodzie (analiza ITT, n = 433); liczba (%), o ile nie podano inaczej",
+   "head": [
+    "Punkt końcowy",
+    "Antybiotyk (n = 218)",
+    "Placebo (n = 215)",
+    "p",
+    "Różnica ryzyka, % (95% CI)",
+    "Ryzyko względne (95% CI)"
+   ],
+   "rows": [
+    [
+     "**Powikłania gojenia rany*** (pierwszorzędowy)",
+     "47 (21,6)",
+     "62 (28,8)",
+     "0,10",
+     "−7,2 (od −15,4 do 0,8)",
+     "0,75 (0,54–1,04)"
+    ],
+    [
+     "**Klinicznie istotne powikłania†** (drugorzędowy)",
+     "19 (8,7)",
+     "36 (16,7)",
+     "0,01",
+     "−8,0 (od −14,3 do −1,8)",
+     "0,52 (0,31–0,88)"
+    ],
+    [
+     "Rozejście się rany, mm, mediana (IQR)",
+     "7 (6–10)",
+     "10 (7–12)",
+     "< 0,001",
+     "−3,0 (od −3,8 do −2,2)‡",
+     "–"
+    ],
+    [
+     "Nietrzymanie moczu",
+     "47 (21,6)",
+     "37 (17,2)",
+     "0,28",
+     "4,4 (od −3,1 do 11,8)",
+     "1,25 (0,85–1,85)"
+    ],
+    [
+     "Ból (tak)",
+     "141 (64,7)",
+     "145 (67,4)",
+     "0,61",
+     "−2,8 (od −11,7 do 6,2)",
+     "0,96 (0,84–1,10)"
+    ],
+    [
+     "Ból w VAS, mediana (IQR)",
+     "4 (3–5)",
+     "4 (2–5)",
+     "0,68",
+     "0,0 (od −0,4 do 0,4)‡",
+     "–"
+    ],
+    [
+     "Leki przeciwbólowe",
+     "84 (38,5)",
+     "93 (43,3)",
+     "0,30",
+     "−4,7 (od −14,0 do 4,5)",
+     "0,89 (0,81–1,12)"
+    ],
+    [
+     "Samoocena gojenia: gorzej",
+     "26 (11,9)",
+     "41 (19,1)",
+     "0,05",
+     "−7,1 (od −0,35 do −13,9)",
+     "0,63 (0,40–0,98)"
+    ],
+    [
+     "Samoocena gojenia: zgodnie z oczekiwaniami",
+     "86 (39,4)",
+     "100 (46,5)",
+     "0,15",
+     "−7,1 (od −16,4 do 2,2)",
+     "0,85 (0,68–1,05)"
+    ],
+    [
+     "Samoocena gojenia: lepiej",
+     "106 (48,6)",
+     "74 (34,4)",
+     "0,003",
+     "14,2 (5,0–23,4)",
+     "1,43 (1,12–1,78)"
+    ],
+    [
+     "Karmienie piersią",
+     "212 (97,2)",
+     "207 (96,3)",
+     "0,60",
+     "1,0 (od −2,4 do 4,3)",
+     "1,01 (0,98–1,05)"
+    ],
+    [
+     "Kontakt z lekarzem przed wizytą REPAIR",
+     "20 (9,2)",
+     "31 (14,4)",
+     "0,10",
+     "−5,2 (od −11,3 do 0,8)",
+     "0,64 (0,37–1,08)"
+    ],
+    [
+     "Antybiotyk przed wizytą REPAIR",
+     "4 (1,9)",
+     "12 (5,6)",
+     "0,04",
+     "−3,8 (od −7,3 do −0,2)",
+     "0,33 (0,10–1,01)"
+    ],
+    [
+     "Antybiotyk przed wizytą lub na niej",
+     "8 (3,7)",
+     "19 (8,8)",
+     "0,03",
+     "−5,1 (od −9,7 do −0,6)",
+     "0,42 (0,18–0,93)"
+    ]
+   ],
+   "note": "Od trzeciego wiersza – punkty eksploracyjne. CI – przedział ufności; IQR – rozstęp międzykwartylowy; VAS – wizualna skala analogowa. * Rozejście się lub zakażenie rany (albo oba). † Powikłanie wymagające dalszej kontroli ze względu na rozmiar, ból lub zakażenie rany. ‡ Różnica median (IQR). Granice CI dla „gorzej” podano w oryginale w odwrotnej kolejności."
+  },
+  {
+   "t": "p",
+   "pl": "W analizie podgrup post hoc u kobiet bez czynników dużego ryzyka (BMI ≥ 30, poród zabiegowy, epizjotomia) antybiotyk konsekwentnie istotnie zmniejszał klinicznie istotne powikłania (p < 0,05 we wszystkich trzech podanalizach; plik uzupełniający S4). Analizy wrażliwości ani analiza zgodna z protokołem nie zmieniły korzystnego efektu antybiotyku na klinicznie istotne powikłania (plik uzupełniający S5).",
+   "en": "Post hoc subgroup analysis of women without high risk variables (body mass index ≥30, instrumental delivery, or episiotomy) showed a consistently significant effect (P<0.05 in all three subanalyses) of antibiotics regarding clinically relevant wound complications (supplementary file S4). Sensitivity results did not alter the beneficial effect of antibiotics regarding clinically relevant wound complications, nor did the per protocol analysis (supplementary file S5)."
+  },
+  {
+   "t": "h3",
+   "pl": "Działania niepożądane",
+   "en": "Side effects"
+  },
+  {
+   "t": "p",
+   "pl": "Działania niepożądane wystąpiły u 8 kobiet (po 4 w każdej grupie): biegunka, nudności, ból głowy i zawroty głowy. Zdarzenia niepożądane i ciężkie zdarzenia niepożądane zgłosiło 14 kobiet (po 7 w każdej grupie): zapalenie sutka, nadciśnienie/stan przedrzucawkowy, kamica żółciowa i zapalenie błony śluzowej macicy. Nie było ciężkich działań niepożądanych leku. Ciężkie zdarzenia oceniały KP i HJ. Z 9 kobiet, które nie przyszły na wizytę, 4 wypełniły kwestionariusz i nie zgłosiły działań niepożądanych, a z pozostałych 5 tylko jedna otrzymała antybiotyk.",
+   "en": "Eight women (four in each allocation group) experienced adverse reactions including diarrhoea, nausea, headache, and dizziness. Adverse and serious adverse events were reported by 14 women (seven in each group) and included mastitis, hypertension/pre-eclampsia, cholelithiasis, and endometritis. No serious adverse reactions were reported. KP and HJ evaluated serious adverse events. Among the nine women who missed the consultation, four completed the questionnaire and reported no side effects, and only one of the remaining five had received antibiotics."
+  },
+  {
+   "t": "h",
+   "pl": "Dyskusja",
+   "en": "Discussion"
+  },
+  {
+   "t": "h3",
+   "pl": "Główne wyniki",
+   "en": "Principal findings"
+  },
+  {
+   "t": "p",
+   "pl": "W tym podwójnie zaślepionym badaniu z randomizacją punkt pierwszorzędowy (ryzyko powikłań gojenia) zmniejszył się w grupie leczonej nieistotnie, natomiast klinicznie istotne powikłania były istotnie rzadsze – co sugeruje, że te powikłania są napędzane zakażeniem. Punkty eksploracyjne wskazywały na lepsze samopoczucie w grupie leczonej, ale trzeba je interpretować ostrożnie, bo nie były określone z góry w rejestracji i planie analizy i nie korygowano ich na wielokrotne testowanie. Inaczej niż w badaniu Tandona i Dalala nie stwierdzono różnicy w bólu – być może dlatego, że ból był bardzo częsty w ogóle. Analiza podgrup wykazała istotny efekt także w grupach małego ryzyka, podczas gdy ANODE wykazało korzyść u kobiet dużego ryzyka, co skłoniło WHO do zalecenia antybiotyku w tej grupie.",
+   "en": "The primary outcome of this double blind randomised controlled trial (risk of wound complications) showed a non-significant reduction in the treatment group, while clinically relevant wound complications were significantly lower, suggesting that these complications are infection driven. Exploratory outcomes suggested better wellbeing in the treatment group, but results should be interpreted cautiously because of a lack of prespecification in trial registration and statistical analysis plan and lack of multiple testing. Unlike another study by Tandon and Dalal we found no difference in pain, possibly due to its high overall prevalence. Subgroup analysis also showed a significant effect in low risk groups, whereas the ANODE trial found benefit to high risk women, prompting WHO to recommend antibiotic use for this group."
+  },
+  {
+   "t": "h3",
+   "pl": "Mocne strony i ograniczenia",
+   "en": "Strengths and limitations"
+  },
+  {
+   "t": "p",
+   "pl": "Mocne strony REPAIR to mała utrata z obserwacji, równomierna rekrutacja i krótki czas trwania, co zmniejsza ryzyko zmian praktyki klinicznej w trakcie. Wszystkie analizowane kobiety zbadano na wizycie, co ogranicza niedodiagnozowanie u tych, które inaczej unikałyby lekarza. Zaletą jest też antybiotyk doustny, który WHO uznaje za praktyczną alternatywę leczenia dożylnego przy ograniczonych zasobach. Ograniczeniem jest to, że punkt „klinicznie istotne rozejście się rany” zarejestrowano w ClinicalTrials.gov już po rozpoczęciu badania, choć zdefiniowano go wcześniej i oceniano prospektywnie przez cały czas. Dla zgodności z projektem i ograniczenia wybiórczego raportowania zachowano pierwotny punkt pierwszorzędowy, a klinicznie istotny dodano jako drugorzędowy.",
+   "en": "Key strengths of the REPAIR study include a low drop-out rate, steady inclusion, and short timeframe, reducing the risk of change in clinical practice. All women included in the analysis had a clinical consultation, minimising the risk of underdiagnosis among those who might otherwise avoid medical care. Another strength is the use of oral antibiotics, which WHO recognises as a practical alternative to intravenous treatment in settings with low resource availability. One limitation is that the outcome of clinically relevant wound dehiscence was registered at ClinicalTrials.gov after study initiation, although it was defined before study initiation and assessed prospectively throughout. To align with the trial design and reduce selective reporting bias, we retained the original primary outcome and subsequently added the clinically relevant outcome as secondary."
+  },
+  {
+   "t": "p",
+   "pl": "Uogólnialność może być ograniczona, a błąd selekcji możliwy z powodu jednego ośrodka, włączania tylko kobiet mówiących po duńsku i braku danych o pochodzeniu etnicznym. Wykluczenie kobiet otrzymujących antybiotyk w trakcie porodu pozwoliło wyodrębnić efekt profilaktyki, ale może zmniejszać uogólnialność – podobnie jak różnice w patogenach, oporności i praktyce położniczej (np. częstość epizjotomii i porodów zabiegowych). Spójne korzyści w podgrupach przemawiają jednak za uogólnialnością poza populacje dużego ryzyka, a ANODE wykazało podobną wielkość efektu. Tabletki nie miały dopasowanego smaku, a tylko antybiotyk przechowywano w blistrach, ale postąpiono zgodnie z zaleceniami apteki i autorzy uważają, że zaślepienie zachowano, a wyniki są wiarygodne.",
+   "en": "Generalisability may be limited and selection bias introduced because of the single centre design, inclusion restricted to Danish-speaking women, and lack of ethnicity data. Exclusion of women receiving intrapartum antibiotics helped isolate the prophylactic effect but may reduce generalisability, as could differences in pathogens, resistance patterns, and obstetric practices such as episiotomy and instrumental delivery. However, consistent benefits across subgroups support generalisability beyond high risk populations and the ANODE trial found a similar effect size. Although tablets were not taste matched and only antibiotics were stored in blister packs, we handled these factors according to pharmacy guidelines, and we consider blinding was maintained and results valid."
+  },
+  {
+   "t": "p",
+   "pl": "Istotne zmniejszenie klinicznie istotnych powikłań uzyskano, mimo że antybiotyk podawano prawdopodobnie później niż 2 godziny po porodzie (dokładnego czasu nie zapisywano), bo dopiero po procedurze włączenia. W ANODE (analiza wtórna) efekt ochronny był większy przy wcześniejszym podaniu. Przepisywanie profilaktycznych antybiotyków wymaga ostrożności z powodu działań niepożądanych, rosnącego zużycia antybiotyków i ryzyka oporności. Nie stwierdzono różnic w działaniach niepożądanych między grupami, a czas podania prawdopodobnie minimalizuje ekspozycję dziecka. W jednym badaniu antybiotyk podany w czasie cięcia cesarskiego przed zaciśnięciem pępowiny nie zwiększał ryzyka astmy/egzemy u dzieci. Po porodzie grupa leczona rzadziej potrzebowała antybiotyków – podobnie jak w ANODE, gdzie łączne zużycie antybiotyków w ciągu 6 miesięcy po porodzie było mniejsze. Ograniczanie antybiotyków jest ważne, ale poród to rzadkie wydarzenie, a zalecany schemat trzech tabletek to niewielki ułamek ekspozycji w ciągu życia.",
+   "en": "We observed the significant reduction in clinically relevant wound complications despite treatment likely being given more than two hours post partum (the exact timepoint was not recorded), as treatment was given after the inclusion procedure. The ANODE trial (secondary analysis) showed greater protective effect with earlier administration of the intervention. Prescribing prophylactic antibiotics requires caution because of potential side effects, increasing use of antibiotics, and risk of resistance. We observed no group differences in side effects and the timing of administration likely minimises infant exposure to the antibiotics used. One study found no increased risk of asthma/eczema in children exposed to antibiotics in utero when given before cord clamping during caesarean sections. Postpartum antibiotic use was lower in the treatment group, consistent with the reduced overall use of antibiotics within six months post partum shown in the ANODE trial. While minimising antibiotic use is important, childbirth is a rare event, and the recommended regimen of three tablets constitutes only a small fraction of lifetime exposure."
+  },
+  {
+   "t": "h",
+   "pl": "Wnioski",
+   "en": "Conclusion"
+  },
+  {
+   "t": "p",
+   "pl": "Przy pierwszorzędowej definicji powikłań gojenia nie stwierdzono istotnego efektu profilaktycznego antybiotyku. Dla drugorzędowego punktu – klinicznie istotnych powikłań gojenia – antybiotyk istotnie zmniejszył ryzyko z 17% do 9%. Wynik przemawia za stosowaniem profilaktycznego antybiotyku w rutynowej praktyce po pęknięciu krocza II stopnia lub epizjotomii.",
+   "en": "Using the primary outcome definition of healing complications, we found no significant effect of prophylactic antibiotics. However, when considering the secondary outcome clinically relevant wound complication, antibiotics significantly reduced the risk from 17% to 9%. This finding supports the use of prophylactic antibiotics in routine clinical practice after a second degree tear or episiotomy."
+  }
+ ],
+ "keyPoints": [
+  "442 kobiety po epizjotomii pośrodkowo-bocznej lub pęknięciu krocza II stopnia; amoksycylina 500 mg + kwas klawulanowy 125 mg doustnie 3 razy co 8 h (pierwsza dawka ≤ 6 h po porodzie) vs placebo.",
+  "Kontrola w 4.–14. dniu (mediana 8. dzień), badanie w pozycji ginekologicznej; utrata z obserwacji tylko 2%.",
+  "Powikłania gojenia (rozejście > 5 mm lub zakażenie): 21,6% vs 28,8% – nieistotnie (p = 0,10; RR 0,75).",
+  "Klinicznie istotne powikłania (zwykle rozejście ≥ 10 mm, ból ≥ 5 w VAS lub zakażenie): 8,7% vs 16,7% (RR 0,52; NNT 12).",
+  "Mniej dodatkowych wizyt (32 vs 54) i mniej antybiotyków później (3,7% vs 8,8%); efekt także u kobiet bez czynników ryzyka.",
+  "Działania niepożądane po 4 w każdej grupie; brak ciężkich działań niepożądanych."
+ ],
+ "practice": [
+  "Po szyciu krocza oglądaj ranę na kontroli: rozejście, wydzielina ropna, ropień, nasilający się ból.",
+  "Czynniki ryzyka powikłań gojenia: BMI ≥ 30, poród zabiegowy, epizjotomia.",
+  "Po porodzie zabiegowym (próżniociąg, kleszcze) WHO zaleca jednorazową dawkę antybiotyku dożylnie (badanie ANODE).",
+  "Profilaktyka po zwykłym pęknięciu II stopnia lub epizjotomii – decyzja wg lokalnych procedur; REPAIR to jedno badanie z wynikiem drugorzędowym."
+ ],
+ "safety": [
+  "Przed amoksycyliną z klawulanianem zapytaj o alergię na penicyliny (ryzyko reakcji krzyżowych z cefalosporynami).",
+  "Amoksycylina z klawulanianem jest uważana za bezpieczną w okresie karmienia piersią.",
+  "Każdy niepotrzebny antybiotyk zwiększa oporność – profilaktyka ma sens tylko tam, gdzie dowody pokazują korzyść."
+ ],
+ "quiz": [
+  {
+   "q": "Jaki schemat profilaktyki antybiotykowej oceniano w badaniu REPAIR po epizjotomii lub pęknięciu krocza II stopnia?",
+   "options": [
+    "Cefazolina 2 g dożylnie jednorazowo, zaraz po porodzie",
+    "Amoksycylina z klawulanianem doustnie, 3 dawki co 8 godzin",
+    "Amoksycylina z klawulanianem doustnie przez 5 kolejnych dni",
+    "Klindamycyna 300 mg doustnie, 3 dawki co 8 godzin"
+   ],
+   "correct": 1,
+   "explain": "Amoksycylina 500 mg z kwasem klawulanowym 125 mg doustnie: pierwsza dawka w ciągu 6 h po porodzie, potem co 8 h – razem 3 dawki, koniec najpóźniej 22 h po porodzie."
+  },
+  {
+   "q": "Jaki był wynik pierwszorzędowego punktu końcowego (wszystkie powikłania gojenia) w REPAIR?",
+   "options": [
+    "Istotne zmniejszenie z 29% do 22%",
+    "Istotne zmniejszenie z 17% do 9%",
+    "Nieistotne zwiększenie z 22% do 29%",
+    "Nieistotne zmniejszenie z 29% do 22%"
+   ],
+   "correct": 3,
+   "explain": "Powikłania gojenia: 21,6% vs 28,8%, p = 0,10, RR 0,75 (0,54–1,04) – różnica nieistotna. Istotne było zmniejszenie klinicznie istotnych powikłań (8,7% vs 16,7%)."
+  },
+  {
+   "q": "Ile wyniósł NNT dla klinicznie istotnych powikłań gojenia w badaniu REPAIR?",
+   "options": [
+    "7",
+    "12",
+    "25",
+    "56"
+   ],
+   "correct": 1,
+   "explain": "NNT 12 (95% CI 7–56) – szeroki przedział ufności, bo różnica ryzyka wynosiła −8,0% (od −14,3 do −1,8)."
+  },
+  {
+   "q": "Którą grupę kobiet wykluczano z badania REPAIR?",
+   "options": [
+    "Kobiety po porodzie próżniociągiem",
+    "Kobiety z BMI ≥ 30",
+    "Kobiety z antybiotykiem w ciągu 24 h od porodu",
+    "Pierworódki z epizjotomią pośrodkowo-boczną"
+   ],
+   "correct": 2,
+   "explain": "Wykluczano kobiety z antybiotykiem w ciągu 24 h od porodu (np. profilaktyka GBS), po cięciu cesarskim, z alergią i z epizjotomią przedłużoną do zwieracza."
+  },
+  {
+   "q": "Po porodzie z użyciem próżniociągu – co zaleca WHO na podstawie badania ANODE?",
+   "options": [
+    "Jednorazowa dawka antybiotyku dożylnie",
+    "Antybiotyk doustny przez 7 dni",
+    "Brak profilaktyki, tylko obserwacja rany",
+    "Płukanie rany roztworem ryfampicyny"
+   ],
+   "correct": 0,
+   "explain": "ANODE: pojedyncza dawka antybiotyku dożylnie zmniejszała zakażenie lub rozejście rany po porodzie zabiegowym – WHO zaleca ją w tej grupie."
+  }
+ ],
+ "cards": [
+  {
+   "front": "REPAIR – schemat antybiotyku po epizjotomii / pęknięciu II stopnia",
+   "back": "Amoksycylina 500 mg + kwas klawulanowy 125 mg doustnie, 3 dawki co 8 h (1. dawka ≤ 6 h po porodzie)."
+  },
+  {
+   "front": "REPAIR – klinicznie istotne powikłania gojenia: antybiotyk vs placebo",
+   "back": "8,7% vs 16,7%; RR 0,52; NNT 12 (7–56)."
+  },
+  {
+   "front": "REPAIR – wszystkie powikłania gojenia (punkt pierwszorzędowy)",
+   "back": "21,6% vs 28,8%; p = 0,10 – nieistotnie."
+  },
+  {
+   "front": "Definicja rozejścia się rany krocza w REPAIR",
+   "back": "Rozstęp > 5 mm; klinicznie istotne – wymaga kontroli (zwykle ≥ 10 mm, ból ≥ 5 w VAS lub zakażenie)."
+  },
+  {
+   "front": "Czynniki ryzyka powikłań gojenia krocza",
+   "back": "BMI ≥ 30, poród zabiegowy, epizjotomia."
+  },
+  {
+   "front": "Badanie ANODE – wniosek",
+   "back": "Pojedyncza dawka antybiotyku dożylnie po porodzie zabiegowym zmniejsza zakażenie/rozejście rany → zalecenie WHO."
+  },
+  {
+   "front": "Jak często powikłania gojenia krocza w REPAIR?",
+   "back": "25% wszystkich kobiet (109/433), w tym 19 zakażeń; klinicznie istotne – 13%."
+  }
+ ],
+ "gloss": {
+  "REPAIR": "nazwa badania o profilaktyce antybiotykowej po epizjotomii lub pęknięciu krocza II stopnia",
+  "ANODE": "badanie o pojedynczej dawce antybiotyku po porodzie zabiegowym drogą pochwową (Lancet 2019)",
+  "OASI": "okołoporodowe uszkodzenie zwieracza odbytu (pęknięcie krocza III–IV stopnia)",
+  "GBS": "paciorkowiec grupy B (Streptococcus agalactiae)",
+  "GCP": "Dobra Praktyka Kliniczna (ang. Good Clinical Practice)",
+  "REDCap": "elektroniczna baza danych do badań klinicznych",
+  "PP": "analiza zgodna z protokołem (ang. per protocol)"
+ }
+}
