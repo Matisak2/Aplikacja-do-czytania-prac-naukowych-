@@ -134,7 +134,9 @@ for (const theme of ['light', 'dark']) {
   await page.fill('#q', 'zebrazebra'); await page.waitForTimeout(500);
   if (await page.locator('main .row').count() !== 1) problems.push(`[${theme}] wyszukiwanie po notatce nie działa`);
   await page.fill('#q', 'niedoczynnosc kory'); await page.waitForTimeout(500);
-  if (await page.locator('main .row').count() !== 1) problems.push(`[${theme}] wyszukiwanie bez polskich znaków nie działa`);
+  /* other articles may mention both words too – it is enough that the right one is found */
+  const adr = 'main .row[href="#/a/2026-11-28-niedoczynnosc-kory-nadnerczy"]';
+  if (await page.locator(adr).count() !== 1) problems.push(`[${theme}] wyszukiwanie bez polskich znaków nie działa`);
   await check(page, 'szukaj', theme);
   await page.fill('#q', 'alvarado'); await page.waitForTimeout(700);
   if (!await page.locator('main .row').count()) problems.push(`[${theme}] wyszukiwanie w treści artykułów nie działa`);
