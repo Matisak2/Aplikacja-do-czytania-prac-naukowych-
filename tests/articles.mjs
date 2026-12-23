@@ -7,7 +7,7 @@ const dir = new URL('../articles/', import.meta.url);
 const bad = [];
 const err = (f, m) => bad.push(`${f}: ${m}`);
 const str = x => typeof x === 'string' && x.trim().length > 0;
-const LICENSES = /^CC (BY|BY-SA|BY-NC|BY-NC-SA) 4\.0$|^CC0 1\.0$/; /* no „ND” – a translation is an adaptation */
+const LICENSES = /^CC (BY|BY-SA|BY-NC|BY-NC-SA) [34]\.0$|^CC0 1\.0$/; /* no „ND” – a translation is an adaptation; 3.0 only with Mati's consent */
 const wc = t => String(t).split(/\s+/).filter(Boolean).length;
 const bw = b => wc(b.t === 'table' ? b.rows.flat().join(' ') : [].concat(b.pl).join(' '));
 /* default reading = main blocks + the compressed reviews; full = main blocks + the full chapters */

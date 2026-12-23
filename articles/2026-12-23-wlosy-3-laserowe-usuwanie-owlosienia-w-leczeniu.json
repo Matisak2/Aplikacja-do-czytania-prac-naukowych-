@@ -1,0 +1,954 @@
+{
+ "id": "2026-12-23-wlosy-3-laserowe-usuwanie-owlosienia-w-leczeniu",
+ "date": "2026-12-23",
+ "kind": "podstawy",
+ "domain": "chirurgia",
+ "extra": "wlosy",
+ "minutes": 23,
+ "minutesFull": 23,
+ "long": false,
+ "lek": true,
+ "title": "Włosy, cz. 3/3: laserowe usuwanie owłosienia – jak działa i kiedy leczy (torbiel pilonidalna, HS, płaty)",
+ "titleOrig": "Unconventional Uses of Laser Hair Removal: A Review",
+ "why": "Laser i IPL to dziś najskuteczniejsza **epilacja**: niszczą mieszek, celując w melaninę (**selektywna fototermoliza**). Ta praca pokazuje, że to nie tylko kosmetyka – laser zmniejsza nawroty **torbieli pilonidalnej** (ważne w chirurgii), pomaga w **HS**, rzekomym zapaleniu mieszków brody, bliznowcowym zapaleniu mieszków karku i usuwa włosy z płatów po rekonstrukcjach (jama ustna, cewka, okolica stomii, operacje afirmujące płeć).",
+ "scope": {
+  "full": true,
+  "text": "Pełne tłumaczenie całej pracy (bez bibliografii), z pięcioma tabelami badań. Rycinę 1 (przedruk z innej pracy) opisano słownie."
+ },
+ "readerNotes": [
+  "**Rodzaj pracy**: przegląd narracyjny dwóch autorów z jednej prywatnej kliniki (Indie) w _Journal of Cutaneous and Aesthetic Surgery_ (czasopismo indyjskiego towarzystwa dermatochirurgicznego). Brak metody wyszukiwania; tabele zbierają głównie **opisy przypadków i małe serie** (często 1–20 pacjentów), bez grup kontrolnych. Wnioski o skuteczności są więc słabe.",
+  "**Torbiel pilonidalna – aktualne wytyczne**: wytyczne europejskie (ESCP 2024) i amerykańskie (ASCRS 2019) traktują usuwanie owłosienia (laser lub golenie) jako **możliwe uzupełnienie** po operacji, przy niepewnych dowodach; podstawą pozostaje leczenie chirurgiczne (np. techniki małoinwazyjne, płaty z przemieszczeniem poza linię pośrodkową). Laser nie zastępuje operacji.",
+  "**HS**: wg wytycznych europejskich (EDF/EADV) laser Nd:YAG jest jedną z opcji w łagodnym i umiarkowanym HS, obok leczenia farmakologicznego (antybiotyki, adalimumab, sekukinumab) i chirurgicznego. W pracy wymieniono też deroofing laserem CO₂.",
+  "**Liczby w tabelach**: kolumna „Obserwacja” często nie ma jednostki; parametry lasera są przepisane z oryginału (z niekonsekwencjami, np. „40–25 ms”, brak nawiasu u Choi i wsp., brak jednostki fluencji u Koch i wsp.). Wynik „bez nawrotów w grupie LHR (15) wobec 7 (/10) w grupie kontrolnej” oznacza 7 nawrotów na 10 osób w kontroli.",
+  "**Fizyka w skrócie** (wiedza spoza pracy): skuteczność zależy od kontrastu między ciemnym włosem a jasną skórą – siwe, jasne i rude włosy słabo reagują (mało melaniny). Na ciemnej skórze najbezpieczniejszy jest **Nd:YAG 1064 nm** (dłuższa fala, mniej pochłaniana przez melaninę naskórka); aleksandryt 755 nm i laser diodowy 800–810 nm – do jaśniejszej skóry. Zabiegi powtarza się co 4–8 tygodni, bo laser działa tylko na mieszki w **anagenie**.",
+  "**Terminologia**: autorzy mówią o „trwałej redukcji owłosienia”; poprawniej – **długotrwała redukcja** (ang. _long-term hair reduction_), bo część mieszków odrasta (np. przy zaburzeniach hormonalnych)."
+ ],
+ "source": {
+  "authors": "Aleem S, Majid I",
+  "journal": "Journal of Cutaneous and Aesthetic Surgery",
+  "year": 2019,
+  "doi": "10.4103/JCAS.JCAS_97_18",
+  "pmid": "31057263",
+  "pmcid": "PMC6484575",
+  "citation": "Aleem S, Majid I. Unconventional Uses of Laser Hair Removal: A Review. J Cutan Aesthet Surg. 2019;12(1):8-16."
+ },
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "changes": "Tłumaczenie na język polski całej pracy (bez bibliografii i numerów odnośników), z tabelami 1–5 (parametry laserów przepisane, opisy wyników przetłumaczone); rycinę opisano słownie; dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, wskazówki praktyczne, quiz i fiszki. Udostępniane na tej samej licencji (CC BY-NC-SA 4.0)."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Wprowadzenie",
+   "en": "INTRODUCTION"
+  },
+  {
+   "t": "p",
+   "pl": "Lasery są niezastąpionym narzędziem w dermatologii. **Laserowe usuwanie owłosienia** (ang. _laser hair removal_, LHR) to jeden z najczęściej wykonywanych zabiegów laserowych w gabinecie dermatologicznym. Cieszy się dużym zainteresowaniem, bo jest nieinwazyjne, daje długotrwałe efekty, powoduje niewielki dyskomfort i trwa krótko. Działa na zasadzie **selektywnej fototermolizy**, w której **chromoforem docelowym jest melanina** – wybiórcze zniszczenie mieszka daje trwałą redukcję owłosienia. LHR można wykonywać laserem rubinowym, aleksandrytowym, diodowym i neodymowo-itrowo-aluminiowym (Nd:YAG) oraz źródłami **intensywnego światła impulsowego** (ang. _intense pulsed light_, IPL); działają one na różnych długościach fali, odpowiednich dla różnych typów skóry.",
+   "en": "Lasers are indispensible tools in dermatology. Laser hair removal (LHR) remains one of the most commonly availed laser treatments in dermatology practice. It has received great interest because of its noninvasiveness, long-term results, minimal treatment discomfort, and procedure speed. LHR functions on the principle of selective photo-thermolysis with melanin serving as the target chromophore, whereby there is selective destruction of hair follicle resulting in permanent hair reduction. LHR can be performed with ruby, Alexandrite, diode, and neodymium:yttrium aluminum garnet (Nd:YAG) lasers and intense pulse light (IPL) sources, which operate at different wavelengths suitable for different skin types."
+  },
+  {
+   "t": "p",
+   "pl": "Głównym wskazaniem LHR jest estetyczne usuwanie niechcianego owłosienia u kobiet z **hirsutyzmem** i **nadmiernym owłosieniem** (ang. _hypertrichosis_). Skuteczność różnych laserów w zmniejszaniu owłosienia, mierzoną spadkiem liczby włosów, potwierdzały liczne badania długoterminowe; skuteczność rośnie z kolejnymi zabiegami.",
+   "en": "The primary indication of LHR is aesthetic removal of unwanted hair in females with hirsutism and hypertrichosis. The efficacy of different laser systems to reduce hair growth, with reduction in the number of hair counts as the endpoint, has been reported by various long-term studies. Improvement in efficacy with repetitive treatments has also been reported."
+  },
+  {
+   "t": "p",
+   "pl": "Z czasem LHR zaczęto stosować w chorobach skóry, w których pierwotnym zaburzeniem jest patologia mieszka. Należą do nich przewlekłe choroby zapalne, takie jak **torbiel pilonidalna** (ang. _pilonidal sinus disease_, PSD), **ropne zapalenie apokrynowych gruczołów potowych** (łac. _hidradenitis suppurativa_, HS), rozwarstwiające zapalenie mieszków, **rzekome zapalenie mieszków brody** (PFB) i inne. Uważa się, że wynikają one z zatkania, pęknięcia i zapalenia jednostki mieszkowej. Obecne leczenie zachowawcze często daje tylko częściową poprawę, a choroby nawracają. Laserowe uszkodzenie i epilacja mieszków to obiecujące leczenie tych chorób.",
+   "en": "Over the years, a number of dermatological conditions associated with hair follicular pathology as the primary dysfunction have been treated with LHR. These include chronic inflammatory disorders such as pilonidal sinus disease (PSD), hidradenitis suppurativa (HS), dissecting folliculitis, pseudofolliculitis barbae (PFB), and others. These diseases are thought to result from occlusion, rupture, and inflammation of the follicular unit. Current medical treatment options available for these disorders are frequently associated with partial improvement as well as relapses and recurrences. Laser-induced damage and epilation of hair follicles is a promising therapy for these disorders."
+  },
+  {
+   "t": "p",
+   "pl": "Oprócz chorób z zapaleniem mieszków trwałego usunięcia lub zmniejszenia owłosienia wymagają też stany z nieprawidłowym wzrostem włosów – wrodzone lub po operacjach. W tych przypadkach LHR jest metodą z wyboru, by zapobiec nawrotom. Jest bezpieczne i dobrze tolerowane, stosowano je bezpiecznie nawet u dzieci, uzyskując trwałą poprawę objawów i funkcji. Działania niepożądane w tych wskazaniach są nieliczne, łagodne i same ustępują.",
+   "en": "In addition to the disorders associated with follicular inflammation, conditions associated with aberrant hair growth, either congenital or postsurgical, also require permanent hair removal or reduction. LHR is the procedure of choice to prevent recurrence in these cases. LHR for these conditions is a safe and well-tolerated treatment option and has been employed safely even in children resulting in sustained symptomatic and functional improvement. Side effects associated with LHR in these indications are minor, self-limiting, and of low incidence."
+  },
+  {
+   "t": "h",
+   "pl": "Niestandardowe wskazania do LHR",
+   "en": "UNCONVENTIONAL INDICATIONS OF LHR"
+  },
+  {
+   "t": "h3",
+   "pl": "Torbiel pilonidalna",
+   "en": "Pilonidal sinus"
+  },
+  {
+   "t": "p",
+   "pl": "**Torbiel (zatoka) pilonidalna** szpary pośladkowej to bolesna i wyniszczająca choroba. Standardem leczenia jest całkowite chirurgiczne wycięcie przetoki, ale nawroty są częste – **11–14%**. Ponieważ choroba wiąże się z nadmiernym owłosieniem okolicy krzyżowo-guzicznej, korzystna okazała się **laserowa epilacja jako uzupełnienie operacji** (tab. 1). Dla najlepszych wyników zaleca się **cztery zabiegi**; przy mniej niż czterech nawroty są częste – w badaniu ze średnio 2,7 zabiegu odsetek nawrotów wyniósł 13,3% w ciągu 4,4 roku obserwacji. LHR w tym wskazaniu jest zwykle dobrze tolerowane i bez poważnych powikłań; ból można zmniejszyć znieczuleniem miejscowym (powierzchniowym lub nasiękowym). Torbiel pilonidalną z częstymi nawrotami mimo wielu operacji i antybiotykoterapii z powodzeniem leczono LHR – przetrwała przetoka się zagoiła, włosy stały się cieńsze i rzadsze, a jakość życia się poprawiła (ryc. 1); po 6–8 zabiegach nie było zaostrzeń. W badaniu długoterminowym **86,6% pacjentów nie miało nawrotu** po LHR przez 5–7 lat. W różnych badaniach stosowano lasery diodowe, Nd:YAG i aleksandrytowe oraz IPL – wszystkie z dobrym skutkiem. Najdłuższa obserwacja – 5,5 roku – dotyczyła lasera diodowego; w tym czasie nie stwierdzono nawrotów.",
+   "en": "PSD of the natal cleft is a painful and debilitating condition. Although the standard treatment involves complete surgical excision of the sinus tract, recurrence is common, varying from 11 to 14%. Because of its association with excessive hair in sacrococcygeal region, laser epilation has been reported to be beneficial as an adjunct to surgery [Table 1]. Four sessions of LHR have been advised to obtain the best results. Relapse rate is high if less than 4 sessions are used; one study with mean of 2.7 sessions reported a recurrence rate of 13.3% over a follow-up period of 4.4 years. LHR in PSD is usually well tolerated and without any major complications. The pain associated with the procedure can be minimized with the use of topical/local anesthetic agents. PSD with frequent disease recurrences, despite multiple surgical interventions and antibiotic treatments, was successfully treated with LHR resulting in healing of persistent sinus, reduction in hair thickness and density, and also improved quality of life [Figure 1]. No disease exacerbations were noted after 6–8 sessions. A long-term follow-up study reported no recurrence in 86.6% of patients following LHR over a period of 5–7 years. Diode laser, Nd:YAG laser, and Alexandrite laser as well as IPL systems have been used in different studies in this indication and all of these devices have shown positive results. The longest follow-up has been of 5.5 years in one study with diode laser. No recurrences were reported in this long follow-up period in the study."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 1. LHR w leczeniu torbieli pilonidalnej",
+   "head": [
+    "Lp.",
+    "Badanie",
+    "Liczba pacjentów",
+    "Parametry lasera",
+    "Liczba zabiegów",
+    "Obserwacja",
+    "Wynik",
+    "Działania niepożądane"
+   ],
+   "rows": [
+    [
+     "1",
+     "Abbas i wsp.",
+     "5",
+     "aleksandrytowy, 16–18 J/cm², 3ms,18 mm",
+     "2–3",
+     "12–36 mies.",
+     "bez nawrotów",
+     "brak"
+    ],
+    [
+     "2",
+     "Badawy i wsp.",
+     "15",
+     "(III–V) Nd:YAG; 40–50 J/cm²,30ms, 10 mm",
+     "3–8",
+     "12–23 mies.",
+     "bez nawrotów w grupie LHR (15) wobec 7 (/10) w grupie kontrolnej",
+     "ból okołozabiegowy i zapalenie mieszków"
+    ],
+    [
+     "3",
+     "Benedetto i wsp.",
+     "2",
+     "diodowy (800nm); 30–48 J/cm², 15–24 ms",
+     "2–6",
+     "5,5 roku",
+     "bez nawrotów",
+     "brak"
+    ],
+    [
+     "4",
+     "Conroy i wsp.",
+     "14",
+     "aleksandrytowy; 15–30 J/cm²; 10–40 ms",
+     "3–6",
+     "12 mies.",
+     "12 bez nawrotów; 2 z 14 nie ukończyło leczenia, jeden z powodu bólu",
+     "ból okołozabiegowy"
+    ],
+    [
+     "5",
+     "Ghnnam i wsp.",
+     "45",
+     "aleksandrytowy; 14–16 J/cm²; 3ms; 15 mm",
+     "4",
+     "2 ± 1 lata",
+     "odsetek nawrotów 2,3% po okresie obserwacji",
+     "—"
+    ],
+    [
+     "6",
+     "Odili i wsp.",
+     "14",
+     "aleksandrytowy; 12–40 J/cm², 5–10mm; lub rubinowy 14,5–25 J/cm²; 1–5 impulsów/s",
+     "1–10",
+     "1–5 lat",
+     "10/14 bez nawrotów",
+     "ból okołozabiegowy"
+    ],
+    [
+     "7",
+     "Oram i wsp.",
+     "60",
+     "aleksandrytowy, 14–27 J/cm², 3ms, 12–18 mm",
+     "2–5",
+     "4,8 ± 0,3 roku",
+     "osiem nawrotów – wszyscy mieli tylko dwa zabiegi; tylko dwa w ciągu 2 lat po laserze",
+     "—"
+    ],
+    [
+     "8",
+     "Koch i wsp.",
+     "5",
+     "aleksandrytowy; 18–32 J/cm², 5–20ms, 12–15 mm",
+     "6–8",
+     "4–24 mies.",
+     "bez zaostrzeń w okresie obserwacji, zagojenie przetok",
+     "rumień, obrzęk i pęcherze w 1 przypadku"
+    ],
+    [
+     "",
+     "",
+     "2",
+     "Nd:YAG; 20–40 J/cm², 40–25ms, 12–15 mm",
+     "6",
+     "",
+     "",
+     ""
+    ],
+    [
+     "9",
+     "Lindholt-Jensen",
+     "41",
+     "Nd:YAG; 40 J/cm², 3ms, 15 mm",
+     "1–9",
+     "15,2 mies.",
+     "28 z 37 (4 utraconych z obserwacji) bez objawów (75,7%)",
+     "samoograniczające się dolegliwości po zabiegu i zaczerwienienie przez 1 tydzień"
+    ],
+    [
+     "10",
+     "Landa i wsp.",
+     "6",
+     "aleksandrytowy; 16–18 J/cm², 3ms,18 mm",
+     "3–11",
+     "6–11",
+     "bez nawrotów poza 1",
+     "brak"
+    ],
+    [
+     "11",
+     "Lukish i wsp.",
+     "28",
+     "Nd:YAG",
+     "3–7",
+     "24,2±9,9",
+     "27 bez nawrotów (96%); jeden pacjent miał dwa nawroty",
+     "brak"
+    ],
+    [
+     "12",
+     "Schulze i wsp.",
+     "23",
+     "IPL (590–1200nm); 20–65 J/cm², 2,5–7 ms",
+     "9–12",
+     "—",
+     "bez nawrotów u 19 (82,6%); czterech utraconych z obserwacji",
+     "powierzchowne rozejście się rany w trakcie leczenia u siedmiu pacjentów"
+    ],
+    [
+     "13",
+     "Yeo i wsp.",
+     "2",
+     "Nd:YAG",
+     "1–4",
+     "9–12",
+     "bez nawrotów w okresie obserwacji",
+     "—"
+    ]
+   ],
+   "note": "IPL – intensywne światło impulsowe; LHR – laserowe usuwanie owłosienia; Nd:YAG – laser neodymowo-itrowo-aluminiowy. Obserwacja bez jednostki – tak w oryginale (prawdopodobnie miesiące)."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 1 (w oryginale): laserowe usuwanie owłosienia w leczeniu torbieli pilonidalnej – przedruk za zgodą z pracy o laserach w opornym HS i torbieli pilonidalnej (_Journal of Cutaneous and Aesthetic Surgery_ 2012; 5(3)).",
+   "en": "Figure 1 Laser hair removal for treatment of pilonidal sinus Reprinted with permission from article ‘Use of lasers for the management of refractory cases of hidradenitis suppurativa and pilonidal sinus’ published in Journal of Cutaneous and Aesthetic Surgery 2012; Volume 5, Issue 3."
+  },
+  {
+   "t": "h3",
+   "pl": "Ropne zapalenie apokrynowych gruczołów potowych (HS)",
+   "en": "Hidradenitis suppurativa"
+  },
+  {
+   "t": "p",
+   "pl": "HS to przewlekła, wyniszczająca choroba, która zaostrza się, nawraca i postępuje mimo leczenia zachowawczego i rozległych operacji. Ponieważ przybywa dowodów na **pierwotnie mieszkowe** podłoże choroby, LHR zastosowano w HS z obiecującymi wynikami.",
+   "en": "HS is a chronic disabling disorder, with exacerbations, recurrence, and progression despite medical and extensive surgical treatment. In view of mounting evidence for a primary follicular pathogenesis, LHR has been used in the treatment of HS with promising results."
+  },
+  {
+   "t": "p",
+   "pl": "Istotną korzyść opisano po LHR laserem diodowym, Nd:YAG i IPL (tab. 2). Preferowany jest **laser Nd:YAG z długim impulsem**, bo wnika głębiej w tkanki. U 20 pacjentów z HS zmiany histopatologiczne w biopsjach pobieranych w określonych odstępach przed leczeniem i po nim korelowały ze stopniem poprawy klinicznej po laserze Nd:YAG 1064 nm z długim impulsem. Pacjenci otrzymali dwa zabiegi na zajęty obszar; nieleczone zajęte obszary służyły jako kontrola. Parametry dobierano do typu skóry: 25–50 J/cm², plamka 10 mm, czas impulsu 20–35 ms. Na wszystkie zmiany zapalne podawano dwa nakładające się impulsy w pierwszym zabiegu i trzy w drugim. Po miesiącu zapalenie się zmniejszyło i widoczne były połamane łodygi włosów; po 2 miesiącach stwierdzono bliznowacenie, włóknienie i minimalne zapalenie. W zmodyfikowanym dla HS wskaźniku powierzchni i nasilenia zmian (ang. _Lesion Area and Severity Index_) leczone obszary poprawiły się istotnie o 32% po 2 miesiącach od drugiego zabiegu. W innym badaniu istotną poprawę (72,7%), kliniczną i histologiczną, uzyskano w ciągu 4 miesięcy leczenia i 2 miesięcy po nim. Aby leczenie było skuteczne, musi być dość agresywne, o czym świadczą nakładane impulsy i histologiczne cechy bliznowacenia i włóknienia. Zmiany zapalne goiły się szybciej po laserze, ale najmniej poprawiła się okolica podpiersiowa. Gdy po LHR wykonano odkrycie (ang. _deroofing_) zmian laserem CO₂, przez 3 lata obserwacji nie było nawrotów.",
+   "en": "Significant therapeutic benefit has been reported in this condition after LHR with diode laser, Nd:YAG laser, and IPL devices [Table 2]. Long pulse Nd:YAG laser has been the preferred laser for this indication because of its deeper tissue penetration. Histopathological changes in 20 patients of HS followed using biopsy specimens obtained at specified intervals before and after treatment correlated with the degree of clinical improvement in them after treatment with a long-pulsed 1064-nm Nd:YAG laser. The patients received two treatments to an affected area; untreated affected areas served as controls. Laser parameters were adjusted based on skin type and ranged from 25 to 50 J/cm^2^ with a 10-mm spot size and a 20- to 35-ms pulse duration. Double pulse stacking was used at the first treatment, and triple at the second treatment on all inflammatory lesions. By 1 month, inflammation had decreased and broken hair shafts were noted. At 2 months, the investigators found scarring, fibrosis, and minimal inflammation. As measured by a Lesion Area and Severity Index score modified for HS, a significant improvement of 32% in treated areas was noted 2 months after the second treatment. Significant improvement (72.7%) was also observed during the 4 months of treatment and 2 months posttreatment, both clinically and histologically in another study. To be effective, the treatments need to be quite aggressive, as evidenced by the stacked pulses used and the histologic evidence of scarring and fibrosis. Inflammatory lesions healed faster after laser treatment but inframammary region improved the least. No recurrence was observed for a follow-up period of 3 years when LHR was followed by deroofing with carbon dioxide (CO_2_) laser."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 2. LHR w leczeniu ropnego zapalenia apokrynowych gruczołów potowych (HS)",
+   "head": [
+    "Lp.",
+    "Badanie",
+    "Liczba pacjentów",
+    "Parametry lasera",
+    "Liczba zabiegów",
+    "Obserwacja",
+    "Wynik",
+    "Działania niepożądane"
+   ],
+   "rows": [
+    [
+     "1",
+     "Downs i wsp.",
+     "1",
+     "diodowy 14 J/cm²; 50ms, 6 mm",
+     "4",
+     "brak",
+     "mniejszy rumień i tkliwość",
+     "ból w czasie zabiegu"
+    ],
+    [
+     "2",
+     "Highton i wsp.",
+     "17",
+     "IPL (420nm); 7–10 J/cm², 30–50 ms",
+     "8",
+     "12 mies.",
+     "istotna poprawa w miejscu leczonym w porównaniu z kontrolą, utrzymana w okresie obserwacji",
+     "rumień po zabiegu"
+    ],
+    [
+     "3",
+     "Mahmoud i wsp.",
+     "17",
+     "Nd:YAG; 40–50 J/cm², 20ms, 10mm (skóra typu I–III); 25–35 J/cm², 35ms, 10mm (skóra typu IV–VI)",
+     "4",
+     "2 mies.",
+     "postępujące zmniejszenie aktywności choroby; remisja utrzymana w okresie obserwacji",
+     "ból okołozabiegowy u 40% pacjentów"
+    ],
+    [
+     "4",
+     "Tierney i wsp.",
+     "17",
+     "Nd:YAG; 40–50 J/cm², 20ms, 10mm (skóra typu I–III); 25–35 J/cm², 35ms, 10mm (skóra typu IV–VI)",
+     "3",
+     "1 mies.",
+     "istotna statystycznie poprawa nasilenia HS o 65,3% (średnio we wszystkich leczonych okolicach; LHR + antybiotyk miejscowo) w porównaniu z kontrolą (antybiotyk miejscowo) po 3 miesiącach",
+     "początkowe nasilenie zapalenia"
+    ],
+    [
+     "5",
+     "Koch i wsp.",
+     "1",
+     "aleksandrytowy; 15–22 J/cm², 20ms, 15 mm",
+     "6",
+     "10 mies.",
+     "doskonała odpowiedź",
+     "—"
+    ],
+    [
+     "6",
+     "Jain i wsp.",
+     "4",
+     "Nd:YAG + laser CO₂",
+     "4–5",
+     "3 lata",
+     "u nikogo nawrotu",
+     "—"
+    ],
+    [
+     "7",
+     "Xu i wsp.",
+     "20",
+     "Nd:YAG",
+     "2",
+     "2 mies.",
+     "istotna poprawa w miejscu leczonym w porównaniu z kontrolą po 2 miesiącach; korelacja kliniczno-patologiczna aktywności choroby z obrazem histologicznym po laserze",
+     "początkowe nasilenie zapalenia"
+    ]
+   ],
+   "note": "HS – ropne zapalenie apokrynowych gruczołów potowych; IPL – intensywne światło impulsowe; LHR – laserowe usuwanie owłosienia; Nd:YAG – laser neodymowo-itrowo-aluminiowy."
+  },
+  {
+   "t": "h3",
+   "pl": "Rozwarstwiające zapalenie tkanki podskórnej głowy",
+   "en": "Dissecting cellulitis"
+  },
+  {
+   "t": "p",
+   "pl": "**Rozwarstwiające zapalenie tkanki podskórnej głowy** (ang. _dissecting cellulitis_) to przewlekła choroba zapalna skóry głowy z krostkowymi guzkami, przetokami i wtórnym łysieniem bliznowaciejącym. Obecne leczenie ma ograniczoną skuteczność. Niszczące leczenie promieniami rentgenowskimi jest skuteczne, ale nie jest już zalecane. LHR skutecznie hamowało postęp choroby bez istotnych działań niepożądanych: zmniejszało się wytwarzanie ropy, pacjenci rzadziej potrzebowali leczenia ogólnego, a choroba była opanowana lub wygasała, bez zaburzeń pigmentacji. Ciężki, oporny przypadek nie nawrócił w ciągu 6 miesięcy obserwacji po 4 zabiegach laserem diodowym w monoterapii. U niektórych pacjentów rok po rozpoczęciu leczenia laserem w leczonych miejscach odrastały włosy terminalne.",
+   "en": "Dissecting cellulitis is a chronic inflammatory scalp condition characterized by pustular nodules, sinus tract formation, and resultant cicatricial alopecia. Current treatments are of limited efficacy. Destructive therapy using X-rays is effective but no longer recommended. LHR has been effective in attenuating the progression of dissecting cellulitis without appreciable adverse side effects. Patients achieve decreased pus formation, reduced reliance on systemic treatments, and a controlled or terminated disease process without dyspigmentation. A severe case of recalcitrant dissecting cellulitis of the scalp had no recurrence in 6-month follow-up after 4 treatment sessions of diode laser as monotherapy. In addition, some patients have reported regrowth of terminal hairs in treatment sites, 1 year after initiating laser treatment."
+  },
+  {
+   "t": "h3",
+   "pl": "Zapalenie mieszków prowadzące do wyłysienia",
+   "en": "Folliculitis decalvans"
+  },
+  {
+   "t": "p",
+   "pl": "**Zapalenie mieszków prowadzące do wyłysienia** (łac. _folliculitis decalvans_, FD) to grupa zapalnych chorób skóry głowy z grudkami i krostkami mieszkowymi oraz kępkowym zapaleniem mieszków, po których następuje łysienie bliznowaciejące. Leczenie to głównie antybiotyki i często rozczarowuje. Oporne FD z powodzeniem leczono LHR w kilku badaniach z małą liczbą przypadków; we wszystkich stosowano laser Nd:YAG z długim impulsem w wielu zabiegach, z dobrą tolerancją.",
+   "en": "Folliculitis decalvans (FD) is a group of inflammatory scalp disorders characterized by follicular papules and pustules and tufted folliculitis followed by cicatricial alopecia. Current treatments mainly consist of antibiotic therapies and are often disappointing. Recalcitrant FD has been successfully treated with LHR in a few studies on limited number of cases. In all these studies, long pulse Nd:YAG laser was used over multiple sessions and treatment was well tolerated."
+  },
+  {
+   "t": "h3",
+   "pl": "Rzekome zapalenie mieszków brody",
+   "en": "Pseudofolliculitis barbae"
+  },
+  {
+   "t": "p",
+   "pl": "PFB dotyczy wielu osób z grubymi, kręconymi włosami, a obecne leczenie jest niezadowalające. Predysponuje do niego **golenie**, które zostawia ostre, krótkie końce włosów, wnikające ponownie w skórę lub cofające się w ścianę mieszka. LHR może zmniejszać nasilenie choroby, zmniejszając liczbę lub grubość łodyg (tab. 3). W długotrwałym PFB po LHR obserwowano **ponad 50% poprawy**. Laser Nd:YAG opisano jako bezpieczną i skuteczną metodę zmniejszania owłosienia i powstawania grudek. Liczba grudek 90 dni po zabiegu największymi dawkami tolerowanymi przez naskórek (50, 100 i 100 J/cm² dla skóry typu IV, V i VI) była istotnie mniejsza w obszarze naświetlanym niż w kontrolnym. W innym badaniu po trzech przejściach lasera Nd:YAG zmiany PFB zmniejszyły się średnio o 56%. Pięć cotygodniowych zabiegów laserem 1064 nm o małej gęstości energii (12 J/cm²) dało istotne, przejściowe zmniejszenie PFB na przedniej powierzchni szyi, opornego na leczenie zachowawcze. Po LHR laserem aleksandrytowym PFB na kikucie po amputacji podudzia gęstość włosów i liczba zaostrzeń wyraźnie się zmniejszyły.",
+   "en": "PFB affects a large number of individuals with coarse curly hair, and present treatment options are suboptimal. Shaving is a predisposing factor because it results in sharp and short hair stumps, which reenter the skin or retract into the follicular wall. LHR has been shown to be potentially helpful in mitigating disease severity by reducing the number and/or thickness of hair shafts [Table 3]. Greater than 50% improvement has been observed in long-standing PFB after LHR. In PFB, LHR with Nd:YAG laser has been reported as a safe and effective option for reducing hair and subsequent papule formation. Papule counts performed 90 days after treatment using the highest doses tolerated by the epidermis (50, 100, and 100 J/cm^2^ for type IV, V, and VI skin, respectively) were significantly reduced in the laser-irradiated area as compared to the control. Another study reported 56% mean reduction in PFB lesions after using three passes of Nd:YAG laser. Five weekly low-fluence (12 J/cm^2^) laser treatment at 1064nm also achieved significant temporary reduction in PFB refractory to conservative therapy over the anterior neck. Marked decrease in hair density and disease exacerbations at follow-up were noted after Alexandrite LHR for below knee amputation stump PFB."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 3. LHR w leczeniu rzekomego zapalenia mieszków brody (PFB)",
+   "head": [
+    "Lp.",
+    "Badanie",
+    "Liczba pacjentów",
+    "Parametry lasera",
+    "Liczba zabiegów",
+    "Obserwacja",
+    "Wynik",
+    "Działania niepożądane"
+   ],
+   "rows": [
+    [
+     "1",
+     "Chui i wsp.",
+     "1",
+     "rubinowy; 15 J/cm², 3ms,10 mm",
+     "3",
+     "10",
+     "trwałe zmniejszenie aktywności choroby i wzrostu włosów",
+     "brak"
+    ],
+    [
+     "2",
+     "Greppi i wsp.",
+     "4",
+     "diodowy; 10 J/cm²,30ms, 9 mm",
+     "7–10",
+     "—",
+     "grudki ustąpiły; redukcja owłosienia o 75–90%",
+     "pęcherze, przejściowe przebarwienia i odbarwienia"
+    ],
+    [
+     "3",
+     "Kauvar i wsp.",
+     "10",
+     "diodowy (810nm); 30–38 J/cm², 20ms,9 mm",
+     "3",
+     "6–8 tyg.",
+     "> 50% mniej zmian PFB; redukcja owłosienia o 51–75% u 6/10 i > 75% u 4/10 pacjentów",
+     "przejściowy rumień okołomieszkowy i strupy"
+    ],
+    [
+     "4",
+     "Leheta i wsp.",
+     "20",
+     "aleksandrytowy; 10–18 J/cm², 3ms, 15 mm",
+     "7",
+     "12",
+     "liczba zmian PFB mniejsza średnio o 80% po laserze aleksandrytowym wobec 50% po IPL",
+     "obrzęk i rumień okołomieszkowy"
+    ],
+    [
+     "5",
+     "Nanni i wsp.",
+     "10",
+     "aleksandrytowy; 5–8 J/cm², 20ms, 12,5 mm",
+     "6",
+     "4",
+     "zmniejszenie liczby zmian o ≥ 50% u 100% pacjentów, o ≥ 75% u 25%",
+     "rzadko dyskomfort, przejściowe przebarwienia, strupy"
+    ],
+    [
+     "6",
+     "Koch i wsp.",
+     "2",
+     "Nd:YAG; 25–35, 40ms,12mm aleksandrytowy; 18–22 J/cm², 20ms, 12 mm",
+     "6",
+     "16",
+     "(brak danych w oryginale)",
+     "—"
+    ],
+    [
+     "7",
+     "Rogers i wsp.",
+     "18",
+     "QS Nd:YAG; 2,5 J/cm², 10 impulsów/s,7 mm",
+     "1–2",
+     "2",
+     "średnio 56% mniej zmian PFB u 50% pacjentów",
+     "natychmiastowe (jeden pacjent) i późne odbarwienia i przebarwienia, pęcherze (1 pacjent), ból, rumień"
+    ],
+    [
+     "8",
+     "Ross i wsp.",
+     "28",
+     "Nd:YAG; 50,80, 100 J/cm² 50ms, 5 mm",
+     "1",
+     "3",
+     "średnia liczba grudek 1,0 vs 6,95 w obszarze leczonym i kontrolnym (nieleczonym); > 80% redukcji owłosienia po 6 miesiącach",
+     "przejściowy rumień okołomieszkowy i strupy, przejściowe odbarwienie w 1 przypadku"
+    ],
+    [
+     "9",
+     "Smith i wsp.",
+     "13",
+     "diodowy (810nm); 23–34 J/cm²",
+     "3",
+     "3",
+     "liczba zmian PFB zmniejszyła się ze średnio 22,5 do 5",
+     "obrzęk okołomieszkowy, strupy i przebarwienie w 1 przypadku"
+    ],
+    [
+     "10",
+     "Schulze i wsp.",
+     "22",
+     "Nd:YAG; 12 J/cm², 20ms, 10 mm",
+     "5",
+     "1",
+     "poprawa o 83% w skali oceny ogólnej u 11/22 pacjentów; liczba grudek mniejsza średnio o 91,2%, „bruk” (ang. cobble-stoning) o 75,6%",
+     "niewielki dyskomfort i rumień"
+    ],
+    [
+     "11",
+     "Weaver i wsp.",
+     "20",
+     "Nd:YAG; 24–40 J/cm², 40–50ms, 10 mm",
+     "2",
+     "3",
+     "liczba zmian PFB mniejsza średnio o 75,92%, liczba włosów o 23,81%; 42% pacjentów zadowolonych, 58% bardzo zadowolonych",
+     "przejściowe przebarwienia i odbarwienia, niewielki rumień i świąd"
+    ],
+    [
+     "12",
+     "Yamauchi i wsp.",
+     "1",
+     "diodowy (800nm); 10 J/cm², 30ms, 9 mm",
+     "4",
+     "N/S",
+     "mniej zmian PFB i mniejsza gęstość włosów, wolniejszy odrost pozostałych włosów",
+     "strupy"
+    ]
+   ],
+   "note": "QS – laser Q-switched (z modulacją dobroci); N/S – nie podano. Obserwacja bez jednostki – tak w oryginale (prawdopodobnie miesiące). LHR – laserowe usuwanie owłosienia; Nd:YAG – laser neodymowo-itrowo-aluminiowy; PFB – rzekome zapalenie mieszków brody."
+  },
+  {
+   "t": "h3",
+   "pl": "Bliznowcowe zapalenie mieszków karku",
+   "en": "Acne keloidalis nuchae"
+  },
+  {
+   "t": "p",
+   "pl": "**Bliznowcowe zapalenie mieszków karku** (łac. _acne keloidalis nuchae_) to przewlekła choroba zapalna mieszków na karku, prowadząca do szpecących bliznowców. Dostępne leczenie ma ograniczoną skuteczność. Jak w innych przewlekłych zapalnych chorobach mieszków, LHR ocenia się jako leczenie pierwszego wyboru – wydaje się bezpieczne i skuteczne, z małą liczbą nawrotów. W jednym badaniu po 4 zabiegach laserem diodowym ustąpiło 90–97% zmian. Poprawa po laserach aleksandrytowym i Nd:YAG była istotnie większa we wczesnych przypadkach niż w późnych. Laser Er:YAG okazał się jednak skuteczniejszy niż Nd:YAG zarówno we wczesnych, jak i późnych przypadkach.",
+   "en": "Acne keloidalis nuchae is a chronic inflammatory disorder involving hair follicles on the nape of the neck, resulting in disfiguring keloidal scars. Treatment modalities available have been met with limited success. As with other chronic inflammatory follicular disorders, LHR is being evaluated as a first-line treatment modality and is promising to be safe and effective with low recurrence. Clearance of 90–97% of lesions has been reported in a study, after 4 treatment sessions with diode laser. Improvement was significantly higher in early cases as compared to late cases in patients treated with Alexandrite and Nd:YAG lasers. However, Er:YAG laser proved to be more effective in early as well as late cases as compared to Nd:YAG laser."
+  },
+  {
+   "t": "h3",
+   "pl": "Trichostasis spinulosa",
+   "en": "Trichostasis spinulosa"
+  },
+  {
+   "t": "p",
+   "pl": "**Trichostasis spinulosa** to choroba, w której z jednego zrogowaciałego ujścia mieszka wychodzi wiele włosów, tworząc ciemne, kolczaste czopy. Dostępne leczenie daje tylko przejściową poprawę. LHR stosowano jako leczenie ostateczne, usuwające włosy odpowiedzialne za czopy. Opisano jego skuteczność przy minimalnym dyskomforcie i działaniach niepożądanych; w 90% przypadków nie było nawrotu nawet po 2 latach.",
+   "en": "Trichostasis spinulosa is a disorder characterized by multiple hairs emerging out of a hyperkeratotic follicular opening, presenting as dark spinous plugs. Available treatment modalities provide temporary relief only. LHR therapy has been used as a definitive therapy, removing the hair responsible for the plugged appearance. Its effectiveness has been reported, with minimal discomfort and side effects, and no recurrence in 90% of the cases, even after 2 years."
+  },
+  {
+   "t": "h3",
+   "pl": "Rogowacenie przymieszkowe",
+   "en": "Keratosis pilaris"
+  },
+  {
+   "t": "p",
+   "pl": "**Rogowacenie przymieszkowe** (łac. _keratosis pilaris_, KP) to częsta choroba skóry z uwypukleniem ujść mieszków i rumieniem, zwykle na proksymalnych częściach kończyn. Może szpecić i często jest oporne na leczenie. Lasery naczyniowe o krótszej fali zmniejszały rumień, ale nie nierówność skóry. Po 3 zabiegach laserem diodowym 810 nm w odstępach 4–5 tygodni istotnie poprawiła się faktura skóry i zmniejszyła szorstkość/grudkowatość.",
+   "en": "Keratosis pilaris (KP) is a common skin disorder of follicular prominence and erythema that typically affects the proximal extremities. It can be disfiguring and is often resistant to treatment. Shorter-wavelength vascular lasers have been used to reduce the associated erythema but not the textural irregularity. Significant improvement in skin texture and roughness/bumpiness was noted in KP patients after 3 treatment visits spaced 4–5 weeks apart with the 810-nm diode laser."
+  },
+  {
+   "t": "h3",
+   "pl": "Nadpotliwość pach",
+   "en": "Axillary hyperhidrosis"
+  },
+  {
+   "t": "p",
+   "pl": "**Nadpotliwość pach** to uciążliwe zaburzenie ekrynowych gruczołów potowych. Dostępne leczenie ma ograniczoną skuteczność i ogólne działania niepożądane; idealnej metody nie ma. Comiesięczne zabiegi LHR laserem Nd:YAG dawały istotną subiektywną i obiektywną poprawę potliwości – także w badaniu z porównaniem strony prawej i lewej. W badaniu histopatologicznym po LHR stwierdzono zniszczenie gruczołów ekrynowych. Z kolei w kontrolowanym porównaniu stron z laserem diodowym 800 nm nie było istotnej statystycznie różnicy między stronami, choć po obu stronach potliwość się zmniejszyła, co prawdopodobnie wskazuje na efekt placebo.",
+   "en": "Axillary hyperhidrosis is a distressing disorder of eccrine sweat glands. The available treatments have limited efficacy and systemic side effects, and there is no ideal treatment option available as of now. Significant subjective and objective improvement in sweating was observed with monthly sessions of LHR using Nd:YAG laser. In one of these studies, which was a right–left controlled comparison trial, significant subjective and objective improvement was noted in sweating after monthly sessions of LHR. On histopathology, destruction of eccrine glands was noted following LHR. In contrast to the aforementioned studies, no statistically significant difference was seen between the two sides in a controlled left–right comparison trial with 800-nm diode laser. However, both sides did demonstrate reduction in sweat rates, probably indicating a placebo effect."
+  },
+  {
+   "t": "h3",
+   "pl": "Znamię Beckera",
+   "en": "Becker’s Nevus"
+  },
+  {
+   "t": "p",
+   "pl": "**Znamię Beckera** to kłopotliwa estetycznie zmiana. Stosowano wiele laserów, ale u większości pacjentów efekt jest niezadowalający. Po LHR opisano zmniejszenie gęstości i wolniejszy odrost włosów na znamieniu (tab. 4). Nadmierne owłosienie na tle przebarwienia jest wyzwaniem dla LHR, bo pigment naskórka pochłania energię, co grozi powstaniem pęcherzy. Istotne zmniejszenie owłosienia po 12 miesiącach uzyskano laserami diodowymi o małej gęstości energii i dużej częstotliwości, stopniowo nagrzewającymi łodygę i tkanki wokół mieszka. U 20-letniego mężczyzny znamię Beckera z powodzeniem leczono 6 zabiegami lasera Nd:YAG 1064 nm z długim impulsem co 6 tygodni, a potem 5 zabiegami lasera aleksandrytowego 755 nm z długim impulsem co 3 miesiące. LHR stosowano też w innych zmianach znamiennych; laser aleksandrytowy zastosowano u dwojga dzieci w wieku 10 i 12 lat ze znamiennym, ograniczonym nadmiernym owłosieniem.",
+   "en": "Becker’s Nevus is an aesthetically troublesome condition. Although a number of lasers have been used in this condition, the response remains unsatisfactory in majority of cases. Reduction in hair density and delayed hair growth over Becker’s nevus has been reported following LHR [Table 4]. Hypertrichosis with the background of hyperpigmentation poses a challenge for LHR in Becker’s nevus. There is risk of blistering due to pigment absorption by pigmented epidermis. Significant hair clearance was noted at 12 months, with low fluence high repetition rate diode lasers for gradual heating of the hair shaft and perifollicular tissue. Becker’s nevus in a 20-year-old male was successfully treated with 6 sessions of long-pulsed 1064-nm Nd:YAG laser at 6-week intervals followed by 5 sessions of long-pulsed 755-nm Alexandrite laser at 3-month intervals. Use of LHR has been reported in other nevoid conditions also. Alexandrite laser has also been used in two cases of nevoid localized\\hypertrichosis in children aged 10 and 12 years."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 4. LHR w znamieniu Beckera i innych zmianach znamiennych",
+   "head": [
+    "Lp.",
+    "Badanie",
+    "Liczba pacjentów",
+    "Parametry lasera",
+    "Liczba zabiegów",
+    "Obserwacja",
+    "Wynik",
+    "Działania niepożądane"
+   ],
+   "rows": [
+    [
+     "1",
+     "Choi i wsp.",
+     "11",
+     "aleksandrytowy; 20–25 J/cm², 3ms, 15 (25 J/cm²) lub 18 (20 J/cm²",
+     "2–12",
+     "4–24 mies.",
+     "zmniejszenie pigmentu > 75% u 18% pacjentów, 50–75% u 45%, 25–50% u 36%; mniejsza gęstość włosów u wszystkich",
+     "przejściowe odbarwienie; niewielka blizna przerostowa u jednego pacjenta"
+    ],
+    [
+     "2",
+     "Downs i wsp.",
+     "3",
+     "QS Nd:YAG potem aleksandrytowy; 1,2–4 J/cm²",
+     "6–7",
+     "24 mies.",
+     "utrzymana odpowiedź – ustąpienie pigmentu w 30–80%; utrata 50% włosów u dwóch z trzech pacjentów (pacjent 3 miał jasne włosy, nienadające się do LHR)",
+     "brak"
+    ],
+    [
+     "3",
+     "Nanni i wsp.",
+     "1",
+     "LPRL; 18–22 J/cm², 3ms, 10 mm",
+     "3",
+     "10 mies.",
+     "gęstość włosów i pigmentacja mniejsze o 90%",
+     "niewielki ból okołozabiegowy, rumień, strupy"
+    ],
+    [
+     "4",
+     "Wulkan i wsp.",
+     "1",
+     "Nd:YAG potem aleksandrytowy",
+     "6/5",
+     "—",
+     "istotne zmniejszenie nadmiernego owłosienia i przebarwienia",
+     "brak"
+    ],
+    [
+     "5",
+     "Koch i wsp.",
+     "3",
+     "Nd:YAG; 20–45 J/cm², 30–40ms,12– 15mm aleksandrytowy; 20–26 J/cm², 20ms, 12–15 mm",
+     "2–6",
+     "19 mies.",
+     "u dwóch pacjentów łagodne, u jednego doskonałe zmniejszenie gęstości włosów",
+     "niewielki rumień"
+    ],
+    [
+     "",
+     "",
+     "2 (znamienne nadmierne owłosienie)",
+     "",
+     "3–4",
+     "4 mies.",
+     "wyraźne zmniejszenie owłosienia",
+     ""
+    ],
+    [
+     "6",
+     "Cheung i wsp.",
+     "1 (znamienne nadmierne owłosienie)",
+     "aleksandrytowy; 20 J/cm², 20ms, 15 mm",
+     "4",
+     "4",
+     "wyraźne zmniejszenie wzrostu włosów",
+     "brak"
+    ],
+    [
+     "7",
+     "Ozdemir i wsp.",
+     "2 (znamię „ogon fauna”)",
+     "IPL (650nm głowica); 18–26 J/cm², 3–4 ms",
+     "6",
+     "6",
+     "redukcja owłosienia o 85%",
+     "brak"
+    ],
+    [
+     "8",
+     "Mahendran i wsp.",
+     "7 (znamienne nadmierne owłosienie)",
+     "NMRL; 15–23 J/cm², 950 μs, 5 mm",
+     "3",
+     "6",
+     "u dwóch pacjentów trwałe, wyraźne zmniejszenie wzrostu włosów (u jednego rude włosy); u pięciu bez zmiany gęstości",
+     "brak"
+    ]
+   ],
+   "note": "LPRL – laser rubinowy z długim impulsem; NMRL – laser rubinowy w trybie normalnym; QS – Q-switched; IPL – intensywne światło impulsowe; LHR – laserowe usuwanie owłosienia; Nd:YAG – laser neodymowo-itrowo-aluminiowy. Obserwacja bez jednostki – tak w oryginale."
+  },
+  {
+   "t": "h3",
+   "pl": "Owłosione płaty i przeszczepy skórne",
+   "en": "Hair-bearing skin flaps and grafts"
+  },
+  {
+   "t": "p",
+   "pl": "Owłosione płaty i przeszczepy skórne powodują wzrost włosów w nietypowym miejscu po rekonstrukcji chirurgicznej. LHR z dobrym wynikiem stosowano po rekonstrukcji piersi po raku, na nosie po wycięciu raka podstawnokomórkowego, po rekonstrukcji opuszki palca po urazie z oddzieleniem skóry (ang. _degloving_) od wybuchu fajerwerku, po oparzeniach i innych urazach.",
+   "en": "Hair-bearing skin flaps and grafts result in hair growth at aberrant body site following surgical reconstruction. LHR has been used after reconstruction in breast cancer, on nose following basal cell carcinoma resection, in fingertip reconstruction following degloving firework blast injury, postburns, and other injuries with good results."
+  },
+  {
+   "t": "h3",
+   "pl": "Rekonstrukcja struktur jamy ustnej",
+   "en": "Reconstruction of intraoral structures"
+  },
+  {
+   "t": "p",
+   "pl": "Rekonstrukcja struktur jamy ustnej w nowotworach głowy i szyi często wymaga przeniesienia płatów z owłosioną skórą. Pacjenci z owłosionymi płatami w jamie ustnej skarżą się na podrażnienie, zaleganie śliny i zatrzymywanie się pokarmu. W takich przypadkach jako metodę epilacji stosowano LHR. Laser skutecznie zmniejszał owłosienie w jamie ustnej niezależnie od rodzaju płata – z wyjątkiem jednego mężczyzny z siwymi włosami. LHR jest tu bardzo trudne z powodu słabej widoczności i dużej głowicy lasera w ciasnej przestrzeni jamy ustnej i gardła. U pacjenta z odtworzoną gardzielą dolną po laryngofaryngektomii wyraźną poprawę objawów uzyskano laserem aleksandrytowym z głowicą 7 mm i światłowodem bocznie emitującym pod kątem 90°, wprowadzonym przez kanał laryngoskopu zawieszonego (tab. 5).",
+   "en": "Reconstruction of intraoral structures in head and neck cancers may often include the transfer of flaps composed of hair-bearing skin. Patients with hairy intraoral flaps often present with irritation, pooling of saliva, and trapping of food. LHR has been used as method of epilation in them. Laser treatment resulted in effective hair reduction in intraoral hair regardless of flap type except in one male with white hair. LHR is very difficult in such cases due to poor visibility and the bulky hand piece of laser in the confined oropharyngeal space. Marked symptom improvement was noted in a patient with reconstructed hypopharynx postlaryngopharyngectomy using Alexandrite laser, with a 7-mm hand piece with 90° side-firing fiber-optic attachment passed through the lumen of a suspension laryngoscope [Table 5]."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 5. Laserowe usuwanie owłosienia z owłosionych płatów i przeszczepów w jamie ustnej",
+   "head": [
+    "Lp.",
+    "Badanie",
+    "Liczba pacjentów",
+    "Parametry lasera",
+    "Liczba zabiegów",
+    "Obserwacja",
+    "Wynik",
+    "Działania niepożądane"
+   ],
+   "rows": [
+    [
+     "1",
+     "Conroy i wsp.",
+     "1",
+     "aleksandrytowy; 20 J/cm², 20 ms",
+     "3",
+     "6 mies.",
+     "istotna poprawa objawów, włosy nie odrosły",
+     "brak"
+    ],
+    [
+     "2",
+     "Lumley",
+     "1",
+     "Nd:YAG; 9,5–36,4 J/cm², 10ms, 4–10 mm",
+     "4",
+     "10 mies.",
+     "bez włosów przez 6 miesięcy, niewielki odrost po 10 miesiącach",
+     "brak"
+    ],
+    [
+     "3",
+     "Koch i wsp.",
+     "6",
+     "aleksandrytowy; 20–35 J/cm², 9–20ms, 12 mm",
+     "4–10",
+     "9–48 mies.",
+     "istotna poprawa objawów, bez włosów w okresie obserwacji",
+     "brak"
+    ],
+    [
+     "4",
+     "Kaune i wsp.",
+     "9",
+     "Nd:YAG",
+     "—",
+     "1–4",
+     "skuteczna redukcja owłosienia u 8/9; > 90% usunięcia u 5/9 pacjentów",
+     "brak"
+    ],
+    [
+     "5",
+     "Shim i wsp.",
+     "5",
+     "aleksandrytowy",
+     "—",
+     "—",
+     "jeden pacjent nie był leczony z powodu trudnego dostępu",
+     "—"
+    ],
+    [
+     "6",
+     "Shields i wsp.",
+     "4",
+     "aleksandrytowy z długim impulsem lub Nd:YAG",
+     "—",
+     "co 8 tygodni (ang. „8 weekly”) aż do usunięcia włosów",
+     "istotna poprawa usuwania włosów",
+     "—"
+    ],
+    [
+     "7",
+     "Toft i wsp.",
+     "1",
+     "aleksandrytowy, 10 J/cm², N/S, 7 mm",
+     "1",
+     "2 mies.",
+     "dobra tolerancja; wyraźna poprawa objawów",
+     "—"
+    ]
+   ],
+   "note": "LHR – laserowe usuwanie owłosienia; Nd:YAG – laser neodymowo-itrowo-aluminiowy; N/S – nie podano. Obserwacja bez jednostki – tak w oryginale."
+  },
+  {
+   "t": "h3",
+   "pl": "Operacje afirmujące płeć w obrębie narządów płciowych",
+   "en": "Genital gender affirming surgery"
+  },
+  {
+   "t": "p",
+   "pl": "Operacja afirmująca płeć w obrębie narządów płciowych (ang. _genital gender affirming surgery_, GAS) polega na rekonstrukcji narządów płciowych zgodnie z płcią odczuwaną przez pacjenta. Użycie owłosionych płatów powoduje po operacji wzrost włosów w pochwie i cewce moczowej oraz związane z tym powikłania. Choć przed GAS od dawna usuwano włosy elektrolizą, LHR okazało się metodą lepszą. Najlepiej odczekać **3 miesiące po ostatnim zaplanowanym zabiegu**, zanim przystąpi się do operacji, by upewnić się, że włosy nie odrastają. Waginoplastyka bez wytworzenia kanału neowaginy zwykle nie wymaga usuwania włosów przed operacją. Waginoplastyka z wytworzeniem kanału wymaga, by skóra trzonu prącia była bez włosów (waginoplastyka z odwróceniem skóry prącia), a w niektórych przypadkach najbezpieczniej jest trwale usunąć owłosienie z całej moszny. Transpłciowi mężczyźni poddawani falloplastyce z wydłużeniem cewki (wytworzeniem neouretry) wymagają przed operacją trwałego usunięcia owłosienia z płata skórnego. Skórę do falloplastyki z wydłużeniem cewki pobiera się zwykle z przyśrodkowej części całej dłoniowej powierzchni przedramienia (falloplastyka z płata z tętnicy promieniowej) albo ze środkowych 2/3 przednio-bocznej powierzchni uda (płat ALT). Po LHR skóry moszny przed GAS nie stwierdzono wzrostu włosów w pochwie 15 miesięcy po waginoplastyce.",
+   "en": "Genital gender affirming surgery (GAS) involves reconstruction of the genitals to match the patients identified sex. The use of hair-bearing flaps in this procedure results in postoperative intravaginal and intraurethral growth hair growth and associated complications. Despite long experience with electrolysis for hair removal prior to GAS, LHR has been shown to be the superior modality. It is best to wait 3 months after the last planned hair removal treatment before proceeding with surgery, in order to confirm that no further hair regrowth will occur. Vaginoplasty without creation of a neovaginal cavity generally does not require any hair removal preoperatively. Vaginoplasty with creation of a neovaginal cavity requires that the penile shaft skin be made hair-free (penile inversion vaginoplasty), and in some cases it is the safest to treat the entire scrotum for permanent hair removal. Transgender men undergoing phalloplasty with urethral lengthening (construction of a neourethra) require preoperative permanent hair removal of the skin flap. Skin for phalloplasty with urethral lengthening is commonly harvested from the medial aspect of the entire ventral forearm in radial artery phalloplasty or the middle 2/3 anterolateral thigh (ALT) in ALT flap phalloplasty. No intravaginal hair growth was demonstrated following LHR on scrotal skin prior to genital GAS at 15 months after vaginoplasty."
+  },
+  {
+   "t": "h3",
+   "pl": "Rekonstrukcja cewki moczowej",
+   "en": "Urethral repair"
+  },
+  {
+   "t": "p",
+   "pl": "Rekonstrukcję cewki po leczeniu spodziectwa i zwężeń wykonuje się płatami skórnymi, zwykle owłosionymi. Głównym powikłaniem jest powstawanie kamieni w cewce wokół mieszków w jej świetle. W kilku opisach przypadków LHR usuwało włosy z cewki z minimalnymi działaniami niepożądanymi i zadowalającym wynikiem do roku obserwacji. Pooperacyjne przezcewkowe LHR wykonano laserem diodowym o mocy 15 W przez światłowód bocznie emitujący.",
+   "en": "Urethral repair following hypospadias and stricture repair is carried out using cutaneous flaps, usually hair bearing. Urethral calculi formation, due to the intraurethral hair follicle, is the major complication associated with this surgery. Use of LHR for removal of urethral hair has been described in several case reports with minimal side effects and satisfactory outcomes up to 1 year of follow-up. Postoperative transurethral LHR has been performed with diode laser at a power of 15 W through a side-firing laser fiber."
+  },
+  {
+   "t": "h3",
+   "pl": "Owłosienie wokół stomii",
+   "en": "Peristomal hair growth"
+  },
+  {
+   "t": "p",
+   "pl": "Wzrost włosów wokół stomii to problem dla wielu osób z ileostomią – przede wszystkim utrudnia przyleganie sprzętu stomijnego do skóry. Golenie, zwłaszcza częste, bywa skuteczne, ale może wywołać zapalenie mieszków. LHR skutecznie usuwało włosy, poprawiając przyleganie worka stomijnego i zmniejszając ryzyko urazów i zakażeń.",
+   "en": "Peristomal hair growth presents a problem for many people with an ileostomy. Importantly it may cause difficulty for adhesion of the stomal appliance to the skin. Shaving particularly, if frequent, can often be effective, but it may cause folliculitis. LHR has resulted in effective epilation, resulting in improved stoma appliance adhesion and reduced risk of trauma and infection."
+  },
+  {
+   "t": "h3",
+   "pl": "Przeszczepianie włosów a korekta linii czołowej u kobiet",
+   "en": "Hair restoration surgery to redesign frontal hairline in women"
+  },
+  {
+   "t": "p",
+   "pl": "Przeszczepienie włosów w celu korekty linii czołowej u kobiet często daje nienaturalny wygląd, bo włosy dawcze z okolicy potylicznej są grubsze, a kobiety mają zwykle cieńsze włosy w przedniej części naturalnej linii czołowej. Stosowano różne techniki chirurgiczne korekty, z własnymi powikłaniami i ograniczeniami. W badaniu Park i wsp. LHR jako nieoperacyjna metoda korekty linii czołowej po przeszczepie u kobiet dało subiektywną poprawę w 87,5% przypadków i istotne zmniejszenie grubości włosów. Aby nie uszkodzić przeszczepionych mieszków, stosowano laser Nd:YAG z długim impulsem o krótkim czasie impulsu (35–36 J/cm² i 6 ms). LHR może więc być alternatywą do uzyskania cienkich włosów przy korekcie linii czołowej u kobiet i w innych okolicach wymagających cienkich włosów.",
+   "en": "Hair transplantation for hairline correction in women is often associated with unnatural appearance due to thicker donor hair from occipital region, as women tend to have finer hair in the frontal part of their natural hairline. Various surgical techniques have been used to revise the hairline with their own complications and limitations. However, LHR used as a nonsurgical method for revising hairline following hair transplantation in women, in a study carried out by Park et al., resulted in subjective improvement in 87.5% of the cases as well as significant reduction in hair diameter. To prevent damage to the transplanted follicle, long-pulsed Nd:YAG laser irradiation with short pulse width (35–36 J/cm^2^ and 6ms) was used. LHR can thus be beneficial as an alternative to create fine hair, for revised hairline in women, and other recipient areas requiring fine hair."
+  },
+  {
+   "t": "h",
+   "pl": "Wnioski",
+   "en": "CONCLUSION"
+  },
+  {
+   "t": "p",
+   "pl": "Choć LHR zaczynało jako zabieg kosmetyczny, szybko zyskuje znaczenie jako metoda leczenia w wielu wskazaniach dermatologicznych i chirurgicznych. Jest bezpieczne i dobrze tolerowane, także u dzieci. Zmniejszyło chorobowość wielu przewlekłych i nawracających chorób, poprawiając jakość życia pacjentów.",
+   "en": "Although LHR started as a cosmetic modality, it is fast gaining significance as a therapeutic modality in wide range of dermatological and surgical indications. LHR is safe and well tolerated even in pediatric population. It has reduced the morbidity associated with various chronic and recurrent disorders and thus improved the quality of life of these patients."
+  },
+  {
+   "t": "p",
+   "pl": "Finansowanie: brak. Konflikt interesów: brak.",
+   "en": "Financial support and sponsorship: Nil. Conflicts of interest: There are no conflicts of interest."
+  }
+ ],
+ "keyPoints": [
+  "LHR działa na zasadzie **selektywnej fototermolizy**: światło pochłania **melanina** włosa i opuszki, ciepło niszczy mieszek. Lasery: rubinowy, aleksandrytowy, diodowy, Nd:YAG oraz IPL – różne długości fali dla różnych typów skóry.",
+  "Klasyczne wskazanie: niechciane owłosienie (hirsutyzm, nadmierne owłosienie); skuteczność rośnie z liczbą zabiegów.",
+  "**Torbiel pilonidalna**: nawroty po wycięciu 11–14%; laser jako uzupełnienie operacji – zaleca się **4 zabiegi** (przy średnio 2,7 zabiegu nawroty 13,3% w 4,4 roku); 86,6% bez nawrotu po 5–7 latach.",
+  "**HS**: preferowany Nd:YAG z długim impulsem (głębsza penetracja); poprawa o 32% po 2 zabiegach, 65,3% z antybiotykiem miejscowym; leczenie musi być agresywne (włóknienie); najsłabiej reaguje okolica podpiersiowa.",
+  "**PFB**: > 50% poprawy; Nd:YAG bezpieczny na ciemnej skórze (np. 50/100/100 J/cm² dla skóry typu IV/V/VI).",
+  "Inne wskazania: bliznowcowe zapalenie mieszków karku (90–97% zmian ustępuje po 4 zabiegach diodą), trichostasis spinulosa, rogowacenie przymieszkowe, nadpotliwość pach (wyniki sprzeczne), znamię Beckera, owłosione płaty (jama ustna, cewka – kamienie, stomia), operacje afirmujące płeć (odczekać 3 miesiące po ostatnim zabiegu)."
+ ],
+ "practice": [
+  "Po wycięciu torbieli pilonidalnej, zwłaszcza przy nawrotach i obfitym owłosieniu, rozważ skierowanie na laserowe usuwanie owłosienia okolicy krzyżowo-guzicznej (zwykle ≥ 4 zabiegi) jako uzupełnienie, a nie zamiennik operacji.",
+  "U pacjenta z HS i nawracającymi zmianami w pachwinach lub pachach pamiętaj o laserze Nd:YAG jako opcji uzupełniającej; uprzedź o możliwym początkowym nasileniu zapalenia.",
+  "U osób z ileostomią i owłosioną skórą wokół stomii, którym odkleja się worek, zamiast częstego golenia (zapalenie mieszków) rozważ laser.",
+  "Przy planowaniu rekonstrukcji owłosionym płatem (jama ustna, cewka, neowagina) pomyśl o usunięciu owłosienia przed operacją – włosy w cewce sprzyjają kamicy, w jamie ustnej – zaleganiu pokarmu i śliny.",
+  "Wyjaśnij pacjentowi, że laser słabo działa na jasne, siwe i rude włosy i wymaga serii zabiegów."
+ ],
+ "safety": [
+  "Działania niepożądane: ból okołozabiegowy, rumień, obrzęk, strupy, pęcherze, przejściowe przebarwienia lub odbarwienia, zapalenie mieszków; rzadko blizny.",
+  "Na skórze przebarwionej lub ciemnej (np. znamię Beckera, typy IV–VI) melanina naskórka pochłania energię – ryzyko pęcherzy i zaburzeń pigmentacji; potrzebna dłuższa fala (Nd:YAG) lub mała fluencja.",
+  "W HS i przy agresywnych parametrach możliwe początkowe nasilenie zapalenia i bliznowacenie.",
+  "Ból można zmniejszyć znieczuleniem miejscowym; zabieg powinna wykonywać osoba przeszkolona."
+ ],
+ "quiz": [
+  {
+   "q": "Na jakiej zasadzie działa laserowe usuwanie owłosienia?",
+   "options": [
+    "selektywna fototermoliza z hemoglobiną jako chromoforem docelowym",
+    "fotodynamiczne uszkodzenie mieszka po nałożeniu kwasu aminolewulinowego",
+    "selektywna fototermoliza z melaniną jako chromoforem docelowym",
+    "odparowanie wody tkankowej w naskórku wokół ujścia mieszka"
+   ],
+   "correct": 2,
+   "explain": "LHR działa na zasadzie selektywnej fototermolizy – chromoforem docelowym jest melanina; wybiórcze zniszczenie mieszka daje długotrwałą redukcję owłosienia."
+  },
+  {
+   "q": "Ile zabiegów laserowej epilacji zaleca się według pracy jako uzupełnienie leczenia torbieli pilonidalnej, aby uzyskać najlepsze wyniki?",
+   "options": [
+    "dwa zabiegi",
+    "cztery zabiegi",
+    "osiem zabiegów",
+    "dwanaście zabiegów"
+   ],
+   "correct": 1,
+   "explain": "Zaleca się cztery zabiegi; przy mniejszej liczbie nawroty są częste – w badaniu ze średnio 2,7 zabiegu nawroty wyniosły 13,3% w ciągu 4,4 roku."
+  },
+  {
+   "q": "Dlaczego w ropnym zapaleniu apokrynowych gruczołów potowych preferowany jest laser Nd:YAG z długim impulsem?",
+   "options": [
+    "bo głębiej penetruje tkanki",
+    "bo najsilniej pochłania go hemoglobina",
+    "bo nie wymaga powtarzania zabiegów",
+    "bo działa na włosy siwe i jasne"
+   ],
+   "correct": 0,
+   "explain": "Laser Nd:YAG z długim impulsem jest preferowany w HS ze względu na głębszą penetrację tkanek; leczenie musi być dość agresywne (nakładane impulsy, histologicznie włóknienie)."
+  },
+  {
+   "q": "Jaki odsetek nawrotów po chirurgicznym wycięciu torbieli pilonidalnej podaje praca?",
+   "options": [
+    "2–3%",
+    "30–40%",
+    "50–60%",
+    "11–14%"
+   ],
+   "correct": 3,
+   "explain": "Standardem jest całkowite wycięcie przetoki, ale nawroty są częste – 11–14%; dlatego laserową epilację stosuje się jako uzupełnienie operacji."
+  },
+  {
+   "q": "Pacjentka ma zaplanowaną waginoplastykę z wytworzeniem kanału neowaginy i przechodzi laserowe usuwanie owłosienia. Ile czasu po ostatnim zabiegu najlepiej odczekać przed operacją według pracy?",
+   "options": [
+    "co najmniej 2 tygodnie",
+    "około 6 tygodni",
+    "około 3 miesięcy",
+    "co najmniej 12 miesięcy"
+   ],
+   "correct": 2,
+   "explain": "Najlepiej odczekać 3 miesiące po ostatnim zaplanowanym zabiegu, by upewnić się, że włosy nie odrastają; włosy w neowaginie i cewce powodują powikłania."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Selektywna fototermoliza w LHR",
+   "back": "Światło o odpowiedniej długości fali pochłania melanina włosa i opuszki (chromofor), ciepło niszczy mieszek, a otaczająca skóra jest oszczędzona."
+  },
+  {
+   "front": "Lasery i źródła światła do usuwania owłosienia",
+   "back": "Rubinowy, aleksandrytowy (755 nm), diodowy (800–810 nm), Nd:YAG (1064 nm – najbezpieczniejszy dla ciemnej skóry) oraz IPL."
+  },
+  {
+   "front": "Torbiel pilonidalna a laser – liczby",
+   "back": "Nawroty po wycięciu 11–14%; zalecane 4 zabiegi; przy średnio 2,7 zabiegu nawroty 13,3% w 4,4 roku; 86,6% bez nawrotu po 5–7 latach; najdłuższa obserwacja (dioda) 5,5 roku bez nawrotów."
+  },
+  {
+   "front": "Laser w HS – najważniejsze",
+   "back": "Nd:YAG z długim impulsem (głęboka penetracja); poprawa o 32% po 2 zabiegach (Xu), o 65,3% z antybiotykiem miejscowym (Tierney); możliwe początkowe nasilenie zapalenia; najsłabiej okolica podpiersiowa."
+  },
+  {
+   "front": "Laser w bliznowcowym zapaleniu mieszków karku",
+   "back": "Ustąpienie 90–97% zmian po 4 zabiegach laserem diodowym; lepsze wyniki we wczesnych przypadkach; Er:YAG skuteczniejszy niż Nd:YAG."
+  },
+  {
+   "front": "Po co usuwać owłosienie z płatów rekonstrukcyjnych?",
+   "back": "Jama ustna – podrażnienie, zaleganie śliny i pokarmu; cewka – kamienie wokół włosów; stomia – worek się nie trzyma; neowagina – włosy w pochwie i cewce. Przed operacją afirmującą płeć odczekać 3 miesiące po ostatnim zabiegu."
+  },
+  {
+   "front": "Laser a nadpotliwość pach",
+   "back": "Nd:YAG co miesiąc – istotna poprawa (histologicznie zniszczenie gruczołów ekrynowych), ale w kontrolowanym badaniu z laserem diodowym 800 nm brak różnicy między stronami (prawdopodobnie placebo)."
+  }
+ ],
+ "gloss": {
+  "LHR": "laserowe usuwanie owłosienia (ang. laser hair removal)",
+  "IPL": "intensywne światło impulsowe (ang. intense pulsed light)",
+  "Nd:YAG": "laser neodymowo-itrowo-aluminiowy (1064 nm)",
+  "PSD": "torbiel (zatoka) pilonidalna (ang. pilonidal sinus disease)",
+  "HS": "ropne zapalenie apokrynowych gruczołów potowych (łac. hidradenitis suppurativa)",
+  "PFB": "rzekome zapalenie mieszków brody",
+  "FD": "zapalenie mieszków prowadzące do wyłysienia (łac. folliculitis decalvans)",
+  "KP": "rogowacenie przymieszkowe (łac. keratosis pilaris)",
+  "GAS": "operacja afirmująca płeć (ang. gender affirming surgery)",
+  "ALT": "płat przednio-boczny uda (ang. anterolateral thigh)",
+  "Er:YAG": "laser erbowo-itrowo-aluminiowy",
+  "QS": "tryb Q-switched (bardzo krótkie impulsy)"
+ }
+}

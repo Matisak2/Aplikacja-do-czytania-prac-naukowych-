@@ -86,7 +86,7 @@ tylko napisz Matiemu krótko, ile ma do nadrobienia, i że automat wróci po wy�
    JAMA Network Open, CMAJ, Am Fam Physician – jeśli licencja pozwala, czasopisma towarzystw naukowych, Cochrane z licencją CC, BMC/PLOS
    do badań). Wydawnictwa masowe (MDPI, Frontiers, Cureus, Hindawi) **tylko gdy w danym temacie nie ma nic lepszego** – wtedy w „Czytaj
    krytycznie” punkt o czasopiśmie i jego ograniczeniach; najwyżej 1 taka praca w tygodniu. Prace jednego autora w słabszych czasopismach – też z ramką.
-2. **Licencja**: pełne tłumaczenie tylko dla CC BY, CC BY-SA, CC BY-NC, CC BY-NC-SA 4.0 lub CC0 (sprawdź `get_copyright_status`;
+2. **Licencja**: pełne tłumaczenie tylko dla CC BY, CC BY-SA, CC BY-NC, CC BY-NC-SA 4.0 lub CC0; wersja 3.0 tych licencji – tylko za zgodą Matiego (sprawdź `get_copyright_status`;
    brak potwierdzonej licencji = nie publikuj). **Bez „ND”** (zakaz utworów zależnych). W `license.changes` opisz zmiany.
 3. **Proporcje**: domyślnie 60% podstaw / 40% nowości (ustawienie `basics`). Dziedziny wg wag z ustawień (chirurgia i POZ = „więcej”),
    ginekologia i położnictwo tak, **psychiatria – nie**. Nastawienie na LEK i na to, co potrzebne każdemu lekarzowi.

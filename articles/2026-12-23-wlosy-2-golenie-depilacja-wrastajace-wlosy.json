@@ -1,0 +1,383 @@
+{
+ "id": "2026-12-23-wlosy-2-golenie-depilacja-wrastajace-wlosy",
+ "date": "2026-12-23",
+ "kind": "podstawy",
+ "domain": "poz",
+ "extra": "wlosy",
+ "minutes": 14,
+ "minutesFull": 14,
+ "long": false,
+ "lek": false,
+ "title": "Włosy, cz. 2/3: golenie, depilacja i epilacja a wrastające włosy (rzekome zapalenie mieszków brody)",
+ "titleOrig": "Pseudofolliculitis barbae; current treatment options",
+ "why": "Ta praca na przykładzie **wrastających włosów** tłumaczy, co się dzieje z włosem przy każdej metodzie usuwania: **golenie** (ścina włos przy skórze – depilacja), **kremy do depilacji** (rozpuszczają keratynę), **wosk i pęseta** (wyrywają włos z cebulką – epilacja), **elektroliza i laser** (niszczą mieszek). Dowiesz się, dlaczego włos po goleniu wrasta, jak golić się prawidłowo i jak leczyć krostki po goleniu. To częsty problem w gabinecie POZ.",
+ "scope": {
+  "full": true,
+  "text": "Pełne tłumaczenie całej pracy (bez bibliografii). Ryciny (zdjęcia kliniczne i dermoskopowe, algorytm leczenia przedrukowany za zgodą Springer Nature) opisano słownie."
+ },
+ "readerNotes": [
+  "**Rodzaj pracy**: przegląd narracyjny jednej autorki (Nigeria) w czasopiśmie _Clinical, Cosmetic and Investigational Dermatology_ (Dove Medical Press – wydawnictwo otwartego dostępu, poziom średni). Brak opisu metody wyszukiwania i oceny jakości dowodów; wiele zaleceń opiera się na doświadczeniu klinicznym i starszych badaniach.",
+  "**Licencja CC BY-NC 3.0** (starsza wersja licencji niż 4.0; pozwala na tłumaczenie w celach niekomercyjnych). Algorytm leczenia z ryc. 8 jest przedrukiem z książki wydawnictwa Springer i nie jest objęty licencją – dlatego tylko go wspominamy.",
+  "**Błędy w oryginale**: długość fali lasera Nd:YAG to **1064 nm**, a nie „1,064 mm”. „Benzyl peroxide” to w rzeczywistości **nadtlenek benzoilu** (ang. _benzoyl peroxide_) – tak przetłumaczono. Wtórne zakażenie krostek przypisano _Staphylococcus epidermidis_; w praktyce w zakażeniach okołomieszkowych częściej bierze się pod uwagę _S. aureus_.",
+  "**Terminologia**: w kosmetologii **depilacja** = usunięcie części włosa nad skórą (golenie, kremy), a **epilacja** = usunięcie całego włosa z cebulką (wosk, pasta cukrowa, pęseta, depilator mechaniczny); laser, IPL i elektroliza niszczą mieszek (trwała redukcja). W piśmiennictwie anglojęzycznym nazwy bywają używane zamiennie – np. ta praca nazywa chirurgiczne usunięcie mieszków „depilacją”.",
+  "**Antybiotyki**: dobór i czas leczenia doustnego (tetracykliny, makrolidy, penicyliny) praca podaje bardzo ogólnie – w Polsce przy zmianach krostkowych najczęściej stosuje się doksycyklinę; pamiętaj o fotouczulaniu tetracyklin i o tym, że w ciąży są przeciwwskazane. Hydrochinon jest w kosmetykach w UE zakazany (dostępny tylko jako lek recepturowy na receptę).",
+  "**Eflornityna w kremie** jest zarejestrowana tylko do leczenia hirsutyzmu twarzy u kobiet; działa wyłącznie w czasie stosowania (po odstawieniu włosy wracają w ciągu ok. 8 tygodni – to wiedza spoza pracy)."
+ ],
+ "source": {
+  "authors": "Ogunbiyi A",
+  "journal": "Clinical, Cosmetic and Investigational Dermatology",
+  "year": 2019,
+  "doi": "10.2147/CCID.S149250",
+  "pmid": "31354326",
+  "pmcid": "PMC6585396",
+  "citation": "Ogunbiyi A. Pseudofolliculitis barbae; current treatment options. Clin Cosmet Investig Dermatol. 2019;12:241-247."
+ },
+ "license": {
+  "name": "CC BY-NC 3.0",
+  "url": "https://creativecommons.org/licenses/by-nc/3.0/",
+  "changes": "Tłumaczenie na język polski całej pracy (bez bibliografii i numerów odnośników); ryciny opisano słownie (algorytmu z ryc. 8, przedrukowanego z innego źródła, nie odtwarzamy); poprawiono oczywisty błąd jednostki (1064 nm) i nazwę „benzyl peroxide” (nadtlenek benzoilu); dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, wskazówki praktyczne, quiz i fiszki. Wykorzystanie niekomercyjne."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Wprowadzenie",
+   "en": "Introduction"
+  },
+  {
+   "t": "p",
+   "pl": "**Rzekome zapalenie mieszków włosowych brody** (łac. _pseudofolliculitis barbae_, PFB), zwane też „krostkami po goleniu” (ang. _shaving bumps_), _sycosis barbae_ i urazowym zapaleniem mieszków brody, to choroba zapalna mieszków i skóry wokół nich, wywołana **wrastaniem włosów po ich usuwaniu**. Charakteryzują ją swędzące grudki, krostki i przebarwienia pozapalne. Najczęściej występuje w okolicy brody, ale opisano ją także w innych okolicach z włosami terminalnymi po ich usuwaniu. Częściej dotyczy osób z mocno skręconymi włosami, zwłaszcza mężczyzn pochodzenia afrykańskiego, a w mniejszym stopniu azjatyckiego. Przyczyny są wieloczynnikowe, ale zwykle wyzwala ją golenie włosów terminalnych.",
+   "en": "Pseudofolliculitis barbae (PFB) also known as shaving bumps, sycosis barbae, and traumatic folliculitis of the beard, is an inflammatory disorder of follicular and perifollicular skin resulting from ingrown hairs due to hair removal. It is characterized by the development of itchy papules, pustules, and post-inflammatory hyperpigmentation. It is commonly seen in the beard area but it has been reported in other areas with terminal hairs after hair removal. It occurs more frequently in those with tight curly hair, especially in men of African and, to a lesser extent, those of Asian descent. PFB is multifactorial in origin, but the shaving of terminal hair usually triggers it."
+  },
+  {
+   "t": "h",
+   "pl": "Historia",
+   "en": "History"
+  },
+  {
+   "t": "p",
+   "pl": "Wysypkę po goleniu opisał Fox w 1908 r., a nazwę _pseudofolliculitis barbae_ wprowadzili Strauss i Kligman w 1956 r. Gdy w latach 60. i 70. do sił zbrojnych USA trafiło więcej Afroamerykanów, częstość PFB wśród czarnoskórych żołnierzy wzrosła do 45% z powodu wojskowego wymogu gładkiego golenia. W Nigerii PFB jest obecnie rzadsze, prawdopodobnie dzięki zmianie nawyków golenia i lepszym możliwościom leczenia.",
+   "en": "The occurrence of a rash after shaving had been described by Fox in 1908 but the term pseudo-folliculitis barbae was coined by Strauss and Kligman in 1956. An increase in the number of African Americans into the US armed forces in the sixties and seventies saw a rise in its prevalence to 45% in the population of black men in the forces because of the “clean-shaven policy” in the Military. However, there appears to be a reduced prevalence of PFB in Nigeria, possibly as a result of the change in shaving habits and availability of better treatment options."
+  },
+  {
+   "t": "h",
+   "pl": "Epidemiologia",
+   "en": "Epidemiology"
+  },
+  {
+   "t": "p",
+   "pl": "Obecna zapadalność na PFB nie jest znana. Szacuje się, że w USA ciężkie PFB ma ok. 5 mln osób czarnoskórych. Rzadziej opisywano je u Azjatów i Latynosów, a jeszcze rzadziej u osób rasy białej. W wojsku, gdzie obowiązuje gładkie golenie, wcześniejsze doniesienia podawały częstość 45–83% wśród czarnoskórych rekrutów i żołnierzy armii USA, a znacznie mniejszą u białych.",
+   "en": "The current incidence of PFB is unknown. It has been suggested that ~5 million blacks have severe PFB in the USA. It has however been reported less frequently in Asians, Hispanics and, fewer still, in Caucasians. In the military where a clean-shaven policy exists, earlier reports gave a prevalence of 45%–83% among black recruits and soldiers in the US army with fewer occurrences in the white soldiers."
+  },
+  {
+   "t": "p",
+   "pl": "Choroba zaczyna się **po okresie dojrzewania**, gdy zaczynają intensywnie rosnąć włosy płciowe wtórne (twarz, pachy, łono, klatka piersiowa). Są one grube i skręcone i wymagają golenia, zwłaszcza przy chęci gładkiej skóry. PFB na twarzy jest u kobiet rzadkie, ale częstsze przy **hirsutyzmie w zespole policystycznych jajników (PCOS)**; przybywa też zachorowań u kobiet w okresie okołomenopauzalnym i po menopauzie.",
+   "en": "The age of onset is post-pubertal at which time the secondary sexual hairs (facial, axillary, pubic, chest) commence significant growth. The hairs are thick and curly requiring a shave especially with the desire of a hairless body. Although facial PFB is uncommon in women, its prevalence is increased in those with hirsutism due to PCOS. There has also been an increase in PFB in peri-menopausal or menopausal women."
+  },
+  {
+   "t": "h",
+   "pl": "Patogeneza",
+   "en": "Pathogenesis"
+  },
+  {
+   "t": "p",
+   "pl": "Patogeneza PFB jest wieloczynnikowa. Znaczenie mają kształt mieszka, budowa włosa, czynniki genetyczne i sposób usuwania włosów. Chorobę wyzwala usuwanie włosów u osób z predyspozycją genetyczną. Czynniki te omówiono poniżej.",
+   "en": "The pathogenesis of PFB is multifactorial. Implicated factors include the shape of the hair follicle, the structure of the hair, genetic factors, and hair grooming methods. Its onset is precipitated by hair removal in genetically predisposed individuals. These factors are discussed in the following sections."
+  },
+  {
+   "t": "p",
+   "pl": "U osób pochodzenia afrykańskiego mieszek jest **zakrzywiony**, wklęsłością zwrócony ku naskórkowi; to dlatego włosy są kręcone, spiralne lub skręcone. Po dokładnym goleniu wyrastające z mieszka włosy o ostrych końcach rosną w dół lub równolegle do skóry i wbijają się w nią kilka milimetrów od mieszka – to **penetracja pozamieszkowa** (ang. _extra-follicular penetration_; ryc. 1A, B). Wnikanie łodygi w naskórek powoduje jego wpuklenie, przypominające mieszek, stąd nazwa „rzekomy mieszek” (ang. _pseudofollicle_). Penetracja pozamieszkowa jest częsta tam, gdzie włosy rosną skośnie do skóry, np. na przedniej powierzchni szyi. Wniknięcie włosa w naskórek lub skórę właściwą wywołuje **reakcję na ciało obce** z grudkami lub krostkami, okołomieszkowymi lub mieszkowymi (ryc. 2).",
+   "en": "The hair follicle in Africans is curved with its concavity toward the epidermis. The curved shape of the hair follicle is responsible for the curly, spiral or helical nature of the African hair. After a close shave, emerging sharp-tipped hairs from the follicle grow downwards or parallel to the skin and penetrate the skin a few millimeters away from the follicle, known as extra-follicular penetration (Figure 1A, B). The penetration of the epidermis by the hair shaft causes invagination of the epidermis simulating a follicle hence the name “pseudofollicle”. Extra-follicular penetration occurs frequently where the hair normally grows at an oblique angle to the skin as seen in the anterior neck area. The penetration of the hair into the epidermis or dermis gives rise to a foreign body reaction. The reaction is characterized by the formation of papules or pustules, which may be perifollicular or follicular (Figure 2)."
+  },
+  {
+   "t": "p",
+   "pl": "Gdy przed ścięciem włos zostaje pociągnięty – przez naciąganie skóry albo golenie „pod włos” – jego ostry koniec po ścięciu **cofa się do mieszka**. Ponieważ włos jest zakrzywiony, rosnąc, przebija ostrym końcem ścianę mieszka pod skórą i wywołuje reakcję na ciało obce – to **penetracja przezmieszkowa** (ang. _transfollicular penetration_; ryc. 3), którą można potwierdzić histologicznie. Wnikaniu sprzyjają grubość i skręcenie włosa, co może tłumaczyć, dlaczego PFB rzadko dotyczy wargi górnej (okolicy wąsów), gdzie włosy są mniej skręcone i cieńsze niż w innych miejscach twarzy. Według wcześniejszego doniesienia skręcenie włosów i obecność wirów włosowych zwiększają ryzyko PFB o 50%. Jeśli pozwoli się włosowi urosnąć do ok. **10 mm**, uwięziony włos wysuwa się z grudki zapalnej, a zmiana samoistnie ustępuje (ryc. 4).",
+   "en": "In cases where there is pulling on the hair before cutting, either by stretching the skin or shaving against the grain, the cut sharp tip of the hair retracts into the follicle. Due to the curved nature of the hair, while attempting to grow the sharp tip will penetrate the follicular wall below the skin and produce a foreign body reaction. This is known as transfollicular penetration (Figure 3). This transfollicular penetration can be verified by histology. The thickness of the hair shaft and its curly nature encourage penetration, and this may explain why PFB is uncommon in the upper lip (mustache area) where the hair is less coiled and has a smaller diameter compared with other facial hair. A previous report showed that the curly nature of hair and the presence of whorls increase the risk of developing PFB by 50%. If left to grow to a length of ~10 mm, the entrapped hair is pulled out of the inflammatory papule. This leads to spontaneous regression of the lesion (Figure 4)."
+  },
+  {
+   "t": "h3",
+   "pl": "Sposoby usuwania włosów",
+   "en": "Hair grooming methods"
+  },
+  {
+   "t": "p",
+   "pl": "Golenie zarostu różnymi narzędziami wiąże się z PFB. Żyletki dwustronne wiązano z penetracją przezmieszkowa rosnących włosów. W maszynkach wieloostrzowych pierwsze ostrze pociąga włos, a drugie go ścina; pociągnięty włos cofa się do mieszka – golenie jest gładkie, ale sprzyja penetracji przezmieszkowej. Nowsze doniesienie sugeruje jednak, że predysponuje do niej raczej **nieprawidłowa technika golenia** niż sama liczba ostrzy. Szansę penetracji przezmieszkowej zwiększają też naciąganie skóry, golenie pod włos i tępe ostrza. **Golenie na sucho** (bez wcześniejszego nawilżenia włosów) daje zwykle ostre, ukośnie ścięte końce, sprzyjające penetracji pozamieszkowej (ryc. 5). Przygotowanie przed goleniem ciepłą wodą lub innymi środkami nawilża łodygę, która pęcznieje, dzięki czemu po goleniu ma tępe końce.",
+   "en": "Shaving of facial hair with various shaving instruments has been linked to PFB. Double-edged razor blades have been associated with transfollicular penetration of growing hairs. When using multiple blade razors, the first blade pulls the hair while the second cuts the hair. The pulled hair retracts into the follicle giving a smooth shave but encourages transfol-licular penetration of the growing hair. A recent report however has suggested that improper shaving techniques with razors rather than multiple blades is what predisposes to transfollicular penetration. Stretching the skin before shaving, shaving against the grain or use of blunt blades may also increase the chance of transfollicular penetration. Dry shaving (no prior moisturization of the hair) with razors usually produces sharp beveled tips encouraging extra-follicular penetration (Figure 5). The use of pre-shave care with warm water or other pre-shave care regimes, improves hydration of the hair shaft causing it to swell, thus ending up with blunt edges after shaving."
+  },
+  {
+   "t": "p",
+   "pl": "Rzadkie golenie pozwala włosom urosnąć do długości sprzyjającej wnikaniu. **Wyrywanie** włosów różnymi metodami bywa niecałkowite i zostawia fragment włosa pod skórą, co wywołuje reakcję zapalną. Dlatego przy goleniu maszynką zaleca się golić się często.",
+   "en": "Infrequent shaving allows the hair to grow to a length that leads to penetration. Plucking of hairs by various means may be insufficient leaving behind some hair fragment under the skin leading to an inflammatory reaction. Thus, frequent shaving is encouraged when using razors."
+  },
+  {
+   "t": "h3",
+   "pl": "Genetyka",
+   "en": "Genetics"
+  },
+  {
+   "t": "p",
+   "pl": "Winter i wsp. odkryli zamianę pojedynczego nukleotydu w keratynie swoistej dla warstwy towarzyszącej mieszka (K6hf). Nosiciele polimorfizmu A12T genu tej keratyny mają **sześciokrotnie większą szansę** na PFB. Uważa się, że mutacja K6hf osłabia cytoszkielet, zwiększając szansę wrastania włosów. Ci sami autorzy podali, że PFB rozwija się u 76% regularnie golących się mężczyzn z polimorfizmem A12T, co czyni go istotnym czynnikiem ryzyka.",
+   "en": "Winter et al discovered a single-nucleotide substitution in the hair follicle companion layer specific keratin (K6hf). Carriers of the A12T polymorphism of the gene coding for keratin, have a six fold increased chance of developing PFB. It is believed that the mutation in K6hf leads to a weakened cytoskeleton increasing the chances of ingrowing hair. The same authors reported that 76% of regularly shaving men who carry the A12T polymorphism develop PFB making this a significant risk factor for the condition."
+  },
+  {
+   "t": "p",
+   "pl": "PFB wiązano też ze stosowaniem cyklosporyny i kortykosteroidów u biorców przeszczepu nerki oraz z uciskiem skrzypiec pod żuchwą („szyja skrzypka”, ang. _fiddler’s neck_).",
+   "en": "Finally, PFB has been associated with the use of cyclosporine and corticosteroids in renal transplant patients and it has also been associated with pressure from the violin under the mandible “Fiddlers neck”."
+  },
+  {
+   "t": "h",
+   "pl": "Obraz kliniczny",
+   "en": "Clinical features"
+  },
+  {
+   "t": "p",
+   "pl": "PFB objawia się **świądem lub bólem w golonej okolicy dzień lub dwa po goleniu**, a potem grudkami i krostkami. Najczęściej goli się twarz, dlatego PFB najczęściej dotyczy twarzy. U mężczyzn najczęstszą lokalizacją jest **przednia powierzchnia szyi**, potem policzki i podbródek; szyja jest zajęta często z powodu skośnego wzrostu włosów i dużej gęstości mieszków (ryc. 6A, B). U kobiet najczęściej zajęty jest podbródek, prawdopodobnie dlatego, że kobiety z hirsutyzmem mają więcej włosów na podbródku niż na szyi i policzkach.",
+   "en": "PFB presents with pruritus or pain in the shaved areas a day or two after shaving, followed by the development of papules and pustules. Facial hair is the most common site for shaving, thus explaining why PFB is seen commonly on the face. The most common site in men is the anterior neck region, followed by the cheeks, and the chin. The anterior neck region is commonly affected because of the oblique nature and increased density of hair follicles in the area (Figure 6A, B). In women, the chin is the most common area involved, most probably because hirsute women tend to have more hair on the chin when compared to the anterior neck and cheeks."
+  },
+  {
+   "t": "p",
+   "pl": "Świeże zmiany mogą być rumieniowe, starsze są zwykle ciemniejsze. Większość grudek ma średnicę 2–5 mm, choć bywają większe, zwłaszcza przy wtórnym zakażeniu. Krostki są zwykle zmianami wtórnymi w przebiegu zakażenia _Staphylococcus epidermidis_.",
+   "en": "New lesions may be erythematous while older lesions are usually darker. Most papules range from 2 to 5 mm in diameter although larger lesions may be seen, especially when there is secondary infection. The pustules are usually secondary lesions due to infection with Staphylococcus epidermidis."
+  },
+  {
+   "t": "p",
+   "pl": "Przebarwienia pozapalne są częstym powikłaniem na ciemnej skórze; u osób predysponowanych mogą się rozwinąć **bliznowce** (keloidy), zwłaszcza w okolicy brody (ryc. 6C).",
+   "en": "Post-inflammatory hyperpigmentation is a common complication in darker skin, which may lead to the development of keloids especially in the beard area in predisposed individuals (Figure 6C)."
+  },
+  {
+   "t": "p",
+   "pl": "PFB występuje też na kończynach, w okolicy łonowej i pachach u kobiet, które często golą te okolice. Kobiety z PFB częściej mają hiperandrogenizm; 41% z nich podaje rodzinne występowanie hirsutyzmu lub nadmiernego owłosienia.",
+   "en": "PFB is also seen on the limbs, the pubic region, and axilla in women who shave those areas commonly. Women with PFB have a higher prevalence of hyperandrogenism with 41% of them reporting a family history of hirsutism or hypertrichosis."
+  },
+  {
+   "t": "p",
+   "pl": "W **dermoskopii** widać penetrację pozamieszkową, grudki i krostki okołomieszkowe i mieszkowe; w starszych zmianach zwykle jest okołomieszkowa hiperkeratoza. Można też zobaczyć włos biegnący liniowo w skórze.",
+   "en": "Dermoscopic findings include extra-follicular penetration, perifollicular and follicular papules and pustules. Perifollicular hyperkeratosis is usually present in older lesions. Linear hair growth in the skin may also be seen."
+  },
+  {
+   "t": "p",
+   "pl": "Dermoskopia jest naszym zdaniem przydatna w rozpoznawaniu i leczeniu PFB. Zdjęcia dermoskopowe wrastających i ostro zakończonych włosów przekonują pacjenta o przyczynie PFB i o roli sposobu golenia. Ryc. 7 pokazuje tępe końce włosów po zastosowaniu kremu do depilacji zamiast golenia. Usuwanie włosów w danej okolicy zawsze poprzedza wysypkę; trzeba zapytać pacjenta o metodę usuwania włosów i technikę golenia. Nasilenie PFB można ocenić narzędziem do oceny PFB, przydatnym w monitorowaniu leczenia.",
+   "en": "We have found dermoscopy useful in diagnosis and management of patients with PFB. Dermoscopic pictures showing ingrown hairs and sharp-tipped hairs convince the patient of the etiology of PBF and the contribution of shaving methods to the development of PFB. Figure 7 shows blunt-tipped hairs as a result of using depilatories instead of shaving. A prior history of hair removal on the affected site predates the rash. Important information required from the patient includes method of hair removal and shaving techniques. The severity of PFB can be assessed using a PFB tool which is useful in monitoring treatment."
+  },
+  {
+   "t": "p",
+   "pl": "W **rozpoznaniu różnicowym** PFB na twarzy uwzględnia się inne przyczyny grudek i krostek. Urazowe zapalenie mieszków (podrażnienie po goleniu, ang. _razor burns_) pojawia się zwykle po dokładnym goleniu, ale ustępuje w ciągu 24–48 godzin; trądzik daje zaskórniki i grudki także w nieowłosionych okolicach twarzy. Grudkami i krostkami na twarzy może się też objawiać pierwotne zapalenie mieszków, liszajec i grzybica brody. Typowe obrączkowate, wyniosłe, łuszczące się zmiany z przejaśnieniem w środku i aktywnym brzegiem sugerują **grzybicę brody** (łac. _tinea barbae_), która zwykle jest jednostronna i daje rumieniowe oraz cieliste grudki. Na ciemnej skórze w różnicowaniu bierze się też pod uwagę drobnogrudkową sarkoidozę – jej zmiany są zwykle jednopostaciowe, bezobjawowe i długo się nie zmieniają. Brak wrastających włosów w dermoskopii pomaga wykluczyć te choroby.",
+   "en": "Differential diagnosis of PFB on the face includes other causes of papules and pustules on the face. Traumatic folliculitis (razor burns) usually develops after a close shave but usually clears within 24–48 hours and acne usually presents with comedones and papules on the non-hairy areas of the face. Primary folliculitis, impetigo, and tinea barbae could all present as facial papules and pustules. Typical annular, raised, scaly lesions with central clearing and peripheral activity usually suggest tinea barbae, which commonly occurs unilaterally and presents with erythematous and skin-colored papules. Micropapular sarcoidosis is also a differential diagnosis in dark skin. The lesions of sarcoidosis are usually monomorphic, asymptomatic, and remain unchanged for long periods of time. The absence of ingrown hairs on dermoscopy helps to exclude the conditions listed."
+  },
+  {
+   "t": "h",
+   "pl": "Histopatologia",
+   "en": "Histopathology"
+  },
+  {
+   "t": "p",
+   "pl": "Zarówno pozamieszkowe, jak i wewnątrzmieszkowe wnikanie łodygi w naskórek lub skórę właściwą wywołuje reakcję zapalną. W badaniu histologicznym widać skupiska granulocytów wokół wnikającej łodygi, tworzące mikroropień w naskórku. Wniknięcie do skóry właściwej daje silniejszy odczyn zapalny; może dojść do ziarniniakowego zapalenia typu ciała obcego, a reakcja na ciało obce może pobudzać włóknienie.",
+   "en": "Both the extra-follicular and intra-follicular penetration of the hair shaft into the epidermis or dermis evokes an inflammatory reaction. Histology of an affected lesion shows polymorphonuclear cellular aggregation around the penetrating shaft leading to a micro-abscess in the epidermis. Dermal penetration leads to a more severe inflammatory reaction. Foreign body granulomatous inflammation may result from this penetration and fibrosis can be stimulated from the foreign body reaction."
+  },
+  {
+   "t": "h",
+   "pl": "Leczenie",
+   "en": "Management"
+  },
+  {
+   "t": "p",
+   "pl": "PFB to choroba przewlekła, która obniża samoocenę i jakość życia. Cele leczenia to opanowanie trwającego zapalenia i jego powikłań oraz zapobieganie nowym zmianom, co ostatecznie poprawia wygląd skóry.",
+   "en": "PFB is a chronic disorder that ultimately affects a patient’s self-esteem and quality of life. The therapeutic objectives for PFB include managing ongoing inflammation and its complications, and preventing the development of new lesions. This will ultimately improve the esthetic appearance of the lesions."
+  },
+  {
+   "t": "p",
+   "pl": "Przy ostrym zapaleniu należy **przerwać golenie** – golenie nierównej, pokrytej grudkami skóry nasila podrażnienie. Gdy wrastających włosów jest niewiele, można je uwolnić jałową igłą. Przerwanie golenia może przez pierwsze dni przejściowo nasilić objawy, ale potem stopniowo się poprawia. Jeśli da się zaprzestać golenia, objawy ustępują i można leczyć powikłania, takie jak przebarwienia pozapalne czy bliznowce (ryc. 8).",
+   "en": "In patients with acute inflammation, shaving should be stopped. Shaving an irregular skin surface due to the presence of the papules leads to more irritation. When ingrown hairs are few, the trapped hairs may be removed with the use of a sterile needle. Cessation of shaving may lead to a temporary increase in symptoms for the first few days, however this gradually improves over time. If shaving can be stopped then symptoms will abate and complications such as post-inflammatory hyperpigmentation or keloids can be dealt with (Figure 8)."
+  },
+  {
+   "t": "p",
+   "pl": "Przy umiarkowanym i ciężkim zapaleniu przydatne są leki miejscowe – kortykosteroidy, antybiotyki i nadtlenek benzoilu – w monoterapii lub łącznie. Miejscowa **klindamycyna i nadtlenek benzoilu** zmniejszają zapalenie, ograniczając kolonizację prawidłową florą skóry, która może się do niego przyczyniać, i zapobiegają wtórnemu zakażeniu. Przy umiarkowanym lub ciężkim zapaleniu albo przewadze krostek można podać antybiotyki doustne: małe dawki pochodnych tetracykliny, makrolidy lub penicyliny. Przez krótki czas można też stosować miejscowe preparaty złożone ze steroidem i steroidy doogniskowo; przy długim stosowaniu na czarnej skórze mogą wystąpić zanik skóry i odbarwienia.",
+   "en": "In patients with moderate to severe inflammation, the use of topical medications such as corticosteroids, antibiotics, and benzyl peroxide has been found useful as monotherapy or in combination. Topical clindamycin and benzyl peroxide have been found useful in reducing inflammation by reducing contamination of the normal skin flora which may contribute to inflammation. They also prevent the development of secondary infection. In cases of moderate to severe inflammation or when the lesions are predominantly pustules, oral antibiotics, low dose tetracycline derivatives, macrolides, or penicillins may be used. Topical steroid combinations and intralesional corticosteroids can also be used for short periods to reduce inflammation. Atrophy and hypopigmentation may occur in black skin when used for prolonged periods of time."
+  },
+  {
+   "t": "p",
+   "pl": "Przydatne są **środki keratolityczne**, które zmniejszają towarzyszącą PFB okołomieszkową hiperkeratozę: miejscowe retinoidy, kwas salicylowy i alfa-hydroksykwasy. Pomocne jest codzienne stosowanie kwasu glikolowego, a także peelingi chemiczne, zwłaszcza glikolowe i salicylowe. Peelingi glikolowe zmniejszają skręcenie włosa przez redukcję wiązań sulfhydrylowych w łodydze, co zmniejsza szansę wnikania w skórę.",
+   "en": "Keratolytics have been found useful in the management of PFB. They help in reducing the perifollicular hyperkeratosis associated with the condition. Topical keratolytics including retinoids, salicylic acid, and alpha hydroxy acids can be used. Daily application of glycolic acid has been found useful in treatment of PFB. Chemical peels, especially glycolic and salicylic acid peels, have also been found useful. Glycolic acid peels reduce the curvature of the hair by reducing the sulfhydryl bonds in the hair shaft, thus reducing the chance of penetration into the skin."
+  },
+  {
+   "t": "p",
+   "pl": "Przebarwienia pozapalne to częste powikłanie PFB u osób czarnoskórych. Pomagają peelingi chemiczne, kwas azelainowy, hydrochinon i jego pochodne. Pacjent powinien unikać substancji fotouczulających w kosmetykach do golenia i w razie potrzeby stosować filtry przeciwsłoneczne.",
+   "en": "Post-inflammatory hyperpigmentation is a frequent complication of PFB in blacks. Chemical peels, azelaic acid, hydroquinone, and its derivatives have been found useful in reducing post-inflammatory hyperpigmentation. Patients should avoid the use of photosensitizers in their shave care regime and sunscreens should be applied as needed."
+  },
+  {
+   "t": "p",
+   "pl": "W leczeniu blizn, w tym bliznowców, przydatne są steroidy doogniskowo, dermabrazja, lasery półablacyjne i leczenie chirurgiczne.",
+   "en": "The use of intralesional steroids, dermabrasion, semiablative lasers, and surgery have been found useful in the management of scars, including keloids."
+  },
+  {
+   "t": "p",
+   "pl": "**Leczenie ostateczne PFB polega na usunięciu mieszka włosowego.** Stosuje się różne metody usuwania włosów, m.in. **epilację woskiem** i mechaniczne usuwanie **pęsetą** – obie mogą jednak sprzyjać penetracji przezmieszkowej. Inną metodą jest **elektroliza**, ale jest bolesna, droga i zwykle trzeba ją powtarzać; w niektórych zakrzywionych mieszkach igła może też nie trafić w opuszkę, co sprzyja penetracji przezmieszkowej. Próbowano też chirurgicznego usuwania zajętych mieszków, ale u osób predysponowanych może to sprzyjać bliznowcom.",
+   "en": "Definitive treatment of PFB involves removal of the hair follicle. Various modalities for hair removal are currently in use and these include; wax epilation as well as mechanical removal with tweezers. Both methods however may predispose to transfollicular penetration. Electrolysis is another method in use but it is painful and expensive and usually has to be repeated as required. It has also been noted that the needle for the procedure may miss the hair bulb in some curved hair follicles, thus predisposing to transfollicular penetratration. Surgical depilation of involved hair follicles has also been tried. However, this may predispose to keloid formation in predisposed individuals."
+  },
+  {
+   "t": "p",
+   "pl": "Do usuwania włosów przydatne są różne **lasery**. Na ciemnej skórze szczególnie skuteczne są: laser Nd:YAG o długim impulsie (neodymowo-itrowo-aluminiowy, 1064 nm – w oryginale omyłkowo „1,064 mm”), laser diodowy 800–810 nm, laser aleksandrytowy 755 nm z impulsem oraz impulsowe źródło światła niespójnego (IPL). Celem jest mieszek, a **chromoforem – melanina**; najwięcej melaniny ma opuszka, dlatego jest najbardziej uszkadzana. Zwykle potrzeba **3–7 zabiegów**. Jeśli łodygi nie zostaną całkowicie zniszczone, mogą się przynajmniej zwęzić, co też zmniejsza ryzyko PFB. Działania niepożądane laserów to ból, rumień, strupy i blizny.",
+   "en": "Various laser systems have been found useful for hair removal. In dark skin, the long-pulsed neodymium:yttrium aluminum garnet (Nd:YAG) 1,064 mm, diode 800–810 nm, pulsed alexandrite 755 nm, and pulsed non-coherent light source are particularly effective. Hair follicles are targeted for removal with melanin acting as the chromophore. The hair bulb contains a lot of melanin and thus suffers the greatest damage. Usually 3–7 sessions are necessary for optimal results. The diameter of the hair shafts may also be reduced if not completely destroyed, which also reduces the chance of PFB occurring. Side effects from lasers include pain, erythema, and scab and scar formation."
+  },
+  {
+   "t": "h",
+   "pl": "Zapobieganie",
+   "en": "Prevention"
+  },
+  {
+   "t": "p",
+   "pl": "Usuwanie włosów jest głównym czynnikiem wyzwalającym PFB, a **zaprzestanie golenia zwykle zatrzymuje chorobę w ciągu ok. 12 tygodni**. Osoby, które wolą być gładko ogolone lub muszą to robić w pracy, powinny jednak wybierać metody golenia mniej sprzyjające PFB i dbać o prawidłową technikę (ryc. 8). Trwające zapalenie leczy się jak opisano wyżej.",
+   "en": "Hair removal is the main trigger for the development of PFB and cessation of shaving usually stops its occurrence over a period of ~12 weeks. However, for those who prefer to have a clean shave or have jobs requiring employees to maintain a clean shave, shaving methods with fewer chances of developing PFB should be used with emphasis on proper shaving techniques (Figure 8). Ongoing inflammation can then be managed as discussed previously."
+  },
+  {
+   "t": "p",
+   "pl": "Golenie **elektryczną maszynką do strzyżenia** (ang. _clipper_) wiąże się z rzadszym PFB i jest obecnie stosowane do golenia zarostu i głowy przez mężczyzn pochodzenia afrykańskiego. Maszynka ma regulowaną nasadkę, która nie pozwala na zbyt dokładne golenie. Zaleca się pozostawić **co najmniej 1 mm włosa** – zmniejsza to szansę przez- i pozamieszkowej penetracji rosnącej łodygi. Pielęgnacja przed goleniem i po nim może dodatkowo zmniejszyć częstość PFB u osób golących się maszynką do strzyżenia.",
+   "en": "The use of electric hair clippers for shaving has been associated with a reduction in the occurrence of PFB and is currently being used for shaving both facial and scalp hair in men of African descent. The clipper has a guard that can be adjusted in width thus preventing a close shave. It is recommended that a minimum of 1 mm of hair should be left behind. This reduces the chance of trans- and extra-follicular penetration of the growing hair shaft. The use of pre- and post-shave care may further reduce the occurrence of PFB in those who shave with clippers."
+  },
+  {
+   "t": "p",
+   "pl": "Golenie **maszynką z ostrzami**, zwłaszcza wieloostrzową, często wiąże się z PFB i zwykle się je odradza, choć daje najgładsze golenie. Osoby, które chcą golić się maszynką, mogą zmniejszyć ryzyko PFB, przykładając uwagę do techniki i goląc się częściej. Należy odradzać **naciąganie skóry** w czasie golenia, bo sprzyja penetracji przezmieszkowej. Należy odradzać **golenie na sucho**, które daje ostre, ukośne końce ułatwiające wnikanie w skórę. **Golenie pod włos** także zwiększa ryzyko PFB. Przygotowanie skóry, zwłaszcza **ciepłą wodą**, powoduje pęcznienie łodygi i zmniejsza szansę ostrego, ukośnego końca po goleniu. **Tępe ostrza** także zwiększają ryzyko, bo mogą nie ściąć włosa od razu, przez co włos się rozciąga, a po ścięciu cofa do mieszka, sprzyjając penetracji przezmieszkowej. Przydatna jest też pielęgnacja po goleniu.",
+   "en": "Shaving with razors, especially with multiple blades is commonly associated with PFB and is usually discouraged. However, shaving with razors does give the cleanest shave. It has been emphasized that proper attention to the shaving process and increasing the frequency of shaving can reduce the occurrence of PFB in individuals who wish to shave with razors. Pulling or stretching the skin while shaving should be discouraged as it may encourage transfollicular penetration of the growing hair shaft. Dry shaving with razors should be discouraged as it produces sharp, beveled hair tips aiding penetration into the skin. Shaving against the grain also increases the chance of PFB. Pre-shave regime, especially with warm water causes the hair shaft to swell thus reducing the chance of producing a beveled, sharp tip after a shave. Blunt razors also increase the chances of developing PFB because the blunt razor may not cut the hair at once, causing the hair to stretch before cutting. This may lead to a recoil of the cut hair shaft into the follicle, thereby encouraging transfollicular penetration. The use of aftershave care has also been found useful."
+  },
+  {
+   "t": "p",
+   "pl": "**Kremy do depilacji** (depilatory) rzadko wywołują PFB. Rozrywają **wiązania disiarczkowe** w łodydze, zmiękczając włos, który ma potem tępy lub postrzępiony koniec, mało podatny na przez- i pozamieszkową penetrację (ryc. 7). Niestety większość depilatorów zawiera **siarczek baru i tioglikolan sodu**, które nieprzyjemnie pachną i mogą podrażniać skórę. Można je stosować co 2–3 dni, ale trzeba je dokładnie zmywać.",
+   "en": "The use of depilatories rarely causes PFB. They act by lysing the disulfide bonds in the hair shaft, thereby softening the hair, leading to a blunt or feathered tip unlikely to lead to extra- or transfollicular penetration (Figure 7). Unfortunately, most depilatories contain barium sulfide and sodium thioglycollate, which have unpleasant odors and may lead to skin irritation. They could be applied for hair removal every 2–3 days but they must be washed off properly."
+  },
+  {
+   "t": "p",
+   "pl": "**Eflornityna** (chlorowodorek) w kremie jest stosowana w leczeniu niechcianego owłosienia twarzy u kobiet. Spowalnia wzrost włosa, hamując enzym potrzebny do podziałów komórek włosa. Trzeba ją łączyć z inną metodą usuwania włosów, zwykle przez pierwsze 8 tygodni. Można ją łączyć z laseroterapią.",
+   "en": "Topical eflornithine hydrochloride has been used for the treatment of unwanted facial hair in women. It retards the rate of hair growth by inhibiting an enzyme necessary for hair cell division. It has to be used in conjunction with another hair removal technique, usually for the first 8 weeks. It can be used in combination with laser therapy."
+  },
+  {
+   "t": "h",
+   "pl": "Wnioski",
+   "en": "Conclusion"
+  },
+  {
+   "t": "p",
+   "pl": "PFB to choroba przewlekła u osób z predyspozycją genetyczną. Wyzwala ją usuwanie włosów, a objawia się swędzącymi, bolesnymi grudkami i krostkami. Dotyczy osób z kręconymi, grubymi włosami, zwłaszcza pochodzenia afrykańskiego, a w mniejszym stopniu azjatyckiego. Choć zwykle występuje w okolicy brody, może się pojawić w innych często golonych okolicach z włosami terminalnymi. Dbałość o sposób usuwania włosów może zmniejszyć jej częstość. Miejscowe steroidy, kwas retinowy, keratolityki i antybiotyki są przydatnym leczeniem wspomagającym. **Leczenie ostateczne to usunięcie mieszków laserem.**",
+   "en": "PFB is a chronic disease occurring in genetically predisposed individuals. It is precipitated by hair removal and characterized by itchy, painful papules, and pustules. It is seen in individuals with curly, thick hair, especially those of African and, to a lesser extent, Asian descent. Although it is commonly seen in the beard area, it can occur in other areas with terminal hairs that are frequently shaved. Paying close attention to hair grooming methods may reduce its occurrence. Topical steroids, retinoic acid, keratolytics, and antibiotics are useful adjuncts in management. Definitive therapy involves the removal of the hair follicle using lasers."
+  },
+  {
+   "t": "p",
+   "pl": "Ryciny w oryginale (zdjęcia kliniczne i dermoskopowe): 1 – ostro zakończone włosy wnikające w skórę i liczne penetracje pozamieszkowe z grudkami; 2 – penetracja pozamieszkowa i przezmieszkowa; 3 – penetracja przezmieszkowa; 4 – uwięziony włos wysuwający się z grudki; 5 – liczne ostre, ukośnie ścięte końce włosów po goleniu na sucho; 6 – grudki i krostki na przedniej powierzchni szyi, podbródku i policzkach, PFB głównie na szyi oraz bliznowce po zmianach PFB; 7 – dwa krzywe, tępe końce włosów po kremie do depilacji u pacjenta z grudkami; 8 – algorytm leczenia PFB (przedruk z rozdziału Coley i Alexis, Springer 2013 – nie jest objęty licencją CC, więc go nie odtwarzamy).",
+   "en": "Figures 1–8 (clinical and dermoscopic photographs; Figure 8: treatment algorithm reprinted from Coley and Alexis, Springer 2013)."
+  }
+ ],
+ "keyPoints": [
+  "PFB to reakcja na ciało obce wokół **wrastającego włosa** po jego usuwaniu: swędzące grudki i krostki 1–2 dni po goleniu, potem przebarwienia, czasem bliznowce.",
+  "Predysponują **zakrzywione mieszki i grube, skręcone włosy** (zwłaszcza pochodzenie afrykańskie) oraz polimorfizm A12T keratyny K6hf (6 razy większa szansa; PFB u 76% golących się nosicieli).",
+  "**Penetracja pozamieszkowa**: ostry koniec ogolonego włosa zawija się i wbija w skórę obok mieszka (golenie na sucho, bardzo dokładne). **Przezmieszkowa**: pociągnięty i ścięty włos cofa się do mieszka i przebija jego ścianę (naciąganie skóry, golenie pod włos, tępe ostrza, maszynki wieloostrzowe).",
+  "Najczęstsza lokalizacja u mężczyzn: **przednia powierzchnia szyi** (skośny wzrost włosów, gęste mieszki), potem policzki i podbródek; u kobiet – podbródek (często hirsutyzm, PCOS).",
+  "Różnicowanie: podrażnienie po goleniu (ustępuje w ciągu 24–48 h), trądzik (zaskórniki), zapalenie mieszków, liszajec, grzybica brody (obrączkowate, jednostronne), drobnogrudkowa sarkoidoza; **dermoskopia** pokazuje wrastające włosy.",
+  "Leczenie: przerwać golenie (zmiany ustępują w ok. 12 tygodni, włos dorasta do ok. 10 mm i sam się uwalnia), miejscowo klindamycyna i nadtlenek benzoilu, krótko steroid, keratolityki (kwas glikolowy, salicylowy, retinoidy); ostatecznie – **laser** (melanina jako chromofor; 3–7 zabiegów).",
+  "Profilaktyka: elektryczna maszynka do strzyżenia z pozostawieniem ≥ 1 mm włosa; jeśli maszynka z ostrzami – ciepła woda przed goleniem, ostre ostrze, golenie z włosem, bez naciągania skóry, częściej; krem do depilacji co 2–3 dni."
+ ],
+ "practice": [
+  "Pacjentowi z krostkami po goleniu na szyi doradź na start przerwę w goleniu (lub maszynkę do strzyżenia zostawiającą ≥ 1 mm) i miejscowo klindamycynę z nadtlenkiem benzoilu.",
+  "Naucz zasad golenia: zmiękczyć zarost ciepłą wodą i żelem, ostre ostrze, golić z włosem, nie naciągać skóry, nie golić na sucho, opłukać i nawilżyć po goleniu.",
+  "Wyjaśnij, że wosk, pęseta i depilator (epilacja) też mogą powodować wrastanie, a kremy do depilacji – rzadko, ale mogą podrażniać skórę (próba uczuleniowa, dokładne zmycie, nie częściej niż co 2–3 dni).",
+  "U kobiety z PFB podbródka zapytaj o objawy hiperandrogenizmu (nieregularne miesiączki, trądzik) – PFB bywa pierwszym sygnałem hirsutyzmu w PCOS.",
+  "Przy nawrotach i ciemnej skórze rozważ skierowanie na laserowe usuwanie owłosienia (laser Nd:YAG 1064 nm jest najbezpieczniejszy dla ciemnej skóry)."
+ ],
+ "safety": [
+  "Długie stosowanie steroidów miejscowych lub doogniskowych na ciemnej skórze grozi zanikiem skóry i odbarwieniami – tylko krótko.",
+  "U osób skłonnych do bliznowców unikaj chirurgicznego usuwania mieszków; laser także może dać blizny, przebarwienia i strupy.",
+  "Kremy do depilacji (tioglikolany, siarczek baru) mogą powodować podrażnienie i oparzenia chemiczne – nie na uszkodzoną skórę.",
+  "Jednostronne, obrączkowate zmiany z aktywnym brzegiem – myśl o grzybicy brody, nie o PFB (sterydy ją nasilą)."
+ ],
+ "quiz": [
+  {
+   "q": "Mężczyzna goli się codziennie na sucho maszynką wieloostrzową, naciągając skórę. Po 1–2 dniach pojawiają się swędzące grudki na przedniej powierzchni szyi. Który mechanizm wyjaśnia wrastanie włosów przy naciąganiu skóry?",
+   "options": [
+    "ścięty włos cofa się do mieszka i rosnąc, przebija jego ścianę pod skórą",
+    "ostrze uszkadza ujście mieszka i powoduje jego zamknięcie przez keratynę",
+    "golenie pobudza brodawkę skórną do przejścia mieszka w fazę telogenu",
+    "ścięty włos rośnie szybciej i grubieje przez pobudzenie mieszka przez uraz"
+   ],
+   "correct": 0,
+   "explain": "Pociągnięcie włosa przed ścięciem (naciąganie skóry, golenie pod włos, pierwsze ostrze maszynki wieloostrzowej) sprawia, że ostry koniec cofa się do mieszka i przebija jego ścianę – to penetracja przezmieszkowa. Golenie na sucho daje z kolei ostre, ukośne końce sprzyjające penetracji pozamieszkowej."
+  },
+  {
+   "q": "Jak działają kremy do depilacji i dlaczego rzadko wywołują wrastanie włosów?",
+   "options": [
+    "niszczą termicznie melaninę opuszki, przez co mieszek przechodzi w telogen",
+    "rozrywają wiązania disiarczkowe keratyny, a zmiękczony włos ma tępy, postrzępiony koniec",
+    "wyciągają włos razem z opuszką, więc nie ma ostrego końca przy skórze",
+    "hamują dekarboksylazę ornityny i spowalniają podziały komórek macierzy włosa"
+   ],
+   "correct": 1,
+   "explain": "Depilatory (np. tioglikolan sodu, siarczek baru) rozrywają wiązania disiarczkowe w łodydze; włos mięknie i zostaje tępy lub postrzępiony koniec, który rzadko wnika w skórę. Hamowanie enzymu potrzebnego do podziałów komórek włosa opisano przy eflornitynie."
+  },
+  {
+   "q": "Która metoda golenia według pracy najmniej sprzyja rzekomemu zapaleniu mieszków brody u osoby, która musi codziennie wyglądać na ogoloną?",
+   "options": [
+    "maszynka wieloostrzowa, golenie pod włos po dokładnym naciągnięciu skóry",
+    "maszynka jednoostrzowa, golenie na sucho rano przed umyciem twarzy",
+    "elektryczna maszynka do strzyżenia z nasadką zostawiającą co najmniej 1 mm",
+    "wyrywanie pojedynczych włosów pęsetą co kilka dni zamiast golenia"
+   ],
+   "correct": 2,
+   "explain": "Maszynka do strzyżenia z regulowaną nasadką nie pozwala na zbyt dokładne golenie; zaleca się zostawić co najmniej 1 mm włosa, co zmniejsza przez- i pozamieszkową penetrację. Wyrywanie bywa niecałkowite i zostawia fragment włosa pod skórą."
+  },
+  {
+   "q": "Po jakim czasie, według pracy, zaprzestanie golenia zwykle zatrzymuje rzekome zapalenie mieszków brody?",
+   "options": [
+    "po ok. 2 tygodniach",
+    "po ok. 6 tygodniach",
+    "po ok. 6 miesiącach",
+    "po ok. 12 tygodniach"
+   ],
+   "correct": 3,
+   "explain": "Zaprzestanie golenia zwykle zatrzymuje PFB w ciągu ok. 12 tygodni; gdy włos dorośnie do ok. 10 mm, uwięziony koniec wysuwa się z grudki, która samoistnie ustępuje."
+  },
+  {
+   "q": "Co jest celem (chromoforem) przy laserowym usuwaniu włosów w leczeniu PFB i która część mieszka jest najbardziej uszkadzana?",
+   "options": [
+    "hemoglobina, a najbardziej uszkadzane są naczynia brodawki skórnej",
+    "melanina, a najbardziej uszkadzana jest opuszka włosa",
+    "woda tkankowa, a najbardziej uszkadzany jest lejek mieszka przy ujściu",
+    "keratyna, a najbardziej uszkadzana jest łodyga ponad powierzchnią skóry"
+   ],
+   "correct": 1,
+   "explain": "W laserowym usuwaniu włosów chromoforem jest melanina; najwięcej melaniny ma opuszka, dlatego jest najbardziej uszkadzana. Zwykle potrzeba 3–7 zabiegów."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Rzekome zapalenie mieszków brody (PFB) – co to jest?",
+   "back": "Reakcja zapalna (na ciało obce) wokół wrastającego włosa po jego usuwaniu: swędzące, bolesne grudki i krostki 1–2 dni po goleniu, przebarwienia pozapalne, czasem bliznowce."
+  },
+  {
+   "front": "Penetracja pozamieszkowa vs przezmieszkowa",
+   "back": "Pozamieszkowa: ostry koniec włosa zawija się i wbija w skórę obok mieszka (golenie na sucho, bardzo krótko). Przezmieszkowa: pociągnięty i ścięty włos cofa się do mieszka i przebija jego ścianę (naciąganie skóry, pod włos, tępe ostrze, maszynka wieloostrzowa)."
+  },
+  {
+   "front": "Depilacja vs epilacja – czym się różnią?",
+   "back": "Depilacja usuwa włos nad skórą (golenie, krem rozrywający wiązania disiarczkowe). Epilacja usuwa włos z cebulką (wosk, pęseta, depilator). Laser, IPL i elektroliza niszczą mieszek (trwała redukcja)."
+  },
+  {
+   "front": "Zasady golenia zmniejszające ryzyko PFB",
+   "back": "Ciepła woda przed goleniem, ostre ostrze, golić z włosem, nie naciągać skóry, nie golić na sucho, golić często; najlepiej maszynka do strzyżenia zostawiająca ≥ 1 mm włosa; pielęgnacja po goleniu."
+  },
+  {
+   "front": "Leczenie PFB krok po kroku",
+   "back": "Przerwać golenie (uwolnić włosy jałową igłą); miejscowo klindamycyna + nadtlenek benzoilu, krótko steroid; keratolityki (kwas glikolowy, salicylowy, retinoidy); przy krostkach doustnie tetracykliny, makrolidy lub penicyliny; ostatecznie laser (3–7 zabiegów)."
+  },
+  {
+   "front": "Gen związany z PFB",
+   "back": "Polimorfizm A12T keratyny K6hf (warstwa towarzysząca mieszka) – 6 razy większa szansa na PFB; choruje 76% regularnie golących się nosicieli."
+  },
+  {
+   "front": "Wady wosku, pęsety i elektrolizy w PFB",
+   "back": "Wosk i pęseta mogą sprzyjać penetracji przezmieszkowej (włos złamany pod skórą). Elektroliza jest bolesna, droga, wymaga powtórzeń, a igła może nie trafić w opuszkę zakrzywionego mieszka."
+  }
+ ],
+ "gloss": {
+  "PFB": "rzekome zapalenie mieszków włosowych brody (łac. pseudofolliculitis barbae)",
+  "K6hf": "keratyna 6 swoista dla warstwy towarzyszącej mieszka włosowego",
+  "IPL": "intensywne światło impulsowe (ang. intense pulsed light)",
+  "PCOS": "zespół policystycznych jajników",
+  "Nd:YAG": "laser neodymowo-itrowo-aluminiowy (1064 nm)"
+ }
+}

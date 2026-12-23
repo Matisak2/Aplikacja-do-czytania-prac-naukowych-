@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-23",
  "articles": [
   {
    "id": "2026-12-26-niedroznosc-zrostowa-jelita-cienkiego-wses",
@@ -48,6 +48,45 @@
    "title": "Na bok czy na plecy? Ułożenie na boku po ekstubacji zmniejsza hipoksemię o ⅔ – badanie z randomizacją (BMJ 2025)",
    "titleOrig": "Effect of lateral versus supine positioning on hypoxaemia in sedated adults: multicentre randomised controlled trial",
    "why": "Zapadanie się języka u chorego w sedacji to codzienność na SOR-ze, sali wybudzeń i przy endoskopii. To duże badanie z randomizacją (**2143 chorych**) pokazuje, że samo **ułożenie na boku** – bez sprzętu i kosztów – zmniejsza hipoksemię z **15,0% do 5,4%** (NNT 11) i ciężką hipoksemię z 4,8% do 0,7%. Przy okazji powtórzysz skalę Ramsaya, klasę Mallampatiego i rękoczyny udrażniające."
+  },
+  {
+   "id": "2026-12-23-wlosy-1-cykl-wzrostu-i-wypadanie",
+   "date": "2026-12-23",
+   "kind": "podstawy",
+   "domain": "poz",
+   "minutes": 25,
+   "long": false,
+   "lek": true,
+   "title": "Włosy, cz. 1/3: budowa mieszka, cykl wzrostu włosa i przyczyny wypadania",
+   "titleOrig": "Integrative and Mechanistic Approach to the Hair Growth Cycle and Hair Loss",
+   "why": "Zanim zrozumiesz golenie, depilację, epilację i laser, musisz wiedzieć, **jak zbudowany jest mieszek i jak rośnie włos**: opuszka, brodawka skórna, wybrzuszenie oraz fazy anagen–katagen–telogen–egzogen. Ta praca to porządkuje, a potem przechodzi przez przyczyny wypadania włosów, które spotkasz w POZ (tarczyca, ferrytyna, poród, stres, leki, chemioterapia) i rozsądną diagnostykę. Przyda się na LEK-u i przy każdej pacjentce, która mówi: „wypadają mi włosy”.",
+   "extra": "wlosy"
+  },
+  {
+   "id": "2026-12-23-wlosy-2-golenie-depilacja-wrastajace-wlosy",
+   "date": "2026-12-23",
+   "kind": "podstawy",
+   "domain": "poz",
+   "minutes": 14,
+   "long": false,
+   "lek": false,
+   "title": "Włosy, cz. 2/3: golenie, depilacja i epilacja a wrastające włosy (rzekome zapalenie mieszków brody)",
+   "titleOrig": "Pseudofolliculitis barbae; current treatment options",
+   "why": "Ta praca na przykładzie **wrastających włosów** tłumaczy, co się dzieje z włosem przy każdej metodzie usuwania: **golenie** (ścina włos przy skórze – depilacja), **kremy do depilacji** (rozpuszczają keratynę), **wosk i pęseta** (wyrywają włos z cebulką – epilacja), **elektroliza i laser** (niszczą mieszek). Dowiesz się, dlaczego włos po goleniu wrasta, jak golić się prawidłowo i jak leczyć krostki po goleniu. To częsty problem w gabinecie POZ.",
+   "extra": "wlosy"
+  },
+  {
+   "id": "2026-12-23-wlosy-3-laserowe-usuwanie-owlosienia-w-leczeniu",
+   "date": "2026-12-23",
+   "kind": "podstawy",
+   "domain": "chirurgia",
+   "minutes": 23,
+   "long": false,
+   "lek": true,
+   "title": "Włosy, cz. 3/3: laserowe usuwanie owłosienia – jak działa i kiedy leczy (torbiel pilonidalna, HS, płaty)",
+   "titleOrig": "Unconventional Uses of Laser Hair Removal: A Review",
+   "why": "Laser i IPL to dziś najskuteczniejsza **epilacja**: niszczą mieszek, celując w melaninę (**selektywna fototermoliza**). Ta praca pokazuje, że to nie tylko kosmetyka – laser zmniejsza nawroty **torbieli pilonidalnej** (ważne w chirurgii), pomaga w **HS**, rzekomym zapaleniu mieszków brody, bliznowcowym zapaleniu mieszków karku i usuwa włosy z płatów po rekonstrukcjach (jama ustna, cewka, okolica stomii, operacje afirmujące płeć).",
+   "extra": "wlosy"
   },
   {
    "id": "2026-12-22-guzki-tarczycy-wytyczne-eta",

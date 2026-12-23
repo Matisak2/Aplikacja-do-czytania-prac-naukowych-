@@ -50,6 +50,27 @@
           ]
         }
       ]
+    },
+    {
+      "id": "wlosy",
+      "icon": "💇",
+      "title": "Włosy: budowa, wzrost i usuwanie",
+      "intro": "Trzy prace: **budowa mieszka i cykl wzrostu włosa** (anagen, katagen, telogen) z przyczynami wypadania, **golenie, kremy do depilacji, wosk, pęseta, elektroliza i laser** – co robi z włosem każda metoda i dlaczego włosy wrastają, oraz **laserowe usuwanie owłosienia** w leczeniu (torbiel pilonidalna, HS, płaty rekonstrukcyjne).",
+      "groups": [
+        {
+          "title": "Budowa i wzrost",
+          "items": [
+            "2026-12-23-wlosy-1-cykl-wzrostu-i-wypadanie"
+          ]
+        },
+        {
+          "title": "Depilacja i epilacja",
+          "items": [
+            "2026-12-23-wlosy-2-golenie-depilacja-wrastajace-wlosy",
+            "2026-12-23-wlosy-3-laserowe-usuwanie-owlosienia-w-leczeniu"
+          ]
+        }
+      ]
     }
   ]
 }

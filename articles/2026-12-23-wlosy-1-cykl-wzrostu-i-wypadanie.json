@@ -1,0 +1,1230 @@
+{
+ "id": "2026-12-23-wlosy-1-cykl-wzrostu-i-wypadanie",
+ "date": "2026-12-23",
+ "kind": "podstawy",
+ "domain": "poz",
+ "extra": "wlosy",
+ "minutes": 25,
+ "minutesFull": 63,
+ "long": false,
+ "lek": true,
+ "title": "Włosy, cz. 1/3: budowa mieszka, cykl wzrostu włosa i przyczyny wypadania",
+ "titleOrig": "Integrative and Mechanistic Approach to the Hair Growth Cycle and Hair Loss",
+ "why": "Zanim zrozumiesz golenie, depilację, epilację i laser, musisz wiedzieć, **jak zbudowany jest mieszek i jak rośnie włos**: opuszka, brodawka skórna, wybrzuszenie oraz fazy anagen–katagen–telogen–egzogen. Ta praca to porządkuje, a potem przechodzi przez przyczyny wypadania włosów, które spotkasz w POZ (tarczyca, ferrytyna, poród, stres, leki, chemioterapia) i rozsądną diagnostykę. Przyda się na LEK-u i przy każdej pacjentce, która mówi: „wypadają mi włosy”.",
+ "scope": {
+  "full": true,
+  "text": "Pełne tłumaczenie całej pracy (bez bibliografii). W tekście głównym: budowa mieszka i cykl włosowy (rozdz. 1), wywiad (2.7), wnioski i tabela metod leczenia. Rozdziały 2.1–2.6 (zapalenie, hormony, stres, niedobory, sen, cytostatyki), 3.1–3.3 (masaż, minoksydyl, zioła, suplementy, światło, prostaglandyny, PRP) i 4.1–4.5 (ferrytyna, ANA, RPR, tarczyca, badania „czynnościowe”) – jako omówienia z pełnym tekstem pod przyciskiem. Rycinę 1 opisano słownie."
+ },
+ "readerNotes": [
+  "**Czasopismo**: _Journal of Clinical Medicine_ to czasopismo wydawnictwa MDPI (masowe, szybka recenzja). Praca jest przeglądem narracyjnym, a nie systematycznym: autorzy nie opisali, jak szukali i wybierali badania. Wiele cytowanych danych pochodzi z badań na myszach, szczurach lub komórkach, małych grup albo ankiet.",
+  "**Nachylenie „integracyjne”**: tytuł i część treści (zioła, suplementy markowe Nutrafol i Viviscal, profil kortyzolu w ślinie, „badanie kwasów organicznych” OAPT z medycyny funkcjonalnej) wykraczają poza medycynę opartą na dowodach. Sami autorzy przyznają, że profilu kortyzolu i OAPT **nie badano** przy wypadaniu włosów, a mimo to we wnioskach piszą, że „mogą ocenić” stres i mitochondria. W praktyce: **TSH (i fT4), ferrytyna, morfologia, ewentualnie cynk, witamina D, RPR przy wywiadzie** – a nie OAPT.",
+  "**Leczenie łysienia androgenowego** wg europejskich wytycznych (S3, Kanti i wsp., JEADV 2018): u mężczyzn finasteryd 1 mg doustnie i minoksydyl miejscowo 2% lub 5%; u kobiet minoksydyl miejscowo 2% lub 5%. Doustny minoksydyl w małej dawce jest w Polsce stosowany poza wskazaniami (lek zarejestrowany na nadciśnienie). Finasteryd jest przeciwwskazany u kobiet, które mogą zajść w ciążę (ryzyko dla płodu męskiego). Zioła, suplementy, PRP i światło – dowody słabe lub niespójne.",
+  "**Liczba 9% włosów w telogenie** jest w dolnej granicy; w podręcznikach zwykle podaje się ok. 10–15% (anagen 85–90%). Stosunek 14:1–12:1 odpowiada ok. 7–8% telogenu.",
+  "**Błędy w oryginale**: przedział ufności „2,28 razy (95% CI 1,343–1,80)” nie obejmuje wyniku; „0,1% (95% CI 0,0–0,05%)” przy biotynie – to samo; łączny odsetek ANA „30,4%” to suma odsetków dla kobiet i mężczyzn, a nie odsetek całej grupy; skrót „FE” przy witaminie D i „FMPAnA” przy minoksydylu nie są wyjaśnione; „_Morbus alba_” to w rzeczywistości _Morus alba_ (morwa biała), a „_Hottuyunia_” to _Houttuynia_; badania Tahlawy i wsp. oraz Park i wsp. są przedstawione jako „opisane wcześniej”, choć wcześniej się nie pojawiają. Tabela 1 podaje dawkę oleju z dyni 400 mg (w tekście 450 mg) i „dowody u ludzi” dla morwy białej (w tekście tylko komórki).",
+  "**Biotyna a badania**: duże dawki biotyny (suplementy „na włosy”) fałszują immunooznaczenia oparte na streptawidynie i biotynie – zwykle **fałszywie niskie TSH i troponina, fałszywie wysokie fT4/fT3**. Przed badaniem zaleca się odstawić biotynę (zwykle na 2–3 doby, zależnie od dawki).",
+  "**Jednostki**: ferrytyna w μg/l = ng/ml (wartości liczbowo te same). Próg „< 70 μg/l” to próg z badania, a nie norma; dolna granica normy w polskich laboratoriach wynosi zwykle 10–30 μg/l, a przy wypadaniu włosów często przyjmuje się, że niedobór żelaza jest prawdopodobny przy ferrytynie < 30 μg/l (nie pochodzi to z tej pracy)."
+ ],
+ "source": {
+  "authors": "Natarelli N, Gahoonia N, Sivamani RK",
+  "journal": "Journal of Clinical Medicine",
+  "year": 2023,
+  "doi": "10.3390/jcm12030893",
+  "pmid": "36769541",
+  "pmcid": "PMC9917549",
+  "citation": "Natarelli N, Gahoonia N, Sivamani RK. Integrative and Mechanistic Approach to the Hair Growth Cycle and Hair Loss. J Clin Med. 2023;12(3):893."
+ },
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Tłumaczenie na język polski całej pracy (bez bibliografii i numerów odnośników); rycinę opisano słownie; rozdziały 2.1–4.5 jako omówienia z pełnym tekstem pod przyciskiem; w tabeli 1 dodano uwagę o niezgodnościach z tekstem; oczywiste błędy (nazwy roślin, skróty) oznaczono „tak w oryginale”; dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, wskazówki praktyczne, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "1. Cykl włosowy – przegląd",
+   "en": "1. Overview of Hair Cycle"
+  },
+  {
+   "t": "p",
+   "pl": "Mieszki włosowe różnią się wielkością i kształtem w zależności od okolicy ciała, ale mają te same elementy budowy. **Łodyga włosa** (ang. _hair shaft_) powstaje z dzielących się komórek macierzy (ang. _matrix cells_) w **opuszce włosa** (ang. _hair bulb_); rozproszone między nimi melanocyty odpowiadają za kolor włosa. Różnicowanie się komórek i ich przesuwanie ku górze budują rosnącą łodygę, której **kora** (ang. _cortex_) składa się z filamentów pośrednich i białek. U podstawy mieszka leży **brodawka skórna** (ang. _dermal papilla_), która decyduje o liczbie komórek macierzy, a przez to o grubości włosa.",
+   "en": "Hair follicles differ in size and shape depending on location, although they are characterized by the same structural components. The hair shaft is produced by proliferating matrix cells found in the hair bulb, with melanocytes interspersed and responsible for pigmentation. Differentiation and upward movement contribute to the growing hair shaft, whose cortex is composed of intermediate filaments and proteins. Located at the follicle base, the dermal papilla controls the number of matrix cells and subsequently the size of hair."
+  },
+  {
+   "t": "p",
+   "pl": "Wzrost włosa to ciągły proces złożony z czterech faz: **anagen** – wzrost, **katagen** – inwolucja (zanikanie), **telogen** – spoczynek i **egzogen** – wypadanie. Każdy mieszek przechodzi cykl niezależnie od innych, w ciągu życia od dziesięciu do trzydziestu razy. Większość ludzi ma w danej chwili ok. **100 000 włosów na głowie**, a prawidłowo wypada **100–150 włosów telogenowych dziennie**. Ponieważ część włosów jest w anagenie, a inne odpoczywają albo wypadają, gęstość i całkowita liczba włosów u zdrowej osoby pozostają w miarę stałe.",
+   "en": "Hair growth occurs in a continuous process characterized by four phases: anagen, growth; catagen, regression; telogen, rest; and exogen, shedding. Individual hair follicles cycle independently, with each hair follicle undergoing ten to thirty cycles in a lifetime. While most individuals have about 100,000 scalp hairs at any time, normal shedding occurs at a rate of 100 to 150 telogen hairs per day. As some hairs reside in the anagen phase while others are resting or shedding, the density and total hair strand number remains relatively stable in healthy conditions."
+  },
+  {
+   "t": "p",
+   "pl": "**Anagen** to najdłuższa faza cyklu – na skórze głowy trwa ok. **2–8 lat**, choć wiele czynników może przyspieszyć przejście z anagenu w telogen, co ogranicza wzrost, a sprzyja spoczynkowi i w końcu wypadaniu. W anagenie mieszek wytwarza całą łodygę włosa, dlatego długość nieobcinanego włosa wprost odpowiada długości anagenu. Na przykład mieszki skóry głowy są w anagenie 2–8 lat, a mieszki brwi tylko **2–3 miesiące**. Z wiekiem anagen się skraca, przez co włosy stają się słabsze i cieńsze; maleje też odsetek mieszków w anagenie. Co ważne, **wypadanie włosów anagenowych** – z powodu przedwczesnego przerwania wzrostu albo zatrzymania anagenu po urazie (czynniku uszkadzającym) – **nigdy nie jest prawidłowe**.",
+   "en": "As the longest phase of the hair cycle, anagen lasts about two to eight years among scalp hair, although various factors can promote anagen to telogen transition, reducing growth while fostering rest and eventual shedding. Anagen is characterized by the production of an entire hair shaft from hair follicles; as such, hair length in the absence of cutting directly corresponds to anagen length. For example, whereas scalp hair follicles reside in anagen for two to eight years, eyebrow hair follicles reside in anagen for only two to three months. However, anagen phase length decreases with age, resulting in weaker and thinner hair over time. Similarly, the proportion of follicles in the anagen phase declines with age. Importantly, anagen hair shedding resulting from premature termination of anagen growth or anagen arrest secondary to insult is never normal."
+  },
+  {
+   "t": "p",
+   "pl": "**Katagen** to przejście z anagenu w telogen; trwa ok. **dwóch tygodni**. Mieszek zanika i odłącza się od brodawki skórnej – populacji komórek mezenchymalnych mieszka – a komórki nabłonka w opuszce giną na drodze apoptozy. Po katagenie brodawka przesuwa się ku górze, w stronę **wybrzuszenia** mieszka (ang. _bulge_). Jeśli w czasie katagenu brodawka nie dotrze do wybrzuszenia, cykl mieszka się kończy i włos zostaje utracony. Potem następuje **telogen** – spoczynek trwający ok. **2–3 miesięcy**. W danej chwili w telogenie jest ok. **9% włosów skóry głowy**, a na tułowiu 40–50%. Gdy stary włos odpoczywa, u podstawy mieszka zaczyna się tworzyć nowy, który w końcu wypycha stary. Jeśli jednak anagen zbyt wcześnie przechodzi w spoczynek, dochodzi do nadmiernego wypadania i przerzedzenia – to **łysienie telogenowe** (ang. _telogen effluvium_, TE). I odwrotnie: zmniejszenie odsetka mieszków w telogenie jest sposobem leczenia wypadania włosów. Wreszcie **egzogen** oznacza koniec telogenu i początek anagenu: nowy włos rośnie ku górze i wypycha stary, który ostatecznie wypada.",
+   "en": "The catagen phase represents the transition from anagen to telogen, lasting about two weeks. Throughout the catagen phase, hair follicles regress and detach from the dermal papilla, the population of mesenchymal cells in hair follicles, resulting in epithelial cell apoptosis in the bulb of the follicle. Following catagen, the dermal papilla moves upward towards the hair-follicle bulge. If the dermal papilla is unable to reach the bulge during catagen, follicle cycling terminates resulting in loss of hair. The telogen resting phase follows, lasting about two to three months. At any time, about 9% of total scalp hair resides in the telogen phase, in comparison to 40–50% of total hair on the trunk. While old hair is resting, new hair begins to develop at the base of the hair follicle, eventually pushing old hair out. However, if anagen enters the resting phase prematurely, excessive shedding and thinning can occur, known as telogen effluvium (TE). Conversely, reducing the percent of hair follicles residing in the telogen phase manages hair loss. Lastly, exogen describes the termination of telogen and the initiation of anagen. During this period, newly developing hair continues to grow upward, pushing the old hair out, resulting in its ultimate shedding."
+  },
+  {
+   "t": "p",
+   "pl": "Rycina 1 (w oryginale) przedstawia cykl wzrostu włosa – równowagę między anagenem a telogenem – oraz czynniki, które przesuwają ją w jedną lub drugą stronę (czynniki z rozdziałów 2 i 3).",
+   "en": "Figure 1 shows a hair growth cycle depiction of the balance between anagen and telogen along with the factors that may influence the hair growth cycle."
+  },
+  {
+   "t": "h3",
+   "pl": "1.1. Równowaga anagen–telogen",
+   "en": "1.1. Anagen and Telogen Balance"
+  },
+  {
+   "t": "p",
+   "pl": "U zdrowych osób stosunek włosów anagenowych do telogenowych wynosi ok. **14:1–12:1**. W różnych postaciach łysienia (ang. _alopecia_) stosunek ten maleje, a włosy wypadają ponad prawidłowe 100–150 dziennie.",
+   "en": "The anagen to telogen ratio among healthy subjects is approximately 14:1 to 12:1 among healthy subjects. However, various subtypes of alopecia are characteristic of decreased anagen to telogen ratios and subsequent hair shedding above the normal rate of 100–150 strands daily."
+  },
+  {
+   "t": "p",
+   "pl": "Łysienie dzieli się na **bliznowaciejące** (ang. _cicatricial alopecia_) i **niebliznowaciejące** – m.in. łysienie plackowate (ang. _alopecia areata_, AA), łysienie androgenowe (ang. _androgenetic alopecia_, AnA) i łysienie telogenowe (TE). Łysienie plackowate to okrągłe łyse ogniska, które mogą się zlewać; łysienie androgenowe to łysienie typu męskiego i żeńskiego, w którym fazy anagenu stopniowo się skracają. W badaniu opisowym obejmującym 1232 pacjentów zgłaszających się do poradni przez 25 miesięcy najczęstsze było łysienie rozlane (71,35%); łysienie androgenowe miało 14,3% pacjentów, a plackowate 11,8%.",
+   "en": "The causes of alopecia can be categorized as scarring, such as cicatricial alopecia, and non-scarring, including alopecia areata (AA), androgenetic alopecia (AnA), and TE. Alopecia areata is characterized by circular bald patches that may or may not overlap, whereas AnA refers to male- and female-pattern hair loss, characterized by the progressive shortening of anagen cycles. A descriptive study of alopecia patterns among 1232 patients presenting to a clinic over the course of 25 months found diffuse alopecia to be the most prevalent form of hair loss (71.35%). A total of 14.3% of patients presented with AnA, in comparison to 11.8% with AA."
+  },
+  {
+   "t": "p",
+   "pl": "W łysieniu plackowatym stosunek anagen:telogen wynosi ok. **6:4 albo 5:5**, a czasem mieszków w telogenie jest więcej niż w anagenie. W łysieniu androgenowym stosunek spada do ok. **5:1**, a w telogenowym do **8:1**. Łysienie jest więc w istocie zaburzeniem równowagi między anagenem a telogenem. Wiele czynników nasila przejście z anagenu w telogen i sprzyja wypadaniu włosów; inne czynniki i metody leczenia nasilają przejście z telogenu w anagen i pobudzają wzrost.",
+   "en": "AA is characterized by an anagen to telogen ratio of approximately 6:4 or 5:5, and in some cases the proportion of hair follicles in telogen can exceed that of anagen. The anagen to telogen ratio decreases to approximately 5:1 in AnA and 8:1 in TE. Thus, alopecia is fundamentally characterized by an imbalance of anagen and telogen. Importantly, a variety of factors can increase anagen to telogen transition, fostering hair loss. Conversely, factors and treatments can increase telogen to anagen transition, prompting hair growth."
+  },
+  {
+   "t": "h",
+   "pl": "2. Czynniki nasilające przejście z anagenu w telogen i wypadanie włosów",
+   "en": "2. Factors Increasing Anagen to Telogen Transition and Hair Loss"
+  },
+  {
+   "t": "p",
+   "pl": "Ponieważ przejście z anagenu w telogen nasila wiele czynników, u pacjenta skarżącego się ogólnie na niebliznowaciejące łysienie trzeba wziąć pod uwagę wszystkie możliwe przyczyny. Dokładny wywiad jest kluczowy, by znaleźć pierwotne przyczyny łysienia i dobrać leczenie do konkretnego przypadku.",
+   "en": "As a variety of factors increase the transition from anagen to telogen, it is essential to consider all possible contributing factors when presented with a general complaint of non-scarring alopecia. Obtaining a thorough history is crucial to consider the root causes of alopecia and optimize therapeutic approaches for individual cases."
+  },
+  {
+   "t": "more",
+   "title": "2.1. Zapalenie",
+   "sum": "Zapalenie nasila przejście z anagenu w telogen i towarzyszy łysieniu ze stresu, plackowatemu (AA) i androgenowemu (AnA); przewlekłe choroby zapalne mogą wywołać łysienie telogenowe.\n\nW łysieniu androgenowym typu męskiego (MPAnA): w badaniu z 1975 r. limfocyty i histiocyty w ok. połowie z 347 wycinków, nacieki z komórek tucznych w 40%; w innym badaniu umiarkowane/ciężkie zapalenie w 36% ze 106 wycinków vs 9,1% w kontroli, a u 412 pacjentów z MPAnA i FPAnA – 36,8% vs 9,1%. W 2011 r. u 52 kobiet z FPAnA limfocytowe zapalenie skierowane przeciw nabłonkowi wybrzuszenia. Płyn przeciwbakteryjny i przeciwgrzybiczy zmniejszał liczbę aktywowanych limfocytów T – zapalenie może być celem leczenia.\n\nU myszy w stresie: makrofagi wokół mieszków i aktywne komórki tuczne; **substancja P** odtwarzała zahamowanie wzrostu włosów u myszy bez stresu, a we wczesnym AA przybywało włókien z substancją P, która nasilała degranulację komórek tucznych i przyspieszała katagen.\n\nU ludzi z AA (anagen:telogen 6:4–5:5 zamiast 12:1): wyższe IgE (2012), silniejszy naciek (jednojądrowe, eozynofile, CD3+, CD8+) w postaci rozlanej, korelujący z IgE; w 2013 r. naciek eozynofilowy u 40% pacjentów, związany z IgE i zapaleniem okołonaczyniowym i okołomieszkowym.",
+   "min": 3,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "2.1. Zapalenie",
+     "en": "2.1. Inflammation"
+    },
+    {
+     "t": "p",
+     "pl": "Zapalenie nasila przejście z anagenu w telogen i wiąże się z postępem łysienia. Uważa się, że pośredniczy w wielu postaciach wypadania włosów: w wypadaniu wywołanym stresem, w łysieniu plackowatym (AA) oraz w łysieniu typu męskiego i żeńskiego, czyli androgenowym (AnA). W każdej z tych postaci stosunek anagen:telogen jest obniżony (rozdział 1.1). Ponadto przewlekłe układowe choroby zapalne mogą wywołać łysienie telogenowe, w którym anagen przedwcześnie przechodzi w telogen.",
+     "en": "Inflammation fosters anagen to telogen transition and has been associated with the progression of alopecia. Inflammation has been suggested to mediate a variety of hair loss subtypes, including stress-induced hair loss, alopecia areata (AA), and male- and female-pattern hair loss, also known as androgenic alopecia (AnA). Each of these alopecia subtypes are associated with a decreased anagen to telogen ratio, as described in Section 1.1. In addition, chronic, systemic inflammatory disorders can cause TE, characterized by premature progression from anagen to telogen."
+    },
+    {
+     "t": "p",
+     "pl": "W badaniu z 1975 r. w ok. połowie z 347 wycinków od pacjentów z łysieniem androgenowym typu męskiego (ang. _male-pattern androgenetic alopecia_, MPAnA) stwierdzono limfocyty i histiocyty – wykładniki przewlekłego zapalenia; w 40% wycinków był wyraźny okołonaczyniowy naciek z komórek tucznych. Podobnie inne badanie wykazało umiarkowane lub ciężkie zapalenie z naciekami limfocytarno-histiocytarnymi w 36% ze 106 wycinków od pacjentów z MPAnA wobec 9,1% wycinków kontrolnych. W osobnym badaniu ten sam autor stwierdził umiarkowane lub ciężkie zapalenie okołomieszkowe w 36,8% wycinków od 412 pacjentów z MPAnA i łysieniem androgenowym typu żeńskiego (ang. _female-pattern androgenetic alopecia_, FPAnA) wobec 9,1% wycinków kontrolnych. W 2011 r. w biopsjach skóry głowy 52 pacjentek z FPAnA w wielu przypadkach stwierdzono limfocytowe zapalenie mieszków skierowane przeciw nabłonkowi wybrzuszenia. Badania te pokazują związek przewlekłego nacieku zapalnego z łysieniem androgenowym i sugerują, że zapalenie może częściowo odpowiadać za patofizjologię i nasilać przejście z anagenu w telogen. Ponadto u pacjentów z MPAnA płyn ze środkami przeciwbakteryjnymi i przeciwgrzybiczymi zmniejszał w trakcie leczenia liczbę aktywowanych limfocytów T, co wskazuje zapalenie jako cel leczenia.",
+     "en": "A 1975 study observed lymphocytes and histiocytes, markers of chronic inflammation, in approximately half of 347 tissue specimens collected from patients with male-pattern androgenetic alopecia (MPAnA). Furthermore, significant perivascular infiltration of mast cells was observed in 40% of specimens. Similarly, a study found moderate to severe inflammation with lymphocytic and histiocytic infiltrates in 36% of 106 biopsy specimens from patients with MPAnA, compared to 9.1% of control specimens. In a separate study, the same author observed 36.8% of specimens from 412 MPAnA and female-pattern androgenetic alopecia (FPAnA) patients depicting moderate or severe perifollicular inflammation, compared to 9.1% of control specimens. Similarly, in 2011 authors conducted scalp biopsies with 52 FPAnA patients and observed lymphocytic folliculitis targeting bulge epithelium in many cases. These studies describe the association between chronic inflammatory cell infiltrate and AnA, suggesting inflammation may partially mediate pathophysiology and contribute to increased anagen to telogen transition. Furthermore, lotion application consisting of antimicrobial and antifungal agents were found to decrease the number of activated T cells over the course of treatment among patients with MPAnA, highlighting inflammation as a therapeutic target."
+    },
+    {
+     "t": "p",
+     "pl": "Badanie na myszach wykazało, że wypadanie włosów wywołane stresem może zależeć od procesów zapalnych w otoczeniu mieszka. U zestresowanych myszy autorzy stwierdzili skupiska makrofagów wokół mieszków i nadmierną aktywację komórek tucznych, co sugeruje udział procesów zapalnych i immunologicznych. Ponadto zahamowanie wzrostu włosów jak przy stresie dało się odtworzyć u niezestresowanych myszy za pomocą **substancji P**, która działa prozapalnie na komórki odpornościowe i nabłonkowe. W innym badaniu na myszach we wczesnym okresie łysienia plackowatego w skórze przybywało włókien nerwowych zawierających substancję P, a nałożenie substancji P na skórę znacząco nasilało degranulację komórek tucznych i przyspieszało katagen. Sugeruje to, że zapalenie pośredniczy zarówno w wypadaniu włosów wywołanym stresem, jak i w łysieniu plackowatym, a prozapalna substancja P jest ważnym regulatorem.",
+     "en": "In addition, a mouse study found that inflammatory events in the hair follicle environment may mediate stress-induced hair loss. Authors observed perifollicular macrophage cluster and excessive mast cell activation in the hair follicle environment of stressed mice, suggesting inflammatory and immunological events of the stressed mouse may contribute to stress-induced hair loss. In addition, the authors found that stress-related hair growth inhibition can be replicated by substance P, which exhibits proinflammatory effects in immune and epithelial cells in non-stressed mice. Similarly, another murine study found an increased number of substance P-immunoreactive nerve fibers in the skin during the early stages of AA, and substance P cutaneous application led to a significant increase in mast cell degranulation and accelerated catagen. These studies suggest that inflammation may mediate both stress-induced hair loss and AA, with proinflammatory substance P as an important regulator."
+    },
+    {
+     "t": "p",
+     "pl": "Oprócz badań na myszach także badania u ludzi opisują zapalenie w łysieniu plackowatym, w którym stosunek anagen:telogen wynosi 6:4 lub 5:5 (prawidłowo 12:1). W badaniu z 2012 r. pacjenci z rozlaną lub ogniskową postacią AA mieli wyższe stężenie IgE w surowicy. W biopsjach z postaci rozlanej naciek wokół opuszek z komórek jednojądrowych, eozynofili oraz limfocytów T CD3+ i CD8+ był silniejszy niż w postaci ogniskowej, a stężenie IgE dodatnio korelowało z nasileniem nacieku. Badanie z 2013 r. wykazało we wczesnych zmianach AA naciek zapalny w skórze właściwej i uszkodzenie nabłonka lejka mieszka (ang. _infundibulum_). U 40% pacjentów był naciek z eozynofili, który dodatnio korelował z podwyższonym IgE w surowicy, nasilonym okołonaczyniowym zapaleniem limfocytowym w górnej warstwie skóry właściwej i naciekiem okołomieszkowym.",
+     "en": "In addition to murine studies, human studies have described inflammation associated with AA, which is associated with a decreased anagen to telogen ratio of 6:4 or 5:5, compared to the normal ratio of 12:1. A 2012 study described greater serum immunoglobulin (Ig)E levels among patients with diffuse or patchy AA. Compared to patchy AA biopsies, diffuse biopsies depicted more intense mononuclear, eosinophil, CD3+, and CD8+ T cell infiltration around hair bulbs, and IgE levels positively correlated with infiltration intensity. A 2013 study observed dermal inflammatory infiltration and epithelial cell damage of the hair follicle infundibulum in early AA lesions. A total of 40% of patients showed eosinophilic infiltration, which was positively correlated with elevated serum IgE levels, severe perivascular lymphocytic inflammation in the upper dermis, and peri-follicular infiltration."
+    },
+    {
+     "t": "p",
+     "pl": "Badania te łączą naciek zapalny i włóknienie z postaciami łysienia, w których stosunek anagen:telogen jest obniżony. Zapalenie jest ważnym czynnikiem przejścia z anagenu w telogen.",
+     "en": "These studies effectively associate inflammatory infiltrate and fibrosis with alopecia conditions characterized with a decreased anagen to telogen ratio. Inflammation is an important factor mediating anagen to telogen transition."
+    }
+   ]
+  },
+  {
+   "t": "more",
+   "title": "2.2. Hormony: tarczyca, DHT, estrogeny i testosteron",
+   "sum": "**Tarczyca**: niedoczynność i nadczynność dają odwracalne, rozlane wypadanie włosów (łysienie telogenowe); może to być jedyny objaw. W badaniu z lat 2007–2009 zaburzenia tarczycy (wg TSH) najczęściej w AA i łysieniu rozlanym w wieku 0–20 i 21–40 lat, a w AA i AnA po 40. roku życia; związek silniejszy z wiekiem. U myszy brak receptorów hormonów tarczycy upośledza wzrost włosów i uruchamianie komórek macierzystych z wybrzuszenia, a nadmiar hormonów je wyczerpuje. **TSH i tyroksyna – w standardowej diagnostyce łysienia niebliznowaciejącego.**\n\n**DHT** powstaje z testosteronu dzięki 5-alfa-reduktazie typu 2, nie przechodzi w estrogen; w mieszkach skóry głowy powoduje miniaturyzację – skraca anagen i wydłuża telogen. U myszy skutki DHT częściowo odwracał bikalutamid. **Finasteryd** (inhibitor 5-alfa-reduktazy): w dwóch rocznych badaniach (1553 mężczyzn) u 99% zahamowanie lub odwrócenie wypadania, istotny wzrost liczby włosów vs placebo (p < 0,001); rzadko zaburzenia seksualne i spadek libido. Oznaczanie DHT w surowicy ma wątpliwą wartość: w badaniu z 2014 r. (19 kobiet i 9 mężczyzn z AnA, 17 kobiet i 4 mężczyzn zdrowych) brak różnicy i korelacji z postępem; w innym (178 z MPAnA, 61 zdrowych) DHT wyższe, ale bez związku z nasileniem. Decyduje raczej wrażliwość mieszków na DHT.\n\n**Estrogeny**: w ciąży włosy rosną i grubieją, po porodzie spadek hormonów daje poporodowe łysienie telogenowe, w menopauzie – FPAnA; linia czołowa kobiet ma więcej aromatazy. Liczy się raczej **stosunek estrogenów do testosteronu**: u 20 kobiet z FPAnA (vs 9 zdrowych) androgeny prawidłowe, ale niższe stosunki estradiol/wolny testosteron i estradiol/DHEAS. Opis przypadku: odrost włosów u osoby w tranzycji leczonej estradiolem, estronem, minoksydylem i spironolaktonem (nie da się ocenić samego estrogenu). Tabletki z chlormadynonem i z progestagenem: ustąpienie łysienia u 86% i 91%. Potrzeba większych badań.",
+   "min": 7,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "2.2. Hormony",
+     "en": "2.2. Hormones"
+    },
+    {
+     "t": "p",
+     "pl": "Na cykl włosowy i wzrost włosów wpływa wiele hormonów, m.in. hormony tarczycy, dihydrotestosteron (DHT), estrogeny i testosteron.",
+     "en": "A variety of hormones have been shown to impact the hair cycle and mediate hair growth, including thyroid hormones, dihydrotestosterone (DHT), estrogen and testosterone."
+    },
+    {
+     "t": "h3",
+     "pl": "2.2.1. Hormony tarczycy",
+     "en": "2.2.1. Thyroid Hormone"
+    },
+    {
+     "t": "p",
+     "pl": "Zarówno **niedoczynność, jak i nadczynność tarczycy** mogą wywołać odwracalne, rozlane wypadanie włosów i przyspieszyć przejście z anagenu w telogen, prowadząc do łysienia telogenowego. Rozlane wypadanie włosów może być nawet **jedynym objawem** zaburzeń czynności tarczycy. W badaniu z 2013 r. oceniono rodzaje łysienia związane z zaburzeniami tarczycy u wszystkich pacjentów zgłaszających się do poradni od grudnia 2007 r. do grudnia 2009 r. Zaburzenia czynności tarczycy (oceniane wg zakresu referencyjnego TSH) występowały najczęściej u pacjentów z AA i łysieniem rozlanym w wieku 0–20 i 21–40 lat oraz u pacjentów z AA i AnA w wieku 40 lat i więcej. Związek zaburzeń tarczycy z łysieniem był tym silniejszy, im starsi byli pacjenci.",
+     "en": "Hypo- and hyperthyroidism can cause reversible, diffuse hair loss and can promote premature transition from anagen to telogen, potentially resulting in telogen effluvium. In fact, diffuse hair loss may be the only presenting sign of thyroid dysfunction. A study published in 2013 assessed alopecia patterns related to thyroid dysfunction among all patients presenting to a clinic from December 2007 to December 2009. Thyroid dysfunction, based on a thyroid-stimulating hormone reference range, was observed most frequently in AA and diffuse alopecia patients among those aged 0–20 and 21–40 years, and in AA and AnA patients among those 40 years and older. A greater association between thyroid dysfunction and alopecia was observed with increasing age."
+    },
+    {
+     "t": "p",
+     "pl": "Opisano mechanizmy tego zjawiska. Usunięcie jądrowych receptorów hormonów tarczycy u myszy upośledza proliferację naskórka i wzrost włosów. W badaniu z 2015 r. myszy z niedoborem receptorów hormonów tarczycy miały więcej komórek zatrzymujących znacznik (ang. _label-retaining cells_) w wybrzuszeniu – niszy komórek macierzystych mieszka – czyli komórki macierzyste słabiej się aktywowały i gromadziły w wybrzuszeniu. Autorzy wnioskują, że sygnał od hormonów tarczycy jest potrzebny do prawidłowego uruchamiania komórek macierzystych z wybrzuszenia, a jego zaburzenie może odpowiadać za wypadanie włosów przy niedoborze tych hormonów. Z kolei długotrwałe pobudzanie hormonami tarczycy przyspiesza różnicowanie komórek progenitorowych i w efekcie wyczerpuje komórki macierzyste. Zarówno niedobór, jak i nadmiar hormonów tarczycy mogą więc nasilać przejście z anagenu w telogen i wypadanie włosów. **TSH i tyroksyna powinny wchodzić w standardową diagnostykę łysienia niebliznowaciejącego.**",
+     "en": "The mechanisms of aberrant thyroid hormone levels and hair loss have been described. The deletion of murine thyroid hormone nuclear receptors has been shown to impair epidermal proliferation and hair growth. In addition, a 2015 study found that mice with deficient thyroid hormone receptors had increased label-retaining cells in the bulges, the hair follicle stem cell niche, resulting in reduced activation of stem cells and accumulation in bulges. Authors concluded that thyroid hormone signaling is necessary for proper mobilization of stem cells from the hair bulge, and improper stem cell signaling may mediate hair loss associated with thyroid hormone deficiencies. In addition, prolonged thyroid hormone stimulation has been shown to promote progenitor cell differentiation and subsequent stem cell depletion. As such, both deficient and excessive levels of thyroid hormones can contribute to anagen to telogen transition and hair loss. Thyroid-stimulating hormones (TSH) and thyroxine levels should be obtained as part of a standard work-up for non-scarring alopecia."
+    },
+    {
+     "t": "h3",
+     "pl": "2.2.2. Dihydrotestosteron",
+     "en": "2.2.2. Dihydrotestosterone"
+    },
+    {
+     "t": "p",
+     "pl": "**Dihydrotestosteron (DHT)** to androgen steroidowy powstający z testosteronu w tkankach docelowych dzięki **5-alfa-reduktazie typu 2**. Androgeny powiększają mieszki w okolicach androgenozależnych, ale w późniejszym życiu mogą powodować **miniaturyzację mieszków skóry głowy** i przyczyniać się do AnA. DHT jest „czystym” androgenem – nie może zostać przekształcony w estrogen. Oprócz udziału w rozwoju płciowym mężczyzn DHT sprzyja łysieniu typu męskiego i bierze udział w patofizjologii MPAnA. Po związaniu z receptorami androgenowymi w mieszku skraca anagen i wydłuża telogen, co nasila apoptozę komórek włosa, a więc wypadanie włosów. W badaniu na myszach DHT u samców powodował przedwczesną inwolucję włosów, ich miniaturyzację, spadek gęstości i zmiany budowy, częściowo odwracane przez antagonistę receptora androgenowego – bikalutamid.",
+     "en": "Dihydrotestosterone (DHT) is an androgenic steroid hormone produced via the action of 5-alpha-reductase type 2, which converts testosterone to DHT at target tissues. While androgens increase hair follicle size in androgen-dependent locations, they can result in miniaturization of scalp follicles later in life and contribute to AnA. DHT is a pure androgen, as it cannot be converted to estrogen. In addition to the sexual development of males, DHT promotes male-pattern hair loss and is implicated in MPAnA pathophysiology. Upon binding to androgen receptors in the hair follicle, DHT promotes the shortening of the anagen phase and elongation of the telogen phase, resulting in enhanced apoptosis of hair cells and thus hair loss. A mouse-model study found that DHT promoted premature hair regression, hair miniaturization, loss of hair density, and altered hair morphology in male mice, with partial reversal with an androgen receptor antagonist, bicalutamide."
+    },
+    {
+     "t": "p",
+     "pl": "Nic dziwnego, że mężczyźni z MPAnA mogą mieć genetycznie większą aktywność 5-alfa-reduktazy i receptorów androgenowych w mieszkach; osoby z niedoborem 5-alfa-reduktazy rzadziej chorują na MPAnA. Rola DHT uzasadnia stosowanie doustnych **inhibitorów 5-alfa-reduktazy, np. finasterydu**. W dwóch rocznych badaniach obejmujących 1553 mężczyzn z łysieniem typu męskiego u 99% badanych finasteryd doustny spowolnił postęp albo odwrócił wypadanie włosów; liczba włosów wzrosła klinicznie istotnie w porównaniu z placebo (p < 0,001). Ponieważ jednak DHT jest androgenem, leczenie inhibitorami 5-alfa-reduktazy i obniżenie DHT rzadko powodują **zaburzenia seksualne i spadek libido**.",
+     "en": "Unsurprisingly, men with MPAnA may be genetically predisposed to greater levels of 5-alpha-reductase and hair follicle androgen receptor activity. In addition, those with 5-alpha-reductase enzyme deficiencies are less likely to develop MPAnA. The role of DHT in the promotion of transition to telogen and MPAnA pathophysiology justifies the use of oral 5-alpha-reductase inhibitors, such as finasteride, in the management of hair loss. Two one-year trials encompassing 1553 men with male-pattern hair loss found 99% of subjects to show decreased progression or the reversal of hair loss with oral finasteride. In addition, authors observed clinically significant increases in hair count with oral finasteride treatment compared to placebo (p < 0.001). However, as DHT is an androgen, treatment with 5-alpha-reductase inhibitors and a reduction in DHT levels has the rare side effects of sexual dysfunction and diminished libido."
+    },
+    {
+     "t": "p",
+     "pl": "Przydatność oznaczania DHT w surowicy w rutynowej diagnostyce wypadania włosów jest jednak dyskusyjna. W badaniu z 2014 r. oznaczono DHT u 19 kobiet i 9 mężczyzn z AnA oraz u 17 zdrowych kobiet i 4 zdrowych mężczyzn bez wypadania włosów. Pacjenci z AnA, zgodnie z oczekiwaniami, mieli podwyższone DHT, ale podwyższone stężenia stwierdzono też w grupie kontrolnej i różnica między grupami nie była istotna statystycznie. Autorzy nie znaleźli też korelacji stężenia DHT z postępem łysienia, choć ograniczeniem była mała liczebność grupy. Wnioskowali, że o wypadaniu włosów związanym z DHT decyduje raczej genetycznie uwarunkowana wrażliwość mieszków na DHT niż jego stężenie w surowicy. Wynikom tym przeczy inne badanie (178 pacjentów z MPAnA i 61 zdrowych osób), w którym DHT było istotnie wyższe u pacjentów z MPAnA; podobnie jak w poprzednim badaniu nie było jednak różnic w stężeniach androgenów zależnie od nasilenia łysienia.",
+     "en": "Interestingly, however, the usefulness of collecting serum DHT levels in a routine hair loss work-up has been debated. A 2014 study analyzed serum DHT concentrations among 19 women and 9 men with AnA, in addition to 17 healthy women and 4 healthy men without hair loss. Although increased serum DHT concentrations were observed in patients with AnA, as expected, increased serum DHT concentrations were also observed in the control group with no statistically significant difference between groups. In addition, the authors found no correlation between DHT concentrations and the progression of alopecia, although the study is limited by a small sample size. The authors concluded that rather than serum DHT concentration, the genetically determined sensitivity of hair follicles to DHT may mediate DHT-associated hair loss. However, these results are conflicting with another study including 178 patients with MPAnA and 61 healthy controls, which found a significantly greater level of DHT in MPAnA patients than normal controls. Yet, similarly to the prior study, authors found no significant difference in serum androgen levels based on hair loss severity."
+    },
+    {
+     "t": "p",
+     "pl": "Podsumowując: rutynowe oznaczanie DHT u pacjentów z wypadaniem włosów ma wątpliwą wartość. Trzeba jednak rozumieć rolę DHT w patofizjologii, bo enzym przekształcający testosteron w DHT – 5-alfa-reduktaza – jest skutecznym celem leczenia MPAnA.",
+     "en": "In conclusion, there is questionable utility for routine serum DHT testing for patients with hair loss. However, it is necessary to understand the role of DHT in the pathophysiology of hair loss, as the enzyme converting testosterone to DHT, 5-alpha-reductase, is an effective therapeutic target for MPAnA."
+    },
+    {
+     "t": "h3",
+     "pl": "2.2.3. Stosunek estrogenów do testosteronu",
+     "en": "2.2.3. Estrogen to Testosterone Ratio"
+    },
+    {
+     "t": "p",
+     "pl": "Wiele badań oceniało osobno wpływ testosteronu i estrogenów na włosy, w tym długość anagenu. O ile przekształcanie testosteronu w DHT może nasilać wypadanie włosów, o tyle estrogenom przypisuje się działanie ochronne – na podstawie zmian włosów w ciąży, po porodzie i w menopauzie, czyli w okresach różnych stężeń estrogenów. W **ciąży** (wysokie estrogeny) włosy rosną, grubieją i mniej wypadają; przypisuje się to estrogenom, choć mogą się do tego przyczyniać też inne zmiany ciążowe: wzrost hCG, progesteronu, prolaktyny, czynników wzrostu i cytokin. Z kolei spadek estrogenów i progesteronu po porodzie wiąże się z **poporodowym łysieniem telogenowym**. Niedobór estrogenów w **menopauzie** wiąże się z FPAnA – spadkiem gęstości i grubości włosów oraz skróceniem anagenu. Ochronną rolę estrogenów potwierdza też to, że czołowa linia włosów u kobiet, zwykle oszczędzona w FPAnA, ma względnie więcej **aromatazy** – enzymu przekształcającego androgeny w estrogeny.",
+     "en": "Numerous studies have assessed the effects of testosterone and estrogen in isolation on hair parameters, including anagen phase length. While testosterone conversion to DHT can promote hair loss, estrogen has been postulated to have protective effects against hair loss based on differential observations of hair parameters throughout pregnancy, postpartum, and menopause, each characterized by estrogen concentration differences. In pregnancy, characterized by high levels of estrogen, hair growth, and hair diameter increases while the hair shedding decreases. These observations have been attributed to estrogen, although other pregnancy-related changes, such as increases in human chorionic gonadotropin, progesterone, prolactin, growth factors, and cytokines, may additionally contribute. In contrast, a decrease in estrogen and progesterone following delivery is associated with postpartum TE. Furthermore, estrogen depletion characteristic of menopause is associated with FPAnA, with decreased hair density and diameter, and decreased anagen phase length. The protective role of estrogen in hair loss is further supported by the observation that the frontal hairline of women, often spared in FPAnA, depicts a relatively increased level of aromatase, the enzyme responsible for the conversion of androgens to estrogen."
+    },
+    {
+     "t": "p",
+     "pl": "Badania sugerują jednak, że do FPAnA przyczynia się raczej **obniżony stosunek estrogenów do testosteronu** niż bezwzględne stężenie któregoś z hormonów. U 20 kobiet przed menopauzą z FPAnA i 9 zdrowych kobiet oznaczono LH, FSH, estradiol, wolny i całkowity testosteron, SHBG i DHEAS. Bezwzględne stężenia androgenów były prawidłowe w obu grupach, ale pacjentki z FPAnA miały obniżone stosunki estradiolu do wolnego testosteronu i estradiolu do DHEAS. Autorzy wnioskowali, że stosunek estradiolu do wolnego testosteronu może się przyczyniać do FPAnA.",
+     "en": "However, rather than serum values in isolation, research has suggested that a decreased estrogen to testosterone ratio, rather than absolute values of either hormone, may instead contribute to FPAnA. Serum levels of luteinizing hormone (LH), follicle-stimulating hormone (FSH), estradiol, free and total testosterone, sex hormone binding globulin (SHBG) and dehydroepiandrosterone sulfate (DHEAS) were studied among 20 premenopausal women with FPAnA and 9 healthy controls. Absolute values of androgens were normal in both groups, although the patients with FPAnA depicted reduced estradiol to free testosterone and estradiol to DHEAS ratios. The authors therefore concluded that the estradiol to free testosterone ratio may contribute to FPAnA."
+    },
+    {
+     "t": "p",
+     "pl": "Skuteczną strategią leczenia może więc być zwiększenie stosunku estrogenów do testosteronu, a nie samego stężenia estrogenów. Estrogenową terapię zastępczą oceniano w łysieniu u kobiet i mężczyzn. Opis przypadku przedstawia znaczny odrost włosów u osoby z AnA przed tranzycją z płci męskiej na żeńską, leczonej estradiolem i roztworem estronu; jednoczesne stosowanie minoksydylu nie pozwala jednak na bezpośrednie wnioski o skuteczności estrogenów. Pacjentka otrzymywała też antyandrogenny spironolakton (Aldactone), więc odrost mógł wynikać ze zwiększonego stosunku aktywności estrogenów do testosteronu.",
+     "en": "Thus, rather than increasing the absolute values of estrogen, deliberately increasing the estrogen to testosterone ratio may be an effective therapeutic strategy. Estrogen replacement therapy has been assessed for the management of alopecia, both in female and male patients. A case report depicted extensive hair regrowth in a male-to-female transition candidate with AnA treated with estradiol supplementation and estrone solution, although simultaneous treatment with minoxidil inhibits the ability to make direct conclusions of the efficacy of estrogen replacement. However, the patient was also treated with anti-androgenic Aldactone (spironolactone), so it is possible extensive hair regrowth occurred due to increased estrogen to testosterone activity."
+    },
+    {
+     "t": "p",
+     "pl": "W innym badaniu porównano dwie tabletki antykoncepcyjne – jedną z antyandrogennym octanem chlormadynonu i syntetycznym estrogenem, drugą z syntetycznym progestagenem i syntetycznym estrogenem – pod kątem trądziku; autorzy podali też odsetki ustąpienia łysienia: 86% i 91% odpowiednio. Sugeruje to, że działanie antyandrogenne połączone z estrogenem, czyli zwiększony stosunek aktywności estrogenów do testosteronu, może być tak samo skuteczne jak połączenie estrogenu z progestagenem.",
+     "en": "In addition, a study compared the efficacy of two oral contraceptives, one containing antiandrogenic chlormadinone acetate with synthetic estrogen and another containing synthetic progestin with synthetic estrogen, on acne parameters; the authors also reported resolution rates of alopecia. Alopecia resolution rates were 86% and 91% among those receiving chlormadinone/synthetic estrogen and synthetic progestin/synthetic estrogen, respectively. This suggests anti-androgenic activity coupled with estrogen replacement, and thus an increased estrogen to testosterone activity ratio may be as effective as an estrogen and progestin replacement for the resolution of alopecia."
+    },
+    {
+     "t": "p",
+     "pl": "Potrzeba większych, kontrolowanych badań leczenia ukierunkowanego na stosunek estrogenów do testosteronu. Dotychczasowe doniesienia sugerują jednak, że stosunek ten może mieć większe znaczenie niż bezwzględne stężenia hormonów, co może tłumaczyć, dlaczego stężenia hormonów płciowych często nie korelują z objawami łysienia.",
+     "en": "Ultimately, larger, controlled studies are necessary to assess the efficacy of therapy specifically targeting the estrogen to testosterone ratio. However, prior reports suggest the estrogen to testosterone ratio may be of more value than the absolute values of either hormone, which may further explain why sex hormone concentrations often fail to correlate with reported alopecia symptoms."
+    }
+   ]
+  },
+  {
+   "t": "more",
+   "title": "2.3. Stres i kortyzol",
+   "sum": "W badaniu z 1998 r. (25 kobiet z wypadaniem włosów vs 25 zdrowych, skala SRRS) wysoki stres zgłosiły 22 vs 10 kobiet – iloraz szans 11 (mała grupa, błąd przypominania). Stres nasila przejście w telogen i łysienie telogenowe; **kortyzol** jest podwyższony u mężczyzn i kobiet z AnA i uszkadza proteoglikany mieszka (wersykan chroni przed apoptozą, dekoryna indukuje anagen).\n\n**Ketokonazol 2%** (lek przeciwgrzybiczy hamujący kortyzol): szampon u 39 pacjentów z MPAnA zwiększał gęstość włosów i odsetek mieszków w anagenie, sam i z minoksydylem; płyn u 6 pacjentów dał odrost, a po odstawieniu u jednego włosy znów wypadały po 3 miesiącach. W FPAnA (2019) vs minoksydyl 2%: minoksydyl działał od 4. miesiąca, ketokonazol dopiero w 6.; działania niepożądane 55% vs 10%, zadowolenie podobne. Stres bywa przyczyną i skutkiem wypadania włosów (błędne koło).",
+   "min": 3,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "2.3. Stres",
+     "en": "2.3. Stress"
+    },
+    {
+     "t": "p",
+     "pl": "Związek stresu z wypadaniem włosów jest dobrze udokumentowany. Jak wspomniano, Arck i wsp. sugerowali, że w wypadaniu włosów wywołanym stresem pośredniczą szlaki zapalne zależne od substancji P. W badaniu kliniczno-kontrolnym z 1998 r. za pomocą skali SRRS (ang. _Social Readjustment Rating Scale_) porównano poziom stresu u 25 kobiet z niedawnym wypadaniem włosów i 25 zdrowych kobiet. Wysoki stres zgłosiły 22 kobiety z niewyjaśnionym wypadaniem włosów wobec 10 z grupy kontrolnej, co dało iloraz szans 11; autorzy wnioskowali, że kobiety w silnym stresie mają 11 razy większą szansę na wypadanie włosów. Badanie ogranicza mała liczebność i możliwy błąd przypominania, ale jest wczesnym udokumentowaniem związku stresu z wypadaniem włosów.",
+     "en": "The association of stress and hair loss has been widely documented. As previously described, Arck et al. suggested that substance P-dependent inflammatory pathways may mediate stress-induced hair loss. In 1998, a case-control study used the Social Readjustment Rating Scale to compare stress among twenty-five women who experienced recent hair loss compared with twenty-five healthy controls. Compared to ten control subjects, twenty-two of those experiencing unexplained hair loss reported high stress, resulting in an odds ratio of eleven; based on this study, authors concluded that women experiencing high stress are eleven times more likely to experience hair loss. However, this study is limited by its small sample size and potential recall bias. Still, this study depicts an early documentation of the association of stress and hair loss."
+    },
+    {
+     "t": "p",
+     "pl": "Stres może nasilać przejście z anagenu w telogen i jest ściśle związany z łysieniem telogenowym, w którym telogen się wydłuża. Ponadto **kortyzol**, główny hormon stresu, wpływa na cykliczną regulację cyklu włosowego i syntezę proteoglikanów. Jest to ważne, bo podwyższony kortyzol stwierdzano u mężczyzn i kobiet z łysieniem androgenowym w porównaniu ze zdrowymi osobami.",
+     "en": "Stress can foster anagen to telogen transition and is closely related to telogen effluvium, with resulting telogen elongation. Furthermore, cortisol, the primary stress hormone, has been shown to affect cyclic regulation of the hair cycle and proteoglycan synthesis. The effects of cortisol on the hair cycle and proteoglycans are important to understand, as elevated cortisol levels have been observed in both men and women with androgenetic alopecia in comparison to healthy controls."
+    },
+    {
+     "t": "p",
+     "pl": "Badania wskazują na znaczenie proteoglikanów (np. wersykanu i dekoryny) i glikozaminoglikanów dla prawidłowego mieszka i cyklu włosowego. Wersykan chroni komórki przed apoptozą wywołaną stresem oksydacyjnym, a dekoryna indukuje anagen, pobudzając wzrost włosa. Wysoki kortyzol uszkadza proteoglikany mieszka – zmniejsza ich syntezę i nasila rozpad. Hamowanie kortyzolu mogłoby więc pobudzać anagen i wzrost włosów przez zwiększenie stężenia proteoglikanów.",
+     "en": "Research has highlighted the importance of proteoglycans, such as versican and decorin, and glycosaminoglycans in normal hair follicle and hair cycle functioning. For example, while versican functions to protect cells from oxidative stress-induced apoptosis, decorin acts as an anagen inducer, promoting hair growth. However, high cortisol levels have been shown to exhibit damaging effects on proteoglycans in the hair follicle, with reduced synthesis and increased breakdown. Thus, cortisol inhibition may promote anagen and hair growth via increased proteoglycan concentrations."
+    },
+    {
+     "t": "p",
+     "pl": "W badaniu u 39 pacjentów z MPAnA porównano szampon z **2% ketokonazolem** – lekiem przeciwgrzybiczym hamującym kortyzol – z szamponem bez leku. Szampon leczniczy zwiększał gęstość włosów oraz wielkość i odsetek mieszków w anagenie, zarówno sam, jak i z minoksydylem. W badaniu z 2007 r. u sześciu pacjentów z MPAnA 2% płyn z ketokonazolem wywołał odrost włosów. Jeden pacjent przestał go stosować i po trzech miesiącach włosy znów zaczęły wypadać, co sugeruje, że do utrzymania efektu ketokonazol trzeba stosować stale. Autorzy uważają, że ketokonazol może pobudzać odrost mechanizmami zależnymi i niezależnymi od androgenów.",
+     "en": "A study compared shampoo containing 2% ketoconazole, an antifungal cortisol inhibitor, with unmedicated shampoo among 39 patients with MPAnA. Medicated shampoo increased hair density and the size and proportion of hair follicles residing in the anagen phase, both in isolation and in combination with minoxidil. Similarly, a 2007 study including six patients with MPAnA found hair regrowth with 2% ketoconazole topical lotion. Interestingly, one patient stopped using the lotion and depicted hair loss recurrence three months later, suggesting continual ketoconazole application is required for maintenance of hair regrowth. In addition, the authors found that ketoconazole may promote hair regrowth via both androgen-dependent and androgen-independent mechanisms."
+    },
+    {
+     "t": "p",
+     "pl": "W badaniu z 2019 r. porównano 2% ketokonazol miejscowo z 2% minoksydylem u pacjentek z FPAnA. W grupie minoksydylu poprawa względem stanu wyjściowego była istotna w 4. i 6. miesiącu, a w grupie ketokonazolu dopiero w 6. miesiącu, co sugeruje późniejszy efekt ketokonazolu. Działania niepożądane zgłosiło jednak 55% leczonych minoksydylem i tylko 10% leczonych ketokonazolem, a zadowolenie pacjentek było podobne. Badania te wskazują na możliwą rolę hamowania kortyzolu w odroście włosów w łysieniu androgenowym u mężczyzn i kobiet, choć potrzeba dużych badań z randomizacją.",
+     "en": "Lastly, a 2019 study compared the efficacy of 2% topical ketoconazole in comparison to 2% minoxidil among patients with FPAnA. Whereas a significant difference between baseline and months 4 and 6 was observed among those receiving topical minoxidil, significant improvement with ketoconazole was observed only at month 6, suggesting delayed treatment efficacy with ketoconazole. However, whereas treatment-related side effects were reported among 55% of those receiving minoxidil, side effects were reported in only 10% receiving ketoconazole, and there was no difference in patient satisfaction between the groups. These studies highlight the potential therapeutic role of cortisol inhibition on hair regrowth in patients with both male and female-pattern androgenetic alopecia, although additional large, randomized controlled trials are needed to better assess efficacy."
+    },
+    {
+     "t": "p",
+     "pl": "Stres i kortyzol rozregulowują cykl włosowy i nasilają wypadanie włosów. Niestety stres bywa zarówno przyczyną, jak i skutkiem wypadania włosów, co napędza błędne koło. Hamowanie kortyzolu może być skutecznym celem leczenia łysienia androgenowego.",
+     "en": "Work has highlighted the role of stress and cortisol in hair cycle dysregulation and hair loss. Unfortunately, stress can often act as an initiating event and a resulting outcome of hair loss, further perpetuating hair loss. However, cortisol-inhibition may be an effective therapeutic target for the treatment of androgenetic alopecia."
+    }
+   ]
+  },
+  {
+   "t": "more",
+   "title": "2.4. Niedobory żywieniowe: białko, aminokwasy, kwasy tłuszczowe",
+   "sum": "Niedobory kalorii i składników pogarszają budowę, wzrost i kolor włosów; TE może wystąpić po szybkim schudnięciu lub zmniejszeniu spożycia białka, a łysienie rozlane może być pierwszym objawem niedoboru. Korzyść z suplementów u osób bez niedoborów jest niepewna, a nadmiar bywa toksyczny.\n\n**Aminokwasy** (badanie przekrojowe z 2017 r., 100 pacjentów z TE, MPAnA, FPAnA): niedobór histydyny u > 90% z AnA i 77,8% z TE; leucyny u 98,2% z TE i wszystkich z FPAnA; alaniny u 91,67% z FPAnA, 91,18% z MPAnA i 90,74% z TE; cysteiny u 55,58% z MPAnA i 50% z TE. Preparat z L-cystyną, drożdżami i kwasem pantotenowym przez 6 miesięcy normalizował odsetek włosów anagenowych (2007). **Białka morskie** z glikozaminoglikanami (2015; 30 vs 30 kobiet, 2 × dziennie przez 90 dni): więcej włosów terminalnych (p < 0,0001), mniej wypadania, lepsza jakość życia; inne badanie – mniej wypadania i grubsze włosy. Nie wiadomo, czy suplementować wszystkich.\n\n**Kwasy tłuszczowe**: niedobór omega-3 i omega-6 może zwiększać odsetek telogenu; kwas arachidonowy u myszy zwiększał FGF-7 i FGF-10 i wydłużał anagen; nienasycone kwasy mogą hamować 5-alfa-reduktazę. Pomagały makakom, kwas linolowy miejscowo w opisie przypadku; w badaniu z randomizacją (120 kobiet, 6 miesięcy, omega-3 i -6 z antyoksydantami) mniej włosów telogenowych.",
+   "min": 4,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "2.4. Niedobory żywieniowe",
+     "en": "2.4. Nutritional Deficiencies"
+    },
+    {
+     "t": "p",
+     "pl": "Prawidłowe odżywienie jest niezbędne dla równowagi anagen–telogen, a niedobór kalorii lub składników odżywczych może pogarszać budowę, wzrost i kolor włosów. Łysienie telogenowe może wystąpić po szybkim schudnięciu lub zmniejszeniu spożycia białka, a łysienie rozlane może być pierwszym objawem niedoboru. Badania łączą niedobory z wieloma rodzajami wypadania włosów: przewlekłym TE, AnA i AA. Oceniano wpływ wielu składników na budowę i wzrost włosów – witamin, składników mineralnych, kwasów tłuszczowych i białka. Nadal nie wiadomo, ile daje suplementacja przy wypadaniu włosów, zwłaszcza u osób bez niedoborów, a nadmiar niektórych składników może być toksyczny, a nawet nasilać wypadanie włosów.",
+     "en": "Proper nutrition is essential for anagen and telogen balance, and caloric or nutritional deficiency can negatively impact hair structure, growth, and pigmentation. Furthermore, TE can occur following rapid weight loss or reduced protein intake, and diffuse alopecia may be a presenting sign of nutritional deficiency. Studies have found associations between nutritional deficiency and a variety of types of hair loss, including chronic TE, AnA, and AA. A variety of nutritional components have been evaluated for their effect on hair structure and growth, including a variety of vitamins and minerals, in addition to fatty acids and protein. There remains continued uncertainty regarding the value of nutritional supplementation for hair loss, especially among non-deficient individuals, and the over-supplementation of some nutrients may increase toxicity and even contribute to hair loss."
+    },
+    {
+     "t": "h3",
+     "pl": "2.4.1. Aminokwasy i białko",
+     "en": "2.4.1. Amino Acids and Protein"
+    },
+    {
+     "t": "p",
+     "pl": "Białko jest ważnym źródłem wielu witamin, w tym witamin z grupy B i witaminy E. Niedożywienie białkowo-energetyczne u dzieci – kwashiorkor, marasmus i postać mieszana – wiąże się ze zmianami skóry i włosów. W badaniu przekrojowym z 2017 r. oceniono częstość niedoborów, w tym aminokwasów egzogennych i endogennych, u stu pacjentów z TE, MPAnA lub FPAnA. Częste były niedobory egzogennych histydyny, leucyny i waliny: niedobór histydyny miało ponad 90% osób z AnA i 77,8% z TE, a niedobór leucyny 98,2% pacjentów z TE i wszystkie pacjentki z FPAnA. Spośród aminokwasów endogennych najczęstsze były niedobory alaniny i cysteiny: niedobór alaniny miało 91,67% pacjentek z FPAnA, 91,18% pacjentów z MPAnA i 90,74% z TE; niedobór cysteiny – 55,58% pacjentów z MPAnA i 50% z TE. Wyniki pokazują związek niedoborów wybranych aminokwasów z różnymi postaciami łysienia.",
+     "en": "Protein is an important dietary source of many important vitamins, including B and E vitamins. Protein-energy malnutrition, observed in children with kwashiorkor, marasmus, and marasmic-kwashiorkor conditions, is associated with skin and hair alterations. A 2017 cross-sectional study sought to determine the prevalence of a variety of nutritional deficiencies, including essential and non-essential amino acids, among one-hundred patients with TE, MPAnA, or FPAnA. Deficiency of essential amino acids histidine, leucine, and valine were common among alopecia subtypes. Specifically, more than 90% of participants with AnA and 77.8% with TE exhibited histidine deficiency, and 98.2% of patients with TE exhibited leucine deficiency, in addition to all patients with FPAnA. Among non-essential amino acids, alanine and cysteine deficiencies were the most common. A total of 91.67% of patients with FPAnA, 91.18% of patients with MPAnA, and 90.74% of patients with TE had alanine deficiencies; 55.58% and 50% of patients with MPAnA and TE, respectively, exhibited cysteine deficiency. The results of this study exemplify the association between select amino acid deficiency and various alopecia subtypes."
+    },
+    {
+     "t": "p",
+     "pl": "Wiele badań suplementacji aminokwasów ma ograniczenia: nie podano pełnego składu preparatu albo zawierał on inne składniki, co uniemożliwia ocenę samego wpływu aminokwasów. W badaniu z 2007 r. sześciomiesięczne leczenie doustnym preparatem z L-cystyną, drożdżami leczniczymi i kwasem pantotenowym (witaminą B5) istotnie statystycznie poprawiło i znormalizowało średni odsetek włosów anagenowych.",
+     "en": "Many studies assessing amino acid supplementation for hair loss are limited based on non-disclosure of complete supplement composition and the inclusion of other nutritional components, limiting the ability to assess the direct effect of amino acid supplementation. However, a 2007 study observed statistically significant improvement and normalization of mean anagen hair rate following a six-month treatment with an oral supplement composed of L-cystine, medicinal yeast, and pantothenic acid (vitamin B5)."
+    },
+    {
+     "t": "p",
+     "pl": "Badano też białka morskie. W badaniu z 2015 r. kobiety zgłaszające przerzedzenie włosów losowo przydzielono do doustnego preparatu z białkami morskimi i glikozaminoglikanami (N = 30) albo placebo (N = 30). Przyjmowanie preparatu dwa razy dziennie przez 90 dni istotnie zwiększyło liczbę włosów terminalnych w porównaniu ze stanem wyjściowym i placebo (p < 0,0001); włosy mniej wypadały, a wyniki samooceny i kwestionariusza jakości życia były lepsze. Podobnie inne badanie z 2015 r. wykazało istotnie mniejsze wypadanie i większą grubość włosów po preparacie z białkiem morskim niż po placebo.",
+     "en": "Studies have additionally assessed the role of marine proteins on hair loss. A 2015 study randomized female participants with self-reported hair thinning to receive either an oral supplement containing marine proteins and glycosaminoglycans (N = 30) or a placebo supplementation (N = 30). Twice daily treatment supplementation for 90 days resulted in a significant increase in terminal hair number compared to baseline and placebo (p < 0.0001). In addition, significantly less hair shedding, greater Self-Assessment, and Quality of Life Questionnaire scores were observed with oral protein supplementation. Similarly, a 2015 study observed significantly decreased hair shedding and significantly increased hair diameter following supplementation with a marine protein-based dietary supplement compared to placebo."
+    },
+    {
+     "t": "p",
+     "pl": "Badania te pokazują względne niedobory aminokwasów w różnych postaciach łysienia, a doustne preparaty białkowe dają obiecujące wyniki, co podkreśla znaczenie żywienia w leczeniu części pacjentów. Nie wiadomo, czy suplementacja białka lub aminokwasów jest potrzebna wszystkim pacjentom z łysieniem, z wyraźnymi niedoborami czy bez, ani czy wybrane aminokwasy dają więcej niż ogólny preparat białkowy.",
+     "en": "Collectively, these studies demonstrate relative amino acid deficiencies among patients with various alopecia subtypes. Furthermore, oral protein-based supplementation depicts promising results highlighting the importance of a nutritional approach to the management of hair loss among some patients. It remains unclear whether protein or amino-acid supplementation is necessary for all alopecia patients, with or without marked deficiencies. Another unclear question is whether supplementation with select amino acids may provide benefit over a general protein supplement."
+    },
+    {
+     "t": "h3",
+     "pl": "2.4.2. Kwasy tłuszczowe",
+     "en": "2.4.2. Fatty Acids"
+    },
+    {
+     "t": "p",
+     "pl": "Badania sugerują, że niedobór kwasów tłuszczowych omega-3 i omega-6 może zwiększać odsetek mieszków w telogenie i prowadzić do łysienia. Kwas arachidonowy (omega-6) zwiększał u myszy ekspresję czynników wzrostu związanych ze wzrostem włosów, np. czynnika wzrostu fibroblastów (FGF) 7 i FGF-10; jego podawanie wydłużało anagen i pobudzało wydłużanie łodygi. Nienasycone kwasy tłuszczowe mogą też hamować 5-alfa-reduktazę i modyfikować działanie androgenów podobnie jak finasteryd.",
+     "en": "In addition, studies have suggested that omega-3 and omega-6 fatty acid deficiencies may contribute to an increased proportion of hair follicles residing in the telogen phase and resulting alopecia. Arachidonic acid, an omega-6 fatty acid, has been shown to promote growth factor expression implicated in hair growth, such as fibroblast growth factor (FGF)-7 and FGF-10, in murine models. In addition, arachidonic acid supplementation prolonged the anagen phase and promoted hair shaft elongation. Furthermore, unsaturated fatty acids may function to inhibit 5-alpha-reductase and modify androgen activity similarly to finasteride."
+    },
+    {
+     "t": "p",
+     "pl": "Suplementacja kwasów tłuszczowych zmniejszała łysienie u makaków rezusów wyskubujących sobie sierść. W opisie przypadku miejscowy kwas linolowy cofnął zapalenie skóry głowy, łysienie i odbarwienie włosów. W badaniu z randomizacją u 120 zdrowych kobiet sześciomiesięczna suplementacja kwasów omega-3 i omega-6 z antyoksydantami istotnie zmniejszyła odsetek włosów telogenowych; w porównaniu z grupą kontrolną było więcej włosów anagenowych, co sugeruje, że kwasy tłuszczowe mogą zwiększać stosunek anagen:telogen.",
+     "en": "Fatty acid supplementation reduced alopecia in self-grooming rhesus macaques. In addition, topical linoleic acid application was shown to reverse scalp dermatitis, alopecia, and depigmentation of hair in one case report. Lastly, a randomized controlled trial including one hundred-twenty healthy females observed a significantly reduced telogen hair percentage following 6-months of supplementation with omega 3 and 6 fatty acids, in addition to antioxidants. Compared to the control group, those receiving the supplement exhibited greater promotion of anagen hair, suggesting that fatty acid supplementation may function to increase the anagen to telogen ratio."
+    }
+   ]
+  },
+  {
+   "t": "more",
+   "title": "2.4. Niedobory żywieniowe: witaminy i składniki mineralne",
+   "sum": "**Witamina A**: u myszy zależnie od dawki pobudza komórki macierzyste i anagen (szlak WNT), a kwas retinowy działa zależnie od dawki w kształcie litery U. Z wypadaniem włosów wiąże się **nadmiar**, nie niedobór: kobieta z nagłym wypadaniem po suplemencie (1979), a u 30 pacjentów z trądzikiem leczonych **izotretynoiną** mniej włosów i włosów anagenowych.\n\n**Witaminy B**: niedobór niacyny – pelagra i łysienie; foliany nie różnią się u pacjentów z łysieniem. **Biotyna**: wrodzony niedobór – zapalenie skóry i łysienie u niemowląt, nabyty – łysienie i łamliwe paznokcie; 38% kobiet z wypadaniem włosów miało niedobór (2016, bez kontroli). Biotyna zwiększa wytrzymałość, nie wzrost włosa; **fałszuje oznaczenia troponiny i TSH (fałszywie niskie)**, grozi przeoczeniem zawału. Stosowanie ≥ 1 mg/d wzrosło z 0,1% (1999) do 2,8% (2015–2016). Bez wskazań u zdrowych bez niedoboru.\n\n**Witamina D**: receptor VDR jest potrzebny do rozpoczęcia anagenu (u myszy bez VDR brodawka odłącza się w katagenie). Niższa witamina D u 30 mężczyzn z AnA (2021; p < 0,01) i u kobiet z FE/FPHL (2013; p < 0,001, tym niższa, im cięższa choroba); w przeglądzie z 2017 r. niższa w FPHL i w 2 z 3 badań TE (w badaniu Karadag – wyższa, p < 0,01, prawdopodobnie wyrównawczo). Witamina D z minoksydylem skuteczniejsza niż sam minoksydyl w FPAnA; sama – bez istotnej poprawy.\n\n**Witamina E**: tokotrienole – o 34,5% więcej włosów po 8 miesiącach (21 vs 17 osób, 2010); nadmiar (ok. 30 × zalecana dawka) zwiększa krwawienia, obniża hormony tarczycy i szkodzi włosom.\n\n**Żelazo**: najczęstszy niedobór na świecie, przyczyna TE (kofaktor enzymu syntezy DNA) – więcej w rozdz. 4.1. **Cynk**: niższy w AA, MPAnA, FPAnA i TE (312 pacjentów vs 30 zdrowych; p = 0,002); łysienie z niedoboru cynku jest odwracalne, suplementacja pomaga tylko przy niedoborze. **Selen**: suplementacja przy niedoborze przywraca kolor włosów i poprawia łysienie; zatrucie selenem daje uogólnione wypadanie włosów, pęcherze, objawy żołądkowo-jelitowe i zaburzenia pamięci.",
+   "min": 8,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "2.4.3. Witaminy",
+     "en": "2.4.3. Vitamins"
+    },
+    {
+     "t": "p",
+     "pl": "Mikroskładniki, w tym witaminy, wpływają na prawidłowy cykl mieszka i odnowę komórek macierzy w opuszce. U myszy dodatek witaminy A do diety zwiększał odsetek mieszków w anagenie. Nadmiar witamin również jednak szkodzi włosom.",
+     "en": "Micronutrients, including vitamins, impact the normal hair follicle cycle and foster cellular turnover of matrix cells in hair follicle bulbs. Furthermore, murine models have demonstrated an increased proportion of hair follicles in anagen with dietary vitamin A supplementation. However, excess vitamin supplementation has also been shown to have negative effects on hair parameters."
+    },
+    {
+     "t": "h3",
+     "pl": "Witamina A",
+     "en": "Vitamin A"
+    },
+    {
+     "t": "p",
+     "pl": "W badaniu na myszach z 2015 r. witamina A zależnie od dawki zwiększała w wybrzuszeniu mieszka stężenie beta-kateniny w jądrze komórkowym i WNT7A. Sugeruje to, że witamina A z diety indukuje anagen i aktywuje komórki macierzyste przez nasilenie sygnalizacji WNT. Inne badania sugerują, że kwas retinowy (metabolit witaminy A) reguluje komórki macierzyste mieszka zależnie od dawki w kształcie litery U.",
+     "en": "A 2015 murine study found that vitamin A increases nuclear localized beta-catenin and WNT7A levels within the hair follicle bulge in a dose-dependent manner. This suggests that the effects of dietary vitamin A on anagen induction and stem cell activation occur via increased WNT signaling. Other studies suggest retinoic acid, a metabolite of vitamin A, may regulate hair follicle stem cells in a U-shaped dose-dependent manner."
+    },
+    {
+     "t": "p",
+     "pl": "Co ciekawe, z wypadaniem włosów nie wiąże się bezpośrednio niedobór, lecz **nadmiar witaminy A**. Opis przypadku z 1979 r. dotyczy kobiety z nagłym wypadaniem włosów, u której diagnostyka wykazała nadmiar witaminy A w surowicy z powodu codziennego suplementu. Podobnie u 30 pacjentów z trądzikiem pospolitym leczonych **izotretynoiną** (doustną pochodną witaminy A) spadły liczba i gęstość włosów oraz odsetek włosów anagenowych. Witamina A może więc pobudzać komórki macierzyste i indukować anagen, ale jej nadmiar szkodzi włosom.",
+     "en": "Interestingly, vitamin A deficiencies have not been directly associated with hair loss, although over-supplementation has. A 1979 case report detailed a woman experiencing sudden hair loss, and a clinical work-up revealed excess serum vitamin A levels secondary to consumption of a daily vitamin A supplement. Similarly, authors reported decreased hair count, density, and percent of anagen hairs among thirty acne vulgaris patients receiving isotretinoin, an oral derivative of vitamin A. Current research suggests that although vitamin A can stimulate stem cells and induce anagen, over-supplementation and excess serum levels can have deleterious effects on hair parameters."
+    },
+    {
+     "t": "h3",
+     "pl": "Witaminy z grupy B",
+     "en": "B Vitamins"
+    },
+    {
+     "t": "p",
+     "pl": "Z wypadaniem włosów wiąże się niacynę (witaminę B3), biotynę (witaminę B7) i kwas foliowy (witaminę B9). Oprócz dobrze znanej pelagry przy niedoborze niacyny częstym objawem jest też łysienie. Nie ma jednak badań oceniających niacynę u pacjentów, którzy zgłaszają się wyłącznie z powodu wypadania włosów, a stężenie folianów nie różniło się istotnie między pacjentami z łysieniem a grupą kontrolną.",
+     "en": "B vitamins, including niacin (vitamin B3), biotin (vitamin B7), and folic acid (vitamin B9) have been implicated in hair loss. For example, in addition to the well-documented pellagra characteristic of niacin deficiency, alopecia is an additional common clinical finding associated with deficient niacin. However, no studies have directly assessed niacin levels among patients presenting solely with hair loss, and studies have found no significant difference in folate levels between alopecia patients and control subjects."
+    },
+    {
+     "t": "p",
+     "pl": "**Biotyna** – kofaktor karboksylaz, obecna m.in. w produktach białkowych – jest lepiej zbadana i wchodzi w skład wielu suplementów i serum do włosów. Wrodzony niedobór biotyny wiąże się z ciężkim zapaleniem skóry i łysieniem (u niemowląt) oraz rzadkimi lub nieobecnymi włosami na głowie, brwiami i rzęsami (u niemowląt). Nabyty niedobór biotyny objawia się łysieniem i łamliwością paznokci. W badaniu z 2016 r. u kobiet zgłaszających wypadanie włosów niedobór biotyny miało 38%, ale badanie nie miało dobranej grupy kontrolnej.",
+     "en": "Biotin, a cofactor for carboxylation enzymes with dietary sources including protein, has been more extensively assessed for effects on hair parameters, and it is included in a variety of supplements or serums intended for hair health. Genetic biotin deficiency is associated with severe dermatitis and alopecia (infantile) and sparse or absent scalp, eyebrows, and eyelash hair (infantile). Similarly, acquired biotin deficiency is characterized by alopecia and brittle nails. A 2016 study assessed serum biotin levels in women with self-reported hair loss and found 38% of patients reported a biotin deficiency. However, this study did not include matched controls."
+    },
+    {
+     "t": "p",
+     "pl": "Wbrew częstym przekonaniom biotyna zwiększa **wytrzymałość** włosa, a nie jego wzrost. Ponadto **biotyna zaburza oznaczenia troponiny i hormonów tarczycy** – nadmiar biotyny w surowicy może dać fałszywie niskie TSH, a niepotrzebna suplementacja może spowodować przeoczenie zawału. Mimo to stosowanie biotyny rośnie od 1999 do 2016 r.: w badaniu przekrojowym odsetek osób przyjmujących ≥ 1 mg/d wzrósł z 0,1% (95% CI 0,0–0,05%) w 1999 r. do 2,8% (95% CI 1,9–3,9%) w latach 2015–2016.",
+     "en": "Despite many misconceptions, biotin functions to increase hair strength, rather than hair growth. Furthermore, biotin can interfere with troponin and thyroid testing. For example, excess serum biotin can result in a falsely low TSH level, and unnecessary supplementation can lead to missed cardiac events. Yet, biotin supplement use has depicted increasing trends from 1999 to 2016; a cross-sectional survey study found self-reported use of biotin at 1 mg/d or greater to increase from 0.1% (95% CI 0.0–0.05%) in 1999 to 2.8% (95% CI 1.9–3.9%) in 2015–2016."
+    },
+    {
+     "t": "p",
+     "pl": "Choć biotyna jest popularnym składnikiem suplementów na włosy, **nie ma wskazań do jej stosowania u zdrowych osób**. Suplementacja pomaga, gdy stwierdzi się nabytą lub wrodzoną przyczynę niedoboru biotyny, ale brak wystarczających dowodów na korzyść u zdrowych osób bez niedoboru. Badanie witamin z grupy B ma więc sens tylko przy podejrzeniu niedoboru biotyny, gdy jej podawanie może poprawić stan pacjenta.",
+     "en": "Despite biotin’s popular inclusion in marketed hair supplements, there is no indication that biotin supplementation should be used among healthy individuals. While biotin supplementation has shown benefit specifically among cases in which acquired or inherited causes of biotin deficiency are identified, there is insufficient evidence supporting supplementation among healthy individuals who are not deficient. Thus, vitamin B testing may only be clinically useful in cases of suspected biotin deficiency, where biotin supplementation may improve the clinical condition."
+    },
+    {
+     "t": "h3",
+     "pl": "Witamina D",
+     "en": "Vitamin D"
+    },
+    {
+     "t": "p",
+     "pl": "Witamina D pełni w organizmie wiele funkcji. Ta witamina rozpuszczalna w tłuszczach jest przyjmowana z pożywieniem i suplementami albo syntetyzowana w skórze w reakcji fotochemicznej pod wpływem słońca. Po aktywacji zwiększa wchłanianie wapnia w jelicie, reguluje mineralizację kości przez wpływ na stężenia wapnia i fosforanów i działa immunomodulująco. Rola witaminy D w wypadaniu włosów nie jest w pełni poznana; według głównej teorii ekspresja **receptora witaminy D (VDR)** jest potrzebna do prawidłowego cyklu włosowego, w tym do rozpoczęcia anagenu. VDR występuje w keratynocytach naskórka i w mezodermalnych komórkach brodawki skórnej – obu składnikach mieszka. U myszy bez VDR brodawka skórna odłącza się od mieszka w katagenie, przez co anagen nie może się ponownie rozpocząć. To odkrycie zainspirowało wiele badań klinicznych.",
+     "en": "Vitamin D is an essential nutrient in the body serving many different functions. The fat-soluble vitamin can be taken orally, present in foods and dietary supplements, or can be synthesized endogenously by the body through a photochemical reaction upon sun exposure through the skin. Once activated, vitamin D is able to promote the absorption of calcium in the gut, balances bone mineralization via regulation of calcium and phosphate levels, and provides other immunomodulatory functions. Although the role of vitamin D in hair loss is not completely understood, one predominant theory suggests that the expression of the vitamin D receptor (VDR) is required for a normal hair cycle, including anagen initiation. VDR was found to be expressed in epidermal keratinocytes and mesodermal dermal papilla cells, both of which make up a hair follicle. Studies performed in VDR-null mice found that the dermal papilla separates from the hair follicle during the catagen phase and this causes a failure to reinitiate the anagen phase. This finding has inspired many clinical trials to investigate the role of vitamin D in those experiencing hair loss."
+    },
+    {
+     "t": "p",
+     "pl": "W badaniu kliniczno-kontrolnym z 2021 r. u 30 mężczyzn z łysieniem androgenowym witamina D była istotnie niższa niż u zdrowych mężczyzn (p < 0,01). Prospektywne badanie kliniczno-kontrolne z 2013 r. oceniało witaminę D u kobiet z FE (tak w oryginale; prawdopodobnie łysienie telogenowe) lub łysieniem typu żeńskiego (ang. _female pattern hair loss_, FPHL); witamina D była istotnie niższa niż w grupie kontrolnej (p < 0,001) i tym bardziej nieprawidłowa, im cięższa choroba.",
+     "en": "A case-control study performed in 2021 investigated the role of vitamin D serum levels in 30 males with androgenetic alopecia. Results showed significantly lower vitamin D levels in males with androgenetic alopecia compared to healthy controls (p < 0.01). A prospective case-controlled study conducted in 2013 also assessed vitamin D serum levels, but specifically in women with FE or FPHL. Vitamin D levels were also significantly reduced in women with FE or FPHL compared to controls (p < 0.001) and were found to be increasingly abnormal as disease severity increased."
+    },
+    {
+     "t": "p",
+     "pl": "Przegląd z 2017 r. podsumował badania witaminy D w FPHL i TE. Oba badania obejmujące wyłącznie pacjentki z FPHL wykazały istotnie niższą witaminę D niż w grupie kontrolnej. Trzy badania dotyczyły TE: w dwóch witamina D była istotnie niższa, ale w badaniu Karadag i wsp. odwrotnie – istotnie wyższa niż w grupie kontrolnej (p < 0,01). Autorzy tłumaczyli ten wzrost jako wyrównawczy, a nie przyczynowy.",
+     "en": "A review performed in 2017 summarized trials which assessed vitamin D levels in FPHL and TE. Two studies that were conducted solely in patients with FPHL both revealed significantly lower vitamin D levels compared to controls. Three studies assessed vitamin D levels in patients with TE. Two of the three studies described significantly lower vitamin D levels in patients with TE, however one study conducted by Karadag et al. revealed the opposite. Serum vitamin D levels were significantly higher in those with TE compared to controls (p < 0.01). The authors explained that this increase was likely compensatory instead of causatory to the hair loss."
+    },
+    {
+     "t": "p",
+     "pl": "Niskie stężenie witaminy D u osób z wypadaniem włosów opisywano zgodnie w wielu badaniach u mężczyzn i kobiet. Danych o skuteczności suplementacji lub miejscowej witaminy D u pacjentów z niedoborem i łysieniem jest mało. W badaniach na zwierzętach suplementacja pomagała, a doustna witamina D z minoksydylem była istotnie skuteczniejsza niż sam minoksydyl w FPAnA; sama witamina D doustnie nie dała istotnej poprawy. Potrzeba dalszych badań skuteczności suplementacji – zarówno u pacjentów z niedoborem, jak i bez. Oznaczenie witaminy D u pacjenta z wypadaniem włosów może się przydać, ale dowody przemawiają za jej stosowaniem razem z minoksydylem.",
+     "en": "Overall, low vitamin D levels in patients experiencing hair loss has been consistently reported by many studies in both men and women. Data is scarce regarding the efficacy of vitamin D supplementation or topical solution for patients with vitamin D deficiency and concomitant alopecia. However, animal model studies have found benefit with vitamin D supplementation, and oral vitamin D supplementation with minoxidil was found to be significantly more effective than minoxidil alone in the treatment of FPAnA. Yet, oral vitamin D monotherapy did not result in significant improvement. Overall, additional studies are required to determine vitamin D supplementation efficacy, both among hair loss patients depicting deficiency and those who do not. Assessing the serum vitamin D level in patients presenting with hair loss may be beneficial but the evidence for vitamin D supplementation is supportive of use with minoxidil."
+    },
+    {
+     "t": "h3",
+     "pl": "Witamina E",
+     "en": "Vitamin E"
+    },
+    {
+     "t": "p",
+     "pl": "Przypuszcza się, że witamina E zwiększa liczbę włosów dzięki działaniu antyoksydacyjnemu i hamowaniu peroksydacji lipidów, ale i tu brakuje danych o korzyściach suplementacji. W badaniu z 2010 r. liczba włosów istotnie wzrosła u 21 osób przyjmujących tokotrienole w porównaniu z 17 osobami na placebo; po 8 miesiącach liczba włosów była o 34,5% większa niż na początku.",
+     "en": "Vitamin E is postulated to increase hair count due to its antioxidant activity and lipid peroxidation inhibition, although data is similarly lacking regarding the benefits of supplementation. However, a 2010 study describes a significantly increased number of hairs among 21 subjects receiving tocotrienol supplementation compared to 17 subjects receiving a placebo supplementation; a 34.5% increase in hair number compared to baseline was observed after 8 months of tocotrienol supplementation."
+    },
+    {
+     "t": "p",
+     "pl": "Nadmiar witaminy E zwiększa jednak ryzyko krwawień i zmniejsza wytwarzanie hormonów tarczycy, co paradoksalnie może nasilać wypadanie włosów. U ochotników przyjmujących ok. 30 razy więcej niż zalecane dzienne spożycie suplementacja szkodziła włosom; mieli oni też obniżone hormony tarczycy. Potrzeba badań, które określą przydatność witaminy E i dawki poprawiające stan włosów bez ryzyka nadmiaru.",
+     "en": "Yet, excess vitamin E increases the risk of bleeding and decreases thyroid hormone production, which may ironically promote hair loss. For example, supplementation was associated with adverse effects on hair parameters among volunteers ingesting about 30x the recommended daily intake. Interestingly, the volunteers exhibited reduced thyroid hormone levels. Additional research is necessary to determine the utility of vitamin E supplementation and effective doses that function to improve hair parameters while avoiding excess."
+    },
+    {
+     "t": "h3",
+     "pl": "2.4.4. Składniki mineralne",
+     "en": "2.4.4. Minerals"
+    },
+    {
+     "t": "p",
+     "pl": "W regulacji cyklu włosowego biorą udział żelazo, cynk i selen. **Niedobór żelaza** to najczęstszy niedobór żywieniowy na świecie; przyczynia się do łysienia telogenowego. Żelazo jest kofaktorem enzymu ograniczającego szybkość syntezy DNA. Część badań stwierdzała niską ferrytynę (magazynową postać żelaza) u pacjentów z przewlekłym TE, AnA i AA, inne nie znalazły takiego związku. Ferrytynę i przydatność jej oznaczania omówiono w rozdziale 4.1.",
+     "en": "Iron, zinc, and selenium are minerals that have been implicated in hair cycle regulation. Iron deficiency is the most prevalent nutritional deficiency globally, and iron deficiency contributes to TE development. Iron’s potential impact on the hair cycle is derived from its function as a cofactor for the rate-limiting enzyme of DNA synthesis. Interestingly, some studies have observed low serum ferritin, the storage form of iron, among patients with chronic TE, AnA, and AA; however, other studies have found no association. Section 4.1 discusses serum ferritin levels among patients with alopecia in greater detail, further describing testing utility."
+    },
+    {
+     "t": "p",
+     "pl": "**Cynk**, składnik wielu metaloenzymów regulujących syntezę białek i podział komórek, przy niedoborze wiąże się z TE i łamliwością włosów. W badaniu 312 pacjentów z łysieniem (AA, MPAnA, FPAnA lub TE) i 30 zdrowych osób stężenie cynku było istotnie niższe we wszystkich badanych rodzajach łysienia (p = 0,002).",
+     "en": "Zinc, an important component of various metalloenzymes that regulate protein synthesis and cell division, has been associated with TE and brittle hair among deficient patients. A study assessing serum zinc levels among 312 alopecia patients (AA, MPAnA, FPAnA, or TE) and 30 healthy controls found a significantly lower serum zinc value among patients exhibiting all types of studied hair loss compared to healthy controls (p = 0.002)."
+    },
+    {
+     "t": "p",
+     "pl": "Łysienie z niedoboru cynku jest **odwracalne**, dlatego warto oznaczyć cynk u pacjentów z niewyjaśnionym łysieniem; wykazano korzyść z doustnego cynku u pacjentów z niedoborem i TE oraz AA. Nie ma jednak dowodów, że suplementacja cynku pomaga osobom bez niedoboru.",
+     "en": "Importantly, zinc-associated alopecia is reversible, increasing the utility of assessing serum zinc levels among patients with unexplained alopecia; prior work has established the benefit of oral zinc supplementation among zinc-deficient patients with TE and AA. However, there is no current evidence of the efficacy of zinc supplementation for individuals experiencing hair loss who are not deficient."
+    },
+    {
+     "t": "p",
+     "pl": "**Selen** chroni przed uszkodzeniem oksydacyjnym i bierze udział w powstawaniu mieszka; jego niedobór u szczurów i myszy wiąże się z rzadkimi włosami i ich wypadaniem. U ludzi z niedoborem suplementacja selenu przywracała kolor włosów i poprawiała łysienie. Podobnie jak przy innych składnikach nie ma dowodów na korzyść u osób bez niedoboru, a **zatrucie selenem** może powodować uogólnione wypadanie włosów oraz m.in. pęcherzowe zmiany skóry, objawy żołądkowo-jelitowe i zaburzenia pamięci.",
+     "en": "Selenium, a mineral that functions in oxidative damage protection and hair follicle morphogenesis, has been associated with sparse hair growth and hair loss among deficient rats and mice. In humans, selenium supplementation among deficient patients led to hair re-pigmentation and improvement of alopecia. However, similar to other minerals, there is no evidence of the utility of selenium supplementation among non-deficient patients. Furthermore, selenium toxicity can perpetuate generalized hair loss, in addition to other symptoms such as blistering skin lesions, gastrointestinal symptoms, and memory problems."
+    }
+   ]
+  },
+  {
+   "t": "more",
+   "title": "2.5–2.6. Sen, rytm dobowy i leki hamujące podziały komórek",
+   "sum": "**Sen**: u 223 pacjentów z MPAnA vs 223 osób kontrolnych (2022) ciężkie MPAnA wiązało się ze snem ≤ 6 h (OR 2,16; 95% CI 1,02–4,57), PSQI > 5 (OR 3,72; 95% CI 1,42–9,72) i STOP-Bang ≥ 5 – objawy bezdechu sennego (OR 3,01; 95% CI 1,11–8,13). W AA (51 vs 51) PSQI 7 ± 4,13 vs 3,53 ± 1,96 (p < 0,001), więcej senności dziennej, gorzej przy lęku i depresji. 25 800 osób z zaburzeniami snu vs 129 000: ryzyko AA wyższe (skorygowany HR 1,651; 95% CI 1,382–1,974) – niezależny czynnik ryzyka.\n\n**Rytm dobowy**: geny zegarowe (CLOCK, BMAL1, PER, CRY) mają największą ekspresję przy przejściu z telogenu w anagen, zwłaszcza we wtórnym zawiązku włosa; w anagenie rytm w mieszku słabnie (jak w jądrach i grasicy). U myszy z mutacją CLOCK/BMAL1 (Geyfman i Andersen, 2010) pierwszy anagen opóźniony o tydzień (brak mitoz, brak fosforylowanego białka retinoblastoma, więcej p21), budowa mieszków prawidłowa – zegar steruje momentem przejścia w anagen.\n\n**Cytostatyki** (paklitaksel, docetaksel, winblastyna, winkrystyna) uszkadzają dzielące się komórki mieszka; najbardziej wrażliwy jest **anagen**, chemioterapia przyspiesza też przejście w telogen. Włosy odrastają, czasem w innym kolorze lub o innej strukturze; prawie połowa pacjentek uważa utratę włosów za najgorszy aspekt chemioterapii, 8% z jej powodu rezygnuje z leczenia. Brak zarejestrowanych leków; minoksydyl łagodzi i skraca, ale nie zapobiega, a **chłodzenie skóry głowy** zmniejsza dopływ leku i wypadanie.",
+   "min": 5,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "2.5. Zły sen",
+     "en": "2.5. Poor Sleep"
+    },
+    {
+     "t": "p",
+     "pl": "Zły sen wiąże się z większym ryzykiem i nasileniem łysienia, m.in. AA i AnA; z kolei osoby z łysieniem śpią gorzej niż osoby z grupy kontrolnej. W badaniu z 2022 r. porównano zaburzenia snu u 223 pacjentów z MPAnA i 223 osób z grupy kontrolnej. Ciężkie MPAnA wiązało się istotnie z trzema profilami snu: łączny czas snu ≤ 6 h (iloraz szans [OR] = 2,16; 95% CI 1,02–4,57; p = 0,044), wynik PSQI (ang. _Pittsburgh Sleep Quality Index_) > 5 (OR = 3,72; 95% CI 1,42–9,72; p = 0,008) i wynik STOP-Bang ≥ 5 (OR = 3,01; 95% CI 1,11–8,13; p = 0,030). STOP-Bang ocenia objawy obturacyjnego bezdechu sennego; wyższe wyniki STOP-Bang i PSQI są niekorzystne, co sugeruje związek zaburzeń snu z MPAnA. Podobnie złe nawyki snu wiążą się z cięższym AnA.",
+     "en": "Poor sleep has been associated with increased risk and severity of alopecia subtypes, including AA and AnA. Conversely, those with alopecia have been found to exhibit reduced sleep quality compared to controls. A 2022 study analyzed the prevalence of sleep abnormalities between 223 patients with MPAnA and 223 control subjects. The authors found a significant association between severe MPAnA and three sleep profiles: total sleep time less than or equal to six hours (odds ratio (OR) = 2.16, 95% confidence interval (CI) = 1.02–4.57, p = 0.044); a Pittsburgh Sleep Quality Index (PSQI) score greater than 5 (OR = 3.72, 95% CI= 1.42–9.72, p = 0.008); and STOP-Bang score greater than or equal to 5 (OR = 3.01, 95% CI = 1.11–8.13, p = 0.030). The STOP-Bang score specifically assesses signs of obstructive sleep apnea, and higher STOP-Bang and PSQI scores are negative findings, suggesting an association between sleep disturbances and MPAnA. Similarly, poor sleep habits is associated with increased severity of AnA."
+    },
+    {
+     "t": "p",
+     "pl": "Podobne badanie oceniło zaburzenia snu u 51 pacjentów z AA i 51 osób dobranych pod względem wieku i płci. Wynik PSQI był istotnie wyższy u pacjentów z AA (7 ± 4,13 vs 3,53 ± 1,96; p < 0,001), a więcej z nich miało nadmierną senność dzienną w skali Epworth. Sen był gorszy u pacjentów z AA z lękiem lub depresją, co pokazuje, że w leczeniu AA trzeba zająć się zarówno snem, jak i towarzyszącym stresem psychicznym.",
+     "en": "A similar study assessed the prevalence of sleep disturbances among 51 AA patients and 51 age- and sex-matched controls. As observed among individuals with MPAnA, the PSQI score was significantly greater among patients with AA compared to matched controls (7 ± 4.13 vs. 3.53 ± 1.96, p < 0.001). A greater number of AA patients depicted excess daytime sleepiness, measured with the Epworth Sleepiness Scale, than controls. Furthermore, sleep quality was worse among AA patients also suffering from anxiety or depression, thereby highlighting the importance of addressing both sleep quality and concomitant psychiatric distress in the management of AA."
+    },
+    {
+     "t": "p",
+     "pl": "W badaniu z 2018 r. obejmującym 25 800 osób z rozpoznanymi zaburzeniami snu i 129 000 osób z grupy kontrolnej osoby z zaburzeniami snu miały istotnie większe ryzyko AA: skorygowany współczynnik hazardu 1,651 (95% CI 1,382–1,974), co wskazuje zaburzenia snu jako niezależny czynnik ryzyka AA.",
+     "en": "Furthermore, a 2018 study including 25,800 with diagnosed sleep disorders and 129,000 control subjects found those with sleep disorders to have a significantly greater risk for AA than controls. The authors found an adjusted hazard ratio of 1.651 among those with sleep disorders (95% CI 1.382–1.974), portraying sleep disorder as an independent risk factor of AA."
+    },
+    {
+     "t": "h3",
+     "pl": "Rytm dobowy i geny zegarowe",
+     "en": "Circadian Rhythm and Clock Genes"
+    },
+    {
+     "t": "p",
+     "pl": "Rytm dobowy to wewnętrzny zegar o okresie ok. 24 h, który reguluje czuwanie i sen i reaguje na zmiany światła. Regulują go geny zegarowe kodujące białka zegarowe, tworzące dodatnie i ujemne pętle sprzężenia zwrotnego. Rdzeniem zegara są aktywatory transkrypcji bHLH-PAS: CLOCK i BMAL1. Po utworzeniu heterodimeru CLOCK i BMAL1 aktywują geny PER i CRY, których produkty przechodzą do jądra i hamują aktywność transkrypcyjną BMAL1 i CLOCK w ujemnym sprzężeniu zwrotnym. Hamując BMAL1 i CLOCK, białka PER i CRY hamują własną ekspresję, co pozwala na ponowną aktywację BMAL1/CLOCK. Ta pętla daje rytmiczną ekspresję typową dla rytmu dobowego.",
+     "en": "The circadian rhythm is an internal clock of approximately 24 h that regulates alert and sleep cycles and responds to environmental changes of light. The circadian rhythm is further regulated by clock genes encoding for clock proteins, which contribute to various positive and negative feedback loops. The core of the circadian clock genes lie with bHLH-PAS transcriptional activators CLOCK and BMAL1. Following heterodimer formation, CLOCK and BMAL1 activate period genes (PERs) and cryptochrome circadian regulator genes (CRYs), which translocate into the nucleus and inhibit BMAL1 and CLOCK transcriptional activity in a negative feedback loop. By inhibiting BMAL1 and CLOCK transcriptional activity, PERs and CRYs effectively inhibit their own expression, resulting in the re-activation of BMAL1/Clock. This feedback loop allows for rhythmic expression characteristic of the circadian rhythm."
+    },
+    {
+     "t": "p",
+     "pl": "Geny zegarowe odgrywają ważną rolę w regulacji cyklu włosowego. Zmiany ich ekspresji korelują z fazami cyklu, a największa ekspresja przypada na przejście z telogenu w anagen; geny docelowe CLOCK/BMAL1, takie jak PER, Dbp i Rev-Erbα, nasilają się w telogenie i wczesnym anagenie. Badania hybrydyzacji in situ wykazały, że rytmiczna ekspresja genów zegarowych jest wyraźniejsza we **wtórnym zawiązku włosa** (ang. _secondary hair germ_), zawierającym dzielące się komórki macierzyste i progenitorowe, niż w wybrzuszeniu i brodawce skórnej, między którymi on leży.",
+     "en": "Interestingly, clock genes have been found to play an important regulatory role in the hair growth cycle. Furthermore, circadian clock expression changes correlate with hair growth cycle events, with the highest expression characteristic of the telogen-anagen transition. Specifically, CLOCK/BMAL1 target genes such as PEers, Dbp, and Rev-Erbα have been found to increase in telogen and early anagen. In situ hybridization studies found that rhythmic circadian gene expression occurred more prominently in the secondary hair germ, which contains cycling stem and progenitor cells, in comparison to the bulge region and dermal papilla regions in which it is situated between."
+    },
+    {
+     "t": "p",
+     "pl": "W miarę postępu anagenu amplituda rytmu dobowego w samym mieszku malała, ale w skórze właściwej i naskórku między mieszkami pozostawała silna. Zawieszenie rytmu dobowego w szybko dzielącym się mieszku przypomina podobne zjawisko w jądrach i grasicy – tkankach o intensywnej proliferacji i różnicowaniu.",
+     "en": "Interestingly, while circadian amplitude reduced within the hair follicle proper during anagen progression, circadian amplitude remained robust in the dermis and interfollicular epidermis. Suspension of the circadian rhythm in the highly proliferative hair follicle proper corresponds to similarly observed circadian rhythm suspension in the testis and thymus, both of which are highly proliferative and differentiating tissues."
+    },
+    {
+     "t": "p",
+     "pl": "W 2010 r. Geyfman i Andersen badali myszy z mutacjami CLOCK i BMAL1 i stwierdzili istotne opóźnienie postępu anagenu, wyraźniejsze u mutantów BMAL1. Myszy weszły w anagen w tym samym czasie, ale pierwszy anagen opóźnił się o tydzień, zanim cykl się wznowił; w mieszkach we wczesnym anagenie brakowało komórek w mitozie, prawdopodobnie z powodu braku fosforylowanego białka retinoblastoma, które umożliwia przejście przez punkt kontrolny G1–S. Do zatrzymania w G1–S mogło się też przyczyniać zwiększenie hamującego białka p21. Budowa mieszków w anagenie była jednak prawidłowa, dlatego autorzy wnioskowali, że geny zegarowe odpowiadają za moment przejścia z telogenu w anagen, a nie za powstawanie mieszka.",
+     "en": "In 2010, Geyfman and Andersen analyzed CLOCK and BMAL1 mutant murine models and observed a significant delay in anagen progression, which was more pronounced in BMAL1 mutant mice. Mutant mice entered anagen at the same time, although they experienced a week-long delay in the first anagen phase prior to resumption of the hair cycle; absence of mitotic cells in the early anagen phase was observed in mutant mice hair follicles, likely mediated by absent phosphorylated retinoblastoma protein, which fosters cell cycle progression through the G1-S checkpoint. Further analysis revealed that increased inhibitory p21 may contribute to G1-S cell cycle arrest. However, no abnormalities were observed in anagen follicle structure in mutant mice, leading authors to conclude that circadian clock genes are involved in the timing of the telogen-anagen transition, rather than hair follicle morphogenesis."
+    },
+    {
+     "t": "h3",
+     "pl": "2.6. Leki hamujące podziały komórek",
+     "en": "2.6. Cell Division Inhibiting Medication"
+    },
+    {
+     "t": "p",
+     "pl": "Podobnie na cykl komórkowy działają leki bezpośrednio hamujące podziały komórek, np. wiele cytostatyków. Paklitaksel, docetaksel, winblastyna i winkrystyna hamują mitozę, ograniczając podziały szybko rosnących komórek nowotworowych. Ponieważ nie są wybiórcze, działają też na inne szybko dzielące się komórki – w tym komórki brodawki skórnej i nabłonka mieszka oraz keratynocyty macierzy. Najbardziej wrażliwy na toksyny i leki jest intensywnie proliferujący **anagen**, w przeciwieństwie do nieaktywnych mitotycznie katagenu i telogenu. Oprócz bezpośredniego wpływu na proliferację w anagenie chemioterapia może przyspieszać przejście w telogen.",
+     "en": "Similarly, medications directly inhibiting cell division, such as various chemotherapies, can have similar effects on the cell cycle. Chemotherapy drugs, such as paclitaxel, docetaxel, vinblastine, and vincristine function to inhibit mitosis and thereby reduce the dividing capacity of rapidly growing cancer cells. However, due to lack of selectivity for cancer cells, such drugs can impact rapidly dividing cells throughout the body, including dermal papilla cells and epithelial cells of the hair follicle, in addition to matrix keratinocytes. Unsurprisingly, the highly proliferative anagen phase is most sensitive to toxins and drugs, in contrast to the mitotically inactive phases catagen and telogen. Furthermore, in addition to directly affecting cellular proliferation during the anagen phase, chemotherapy can accelerate the transition to telogen."
+    },
+    {
+     "t": "p",
+     "pl": "Po odstawieniu leku włosy mogą odrosnąć, czasem w innym kolorze lub o innej strukturze. Mimo odwracalności łysienie po lekach hamujących podziały komórek jest ważnym, obciążającym emocjonalnie działaniem niepożądanym: prawie połowa pacjentek uważa utratę włosów za najbardziej traumatyczny aspekt chemioterapii, a z obawy przed nią 8% rezygnuje z chemioterapii.",
+     "en": "Upon termination of the drug, hair regrowth can occur, although with an occasionally different color or texture. Despite reversibility, alopecia secondary to cell division inhibiting medication is an important, emotionally-distressing side effect for cancer patients; almost half of female patients consider hair loss the most traumatic aspect of chemotherapy, with fear of hair loss prompting declination of chemotherapy by 8%."
+    },
+    {
+     "t": "p",
+     "pl": "Nie ma zarejestrowanych leków na łysienie po chemioterapii. Miejscowy minoksydyl zmniejszał nasilenie i skracał czas wypadania włosów, ale nie zapobiegał łysieniu. **Chłodzenie skóry głowy** zmniejsza natomiast dopływ leku do skóry głowy, ograniczając wypadanie włosów po chemioterapii.",
+     "en": "Unfortunately, there are no approved pharmacologic remedies for chemotherapy-induced alopecia. While topical minoxidil has been shown to reduce the severity and shorten the duration of drug-induced hair loss, it could not prevent alopecia. However, scalp cooling has been shown to decrease drug delivery to the scalp, thereby mitigating chemotherapy-induced hair loss."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "2.7. Wskazówki do wywiadu",
+   "en": "2.7. History-Taking Tips"
+  },
+  {
+   "t": "p",
+   "pl": "Ponieważ przejście z anagenu w telogen i wypadanie włosów nasila wiele czynników, u pacjentów zgłaszających wypadanie włosów trzeba zebrać dokładny wywiad. Harrison i Bergfeld (2009) zalecają uzyskać następujące informacje:",
+   "en": "As a variety of factors can promote anagen to telogen transition and contribute to hair loss, it is essential to take a thorough history for patients presenting with hair loss. Harrison and Bergfeld (2009) recommend obtaining the following information:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "czas trwania wypadania",
+    "przebieg epizodyczny czy ciągły",
+    "szacowany odsetek utraconych włosów",
+    "możliwe czynniki wywołujące i ich związek czasowy",
+    "niedawna operacja, gorączka, choroba, poród, stres psychiczny",
+    "choroby przewlekłe, nowotwór, zakażenie, choroba autoimmunologiczna, choroba wątroby lub nerek",
+    "wywiad miesiączkowy",
+    "kosmetyki i zabiegi na włosy",
+    "dieta, w tym witaminy i suplementy",
+    "wywiad rodzinny: AnA, AA, choroby autoimmunologiczne, choroby tarczycy",
+    "przyjmowane leki, w tym preparaty roślinne",
+    "radioterapia lub narażenie na metale ciężkie"
+   ],
+   "en": [
+    "Duration of hair shedding",
+    "Episodic or continuous patterns",
+    "Estimated percent hair loss",
+    "Potential triggers and temporal relationships",
+    "Recent surgery, fever, illness, childbirth, psychological stress",
+    "History of chronic disease, malignancy, infection, autoimmune disease, liver or renal disease",
+    "Menstrual history",
+    "Hair care products and procedures",
+    "Dietary history including vitamins and supplements",
+    "Family history of AnA, AA, autoimmune disease, or thyroid disorder",
+    "Medication history including botanicals",
+    "History of radiation therapy or heavy metal exposure"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Zalecamy też pytać o sen. Przydatność badań diagnostycznych omówiono w rozdziale 4.",
+   "en": "In addition, we recommend inquiring about sleep patterns. Evaluation and lab testing utility will be discussed in Section 4."
+  },
+  {
+   "t": "h",
+   "pl": "3. Czynniki nasilające przejście z telogenu w anagen i wzrost włosów",
+   "en": "3. Factors Increasing Telogen to Anagen Transition and Hair Growth"
+  },
+  {
+   "t": "p",
+   "pl": "Są też czynniki, które działają odwrotnie – nasilają przejście z telogenu w anagen i wspierają wzrost włosów: lepszy przepływ krwi, bezpośrednie pobudzanie mieszka i czynniki wzrostu (tab. 1).",
+   "en": "There are a variety of factors that conversely mediate telogen to anagen transition and thereby support hair growth, including increased blood flow, direct stimulation of the hair follicle, and growth factors (Table 1)."
+  },
+  {
+   "t": "more",
+   "title": "3.1. Przepływ krwi: masaż skóry głowy, minoksydyl, HIF-1α",
+   "sum": "Mieszek w anagenie potrzebuje dobrego ukrwienia. **Masaż skóry głowy**: 9 zdrowych mężczyzn, 4 min dziennie przez 24 tygodnie – grubsze włosy, zmiana ekspresji genów (2655 nasilonych, m.in. NOGGIN, BMP4, SMAD4, IL6ST; 2823 osłabionych, m.in. IL6). W ankiecie 327 osób po filmie instruktażowym 68,9% zgłosiło zahamowanie wypadania lub odrost, tym częściej, im więcej masażu (błąd przypominania).\n\n**Minoksydyl** rozszerza naczynia, działa też przeciwzapalnie, przez Wnt/β-kateninę i antyandrogennie; miejscowy zarejestrowany przez FDA w łysieniu androgenowym u mężczyzn i kobiet, doustny w małej dawce stosowany poza wskazaniami w AA i TE. Miejscowy 2% daje odrost z największym efektem po roku, bez różnicy 2% vs 5%; w metaanalizie różnica 16,7 (95% CI 9,34–24,03) dla wszystkich włosów i 20,9 (95% CI 9,07–32,74) dla włosów innych niż meszkowe, 2,28 razy większa szansa wzrostu niż na placebo (CI w oryginale 1,343–1,80 – błąd). **Doustny 5 mg/d** skuteczniejszy niż miejscowy 2% i 5% u mężczyzn; skuteczny u opornych na postać miejscową (17 badań, 634 pacjentów). Nadmierne owłosienie po minoksydylu u 35 kobiet z FPAnA poprawiło włączenie bikalutamidu (średnio 14,4 mg). Mikroigły z kwasem hialuronowym (u myszy) i nanonośniki ciekłokrystaliczne (u szczurów: odrost 3,6 mm bez leczenia, 4,3 mm po 5% minoksydylu, 5,6 mm po nanonośniku, p < 0,001; długość +19% vs +59%; dobra tolerancja u 12 ochotników) mogą zwiększać skuteczność przy mniejszych działaniach niepożądanych.\n\n**HIF-1α**: preparat wzmacniający HIF (20 osób, 9 miesięcy) – grubość +7,2%, gęstość +14,3%, połysk i elastyczność +20,3%; u 85% reagujących wypadanie −66,8% po 6 miesiącach, wzrost do 32,5% (średnio 1,8%); anagen +8,0%, telogen −14,0%.",
+   "min": 5,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "3.1. Zwiększony przepływ krwi",
+     "en": "3.1. Increased Blood Flow"
+    },
+    {
+     "t": "p",
+     "pl": "Rozwijające się mieszki otaczają głębokie sploty naczyniowe skóry właściwej. Naczynia dostarczają mieszkowi składniki odżywcze i usuwają produkty przemiany materii, dlatego prawidłowe ukrwienie jest niezbędne do wzrostu mieszka, o czym świadczą też właściwości angiogenne fazy anagenu.",
+     "en": "Developing hair follicles are surrounded by deep dermal vascular plexuses. Associated blood vessels function to supply nutrients to the developing follicle and foster waste elimination. As such, proper blood supply is necessary for effective hair follicle growth, further exemplified by the angiogenic properties of the anagen phase."
+    },
+    {
+     "t": "h3",
+     "pl": "3.1.1. Masaż skóry głowy",
+     "en": "3.1.1. Scalp Massage"
+    },
+    {
+     "t": "p",
+     "pl": "Teoretyczna korzyść z lepszego ukrwienia mieszków uzasadnia badanie masażu skóry głowy. W badaniu z 2016 r. dziewięciu zdrowych mężczyzn przez 24 tygodnie wykonywało codzienny, standaryzowany 4-minutowy masaż skóry głowy. Masaż zwiększył grubość włosów, nasilił ekspresję 2655 genów i osłabił 2823 genów; wśród nasilonych były geny związane z cyklem włosowym (NOGGIN, BMP4, SMAD4, IL6ST), a wśród osłabionych związany z wypadaniem włosów IL6. Autorzy wnioskowali, że masaż i wynikające z niego rozciąganie komórek brodawki skórnej mogą zwiększać grubość włosów przez zmianę ekspresji genów w tych komórkach.",
+     "en": "Theoretical benefits of increased blood flow to the hair follicles justifies the assessment of scalp massage on hair parameters. A 2016 study assessed the effect of a 4-min standardized daily scalp massage for 24 weeks among nine healthy men. Authors found scalp massage to increase hair thickness, upregulate 2655 genes, and downregulate 2823 genes; hair cycle-related genes including NOGGIN, BMP4, SMAD4, and IL6ST were among those upregulated, and hair-loss related IL6 was among those downregulated. The authors thereby concluded that a standardized scalp massage and subsequent dermal papilla cellular stretching can increase hair thickness, mediated by changes in gene expression in dermal papilla cells."
+    },
+    {
+     "t": "p",
+     "pl": "Spośród 327 respondentów ankiety, którzy po obejrzeniu filmu instruktażowego wykonywali standaryzowany masaż, 68,9% zgłosiło zahamowanie wypadania lub odrost włosów. Zgłaszane zmiany korelowały dodatnio z liczbą minut dziennie, liczbą miesięcy i łącznym wysiłkiem włożonym w masaż. Ograniczeniem są błąd przypominania i zależność od systematyczności i techniki pacjenta, ale wyniki sugerują obiecujący potencjał masażu, który zwiększa przepływ krwi.",
+     "en": "In addition, of 327 survey respondents attempting standardized scalp massages following demonstration video, 68.9% reported hair loss stabilization or regrowth. Positive associations existed between self-reported hair changes and estimated daily minutes, months, and total standardized scalp massage effort. This study is limited based on recall bias and reliance on patient adherence and technique, although it suggests promising therapeutic potential for standardized scalp massage, which functions to increase blood flow."
+    },
+    {
+     "t": "h3",
+     "pl": "3.1.2. Minoksydyl",
+     "en": "3.1.2. Minoxidil"
+    },
+    {
+     "t": "p",
+     "pl": "Podobnie działa **minoksydyl** – lek rozszerzający naczynia i zwiększający przepływ krwi, szeroko stosowany w leczeniu AnA. Minoksydyl miejscowy jest zarejestrowany przez FDA w MPAnA i FMPAnA (tak w oryginale; łysienie androgenowe typu żeńskiego), a doustny – zwłaszcza w małej dawce – stosuje się poza wskazaniami (off-label) w AA i TE.",
+     "en": "Similarly, minoxidil, a pharmacologic agent that relaxes blood vessels and increases blood flow, has been widely utilized for the management of AnA. While topical minoxidil has been FDA approved for MPAnA and FMPAnA, oral minoxidil, especially in a low dose, is used off-label for AA and TE."
+    },
+    {
+     "t": "p",
+     "pl": "Oprócz rozszerzania naczyń minoksydyl działa przeciwzapalnie, aktywuje szlak sygnałowy Wnt/β-katenina i działa antyandrogennie. Proponowano wpływ na fazy anagenu i telogenu; w badaniu na szczurach miejscowy minoksydyl przyspieszał syntezę DNA w opuszce anagenowej zamiast wydłużać anagen, ale w innych badaniach na zwierzętach skracał telogen i nasilał przejście z telogenu w anagen.",
+     "en": "In addition to the relaxation of blood vessels, minoxidil also acts as an anti-inflammatory agent, an inducer of the Wnt/β-catenin signaling pathway, and as an antiandrogen. Effects on anagen and telogen phases have been proposed, although a study in rats found that topical minoxidil increased DNA synthesis rate in the anagen bulb, rather than prolonging the length of the anagen phase. However, animal studies have described shortened telogen and increased telogen to anagen transition."
+    },
+    {
+     "t": "p",
+     "pl": "Obszerny przegląd minoksydylu doustnego i miejscowego wykazał, że **2% minoksydyl miejscowy** wywołuje odrost w okolicach czołowo-skroniowych i na szczycie głowy u mężczyzn z MPAnA, z największym efektem po roku stosowania. Nie było istotnych różnic skuteczności między roztworem 2% i 5%. W metaanalizie minoksydylu miejscowego średnia różnica wyniku dla całkowitego wzrostu włosów między minoksydylem a kontrolą wyniosła 16,7 (95% CI 9,34–24,03), a dla wzrostu włosów innych niż meszkowe 20,9 (95% CI 9,07–32,74). Osoby stosujące minoksydyl miały 2,28 razy większe prawdopodobieństwo wzrostu włosów niż na placebo (95% CI 1,343–1,80; tak w oryginale).",
+     "en": "A comprehensive review of oral and topical minoxidil found that 2% topical minoxidil prompts hair regrowth in both frontotemporal and vertex areas among males with MPAnA, with peak hair regrowth after one year of use. No significant differences were found between 2% and 5% topical solutions in terms of efficacy. A meta-analysis assessing topical minoxidil found an average score difference of 16.7 for the promotion of total hair growth between individuals receiving topical minoxidil vs. control (95% CI 9.34–24.03). An average difference of 20.9 (95% CI 9.07–32.74) was observed for non-vellus hair growth. Similarly, individuals using minoxidil had a 2.28× greater likelihood of exhibiting hair growth than those using a placebo (95% CI 1.343–1.80)."
+    },
+    {
+     "t": "p",
+     "pl": "Choć stosowany poza wskazaniami, **doustny minoksydyl 5 mg/d** był istotnie skuteczniejszy niż miejscowy 2% i 5% u mężczyzn z MPAnA. Małe dawki doustne i podjęzykowe mogą być też bezpieczne i skuteczne w FPAnA. Przegląd 17 badań z 634 pacjentami wykazał, że minoksydyl doustny jest skuteczny u pacjentów, którym nie pomogły postacie miejscowe.",
+     "en": "In addition, despite off-label use, oral minoxidil 5 mg/day exhibited significantly greater efficacy than both 2% and 5% topical minoxidil in males with MPAnA. Low dose oral minoxidil and sublingual may additionally be safe and effective in patients with FPAnA. Interestingly, a review of 17 studies with 634 patients found oral minoxidil to be an effective strategy among patients refractory to topical formulations."
+    },
+    {
+     "t": "p",
+     "pl": "Szukano sposobów na zachowanie skuteczności przy mniejszych działaniach niepożądanych, takich jak **nadmierne owłosienie** (ang. _hypertrichosis_). W retrospektywnym badaniu z 2022 r. u 35 pacjentek z FPAnA i nadmiernym owłosieniem po minoksydylu wyraźną poprawę dało włączenie lub zwiększenie dawki doustnego **bikalutamidu** (lek antyandrogenny). Bikalutamid w średniej dawce 14,4 mg pozwolił zwiększyć średnią dobową dawkę minoksydylu bez nadmiernego owłosienia.",
+     "en": "Despite minoxidil efficacy, authors have sought therapeutic strategies to maintain biological efficacy while reducing side effects, such as hypertrichosis. For example, a 2022 retroactive study of patients with minoxidil-induced hypertrichosis found clear improvement among 35 FPAnA patients following initiation or up-titration of oral bicalutamide, an antiandrogenic medication. Simultaneous bicalutamide treatment at a mean dose of 14.4 mg allowed an increase in the mean daily minoxidil dose without the development of hypertrichosis."
+    },
+    {
+     "t": "p",
+     "pl": "Szukano też nowych sposobów podawania minoksydylu. W badaniu z 2022 r. do podawania minoksydylu do komórek brodawki skórnej użyto biozgodnych i bezpiecznych **mikroigieł z kwasu hialuronowego** (HA). W mysim modelu łysienia po chemioterapii porównano je z minoksydylem nakładanym tradycyjnie. Sam roztwór HA zmniejszał wypadanie włosów; największy efekt (długość mieszków, gęstość włosów, grubość skóry właściwej) dawały mikroigły z minoksydylem, choć skuteczność była porównywalna z minoksydylem miejscowym. Mimo podobnej skuteczności mikroigły mogą zwiększać efekt przy mniejszych działaniach niepożądanych.",
+     "en": "In addition, authors have sought novel minoxidil delivery methods to maximize effects while minimizing side effects. A 2022 study used biocompatible and safe hyaluronic acid (HA)-constructed microneedles to deliver minoxidil to hair dermal papilla cells. A chemotherapy-induced alopecia murine model was used to examine the effects of HA-microneedle delivery of minoxidil compared to conventionally applied minoxidil. HA solution alone demonstrated reduced hair loss in mice with alopecia. Yet, authors observed maximal anti-alopecia effects with minoxidil loaded HA-microneedles, measured via hair follicle length, hair density, and dermal thickness, although efficacy was comparable with topical minoxidil treatment. Despite similar efficacy, microneedle delivery of minoxidil may maximize anti-alopecia effects while minimizing side effects during treatment."
+    },
+    {
+     "t": "p",
+     "pl": "W badaniu z 2022 r. oceniono **nanonośniki ciekłokrystaliczne** kierujące minoksydyl do mieszka włosowo-łojowego, trudno dostępnego, bo leżącego głęboko w skórze. U szczurów nanonośnik wybiórczo docierał do mieszka, zwiększając skuteczność i czas działania przy mniejszych działaniach niepożądanych. Po miesiącu nieleczone szczury miały średnio 3,6 mm odrostu, leczone wodno-alkoholowym 5% (w/v) minoksydylem – 4,3 mm, a leczone minoksydylem w nanonośniku – istotnie więcej (5,6 mm; p < 0,001). Długość włosów wzrosła o 19% przy minoksydylu wodno-alkoholowym i o 59% przy nanonośniku. U 12 zdrowych ochotników nałożenie preparatu na pięć miejsc na wewnętrznej (dłoniowej) stronie każdego przedramienia potwierdziło tolerancję i bezpieczeństwo. Badanie sugeruje, że nanonośnik ciekłokrystaliczny jest bezpiecznym i skutecznym sposobem wybiórczego podawania minoksydylu do mieszka, pozwalającym uzyskać większy efekt przy mniejszym stężeniu leku.",
+     "en": "Lastly, a 2022 study assessed the efficacy of liquid crystal nanocarriers to direct minoxidil to the pilosebaceous follicle, which is difficult to reach given its origination in deeper skin layers. Authors loaded minoxidil into the liquid crystal nanocarrier and assessed biological effectiveness compared to conventionally applied minoxidil among rats. The crystal nanocarrier selectively targeted the pilosebaceous follicle, increasing efficacy and duration of biological effects while reducing side effects. Whereas untreated rats depicted a mean 3.6 mm regrowth and rats treated with hydro-alcoholic 5% w/v minoxidil showed a mean 4.3 mm regrowth after one month, rats treated with minoxidil-loaded nanocarriers demonstrated a significantly (p < 0.001) greater mean re-growth (5.6 mm). The percentage of hair length increase was 19% and 59% for rats treated with hydro-alcoholic minoxidil and minoxidil-loaded nanocarriers, respectively. In addition, 12 healthy human volunteers demonstrated tolerability and safety of the nanocarrier via a safety evaluation characterized by treatment application on five ventral surfaces of each forearm. This study suggests the liquid crystal nanocarrier is a safe and effective vehicle to delivery minoxidil selectively to the pilosebaceous follicle, allowing reduced concentrations of active compound to achieve greater biologic efficacy."
+    },
+    {
+     "t": "h3",
+     "pl": "3.1.3. HIF-1α",
+     "en": "3.1.3. HIF-1α"
+    },
+    {
+     "t": "p",
+     "pl": "**Czynnik indukowany hipoksją** (ang. _hypoxia inducible factor_, HIF) to czynnik transkrypcyjny, który odpowiada na niedotlenienie, regulując angiogenezę. Komórki brodawki skórnej reagują na hipoksję, a pobudzenie HIF wpływa na tworzenie nowych naczyń i regenerację, co przeciwdziała niedostatkowi naczyń i składników odżywczych typowemu dla AnA. W badaniu z 2023 r. oceniono preparat wzmacniający HIF (ang. _HIF strengthening factor_, HSF). Dwadzieścia osób (4 kobiety, 16 mężczyzn) stosowało go raz dziennie przez dziewięć miesięcy. Grubość włosów wzrosła o 7,2%, gęstość o 14,3%, a połysk i elastyczność o 20,3%. U osób reagujących na leczenie (85% grupy) po sześciu miesiącach wypadanie zmniejszyło się o 66,8%, a wzrost włosów zwiększył się nawet o 32,5% (średnio o 1,8%). W badanym obszarze odsetek włosów anagenowych wzrósł średnio o 8,0%, a telogenowych zmalał o 14,0%, co wskazuje, że preparat nasila przejście z telogenu w anagen.",
+     "en": "Hypoxia inducible factor (HIF) is a transcription factor that responds to hypoxic stress via angiogenesis regulation. As dermal papilla cells are reactive to hypoxia, HIF stimulation modulates neovascularization and regeneration, which is necessary to combat the lack of blood vessel and nutrient supply characteristic of AnA. Thus, a 2023 study assessed the effect of HIF strengthening factor (HSF) hair restoration on various hair parameters. Twenty subjects, four female and sixteen male, underwent a once-daily application of HSF hair restoration technology for nine months. Authors observed a 7.2% increase in hair thickness, 14.3% increase in hair density, and a 20.3% increase in shine and elasticity. Treatment-responsive subjects (85% of the cohort) depicted a 66.8% reduction in hair loss after six months of treatment, with an increase in hair growth up to 32.5% (mean 1.8%). Lastly, the test area depicted an average anagen hair percent increase of 8.0% and an average telogen hair percent decrease of −14.0%, depicting the ability of HSF hair restoration technology to promote telogen to anagen transition."
+    }
+   ]
+  },
+  {
+   "t": "more",
+   "title": "3.2. Bezpośrednie pobudzanie mieszka: zioła, suplementy, światło, prostaglandyny",
+   "sum": "**Zioła** (przeglądy z 2019 r.): najwięcej dowodów dla _Curcuma aeruginosa_, palmy sabałowej, dyni, koniczyny łąkowej i żeń-szenia (prawdopodobnie hamowanie 5-alfa-reduktazy); _Curcuma aeruginosa_ działa synergistycznie z minoksydylem; za melatoniną miejscowo i kapsaicyną (5 badań) przemawiają kolejne badania. Morwa biała aktywuje beta-kateninę i anagen w komórkach brodawki; _Eclipta alba_ 5% u szczurów – więcej mieszków w anagenie niż po minoksydylu 2%; kwercetyna (z pstrolistki) poprawia czynność mitochondriów i zwiększa czynniki wzrostu w komórkach i mieszkach, a u myszy z AA poprawiała odrost i chroniła przed łysieniem po przegrzaniu (0% vs 24% w grupie placebo). **Olejek rozmarynowy** vs minoksydyl 2% (60 pacjentów, 6 miesięcy): w obu grupach więcej włosów (p < 0,05), bez różnicy, minoksydyl częściej dawał świąd. Olejek lawendowy 3% i 5% oraz minoksydyl 3% u myszy zwiększały liczbę mieszków. Proantocyjanidyny z pestek winogron: proliferacja +230%; procyjanidyna B-2 1% (30 mężczyzn, 6 miesięcy): większa gęstość (p < 0,0001).\n\n**Suplementy**: Nutrafol (40 kobiet, 6 miesięcy) – więcej włosów terminalnych i meszkowych (p < 0,009); Viviscal (60 kobiet, 3 miesiące) – więcej włosów terminalnych (p < 0,0001); olej z pestek dyni 450 mg (76 mężczyzn, 24 tygodnie) – liczba włosów +40% vs +10% (p < 0,001).\n\n**Światło niskoenergetyczne** (czerwone i bliska podczerwień): w FPAnA podobnie skuteczne jak minoksydyl, połączenie najlepsze; metaanaliza 11 badań – gęstość włosów SMD 1,316 (95% CI 0,993–1,639), lepiej przy małej częstotliwości (SMD 1,555) niż dużej (0,949).\n\n**Prostaglandyny**: latanoprost (lek na jaskrę, wydłuża rzęsy) 0,1% na skórę głowy u 16 mężczyzn przez 24 tygodnie – większa gęstość niż placebo (p < 0,001); bimatoprost pobudza anagen u ludzi i myszy. Prostaglandyna D2 działa odwrotnie – jest jej więcej w łysej skórze, szczyt w późnym anagenie; nie każda prostaglandyna pomaga.",
+   "min": 7,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "3.2. Bezpośrednie pobudzanie mieszka włosowego",
+     "en": "3.2. Direct Stimulation of the Hair Follicle"
+    },
+    {
+     "t": "p",
+     "pl": "Wykazano, że zioła, suplementy, prostaglandyny i metody świetlne pobudzają wzrost włosów przez bezpośrednie działanie na mieszek.",
+     "en": "Herbs, supplements, prostaglandins, and light-based approaches have been shown to promote hair growth via direct stimulation of the hair follicle."
+    },
+    {
+     "t": "h3",
+     "pl": "3.2.1. Zioła i fitozwiązki",
+     "en": "3.2.1. Herbs and Phytochemicals"
+    },
+    {
+     "t": "p",
+     "pl": "Przegląd z 2019 r. podsumował badania kliniczne ziół w leczeniu wypadania włosów. Najwięcej dowodów przemawiało za ziołami: „_Curcuma aeruginosa_ (różowy i niebieski imbir), _Serenoa repens_ (palma sabałowa), _Cucurbita pepo_ (dynia), _Trifolium pratense_ (koniczyna łąkowa) i _Panax ginseng_ (chiński czerwony żeń-szeń)”. Ich korzystny wpływ może wynikać z hamowania 5-alfa-reduktazy.",
+     "en": "A review article conducted in 2019 summarized a variety of clinical trials that assessed the use of herbs for the treatment of hair loss. The most evidence for promoting hair growth was attributed to many herbs including, “Curcuma aeruginosa (pink and blue ginger), Serenoa repens (palmetto), Cucurbita pepo (pumpkin), Trifolium pratense (red clover), and Panax ginseng (Chinese red ginseng)”. The article states that the beneficial effects on hair growth from these herbs is possibly due to their inhibitory effects on 5-alpha-reductase."
+    },
+    {
+     "t": "p",
+     "pl": "Inny przegląd z 2019 r. podsumował metody alternatywne. _Curcuma aeruginosa_ w połączeniu z minoksydylem może działać synergistycznie. Kilka badań przemawiało za **miejscową melatoniną**, która zwiększała liczbę i gęstość włosów oraz odsetek włosów anagenowych. Pięć badań zgodnie przemawiało za **kapsaicyną**: jedno opisało zwiększony wzrost włosów po podaniu doustnym, pozostałe po miejscowym.",
+     "en": "An additional review study, also conducted in 2019, summarized different alternative remedies for the treatment of alopecia. Among the herbal treatments described, it was noted that Curcumin aeruginosa, when used in combination with minoxidil, can provide synergistic hair growth effects. Multiple studies summarized also supported the efficacy of topical melatonin, with results indicating that melatonin can increase hair counts, hair density, and anagen hair. Five studies also consistently supported the use of capsaicin for hair growth. One study described increased hair growth with oral supplementation and the remaining studies utilized topical capsaicin, which also displayed increases in hair growth."
+    },
+    {
+     "t": "p",
+     "pl": "_Morbus alba_ (tak w oryginale; poprawnie _Morus alba_, morwa biała) wpływa na cykl włosowy. W badaniu z 2021 r. na komórkach brodawki skórnej mieszka (HFDPC) aktywowała beta-kateninę, a w efekcie fazę anagenu, co przemawia za jej możliwym zastosowaniem w leczeniu wypadania włosów.",
+     "en": "Furthermore, Morbus alba, otherwise known as white mulberry, is an herb that has been shown to influence the hair growth cycle. A study conducted in 2021 on hair follicle dermal papilla cells (HFDPCs) displayed promising results. Morbus alba was found to cause activation of beta-catenin in HFDPCs which subsequently caused activation of the anagen phase. This finding supports the potential use of Morbus alba as a possible treatment option for hair loss."
+    },
+    {
+     "t": "p",
+     "pl": "Obiecujące działanie ma też **bhringaraj** (_Eclipta alba_). Samce szczurów albinosów otrzymywały miejscowo _Eclipta alba_ w postaci 5% wyciągu eterem naftowym albo kontrolę dodatnią – minoksydyl 2%. W grupie _Eclipta alba_ więcej mieszków było w anagenie niż w grupie kontrolnej.",
+     "en": "Bhrinjaraj, otherwise known as Eclipta alba, has also shown promising effects on hair growth. A study was conducted on male albino rats, and they received either topical Eclipta alba formulated into a 5% petroleum ether extract or the positive control, Minoxidil 2%. The results showed that the treatment group with Eclipta alba had higher counts of hair follicles in the anagen phase compared to the control."
+    },
+    {
+     "t": "p",
+     "pl": "Korzystnie działa też **kwercetyna**, składnik wyciągu z _Hottuyunia cordata_ (tak w oryginale; poprawnie _Houttuynia cordata_, pstrolistka sercowata). W badaniu z 2020 r. na ludzkich komórkach brodawki skórnej (hDPC) wyciąg istotnie poprawiał czynność mitochondriów: zwiększał potencjał błony mitochondrialnej i wytwarzanie NADPH. Wzrosła ekspresja Bcl2 – markera anagenu zwiększającego przeżycie komórek – a także Ki67 (marker proliferacji), czynników wzrostu (VEGF, bFGF, KGF) oraz fosforylacja Akt, Erk i CREB. Wyciąg zwiększał wzrost łodygi w hodowanych ludzkich mieszkach. Autorzy przypisali to aktywacji szlaku MAPK/CREB i wynikającej z niej zwiększonej ekspresji czynników wzrostu.",
+     "en": "Additionally, quercetin, which is a component of Hottuyunia cordata extract, has also shown to have beneficial effects for hair growth. A study conducted in 2020 utilized human dermal papilla cells (hDPCs) to test the effects of the extract. They found significant effects on the function of mitochondria. Specifically, the mitochondrial membrane potentials and NADPH production was found to be increased, suggesting enhanced mitochondrial function. Furthermore, Bcl2 expression increased which is a marker for the anagen phase and increases cell survival. The expressions of the following were also found to be increased: Ki67 (cell proliferation marker), various growth factors such as VEGF, bFGF, KGF, and phosphorylation of Akt, Erk, and CREB. The extract was found to increase hair shaft growth, specifically in cultured human hair follicles. Overall, the researchers attributed the increased hair growth to the activation of the MAPK/CREB pathway which led to the increased expression of growth factors due to quercetin application."
+    },
+    {
+     "t": "p",
+     "pl": "Badanie na myszach potwierdziło korzystny wpływ kwercetyny. Myszy z łysieniem plackowatym dostawały wstrzyknięcia kwercetyny albo placebo; po kwercetynie włosy w ogniskach odrastały lepiej, po placebo nie. U myszy bez łysienia, u których łysienie wywołano przegrzewaniem, żadna mysz po kwercetynie nie zachorowała, a w grupie placebo – 24%. Kwercetyna może więc być opcją leczenia, ale potrzeba badań u ludzi.",
+     "en": "Another study testing quercetin in mouse models further supported the beneficial effects on hair growth. Mice with alopecia areata were given either quercetin or placebo injections. The results showed that the mice receiving the quercetin injections had improved hair growth in lesioned areas whereas the placebo group did not. The researchers also utilized non-alopecic mice and heat-treated them to induce alopecia; placebo or quercetin injections were then provided. They found that none of the mice receiving quercetin injections developed alopecia, whereas 24% of the placebo group did develop alopecia. Thus, quercetin may be a viable treatment option for treating alopecia although additional studies in humans are warranted."
+    },
+    {
+     "t": "p",
+     "pl": "**Olejek rozmarynowy** również ma zwiększać wzrost włosów. W badaniu z 2015 r. 60 pacjentów przez 6 miesięcy stosowało miejscowo minoksydyl 2% albo olejek rozmarynowy. W obu grupach liczba włosów istotnie wzrosła w porównaniu ze stanem wyjściowym (p < 0,05), bez istotnej różnicy między grupami – olejek dał więc wyniki porównywalne z minoksydylem. Minoksydyl częściej powodował świąd skóry głowy (p < 0,05). Badano też **olejek lawendowy** (ang. _lavender oil_, LO): w badaniu na myszach z 2016 r. porównano 3% LO, 5% LO i 3% minoksydyl nakładane na grzbiet raz dziennie, 5 dni w tygodniu przez miesiąc. We wszystkich trzech grupach liczba mieszków istotnie wzrosła, ale autorzy nie skomentowali różnic między grupami.",
+     "en": "Rosemary oil is another herbal remedy that has been suggested to increase hair growth. A study conducted in 2015 recruited 60 patients and assigned them to either use topical minoxidil 2% or rosemary oil for 6 months. By the end of the study both groups displayed significant increases in hair counts (p < 0.05) compared to baseline, although there was no significant difference between the two groups. Nevertheless, rosemary oil in this study showed comparable results to minoxidil. Interestingly, minoxidil also was observed to be more commonly associated with scalp itching (p < 0.05). Lavender oil (LO) has also been tested as a hair growth remedy. A study conducted in 2016 with mouse models assessed 3% LO vs. 5% LO vs. 3% minoxidil applied topically on the backs of mice once a day, 5 days per week for 1 month. They found that hair follicles significantly increased in all 3 groups by the end of the study, however, they did not comment on the difference among the groups."
+    },
+    {
+     "t": "p",
+     "pl": "Obiecujące wyniki dają też **proantocyjanidyny**. W badaniu na mysich komórkach mieszka proantocyjanidyny z pestek winogron zwiększyły proliferację o 230% w porównaniu z podłożem kontrolnym; autorzy przypisują to nasileniu przejścia z telogenu w anagen. W innym badaniu 30 mężczyzn z łysieniem typu męskiego przez 6 miesięcy nakładało na skórę głowy dwa razy dziennie 1% procyjanidynę B-2 z wyciągu z jabłek albo placebo; gęstość włosów na koniec była istotnie większa w grupie leczonej (p < 0,0001).",
+     "en": "Proanthocyanins have also shown promising results for hair growth in the literature. A study conducted on mouse hair follicle cells found that proanthocyanins extracted from grape seeds caused a 230% increase in proliferation compared to the control vehicle. The authors attribute the hair growth effects to the proanthocyanins ability to increase transition from the telogen phase to the anagen phase. Another study studied the effects of procyanidin B2 derived from apple extract. Thirty male subjects with male-pattern hair loss were recruited and instructed to apply either 1% procyanidin B-2 or placebo to the scalp twice daily for 6 months. Hair density at the end of the study was significantly higher in the treatment group (p < 0.0001)."
+    },
+    {
+     "t": "p",
+     "pl": "W piśmiennictwie zbadano wiele ziół w leczeniu łysienia; wiele badań dało obiecujące wyniki i zioła stanowią kolejną opcję dla pacjentów z wypadaniem włosów.",
+     "en": "Overall, there are many herbs that have been tested in the literature for their effectiveness in treating alopecia. Many of these trials have found promising results, and thus they provide another treatment modality for patients experiencing hair loss to utilize."
+    },
+    {
+     "t": "h3",
+     "pl": "3.2.2. Suplementy",
+     "en": "3.2.2. Supplements"
+    },
+    {
+     "t": "p",
+     "pl": "Suplementy na wzrost włosów również intensywnie badano. W badaniu z randomizacją z 2018 r. 40 kobiet z subiektywnym przerzedzeniem włosów przez 6 miesięcy przyjmowało suplement ziołowy (marka Nutrafol) albo placebo. Suplement zawierał m.in. kurkuminę, ashwagandhę i palmę sabałową. W 90. i 180. dniu liczba włosów terminalnych i meszkowych w grupie leczonej istotnie wzrosła w porównaniu z placebo (p < 0,009). Suplement oparty głównie na białku morskim (marka Viviscal) badano w osobnym badaniu z randomizacją i placebo: 60 kobiet z przerzedzonymi włosami przyjmowało placebo albo suplement dwa razy dziennie przez 3 miesiące; liczba włosów terminalnych istotnie wzrosła w grupie leczonej (p < 0,0001).",
+     "en": "Supplements for hair growth have also been heavily researched for hair growth. In a randomized controlled trial conducted in 2018, 40 women with self-perceived hair thinning were recruited to either take the herbal supplement (brand: Nutrafol) or placebo for 6 months. The supplement was noted to include a variety of ingredients including curcumin, ashwagandha, and saw palmetto. By days 90 and 180, the treatment group experienced a significant increase in the terminal and vellus hair counts compared to the placebo (p < 0.009). Another supplement composed largely of marine protein (brand: Viviscal) were also tested in a separate randomized placebo-controlled trial. Participants included 60 women with thinning hair and were asked to take either placebo or the supplement twice daily for 3 months. The results showed a significant increase in the terminal hair counts in the treatment group compared to placebo (p < 0.0001)."
+    },
+    {
+     "t": "p",
+     "pl": "Korzystny okazał się też **olej z pestek dyni**. W badaniu z randomizacją 76 mężczyzn z łysieniem androgenowym przez 24 tygodnie przyjmowało 450 mg oleju z pestek dyni albo placebo. Liczba włosów wzrosła o 40% w grupie oleju i tylko o 10% w grupie placebo (p < 0,001). Dokładny mechanizm nie jest znany; olej zawiera dużo delta-7-fitosteroli i może hamować 5-alfa-reduktazę.",
+     "en": "Pumpkin seed oil supplements have also been shown to be beneficial for hair loss. A randomized control trial including 76 males with androgenetic alopecia were instructed to either take 450 mg of pumpkin seed oil supplements or placebo for 24 weeks. Hair counts improved by 40% in those taking pumpkin seed oil whereas hair counts only improved 10% in the placebo group (p < 0.001). The exact mechanism in the hair cycle is not known, however it is thought that pumpkin seed oil is enriched for delta-7-phytosterols and may inhibit 5-alpha-reductase activity."
+    },
+    {
+     "t": "h3",
+     "pl": "3.2.3. Metody świetlne",
+     "en": "3.2.3. Light-Based Approaches"
+    },
+    {
+     "t": "p",
+     "pl": "**Terapia światłem niskoenergetycznym** (ang. _low level light therapy_) to lecznicze naświetlanie małymi dawkami światła czerwonego i bliskiej podczerwieni. Wykazano zwiększony wzrost włosów u myszy z łysieniem po chemioterapii i z AA oraz u mężczyzn i kobiet. Proponowane mechanizmy to pobudzanie komórek macierzystych naskórka w wybrzuszeniu mieszka i nasilenie przejścia z telogenu w anagen. Choć minoksydyl i finasteryd to jedyne leki zarejestrowane przez FDA w AnA, w badaniu z 2017 r. u pacjentek z FPAnA terapia światłem była podobnie skuteczna jak minoksydyl miejscowy, a leczenie skojarzone dawało największe zadowolenie i najniższe wyniki w skali Ludwiga.",
+     "en": "Low level light therapy refers to therapeutic exposure to low levels of red and near infrared light. Studies have demonstrated increased hair growth in mice with chemotherapy-induced alopecia and AA, in addition to both men and women human subjects. Proposed mechanisms of efficacy include stimulation of epidermal stem cells residing in the hair follicle bulge and promoting increased telogen to anagen phase transition. Interestingly, while minoxidil and finasteride are the only FDA-approved drugs for AnA, a 2017 study found comparable efficacy among patients receiving low-level light therapy versus topical minoxidil among patients with FPAnA. In addition, combination therapy resulted in the greatest patient satisfaction and lowest Ludwig classification scores of AnA."
+    },
+    {
+     "t": "p",
+     "pl": "Metaanaliza jedenastu badań z randomizacją i podwójnie ślepą próbą wykazała istotny wzrost gęstości włosów u pacjentów z AnA leczonych światłem niskoenergetycznym w porównaniu z placebo; standaryzowana różnica średnich (SMD) 1,316 (95% CI 0,993–1,639). Terapia była skuteczna u mężczyzn i kobiet. W analizie podgrup wzrost był większy przy terapii o małej częstotliwości (SMD 1,555; 95% CI 1,132–1,978) niż o dużej (SMD 0,949; 95% CI 0,644–1,253). Mimo niejednorodności badań wyniki wskazują, że terapia światłem jest obiecująca w AnA, choć trzeba ustalić optymalną długość fali i dawkowanie.",
+     "en": "A meta-analysis including eleven double-blinded randomized controlled trials found a significant increase in hair density among patients with AnA receiving low level light therapy compared to those in the placebo-controlled group; the standardized mean difference (SMD) was 1.316 (95% CI 0.993–1.639). Low level light therapy was effective for men and women. Furthermore, a subgroup analysis observed a more significant increase in hair growth in those receiving low-frequency therapy (SMD 1.555, 95% CI 1.132–1.978) than receiving high-frequency therapy (SMD 0.949, 95% 0.644–1.253). Despite the limitation of the heterogeneity of included trials, these results suggest low level light therapy to be a promising therapeutic strategy for AnA, although further research is necessary to determine the optimal wavelength and dosimetric parameters for hair growth."
+    },
+    {
+     "t": "h3",
+     "pl": "3.2.4. Prostaglandyny",
+     "en": "3.2.4. Prostaglandins"
+    },
+    {
+     "t": "p",
+     "pl": "**Latanoprost** – agonista receptora prostaglandyny F2 – bezpośrednio pobudza wzrost i pigmentację rzęs i włosów wokół oczu. Stosowany w jaskrze, przeprowadza mieszki z telogenu w anagen, co potwierdza zwiększona liczba i długość rzęs u leczonych. Następnie oceniano latanoprost w badaniach klinicznych u pacjentów z łysieniem. W badaniu z 2012 r. 16 mężczyzn z łagodnym łysieniem androgenowym przez 24 tygodnie nakładało 0,1% roztwór latanoprostu na jeden obszar skóry głowy, a placebo na inny; w obszarze leczonym gęstość włosów była istotnie większa (p < 0,001).",
+     "en": "Latanoprost is a prostaglandin F2 agonist and has been shown to have a direct effect on hair growth and pigmentation in eyelashes and hair around the eyes. Clinically used to treat glaucoma, this medication was found to affect the follicles in the telogen phase and cause them to move to the anagen phase; this was supported by the increased number and length of eyelashes seen in patients using latanoprost. Subsequently, the application of latanoprost for patients experiencing alopecia was assessed in clinical studies. One conducted in 2012 studied the effects of 0.1% latanoprost solution applied to the scalp for 24 weeks. Participants included 16 males with mild androgenetic alopecia and were instructed to apply placebo on one area of the scalp and the treatment on another area. The results indicated that the area of scalp receiving latanoprost had significantly improved hair density compared to placebo (p < 0.001)."
+    },
+    {
+     "t": "p",
+     "pl": "Inna prostaglandyna, **bimatoprost** (analog prostamidu F2), także korzystnie wpływała na wzrost włosów u ludzi i myszy. W badaniu z 2013 r. pobudzał anagen mieszków, zwiększając długość włosów. Potwierdzono też obecność receptorów prostanoidowych w mieszkach skóry głowy in vivo, więc mieszki te prawdopodobnie mogą podobnie reagować na bimatoprost.",
+     "en": "Another prostaglandin known as bimatoprost, a prostamide-F2 analog, was also found to have a positive effect on hair growth in human and mouse models. A study conducted in 2013 also found that bimatoprost, in both humans and mice, stimulated the anagen phase of hair follicles prompting an increase in hair length, i.e., promoting hair growth. The study also confirmed the presence of prostanoid receptors in human scalp hair follicles in vivo, opening the strong possibility that scalp follicles can also respond to bimatoprost in a similar fashion."
+    },
+    {
+     "t": "p",
+     "pl": "Nie wszystkie prostaglandyny pobudzają wzrost włosów. U osób z łysieniem androgenowym skóra łysa w porównaniu z owłosioną miała więcej syntazy prostaglandyny D2 (na poziomie mRNA i białka) i więcej samej prostaglandyny D2. Stężenie syntazy PGD2 stopniowo rosło w anagenie, ze szczytem w późnym anagenie, w chwili przejścia w katagen (fazę zanikania). Autorzy wnioskowali, że PGD2, hamując wzrost włosów, równoważy pobudzające działanie PGE2 i PGF2. Prostaglandyny są obiecującą opcją leczenia łysienia, wymagającą większych badań; lekarz musi jednak wiedzieć, którą polecić, bo nie wszystkie działają tak samo.",
+     "en": "It is important to note, however, that not all prostaglandins induce hair growth. In a study analyzing individuals with androgenetic alopecia with a bald scalp versus a haired scalp, it was discovered that there was an elevated level of prostaglandin D2 synthase at the mRNA and protein levels in bald individuals. They were also found to have an elevated level of prostaglandin D2. When analyzing the level of prostaglandin D2 synthase presence through the various phases of hair follicular growth, it was found that the level steadily increased throughout the anagen phase with a peak in late anagen, at the time of transition to the catagen (breakdown) phase. Therefore, the study concluded that PGD2’s hair loss effect represents a counterbalance to PGE2 and PGF2’s hair growth effects. In conclusion, prostaglandins are a promising treatment option for alopecia that require larger clinical studies; however, clinicians should be aware of which one to recommend for hair growth, as not all prostaglandins are alike."
+    }
+   ]
+  },
+  {
+   "t": "more",
+   "title": "3.3. Czynniki wzrostu i osocze bogatopłytkowe (PRP)",
+   "sum": "**PRP** zawiera czynniki wzrostu (PDGF, TGF-β, VEGF, EGF, IGF, FGF), które indukują anagen i tworzenie nowych mieszków i naczyń. W trzech metaanalizach liczba włosów na cm² w AnA wzrosła vs placebo o 17,9 (177 pacjentów; 95% CI 5,8–30,5; p = 0,004), 38,8 (262 pacjentów; 95% CI 22,22–55,28) i 30,4 (95% CI 1,77–58,93). Metaanaliza z 2020 r.: u mężczyzn większa gęstość i grubość włosów (gęstość tylko przy podwójnym wirowaniu), u kobiet tylko grubość – lepsze może być większe stężenie płytek. Schemat leczenia nie jest ustalony; wpływ diety przed pobraniem PRP na leczenie włosów nie był badany.",
+   "min": 2,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "3.3. Czynniki wzrostu i osocze bogatopłytkowe",
+     "en": "3.3. Growth Factors and Platelet Rich Plasma"
+    },
+    {
+     "t": "p",
+     "pl": "**Osocze bogatopłytkowe** (ang. _platelet rich plasma_, PRP) stosowano tradycyjnie, by uzupełnić własne płytki pacjenta i przyspieszyć gojenie. Duża zawartość czynników wzrostu skłoniła do badania PRP w łysieniu. Czynniki wzrostu pobudzają wzrost włosów i nasilają przejście z telogenu w anagen; np. w badaniu na myszach czynnik wzrostu fibroblastów (FGF) indukował anagen. W PRP są głównie: płytkopochodny czynnik wzrostu (PDGF), transformujący czynnik wzrostu β (TGF-β), czynnik wzrostu śródbłonka naczyniowego (VEGF), naskórkowy czynnik wzrostu (EGF), insulinopodobny czynnik wzrostu (IGF) i FGF.",
+     "en": "Platelet rich plasma (PRP) has conventionally been used to supplement a patient’s endogenous platelet supply to promote increased healing. However, its prominent supply of growth factors has prompted assessment of PRP for alopecia. Growth factors promote hair growth and increase the telogen to anagen transition. For example, a murine study found the fibroblast growth factor (FGF) induced the anagen phase and subsequently promoted hair growth. Growth factors prominently included in PRP include platelet-derived growth factor (PDGF), transforming growth factor β (TGF-β), vascular endothelial growth factor (VEGF), epidermal growth factor (EGF), insulin-like growth factor (IGF) and FGF."
+    },
+    {
+     "t": "p",
+     "pl": "Czynniki wzrostu z PRP pobudzają powstawanie nowych mieszków i naczyń. Trzy metaanalizy oceniały wpływ wstrzyknięć PRP w porównaniu z placebo na liczbę włosów na cm² w AnA. W pierwszej (177 pacjentów) średnia poprawa wyniosła 17,9 (95% CI 5,8–30,5; p = 0,004), w drugiej (262 pacjentów) średnia różnica 38,8 (95% CI 22,22–55,28; p < 0,00001), a w trzeciej (badania w układzie równoległym lub „połowa głowy”) 30,4 (95% CI 1,77–58,93; p < 0,00001).",
+     "en": "The growth factors of platelet-rich plasma stimulate the development of new follicles and neovascularization. Three meta-analyses have assessed the efficacy of PRP injections compared to placebo control on the number of hairs per cm^2^ among patients with AnA. One meta-analysis involving 177 patients found a mean improvement of PRP treatment compared to placebo of 17.9 (95% CI 5.8–30.5, p = 0.004); a second meta-analysis with 262 AnA patients observed a mean difference of 38.8 (95% CI 22.22–55.28, p < 0.00001); and a third meta-analysis including studies with parallel or half-head design found a mean difference of 30.4 (95% CI 1.77–58.93, p < 0.00001)."
+    },
+    {
+     "t": "p",
+     "pl": "Mimo skuteczności w AnA zaobserwowano różnice między płciami. Metaanaliza z 2020 r. wykazała, że u mężczyzn PRP istotnie zwiększało gęstość i grubość włosów, a u kobiet tylko grubość, bez istotnego wzrostu gęstości. U mężczyzn gęstość rosła istotnie tylko przy metodzie podwójnego wirowania, a nie pojedynczego; autorzy sądzą, że skuteczność może poprawić większe stężenie płytek. Wstrzyknięcia PRP wydają się skuteczne we wczesnych badaniach, z nieco innym efektem u mężczyzn i kobiet; trzeba ustalić optymalny schemat leczenia. Nie oceniano też wpływu diety w dniach przed pobraniem PRP na wynik leczenia włosów, choć dieta wpływa na jakość PRP.",
+     "en": "Despite the efficacious results described by each meta-analysis for the use in AnA, gender differences have been observed. A 2020 meta-analysis found that while PRP significantly increased hair density and hair diameter from baseline in men, PRP only increased hair diameter in women, in the absence of significantly increased hair density. Furthermore, hair density in men was only significantly increased by a double spin method, in contrast to a single spin method. The authors conclude that PRP effectiveness may be improved via higher platelet concentrations. Ultimately, PRP injections appear to have clinical efficacy in early studies albeit slightly different effects in men vs. women. Future research is necessary to establish the optimal treatment protocol for both men and women with AnA. Also, the role of diet in the days prior to collection of the PRP has not been assessed in conjunction with hair, although diet influences the quality of the PRP."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "4. Badania laboratoryjne",
+   "en": "4. Diagnostic Lab Testing"
+  },
+  {
+   "t": "more",
+   "title": "4.1. Ferrytyna",
+   "sum": "**Ferrytyna** odzwierciedla zapasy żelaza (niska – niedobór żelaza, ale też niedoczynność tarczycy i niedobór witaminy C). Żelazo jest kofaktorem reduktazy rybonukleotydowej (synteza DNA) w szybko dzielących się komórkach mieszka.\n\n**Kobiety przed menopauzą**: Rasheed i wsp. (18–45 lat; 80 z TE/FPHL vs 40 zdrowych) – średnio **14,7 μg/l w TE, 23,9 μg/l w FPHL vs 43,5 μg/l** (p < 0,001). W 2022 r. istotnie niższa ferrytyna (< 70 μg/l) tylko przed menopauzą (p = 0,01). W 2013 r. przed menopauzą 30,67 vs 69,32 μg/l (p < 0,001), po menopauzie 83,22 vs 85,38 μg/l (bez różnicy). Przyczyna: utrata krwi z miesiączką; po menopauzie niedobór żelaza rzadszy (zaburzenia wchłaniania, krwawienie z przewodu pokarmowego), a danych mało.\n\n**Mężczyźni**: Tahlawy i wsp. (30 vs 30) – bez różnicy; Park i wsp. (97 mężczyzn z MPHL) – 132,3 vs 210,2 μg/l (p < 0,001), ale **obie wartości w normie**. U mężczyzn związek niepewny, za mało badań na zalecenia.",
+   "min": 4,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "4.1. Ferrytyna",
+     "en": "4.1. Ferritin"
+    },
+    {
+     "t": "p",
+     "pl": "Żelazo jest niezbędne do wytwarzania hemoglobiny i mioglobiny, które rozprowadzają tlen w organizmie; uczestniczy też w wytwarzaniu niektórych hormonów i w prawidłowym wzroście i rozwoju. **Ferrytyna** to białko magazynujące żelazo w komórkach – bez niej żelazo wewnątrzkomórkowe wytwarzałoby wolne rodniki uszkadzające komórkę. Stężenie ferrytyny w surowicy odzwierciedla ogólne zapasy żelaza. Niska ferrytyna wskazuje na niedobór żelaza, najczęściej z niedokrwistością, ale bywa też w niedoczynności tarczycy i niedoborze askorbinianu (witaminy C).",
+     "en": "Iron is a mineral that is integral for the body. It allows for humans to produce hemoglobin and myoglobin which are essential for the distribution of oxygen within the body. Additionally, iron plays a role in the production of certain hormones and allows for normal growth and development. Ferritin is a protein that allows for the intracellular storage of iron as, without it, iron intracellularly can produce free radicals which can damage cell machinery. Serum ferritin levels can be a marker for overall iron storage levels in the body. Low serum ferritin levels have been supportive of an iron deficiency, anemia most commonly, however low levels can also be found in hypothyroidism and ascorbate deficiency."
+    },
+    {
+     "t": "p",
+     "pl": "Badania sugerują związek niskiej ferrytyny z wypadaniem włosów. Mechanizm nie jest znany; jedna z teorii wskazuje, że żelazo jest kofaktorem **reduktazy rybonukleotydowej** – enzymu ograniczającego szybkość syntezy DNA. Komórki mieszka szybko się dzielą i stale potrzebują tego enzymu, a niedobór żelaza może ograniczać jego wydajność, zmniejszając odnowę komórek i wzrost włosów. Dlatego u pacjenta z wypadaniem włosów często ocenia się gospodarkę żelazem.",
+     "en": "Clinically, studies have suggested the correlation of low ferritin levels with hair loss. Although the mechanism of how low ferritin may lead to hair loss is not known, one theory highlights the importance of iron as a cofactor for ribonucleotide reductase, which is the rate limiting enzyme in DNA synthesis. Since hair follicle cells are rapidly dividing, they require the constant use of ribonucleotide reductase and a deficiency of iron may limit the efficiency of this enzyme. In turn, this can lead to decreased cell turnover and regeneration leading to decreased hair growth. Thus, the evaluation in a patient presenting with hair loss has often involved an assessment of iron levels."
+    },
+    {
+     "t": "h3",
+     "pl": "4.1.1. Kobiety przed menopauzą i po menopauzie",
+     "en": "4.1.1. Premenopausal vs. Postmenopausal Women"
+    },
+    {
+     "t": "p",
+     "pl": "Związek niskiej ferrytyny z wypadaniem włosów badano wielokrotnie. Rasheed i wsp. ocenili 80 kobiet przed menopauzą (włączano kobiety w wieku 18–45 lat): ferrytynę oznaczono u 80 kobiet z TE lub łysieniem typu żeńskiego (FPHL) i u 40 kobiet bez wypadania włosów. Średnia ferrytyna wynosiła **14,7 μg/l w TE**, **23,9 μg/l w FPHL** i **43,5 μg/l w grupie kontrolnej**; w obu rodzajach łysienia była istotnie niższa niż w kontroli (p < 0,001). Badanie z 2022 r. oceniało ferrytynę u kobiet z FPHL przed menopauzą i po menopauzie; istotnie niższą ferrytynę (< 70 μg/l) stwierdzono tylko u kobiet przed menopauzą (p = 0,01).",
+     "en": "Several studies have investigated the relationship of low ferritin levels and hair loss. One study performed by Rasheed et al. evaluated 80 premenopausal women. Females aged 18–45 years were included in the study. The serum ferritin levels were assessed in 80 women who had telogen effluvium (TE) or female-pattern hair loss (FPHL), and in 40 women with no hair loss. The average ferritin levels in women with TE was 14.7 μg/L and 23.9 μg/L in those with FPHL; the control group had average ferritin levels of 43.5 μg/L. The average ferritin levels in both types of hair loss were significantly lower when compared to controls (p < 0.001). Another study conducted in 2022 explored ferritin levels in premenopausal and postmenopausal women with FPHL. Statistically significant lower ferritin levels <70 μg/L were found only in premenopausal women with FPHL (p = 0.01)."
+    },
+    {
+     "t": "p",
+     "pl": "Także badanie z 2013 r. wykazało istotnie niską ferrytynę tylko u kobiet z FPHL przed menopauzą: średnio 30,67 μg/l wobec 69,32 μg/l u zdrowych kobiet dobranych wiekiem i płcią (p < 0,001). Kobiety po menopauzie miały średnio 83,22 μg/l wobec 85,38 μg/l w grupie kontrolnej – różnica nieistotna statystycznie. Wiele badań zgodnie wskazuje więc na wyraźniej obniżoną ferrytynę u **kobiet z FPHL przed menopauzą**, co można tłumaczyć częstszym niedoborem żelaza z powodu comiesięcznej utraty krwi z miesiączką. Po menopauzie niedobór żelaza jest znacznie rzadszy, ale możliwy przy zaburzeniach wchłaniania lub krwawieniu z przewodu pokarmowego; do wypadania włosów mogą się jednak przyczyniać inne czynniki, co może tłumaczyć brak istotnych różnic ferrytyny.",
+     "en": "Furthermore, another study conducted in 2013 also found significantly low levels of ferritin only in premenopausal women with FPHL. The average serum ferritin level in premenopausal women was 30.67 μg/L and this was compared to age/sex matched healthy controls who had an average ferritin level of 69.32 μg/L (p < 0.001). Postmenopausal women, on the other hand, had an average ferritin level of 83.22 μg/L and when compared to their age/sex matched healthy controls who had an average ferritin of 85.38 μg/L, there was no statistically significant difference. Thus, overall, many studies seem to consistently highlight a more significantly lowered ferritin level in premenopausal women with FPHL. This may be explained by the fact that iron deficiency tends to be more common in premenopausal women due to monthly blood loss attributed to menstruation. Although much less common, iron deficiencies can also occur in postmenopausal women due to malabsorption or gastrointestinal bleeding; however, there may be other factors contributing to their hair loss which can explain the lack of statistically significant changes in the ferritin level."
+    },
+    {
+     "t": "p",
+     "pl": "Trudno jednak rozstrzygnąć, czy niska ferrytyna wiąże się z wypadaniem włosów u kobiet po menopauzie, bo większość badań obejmowała tylko kobiety przed menopauzą. Potrzeba dużych badań w tej grupie.",
+     "en": "An important fact to highlight, however, is that it is difficult to conclude whether or not a low serum ferritin level is correlated to hair loss in postmenopausal women as most of the studies have been performed only with premenopausal women. Further investigation is required specifically in postmenopausal women with large sample sizes to better understand the role of ferritin in their hair loss."
+    },
+    {
+     "t": "h3",
+     "pl": "4.1.2. Mężczyźni i kobiety",
+     "en": "4.1.2. Men vs. Women"
+    },
+    {
+     "t": "p",
+     "pl": "Ponieważ piśmiennictwo podkreśla znaczenie ferrytyny przy wypadaniu włosów, kilka badań sprawdziło, czy niska ferrytyna ma znaczenie także u mężczyzn. We wcześniej opisanym (tak w oryginale) badaniu Tahlawy i wsp. porównano ferrytynę u 30 mężczyzn z łysieniem androgenowym i 30 zdrowych mężczyzn – bez istotnych różnic. We wcześniej opisanym (tak w oryginale) badaniu Park i wsp. oceniono też ferrytynę u 97 mężczyzn z łysieniem typu męskiego (ang. _male-pattern hair loss_, MPHL): średnio 132,3 μg/l, istotnie mniej niż w grupie kontrolnej (210,2 μg/l; p < 0,001), ale **obie wartości mieszczą się w normie**. Kobiety z FPHL w tym badaniu miały natomiast średnio nieprawidłowo niską ferrytynę.",
+     "en": "Because the literature has widely highlighted the importance of ferritin levels in regards to hair loss, a few studies have been performed to determine if low ferritin levels are also significant in males experiencing hair loss. In the study described previously by Tahlawy et al., the researchers also assessed 30 males with androgenetic alopecia and compared their serum ferritin levels with 30 healthy males. The results showed no statistically significant differences in ferritin levels in patients with androgenetic alopecia compared to controls. Furthermore, the study described previously by Park et al. also assessed ferritin levels in 97 males with male-pattern hair loss (MPHL). The average ferritin levels in males with MPHL was 132.3 μg/L which was significantly lower than the average found in controls, 210.2 μg/L (p < 0.001); however, it is important to note that both of these levels are still considered to be in the normal serum ferritin range. As described previously, the women in this study did show an abnormally low average serum ferritin level in those with FPHL."
+    },
+    {
+     "t": "p",
+     "pl": "Na podstawie obecnych badań trudno wnioskować o roli ferrytyny w wypadaniu włosów u mężczyzn. Badań jest bardzo mało i nie wykazują one istotnego związku, zwłaszcza w porównaniu z silnymi zależnościami u kobiet. Zanim lekarze będą mogli formułować zalecenia, potrzeba dalszych badań u mężczyzn.",
+     "en": "In general, based on the current studies it is challenging to make any conclusions regarding the involvement of ferritin in hair loss experienced by males. There are very few studies overall which have assessed ferritin levels in males with alopecia and, in the ones currently described, there seems to be no major significant correlation of ferritin levels to alopecia, especially when compared to the strong correlations found in women. Thus, further investigation is warranted to determine the importance of ferritin in males before clinicians can make any treatment recommendations."
+    }
+   ]
+  },
+  {
+   "t": "more",
+   "title": "4.2–4.4. ANA, RPR (kiła) i hormony tarczycy",
+   "sum": "**ANA**: dodatnie u ok. **25% populacji**, także zdrowych – ważniejsze są objawy kliniczne. U 49 kobiet i 56 mężczyzn z łysieniem typu męskiego/żeńskiego (2015) ANA dodatnie u 19,1% kobiet i 11,3% mężczyzn (łącznie 30,4%, tak w oryginale), częściej u kobiet (p < 0,05), ale bez związku z nasileniem łysienia (BASP), gęstością i grubością włosów. **ANA tylko przy dużym podejrzeniu choroby reumatycznej lub autoimmunologicznej.**\n\n**RPR (kiła)**: w kile drugorzędowej łysienie rozlane lub ogniskowe, „wygryzione przez mole”, może naśladować TE i AA, a nawet być jedynym objawem – zbierz wywiad seksualny i w razie potrzeby zleć RPR.\n\n**Hormony tarczycy**: receptory są w komórkach skóry. In vitro T3 i T4 hamują apoptozę keratynocytów macierzy, T4 pobudza też ich proliferację (T3 nieistotnie); więcej hormonów – więcej mieszków w anagenie, mniej w katagenie; oba pobudzają pigmentację. Niedobór hormonów w niedoczynności bezpośrednio przyczynia się do wypadania włosów.",
+   "min": 3,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "4.2. Przeciwciała przeciwjądrowe (ANA)",
+     "en": "4.2. ANA"
+    },
+    {
+     "t": "p",
+     "pl": "**Przeciwciała przeciwjądrowe** (ang. _antinuclear antibody_, ANA) to częste badanie wykrywające przeciwciała przeciw składnikom jądra komórkowego. Największe znaczenie ma w rozpoznawaniu tocznia rumieniowatego układowego, ale bywa dodatnie w wielu innych chorobach autoimmunologicznych: zapaleniu wielomięśniowym, zapaleniu skórno-mięśniowym, zespole Sjögrena, reumatoidalnym zapaleniu stawów, twardzinie i mieszanej chorobie tkanki łącznej. ANA jest więc raczej uzupełnieniem rozpoznania; ważniejsze są objawy kliniczne, bo dodatni wynik zdarza się w wielu chorobach. Co ważne, **dodatnie ANA ma ok. 25% populacji**, także osoby zdrowe; wiele badań stwierdza dodatnie ANA u osób bez objawów choroby reumatycznej, dlatego przydatność tego badania jest bardzo dyskusyjna.",
+     "en": "Antinuclear antibody (ANA) is a common lab marker that tests for the presence of an antibody against material within the nucleus of the cell. Its most clinical value has been in the diagnosis of systemic lupus erythematosus; however, the marker has been found to be commonly positive in numerous other autoimmune diseases including polymyositis, dermatomyositis, Sjogren’s syndrome, rheumatoid arthritis, scleroderma, and mixed connective tissue disease. As a result, obtaining an ANA level is more often used as a supplement to making a diagnosis; the clinical signs and symptoms play a more integral role to correctly diagnosing which disease a patient may have since an ANA positive test could occur in a variety of diseases. Importantly, a positive ANA is estimated to be prevalent in 25% of the population, including healthy individuals. Many studies have shown ANA positivity in individuals with no signs or symptoms of rheumatologic disease. Therefore, its utility has been extremely controversial."
+    },
+    {
+     "t": "p",
+     "pl": "Przydatność ANA przy wypadaniu włosów jest niejasna. W retrospektywnym badaniu z 2015 r. u 49 kobiet i 56 mężczyzn z łysieniem typu męskiego lub żeńskiego ANA było dodatnie u 19,1% kobiet i 11,3% mężczyzn, łącznie 30,4% (tak w oryginale) – istotnie częściej u kobiet (p < 0,05). Nasilenie łysienia w klasyfikacji BASP, średnia gęstość włosów i grubość łodygi nie różniły się istotnie między osobami z dodatnim i ujemnym ANA. Choć wielu pacjentów miało przypadkowo dodatnie ANA, nie wiadomo, czy ma to związek z wypadaniem włosów.",
+     "en": "The utility of obtaining ANA markers for patients presenting with hair loss is unclear. A retrospective study was conducted in 2015, with 49 women and 56 men presenting with pattern hair loss. The researchers found the ANA to be positive in 19.1% of the women and 11.3% of the men, with a total of 30.4% ANA positivity. Thus, the ANA was found to be significantly more positive in women (p < 0.05). When comparing the severity of hair loss using the BASP classification, there were no statistically significant differences among those with a positive ANA and those with a negative one. Additionally, there was no significant difference in average hair density or hair shaft diameter between ANA positive and negative patients. Thus, although many patients were found to incidentally have a positive ANA, it is unclear whether that has any correlation to their hair loss."
+    },
+    {
+     "t": "p",
+     "pl": "Obecnie **ANA należy zlecać tylko przy dużym klinicznym podejrzeniu choroby reumatycznej lub autoimmunologicznej**. Potrzeba większych badań w różnych rodzajach łysienia. Ponieważ dodatnie ANA jest w populacji dość częste, dodatni wynik u osoby bez innych objawów ma niewielką wartość kliniczną.",
+     "en": "In general, obtaining ANA lab markers should currently be limited only to those patients with a high clinical suspicion of having a rheumatologic or autoimmune disease. Additional studies must be performed with larger sample sizes of various types of alopecia to obtain a better understanding of its role and importance. Based on the current literature, since ANA positivity seems to be relatively prevalent in the population, a positive test in an otherwise asymptomatic person may have low clinical utility."
+    },
+    {
+     "t": "h3",
+     "pl": "4.3. RPR",
+     "en": "4.3. RPR"
+    },
+    {
+     "t": "p",
+     "pl": "**RPR** (ang. _rapid plasma reagin_) to test służący do rozpoznawania kiły – zakażenia przenoszonego drogą płciową, wywoływanego przez _Treponema pallidum_. Kiła ma okresy (pierwszorzędowy, drugorzędowy i trzeciorzędowy), każdy z typowymi objawami; dla włosów ważna jest **kiła drugorzędowa**. **Łysienie kiłowe** (ang. _syphilitic alopecia_, SA) to rozlane lub ogniskowe wypadanie włosów, często opisywane jako „wygryzione przez mole” (ang. _moth-eaten_). Może naśladować inne rodzaje łysienia, m.in. łysienie telogenowe i plackowate, więc łatwo przeoczyć kiłę, jeśli pacjent nie ma innych typowych objawów; opisano przypadki, w których wypadanie włosów było jedynym objawem. Dlatego u pacjenta z wypadaniem włosów warto zebrać wywiad seksualny i w razie potrzeby zlecić RPR.",
+     "en": "Rapid plasma reagin (RPR) is a test that can be utilized to diagnose syphilis, a sexually transmitted infection caused by Treponema pallidum bacteria. There are many stages during the infection that each present with specific symptoms. These include primary-, secondary-, and tertiary-stage syphilis. Of importance to hair loss is the secondary stage. Syphilitic alopecia (SA) is defined by the occurrence of diffuse or patchy hair loss and often has been described as having a “moth-eaten” appearance. Interestingly, SA can mimic various other forms of alopecia including telogen effluvium and alopecia areata. As a result, it may be easy to miss a diagnosis of syphilis if the patient has not experienced other typical symptoms of syphilis. The literature has described cases where the only clinical manifestation has been hair loss. As a result, it will be important for clinicians to also consider a sexual history from patients presenting with hair loss and include RPR testing in the work-up if that seems appropriate."
+    },
+    {
+     "t": "h3",
+     "pl": "4.4. Hormony tarczycy",
+     "en": "4.4. Thyroid Hormones"
+    },
+    {
+     "t": "p",
+     "pl": "Wypadanie włosów jest znanym objawem niedoczynności i nadczynności tarczycy. W komórkach skóry są receptory hormonów tarczycy, więc każda zmiana ilości tyroksyny lub trijodotyroniny zmienia skórę i mieszki. W badaniu wpływu T3 i T4 na ludzkie mieszki in vitro oba hormony hamowały apoptozę keratynocytów macierzy włosa, a T4 dodatkowo istotnie pobudzała ich proliferację (T3 – nieistotnie). Większe stężenia hormonów tarczycy wiązały się wprost z większą liczbą mieszków w anagenie i mniejszą w katagenie. T3 i T4 pobudzały też pigmentację mieszka. Autorzy wnioskowali, że T3 i T4 zmieniają kluczowe parametry wzrostu mieszka, co potwierdza, że niedobór hormonów tarczycy w niedoczynności bezpośrednio przyczynia się do wypadania włosów.",
+     "en": "One of the known presenting symptoms of hypothyroid and hyperthyroidism is hair loss. There are thyroid hormone receptors present in human skin cells, therefore any alterations in the quantity of thyroxine or triiodothyronine will lead to an alteration in human skin and hair follicles. In a study analyzing how T3 and T4 directly influence human hair follicles in vitro, it was found that both T3 and T4 have an inhibitory effect on the apoptosis of human hair matrix keratinocyte cells, while T4 was also found to have a significant stimulatory effect on their proliferation. T3 was not found to have a significant stimulatory effect on the keratinocytes. Furthermore, the study found that increased levels of thyroid hormones had a direct correlation with increased numbers of anagenic hair follicles, and a decrease in catagenic hair follicles. Finally, T3 and T4 were also both found to have a stimulatory effect on hair follicle pigmentation. Overall, the study concluded that both T3 and T4 alter key parameters in human hair follicle growth and support the claim that the deficiency of thyroid hormones in hypothyroid individuals directly plays a role in the symptomatic hair loss."
+    }
+   ]
+  },
+  {
+   "t": "more",
+   "title": "4.5. Badania „czynnościowe”: kortyzol (ślina, włosy) i mitochondria",
+   "sum": "**Dobowy profil kortyzolu w ślinie**: prawidłowo wysoki po przebudzeniu, wzrost po 30–40 min (odpowiedź na przebudzenie), potem spadek do najniższego przed snem; spłaszczenie świadczy o zaburzeniu osi HPA. **Nie badano go przy wypadaniu włosów** – to propozycja do przyszłych badań.\n\n**Kortyzol we włosach**: włos rośnie ok. **1 cm/miesiąc**, więc każdy centymetr od skóry to kolejny miesiąc wstecz (wiarygodne do 6 cm); metoda nie zależy od rzetelności pacjenta. Jest wiarygodnym biomarkerem przewlekłego stresu, ale jej przydatność przy wypadaniu włosów jest nieznana; u 99 makaków (2014) grupa z łysieniem ≥ 30% miała więcej kortyzolu we włosach niż grupa z < 5%. Za wcześnie na zastosowanie u ludzi.\n\n**Mitochondria**: hormony tarczycy zwiększają zużycie tlenu i wytwarzanie ATP; w hodowanych mieszkach (2014) TSH, T3 i T4 zwiększały ekspresję MTCO1, TFAM i poryny, aktywność kompleksów I i IV i biogenezę mitochondriów, a T3 i T4 zmniejszały ROS – warto oceniać tarczycę. U myszy brak mtDNA lub białka Crif1 upośledza wzrost sierści; kwercetyna poprawiała czynność mitochondriów i wzrost włosów. **Profil kwasów organicznych w moczu (OAPT)** jest popularny w „medycynie funkcjonalnej”, ale **brak badań** łączących go z wypadaniem włosów – autorzy postulują badanie kliniczne.",
+   "min": 5,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "4.5. Badania czynnościowe",
+     "en": "4.5. Functional Testing"
+    },
+    {
+     "t": "h3",
+     "pl": "4.5.1. Dobowy profil kortyzolu",
+     "en": "4.5.1. Diurnal Cortisol Slope Testing"
+    },
+    {
+     "t": "p",
+     "pl": "**Dobowy profil (nachylenie) kortyzolu** (ang. _diurnal cortisol slope_) to badanie czynnościowe oceniające zmiany kortyzolu w ciągu doby. Kortyzol to główny glikokortykosteroid wydzielany w odpowiedzi na ostry i przewlekły stres; hamuje odporność, aktywuje układ współczulny i zmienia gospodarkę glukozą. W stresie ostrym pozwala to organizmowi sprawnie działać, ale przewlekle może prowadzić do zapalenia, zmęczenia i nieprawidłowej adaptacji psychicznej.",
+     "en": "Diurnal cortisol slope testing is a functional lab test that assesses the change in cortisol levels throughout one day. Cortisol is the main glucocorticoid hormone released in response to both acute and chronic stress. It has numerous effects on the body including immune function suppression, activation of the sympathetic nervous system, and alter glucose homeostasis. Although acutely these effects allow the body to adequately function, chronically these changes can be detrimental and lead to inflammation, fatigue, and psychological maladaptation."
+    },
+    {
+     "t": "p",
+     "pl": "Kortyzol można oznaczać w próbkach śliny pobieranych przez pacjenta w ciągu doby; prawidłowy rytm ma typowy przebieg. Jak opisują Adam i wsp., pierwsza próbka – **kortyzol po przebudzeniu** – pobierana jest zaraz po obudzeniu i jest zwykle wysoka. Druga, po 30–40 min, to **odpowiedź kortyzolowa na przebudzenie** (ang. _cortisol awakening response_) – zwykle wyraźny wzrost względem pierwszej. Kolejne próbki pobiera się o różnych porach; stężenie powinno spadać, z najniższym przed snem. Na tej podstawie wyznacza się nachylenie dobowego profilu; jego zmiana lub spłaszczenie może wskazywać na nieprawidłowe wydzielanie kortyzolu. Nieprawidłowy rytm wiąże się z wieloma niekorzystnymi skutkami zdrowotnymi i zaburzeniem osi podwzgórze–przysadka–nadnercza (HPA), ale **nie badano go w odniesieniu do wypadania ani przerzedzania włosów**. Badanie to mogłoby w przyszłych badaniach pomóc ustalić, czy nieprawidłowy rytm kortyzolu przyczynia się do wypadania włosów.",
+     "en": "Cortisol levels can be assessed through saliva sample collections that a patient collects through the course of one day. A normal diurnal cortisol rhythm follows a distinct pattern throughout the day. As outlined by Adam et al., the first sample taken is to assess the waking cortisol, which is defined as the level established immediately upon awakening in the morning; this level is normally high. The next sample is taken 30–40 min after waking up and is called the cortisol awakening response; this level will normally display a surge compared to the waking cortisol. The remainder of samples are collected at varying time points in the day, but overall should display a decline with the lowest levels recorded near bedtime. Overall, these cortisol levels can be used to generate a diurnal cortisol slope. Any changes or flattening in the curve of the slope can indicate abnormal cortisol production. Studies have shown that abnormal cortisol rhythms throughout the day can be associated with numerous negative health outcomes and an imbalance of the hypothalamic pituitary adrenal axis (HPA). However, this has not been studied specifically in relation to hair loss or hair thinning. Thus, diurnal cortisol slope testing may be beneficial to determine if abnormal cortisol rhythms are contributing to hair loss, as part of future studies."
+    },
+    {
+     "t": "h3",
+     "pl": "Kortyzol we włosach",
+     "en": "Correlations to Hair Cortisol"
+    },
+    {
+     "t": "p",
+     "pl": "Nową metodą oceny osi HPA jest oznaczenie **kortyzolu we włosach**: pasmo włosów mieli się lub siecze i ekstrahuje z niego kortyzol. Metoda różni się od profilu dobowego. Po pierwsze, nie daje chwilowego obrazu, lecz wgląd wstecz w historię stężeń kortyzolu: włos rośnie średnio **1 cm na miesiąc**, więc najbliższy skórze 1 cm odzwierciedla ostatni miesiąc, drugi centymetr – okres sprzed 2 miesięcy, kolejny – sprzed 3 miesięcy itd. Wyniki uważa się za wiarygodne do 6 cm od skóry. Po drugie, wymaga tylko pobrania włosów, więc może być bardziej wiarygodna niż tradycyjne oznaczenia, które zależą od rzetelności pacjenta.",
+     "en": "A novel method to assess the function of the HPA axis and cortisol levels is to obtain hair cortisol levels. This method requires obtaining a strand of hair which is then ground or minced to extract cortisol levels. Interestingly, this method to assess cortisol levels provides a few key differences from the traditional diurnal cortisol slope testing. First, hair cortisol levels do not provide an acute snapshot of cortisol activity much like the traditional diurnal cortisol slope testing provides, but rather it offers a retrospective look into the history of what cortisol levels have been like in the body. On average, since hair grows at a rate of 1 cm/month, the literature has outlined that the most proximal 1 cm of a hair strand to the scalp provides information about the cortisol activity in the last month. The second centimeter of hair provides information about 2 months prior and the next centimeter provides details about 3 months prior and so on. The hair cortisol levels are considered reliable up to 6 cm from the scalp. Additionally, since this method only requires the extraction of hair strands, it could be more reliable than traditional cortisol testing which is highly dependent on patient compliance to be accurate."
+    },
+    {
+     "t": "p",
+     "pl": "Wadą jest to, że mało badań wypadania włosów stosowało tę metodę. Wiadomo tylko, że kortyzol we włosach jest wiarygodnym biomarkerem przewlekłego stresu, ale nie można na tej podstawie wnioskować o jego przydatności przy wypadaniu włosów.",
+     "en": "One major drawback of hair cortisol testing and its correlation to hair loss is that there have not been many studies that have included it in their methodology for assessing hair loss, specifically. The current literature is limited to only highlighting, thus far, that hair cortisol testing is a reliable biomarker indicating that the body is undergoing chronic stress. However, no conclusions can be made from that information regarding its utility in hair loss."
+    },
+    {
+     "t": "p",
+     "pl": "Badania prowadzono u makaków rezusów z łysieniem. W badaniu z 2014 r. 99 makaków podzielono na dwie grupy: z łysieniem (utrata ≥ 30% sierści) i kontrolną (< 5%). Grupa z łysieniem miała większe stężenie kortyzolu we włosach. Badanie daje podstawę do dalszych badań, zwłaszcza u ludzi, ale za wcześnie, by ocenić przydatność tej metody w diagnostyce wypadania włosów.",
+     "en": "Current studies have focused on testing hair cortisol in rhesus macaques, a species of monkey, experiencing alopecia. A study conducted in 2014 with 99 rhesus macaques monkey’s divided them into two groups. The alopecia group included monkeys with 30% or more hair loss and the control group included monkeys with less than 5% hair loss. Hair cortisol levels were analyzed in both groups and results showed that the alopecia group had increased concentrations of hair cortisol compared to the control group. Although this study provides a foundation for the incorporation of hair cortisol as a tool for understanding hair loss, further research is still warranted, especially in humans. Overall, it is too early to determine if hair cortisol testing may be beneficial in the work-up for patients presenting with hair loss."
+    },
+    {
+     "t": "h3",
+     "pl": "4.5.2. Badanie czynności mitochondriów",
+     "en": "4.5.2. Mitochondrial Function Testing"
+    },
+    {
+     "t": "h3",
+     "pl": "Wpływ hormonów tarczycy na mitochondria",
+     "en": "Thyroid Impact on Mitochondrial Function"
+    },
+    {
+     "t": "p",
+     "pl": "Hormony tarczycy są głównymi regulatorami wydatku energetycznego i ustalają podstawową przemianę materii. Mitochondria to główne organella wytwarzające energię, a piśmiennictwo szeroko potwierdza wpływ hormonów tarczycy na ich czynność: zmieniają zużycie tlenu przez mitochondria i wytwarzanie ATP. W nadczynności tarczycy zużycie tlenu i wytwarzanie ATP przez mitochondria rosną.",
+     "en": "Thyroid hormones are major regulators of energy expenditure within the body and are responsible for establishing a basal metabolic rate. Mitochondria are the primary organelles in cells that are involved in energy production. Thus, thyroid hormones have been widely supported by the literature as having a role in regulating mitochondrial function. Many studies have suggested that thyroid hormones alter the levels of mitochondrial oxygen consumption and subsequently ATP production. Specifically, in studies investigating the effects of hyperthyroidism on mitochondria, it was collectively found that mitochondrial oxygen consumption rates were increased along with ATP production rates."
+    },
+    {
+     "t": "p",
+     "pl": "W badaniu z 2014 r. hodowane ludzkie mieszki skóry głowy poddano działaniu TSH, T3 i T4. Wszystkie hormony zwiększały ekspresję genów i białek: „kodowanej mitochondrialnie podjednostki 1 oksydazy cytochromu c (MTCO1) – podjednostki kompleksu IV łańcucha oddechowego – mitochondrialnego czynnika transkrypcyjnego A (TFAM) i poryny”. Nasilały też aktywność kompleksów I i IV oraz biogenezę mitochondriów. T3 i T4 zmniejszały wytwarzanie reaktywnych form tlenu (ROS), co jest istotne, bo duże wytwarzanie ROS przyczynia się do wielu chorób skóry. Badanie pokazuje wpływ hormonów tarczycy na energetykę mitochondriów mieszka; zaburzenie równowagi hormonalnej może więc przyczyniać się do wypadania włosów i warto oceniać hormony tarczycy u pacjentów z wypadaniem włosów.",
+     "en": "Interestingly, a study conducted in 2014 investigated the impact of thyroid hormones on mitochondria present in hair follicles. The study utilized organ cultured human scalp hair follicles and subjected them to TSH, T3, and T4 hormones. All of the thyroid hormones were found to increase gene and protein expression of “mitochondrial-encoded subunit 1 of cytochrome c oxidase (MTCO1), a subunit of respiratory chain complex IV, mitochondrial transcription factor A (TFAM), and Porin”. Additionally, complex 1, complex 4, and mitochondrial biogenesis were each upregulated. Furthermore, the study also found that T3 and T4 hormones both decreased reactive oxygen species (ROS) production. This finding is clinically important as high levels of ROS production have been correlated to contributing to a variety of dermatologic conditions. Thus overall, this study highlights the impact of thyroid hormones on mitochondrial energetic dynamics in hair follicles. Clinically, this is important because an imbalance in the hormones could contribute to hair loss. Thus, evaluating thyroid hormones in individuals presenting with hair loss may be useful."
+    },
+    {
+     "t": "h3",
+     "pl": "Badanie kwasów organicznych (cykl Krebsa i łańcuch oddechowy)",
+     "en": "Organic Acid Testing of Krebs Cycle and Electron Transport Chain"
+    },
+    {
+     "t": "p",
+     "pl": "Kilka badań wskazuje na wpływ dysfunkcji mitochondriów na włosy. W mitochondriach zachodzą kluczowe reakcje biochemiczne, m.in. łańcuch transportu elektronów i cykl Krebsa. W badaniu Singh i wsp. myszy z niedoborem mtDNA miały znaczną utratę sierści, co wskazuje na znaczenie integralności mitochondriów. U myszy z wyłączeniem genu Crif1 w naskórku cykl włosowy był istotnie upośledzony; Crif1 to białko mitochondrialne odpowiedzialne za umieszczanie polipeptydów fosforylacji oksydacyjnej (OXPHOS) w błonie wewnętrznej mitochondriów. Jak opisano wcześniej, w badaniu Kim i wsp. kwercetyna poprawiała czynność mitochondriów i wzrost włosów w hodowanych mieszkach: wzrosły markery proliferacji, czynniki wzrostu, sygnalizacja MAPK/CREB, wytwarzanie NADPH i potencjał błony mitochondrialnej po podaniu kwercytryny (tak w oryginale). Potwierdza to rolę zdrowych mitochondriów w prawidłowym wzroście włosów.",
+     "en": "Several studies have highlighted the effects of mitochondrial dysfunction on hair. The mitochondria is the site of action for major biochemical reactions, including the electron transport chain and the Krebs cycle. In a study performed by Singh et al., mice with depleted mtDNA were found to have profound hair loss suggesting the importance of mitochondrial integrity. Additionally, a study performed with epidermal specific Crif1 knockout mice found that the hair cycle was significantly reduced. Crif1 is a mitochondrial protein responsible for the placement of oxidative phosphorylation (OXPHOS) polypeptides in the inner membrane of mitochondria. Furthermore, as discussed previously, the trial conducted by Kim et al. showed that quercetin improved mitochondria function which led to improved hair growth in cultured hair follicles. Specifically, they noted increased cell proliferation markers, growth factors, increased MAPK/CREB signaling, increased NADPH production and increased mitochondrial membrane potentials, which collectively contributed to the improved hair growth noted in cultured hair follicles after supplementation with quercitrin. Thus, this study further supports the integral role of healthy mitochondrial function in the maintenance of normal hair growth."
+    },
+    {
+     "t": "p",
+     "pl": "Ocena czynności mitochondriów mogłaby więc pomóc ustalić, w jakim stopniu przyczyniają się one do wypadania włosów u danego pacjenta. Jedną z metod jest **profil kwasów organicznych w moczu** (ang. _organic acid profile testing_, OAPT), oceniający metabolity świadczące o sprawności cyklu Krebsa i łańcucha oddechowego. Choć badanie to jest szeroko dostępne w tzw. **medycynie funkcjonalnej**, **brakuje badań łączących je z wypadaniem lub przerzedzaniem włosów**. Biorąc pod uwagę jego powszechne stosowanie w medycynie funkcjonalnej, należałoby przeprowadzić formalne badanie kliniczne jego przydatności przy wypadaniu włosów.",
+     "en": "As a result, assessing mitochondrial function may be clinically useful for determining its level of contribution to hair loss a patient may be experiencing. One method for testing the function of mitochondria is via organic acid profile testing (OAPT). The OAPT utilizes urine samples from patients to evaluate many different metabolites that can be indicators for how well the Krebs Cycle and electron transport chain (ETC) are functioning, since each of these reactions produce various byproducts. Although organic acid testing is widely available in the functional medicine space, there are a dearth of studies that correlate it to hair loss or hair thinning. Therefore, given its widespread use within functional medicine, a formal clinical study on the utility of organic acid testing and hair loss should be conducted."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "5. Wnioski",
+   "en": "5. Conclusions"
+  },
+  {
+   "t": "p",
+   "pl": "Wzrost włosów zależy od złożonego cyklu: anagen, katagen, telogen i egzogen. Wiele czynników wpływa na ten cykl, nasilając przejście z anagenu w telogen albo odwrotnie. Zapalenie nasila przejście w telogen i pośredniczy w wielu postaciach wypadania włosów przez prozapalną substancję P. Cykl włosowy regulują hormony tarczycy i dihydrotestosteron, a stosunek estrogenów do testosteronu może mieć większe znaczenie kliniczne niż stężenie któregoś z tych hormonów osobno. Niedobory witamin i składników mineralnych wiążą się z rzadkimi włosami i łysieniem, ale dowody na korzyść suplementacji u zdrowych osób są ograniczone. Zły sen i leki hamujące podziały komórek, w tym wiele cytostatyków, niekorzystnie wpływają na cykl i nasilają wypadanie. Z kolei lepszy przepływ krwi, bezpośrednie pobudzanie mieszka i czynniki wzrostu nasilają przejście z telogenu w anagen i wzrost włosów; metody to m.in. masaż skóry głowy, minoksydyl, zioła, suplementy, terapia światłem niskoenergetycznym, prostaglandyny i osocze bogatopłytkowe. Dowody na skuteczność wielu z nich są obiecujące, ale częstymi ograniczeniami są słaby plan badań, małe grupy i niejednolite schematy leczenia. Do ustalenia przyczyn wypadania włosów służy wiele badań; przydatne są **ferrytyna i hormony tarczycy**. Dobowy profil kortyzolu może ocenić równowagę osi HPA i wpływ stresu, a OAPT – czynność mitochondriów u zdrowego pacjenta. **ANA należy zlecać tylko przy podejrzeniu toczącego się procesu autoimmunologicznego.** Obecnie brak dowodów na przydatność oznaczania kortyzolu we włosach. Liczne czynniki wpływające na cykl włosowy wymagają całościowego, zindywidualizowanego podejścia.",
+   "en": "Hair growth is mediated by a complex cycle consisting of anagen, catagen, telogen, and exogen. A variety of factors impact the hair cycle, inducing anagen to telogen transition or vice vera. Inflammation has been shown to foster anagen to telogen transition and mediate a variety of hair loss subtypes via proinflammatory substance P regulation. Thyroid hormones and dihydrotestosterone exhibit regulation of the hair cycle, and research has suggested the ratio of estrogen to testosterone may be more clinically relevant than the serum levels of either hormone in isolation. While vitamin and mineral deficiency has been associated with sparse hair and alopecia, there is limited evidence to suggest supplementation in healthy subjects is beneficial. Poor sleep and cell division inhibiting medications, including various chemotherapies, negatively impact the hair cycle and contribute to loss. Conversely, increased blood flow, direct stimulation of the hair follicle, and growth factors promote telogen to anagen transition and hair growth. Specific therapies can include scalp massage, minoxidil, herbs, supplements, low level light therapy, prostaglandins, and platelet-rich plasma. Evidence is promising for the therapeutic success of many such modalities, although limitations commonly include poor study design with small sample sizes and inconsistent therapeutic protocols. A variety of diagnostic tests can be employed to determine contributing factors of hair loss. Useful testing includes serum ferritin and thyroid hormone panels. Diurnal cortisol slope testing may assess the balance of the HPA axis and the influence of stress while OAPT testing may help assess mitochondrial function in a healthy patient. ANA lab markers should only be ordered if there is suspicion for ongoing autoimmunity. There is inadequate evidence to currently suggest utility of obtaining hair cortisol levels. Ultimately, the numerous factors impacting the hair cycle necessitate a holistic and individualized approach."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 1. Metody wspierające wzrost włosów (podsumowanie autorów)",
+   "head": [
+    "Metoda",
+    "Wpływ na cykl włosowy",
+    "Dawka (miejscowo) lub zakres dawek",
+    "Dowody (ludzie, zwierzęta)"
+   ],
+   "rows": [
+    [
+     "Finasteryd",
+     "hamuje 5-alfa-reduktazę",
+     "1 mg dziennie",
+     "ludzie (mężczyźni) – rejestracja FDA"
+    ],
+    [
+     "Olej z pestek dyni",
+     "hamuje 5-alfa-reduktazę",
+     "400 mg doustnie",
+     "ludzie"
+    ],
+    [
+     "Suplement ziołowy (Nutrafol)",
+     "działanie przeciwzapalne, zmniejszanie stresu, hamowanie DHT",
+     "—",
+     "ludzie"
+    ],
+    [
+     "Minoksydyl (miejscowo)",
+     "zwiększa miejscowy przepływ krwi",
+     "kobiety – 3% lub 5% raz dziennie; mężczyźni – 5% dwa razy dziennie",
+     "ludzie – rejestracja FDA"
+    ],
+    [
+     "_Morbus alba_ (morwa biała)",
+     "aktywacja fazy anagenu",
+     "—",
+     "ludzie"
+    ],
+    [
+     "Terapia światłem niskoenergetycznym",
+     "nasila przejście z telogenu w anagen",
+     "—",
+     "ludzie"
+    ],
+    [
+     "Latanoprost",
+     "aktywacja fazy anagenu",
+     "roztwór 0,1% miejscowo",
+     "ludzie"
+    ],
+    [
+     "Bimatoprost",
+     "pobudza fazę anagenu",
+     "roztwór 0,03% miejscowo",
+     "ludzie"
+    ],
+    [
+     "Suplement z białkiem morskim (Viviscal)",
+     "wydłuża fazę anagenu",
+     "450 mg doustnie",
+     "ludzie"
+    ],
+    [
+     "Wstrzyknięcia osocza bogatopłytkowego",
+     "indukuje fazę anagenu",
+     "—",
+     "ludzie"
+    ],
+    [
+     "Bhringaraj (_Eclipta alba_)",
+     "aktywacja fazy anagenu",
+     "5% wyciąg eterem naftowym miejscowo",
+     "myszy (tak w oryginale; w tekście – szczury)"
+    ],
+    [
+     "Kwercetyna",
+     "wspiera czynność mitochondriów i fazę anagenu",
+     "—",
+     "myszy"
+    ]
+   ],
+   "note": "W tabeli oryginału olej z pestek dyni ma 400 mg, a w tekście badanie dotyczyło 450 mg; 450 mg przypisano też Viviscalowi, choć tekst nie podaje tej dawki. Morwa biała ma w tabeli dowody „u ludzi”, a w tekście opisano tylko badanie na komórkach. Dawki minoksydylu odpowiadają amerykańskim rejestracjom."
+  }
+ ],
+ "keyPoints": [
+  "Mieszek: komórki macierzy w **opuszce** budują łodygę, melanocyty dają kolor, **brodawka skórna** decyduje o grubości włosa, a **wybrzuszenie** (ang. _bulge_) to nisza komórek macierzystych.",
+  "Cykl: **anagen** (wzrost; skóra głowy 2–8 lat, brwi 2–3 miesiące) → **katagen** (ok. 2 tygodnie, apoptoza) → **telogen** (spoczynek, 2–3 miesiące) → **egzogen** (wypadnięcie starego włosa, gdy rośnie nowy).",
+  "Norma: ok. 100 000 włosów na głowie, wypada 100–150 dziennie; anagen:telogen 12–14:1. W łysieniu plackowatym 6:4–5:5, w androgenowym ok. 5:1, w telogenowym 8:1.",
+  "Łysienie telogenowe wywołują m.in. choroby tarczycy (nad- i niedoczynność), poród, szybkie chudnięcie i mało białka, niedobór żelaza i cynku, stres, choroby zapalne; anagen jest najbardziej wrażliwy na cytostatyki.",
+  "DHT (z testosteronu przez 5-alfa-reduktazę typu 2) miniaturyzuje mieszki skóry głowy; finasteryd – inhibitor 5-alfa-reduktazy; minoksydyl – rozszerza naczynia i skraca telogen.",
+  "Badania przy wypadaniu włosów: **TSH i tyroksyna, ferrytyna** (najniższa u kobiet przed menopauzą z TE/FPHL); ANA tylko przy podejrzeniu choroby autoimmunologicznej (dodatnie u ok. 25% zdrowych); RPR – kiła drugorzędowa daje łysienie „wygryzione przez mole”.",
+  "Biotyna nie przyspiesza wzrostu włosów u osób bez niedoboru, a fałszuje TSH i troponinę."
+ ],
+ "practice": [
+  "U pacjentki z wypadaniem włosów zbierz wywiad według listy z rozdz. 2.7: od kiedy, czy epizodycznie, co było 2–3 miesiące wcześniej (poród, gorączka, operacja, stres, dieta), leki, miesiączki, choroby tarczycy w rodzinie, sen.",
+  "Zleć na start TSH (z fT4), ferrytynę i morfologię; RPR – gdy wywiad seksualny lub obraz „wygryzionych” ognisk; ANA – tylko przy innych objawach choroby tkanki łącznej.",
+  "Wytłumacz, że łysienie telogenowe pojawia się z opóźnieniem ok. 2–3 miesięcy po czynniku wywołującym (tyle trwa telogen) i zwykle samo ustępuje po jego usunięciu.",
+  "Odradź biotynę i „suplementy na włosy” bez stwierdzonego niedoboru; przed badaniem tarczycy lub troponiny zapytaj o biotynę.",
+  "W łysieniu androgenowym podstawą jest minoksydyl miejscowo (i finasteryd u mężczyzn); efekt oceniaj po 6–12 miesiącach."
+ ],
+ "safety": [
+  "Wypadanie włosów anagenowych (z całą, nieuszkodzoną opuszką, nagłe, dużo) nigdy nie jest prawidłowe – myśl o lekach, zatruciach (np. tal), chemioterapii, łysieniu plackowatym.",
+  "Finasteryd: rzadko zaburzenia seksualne i spadek libido; przeciwwskazany u kobiet w ciąży i mogących zajść w ciążę.",
+  "Nadmiar witaminy A (także izotretynoina), witaminy E i selenu może nasilać wypadanie włosów.",
+  "Minoksydyl może wywołać nadmierne owłosienie twarzy i ciała; doustny – też spadek ciśnienia i obrzęki (to wiedza spoza pracy)."
+ ],
+ "quiz": [
+  {
+   "q": "Która struktura mieszka włosowego, według pracy, decyduje o liczbie komórek macierzy, a przez to o grubości (wielkości) włosa?",
+   "options": [
+    "wybrzuszenie mieszka (bulge) z komórkami macierzystymi",
+    "brodawka skórna u podstawy mieszka",
+    "lejek mieszka (infundibulum) przy ujściu",
+    "kora łodygi zbudowana z filamentów pośrednich"
+   ],
+   "correct": 1,
+   "explain": "Brodawka skórna (dermal papilla) leży u podstawy mieszka i kontroluje liczbę komórek macierzy, a więc grubość włosa. Wybrzuszenie to nisza komórek macierzystych, do której brodawka przesuwa się po katagenie."
+  },
+  {
+   "q": "Kobieta zgłasza nasilone, rozlane wypadanie włosów 3 miesiące po porodzie. Który mechanizm najlepiej to wyjaśnia?",
+   "options": [
+    "spadek estrogenów i progesteronu po porodzie z przedwczesnym przejściem mieszków w telogen",
+    "miniaturyzacja mieszków przez dihydrotestosteron przy niskiej aktywności aromatazy",
+    "autoimmunologiczny naciek limfocytów CD8+ wokół opuszek w anagenie",
+    "zahamowanie mitozy keratynocytów macierzy w anagenie przez prolaktynę"
+   ],
+   "correct": 0,
+   "explain": "W ciąży wysokie estrogeny utrzymują włosy w anagenie; po porodzie spadek estrogenów i progesteronu powoduje poporodowe łysienie telogenowe, widoczne po czasie trwania telogenu (2–3 miesiące)."
+  },
+  {
+   "q": "Który stosunek włosów anagenowych do telogenowych praca podaje dla łysienia androgenowego?",
+   "options": [
+    "ok. 14:1",
+    "ok. 8:1",
+    "ok. 5:1",
+    "ok. 6:4"
+   ],
+   "correct": 2,
+   "explain": "Prawidłowo 14:1–12:1; w łysieniu androgenowym ok. 5:1, w telogenowym 8:1, a w plackowatym 6:4 lub 5:5."
+  },
+  {
+   "q": "U kobiety przed menopauzą z łysieniem telogenowym w badaniu Rasheed i wsp. średnie stężenie ferrytyny wynosiło:",
+   "options": [
+    "43,5 μg/l",
+    "23,9 μg/l",
+    "30,7 μg/l",
+    "14,7 μg/l"
+   ],
+   "correct": 3,
+   "explain": "Średnio 14,7 μg/l w łysieniu telogenowym, 23,9 μg/l w łysieniu typu żeńskiego i 43,5 μg/l w grupie kontrolnej (p < 0,001)."
+  },
+  {
+   "q": "Pacjent przyjmujący od miesięcy duże dawki biotyny „na włosy” ma zlecone badania. Na co trzeba uważać według pracy?",
+   "options": [
+    "biotyna może dawać fałszywie wysokie TSH i maskować nadczynność tarczycy",
+    "biotyna może dawać fałszywie niskie TSH, a także zaburzać oznaczenie troponiny",
+    "biotyna podwyższa ferrytynę i maskuje niedobór żelaza u kobiet",
+    "biotyna fałszywie obniża witaminę D i stężenie cynku w surowicy"
+   ],
+   "correct": 1,
+   "explain": "Nadmiar biotyny może dać fałszywie niskie TSH, a niepotrzebna suplementacja – przeoczenie zawału (zaburza oznaczenie troponiny). Biotyna zwiększa wytrzymałość włosa, a nie jego wzrost."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Cztery fazy cyklu włosowego i ich czas (skóra głowy)",
+   "back": "Anagen – wzrost, 2–8 lat; katagen – inwolucja, ok. 2 tygodnie; telogen – spoczynek, 2–3 miesiące; egzogen – wypadnięcie starego włosa wypychanego przez nowy."
+  },
+  {
+   "front": "Ile włosów ma człowiek na głowie i ile prawidłowo wypada?",
+   "back": "Ok. 100 000; prawidłowo wypada 100–150 włosów telogenowych dziennie. Anagen:telogen 14:1–12:1."
+  },
+  {
+   "front": "Rola brodawki skórnej i wybrzuszenia mieszka",
+   "back": "Brodawka skórna (u podstawy) kontroluje liczbę komórek macierzy i grubość włosa; wybrzuszenie (bulge) to nisza komórek macierzystych – brodawka musi do niego dotrzeć po katagenie, inaczej cykl się kończy."
+  },
+  {
+   "front": "Stosunek anagen:telogen w AA, AnA i TE",
+   "back": "Łysienie plackowate 6:4–5:5, androgenowe ok. 5:1, telogenowe ok. 8:1 (norma 12–14:1)."
+  },
+  {
+   "front": "Jak DHT powoduje łysienie androgenowe?",
+   "back": "Powstaje z testosteronu przez 5-alfa-reduktazę typu 2; w mieszkach skóry głowy skraca anagen, wydłuża telogen i miniaturyzuje mieszki. Finasteryd hamuje 5-alfa-reduktazę."
+  },
+  {
+   "front": "Podstawowe badania przy wypadaniu włosów wg pracy",
+   "back": "TSH i tyroksyna, ferrytyna; ANA tylko przy podejrzeniu choroby autoimmunologicznej (dodatnie u ok. 25% populacji); RPR przy podejrzeniu kiły (łysienie „wygryzione przez mole”)."
+  },
+  {
+   "front": "Dlaczego cytostatyki powodują łysienie i co mu zapobiega?",
+   "back": "Hamują mitozę – najbardziej wrażliwy jest dzielący się anagen; chemioterapia przyspiesza też przejście w telogen. Brak zarejestrowanych leków; chłodzenie skóry głowy zmniejsza dopływ leku i wypadanie."
+  },
+  {
+   "front": "Kortyzol we włosach – jak czytać pasmo?",
+   "back": "Włos rośnie ok. 1 cm/miesiąc: pierwszy centymetr od skóry = ostatni miesiąc, drugi = 2 miesiące wstecz itd. (wiarygodne do 6 cm); przydatność przy wypadaniu włosów nieznana."
+  }
+ ],
+ "gloss": {
+  "AnA": "łysienie androgenowe (ang. androgenetic alopecia)",
+  "MPAnA": "łysienie androgenowe typu męskiego",
+  "FPAnA": "łysienie androgenowe typu żeńskiego",
+  "FPHL": "łysienie typu żeńskiego (ang. female pattern hair loss)",
+  "MPHL": "łysienie typu męskiego (ang. male pattern hair loss)",
+  "TE": "łysienie telogenowe (ang. telogen effluvium)",
+  "AA": "łysienie plackowate (ang. alopecia areata) (w artykułach chirurgicznych AA to ostre zapalenie wyrostka)",
+  "DHT": "dihydrotestosteron",
+  "PRP": "osocze bogatopłytkowe (ang. platelet rich plasma)",
+  "RPR": "nieswoisty test kiłowy (ang. rapid plasma reagin)",
+  "OAPT": "profil kwasów organicznych w moczu (ang. organic acid profile testing)",
+  "HIF": "czynnik indukowany hipoksją",
+  "VDR": "receptor witaminy D",
+  "PSQI": "wskaźnik jakości snu Pittsburgh",
+  "SMD": "standaryzowana różnica średnich"
+ }
+}
