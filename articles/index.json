@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "articles": [
+  {
+   "id": "2027-01-02-prehabilitacja-przed-operacja",
+   "date": "2027-01-02",
+   "kind": "podstawy",
+   "domain": "chirurgia",
+   "minutes": 36,
+   "long": true,
+   "lek": true,
+   "title": "Prehabilitacja – jak przygotować pacjenta do planowej operacji (ruch, oddech, żywienie, psychika)",
+   "titleOrig": "Prehabilitation in preparation for surgery",
+   "why": "Ponad 20% pacjentów po dużej operacji ma powikłania lub traci sprawność, a 4–6 tygodni oczekiwania na zabieg można wykorzystać, by temu zapobiec. Ten przegląd z _BMJ Medicine_ (2026) zbiera dowody dla każdej składowej prehabilitacji z konkretnymi „receptami” (tab. 1) – szczególnie mocne dowody ma trening oddechowy i edukacja przed operacją, co przyda się na każdym oddziale zabiegowym."
+  },
+  {
+   "id": "2027-01-01-leki-zapobiegajace-majaczeniu-pooperacyjnemu",
+   "date": "2027-01-01",
+   "kind": "nowosci",
+   "domain": "geriatria",
+   "minutes": 20,
+   "long": false,
+   "lek": true,
+   "title": "Leki zapobiegające majaczeniu po operacji u osób starszych – metaanaliza sieciowa 158 badań",
+   "titleOrig": "Effectiveness of drug interventions to prevent delirium after surgery for older adults: systematic review and network meta-analysis of randomised controlled trials",
+   "why": "Majaczenie dotyka nawet co czwartą starszą osobę po dużej operacji i trzykrotnie zwiększa ryzyko otępienia. Ta świeża praca z _BMJ_ (2026, 158 badań, 41 tys. pacjentów) pokazuje, że **deksmedetomidyna** zmniejsza ryzyko majaczenia o ponad połowę niezależnie od operacji i znieczulenia, kortykosteroidy pomagają w części operacji, a **haloperydol nie działa** – to temat ważny na każdym oddziale zabiegowym i na LEK-u."
+  },
+  {
+   "id": "2026-12-31-leczenie-gruzlicy-pluc-obecne-i-nowe",
+   "date": "2026-12-31",
+   "kind": "podstawy",
+   "domain": "zakazne",
+   "minutes": 24,
+   "long": false,
+   "lek": true,
+   "title": "Leczenie gruźlicy płuc u dorosłych – schematy obecne i nowe (2HRZE/4HR, BPaLM, lekooporność)",
+   "titleOrig": "Current and emerging therapies for pulmonary tuberculosis in adults",
+   "why": "Gruźlica nadal zabija więcej ludzi niż jakakolwiek inna choroba zakaźna, a pytania o 2HRZE/4HR, działania niepożądane leków przeciwprątkowych i definicje MDR/XDR-TB to klasyka LEK-u. Ten świeży przegląd z _BMJ Medicine_ (2026) porządkuje standardowe leczenie, nowe w pełni doustne schematy 6- i 9-miesięczne w gruźlicy lekoopornej oraz leki w badaniach."
+  },
+  {
+   "id": "2026-12-30-euglikemiczna-kwasica-ketonowa-flozyny",
+   "date": "2026-12-30",
+   "kind": "podstawy",
+   "domain": "diabetologia",
+   "minutes": 16,
+   "long": false,
+   "lek": true,
+   "title": "Kwasica ketonowa z prawidłową glikemią (EDKA) w erze flozyn – rozpoznanie i leczenie",
+   "titleOrig": "Euglycemic diabetic ketoacidosis in the era of SGLT-2 inhibitors",
+   "why": "Flozyny (dapagliflozyna, empagliflozyna) przepisuje dziś niemal każdy lekarz – w cukrzycy, niewydolności serca i chorobie nerek. Ich rzadkie, ale groźne powikłanie to **kwasica ketonowa przy glikemii < 200 mg/dl**, którą łatwo przeoczyć, bo „cukier jest dobry”. Praca daje definicję, stopnie ciężkości, algorytm leczenia (insulina + glukoza!) i zasady na dni choroby oraz przed operacją."
+  },
+  {
+   "id": "2026-12-29-trombektomia-mechaniczna-udar-niedokrwienny",
+   "date": "2026-12-29",
+   "kind": "podstawy",
+   "domain": "neurologia",
+   "minutes": 27,
+   "long": false,
+   "lek": true,
+   "title": "Trombektomia mechaniczna w udarze niedokrwiennym – kogo, kiedy i jak kwalifikować",
+   "titleOrig": "Advances in mechanical thrombectomy for acute ischaemic stroke",
+   "why": "Trombektomia to najskuteczniejsze leczenie udaru z niedrożnością dużego naczynia (NNT 3–7), a o tym, czy pacjent do niej trafi, często decyduje lekarz na SOR lub w karetce. Przegląd z _BMJ Medicine_ zbiera kluczowe badania (HERMES, DAWN, DEFUSE-3, ATTENTION, BAOCHE, RESCUE-Japan LIMIT) i kryteria kwalifikacji: NIHSS, mRS, ASPECTS, okna czasowe – to klasyczny materiał na LEK."
+  },
+  {
+   "id": "2026-12-28-leki-przeciwbolowe-ostry-bol-krzyza",
+   "date": "2026-12-28",
+   "kind": "nowosci",
+   "domain": "poz",
+   "minutes": 18,
+   "long": false,
+   "lek": true,
+   "title": "Który lek przeciwbólowy w ostrym bólu krzyża? Metaanaliza sieciowa 98 badań",
+   "titleOrig": "Comparative effectiveness and safety of analgesic medicines for adults with acute non-specific low back pain: systematic review and network meta-analysis",
+   "why": "Ostry ból krzyża to jeden z najczęstszych powodów wizyt w POZ i na SOR, a prawie każdy pacjent wychodzi z receptą. Ta praca z _BMJ_ zebrała 98 badań (ponad 15 tys. osób) i porównała 69 leków i ich połączeń. Wniosek jest ważny dla codziennej praktyki: dowody są słabe, różnice między lekami niepewne, a tramadol i baklofen częściej szkodzą – podstawą pozostaje aktywność i uspokojenie pacjenta."
+  },
   {
    "id": "2026-12-26-niedroznosc-zrostowa-jelita-cienkiego-wses",
    "date": "2026-12-26",

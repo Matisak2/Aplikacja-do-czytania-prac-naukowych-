@@ -1,0 +1,780 @@
+{
+ "id": "2027-01-02-prehabilitacja-przed-operacja",
+ "date": "2027-01-02",
+ "kind": "podstawy",
+ "domain": "chirurgia",
+ "minutes": 36,
+ "minutesFull": 43,
+ "long": true,
+ "lek": true,
+ "title": "Prehabilitacja – jak przygotować pacjenta do planowej operacji (ruch, oddech, żywienie, psychika)",
+ "titleOrig": "Prehabilitation in preparation for surgery",
+ "why": "Ponad 20% pacjentów po dużej operacji ma powikłania lub traci sprawność, a 4–6 tygodni oczekiwania na zabieg można wykorzystać, by temu zapobiec. Ten przegląd z _BMJ Medicine_ (2026) zbiera dowody dla każdej składowej prehabilitacji z konkretnymi „receptami” (tab. 1) – szczególnie mocne dowody ma trening oddechowy i edukacja przed operacją, co przyda się na każdym oddziale zabiegowym.",
+ "scope": {
+  "full": true,
+  "text": "Pełne tłumaczenie całej pracy (bez bibliografii). W tekście głównym: wprowadzenie, definicja, perspektywa pacjentów (ramka 1), wszystkie składowe prehabilitacji z tabelami 1–2, prehabilitacja wielomodalna, przestrzeganie zaleceń i wnioski. W rozwijanych omówieniach (pełny tekst pod przyciskiem): źródła i udział pacjentów oraz wdrożenie, przyszłe kierunki, wytyczne (tab. 3), technologia i populacje docelowe. Ryciny opisano słownie."
+ },
+ "readerNotes": [
+  "**Jakość dowodów**: poza prehabilitacją oddechową w kardio- i torakochirurgii pewność dowodów jest niska do bardzo niskiej (małe badania, ryzyko błędu, heterogeniczność). Duże badanie PREPARE (847 osób z zespołem kruchości) nie wykazało korzyści w całej grupie – efekt tylko u osób z przestrzeganiem > 75% (analiza wtórna, podatna na błąd).",
+  "**Niespójność w oryginale**: tekst podaje IMT „15–30 min dziennie”, a tabela 1 – „10–20 min”; tekst mówi o skuteczności od tygodnia, tabela – 1–6 tygodni. Zakres „zmniejszenie ryzyka o 6–61%” odpowiada przedziałowi ufności RR 0,39–0,94, a nie typowemu efektowi (~39%). Przy kardiochirurgii RR 0,57 z CI 0,50–0,81 – punkt leży nietypowo blisko dolnej granicy (możliwa literówka).",
+  "**Metaanaliza HIIT** łączyła badania z randomizacją i obserwacyjne – wynik (OR 0,44) jest mniej pewny, niż wygląda.",
+  "**Polska**: kompleksowa opieka okołooperacyjna (ERAS) jest w Polsce wdrażana w wielu ośrodkach, ale finansowanie prehabilitacji jako osobnego świadczenia jest ograniczone; edukację oddechową może prowadzić fizjoterapeuta oddziałowy, a przesiew niedożywienia (np. NRS 2002) jest w szpitalach obowiązkowy przy przyjęciu.",
+  "**Waluty**: koszty podano w dolarach USA, kanadyjskich, australijskich, funtach i euro jak w oryginale – dotyczą innych systemów ochrony zdrowia."
+ ],
+ "source": {
+  "authors": "McIsaac DI, Amado L, Kidd G, Wanczycki C, Boden I, Hladkowicz E, Gillis C",
+  "journal": "BMJ Medicine",
+  "year": 2026,
+  "doi": "10.1136/bmjmed-2025-001969",
+  "pmid": "42404250",
+  "pmcid": "PMC13331212",
+  "citation": "McIsaac DI, Amado L, Kidd G, et al. Prehabilitation in preparation for surgery. BMJ Med. 2026;5(1):e001969."
+ },
+ "license": {
+  "name": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "changes": "Tłumaczenie na język polski całej pracy (bez bibliografii i numerów odnośników); część rozdziałów podano jako rozwijane omówienia z pełnym tłumaczeniem; tabelę 1 uproszczono do jednego wiersza na składową (bez zmiany treści); ryciny opisano słownie; dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, wskazówki praktyczne, quiz i fiszki. Wykorzystanie niekomercyjne."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Wprowadzenie",
+   "en": "Introduction"
+  },
+  {
+   "t": "p",
+   "pl": "Liczba zabiegów chirurgicznych na świecie rośnie – operowanych jest co roku 200–300 mln osób. Zmieniają się też cechy pacjentów operowanych: są coraz starsi, mają większe obciążenie chorobami współistniejącymi i często zespół kruchości (ang. _frailty_) – wielowymiarową utratę rezerw prowadzącą do słabej tolerancji czynników stresowych. Choć śmiertelność pooperacyjna jest względnie rzadka (< 3% w ciągu 30 dni, nawet u starszych pacjentów z zespołem kruchości), inne niekorzystne wyniki ważne dla pacjentów są dość częste. Na przykład > 20% pacjentów ma pooperacyjne powikłanie internistyczne lub chirurgiczne (np. sercowe, płucne i infekcyjne), a podobna liczba zgłasza klinicznie istotny wzrost niesprawności po dużej operacji w trybie szpitalnym. Te niekorzystne wyniki zwiększają zużycie zasobów opieki zdrowotnej. Powikłanie o umiarkowanym nasileniu może zwiększyć koszty opieki okołooperacyjnej o > 20 000 dolarów (15 100 funtów; 17 200 euro), a klinicznie istotny wzrost niesprawności wiąże się z > 8000 dolarów kanadyjskich (4281 funtów; 4940 euro; 5666 dolarów) kosztów dla systemu ochrony zdrowia, niezależnie od kosztów ponoszonych przez pacjentów z własnej kieszeni. Częstość niekorzystnych wyników pooperacyjnych i związanych z nimi kosztów silnie zależy od stanu zdrowia pacjenta przed operacją.",
+   "en": "The number of surgical procedures conducted worldwide is increasing, with 200-300 million people undergoing surgery each year. The characteristics of people having surgery are also changing. Surgical patients are increasingly older, present with a greater comorbidity burden, and often have frailty, a multidimensional loss of reserve leading to poor tolerance of stressors. Although postoperative mortality is relatively rare (<3% at 30 days, even for older patients with frailty), other adverse patient prioritised outcomes are relatively common. For example, >20% of patients have a postoperative medical or surgical complication (eg, cardiac, pulmonary, and infectious adverse events) and a similar number report a clinically meaningful increase in disability after major inpatient surgery. These adverse patient outcomes result in increased use of healthcare resources. A moderate severity complication can result in an increase in perioperative costs of care of >US$20 000 (£15 100; €17 200), whereas a clinically meaningful increase in disability is associated with >C$8000 (£4281; €4940; US$5666) in attributable health system costs, independent of out-of-pocket costs incurred by patients. The incidence of adverse postoperative outcomes and associated healthcare costs are strongly related to a patient's preoperative health status."
+  },
+  {
+   "t": "p",
+   "pl": "Większość dużych operacji przeprowadza się w trybie planowym (elektywnym), co oznacza, że istnieje okazja do poprawy stanu zdrowia pacjenta przed zabiegiem, a to może przyspieszyć powrót do zdrowia i poprawić wyniki pooperacyjne. Czas oczekiwania na planową operację bardzo się różni między krajami i wskazaniami, ale zwykle wynosi 4–6 tygodni od rozpoznania do operacji (zależnie od rodzaju i cech choroby). Ten czas oczekiwania można celowo wykorzystać do budowania rezerw w wielu obszarach w procesie prehabilitacji – co odzwierciedla nowe podejście, w którym okres przedoperacyjny traktuje się jako czas przygotowania.",
+   "en": "Most major surgeries are conducted on a planned (also referred to as elective) basis, meaning that opportunities exist to improve patients' health status before surgery, which can enhance recovery and improve postoperative outcomes. Wait times for planned surgery vary widely across countries and indications, but are typically 4-6 weeks from diagnosis to surgery (depending on disease type and characteristics). This time allows the waiting period before surgery to be intentionally used to build reserve across multiple domains with the process of prehabilitation, reflecting the new approach of viewing the preoperative phase as a preparation period."
+  },
+  {
+   "t": "p",
+   "pl": "W tym przeglądzie omawiamy obecny stan nauki i praktyki prehabilitacji oraz kroki potrzebne do zapewnienia skutecznej prehabilitacji przed planową operacją na poziomie systemu ochrony zdrowia. Przedstawiamy perspektywę pacjentów na udane planowanie prehabilitacji i udział w niej, omawiamy podstawy koncepcyjne i dowody dla poszczególnych składowych prehabilitacji (ruchowej, oddechowej, żywieniowej, poznawczej i psychospołecznej) oraz programów wielomodalnych, analizujemy nowe i przyszłe kierunki badań i praktyki, a także wskazujemy kluczowe luki w wiedzy, które utrudniają powszechne wdrożenie skutecznej prehabilitacji.",
+   "en": "In this review, we look at the current state of prehabilitation science and practice, as well as explore the necessary steps to deliver effective prehabilitation before planned surgery at a health system level. We will share patient perspectives on successful prehabilitation design and participation, discuss the conceptual basis and evidence supporting individual components of prehabilitation (exercise, respiratory, nutritional, cognitive, and psychosocial prehabilitation), along with multimodal programming, and analyse new and future directions of prehabilitation research and practice as well as highlight key knowledge gaps preventing delivery of widespread effective prehabilitation."
+  },
+  {
+   "t": "h",
+   "pl": "Prehabilitacja",
+   "en": "Prehabilitation"
+  },
+  {
+   "t": "p",
+   "pl": "Zaproponowano wiele definicji prehabilitacji, ale większość ma kilka wspólnych cech. Prehabilitację zwykle opisuje się jako interwencję stosowaną przed operacją, obejmującą działania mające zbudować lub zwiększyć rezerwy i wydolność czynnościową w jednym lub kilku obszarach (np. ruch, ukierunkowany trening, odżywianie, funkcje poznawcze i sfera psychospołeczna), w celu poprawy wyników po operacji.",
+   "en": "Multiple definitions of prehabilitation have been proposed, but most share several common features. Prehabilitation is typically characterised as an intervention that is used before surgery, involving activities with the intent of building or enhancing reserve and functional capacity in one or more domains (eg, exercise, targeted conditioning, nutrition, cognition, and psychosocial), and aiming to improve outcomes after surgery."
+  },
+  {
+   "t": "p",
+   "pl": "Choć główne elementy są wspólne dla definicji, niektóre kluczowe kwestie pozostają nierozstrzygnięte. Chodzi o to, czy prehabilitacja obejmuje optymalizację internistyczną, postępowanie z lekami, edukację dotyczącą konkretnego zabiegu, z korekcją pojedynczych czynników ryzyka (np. leczenie niedokrwistości żelazem) lub bez niej – czy też te interwencje wraz z prehabilitacją należy raczej traktować jako uzupełniające się procesy w ramach wspólnego procesu optymalizacji przedoperacyjnej. Niepewne jest też, jak definiować niektóre składowe prehabilitacji. Na przykład nie ustalono, czy prehabilitacja oddechowa, obejmująca trening mięśni wdechowych i inne sposoby budowania rezerwy oddechowej, jest częścią prehabilitacji ruchowej, czy odrębną składową. Niepewna jest też długość programu potrzebna, by odróżnić prehabilitację od pokrewnych, ale odrębnych interwencji okołooperacyjnych, takich jak protokół kompleksowej opieki okołooperacyjnej (ang. _Enhanced Recovery After Surgery_, ERAS), który często obejmuje np. podaż węglowodanów i inne elementy rozpoczynane bezpośrednio przed operacją; obecnie jako próg różnicujący proponuje się siedem dni przed operacją. Ostatecznie za prehabilitację można uznać interwencje prowadzone przez istotną część okresu oczekiwania na operację, mające zbudować rezerwy i poprawić wyniki.",
+   "en": "Although core elements are shared across definitions, some key aspects of prehabilitation are unresolved. These aspects are whether prehabilitation includes medical optimisation, management of drug treatments, procedure specific education, with or without single risk factor management (eg, anaemia treatment with iron), or whether these interventions, along with prehabilitation, are more appropriately considered as complementary processes under a common overall process of preoperative optimisation. How some prehabilitation components are defined is also uncertain. For example, whether respiratory prehabilitation, which incorporates inspiratory muscle training and other approaches to building respiratory reserve, represents a subcomponent of exercise prehabilitation or a unique component has yet to be defined. The length of the programme required to differentiate prehabilitation from related but distinct perioperative interventions, such as Enhanced Recovery After Surgery (which often include, for example, carbohydrate supplementation and other components that begin in the immediate preoperative period), is also uncertain, with seven days before surgery currently suggested as a differentiating threshold. Ultimately, interventions undertaken for a meaningful portion of the preoperative waiting period that aim to build reserve and improve outcomes can be considered prehabilitation."
+  },
+  {
+   "t": "p",
+   "pl": "Prehabilitacja ma wspierać i angażować pacjentów w poprawę stanu zdrowia przed operacją. Nic dziwnego, że jest priorytetem dla pacjentów i społeczeństwa, a także dla klinicystów i kierujących systemem ochrony zdrowia. Dlatego zrozumienie budowy programów prehabilitacji i ich składowych jest kluczowe dla rozwoju badań i praktyki. Obecne dowody dotyczą głównie składowej ruchowej (ok. 70% dostępnych badań) i żywieniowej (ok. 35% badań), a składowe psychologiczna i poznawcza są słabiej zbadane. Programy łączące składowe (czyli prehabilitacja wielomodalna) wyłaniają się jako jedne z najbardziej obiecujących.",
+   "en": "Prehabilitation aims to support and engage patients to improve their health status before surgery. Not surprisingly, prehabilitation is prioritised by patients and the public, along with clinicians and health system leaders. Therefore, understanding the composition of prehabilitation programmes, along with their component interventions, is key to advancing prehabilitation research and practice. Current evidence mainly focuses on exercise (about 70% of available trials) and nutritional (about 35% of available trials) components, whereas psychological and cognitive components are less well studied. Programmes that combine components (ie, multimodal prehabilitation) are emerging as some of the most promising approaches to prehabilitation."
+  },
+  {
+   "t": "p",
+   "pl": "Istnieją też różne sposoby planowania i prowadzenia programów w obrębie każdej składowej i między nimi. Skuteczna prehabilitacja zależy od możliwości pacjentów oraz ich zaangażowania i wytrwałości, co podkreśla znaczenie planowania i oceny programów zorientowanych na pacjenta. Równie ważne jest oparcie interwencji na teorii programu (czyli modelu logicznym opisującym drogę, przez którą interwencja działa), co daje uporządkowane ramy do wyjaśnienia mechanizmów działania, kierowania wdrożeniem i zapewnienia, że wyniki są sensownie powiązane ze składowymi interwencji. Ponieważ prehabilitacja wymaga odpowiedniego czasu na udział w interwencji i zbudowanie rezerw, programy prehabilitacji dotyczą głównie pacjentów przygotowujących się do operacji planowych (elektywnych).",
+   "en": "A variety of approaches to programme design and delivery also exist within and across each component. Effective prehabilitation relies on patients' capabilities as well as their engagement and commitment to prehabilitation, highlighting the importance of patient oriented programme design and evaluation. Equally important is grounding interventions in programme theory (ie, a logic model to describe the pathway through which an intervention is understood to have its effect), which provides a structured framework to clarify mechanisms of action, guide implementation, and ensure that outcomes are meaningfully linked to intervention components. Because prehabilitation requires adequate time to engage in the intervention and build reserve, prehabilitation programmes are mainly limited to patients preparing for planned (elective) surgeries."
+  },
+  {
+   "t": "more",
+   "title": "Źródła i kryteria wyboru",
+   "sum": "Przegląd narracyjny o charakterze klinicznym (bez systematycznego wyszukiwania): pierwszeństwo miały nowe przeglądy systematyczne samych badań z randomizacją, potem przeglądy badań z randomizacją i obserwacyjnych, a na końcu pojedyncze badania. Dane nie wskazywały na różnice efektu wg rodzaju operacji, więc uwzględniono dorosłych przed dowolną operacją planową. Dwoje pacjentów współtworzyło pracę jako pełnoprawni autorzy (ramka 1).",
+   "min": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Jako przegląd narracyjny o charakterze klinicznym źródeł nie identyfikowano w systematycznych wyszukiwaniach piśmiennictwa. Dla każdego omawianego tematu skupiliśmy się jednak na wynikach nowych, wysokiej jakości przeglądów systematycznych obejmujących wyłącznie badania z randomizacją. Gdy takich przeglądów nie było, uwzględnialiśmy nowe, wysokiej jakości przeglądy badań z randomizacją i badań obserwacyjnych. Gdy przeglądów systematycznych nie było, opisywaliśmy wyniki pojedynczych badań z randomizacją. Różne podejścia do prehabilitacji mogą mieć różne znaczenie dla pacjentów o różnych profilach czynników ryzyka lub poddawanych różnym rodzajom operacji. Ponieważ dostępne dane nie sugerowały istotnej modyfikacji efektu przez rodzaj operacji ani cechy pacjentów, uwzględniliśmy wszystkie istotne dowody dotyczące dorosłych poddawanych dowolnej operacji planowej. Ramka 1 przedstawia perspektywę pacjentów na prehabilitację.",
+     "en": "As a narrative clinically focused review, sources were not identified through systematic literature searches. For each topic discussed, however, we focused on describing results from recent, high quality systematic reviews that included only randomised controlled trials. Where such reviews were not available, we included recent high quality reviews of randomised trials and observational studies. Where systematic reviews were not available, we described findings from individual randomised trials, as applicable. Different approaches to prehabilitation may carry differential importance for patients with different risk factor profiles, or having different surgery types. Because the available data did not suggest important effect modification by surgery type or patient characteristics, we included all relevant evidence looking at adult patients having any type of planned surgery. Box 1 outlines patient perspectives on prehabilitation."
+    },
+    {
+     "t": "h3",
+     "pl": "Udział pacjentów",
+     "en": "Patient involvement"
+    },
+    {
+     "t": "p",
+     "pl": "Dwoje partnerów-pacjentów (CW i GK) zaangażowano zaraz po tym, jak zespół otrzymał prośbę o przygotowanie tego przeglądu. Wspólnie zdecydowano, że najlepszym rozwiązaniem będzie odrębna część o perspektywie pacjentów; GK i CW uczestniczyli dalej jako pełnoprawni autorzy – przejrzeli proponowany plan i całą ostateczną pracę.",
+     "en": "Two patient partners (CW and GK) were engaged immediately after our team received a request to produce this review. In partnership, the team decided that an explicit section on patient perspectives would be the optimal approach, with GK and CW further involved as full authors to review the proposed outline as well as the final paper in its entirety."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Ramka 1. Perspektywa pacjentów na prehabilitację",
+   "en": "Box 1 Patient perspectives on prehabilitation"
+  },
+  {
+   "t": "p",
+   "pl": "„Prehabilitacja to proces współpracy – coś, co robi się razem z pacjentem, a nie pacjentowi”.",
+   "en": "“Prehabilitation is a collaborative process—something done with the patient, rather than to the patient.”"
+  },
+  {
+   "t": "p",
+   "pl": "Gurlavine (Gurlie) Kidd, pacjentka – partnerka badawcza w zakresie prehabilitacji",
+   "en": "Gurlavine (Gurlie) Kidd, prehabilitation patient research partner"
+  },
+  {
+   "t": "p",
+   "pl": "Wskazówki wynikające z doświadczeń pacjentów:",
+   "en": "Patient informed considerations for prehabilitation:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Prehabilitację należy planować wspólnie z pacjentami i dostosowywać do indywidualnych potrzeb, możliwości i preferencji.",
+    "Udział w prehabilitacji wymaga zmiany zachowań i bywa trudny, zwłaszcza przy zespole kruchości, zmęczeniu i konkurencyjnych obowiązkach.",
+    "Coaching i regularne kontakty kontrolne są kluczowe dla wspierania przestrzegania zaleceń, budowania pewności siebie i utrzymania udziału.",
+    "Programy domowe i elastyczne mogą poprawić dostępność i łatwiej wpisują się w codzienny rytm.",
+    "Praktyczne strategie (np. wyznaczanie celów, monitorowanie postępów i zaplanowane kontakty) mogą wspierać motywację i poczucie odpowiedzialności.",
+    "Prehabilitacja może zwiększać zarówno wydolność fizyczną, jak i psychiczną gotowość do operacji, w tym poczucie kontroli i pewności siebie.",
+    "Wczesne włączenie do ścieżek opieki chirurgicznej sprzyja korzystaniu z prehabilitacji i utrwala ją jako element rutynowej opieki."
+   ],
+   "en": [
+    "Prehabilitation should be co-designed with patients and adapted to individual needs, capacities, and preferences.",
+    "Engagement in prehabilitation requires behaviour change and can be challenging, particularly in the context of frailty, fatigue, and competing demands.",
+    "Coaching and regular follow-up are key to supporting adherence, building confidence, and sustaining participation.",
+    "Home based and flexible programme delivery can improve accessibility and integration into daily routines.",
+    "Practical strategies (eg, goal setting, tracking, and scheduled check-ins) can support motivation and accountability.",
+    "Prehabilitation may increase both physical capacity and psychological readiness for surgery, including a sense of control and confidence.",
+    "Early integration into surgical care pathways supports uptake and reinforces prehabilitation as part of routine patient care."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Składowe prehabilitacji",
+   "en": "Prehabilitation components"
+  },
+  {
+   "t": "h3",
+   "pl": "Prehabilitacja ruchowa",
+   "en": "Exercise prehabilitation"
+  },
+  {
+   "t": "p",
+   "pl": "Wydolność krążeniowo-oddechowa jest silnym i spójnym czynnikiem predykcyjnym niekorzystnych wyników po operacji. Powikłania sercowe i płucne są najczęstszymi powikłaniami narządowymi po operacji i najsilniej przewidują późniejszą śmiertelność i zużycie zasobów. U starszych dorosłych utrata siły i sprawności kończyn dolnych najbardziej przyczynia się do niesprawności po operacji. Dlatego ruch jest podstawową składową prehabilitacji – ma zbudować siłę i rezerwę krążeniowo-oddechową przed znacznym stresem fizjologicznym operacji. Ok. 70% programów prehabilitacji ocenianych w badaniach z randomizacją zawierało składową ruchową, samodzielnie lub w programie wielomodalnym. Choć nie określono optymalnego podejścia, większość programów łączyła trening aerobowy i siłowy, czasem z ćwiczeniami czynnościowymi, takimi jak rozciąganie lub równowaga albo oba. Ćwiczenia zwykle zaleca się w umiarkowanej intensywności (np. trening aerobowy z docelowym umiarkowanym odczuwanym wysiłkiem w skali Borga), choć skuteczny okazuje się też trening interwałowy o wysokiej intensywności (ang. _high intensity interval training_, HIIT). W przeglądzie systematycznym z metaanalizą sieciową 133 badań z randomizacją ze składową ruchową sama prehabilitacja ruchowa zmniejszała częstość powikłań pooperacyjnych (iloraz szans 0,50; 95% przedział ufności (CI) 0,39 do 0,64) i skracała pobyt w szpitalu (−0,93 dnia; 95% CI −1,27 do −0,58), a poprawiała jakość życia związaną ze zdrowiem (równoważnik 2,3 pkt w składowej fizycznej kwestionariusza SF-36; 95% CI 1,0 do 3,6) i powrót sprawności fizycznej (równoważnik 25,7 m w teście 6-minutowego marszu; 95% CI 6,1 do 45,4). Choć oszacowania efektów odpowiadały klinicznie istotnym korzyściom dla każdego wyniku, pewność korzyści była niska do bardzo niskiej, bo włączone badania często miały wysokie ryzyko błędu systematycznego, a oszacowania były nieprecyzyjne, z umiarkowaną do dużej heterogenicznością.",
+   "en": "Cardiopulmonary fitness is a strong and consistent predictor of adverse outcomes after surgery. Cardiac and pulmonary complications are the most common organ adverse events after surgery, and most strongly predict subsequent mortality and use of healthcare resources. For older adults, loss of lower limb strength and function are the largest contributors to disability after surgery. Hence exercise is a foundational component of prehabilitation, because exercise aims to build strength and cardiopulmonary reserve in advance of the substantial physiological stress of surgery. About 70% of prehabilitation programmes evaluated in randomised trials included an exercise component in isolation or as part of a multimodal programme. Although no optimal approach to exercise prehabilitation is defined, most programmes combined aerobic and strength training, occasionally incorporating functional exercises, such as stretching or balance, or both. Exercise is typically prescribed at moderate intensity (eg, aerobic exercise targeting moderate perceived exertion with a Borg scale, although high intensity interval training techniques are emerging as an effective approach). In a systematic review and network meta-analysis that included 133 randomised controlled trials with an exercise prehabilitation component, isolated exercise prehabilitation reduced postoperative complications (odds ratio 0.50, 95% confidence interval (CI) 0.39 to 0.64) and length of hospital stay (−0.93 days, 95% CI −1.27 to −0.58), while improving health related quality of life (equivalent to 2.3 points on the Short Form-36 Physical Component Score, 95% CI 1.0 to 3.6) and physical recovery (equivalent to 25.7 m on the six minute walk test, 95% CI 6.1 to 45.4). Although effect estimates were consistent with clinically meaningful benefits for each outcome, the certainty of benefit was low to very low because the included randomised controlled trials often had a high risk of bias and estimates were imprecise with moderate to high heterogeneity."
+  },
+  {
+   "t": "p",
+   "pl": "Ponieważ dowody na korzyści prehabilitacji ruchowej są obiecujące, ale niskiej pewności, ważne pytania dotyczą konkretnych rodzajów programów, sposobu ich prowadzenia oraz optymalnej „dawki” i czasu trwania dla różnych podgrup pacjentów. Brakuje badań porównujących prehabilitację o umiarkowanej intensywności z HIIT. Jeden przegląd systematyczny z metaanalizą 12 badań (n = 832), łączący badania z randomizacją i prospektywne badania obserwacyjne porównujące HIIT ze standardową opieką, wykazał istotne zmniejszenie częstości powikłań pooperacyjnych (iloraz szans 0,44; 95% CI 0,32 do 0,60); kierunek i wielkość tego efektu były podobne jak w przeglądach łączących wszystkie rodzaje ćwiczeń. W przeglądzie systematycznym z metaregresją, szukającym cech programów związanych z większą skutecznością prehabilitacji w 98 badaniach z randomizacją (n = 8222), dłuższy program ani częstsze sesje nie zwiększały korzyści z prehabilitacji ruchowej. Przegląd ten nie znalazł też dowodów, że programy nadzorowane (vs samodzielne) lub prowadzone w placówce (vs w domu) zwiększały skuteczność prehabilitacji, ale wyniki trzeba oceniać ostrożnie, bo opisy interwencji prehabilitacyjnych często mają ograniczoną jakość i wiarygodność.",
+   "en": "Because evidence supporting the benefits of exercise prehabilitation is promising but of low certainty, understanding the specific types of programmes, how the programmes are delivered, and what constitutes optimal dose and duration for different patient subgroups are important questions. Studies comparing moderate intensity exercise prehabilitation with high intensity interval training are generally lacking. One systematic review and meta-analysis of 12 studies (n=832) that combined randomised and prospective observational studies comparing high intensity interval training with standard care reported a significant reduction in postoperative complications (odds ratio 0.44, 95% CI 0.32 to 0.60); this effect estimate was similar in direction and magnitude to estimates derived from reviews that pooled all types of exercise interventions. In a systematic review and meta-regression to identify programme features associated with greater prehabilitation efficacy across 98 randomised controlled trials (n=8222), increased programme duration or session frequency did not increase the benefits of exercise prehabilitation. This review also found no evidence that supervised (v self-directed) or facility (v home based) programmes increased the efficacy of prehabilitation, but caution is needed in evaluating these results because reporting of prehabilitation interventions is often limited in quality and veracity."
+  },
+  {
+   "t": "p",
+   "pl": "Obecnie wzorcowe badania z randomizacją bez dużego ryzyka błędu systematycznego, o odpowiedniej mocy dla klinicznie istotnych wyników i wykazujące istotną poprawę w zakresie powikłań pooperacyjnych i powrotu do zdrowia ważnego dla pacjenta, zwykle obejmują ponad cztery tygodnie prehabilitacji. Prehabilitację należy prowadzić kilka razy w tygodniu, z umiarkowaną intensywnością, w programach indywidualizowanych przez specjalistę od ćwiczeń, ukierunkowanych na siłę i wydolność sercowo-naczyniową, z co najmniej częściowym nadzorem w placówce albo w modelu łączącym ćwiczenia w domu i w placówce. Tabela 1 opisuje sposoby prowadzenia prehabilitacji ruchowej zgodne z najlepszymi dostępnymi dowodami. Tabela 2 podsumowuje dowody dla różnych interwencji prehabilitacyjnych. Programy ćwiczeń często trzeba indywidualizować, zwłaszcza gdy uczestnicy mają ograniczenia fizyczne (np. urazy narządu ruchu lub ból). Ważną luką w wiedzy jest to, jak skutecznie finansować i prowadzić takie programy na poziomie systemu ochrony zdrowia.",
+   "en": "Currently, exemplar randomised trials without major risks of bias, that are adequately powered for clinically relevant outcomes, and that show significant improvements in postoperative complications and patient oriented recovery, typically involve more than four weeks of prehabilitation. Prehabilitation should be conducted multiple times each week at moderate intensity, with programmes personalised by an exercise professional to target strength and cardiovascular fitness, performed with at least partial supervision at a facility or with a combined home based and facility based design. Table 1 provides descriptions of exercise prehabilitation intervention designs consistent with the available best evidence. Table 2 has an evidence summary for the different prehabilitation interventions. Exercise programmes will often need to be individualised, especially when participants present with physical limitations (eg, musculoskeletal injuries or pain). How such programmes can be effectively funded and delivered at a health system level is an important knowledge gap."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 1. Sposoby prowadzenia prehabilitacji zgodne z najlepszymi dostępnymi dowodami",
+   "head": [
+    "Składowa",
+    "Częstość",
+    "Intensywność (trudność sesji)",
+    "Czas sesji",
+    "Rodzaj sesji",
+    "Najwcześniejszy start przed operacją i długość programu",
+    "Dostosowanie i progresja",
+    "Ryzyko szkody/urazu",
+    "Personel i zasoby"
+   ],
+   "rows": [
+    [
+     "Ruch – trening siłowy",
+     "2–3 razy w tygodniu",
+     "2 serie; 60–75% 1RM",
+     "30 min",
+     "Interwałowo; duże grupy mięśniowe",
+     "3–6 tygodni",
+     "Zwiększaj opór o 1–2 kg co 2–3 sesje",
+     "Małe",
+     "Specjalista od ćwiczeń; sesje nadzorowane z programem domowym; wolne ciężary lub maszyny"
+    ],
+    [
+     "Ruch – trening aerobowy",
+     "2–3 razy w tygodniu",
+     "Umiarkowana do wysokiej; 50–90% VO₂max",
+     "30 min",
+     "Ciągły lub interwałowy; duże grupy mięśniowe",
+     "3–6 tygodni",
+     "Zwiększaj obciążenie, by utrzymać docelowe RPE 5–8",
+     "Małe",
+     "Specjalista od ćwiczeń; sesje nadzorowane z programem domowym; ergometr, bieżnia"
+    ],
+    [
+     "Oddech – trening mięśni wdechowych (IMT)",
+     "7 razy w tygodniu",
+     "Umiarkowana do wysokiej; 30–70% MIP",
+     "10–20 min",
+     "Najpierw osobiście, potem trening w domu",
+     "1–6 tygodni",
+     "Zwiększaj opór o 2 cm H₂O co 2–3 dni",
+     "Znikome",
+     "Fizjoterapeuta lub terapeuta oddechowy; urządzenie ręczne"
+    ],
+    [
+     "Oddech – edukacja przedoperacyjna",
+     "Raz",
+     "Niska",
+     "20 min",
+     "Osobiście",
+     "1 dzień do 4 tygodni",
+     "Niepotrzebne",
+     "Znikome",
+     "Fizjoterapeuta lub terapeuta oddechowy"
+    ],
+    [
+     "Żywienie – dla wszystkich",
+     "Raz",
+     "Przekazanie uporządkowanych zaleceń żywieniowych",
+     "30 min",
+     "Grupowo (zdalnie lub osobiście)",
+     "7 dni",
+     "Nie dotyczy",
+     "Znikome",
+     "Przeszkolenie z żywienia"
+    ],
+    [
+     "Żywienie – ukierunkowane na ryzyko niedożywienia",
+     "Od dwóch razy do raz w tygodniu",
+     "Ukierunkowane zalecenia i indywidualny program suplementacji",
+     "60 min",
+     "Najpierw osobiście, potem kontakt telefoniczny lub zdalny",
+     "7–30 dni, zależnie od nasilenia ryzyka niedożywienia",
+     "Monitoruj masę ciała, ustępowanie objawów wpływających na odżywianie, ewentualnie skład ciała i sprawność",
+     "Małe",
+     "Dyplomowany dietetyk; doustne suplementy pokarmowe, białkowe i/lub witaminy i składniki mineralne (w razie potrzeby), rzadko żywienie pozajelitowe"
+    ],
+    [
+     "Funkcje poznawcze",
+     "5 razy w tygodniu; największa skuteczność przy ≥ 150 min tygodniowo",
+     "Nie dotyczy",
+     "30–60 min",
+     "Najlepiej w domu ze zdalnym nadzorem",
+     "Niepewne: prawdopodobnie co najmniej 10 godzin treningu",
+     "Trudność treningu mózgu dostosowywana do wyników",
+     "Znikome",
+     "Trener prehabilitacji; ewentualnie neuropsycholog; urządzenie z dostępem do internetu"
+    ],
+    [
+     "Sfera psychospołeczna",
+     "Niepewne: od jednorazowej sesji informacyjnej do codziennych",
+     "Nie dotyczy",
+     "Niepewne: od 30 min (dialog motywujący, krótka psychoedukacja) do 60 min (terapia poznawczo-behawioralna)",
+     "Indywidualnie lub grupy (wsparcia); osobiście lub zdalnie",
+     "Według potrzeb (bardzo różnie)",
+     "Nie dotyczy",
+     "Znikome",
+     "Psycholog; licencjonowany doradca; ewentualnie pracownik socjalny; urządzenie z dostępem do internetu (przy terapii zdalnej lub w aplikacji)"
+    ]
+   ],
+   "note": "1RM – ciężar maksymalny na jedno powtórzenie; MIP – maksymalne ciśnienie wdechowe; RPE – ocena odczuwanego wysiłku; VO₂max – maksymalne zużycie tlenu."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 2. Podsumowanie dowodów dla różnych interwencji prehabilitacyjnych",
+   "head": [
+    "Składowa",
+    "Populacja i kontekst",
+    "Główne wyniki",
+    "Siła dowodów",
+    "Główne ograniczenia",
+    "Najważniejsze luki w wiedzy"
+   ],
+   "rows": [
+    [
+     "Ruch",
+     "Mieszane populacje chirurgiczne",
+     "↓ powikłań (iloraz szans ~0,50); ↓ pobytu w szpitalu (~1 dzień); ↑ wydolności czynnościowej; ↑ jakości życia związanej ze zdrowiem",
+     "Niska do bardzo niskiej",
+     "Wysokie ryzyko błędu; heterogeniczność; nieprecyzyjność; słaba jakość opisu",
+     "Optymalna dawka i intensywność; budowa programu; populacje docelowe; prowadzenie na dużą skalę"
+    ],
+    [
+     "Oddech",
+     "Kardiochirurgia, torakochirurgia i chirurgia brzuszna",
+     "↓ pooperacyjnych powikłań płucnych (ryzyko względne ~0,4–0,6); ↑ siły mięśni wdechowych; ↓ pobytu w szpitalu",
+     "Umiarkowana do wysokiej (kardio- i torakochirurgia); niska do umiarkowanej (chirurgia brzuszna)",
+     "Różna jakość badań; mniejsza pewność w chirurgii brzusznej",
+     "Skuteczność w innych populacjach; optymalny sposób prowadzenia; rola edukacji vs IMT"
+    ],
+    [
+     "Żywienie",
+     "Mieszane populacje i chirurgia przewodu pokarmowego; najsilniejsze dowody u niedożywionych",
+     "↓ powikłań (~30%); ↓ zakażeń; lepszy skład ciała",
+     "Niska do umiarkowanej",
+     "Małe badania; heterogeniczne interwencje",
+     "Populacje docelowe; optymalny rodzaj i dawka; połączenie z ćwiczeniami"
+    ],
+    [
+     "Funkcje poznawcze",
+     "Starsi dorośli; operacje kardiochirurgiczne i pozasercowe",
+     "Możliwe ↓ majaczenia; lepsze funkcje poznawcze; wyniki niejednoznaczne",
+     "Bardzo niska",
+     "Małe badania; słabe przestrzeganie; wątpliwa wykonalność",
+     "Optymalna dawka; strategie poprawy przestrzegania; prowadzenie na dużą skalę"
+    ],
+    [
+     "Sfera psychospołeczna",
+     "Mieszane populacje chirurgiczne",
+     "↓ pobytu w szpitalu; ↓ bólu; niejednoznaczny wpływ na lęk i depresję",
+     "Niska do umiarkowanej",
+     "Heterogeniczne interwencje; niejasne składniki aktywne",
+     "Optymalne składowe; interwencje na dużą skalę; opracowanie wytycznych"
+    ],
+    [
+     "Wielomodalna",
+     "Mieszane populacje",
+     "Największa szansa poprawy wyników; ↑ powrotu do zdrowia; ↑ jakości życia związanej ze zdrowiem",
+     "Niska",
+     "Nieprecyzyjność; ryzyko błędu; niejasna synergia składowych",
+     "Optymalne połączenia; indywidualizacja; opłacalność"
+    ]
+   ],
+   "note": "IMT – trening mięśni wdechowych."
+  },
+  {
+   "t": "h3",
+   "pl": "Prehabilitacja oddechowa",
+   "en": "Respiratory prehabilitation"
+  },
+  {
+   "t": "p",
+   "pl": "Prehabilitacja oddechowa to forma ukierunkowanego treningu, która ma swoiście ograniczyć pooperacyjne powikłania płucne, takie jak zapalenie płuc. W porównaniu z powikłaniami sercowymi pooperacyjne powikłania płucne są częstsze, dwukrotnie droższe w leczeniu dla szpitali i podobnie wpływają na chorobowość i śmiertelność. Większość pooperacyjnych powikłań płucnych rozwija się w pierwszych dwóch dobach po operacji, a pierwsze 24 godziny to krytyczne okno na odwrócenie niedodmy i zapobieganie kolonizacji dróg oddechowych przez drobnoustroje.",
+   "en": "Respiratory prehabilitation is a form of targeted conditioning that specifically aims to minimise postoperative pulmonary complications, such as pneumonia. Compared with cardiac complications, postoperative pulmonary complications are more common, are twice as costly for hospitals to manage, and have similar effects on patient morbidity and mortality. Most postoperative pulmonary complications develop within the first two postoperative days, and the first 24 hours is a critical window to reverse atelectasis and prevent microbial airway contamination."
+  },
+  {
+   "t": "p",
+   "pl": "Zmiany patofizjologiczne w układzie oddechowym podczas dużych operacji nieortopedycznych zmniejszały siłę mięśni oddechowych o 20–50%, a połowa pacjentów miała niedodmę bezpośrednio po operacji. Mechaniczną niekorzyść słabszych mięśni oddechowych, mniej zdolnych do otwarcia zapadniętej tkanki płucnej, może pogłębiać to, że pacjent nie wie, jak skutecznie wykonywać ćwiczenia głębokiego oddychania bezpośrednio po operacji. Prehabilitacja oddechowa odpowiada na te problemy przez przedoperacyjny trening mięśni wdechowych (ang. _inspiratory muscle training_, IMT), optymalizujący ich siłę, oraz przez edukację pacjentów, by nabyli umiejętność wykonywania ćwiczeń rozprężających płuca, gdy tylko obudzą się po operacji. Metaanaliza 64 badań z randomizacją dotyczących profilaktycznych interwencji fizjoterapeutycznych zapobiegających pooperacyjnym powikłaniom płucnym po operacjach brzusznych sugerowała, że prehabilitacja oddechowa może być skuteczniejsza w zapobieganiu tym powikłaniom (9 badań, n = 1226; ryzyko względne 0,43; 95% CI 0,29 do 0,55) niż interwencje w okresie pooperacyjnym, w tym fizjoterapia klatki piersiowej (7 badań, n = 453; ryzyko względne 0,92; 0,58 do 1,48), spirometria bodźcowa (5 badań, n = 512; ryzyko względne 0,90; 0,43 do 1,88) czy wczesne uruchamianie (5 badań, n = 596; ryzyko względne 1,01; 0,69 do 1,48).",
+   "en": "Pathophysiological effects on the respiratory system during major non-orthopaedic surgery reduced respiratory muscle strength by 20-50% and half of all patients had immediate postoperative atelectasis. The mechanical disadvantage of weaker respiratory muscles being less likely to reverse closed lung tissue can be compounded by a patient's lack of awareness on how to perform effective deep breathing exercises immediately after surgery. Respiratory prehabilitation deals with these concerns through preoperative inspiratory muscle training to optimise respiratory muscle strength, as well as by educating patients to develop the skills to perform lung expansion exercises as soon as they awake from surgery. A meta-analysis of 64 randomised controlled trials investigating prophylactic physiotherapy interventions aimed at preventing postoperative pulmonary complications after abdominal surgery suggested that respiratory prehabilitation may be comparatively more effective in preventing postoperative pulmonary complications (nine trials, n=1226; relative risk 0.43, 95% CI 0.29 to 0.55) than postoperative phase interventions, including chest physiotherapy (seven trials, n=453; relative risk 0.92, 0.58 to 1.48), incentive spirometry (five trials, n=512; relative risk 0.90, 0.43 to 1.88), or early mobilisation (five trials, n=596; relative risk 1.01, 0.69 to 1.48)."
+  },
+  {
+   "t": "p",
+   "pl": "Siedem przeglądów systematycznych z metaanalizami oszacowało łączny efekt treningu mięśni wdechowych przed dużymi operacjami narządów jamy brzusznej i klatki piersiowej, na podstawie co najmniej 18 badań z randomizacją. Mimo różnej jakości metodologicznej zarówno badań źródłowych, jak i samych przeglądów, korzystne efekty przedoperacyjnego treningu mięśni wdechowych opisywano spójnie: wzrost siły mięśni wdechowych o co najmniej 15%, zmniejszenie względnego ryzyka pooperacyjnych powikłań płucnych o 6–61% (ryzyko względne 0,61; 95% CI 0,39 do 0,94) i skrócenie pobytu w szpitalu o 1–2 dni. Połączenie treningu mięśni wdechowych z treningiem całego ciała zwiększało pewność zmniejszenia ryzyka pooperacyjnych powikłań płucnych (ryzyko względne 0,43; 0,31 do 0,60). W kardiochirurgii i torakochirurgii stwierdzono silny i spójny niezależny efekt przedoperacyjnego treningu mięśni wdechowych w zmniejszaniu powikłań płucnych, ze zmniejszeniem ryzyka o co najmniej 15% po operacjach klatki piersiowej (ryzyko względne 0,44; 0,23 do 0,84) i serca (ryzyko względne 0,57; 0,50 do 0,81), a sekwencyjne metaanalizy sugerują, że kolejne badania nie są potrzebne. Analiza podgrup sugerowała, że trening mięśni wdechowych może być równie skuteczny we wszystkich grupach wiekowych i kategoriach ryzyka, choć dowody na jego skuteczność w zapobieganiu pooperacyjnym powikłaniom płucnym w chirurgii brzusznej są mniej pewne (ryzyko względne 1,07; 0,78 do 1,46).",
+   "en": "Seven systematic reviews with meta-analyses have estimated the pooled effect of inspiratory muscle training before major visceral surgery from at least 18 randomised controlled trials. Despite varying methodological quality of both the source trials and the reviews themselves, the positive effects of preoperative inspiratory muscle training have been reported consistently, with increases in inspiratory muscle strength of at least 15%, reductions in relative postoperative pulmonary complication risk by 6-61% (relative risk 0.61, 95% CI 0.39 to 0.94), and shorter hospital stay by 1-2 days. Combining inspiratory muscle training with whole body exercise training improved the certainty of the risk reduction in postoperative pulmonary complications (relative risk 0.43, 0.31 to 0.60). Specific to cardiothoracic surgery, a strong and consistent independent effect of preoperative inspiratory muscle training reducing postoperative pulmonary complications was found, with a risk reduction of at least 15% after thoracic (relative risk 0.44, 0.23 to 0.84) and cardiac (relative risk 0.57, 0.50 to 0.81) surgery, with time sequential meta-analyses suggesting no further trials are required. Subgroup analysis suggested that inspiratory muscle training may be equally effective across age groups and risk categories, although the evidence for inspiratory muscle training in preventing postoperative pulmonary complication for abdominal surgery is less certain (relative risk 1.07, 0.78 to 1.46)."
+  },
+  {
+   "t": "p",
+   "pl": "Trening mięśni wdechowych wykorzystuje urządzenie sprężynowe lub elektroniczne, które wytwarza opór podczas wdechu (ryc. 1). Wymaga jednej wyjściowej oceny maksymalnego ciśnienia wdechowego pacjenta, a następnie indywidualnego programu treningu przy 30–70% maksymalnego obciążenia, wykonywanego 15–30 minut dziennie, w domu lub pod osobistym nadzorem. Aby utrzymać skuteczne obciążenie treningowe, potrzebne jest dostosowane zwiększanie dawki z cotygodniowym nadzorem telefonicznym lub przez telemedycynę. Trening mięśni wdechowych jest skuteczny już tydzień przed operacją. Nawet przy większej sile mięśni wdechowych pacjent musi jednak świadomie wykonywać powtarzane głębokie oddechy, by trwale odwrócić niedodmę po operacji. Skuteczna prehabilitacja oddechowa obejmuje więc nie tylko zwiększenie siły mięśni oddechowych przed operacją, lecz także edukację i trening pacjentów, by zaczynali ćwiczenia głębokiego oddychania zaraz po wybudzeniu.",
+   "en": "Inspiratory muscle training involves a spring loaded or electronic device to generate a load during inspiration (figure 1). One baseline assessment of a patient's maximum inspiratory pressure is required followed by individualised prescription of a training programme at 30-70% of their maximal load performed for 15-30 min daily, either at home or with in-person supervision. To maintain an effective training load, tailored dose progression is needed with weekly supervision by telephone or telehealth. Inspiratory muscle training is effective as little as a week before surgery. Even with improved inspiratory muscle strength, however, patients must also consciously perform repeated large volume breaths to sustainably reverse atelectasis after surgery. Specifically, effective respiratory prehabilitation not only involves increasing respiratory muscle strength before surgery, but also educating and training patients to start deep breathing exercises immediately on awaking from surgery."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 1 (w oryginale): przykład urządzenia do treningu mięśni wdechowych (elektroniczne urządzenie z oporem przepływu; Powerbreathe).",
+   "en": "Figure 1 Example of an inspiratory muscle training device (electronic flow resistance device; Powerbreathe)"
+  },
+  {
+   "t": "p",
+   "pl": "Niezależny efekt przedoperacyjnej edukacji i treningu ćwiczeń oddechowych rozpoczynanych po wybudzeniu ze znieczulenia sprawdzono w międzynarodowym wieloośrodkowym badaniu klinicznym z udziałem 441 uczestników oczekujących na dużą operację brzuszną dowolnego rodzaju. Przedoperacyjna edukacja i trening wykonywania ćwiczeń oddechowych rekrutujących objętość, zaprojektowanych do pokonania niedodmy, pozwalają pacjentom zacząć te samodzielne ćwiczenia zaraz po wybudzeniu (ryc. 2). Metaanaliza danych indywidualnych uczestników dwóch dużych badań z randomizacją (n = 800) w chirurgii brzusznej oszacowała, że przedoperacyjna edukacja z przedoperacyjnym treningiem mięśni oddechowych zmniejszała o połowę ryzyko pooperacyjnych powikłań płucnych (skorygowany iloraz szans 0,53; 95% CI 0,34 do 0,85), z liczbą potrzebną do leczenia równą 8, oraz skracała pobyt w szpitalu. Efekt wydawał się spójny w podgrupach pacjentów, m.in. wg wieku, rodzaju operacji oraz obecności lub braku choroby układu oddechowego. W publicznym systemie szpitalnym Australii i Nowej Zelandii przedoperacyjna edukacja i trening ćwiczeń oddechowych oszczędzały 8 dolarów australijskich (4,2 funta; 4,9 euro; 5,6 dolara) późniejszych kosztów szpitalnych na każdy zainwestowany 1 dolar australijski, co sugeruje, że ta niewymagająca sprzętu, pojedyncza sesja osobista prowadzona do dnia przed operacją przez przeszkolonego fizjoterapeutę należy do najbardziej opłacalnych interwencji prehabilitacyjnych. Nie wiadomo, czy inne formy (telemedycyna lub multimedia) albo prowadzenie przez innych pracowników ochrony zdrowia są równie skuteczne. Tabela 1 opisuje sposoby prowadzenia prehabilitacji oddechowej zgodne z najlepszymi dostępnymi dowodami, a tabela 2 podsumowuje dowody.",
+   "en": "The independent effect of preoperative education and training in breathing exercises starting on awaking from anaesthesia has been tested in an international multicentre clinical trial that included 441 participants having all types of patients awaiting major abdominal surgery. Preoperative education and training on how to perform volume recruitment breathing exercises specifically designed to overcome atelectasis enables patients to start these self-directed exercises on awaking from surgery (figure 2). An individual participant meta-analysis of two large randomised trials (n=800) in abdominal surgery estimated that preoperative education plus preoperative respiratory muscle training halved the risk of postoperative pulmonary complications (adjusted odds ratio 0.53, 95% CI 0.34 to 0.85) with a number to treat of eight, and shortened length of hospital stay. This treatment effect seemed to be consistent across patient subgroups, including age, surgery type, and those with or without existing respiratory disease. Within the public Australian and New Zealand hospital system, preoperative education and training in breathing exercises saved A$8 (£4.2; €4.9; US$5.6) in downstream hospital costs for every A$1 invested, suggesting that this equipment free, single face-to-face session delivered up to a day before surgery by a trained physiotherapist is among the most cost effective prehabilitation interventions. Whether alternative modes (ie, telehealth or multimedia) or delivered by other health professionals are equally effective is not known. Table 1 provides descriptions of respiratory prehabilitation intervention designs consistent with available best evidence, supported by an evidence summary in table 2."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 2 (w oryginale): ćwiczenia oddechowe zapobiegające zapaleniu płuc po operacji.",
+   "en": "Figure 2 Breathing exercises to prevent pneumonia after surgery"
+  },
+  {
+   "t": "h3",
+   "pl": "Prehabilitacja żywieniowa",
+   "en": "Nutritional prehabilitation"
+  },
+  {
+   "t": "p",
+   "pl": "Ok. jeden na trzech pacjentów zgłasza się do operacji z potencjalnie modyfikowalnym przedoperacyjnym czynnikiem ryzyka związanym z odżywianiem (np. niedożywieniem lub nieprawidłową ilością albo składem mięśni szkieletowych), który zwiększa ryzyko chorobowości pooperacyjnej. Niedożywienie, czyli niedostateczna podaż składników odżywczych prowadząca do utraty masy ciała i sprawności, szczególnie dobrze poddaje się krótkotrwałej interwencji i dlatego powinno mieć pierwszeństwo w prehabilitacji.",
+   "en": "About one in three patients present to surgery with a potentially modifiable preoperative nutrition related risk factor (eg, malnutrition or abnormalities in skeletal muscle quantity or composition) that increases the risk of postoperative morbidity. Malnutrition, characterised by inadequate nutritional intake leading to loss of body mass and function, is especially amenable to short term intervention and should therefore be prioritised in prehabilitation care."
+  },
+  {
+   "t": "p",
+   "pl": "Choć okno przedoperacyjne jest często krótkie, stan odżywienia można przed operacją istotnie poprawić. W małym pragmatycznym badaniu z randomizacją (n = 110) prehabilitacji wielomodalnej, obejmującej suplementację białka i poradnictwo eksperckie, pacjenci z chorobą jelita grubego zwiększyli spożycie białka w ciągu średnio 18 dni, zmniejszając odsetek nieosiągających zalecanej podaży białka (≥ 1,2 g/kg/dobę) z dwóch trzecich do jednej trzeciej (iloraz częstości 0,59; 95% CI 0,36 do 0,82). Wtórna analiza pięciu badań prehabilitacji (łącznie n = 266), pogrupowanych według stanu odżywienia, wykazała, że 4–6 tygodni prehabilitacji wielomodalnej poprawiało przedoperacyjną masę ciała, skład ciała i wydolność czynnościową, co pokazuje możliwość optymalizacji żywieniowej u pacjentów umiarkowanie niedożywionych oczekujących na operację.",
+   "en": "Although the preoperative window is often short, nutritional status can be meaningfully improved before surgery. In a small pragmatic randomised trial (n=110) of multimodal prehabilitation, including protein supplementation and expert nutritional advice, patients with colorectal disease increased their dietary protein intake over a mean of 18 days, reducing the proportion failing to meet recommended protein targets (≥1.2 g/kg/day) from two thirds to one third (prevalence ratio 0.59, 95% CI 0.36 to 0.82). A secondary analysis of five prehabilitation trials (pooled n=266) grouped by nutritional status showed that 4-6 weeks of multimodal prehabilitation improved preoperative weight, body composition, and functional capacity, highlighting the potential for nutritional optimisation in patients who are moderately malnourished awaiting surgery."
+  },
+  {
+   "t": "p",
+   "pl": "Przedoperacyjne interwencje żywieniowe mogą poprawiać wyniki chirurgiczne. Metaanaliza sieciowa 186 badań z randomizacją w mieszanych populacjach (n = 15 684) wykazała, że przedoperacyjne interwencje żywieniowe (samodzielnie lub w połączeniu z ćwiczeniami) zmniejszały częstość powikłań pooperacyjnych o ok. 30% (pewność dowodów od bardzo niskiej do umiarkowanej). Dane z badań z randomizacją są zgodne z danymi z praktyki: w badaniu przekrojowym w 27 ośrodkach referencyjnych (n = 200) w Australii pacjenci z nowotworem górnego odcinka przewodu pokarmowego, którzy w miesiącu przed operacją odbyli co najmniej trzy konsultacje dietetyczne, mieli mniejszy przedoperacyjny spadek masy ciała niż ci z mniejszą liczbą konsultacji (1,2 (2,0) vs 3,1 (3,3) kg; P = 0,001). Wśród niedożywionych ≥ 3 konsultacje dietetyczne wiązały się niezależnie z mniejszą częstością powikłań chirurgicznych (iloraz szans 0,2; 95% CI 0,1 do 0,9). Podobnie w badaniu z randomizacją (n = 101), do którego włączano wyłącznie pacjentów z rakiem jelita grubego i przedoperacyjną utratą masy ciała, doustna suplementacja żywieniowa z poradnictwem dietetycznym dawała mniej zakażeń (iloraz szans 0,3; 95% CI 0,1 do 0,9) i ograniczała dalszą utratę masy ciała po operacji w porównaniu z samym poradnictwem.",
+   "en": "Preoperative nutrition interventions can improve surgical outcomes. A network meta-analysis of 186 randomised trials in mixed populations (n=15,684) identified that preoperative nutrition interventions (in isolation or when combined with exercise) reduced postoperative complications by about 30% (the certainty of the evidence ranged from very low to moderate). These data from randomised controlled trials are consistent with real world observational data, where a cross sectional study of 27 tertiary centres (n=200) in Australia found that patients with upper gastrointestinal cancer who received three or more dietetic consultations in the month before surgery had less preoperative weight loss than those who received fewer consultations (1.2 (2.0) v 3.1 (3.3) kg, P=0.001). Among patients who were malnourished, having ≥3 dietetic consultations was independently associated with a reduction in surgical complications (odds ratio 0.2, 95% CI 0.1 to 0.9). Similarly, in a randomised trial (n=101) that exclusively enrolled patients with colorectal cancer with preoperative weight loss, oral nutrition supplementation combined with dietary advice resulted in fewer infections (odds ratio 0.3, 95% CI 0.1 to 0.9) and mitigated further postoperative weight loss compared with dietary advice alone."
+  },
+  {
+   "t": "p",
+   "pl": "Te wyniki kliniczne mogą częściowo wynikać z poprawy funkcji układu odpornościowego. Niedożywienie spójnie wiąże się z upośledzoną odpowiedzią immunologiczną. Na przykład w małym badaniu (n = 69) pacjentów przyjętych do szpitala z niedożywieniem aktywność kompleksu I – kluczowego etapu wytwarzania energii w mitochondriach – w jednojądrzastych komórkach krwi obwodowej była istotnie mniejsza niż w dobranej wiekiem grupie kontrolnej (P < 0,001). Po czterech tygodniach leczenia żywieniowego (doustne suplementy pokarmowe albo żywienie dojelitowe lub pozajelitowe) aktywność kompleksu I wróciła do poziomu zdrowych ochotników. Wobec dużego zapotrzebowania energetycznego na uruchomienie odpowiedzi immunologicznej do gojenia rany pooperacyjnej przywrócenie funkcji mitochondriów komórek odpornościowych interwencją żywieniową może pomóc wyjaśnić mniejszą częstość powikłań u niedożywionych.",
+   "en": "These clinical findings may, in part, be explained by improvements in immune function. Malnutrition is consistently associated with an impaired immune response. For example, a small study (n=69) of patients admitted to hospital with malnutrition found that complex I activity, a key step in mitochondrial energy production, in peripheral blood mononuclear cells was significantly lower than in age matched controls (P<0.001). After four weeks of nutritional support (including oral nutritional supplements, or enteral or parenteral feeding), peripheral blood mononuclear cell complex I activity was restored to levels comparable with those of healthy volunteers. Given the substantial energy demands of initiating an immune response for postoperative wound healing, restoring immune cell mitochondrial function through nutritional intervention may help to explain the observed reduction in complications in patients who are malnourished."
+  },
+  {
+   "t": "p",
+   "pl": "Mimo tych obiecujących wyników optymalne podejście pozostaje niepewne. Niedawny przegląd systematyczny Cochrane 16 badań z randomizacją (n = 2164) nie mógł – z powodu bardzo niskiej jakości dowodów – ustalić, czy przedoperacyjne żywienie pozajelitowe, dojelitowe, preparaty immunomodulujące lub standardowe doustne suplementy mają pewny wpływ na wyniki kliniczne u pacjentów z chorobami przewodu pokarmowego. Analizy podgrup według stanu odżywienia sugerowały jednak, że standardowe doustne suplementy pokarmowe prawdopodobnie zmniejszają częstość powikłań infekcyjnych u niedożywionych (ryzyko względne 0,6; 95% CI 0,4 do 0,9), co potwierdza znaczenie interwencji ukierunkowanych. Strategia oparta na stratyfikacji ryzyka – kierująca zasoby specjalistyczne do niedożywionych, a pacjentom dobrze odżywionym zapewniająca edukację żywieniową przez narzędzia internetowe, broszury lub „szkoły przed operacją” – jest prawdopodobnie skuteczna i oszczędna.",
+   "en": "Despite these promising findings, uncertainty remains about the optimal approach. A recent Cochrane systematic review of 16 randomised trials (n=2164) could not determine, because of very low quality evidence, whether preoperative parenteral nutrition, enteral nutrition, immune enhancing formulas, or standard oral supplements have a definitive effect on clinical outcomes for patients with gastrointestinal disease. Subgroup analyses by nutritional status, however, suggested that standard oral nutrition supplements probably reduced infectious complications in patients who were malnourished (relative risk 0.6, 95% CI 0.4 to 0.9), reinforcing the importance of targeted interventions. A risk stratified approach that prioritises specialist resources for patients who are malnourished, while providing education on nutrition through web based tools, booklets, or surgery schools for patients who are not malnourished, is likely an effective and resource efficient strategy."
+  },
+  {
+   "t": "p",
+   "pl": "Poza niedożywieniem i związanymi z nim niedoborami jakości i ilości mięśni zwiększone ryzyko niekorzystnych wyników pooperacyjnych mają pacjenci z otyłością 3. stopnia (np. wskaźnik masy ciała > 40). Dowody na skuteczność celowej redukcji masy ciała w ramach prehabilitacji u pacjentów operowanych z innych powodów niż bariatryczne są jednak ograniczone. Przedoperacyjne postępowanie z masą ciała w chirurgii bariatrycznej to odrębny kontekst kliniczny z własną bazą dowodów i uwarunkowaniami.",
+   "en": "As well as considerations of malnutrition and related deficits in muscle quality and quantity, patients with class 3 obesity (eg, body mass index >40) have an increased risk of adverse postoperative outcomes. Limited evidence exists, however, about the effectiveness of intentional weight loss interventions delivered within a prehabilitation framework in non-bariatric surgical populations. Preoperative weight management in bariatric surgery represents a distinct clinical context, with its own evidence base and considerations."
+  },
+  {
+   "t": "p",
+   "pl": "Ogólnie dowody dla prehabilitacji żywieniowej ograniczają małe liczebności, heterogeniczne interwencje i niska pewność oszacowań. Pozostają ważne niepewności: do kogo kierować interwencję poza niedożywionymi (np. przy złej jakości diety), jaka jest optymalna strategia, dawka i czas trwania przedoperacyjnych interwencji żywieniowych oraz jaki czas i rodzaj ćwiczeń są właściwe dla pacjentów o różnym stanie odżywienia w różnych populacjach chirurgicznych. Tabela 1 opisuje sposoby prowadzenia prehabilitacji żywieniowej zgodne z najlepszymi dostępnymi dowodami, a tabela 2 podsumowuje dowody. Choć badania mechanistyczne sugerują wiarygodne mechanizmy, są to wyniki wstępne. Łącznie ograniczenia te pokazują potrzebę dużych, rygorystycznie zaprojektowanych badań ze stratyfikacją ryzyka, które ustalą, którzy pacjenci odnoszą największą korzyść i jak najlepiej połączyć żywienie z innymi składowymi prehabilitacji wielomodalnej.",
+   "en": "Overall, the evidence base for nutritional prehabilitation is limited by small sample sizes, heterogeneous interventions, and low certainty of effect estimates. Important uncertainties persist about who to target beyond malnutrition (eg, poor diet quality), the optimal strategy, dose, and duration of preoperative nutrition interventions, and the timing and type of exercise appropriate for patients with different nutritional statuses across surgical populations. Table 1 provides descriptions of nutritional prehabilitation intervention designs consistent with available best evidence, supported by an evidence summary in table 2. Although mechanistic studies suggest plausible pathways, these findings are preliminary. Collectively, these limitations highlight the need for large, rigorously designed, risk stratified trials to determine which patients benefit most and how nutrition should be optimally integrated with other components of multimodal prehabilitation."
+  },
+  {
+   "t": "h3",
+   "pl": "Prehabilitacja poznawcza",
+   "en": "Cognitive prehabilitation"
+  },
+  {
+   "t": "p",
+   "pl": "Prehabilitacja poznawcza przez wielowymiarowy, ustrukturyzowany trening mózgu to nowa składowa prehabilitacji, mająca wzmocnić funkcje i rezerwę mózgu przed operacją, by zmniejszyć częstość i nasilenie pooperacyjnych zaburzeń neuropoznawczych – zbiorczego terminu obejmującego majaczenie pooperacyjne i długotrwałe pogorszenie funkcji poznawczych rozpoznawane do roku po operacji. Ponieważ populacja chirurgiczna szybko się starzeje, kluczowe jest opracowanie interwencji zmniejszających częstość pooperacyjnych zaburzeń neuropoznawczych – majaczenie pooperacyjne jest jednym z najczęstszych powikłań u starszych pacjentów operowanych (częstość 15–53%), wiąże się ze złym długoterminowym powrotem sprawności fizycznej i poznawczej, znacznie zwiększa zużycie zasobów systemu ochrony zdrowia i jest dużym obciążeniem dla pacjentów i rodzin.",
+   "en": "Cognitive prehabilitation by multidimensional structured brain training is an emerging component of prehabilitation that aims to enhance brain function and reserve before surgery to decrease the incidence and severity of postoperative neurocognitive disorders, a collective term comprising postoperative delirium and longer term cognitive decline diagnosed up to a year after surgery. As the surgical population ages rapidly, developing interventions to decrease postoperative neurocognitive disorders is crucial, because postoperative delirium is one of the most common complications in older surgical patients (incidence 15-53%), is associated with poor long term physical and cognitive recovery, and results in substantial increases in use of health system resources, along with substantial distress for patients and families."
+  },
+  {
+   "t": "p",
+   "pl": "Choć opisano wiele sposobów zwiększania rezerwy poznawczej, gromadzące się dowody sugerują, że prehabilitacja poznawcza może poprawiać powrót funkcji poznawczych po operacji. Dotychczas w większości badań prehabilitacji poznawczej stosowano interwencje domowe, elektroniczne (na komputerze lub tablecie), dynamicznie obejmujące wiele domen poznawczych, ze zwiększaniem trudności zadań w miarę poprawy wyników. Dostępne dowody są jednak wczesne i niskiej pewności, bo wielu luk w dowodach jeszcze nie wypełniono.",
+   "en": "Although multiple approaches to increasing cognitive reserve are described, accumulating evidence suggests that cognitive prehabilitation may improve cognitive recovery after surgery. So far, most cognitive prehabilitation trials have used home based electronic (computer or tablet based) interventions that dynamically target multiple cognitive domains by increasing task difficulty as performance improves. The available evidence is early stage and of low certainty, however, because multiple evidence gaps have yet to be considered."
+  },
+  {
+   "t": "p",
+   "pl": "Brakuje wieloośrodkowych badań z randomizacją prehabilitacji poznawczej. Dotychczas tylko cztery jednoośrodkowe badania miały moc dla wyników poznawczych (pozostałe były badaniami wykonalności). W badaniu z randomizacją 80 uczestników z Hiszpanii (operacje pozasercowe średniego ryzyka) grupa treningu poznawczego miała istotną poprawę pamięci pooperacyjnej (8%; P < 0,05) i wyników testu Mini-Cog (20%; P = 0,03). W chińskim badaniu z randomizacją 208 pacjentów operowanych kardiochirurgicznie, przebywających w szpitalu na czas prehabilitacji, grupa treningu poznawczego miała istotnie mniejszą częstość majaczenia pooperacyjnego (iloraz szans 0,43; 95% CI 0,23 do 0,77; P = 0,007), ciężkiego majaczenia (iloraz szans 0,46; 0,25 do 0,82; P = 0,01), krótszą medianę czasu trwania majaczenia (P = 0,008) i mniej dni z majaczeniem (P = 0,007). Inne badanie z randomizacją z Chin (n = 141; chirurgia przewodu pokarmowego) wykazało istotne zmniejszenie częstości długotrwałych zaburzeń neuropoznawczych (15,9% w grupie treningu poznawczego vs 36,1% w grupie kontrolnej; P = 0,05). Wreszcie badanie z randomizacją 268 uczestników z USA (starsi pacjenci przed operacjami pozasercowymi) wykazało bezwzględne zmniejszenie częstości majaczenia o 9%, ale wynik nie był istotny (P = 0,08). W analizach post hoc ograniczonych do uczestników przestrzegających programu i uwzględniających cechy zespołu kruchości majaczenie było istotnie rzadsze (P = 0,04).",
+   "en": "Multicentre randomised trials of cognitive prehabilitation are lacking. So far, only four single centre cognitive prehabilitation trials have been powered for cognitive outcomes (the remainder have been feasibility designs). In a randomised trial of 80 participants from Spain (intermediate risk and non-cardiac surgery), the cognitive training group had a significant improvement in postoperative memory (8%; P<0.05) and Mini-Cog scores (20%; P=0.03). In a Chinese randomised trial comprising 208 patients undergoing cardiac surgery, who were in hospital for their prehabilitation, the cognitive training group had a significant decrease in the incidence of postoperative delirium (odds ratio 0.43, 95% CI 0.23 to 0.77; P=0.007), severe delirium (odds ratio 0.46, 0.25 to 0.82; P=0.01), median duration of delirium (P=0.008), and number of delirium positive days (P=0.007). Another randomised trial from China (n=141; gastrointestinal surgery) found a significant decrease in long term neurocognitive disorders (15.9% in the cognitive training group v 36.1% in the control group; P=0.05). Finally, a randomised trial of 268 participants from the US (in older patients undergoing non-cardiac surgery) reported a 9% absolute decrease in delirium, but this result was not significant (P=0.08). In post hoc analyses limited to adherent participants only, and accounting for frailty characteristics, delirium was significantly reduced (P=0.04)."
+  },
+  {
+   "t": "p",
+   "pl": "Tabela 1 opisuje sposoby prowadzenia prehabilitacji poznawczej zgodne z najlepszymi dostępnymi dowodami, ale dane są wstępne, biorąc pod uwagę wczesny etap rozwoju tej dziedziny. Tabela 2 podsumowuje dowody. W dotychczasowych badaniach niewielu uczestników (9–40%) osiągało odpowiednie przestrzeganie interwencji, chyba że przebywali w szpitalu na czas prehabilitacji albo mieli stałe wsparcie. Przeszkodami były: poczucie przytłoczenia, problemy techniczne i wymagany nakład czasu. Optymalna dawka, czas trwania i sposób prowadzenia prehabilitacji poznawczej nie są znane. Konieczna będzie optymalizacja przyszłych programów, która mogłaby obejmować ustrukturyzowany coaching i bieżące wsparcie techniczne poprawiające przestrzeganie, zapewnienie odpowiedniego czasu przed operacją na wykonanie zadań treningowych oraz włączanie uczestników z istniejącymi zaburzeniami poznawczymi lub zespołem kruchości albo obu.",
+   "en": "Table 1 provides descriptions of cognitive prehabilitation intervention designs consistent with available best evidence, but the data are preliminary given the development stage in this area. Table 2 gives an evidence summary. Few participants (range 9-40%) in existing trials achieved adequate intervention adherence unless participants were in hospital for prehabilitation, or were provided with constant support. Barriers to adherence included feeling overwhelmed, information technology problems, and the required time commitment. The optimal dose, duration, and delivery system for cognitive prehabilitation are not known. Optimisation of the design of future cognitive prehabilitation programmes will be required and could involve structured coaching and real time technology support to optimise adherence to the interventions, ensuring adequate time is available before surgery to complete cognitive training tasks, and inclusion of participants with pre-existing cognitive impairment or frailty, or both."
+  },
+  {
+   "t": "h3",
+   "pl": "Prehabilitacja psychospołeczna",
+   "en": "Psychosocial prehabilitation"
+  },
+  {
+   "t": "p",
+   "pl": "Związek ciała i umysłu zyskuje coraz więcej uwagi w kontekście okołooperacyjnym. Przeglądy systematyczne oceniały wpływ różnych czynników psychologicznych na fizjologiczne wyniki chirurgiczne. Ból pooperacyjny przewidują lęk, depresja i katastrofizacja, a odczuwanie bólu dodatkowo nasilają negatywne emocje, takie jak złość i smutek. Stres bezpośrednio upośledza gojenie ran i zaburza mikrobiom jelitowy; pośrednio może towarzyszyć mu przyjmowanie szkodliwych dla zdrowia zachowań.",
+   "en": "The mind-body connection has received increased attention in the perioperative context. Systematic reviews have evaluated the effect of various psychological factors on physiological surgical outcomes. Postoperative pain is predicted by anxiety, depression, and catastrophising, and pain perception is further amplified by negative emotions such as anger and sadness. Stress directly impairs wound healing and disrupts the gut microbiome; indirectly, health damaging behaviours may be concomitantly adopted."
+  },
+  {
+   "t": "p",
+   "pl": "Przedoperacyjne przygotowanie psychologiczne obejmuje przekazanie informacji o przebiegu zabiegu i doznaniach, instrukcje behawioralne, interwencje poznawcze (ograniczanie negatywnych myśli), interwencje skoncentrowane na emocjach (radzenie sobie z uczuciami), relaksację i hipnozę. W różnych połączeniach podejścia te poprawiały wyniki pooperacyjne. Metaanaliza sieciowa składowych (35 badań) wykazała krótszy pobyt w szpitalu (−0,5 dnia; 95% przedział wiarygodności (CrI) −0,9 do −0,2) i mniejszy ból pooperacyjny (−0,15 jednostki standaryzowanej; 95% CrI −0,27 do −0,016) przy dowolnej interwencji psychologicznej w porównaniu z grupą kontrolną. Do skrócenia pobytu przyczyniały się wszystkie składowe (poza interwencjami skoncentrowanymi na emocjach). Połączenie informacji o przebiegu zabiegu, informacji o doznaniach i albo instrukcji behawioralnych (różnica średnich −0,96; 95% CrI −1,62 do −0,35), albo relaksacji (różnica średnich −1,02; −2,00 do −0,052) skracało pobyt o ok. jeden dzień. Relaksacja była najskuteczniejszą składową w zmniejszaniu bólu pooperacyjnego (−0,28 jednostki standaryzowanej; 95% CrI −0,49 do −0,058). Brakowało jednak dowodów, by którakolwiek składowa zmniejszała lęk lub depresję. Ogólnie, choć wyniki wydają się obiecujące dla różnych składowych prehabilitacji psychospołecznej (tabela 1 krótko opisuje sposoby jej prowadzenia zgodne z najlepszymi dowodami, a tabela 2 podsumowuje dowody), specjaliści w tej dziedzinie stale wskazują potrzebę bardziej uogólnialnych badań z randomizacją, które pozwolą na szczegółowe zalecenia, w tym wytyczne praktyki.",
+   "en": "Preoperative psychological preparation includes the provision of procedural and sensory information, behavioural instruction, cognitive interventions (reducing negative thoughts), emotion focused interventions (managing feelings), relaxation, and hypnosis. In various combinations, these approaches have improved postoperative outcomes. A component network meta-analysis (35 trials) identified reduced length of stay (−0.5 days, 95% credible interval (CrI) −0.9 to −0.2) and less postoperative pain (−0.15 standardised units, 95% CrI −0.27 to −0.016) for any psychological intervention versus control. For length of stay, all components (other than emotion focused interventions) contributed to this effect. Combining provision of procedural information, sensory information, and either behavioural instruction (mean difference −0.96, 95% CrI −1.62 to −0.35) or relaxation (mean difference −1.02, −2.00 to −0.052), reduced length of stay by about one day each. Relaxation was the most effective component for reducing postoperative pain (−0.28 standardised units, 95% CrI −0.49 to −0.058). The evidence was insufficient, however, that any particular component contributed to a decrease in anxiety or depression. Overall, although the results seem promising for a variety of components of psychosocial prehabilitation (table 1 provides brief descriptions of psychosocial prehabilitation intervention designs consistent with available best evidence, supported by an evidence summary in table 2), the specialty consistently identifies the need for more generalisable randomised trials to inform detailed recommendations, including practice guidelines."
+  },
+  {
+   "t": "h3",
+   "pl": "Prehabilitacja wielomodalna",
+   "en": "Multimodal prehabilitation"
+  },
+  {
+   "t": "p",
+   "pl": "Choć gromadzą się dowody dla omówionych wyżej pojedynczych składowych, przegląd systematyczny z metaanalizą sieciową 186 badań z randomizacją (n = 15 684) sugerował, że interwencje wielomodalne najpewniej poprawiają kluczowe wyniki. Przy szacowaniu względnej skuteczności pojedynczych składowych i podejść wielomodalnych w porównaniu ze standardową opieką prehabilitacja wielomodalna miała największe prawdopodobieństwo poprawy trzech z czterech kluczowych wyników ocenianych w przeglądzie, na podstawie wskaźników P (ang. _P scores_, od 0 do 1; wartości bliższe 1 oznaczają większe prawdopodobieństwo, że interwencja jest najskuteczniejsza). Dla długości pobytu w szpitalu najskuteczniejsze najpewniej było połączenie ćwiczeń z prehabilitacją psychospołeczną (P = 0,97), a dla powrotu sprawności fizycznej i jakości życia związanej ze zdrowiem najwyżej uplasowały się odpowiednio ćwiczenia z żywieniem oraz ćwiczenia z żywieniem i prehabilitacją psychospołeczną (P = 0,72 i 0,85). Dwa wyniki zorientowane na pacjenta poprawiały się klinicznie i istotnie przy połączeniu ćwiczeń, żywienia i prehabilitacji psychospołecznej: powrót sprawności fizycznej (43 m w teście 6-minutowego marszu; 95% CI 6 do 81) i jakość życia związana ze zdrowiem (3,5 pkt w składowej fizycznej SF-36; 95% CI 0,8 do 6,1). Podobne wyniki opisano w przeglądzie systematycznym z metaanalizą sieciową 25 badań ograniczonych do operacji brzusznych: trening aerobowy z treningiem mięśni wdechowych najpewniej zmniejszał ryzyko zapalenia płuc (iloraz szans 0,21; 95% CI 0,04 do 1,15; P = 0,91), był drugim najbardziej prawdopodobnym podejściem zmniejszającym ogólną chorobowość i śmiertelność (iloraz szans 0,66; 0,28 do 1,26; P = 0,68) i miał największy łączny efekt w skracaniu pobytu (różnica średnich −1,7 dnia; −2,1 do −1,3).",
+   "en": "Although accumulating evidence supports the individual prehabilitation components already discussed, a systematic review with network meta-analysis that included 186 randomised controlled trials (n=15,684) suggested that multimodal prehabilitation interventions are most likely to improve critical outcomes. In estimating the relative efficacy of individual components and multimodal approaches compared with standard care, multimodal prehabilitation interventions were ranked as the approaches with the highest probability of improving three of four critical outcomes assessed in the review, based on P scores (P scores ranged from 0 to 1, with values closer to 1 representing greater probability of being the most efficacious intervention). For length of hospital stay, exercise with psychosocial prehabilitation was most likely to be efficacious (P score=0.97), whereas for physical recovery and health related quality of life, exercise with nutrition, and exercise with nutrition and psychosocial prehabilitation, ranked highest (P scores=0.72 and 0.85, respectively). Two patient centred outcomes were clinically and significantly improved with a combination of exercise, nutrition, and psychosocial prehabilitation, including physical recovery (43 m on the six minute walk test, 95% CI 6 to 81) and health related quality of life (3.5 points on the Short Form-36 Physical Component Score, 95% CI 0.8 to 6.1). Similar results were reported in a systematic review and network meta-analysis of 25 trials restricted to abdominal surgeries, where aerobic exercise with inspiratory muscle training was the most likely approach to reduce the risk of pneumonia (odds ratio 0.21, 95% CI 0.04 to 1.15; P score=0.91), the second most likely approach to decrease rates of overall morbidity and mortality (odds ratio 0.66, 0.28 to 1.26; P score=0.68), and had the largest pooled effect size for reducing length of stay (mean difference −1.7 days, −2.1 to −1.3)."
+  },
+  {
+   "t": "p",
+   "pl": "Pewność korzyści z prehabilitacji wielomodalnej w chirurgii brzusznej i innych specjalnościach jest niska, bo obecne oszacowania są nieprecyzyjne, a badania źródłowe obarczone licznymi błędami systematycznymi. Ponadto, choć klinicyści i pacjenci uważają, że uzupełniające się składowe (np. ćwiczenia z żywieniem) mogą działać synergistycznie (a nie tylko addytywnie) – bo zwiększenie rezerwy czynnościowej wymaga zarówno bodźca fizjologicznego, jak i odpowiedniego substratu – obecne dowody z metaanalizy sieciowej składowych nie wskazują na silną synergię różnych składowych. Brak dowodów synergii sugeruje, że duże prawdopodobieństwo skuteczności interwencji wieloskładnikowych odzwierciedla raczej addytywne korzyści różnych składowych, odpowiadających na odrębne i nakładające się deficyty przed operacją.",
+   "en": "The certainty of benefit from multimodal prehabilitation in abdominal surgery and in other surgical specialties is low because current estimates are imprecise and underlying trials are at risk of numerous biases. Also, despite clinician and patient perspectives that complementary prehabilitation components (eg, exercise with nutrition) may be synergistic (rather than additive) in improving outcomes after surgery, based on the notion that increasing functional reserve requires both physiological stimulus and adequate substrate, current evidence from a component network meta-analysis of randomised trials does not suggest strong synergy between different prehabilitation components. This lack of evidence for synergy suggests that the high probability of efficacy for multicomponent interventions likely reflects the additive benefits of different prehabilitation components that aim to deal with unique and overlapping deficits before surgery."
+  },
+  {
+   "t": "h3",
+   "pl": "Przestrzeganie zaleceń",
+   "en": "Adherence"
+  },
+  {
+   "t": "p",
+   "pl": "Droga przyczynowa od zapewnienia skutecznego programu prehabilitacji do realnej poprawy wyników na poziomie populacji wymaga odpowiedniego przestrzegania programu. Dostępne badania sugerują, że często można osiągnąć wysokie przestrzeganie (> 75%), ale większość danych pochodzi z małych, jednoośrodkowych badań z programami w placówkach (co ogranicza dostęp) lub z kosztownymi strategiami poprawy przestrzegania (co ogranicza wdrożenie), albo obu. Dlatego wyniki z wyidealizowanych badań mogą nie przenosić się na szersze wdrożenie. Choć przeglądy systematyczne programów domowych, preferowanych przez pacjentów, sugerują skuteczność, łączne efekty były mniejsze dla programów domowych niż dla prowadzonych głównie w placówkach. W podgrupach, takich jak starsi pacjenci z zespołem kruchości, którzy mogą odnieść dużą korzyść z prehabilitacji, badania z randomizacją spójnie opisują słabe przestrzeganie programu. W badaniu PREPARE (ang. _Preoperative Exercise to decrease Postoperative Complication Rates and Disability Scores_) – wieloośrodkowym badaniu z randomizacją, do którego włączono wyłącznie 847 starszych pacjentów z zespołem kruchości – nie stwierdzono istotnej ani klinicznie znaczącej poprawy zgłaszanej przez pacjentów niesprawności w całej grupie. W analizach ograniczonych do uczestników z przestrzeganiem > 75% opisano jednak istotną i klinicznie znaczącą poprawę (różnica średnich −5 pkt; P = 0,03) u otrzymujących prehabilitację w porównaniu ze zwykłą opieką.",
+   "en": "The causal pathway from provision of an efficacious prehabilitation programme to effectively improving outcomes at a population level requires achieving adequate levels of adherence to prehabilitation programmes. Available studies suggest that high levels (>75%) of adherence can often be achieved, but most data come from small, single centre studies that provided facility based programmes (limiting access) or resource intensive strategies to enhance programme adherence (limiting adoption), or both. Therefore, results from idealised studies may not be generalisable as prehabilitation is implemented more broadly. Although systematic reviews of home based programmes, which are prioritised by patients, suggest efficacy, pooled effect sizes were smaller for home based programmes than for predominantly facility based programmes. For subgroups such as older patients with frailty, who may benefit substantially from prehabilitation, low programme adherence is consistently reported in randomised trials. In the PREPARE (Preoperative Exercise to decrease Postoperative Complication Rates and Disability Scores) trial, a multicentre randomised trial that exclusively enrolled 847 older patients with frailty, no significant or clinically meaningful improvement in patient reported disability was seen across all participants. In analyses limited to participants achieving >75% adherence, however, a significant and clinically meaningful (mean difference −5 points, P=0.03) improvement was reported for participants receiving prehabilitation relative to usual care."
+  },
+  {
+   "t": "p",
+   "pl": "Trzeba odpowiedzieć na ważne pytania: którzy pacjenci mogą skutecznie odbywać prehabilitację w domu (co mogłoby zoptymalizować dostęp), a którym bardziej pomogą programy w placówce i z nadzorem (co mogłoby zoptymalizować skuteczność u tych, którzy mogą uczestniczyć), lub model mieszany. Wgląd w te kwestie powinny zacząć dawać metaanalizy danych indywidualnych uczestników z badań wieloośrodkowych, które zaczynają się pojawiać w piśmiennictwie. Należy też prowadzić zarówno badania jakościowe oparte na zwalidowanych teoriach zmiany zachowań, jak i prowadzone przez pacjentów lub opiekunów indukcyjne poszukiwanie nowych spostrzeżeń, by opracować i dopracować interwencje poprawiające przestrzeganie oraz kształtować programy zorientowane na pacjenta na całym świecie.",
+   "en": "Important questions need to be answered about what types of patients can effectively receive prehabilitation at home (which could optimise access) versus those who would benefit from facility based programmes and supervision (which could optimise effectiveness for those who can attend), or a hybrid approach. Insights into these important questions should begin to emerge from individual participant data meta-analysis of multicentre trials that are starting to appear in the literature. Also, both framework guided qualitative research based on validated behaviour change theories and patient or caregiver led inductive exploration of new insights, should be pursued to help develop and refine interventions that improve adherence, while also informing patient centred programme design globally."
+  },
+  {
+   "t": "more",
+   "title": "Wdrożenie, przyszłe kierunki i wytyczne",
+   "sum": "Wdrożenie: potrzebne ramy RE-AIM (zasięg, skuteczność, przyjęcie, wdrożenie, utrzymanie) – zmiana zachowań pacjenta i wsparcie systemu; trzeba wyważyć większą skuteczność programów nadzorowanych z tańszymi programami domowymi. Pewne są tylko dowody dla prehabilitacji oddechowej w kardio- i torakochirurgii; dla reszty potrzebne są wieloośrodkowe, pragmatyczne badania o niskim ryzyku błędu, z oceną jakościową (SWAT) i analizą kosztów. Otwarte pytania: HIIT vs umiarkowany wysiłek, porada vs suplementacja, czy wyrównać odżywienie przed treningiem.\n\nWytyczne (tab. 3) są nieliczne i niejednolite: NICE 2020 (endoprotezy biodra i kolana – porady), ESPEN 2025 (10–14 dni leczenia żywieniowego przy ciężkim niedożywieniu; zalecenie silne, dowody wysokiej jakości), ERAS/ESTS 2019 (płuca), ERAS przełyk 2021 (wielomodalna prehabilitacja), CPOC 2023 (zespół kruchości), ASA 2025 (brak zalecenia), ERAS jelito grube 2025 (brak konkretnego schematu).\n\nTechnologia: urządzenia noszone, zdalny nadzór, uczenie maszynowe i duże modele językowe jako „trenerzy” oraz zachęty behawioralne (umowy, loterie – ok. 1,5-krotny wzrost zachowań, często opłacalne). Populacje docelowe są największą luką – potrzebne narzędzia przesiewowe, badania w wybranych grupach, metaanalizy danych indywidualnych i rejestry.",
+   "min": 8,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "Wdrożenie",
+     "en": "Implementation"
+    },
+    {
+     "t": "p",
+     "pl": "Przejście od obecnych dowodów dotyczących prehabilitacji, przeważnie wczesnych i pochodzących z badań jednoośrodkowych, do rutynowego prowadzenia skutecznej prehabilitacji na poziomie systemu ochrony zdrowia będzie prawdopodobnie wymagało przyjętych ram wdrażania interwencji prozdrowotnych, takich jak RE-AIM (ang. _Reach, Effectiveness, Adoption, Implementation, and Maintenance_ – zasięg, skuteczność, przyjęcie, wdrożenie i utrzymanie). RE-AIM to iteracyjne podejście do oceny i wdrażania złożonych interwencji zdrowotnych, zgodne z wielopoziomową strukturą prehabilitacji. Udana prehabilitacja wymaga zarówno aktywizacji i zmiany zachowań na poziomie pacjenta, jak i odpowiedniej struktury i wsparcia na poziomie systemu. Trzeba też lepiej zrozumieć optymalną równowagę między potencjalnie większą skutecznością nadzorowanej prehabilitacji w placówce a tańszymi i łatwiejszymi do upowszechnienia programami domowymi.",
+     "en": "Moving from current prehabilitation evidence, which is predominantly early stage and derived from single centre trials, towards routine delivery of effective prehabilitation at a health system level, will likely need to follow an established framework for implementing health promoting interventions, such as the Reach, Effectiveness, Adoption, Implementation, and Maintenance (RE-AIM) framework. The RE-AIM framework is an iterative approach to evaluating and implementing complex health interventions that aligns with the multilevel structure of prehabilitation. Specifically, successful prehabilitation requires both activation and behavioural change at the patient level, and appropriate structural design and support at the system level. Also, a deeper understanding of the optimal balance between the potentially greater efficacy of supervised, facility based prehabilitation compared with less costly and more scalable home based programmes must be established."
+    },
+    {
+     "t": "p",
+     "pl": "Choć pewność dowodów wydaje się przemawiać za wdrożeniem prehabilitacji oddechowej u pacjentów kardiochirurgicznych i torakochirurgicznych, uzyskanie dowodów wysokiej pewności dla innych rodzajów operacji i innych form prehabilitacji będzie wymagało przyszłych badań z randomizacją odpowiadających na ograniczenia obecnych dowodów. Kluczowe obszary dla badaczy to badania wieloośrodkowe (z elementami pragmatycznymi wspierającymi uogólnialność), równoległa ocena jakościowa przeszkód w udziale i wdrożeniu w schemacie SWAT (ang. _study within a trial_ – badanie w badaniu) oraz planowanie i prowadzenie badań o niskim ryzyku błędu systematycznego. Rzetelne, zaplanowane z góry analizy opłacalności pomogłyby też uzasadnić ekonomicznie wdrożenie prehabilitacji.",
+     "en": "Although evidence certainty seems to support implementation of respiratory prehabilitation in patients undergoing cardiothoracic surgery, achieving high certainty evidence for other surgery types, and other prehabilitation modalities, will require future randomised trials that look at the limitations of the current evidence base. Key areas for researchers should include a focus on multicentre trial design (including pragmatic features to support generalisability), concurrent qualitative evaluation of barriers to participation and implementation based on SWAT (study within a trial) designs, and design and execution of trials with a low risk of bias. Also, robust, preplanned cost effectiveness analyses would help to inform the economic rationale for implementation of prehabilitation."
+    },
+    {
+     "t": "p",
+     "pl": "Jako interwencja wieloskładnikowa prehabilitacja wymaga też dalszego rozwoju interwencji, by wspierać wdrażanie skutecznych i wykonalnych programów. Potrzebna będzie lepsza jakość opisów badań prehabilitacji, zwłaszcza badań z randomizacją. W przypadku ćwiczeń kluczowym kolejnym krokiem dla pacjentów czekających na operacje wrażliwe na czas oczekiwania jest ustalenie, czy HIIT może sprawniej niż tradycyjne programy o umiarkowanej intensywności przygotować niektóre podgrupy pacjentów. W prehabilitacji żywieniowej trzeba ustalić rolę i względną skuteczność różnych podejść (np. porada lub poradnictwo vs jawna suplementacja). Ponadto nie wiadomo, czy przywrócenie prawidłowego odżywienia powinno poprzedzać trening ruchowy, czy przebiegać równolegle – zwłaszcza u pacjentów z ograniczoną rezerwą metaboliczną, u których wyrównanie niedoborów żywieniowych może być konieczne do skutecznej adaptacji fizycznej. Interwencje poznawcze wymagają wczesnych badań wykazujących, że można osiągnąć odpowiedni udział, a interwencje psychospołeczne wzmacniające odporność psychiczną (pozytywna adaptacja mimo przeciwności) mogłyby wspierać skuteczniejszy, zorientowany na pacjenta powrót do zdrowia po operacji. Ogólnie ustalenie, które interwencje dawać jakim pacjentom przed jakimi operacjami, prawdopodobnie zoptymalizowałoby skuteczność kliniczną i opłacalność, ale ze względu na złożoność mogłoby utrudnić planowanie i wdrażanie programów.",
+     "en": "As a multicomponent intervention, future directions in intervention development are also required to support implementation of effective and feasible programmes. Improved reporting quality of prehabilitation studies, and in particular randomised trials, will be required to support meaningful implementation. For exercise, understanding whether high intensity interval training approaches can more efficiently prepare some patient subgroups for surgery than traditional moderate intensity programmes represents a crucial next step for patients facing wait time sensitive surgeries. For nutritional prehabilitation, understanding the role and relative efficacy of different approaches (eg, advice or counselling v explicit supplementation) remains to be determined. Moreover, whether nutritional restoration should precede or coincide with exercise training is unclear, particularly in patients with limited metabolic reserve where correcting nutritional deficits may be necessary to enable effective physical adaptation. Cognitive prehabilitation interventions require early stage research to show that adequate intervention participation can be feasibly achieved, whereas psychosocial interventions that aim to enhance resilience (positive adaptation despite adversity) might support more effective patient centred recovery after surgery. Overall, understanding what interventions should be prioritised for what types of patients having what types of surgery would likely optimise clinical and cost effectiveness, but could create barriers to programme design and implementation based on complexity."
+    },
+    {
+     "t": "h3",
+     "pl": "Przyszłe kierunki",
+     "en": "Future directions"
+    },
+    {
+     "t": "p",
+     "pl": "Jako interwencja wieloskładnikowa, wspierana przez wielodyscyplinarną dziedzinę wymagającą zaangażowania i wsparcia pacjentów, klinicystów, badaczy i kierujących systemem ochrony zdrowia, prehabilitacja będzie się prawdopodobnie rozwijać w bardzo wielu kierunkach. Obecnie niewiele wytycznych dotyczy prehabilitacji w opiece klinicznej (tab. 3), ale rosnące dowody jej skuteczności prawdopodobnie zwiększą jej obecność w wytycznych. Z perspektywy pacjentów, klinicystów i kierujących systemem zainteresowanych szerokim oferowaniem prehabilitacji przed operacją pozostaje kilka ważnych przeszkód i luk w wiedzy, zanim będzie można z dużą pewnością stwierdzić, że większość aspektów prehabilitacji da się skutecznie prowadzić w warunkach rzeczywistych (ryc. 3).",
+     "en": "As a multicomponent intervention, supported by a multidisciplinary specialty that requires engagement and support from patients, clinicians, researchers, and health system leaders, future directions in prehabilitation are likely to span a wide and diverse spectrum. Currently, few guidelines deal with prehabilitation in clinical care (table 3), but increasing evidence of the efficacy of prehabilitation is likely to increase inclusion of prehabilitation in guidelines moving forward. From the perspective of patients, clinicians, and health system leaders interested in offering prehabilitation services broadly to patients preparing for surgery, several important barriers and knowledge gaps remain before achieving a high level of certainty that most aspects of prehabilitation can be effectively delivered in real world settings (figure 3)."
+    },
+    {
+     "t": "table",
+     "cap": "Tabela 3. Wytyczne kliniczne dotyczące prehabilitacji",
+     "head": [
+      "Organizacja",
+      "Populacja",
+      "Zalecenie",
+      "Siła",
+      "Jakość dowodów"
+     ],
+     "rows": [
+      [
+       "National Institute for Health and Care Excellence (NICE) 2020",
+       "Dorośli przed pierwotną endoprotezoplastyką stawu biodrowego lub kolanowego",
+       "Udzielić porady o rehabilitacji przedoperacyjnej, w tym ćwiczeniach i stylu życia lub dobrostanie",
+       "Nieoceniana formalnie (zalecenie domniemane)",
+       "Niska do umiarkowanej"
+      ],
+      [
+       "European Society for Clinical Nutrition and Metabolism (ESPEN) 2025",
+       "Pacjenci z ciężkim niedożywieniem lub dużym ryzykiem metabolicznym (albo oboma) mają otrzymać leczenie żywieniowe przed operacją",
+       "Zapewnić 10–14 dni leczenia żywieniowego przed operacją. Prehabilitację należy oferować na podstawie stratyfikacji ryzyka",
+       "Silna (oba)",
+       "Wysoka"
+      ],
+      [
+       "Enhanced Recovery After Surgery (ERAS) Society i European Society of Thoracic Surgeons 2019",
+       "Pacjenci przed operacją płuc z granicznymi wynikami czynności płuc lub wydolności wysiłkowej",
+       "Rozważyć prehabilitację; zapewnić wsparcie żywieniowe przy niedożywieniu",
+       "Silna (oba)",
+       "Niska (prehabilitacja); umiarkowana (żywienie)"
+      ],
+      [
+       "ERAS Society – chirurgia przełyku 2021",
+       "Pacjenci przed ezofagektomią",
+       "Zalecane wsparcie żywieniowe przy niedożywieniu; zalecana prehabilitacja wielomodalna",
+       "Silna (żywienie); umiarkowana (prehabilitacja)",
+       "Niska (oba)"
+      ],
+      [
+       "Centre for Perioperative Care (CPOC) 2023",
+       "Starsi dorośli z zespołem kruchości",
+       "Sugeruje się rozważenie skierowania na prehabilitację",
+       "Nie określono",
+       "Nie określono"
+      ],
+      [
+       "American Society of Anesthesiologists (ASA) 2025",
+       "Starsi dorośli przed operacją w trybie szpitalnym",
+       "Brak zalecenia z powodu niewystarczających dowodów",
+       "Nie dotyczy",
+       "Nie dotyczy"
+      ],
+      [
+       "MacMillan Cancer Support 2025",
+       "Onkologia",
+       "Prehabilitacja oparta na stratyfikacji ryzyka, o rosnącej intensywności – jako interwencje uniwersalne, ukierunkowane lub specjalistyczne, na podstawie oceny wyjściowej",
+       "Nieoceniana formalnie",
+       "Nie określono"
+      ],
+      [
+       "ERAS Society – planowa chirurgia jelita grubego 2025",
+       "Pacjenci przed planową operacją jelita grubego",
+       "Nie można zalecić żadnego konkretnego schematu prehabilitacji przed operacją",
+       "Brak konkretnego zalecenia",
+       "Niska"
+      ]
+     ],
+     "note": ""
+    },
+    {
+     "t": "p",
+     "pl": "Ryc. 3 (w oryginale): kluczowe obszary, na których trzeba się skupić, by doprowadzić prehabilitację do rutynowego, skutecznego stosowania na poziomie systemu, programu i pacjenta.",
+     "en": "Figure 3 Key areas of focus in advancing prehabilitation towards routine effective delivery at the system, programme, and patient levels"
+    },
+    {
+     "t": "h3",
+     "pl": "Technologia",
+     "en": "Technology"
+    },
+    {
+     "t": "p",
+     "pl": "Technologie noszone (ang. _wearables_) i prowadzenie programów zdalnie wyłaniają się jako obiecujące sposoby poprawy skuteczności i bezpieczeństwa prehabilitacji, zwłaszcza w domu. W zdalnych programach domowych czujniki parametrów życiowych i ruchu mogłyby pomóc monitorować przestrzeganie programu i wyniki. Choć relacja między trenerem lub pracownikiem ochrony zdrowia (albo oboma) a uczestnikiem ważnie sprzyja przestrzeganiu, nie wiadomo, jak czynniki ludzkie, w tym wyszkolenie i rodzaj prowadzącego, wpływają na skuteczność prehabilitacji. Zrozumienie tych zależności mogłoby wskazać możliwości wykorzystania uczenia maszynowego i dużych modeli językowych do szybkiej oceny danych i przekazywania informacji zwrotnej, alarmowania trenerów lub pracowników ochrony zdrowia o brakach w udziale i zwiększania na dużą skalę skutecznych strategii wsparcia prowadzonych przez ludzi. Duże modele językowe można by też wytrenować do roli wirtualnych trenerów – łatwo dostępnych przewodników dla uczestników, co pozwoliłoby skutecznym trenerom-ludziom wspierać większą liczbę uczestników. Choć dane sugerują, że prehabilitacja w domu jest bezpieczna nawet u starszych pacjentów z zespołem kruchości, zdalne monitorowanie mogłoby zapewnić dodatkowe bezpieczeństwo w wykrywaniu zdarzeń niepożądanych, takich jak upadki, zaburzenia rytmu czy inne zaburzenia fizjologiczne.",
+     "en": "Wearable technology and virtual programme delivery are emerging as promising modalities to improve the efficacy and safety of prehabilitation, especially in the home based setting. For virtually delivered home based programmes, wearable vital signs and motion sensors could help to monitor programme adherence and performance. Although the human relationship between a coach or healthcare professional, or both, and participant is an important facilitator of adherence, the influence of human factors, including training and provider type, on the effectiveness of prehabilitation is not known. Understanding these relationships could identify opportunities for machine learning and large language models to rapidly evaluate data and provide feedback, to alert coaches or healthcare professionals, or both, to participation deficits and to increase effective human led support strategies at scale. Also, large language models could be trained to act as coaching agents, providing an easily accessible guide for participants, which could allow effective human coaches to support a larger number of participants. Although the data suggest that prehabilitation is safe at home, even for older patients with frailty, remote monitoring could provide extra safety in monitoring for adverse events, such as falls, dysrhythmias, or other physiological disturbances."
+    },
+    {
+     "t": "p",
+     "pl": "Technologia ze zintegrowanymi urządzeniami noszonymi mogłaby też ułatwić stosowanie technik ekonomii behawioralnej zwiększających udział i przestrzeganie. Obecne dowody z przeglądów systematycznych sugerują, że zachęty behawioralne, takie jak umowy i loterie, mogą zwiększać udział w ćwiczeniach i innych działaniach prozdrowotnych, dlatego warto je rozważyć w prehabilitacji. Choć efekty interwencji behawioralnych są zwykle umiarkowane (ok. 1,5-krotny względny wzrost docelowych zachowań), dane sugerują, że interwencje te są często opłacalne. Badacze powinni więc współpracować z pacjentami przy opracowaniu i ocenie programów zachęt behawioralnych dostosowanych do prehabilitacji.",
+     "en": "Using technology with integrated wearables could also help to facilitate application of behavioural economic techniques to increase participation and adherence levels. Current evidence from systematic reviews suggests that behavioural incentives, such as contracts and lotteries, can increase participation in exercise and other health promoting activities, and therefore these approaches should be considered for prehabilitation. Although the effect sizes for behavioural interventions are typically moderate in scale (about a 1.5-fold relative increase in target behaviours), existing data suggest that these interventions are often cost effective. Therefore, researchers should collaborate with patients to develop and evaluate behavioural incentive programmes specifically tailored to prehabilitation."
+    },
+    {
+     "t": "h3",
+     "pl": "Populacje docelowe",
+     "en": "Target populations"
+    },
+    {
+     "t": "p",
+     "pl": "Określenie optymalnych populacji docelowych to duża luka dla większości składowych prehabilitacji. Choć dane wysokiej pewności przemawiają za prehabilitacją oddechową u pacjentów kardiochirurgicznych i torakochirurgicznych oraz za prehabilitacją żywieniową u niedożywionych, optymalnych populacji docelowych dla prehabilitacji ruchowej, poznawczej i psychospołecznej, a także dalszych grup dla prehabilitacji oddechowej i żywieniowej, jeszcze nie ustalono. Wymaga to uzupełniającego się podejścia: zwalidowanych i wykonalnych narzędzi przesiewowych do rozpoznania grup, które mogą skorzystać, a następnie badań ukierunkowanej prehabilitacji ograniczonych do tych grup. Obiecujące są też profile biomarkerów i odpowiedzi na nie, które mogą pomóc kierować skutecznością prehabilitacji i wyjaśniać jej mechanizmy. Należy prowadzić bardziej uogólnialne badania obejmujące różne podgrupy. Potrzebna będzie też synteza postulowanych modyfikatorów efektu zaawansowanymi metodami, takimi jak metaanalizy danych indywidualnych uczestników, ułatwiona przez uporządkowane udostępnianie danych między zespołami badawczymi. Tworzenie i analiza wysokiej jakości rejestrów ze wspólnymi elementami danych, powiązanych z programami wdrożeniowymi, mogłyby dodatkowo poprawić rozumienie populacji docelowych na podstawie danych z praktyki – najlepiej z różnych krajów i systemów ochrony zdrowia.",
+     "en": "Identifying optimal target populations is a major gap for most components of prehabilitation. Although high certainty data support respiratory prehabilitation for patients undergoing cardiothoracic surgery, and nutritional prehabilitation for patients who are malnourished, optimal target populations for exercise, cognitive, and psychosocial prehabilitation, as well as further target populations for respiratory and nutritional prehabilitation, have yet to be identified. Identifying target populations will require a complimentary approach of using validated and feasible screening tools to recognise populations expected to benefit, followed by testing targeted prehabilitation interventions in trials limited to specific populations. Also, biomarker profiles and responses show promise in guiding prehabilitation efficacy and explaining underlying mechanisms. More generalisable trials inclusive of a variety of subgroups should be conducted. Synthesis of postulated effect modifiers based on advanced techniques, such as individual participant meta-analyses, will also be required, facilitated by structured data sharing between research teams. Establishing and analysing high quality registries with common data elements linked to implementation programmes could further enhance our understanding of target populations based on real world data, ideally sourced from a variety of countries and health systems."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Wnioski",
+   "en": "Conclusions"
+  },
+  {
+   "t": "p",
+   "pl": "Poprawa stanu zdrowia i budowanie rezerw przed operacją przez prehabilitację jest priorytetem dla pacjentów i klinicystów i ma obiecujące poparcie w dowodach. Pacjentów należy zachęcać do poprawy zachowań prozdrowotnych przed operacją, ze wsparciem ich lekarzy. U pacjentów poddawanych dużym operacjom należy dążyć do systematycznego stosowania przedoperacyjnej prehabilitacji oddechowej w formach właściwych dla danej operacji. W przypadku innych form prehabilitacji gromadzące się dowody skuteczności i spójne sygnały bezpieczeństwa sugerują, że poszczególni pacjenci mogą odnieść korzyść z prehabilitacji ruchowej i żywieniowej, samodzielnie lub łącznie, jeśli osiągną wysokie przestrzeganie programu. Dla kierujących systemem ochrony zdrowia: przed szerokim wdrożeniem trzeba jeszcze uzyskać badania potwierdzające skuteczność prehabilitacji ruchowej i żywieniowej w warunkach rzeczywistych (czyli w podejściach wykonalnych i możliwych do upowszechnienia). Badacze i kierujący systemem powinni nadać priorytet działaniom przybliżającym skuteczną prehabilitację do rutynowego wdrożenia. Dla prehabilitacji poznawczej i psychospołecznej potrzebne są dalsze podstawowe dowody.",
+   "en": "Improving health status and building reserve before surgery through prehabilitation is prioritised by patients and clinicians, and supported by promising evidence. Patients should be encouraged to improve their health promoting behaviours before surgery, with support from their clinicians. For patients undergoing major surgery, systematic application of preoperative respiratory prehabilitation based on surgery specific modalities should be pursued. For other forms of prehabilitation, accumulating evidence of efficacy combined with consistent safety signals suggest that individual patients may benefit from exercise and nutritional prehabilitation, alone or in combination, if high levels of adherence can be achieved. For health system leaders, before widescale adoption, research supporting the real world effectiveness (ie, consistent with real world care based on feasible and scalable approaches) of exercise and nutritional prehabilitation has yet to be produced. Researchers and health system leaders should prioritise efforts that will bring effective prehabilitation closer to routine effective implementation. For cognitive and psychosocial prehabilitation, further foundational evidence is required."
+  },
+  {
+   "t": "h3",
+   "pl": "Pytania na przyszłość",
+   "en": "Questions for future research"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Które grupy pacjentów najpewniej skorzystają z jakich rodzajów interwencji prehabilitacyjnych?",
+    "Jaka jest minimalna skuteczna dawka (czas trwania i intensywność) prehabilitacji potrzebna do istotnej poprawy wyników po operacji?",
+    "Jak wykorzystać istniejące i nowe technologie, by zwiększyć skuteczność kliniczną i opłacalność prehabilitacji?",
+    "Czy programy prehabilitacji mogą skutecznie poprawiać wyniki na poziomie pacjenta lub systemu (albo obu) w warunkach rzeczywistych?"
+   ],
+   "en": [
+    "What patient populations are most likely to benefit from what types of prehabilitation interventions?",
+    "What is the minimum effective dose (duration and intensity) of prehabilitation required to meaningfully improve outcomes after surgery?",
+    "How can existing and emerging technologies be leveraged to increase the clinical and cost effectiveness of prehabilitation?",
+    "Can prehabilitation programmes effectively improve patient level or system level outcomes, or both, in real world settings?"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Operuje się 200–300 mln osób rocznie; > 20% ma powikłania po dużej operacji, podobny odsetek – istotny wzrost niesprawności. Typowe oczekiwanie na operację planową (4–6 tygodni) to okno na prehabilitację.",
+  "Prehabilitacja ruchowa (133 RCT): powikłania OR 0,50; pobyt −0,93 dnia; +25,7 m w teście 6-minutowego marszu – ale pewność niska; najlepsze badania: > 4 tygodnie, kilka razy w tygodniu, umiarkowana intensywność, częściowy nadzór.",
+  "Prehabilitacja oddechowa: trening mięśni wdechowych (30–70% maksymalnego ciśnienia wdechowego, codziennie) – RR powikłań płucnych 0,44 po operacjach klatki piersiowej i 0,57 po kardiochirurgii; działa już po tygodniu.",
+  "Edukacja oddechowa przed operacją (jedna sesja z fizjoterapeutą) + trening: o połowę mniej powikłań płucnych (OR 0,53; NNT 8); 8 dolarów australijskich oszczędności na 1 zainwestowany.",
+  "Żywienie: ok. 1/3 pacjentów ma modyfikowalny czynnik żywieniowy; interwencje zmniejszają powikłania o ok. 30%, najsilniej u niedożywionych; cel białka ≥ 1,2 g/kg/dobę; ESPEN: 10–14 dni leczenia żywieniowego przy ciężkim niedożywieniu.",
+  "Prehabilitacja poznawcza (trening mózgu) i psychospołeczna (informacja, relaksacja: pobyt −0,5 dnia, mniej bólu) – obiecujące, ale dowody słabe.",
+  "Programy wielomodalne (ruch + żywienie ± psychika) najpewniej poprawiają wyniki – efekty sumują się, bez dowodów synergii. Kluczowe jest przestrzeganie (> 75%)."
+ ],
+ "practice": [
+  "Przy kwalifikacji do planowej dużej operacji zapytaj o aktywność, masę ciała i apetyt – to moment na skierowanie do fizjoterapeuty i dietetyka.",
+  "Przed operacją brzuszną, piersiową lub kardiochirurgiczną naucz pacjenta ćwiczeń głębokiego oddychania i powiedz, by zaczął je zaraz po wybudzeniu.",
+  "Przesiewaj niedożywienie; u niedożywionych zaplanuj doustne suplementy i konsultacje dietetyczne (≥ 3 w miesiącu przed operacją wiązały się z mniejszą utratą masy).",
+  "Zachęcaj do regularnego ruchu: trening aerobowy i siłowy 2–3 razy w tygodniu przez 3–6 tygodni, z progresją obciążenia.",
+  "U starszych pacjentów z zespołem kruchości pamiętaj o ryzyku majaczenia (15–53%) i o tym, że programy w domu wymagają wsparcia, by były przestrzegane."
+ ],
+ "safety": [
+  "Prehabilitacja ruchowa ma małe ryzyko, ale program trzeba dostosować przy ograniczeniach (urazy, ból) i chorobach serca.",
+  "Nie odkładaj operacji wrażliwej na czas (np. nowotworowej) tylko po to, by przeprowadzić dłuższą prehabilitację – liczy się wykorzystanie czasu oczekiwania.",
+  "Redukcja masy ciała przed operacją niebariatryczną ma słabe dowody – nie zalecaj rygorystycznych diet, które mogą pogłębić utratę mięśni."
+ ],
+ "quiz": [
+  {
+   "q": "Który element prehabilitacji ma najpewniejsze dowody zmniejszania pooperacyjnych powikłań płucnych po operacjach klatki piersiowej i serca?",
+   "options": [
+    "spirometria bodźcowa po operacji",
+    "trening mięśni wdechowych przed operacją",
+    "fizjoterapia klatki piersiowej po operacji",
+    "wczesne uruchamianie po operacji"
+   ],
+   "correct": 1,
+   "explain": "Przedoperacyjny trening mięśni wdechowych w kardio- i torakochirurgii zmniejszał powikłania płucne (RR 0,44 i 0,57), a sekwencyjne metaanalizy sugerują, że kolejne badania nie są potrzebne; interwencje pooperacyjne (spirometria bodźcowa, fizjoterapia, wczesne uruchamianie) nie miały istotnego efektu."
+  },
+  {
+   "q": "Jaka jest liczba potrzebna do leczenia (NNT) dla przedoperacyjnej edukacji oddechowej z treningiem mięśni oddechowych w zapobieganiu powikłaniom płucnym po operacji brzusznej?",
+   "options": [
+    "4",
+    "12",
+    "8",
+    "20"
+   ],
+   "correct": 2,
+   "explain": "Metaanaliza danych indywidualnych dwóch badań (n = 800) wykazała skorygowany iloraz szans 0,53 i NNT równą 8."
+  },
+  {
+   "q": "Jaką docelową podaż białka przed operacją podano w badaniu prehabilitacji wielomodalnej u pacjentów z chorobą jelita grubego?",
+   "options": [
+    "≥ 1,2 g/kg/dobę",
+    "≥ 0,8 g/kg/dobę",
+    "≥ 1,5 g/kg/dobę",
+    "≥ 2,0 g/kg/dobę"
+   ],
+   "correct": 0,
+   "explain": "Zalecana podaż białka to ≥ 1,2 g/kg/dobę; dzięki suplementacji i poradom odsetek pacjentów poniżej tego progu spadł z dwóch trzecich do jednej trzeciej."
+  },
+  {
+   "q": "Jak opisano relację między składowymi prehabilitacji wielomodalnej w metaanalizie sieciowej składowych?",
+   "options": [
+    "silna synergia ćwiczeń i żywienia",
+    "efekt antagonistyczny żywienia i ćwiczeń",
+    "brak korzyści z łączenia składowych",
+    "efekty raczej addytywne, bez silnej synergii"
+   ],
+   "correct": 3,
+   "explain": "Choć klinicyści i pacjenci zakładają synergię, metaanaliza nie wykazała silnej synergii – duża skuteczność programów wieloskładnikowych odzwierciedla prawdopodobnie sumowanie się korzyści."
+  },
+  {
+   "q": "Jaki wynik w całej grupie dało badanie PREPARE u 847 starszych pacjentów z zespołem kruchości?",
+   "options": [
+    "istotne zmniejszenie częstości majaczenia",
+    "brak istotnej poprawy niesprawności zgłaszanej przez pacjentów",
+    "istotne skrócenie pobytu w szpitalu o jeden dzień",
+    "istotne zmniejszenie śmiertelności po 30 dniach"
+   ],
+   "correct": 1,
+   "explain": "W całej grupie PREPARE nie wykazało istotnej ani klinicznie znaczącej poprawy niesprawności; poprawę (−5 pkt) stwierdzono tylko u uczestników z przestrzeganiem > 75%."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Prehabilitacja – definicja",
+   "back": "Interwencja przed operacją budująca rezerwy i wydolność w jednym lub kilku obszarach (ruch, oddech, żywienie, funkcje poznawcze, psychika), by poprawić wyniki po operacji. Proponowany próg odróżniający od ERAS: ≥ 7 dni przed operacją."
+  },
+  {
+   "front": "Prehabilitacja ruchowa – „recepta” i efekty",
+   "back": "Trening siłowy (60–75% 1RM) i aerobowy (50–90% VO₂max) 2–3 razy w tygodniu po 30 min przez 3–6 tygodni. Powikłania OR 0,50; pobyt −0,93 dnia; +25,7 m w teście 6-minutowego marszu (pewność niska)."
+  },
+  {
+   "front": "Trening mięśni wdechowych (IMT)",
+   "back": "Urządzenie z oporem wdechowym; 30–70% maksymalnego ciśnienia wdechowego, codziennie; progresja o 2 cm H₂O co 2–3 dni. Siła mięśni wdechowych ↑ ≥ 15%; powikłania płucne ↓ (RR 0,44 po operacjach klatki piersiowej, 0,57 po kardiochirurgii); skuteczny już po tygodniu."
+  },
+  {
+   "front": "Edukacja oddechowa przed operacją brzuszną",
+   "back": "Jedna sesja z fizjoterapeutą (do dnia przed operacją): ćwiczenia głębokiego oddychania od razu po wybudzeniu. Z IMT: powikłania płucne OR 0,53, NNT 8; 8 AUD oszczędności na 1 AUD."
+  },
+  {
+   "front": "Prehabilitacja żywieniowa",
+   "back": "Ok. 1/3 pacjentów ma modyfikowalny czynnik żywieniowy. Interwencje: powikłania ↓ ok. 30%; najwięcej korzyści u niedożywionych (doustne suplementy – zakażenia RR 0,6). ESPEN 2025: 10–14 dni leczenia żywieniowego przy ciężkim niedożywieniu."
+  },
+  {
+   "front": "Prehabilitacja psychospołeczna",
+   "back": "Informacja o zabiegu i doznaniach, instrukcje behawioralne, relaksacja: pobyt −0,5 dnia (z informacją ok. −1 dzień), mniej bólu (najlepiej relaksacja). Brak dowodów na zmniejszenie lęku i depresji."
+  },
+  {
+   "front": "Prehabilitacja poznawcza",
+   "back": "Trening mózgu na komputerze lub tablecie (5 razy w tygodniu, ≥ 150 min/tydzień). Majaczenie pooperacyjne u starszych: 15–53%. W kardiochirurgii (n = 208) majaczenie OR 0,43; problem – przestrzeganie tylko 9–40%."
+  }
+ ],
+ "gloss": {
+  "IMT": "trening mięśni wdechowych",
+  "HIIT": "trening interwałowy o wysokiej intensywności",
+  "MIP": "maksymalne ciśnienie wdechowe",
+  "1RM": "ciężar maksymalny na jedno powtórzenie",
+  "RPE": "ocena odczuwanego wysiłku (skala Borga)",
+  "SF-36": "kwestionariusz jakości życia związanej ze zdrowiem",
+  "CrI": "przedział wiarygodności (statystyka bayesowska)",
+  "RE-AIM": "ramy wdrażania: zasięg, skuteczność, przyjęcie, wdrożenie, utrzymanie",
+  "ESPEN": "Europejskie Towarzystwo Żywienia Klinicznego i Metabolizmu"
+ }
+}

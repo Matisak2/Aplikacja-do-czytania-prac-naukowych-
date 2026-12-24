@@ -1,0 +1,1008 @@
+{
+ "id": "2026-12-29-trombektomia-mechaniczna-udar-niedokrwienny",
+ "date": "2026-12-29",
+ "kind": "podstawy",
+ "domain": "neurologia",
+ "minutes": 27,
+ "minutesFull": 39,
+ "long": false,
+ "lek": true,
+ "title": "Trombektomia mechaniczna w udarze niedokrwiennym – kogo, kiedy i jak kwalifikować",
+ "titleOrig": "Advances in mechanical thrombectomy for acute ischaemic stroke",
+ "why": "Trombektomia to najskuteczniejsze leczenie udaru z niedrożnością dużego naczynia (NNT 3–7), a o tym, czy pacjent do niej trafi, często decyduje lekarz na SOR lub w karetce. Przegląd z _BMJ Medicine_ zbiera kluczowe badania (HERMES, DAWN, DEFUSE-3, ATTENTION, BAOCHE, RESCUE-Japan LIMIT) i kryteria kwalifikacji: NIHSS, mRS, ASPECTS, okna czasowe – to klasyczny materiał na LEK.",
+ "scope": {
+  "full": true,
+  "text": "Pełne tłumaczenie całej pracy (bez bibliografii). W tekście głównym: badania HERMES, kwalifikacja, okno wydłużone, trombektomia bez trombolizy, tętnica podstawna, duży rdzeń zawału, wytyczne i wnioski (z trzema tabelami). W rozwijanych omówieniach (pełny tekst pod przyciskiem): źródła, technika zabiegu i ciśnienie, kwalifikacja w późnym oknie bez perfuzji, ścieżki przedszpitalne, niedrożność tandemowa i kierunki na przyszłość. Ryciny (angiografie, ASPECTS, perfuzja) opisano słownie."
+ },
+ "readerNotes": [
+  "**Stan wiedzy z 2022 r.**: od tego czasu opublikowano m.in. **ESCAPE-MeVO i DISTAL (2025)** – trombektomia w niedrożności średnich naczyń (M2 dystalne, M3, A, P) **nie poprawiła** wyników w porównaniu z leczeniem zachowawczym. Kolejne badania dużego rdzenia (TENSION, LASTE) potwierdziły korzyść z MT. Sprawdzaj aktualne wytyczne ESO.",
+  "**Tromboliza**: praca wspomina alteplazę. Wytyczne ESO 2023 dopuszczają **tenekteplazę 0,25 mg/kg** jako alternatywę dla alteplazy (0,9 mg/kg) w udarze do 4,5 h; w Polsce tenekteplaza jest coraz szerzej stosowana w tym wskazaniu.",
+  "**Polska**: trombektomię finansuje NFZ w ośrodkach z programem leczenia udaru metodą trombektomii mechanicznej; obowiązuje model podobny do „drip and ship” i „mothership” – zespół ratownictwa i szpital rejonowy kierują pacjenta z LVO do najbliższego ośrodka.",
+  "**Niespójności w oryginale**: korzyść największa przed „7 godzinami i 18 minutami”, a kilka akapitów dalej „7 godzin i 20 minut” (to ten sam wynik metaanalizy). W kryteriach wczesnego okna podano ASPECTS ≥ 5, a w HERMES wykluczano ASPECTS < 6. Nazwa skali ASPECTS w oryginale raz jako „Alberta stroke programme…”, raz „Alberta Stroke Protocol…” – poprawna to _Alberta Stroke Programme Early CT Score_.",
+  "**Dwa różne „dobre wyniki”**: mRS 0–2 = samodzielność (HERMES), mRS 0–3 = samodzielne chodzenie (tętnica podstawna, duży rdzeń). Porównując badania, zwracaj uwagę, który punkt końcowy podano.",
+  "**Ciśnienie**: po trombektomii nie obniżaj intensywnie ciśnienia skurczowego poniżej 120 mm Hg (ENCHANTED2-MT – gorszy wynik)."
+ ],
+ "source": {
+  "authors": "Raha O, Hall C, Malik A, D’Anna L, Lobotesis K, Kwan J, Banerjee S",
+  "journal": "BMJ Medicine",
+  "year": 2023,
+  "doi": "10.1136/bmjmed-2022-000407",
+  "pmid": "37577026",
+  "pmcid": "PMC10414072",
+  "citation": "Raha O, Hall C, Malik A, et al. Advances in mechanical thrombectomy for acute ischaemic stroke. BMJ Med. 2023;2(1):e000407."
+ },
+ "license": {
+  "name": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "changes": "Tłumaczenie na język polski całej pracy (bez bibliografii i numerów odnośników); część rozdziałów podano jako rozwijane omówienia z pełnym tłumaczeniem; ryciny opisano słownie; dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, wskazówki praktyczne, quiz i fiszki. Wykorzystanie niekomercyjne."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Wprowadzenie",
+   "en": "Introduction"
+  },
+  {
+   "t": "p",
+   "pl": "Leczenie ostrego udaru niedokrwiennego mózgu zmieniło się radykalnie w 2015 r. po publikacji kilku przełomowych badań randomizowanych. Porównywały one najlepsze leczenie zachowawcze z leczeniem wewnątrznaczyniowym i potwierdziły korzyść z trombektomii mechanicznej (ang. _mechanical thrombectomy_, MT) w niedrożności dużego naczynia (ang. _large vessel occlusion_, LVO) w krążeniu przednim. Wynik był jednoznaczny: istotnie wzrósł odsetek pacjentów żyjących i samodzielnych po trzech miesiącach, a **liczba pacjentów, których trzeba leczyć (NNT), wynosiła od trzech do siedmiu**. Ryc. 1 przedstawia skuteczność MT w porównaniu z innymi interwencjami. Badania HERMES (ang. _Highly Effective Reperfusion Evaluated in Multiple Endovascular Stroke_) doprowadziły do wprowadzenia szybkiej rekanalizacji tętnic leczeniem wewnątrznaczyniowym w kompleksowych ośrodkach udarowych u pacjentów z ostrym udarem niedokrwiennym zgłaszających się w ciągu 6 godzin od początku objawów. Szacuje się, że do MT kwalifikuje się ok. 10% pacjentów z udarem, ale w Wielkiej Brytanii otrzymuje ją obecnie ok. 3%. Ponieważ długoterminowy plan brytyjskiej służby zdrowia zakłada zwiększenie dostępu do tego kluczowego leczenia, celem pracy jest opisanie postępów w MT i podsumowanie aktualnych dowodów, by poprawić kwalifikację i prowadzenie pacjentów z ostrym udarem niedokrwiennym.",
+   "en": "The treatment of acute ischaemic stroke was revolutionised in 2015 after the publication of several landmark randomised controlled trials. These trials compared best medical treatment with endovascular treatment and confirmed the benefit of mechanical thrombectomy in anterior circulation large vessel occlusion. The result was definitive, with a significant increase in the proportion of patients who were alive and independent at three months, and a number needed to treat of between three and seven. Figure 1 demonstrates the efficacy of mechanical thrombectomy (MT) when compared with other interventions. The HERMES (Highly Effective Reperfusion Evaluated in Multiple Endovascular Stroke) trials led to the provision of rapid, arterial recanalisation in the form of endovascular treatment at comprehensive stroke centres for patients presenting with acute ischaemic stroke within 6 hours of symptom onset time. An estimated 10% of patients with stroke are eligible for mechanical thrombectomy, but in the UK approximately 3% of stroke patients are currently offered this treatment. Considering that the UK health service's Long Term Plan is to increase access to this vital stroke treatment, our aim is to describe the advances in mechanical thrombectomy and summarise the current evidence base to allow better patient selection and management of patients with acute ischaemic stroke."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 1 (w oryginale): porównanie NNT w przełomowych badaniach MT i innych interwencjach. Pokazano NNT metaanaliz AURORA i HERMES oraz wchodzących w ich skład badań (HERMES: MR CLEAN, ESCAPE, EXTEND-IA, REVASCAT i SWIFT-PRIME; AURORA: DEFUSE-3 i DAWN) dla samodzielności funkcjonalnej po 90 dniach. W badaniu PARTNER (TAVI) NNT dotyczyło zapobieżenia zgonowi w ciągu pięciu lat, w badaniach pierwotnej przezskórnej interwencji wieńcowej (pPCI) – zapobieżenia krótkoterminowemu zgonowi i nawrotowi, a dla statyn – zapobieżenia jednemu udarowi.",
+   "en": "Figure 1 Comparison of the numbers needed to treat between landmark mechanical thrombectomy trials and other interventions. The figure shows the numbers needed to treat of the AURORA and HERMES meta-analyses and their respective randomised controlled trials (HERMES: MR CLEAN, ESCAPE, EXTEND-IA, REVASCAT, and SWIFT-PRIME; AURORA: DEFUSE-3 and DAWN), which looked at achieving functional independence at 90 days. In the TAVI PARTNER trial, the number needed to treat looked at preventing death within five years. In the trials on primary percutaneous coronary intervention (pPCI), the number needed to treat was to prevent short term mortality and short term recurrence. For statins, the number needed to treat was to prevent one stroke"
+  },
+  {
+   "t": "more",
+   "title": "Źródła i kryteria wyboru",
+   "sum": "Przegląd narracyjny: przeszukano PubMed, Embase, OVID i Google Scholar (wrzesień–listopad 2022 r., tylko po angielsku, bez ograniczeń dat), z pierwszeństwem przeglądów systematycznych, metaanaliz, badań randomizowanych i wytycznych.",
+   "min": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Od września do listopada 2022 r. przeszukaliśmy wszystkie artykuły w języku angielskim dotyczące MT w ostrym udarze niedokrwiennym w bazach PubMed, Embase, OVID i Google Scholar, bez ograniczeń dat. Szukaliśmy też innych określeń MT i udaru, takich jak „endovascular therapy”, „intra-arterial clot retrieval”, „endovascular thrombectomy”, „acute ischaemic stroke” i „acute stroke”. Pierwszeństwo miały recenzowane przeglądy systematyczne, metaanalizy i badania randomizowane oraz istniejące wytyczne kliniczne, bo najbardziej wpływały na zmianę praktyki klinicznej.",
+     "en": "Between September 2022 and November 2022, we conducted a search of all articles in English relating to mechanical thrombectomy for acute ischaemic stroke in the following databases: PubMed, Embase, OVID, and Google Scholar. There were no date restrictions. We searched alternative iterations of mechanical thrombectomy and stroke such as “endovascular therapy,” “intra-arterial clot retrieval,” “endovascular thrombectomy,” “acute ischaemic stroke,” and “acute stroke.” Priority was given to peer reviewed systematic reviews, meta-analyses, and randomised controlled trials as well as existing clinical guidelines, because they had the most impact on changing clinical practice."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Pięć wielkich badań nad trombektomią mechaniczną",
+   "en": "Big five trials on mechanical thrombectomy"
+  },
+  {
+   "t": "p",
+   "pl": "Trombektomię wykonuje się od ponad dwóch dekad, ale początkowo brakowało dowodów jej skuteczności i opłacalności. Na początku lat 2010 trzy pierwsze badania randomizowane procedur interwencyjnych nie wykazały korzyści z MT, ale miały ograniczenia – m.in. jedno z nich (IMS-III) nie wymagało do kwalifikacji bezpośredniego obrazowania naczyń potwierdzającego LVO. W 2015 r. szybko opublikowano pięć badań randomizowanych porównujących MT (urządzeniami drugiej generacji) z dożylną trombolizą, jeśli pacjent się kwalifikował, z samą trombolizą dożylną. Wszystkie pięć dotyczyło wyłącznie krążenia przedniego, a cztery rekrutowały pacjentów do 8 godzin od początku objawów. Wyniki mierzono **zmodyfikowaną skalą Rankina** (mRS) – porządkową skalą od 0 do 6, w której 0 oznacza brak niepełnosprawności, a 6 – zgon. MR CLEAN było pierwszym opublikowanym badaniem z dodatnim wynikiem. Wyniki były przekonujące i skłoniły komisje monitorujące bezpieczeństwo pozostałych badań do analiz pośrednich, co doprowadziło do ich wcześniejszego zakończenia. Pięć badań (tab. 1) objęło łącznie ponad 1200 pacjentów, a ich dane połączono w metaanalizie HERMES. Badacze stwierdzili, że MT prowadzi do istotnie lepszego „dobrego wyniku funkcjonalnego” (mRS 0–2). Pierwszorzędowy punkt końcowy osiągnęło **46% leczonych MT wobec 26,5%** otrzymujących najlepsze leczenie zachowawcze (skorygowany wspólny iloraz szans 2,49; 95% CI 1,76 do 3,53; P < 0,001). NNT, by u jednego pacjenta zmniejszyć wynik mRS o 1 punkt, wynosiło 2,6. Połączone dane pozwoliły ocenić skuteczność trombektomii w różnych grupach pacjentów: korzyść odnosili dorośli w każdym wieku i w każdym regionie. Korzyść utrzymywała się też u pacjentów, którzy nie otrzymali trombolizy dożylnej.",
+   "en": "Thrombectomy has been conducted for over two decades, but the evidence base proving efficacy and cost effectiveness was initially lacking. In the early 2010s, the first three randomised controlled trials looking at interventional procedures failed to show benefit of MT but had their limitations, including one trial (IMS-III), which did not require direct vascular imaging evidence of large vessel occlusion for the selection of patients. This trial was swiftly followed in 2015 with the publication of five randomised controlled trials comparing the efficacy of MT (using second generation thrombectomy devices) in addition to intravenous thrombolysis where eligible versus intravenous thrombolysis alone. All five trials focused on the anterior circulation exclusively, and four of the trials recruited patients in windows of up to 8 hours from symptom onset. Outcomes were measured using the modified Rankin score, which is an ordinal score from 0 to 6, with 0 meaning free of disability and six meaning death. MR CLEAN was the first positive trial to be published. The results were compelling and prompted the data safety monitoring boards of the remaining trials to conduct interim analyses, leading to the early stoppage of these trials. The five trials (table 1) included over 1200 patients in total, and their data were combined in the HERMES meta-analysis. The researchers of this trial concluded that MT led to significantly better “good functional outcomes,” as defined by a modified Rankin score of 0-2. Patients treated with MT achieved the primary outcome in 46% of participants, compared with 26.5% receiving the best medical treatment (adjusted common odds ratio 2.49, 95% confidence interval 1.76 to 3.53, P<0.001). The number needed to treat to achieve a reduction in modified Rankin score of 1 point in one patient was 2.6. The pooled data allowed the meta-analysis to investigate the efficacy of thrombectomy across a variety of patient characteristics and showed that adult patients benefited from thrombectomy across all age groups and geographical locations. The benefit remained in patients who did not receive intravenous thrombolysis."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 1. Najważniejsze cechy badań randomizowanych trombektomii mechanicznej włączonych do metaanalizy HERMES",
+   "head": [
+    "Cecha",
+    "MR CLEAN",
+    "REVASCAT",
+    "ESCAPE",
+    "SWIFT-PRIME",
+    "EXTEND-IA"
+   ],
+   "rows": [
+    [
+     "Miejsce",
+     "Holandia",
+     "Hiszpania",
+     "międzynarodowe",
+     "międzynarodowe",
+     "Australia/Nowa Zelandia"
+    ],
+    [
+     "Liczba ośrodków",
+     "16",
+     "4",
+     "22",
+     "60",
+     "10"
+    ],
+    [
+     "Czas trwania",
+     "4 lata",
+     "2 lata",
+     "2 lata",
+     "5 lat",
+     "3 lata"
+    ],
+    [
+     "Obrazowanie",
+     "TK lub MR",
+     "TK lub MR",
+     "TK",
+     "TK lub MR",
+     "TK/perfuzyjna TK lub MR"
+    ],
+    [
+     "Liczebność (uczestnicy)",
+     "500",
+     "206",
+     "316",
+     "196",
+     "70"
+    ],
+    [
+     "Mediana NIHSS",
+     "17",
+     "17",
+     "16",
+     "17",
+     "17"
+    ],
+    [
+     "Mediana ASPECTS",
+     "9",
+     "9",
+     "9",
+     "9",
+     "7"
+    ],
+    [
+     "Wiek (kryterium)",
+     "≥ 18 lat",
+     "18–80 lat*",
+     "≥ 18 lat",
+     "18–85 lat",
+     "≥ 18 lat"
+    ],
+    [
+     "Początek objawów",
+     "0–6 h",
+     "0–8 h",
+     "0–12 h",
+     "0–6 h",
+     "0–6 h"
+    ],
+    [
+     "Typ niedrożności",
+     "ICA, M1, M2, A1, A2",
+     "ICA, M1",
+     "ICA, M1, M2†",
+     "ICA, M1",
+     "ICA, M1, M2"
+    ],
+    [
+     "mRS przed udarem",
+     "nie stosowano",
+     "≤ 1",
+     "brak danych‡",
+     "≤ 1",
+     "≤ 2"
+    ],
+    [
+     "Próg NIHSS",
+     "≥ 2",
+     "> 5",
+     "> 5",
+     "8–30",
+     "brak"
+    ],
+    [
+     "ASPECTS",
+     "nie stosowano",
+     "> 6§",
+     "> 6",
+     "brak danych¶",
+     "brak danych**"
+    ],
+    [
+     "Tromboliza (grupa MT)",
+     "tak (89%)",
+     "tak (68%)",
+     "tak (75%)",
+     "obowiązkowa (100%)",
+     "obowiązkowa (100%)"
+    ],
+    [
+     "Skuteczna rekanalizacja††",
+     "75,4%",
+     "66,0%",
+     "72,4%",
+     "88,0%",
+     "86,2%"
+    ],
+    [
+     "mRS 0–2 po 90 dniach – leczenie zachowawcze",
+     "19,1%",
+     "28,2%",
+     "29,3%",
+     "35,0%",
+     "40,0%"
+    ],
+    [
+     "mRS 0–2 po 90 dniach – MT",
+     "32,6%",
+     "43,7%",
+     "53,0% (P < 0,001)",
+     "60,0% (P < 0,001)",
+     "71,0% (P = 0,001)"
+    ],
+    [
+     "NNT",
+     "7,4",
+     "6,5",
+     "4",
+     "4",
+     "3"
+    ],
+    [
+     "Objawowe krwawienie śródmózgowe",
+     "7,7%",
+     "1,9%",
+     "3,6%",
+     "0,0%",
+     "0,0%"
+    ],
+    [
+     "Zgony",
+     "18,9%",
+     "18,4%",
+     "10,4%",
+     "9,0%",
+     "8,6%"
+    ],
+    [
+     "Różnica śmiertelności MT vs leczenie zachowawcze",
+     "brak różnicy",
+     "brak różnicy",
+     "zmniejszenie o 50%",
+     "brak różnicy",
+     "brak różnicy"
+    ]
+   ],
+   "note": "TK – tomografia komputerowa; MR – rezonans magnetyczny; NIHSS – skala udarowa NIH; ASPECTS – skala wczesnych zmian w TK; ICA – tętnica szyjna wewnętrzna. * Po włączeniu 160 pacjentów włączano osoby do 85 lat z ASPECTS > 8. † M2, jeśli zajęte więcej niż jedno naczynie M2. ‡ Stosowano wskaźnik Barthel. § ASPECTS > 6 w TK lub > 5 w MR-DWI. ¶ Wielkość rdzenia zawału oceniano zaawansowanym obrazowaniem (TK lub MR), z kryteriami zależnymi od wieku i metody. ** Zaawansowane obrazowanie: stosunek niezgodności > 1,2 i rdzeń < 70 ml. †† TICI 2b lub 3."
+  },
+  {
+   "t": "p",
+   "pl": "W badaniach HERMES stosowano ścisłe kryteria czasowe. Najdłuższe okno włączenia – 12 godzin od początku objawów – miało badanie ESCAPE. SWIFT-PRIME, MR CLEAN i EXTEND-IA rekrutowały pacjentów do 6 godzin od początku objawów, a REVASCAT – do 8 godzin. Kolejna metaanaliza wykazała, że największa korzyść z trombektomii występuje, gdy wykonuje się ją przed upływem 7 godzin i 18 minut. Wzmocniło to koncepcję „czas to mózg” – podobnie jak przy trombolizie dożylnej podkreślano, że do uzyskania dobrej samodzielności potrzebna jest szybka rekanalizacja i reperfuzja.",
+   "en": "Strict time criteria were applied to the patients recruited in the HERMES collaboration. ESCAPE had the longest inclusion window of 12 hours from symptom onset. SWIFT-PRIME, MR CLEAN, and EXTEND-IA recruited patients up to 6 hours from symptom onset and REVASCAT up to 8 hours. A subsequent meta-analysis demonstrated that most benefit was received from thrombectomy when conducted under 7 hours and 18 minutes. This reinforced the idea of the time clock; and similar to intravenous thrombolysis, an emphasis was placed on rapid recanalisation and reperfusion if good functional independence was to be achieved."
+  },
+  {
+   "t": "p",
+   "pl": "Po wynikach metaanalizy HERMES zaktualizowano wytyczne w USA, Kanadzie, Europie i Wielkiej Brytanii, a MT stała się preferowaną metodą leczenia pacjentów z ostrym udarem niedokrwiennym z LVO w krążeniu przednim.",
+   "en": "Following the results of the HERMES meta-analysis, best practice guidelines were updated in the USA, Canada, Europe, and the UK and mechanical thrombectomy became the preferred method for patients who have acute ischaemic stroke and presenting with an anterior circulation large vessel occlusion."
+  },
+  {
+   "t": "more",
+   "title": "Technika zabiegu, znieczulenie i ciśnienie tętnicze",
+   "sum": "MT wykonuje się pod fluoroskopią, zwykle z dostępu udowego (można promieniowego), usuwając skrzeplinę stentem wyjmowanym, cewnikiem aspiracyjnym lub obiema technikami. W badaniu COMPASS aspiracja i stent wyjmowany dały podobny wynik (mRS 0–2: 52% vs 50%) i podobną rekanalizację, ale aspiracja była tańsza i o 11 minut szybsza. Urządzenia drugiej generacji (Solitaire, Trevo) dawały skuteczną reperfuzję (mTICI 2b–3) w 71%. **Efekt pierwszego przejścia** (pełna rekanalizacja po pierwszym podejściu) niezależnie poprawia wynik (mRS 0–2: 61,3% vs 35,3%; OR 1,7).\n\nZnieczulenie ogólne vs sedacja: wcześniejsze dane sugerowały gorsze wyniki po znieczuleniu ogólnym (OR 1,53), nowsze – niewielką przewagę znieczulenia ogólnego (OR 1,11); wybór zależy od pacjenta. Ciśnienie: przy trombolizie < 185/110 mm Hg (NICE). Intensywne obniżanie po trombektomii nie pomaga – BP-TARGET (100–120 mm Hg) nie zmniejszyło ukrwotocznienia, a ENCHANTED2-MT (< 120 mm Hg) **pogorszyło wynik funkcjonalny** (OR 1,37).",
+   "min": 4,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "MT to zabieg wewnątrznaczyniowy wykonywany pod kontrolą fluoroskopii, polegający na udrożnieniu niedrożnego naczynia wewnątrzczaszkowego przez usunięcie skrzepliny za pomocą stentu wyjmowanego (ang. _stent retriever_), cewnika aspiracyjnego lub połączenia obu technik. Zwykle wykonuje się go z dostępu przez tętnicę udową, ale można też przez tętnicę promieniową. Stosuje się system dwu- lub trójosiowy z coraz cieńszymi cewnikami umieszczanymi dystalnie w naczyniach. Cewnik prowadzący o dużym świetle umieszcza się proksymalnie w docelowym dużym naczyniu, a po podaniu jodowego środka kontrastowego wykonuje się cyfrową angiografię subtrakcyjną potwierdzającą LVO.",
+     "en": "MT is an endovascular procedure performed under fluoroscopic guidance and involves recanalisation of an intracranial occlusion by removing a thrombus using a retrievable stent (stent retriever), aspiration catheter, or a combination of both techniques. The procedure is typically performed via transfemoral arterial access but can be performed via the radial artery. A biaxial or triaxial catheter system is used, with progressively smaller calibre catheters sited within the distal vasculature. A large bore guide catheter is positioned proximally in the target great vessel, and digital subtraction angiography is acquired after injection of iodinated contrast confirming the large vessel occlusion."
+    },
+    {
+     "t": "p",
+     "pl": "Istnieją dwie główne techniki usuwania skrzepliny. Technika bezpośredniej aspiracji polega na doprowadzeniu cewnika aspiracyjnego do miejsca niedrożności i odsysaniu strzykawką lub pompą. Alternatywnie przy użyciu stentu wyjmowanego mikroprowadnik i mikrocewnik przeprowadza się za niedrożność. Stent rozpręża się w skrzeplinie, odczekuje, aż się z nią zintegruje, i wyjmuje razem ze skrzepliną. Można też zastosować technikę łączoną – stent wyjmowany z dodatkowym cewnikiem aspiracyjnym przy proksymalnym brzegu skrzepliny. Badanie COMPASS nie wykazało istotnej różnicy między obiema technikami ani w dobrym wyniku funkcjonalnym po 90 dniach (mRS 0–2: 52% (95% CI 43,8% do 60,3%) w grupie aspiracji vs 50% (41,6% do 57,4%) w grupie stentu wyjmowanego), ani w odsetku rekanalizacji. Aspiracja miała dodatkowo zalety: mniejsze koszty i skrócenie czasu do rekanalizacji o 11 minut (P = 0,02).",
+     "en": "Two main techniques for clot retrieval exist. A direct aspiration technique involves navigation of an aspiration catheter to the occlusion followed by syringe or pump driven aspiration. Alternatively, deployment of a stent retriever involves navigating a microwire and microcatheter beyond the occlusion. The stent retriever is unsheathed within the thrombus, allowing time for integration with the stent before being retrieved along with the thrombus. A combined stent retrieval aspiration technique can be used by additionally placing an aspiration catheter at the proximal margin of the thrombus. The COMPASS study showed no significant difference between the two approaches with respect to both good functional outcome at 90 days (modified Rankin score 0-2, 52% (95% confidence interval 43.8% to 60.3%) in aspiration arm v 50% (41.6% to 57.4%) in stent retrieval) and recanalisation rates. Aspiration approach had the added advantage of reduced costs and an 11 minute reduction in time to recanalisation (P=0.02)."
+    },
+    {
+     "t": "p",
+     "pl": "Urządzenia drugiej generacji z badań HERMES, m.in. stenty wyjmowane Solitaire (Medtronic) i Trevo (Stryker), zwiększyły odsetek skutecznej reperfuzji do 71% w porównaniu z urządzeniami pierwszej generacji (skuteczna reperfuzja = zmodyfikowana skala TICI 2b lub 3; ryc. 2).",
+     "en": "The second generation thrombectomy devices of the HERMES trials, including Solitaire (Medtronic) or Trevo (Stryker) stent retrievers, had improved successful reperfusion rates of 71% compared with first generation thrombectomy devices as defined by modified thrombolysis in cerebral infarction grades 2b or 3 (figure 2)."
+    },
+    {
+     "t": "p",
+     "pl": "Ryc. 2 (w oryginale): angiografie podczas trombektomii w Imperial College Healthcare Trust. (A) Niedrożność lewego odcinka M1 z pewnym przepływem w kierunku dystalnym = mTICI 1. (B) Proksymalna niedrożność lewego odcinka M2, perfuzja < 50% dorzecza tętnicy środkowej mózgu = mTICI 2a. (C) Dystalna niedrożność lewego M2, perfuzja > 50% dorzecza = mTICI 2b. Przykłady mTICI 0 i mTICI 3 – na ryc. 3.",
+     "en": "Figure 2 Angiographic runs during thrombectomy procedures performed at Imperial College Healthcare Trust. mTICI=modified thrombolysis in cerebral infarction; MCA=middle cerebral artery; arrows=area with a lack of contrast flow. (A) Left M1 occlusion with some degree of anterograde perfusion=mTICI 1. (B) Left M2 proximal occlusion with less than 50% of the affected MCA territory being perfused=mTICI 2a. (C) Left M2 distal occlusion with more than 50% of the affected MCA territory being perfused=mTICI 2b. Examples of mTICI 0 and mTICI 3 are shown in figure 3"
+    },
+    {
+     "t": "p",
+     "pl": "Całkowita rekanalizacja po pierwszym przejściu urządzenia (ryc. 3) to tzw. **efekt pierwszego przejścia** (ang. _first pass effect_), niezależny czynnik prognostyczny dobrego wyniku klinicznego (mRS 0–2: 61,3% przy efekcie pierwszego przejścia vs 35,3%; iloraz szans 1,7; 95% CI 1,10 do 2,70).",
+     "en": "Achieving complete recanalisation on the first pass of a thrombectomy device (as shown in figure 3) is referred to as the first pass effect, which is an independent predictor of good clinical outcome (modified Rankin score 0-2, 61.3% in first pass effect v 35.3%; odds ratio 1.7, 95% confidence interval 1.10 to 2.70)."
+    },
+    {
+     "t": "p",
+     "pl": "Ryc. 3 (w oryginale): pacjent z proksymalną niedrożnością lewego odcinka M1. (A) LVO w angio-TK. (B) Wstępna angiografia: mTICI 0 (brak przepływu za niedrożnością). (C) Cewnik aspiracyjny w miejscu niedrożności. (D) Reperfuzja po aspiracji: mTICI 3.",
+     "en": "Figure 3 Patient with proximal large vessel occlusion in left M1 vessel. mTICI=thrombolysis in cerebral infarction; ICA=internal carotid artery; Townes=angled anteroposterior view. (A) Appearance of large vessel occlusion on computed tomography angiography. (B) Initial angiographic run with mTICI score 0 (ie, no flow distal to the occlusion). (C) Placement of aspiration catheter (small ring that is the distal end of the catheter) at the site of vessel occlusion. (D) Reperfusion after aspiration with mTICI score 3"
+    },
+    {
+     "t": "p",
+     "pl": "U pacjentów zakwalifikowanych do trombektomii ośrodki różnią się tym, czy wykonują zabieg w znieczuleniu ogólnym czy w sedacji z zachowaną świadomością. Znieczulenie ogólne zapewnia unieruchomienie umożliwiające bezpieczny zabieg przy niewielkim opóźnieniu związanym z indukcją. W sedacji czas od drzwi do nakłucia pachwiny jest krótszy, ale pobudzenie pacjenta może utrudnić zabieg. Wstępne dane z metaanalizy HERMES i trzech jednoośrodkowych badań randomizowanych budziły obawę, że znieczulenie ogólne pogarsza wyniki (skorygowany wspólny iloraz szans 1,53; 95% CI 1,14 do 2,04; P = 0,004). Nowsza metaanaliza nowszych badań sugeruje, że przy niewielkiej wielkości efektu pacjenci operowani w znieczuleniu ogólnym osiągają lepsze wyniki funkcjonalne (mRS 0–2: iloraz szans 1,11; 95% CI 1,03 do 1,2; P = 0,007). Potrzeba dalszych badań, by ustalić przewagę jednej z metod. Przy decyzji o znieczuleniu ogólnym należy uwzględniać czynniki pacjenta.",
+     "en": "When patients are selected for thrombectomy, practice varies between centres about performing the procedure under general anaesthesia or with conscious sedation. General anaesthesia confers the advantages of immobilisation to enable safe endovascular intervention with short delays in the induction of patients. By contrast, with conscious sedation, patients have faster times from door to groin puncture, but with the possibility of patient agitation complicating the procedure. Initial meta-analysis data from the HERMES trials and three single centre, randomised controlled trials raised concern that general anaesthesia led to worse outcomes (adjusted common odds ratio 1.53, 95% confidence interval 1.14 to 2.04, P=0.004). Recent meta-analysis from newer trials has suggested that, with a small effect size, patients treated under general anaesthesia achieve better functional outcomes (modified Rankin score 0-2, odds ratio 1.11, 95% confidence interval 1.03 to 1.2, P=0.007). More work is needed to determine superiority. Patient factors should be considered when determining suitability for general anaesthesia."
+    },
+    {
+     "t": "p",
+     "pl": "Optymalne prowadzenie ciśnienia tętniczego wokół zabiegu jest ważne, bo w tkance zawału i półcienia autoregulacja mózgowa jest upośledzona. W retrospektywnej analizie 80 pacjentów z utrzymującą się LVO wahania i spadki ciśnienia przyczyniały się do utraty tkanki półcienia. W nadciśnieniu, jeśli pacjent otrzymuje trombolizę dożylną, NICE zaleca ciśnienie **poniżej 185 mm Hg (skurczowe) i 110 mm Hg (rozkurczowe)**, by zmniejszyć ryzyko ukrwotocznienia. Badanie randomizowane BP-TARGET z udziałem 324 pacjentów nie wykazało zmniejszenia częstości radiologicznego ukrwotocznienia przy intensywniejszym obniżaniu ciśnienia skurczowego do 100–120 mm Hg przez pierwsze 24–36 godzin po trombektomii. W wieloośrodkowym międzynarodowym badaniu randomizowanym ENCHANTED2-MT (821 pacjentów) **intensywne obniżanie ciśnienia skurczowego poniżej 120 mm Hg pogarszało wyniki funkcjonalne** w analizie przesunięcia mRS po 90 dniach (iloraz szans 1,37; 95% CI 1,07 do 1,76; P = 0,01).",
+     "en": "Optimal management of peri-procedural blood pressure is important because within infarcted and penumbral tissue, cerebral autoregulation is impaired. In persistent large vessel occlusion, a retrospective analysis of 80 patients showed that blood pressure fluctuations and drops in blood pressure contributed to penumbral tissue loss. In the case of hypertension, if patients receive intravenous thrombolysis, the National Institute for Health and Care Excellence recommend that blood pressure should be less than 185 mm Hg (systolic) and 110 mm Hg (diastolic) to reduce the risk of haemorrhagic transformation. The BP-TARGET randomised controlled trial including 324 patients failed to demonstrate a reduction in rates of radiological haemorrhagic transformation, with more intensive blood pressure lowering to 100-120 mm Hg systolic for the first 24-36 hours after thrombectomy. In ENCHANTED2-MT, a multicentre, international, randomised controlled trial of 821 patients, researchers showed that intensive management of systolic blood pressure below 120 mm Hg led to worsening functional outcomes on the shift analysis for modified Rankin score at 90 days (odds ratio 1.37, 95% confidence interval 1.07 to 1.76, P=0.01)."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Kwalifikacja pacjentów",
+   "en": "Patient selection"
+  },
+  {
+   "t": "p",
+   "pl": "Po upowszechnieniu MT na świecie opracowano ścieżki identyfikacji pacjentów z udarem i LVO, którzy się do niej kwalifikują. Pacjenci zgłaszają się albo do kompleksowych ośrodków udarowych wykonujących MT, albo do lokalnych (podstawowych) ośrodków udarowych, które kierują ich do najbliższego ośrodka kompleksowego. Kluczowy cel to szybka, równoległa ocena kliniczna i radiologiczna przez lekarzy udarowych i neuroradiologów interwencyjnych.",
+   "en": "After the adoption of MT globally, pathways have been developed to identify eligible patients with stroke who have large vessel occlusion. Patients either present to comprehensive stroke centres that are MT capable or to local primary stroke centres, which can refer to the nearest comprehensive stroke centre for definitive management. The key goal is rapid clinical and radiological assessment in tandem by stroke physicians and interventional neuroradiologists."
+  },
+  {
+   "t": "p",
+   "pl": "Dla lekarzy skala udarowa NIH (ang. _National Institutes of Health Stroke Scale_, NIHSS) to 11-kategoryjna skala służąca do rozpoznawania i monitorowania deficytów neurologicznych w zespołach udarowych. Na podstawie danych z badań HERMES protokoły MT kwalifikują pacjentów z co najmniej umiarkowanym udarem – **NIHSS ≥ 6**.",
+   "en": "For physicians, the National Institutes of Health Stroke Scale (NIHSS) is an 11-category rating scale developed to act as a framework for the identification and monitoring of neurological deficits seen with stroke syndromes. Based on data from the HERMES trials, MT protocols select patients with at least moderate strokes with an NIHSS score ≥6."
+  },
+  {
+   "t": "p",
+   "pl": "Gdy ustali się, że pacjent ma klinicznie istotny zespół udarowy, trzeba koniecznie określić jego samodzielność przed udarem. Badania HERMES wykluczały pacjentów niesamodzielnych przed udarem. Dlatego w Wielkiej Brytanii MT często zarezerwowana jest dla pacjentów z **mRS 0–2**.",
+   "en": "Once a patient has been determined to have a clinically significant clinical stroke syndrome, it is essential to clarify the pre-morbid level of independence. The HERMES trials excluded patients who were functionally dependent before their stroke. As such, in the UK, MT is often reserved for patients with a modified Rankin score between 0 and 2."
+  },
+  {
+   "t": "p",
+   "pl": "Następnie wykonuje się obrazowanie mózgu i naczyń – tomografię komputerową bez kontrastu (TK) i angio-TK – by wykazać LVO i ocenić rozległość wczesnych zmian niedokrwiennych. Dowody klasy 1a przemawiają za MT u pacjentów z proksymalną LVO obejmującą końcowy odcinek tętnicy szyjnej wewnętrznej i/lub proksymalny odcinek M1 tętnicy środkowej mózgu. MR CLEAN, EXTEND-IA i ESCAPE włączały dodatkowo pacjentów z niedrożnością M2. Rozległość wczesnych zmian niedokrwiennych określa skala **ASPECTS** (ang. _Alberta Stroke Programme Early CT Score_, ryc. 4). W badaniach HERMES wykluczano pacjentów z ASPECTS < 6, bo mieli rozległe wczesne zmiany niedokrwienne, co sugerowało mniejszą korzyść z MT.",
+   "en": "Subsequent brain and vascular imaging in the form of non-contrast computed tomography (CT) and CT angiography should be performed to identify a large vessel occlusion and the degree of established early ischaemic change. Class 1a evidence supports the use of MT in patients with a proximal large vessel occlusion involving the terminal internal carotid artery and/or the proximal M1 branch of the middle cerebral artery. MR CLEAN, EXTEND-IA, and ESCAPE did additionally include patients with M2 occlusions. The degree of early ischaemic change is defined by the ASPECTS (Alberta Stroke Protocol Early CT Score, figure 4). In the HERMES collaboration, patients with ASPECTS <6 were excluded because they had extensive early ischaemic change, suggesting less benefit to be gained from MT."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 4 (w oryginale): ASPECTS w TK bez kontrastu (program Rapid.AI). Dorzecze tętnicy środkowej mózgu dzieli się na **10 obszarów** – sześć korowych i cztery struktury istoty szarej głębokiej. Wczesne zmiany niedokrwienne ocenia się w jednostkach Hounsfielda, a za każdy zajęty obszar odejmuje się jeden punkt od 10.",
+   "en": "Figure 4 Demonstration of ASPECTS (Alberta Stroke Protocol Early Computed Tomography Score) on non-contrast computed tomography, in a patient presenting to Imperial College Healthcare Trust comprehensive stroke centre with images acquired from the Rapid.AI software package. The middle cerebral artery territory is divided into 10 regions, including six cortical and four deep grey matter structures. Hounsfield units are used to identify areas of early ischaemic change and one point is subtracted from the total score of 10 for each region affected"
+  },
+  {
+   "t": "p",
+   "pl": "Pacjenci z ostrym udarem niedokrwiennym spowodowanym LVO zgłaszający się we wczesnym oknie do 6 godzin od początku objawów kwalifikują się do MT (przykładowy schemat – ryc. 5), jeśli:",
+   "en": "Patients with acute ischaemic stroke caused by an large vessel occlusion presenting within the early window of 6 hours from stroke symptom onset are eligible for MT (see example flowchart in figure 5) if they:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "są samodzielni przed udarem (mRS 0–2);",
+    "mają co najmniej umiarkowany zespół udarowy (NIHSS ≥ 6);",
+    "nie mają rozległych obszarów wczesnego niedokrwienia w TK bez kontrastu (można np. przyjąć próg ASPECTS ≥ 5)."
+   ],
+   "en": [
+    "Are functionally independent at baseline (modified Rankin score of 0-2)",
+    "Have at least a moderate stroke syndrome (NIHSS ≥6)",
+    "Do not show extensive areas of early ischaemia on non-contrast CT (for example, a cut-off of ASPECTS ≥5 can be used)"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 5 (w oryginale): przykładowa ścieżka pacjenta z objawami ostrego udaru niedokrwiennego z LVO w standardowym oknie (0–6 godzin od początku objawów). Trombolizę dożylną (IVT) rozważa się zawsze, jeśli nie ma przeciwwskazań. Trombektomię wykonuje się w najbliższym kompleksowym ośrodku udarowym. Kryteria są przykładem kwalifikacji w Wielkiej Brytanii i mogą się różnić w innych krajach; ich rozszerzenia omówiono w dalszej części pracy (NCCT – TK bez kontrastu; CTA – angio-TK; FAST – twarz, ręka, mowa, czas).",
+   "en": "Figure 5 Example workflow of a patient presenting with symptoms consistent with acute ischaemic stroke secondary to large vessel occlusion (LVO) within the standard time windows (0-6 hours from symptom onset). Intravenous thrombolysis (IVT) is considered in all cases if no contraindications. Eventual thrombectomy will be offered in the nearest comprehensive stroke centre that is mechanical thrombectomy capable. These eligibility criteria are an example of how patients are selected in the UK but might vary worldwide; some of the expansions of these criteria are discussed throughout the present review. NIHSS=National Institutes of Health Stroke Scale; mRS=modified Rankin score; NCCT=non-contrast computed tomography; CTA=computed tomography angiography; ASPECT=Alberta Stroke Protocol Early Computed Tomography Score; FAST=face arm speech time"
+  },
+  {
+   "t": "h",
+   "pl": "Trombektomia w wydłużonym oknie czasowym (6–24 godziny)",
+   "en": "Mechanical thrombectomy for extended time windows (6-24 hours)"
+  },
+  {
+   "t": "p",
+   "pl": "Badania HERMES jasno pokazały znaczenie czasu i że wczesna interwencja daje lepsze wyniki. Po upływie 7 godzin i 20 minut od początku objawów szansa na samodzielność w ciągu trzech miesięcy była mniejsza. Tylko dwa z pięciu badań HERMES włączały pacjentów w późnym oknie (6–24 godziny od początku objawów lub od momentu, gdy pacjenta ostatnio widziano zdrowego – tj. bez objawów obecnego udaru lub w stanie wyjściowym). Wykluczano pacjentów z nieznanym czasem zachorowania i z udarem „przebudzeniowym” (ang. _wake-up stroke_), którzy stanowią do 20% przypadków ostrego udaru niedokrwiennego.",
+   "en": "The HERMES collaboration clearly defined the importance of the time clock and showed that early intervention led to more favourable outcomes. Beyond 7 hours and 20 minutes after symptom onset, patients were less likely to achieve functional independence within three months. Only two of the five HERMES trials included any patients presenting in the late window (defined as 6-24 hours from symptom onset or last known being well (ie, when the patient was last known to be without the signs and symptoms of the current stroke or at their baseline)). Patients with unclear symptom onset or those with wake-up syndromes, representing up to 20% of presentations of acute ischaemic stroke, were excluded."
+  },
+  {
+   "t": "p",
+   "pl": "Gdy dochodzi do LVO, najpierw ulegają zawałowi struktury głębokie zaopatrywane przez to dorzecze, pozbawione krążenia obocznego. Obszar tkanki mózgowej z nieodwracalnym uszkodzeniem niedokrwiennym to **rdzeń zawału** (ang. _ischaemic core_). Część dorzecza utrzymująca się dzięki krążeniu obocznemu (tj. drobnym naczyniom zaopatrującym niedokrwioną tkankę przepływem wstecznym) to **półcień niedokrwienny** (ang. _penumbra_) – obszar potencjalnie do uratowania, w którym niedokrwienie jest odwracalne, jeśli uzyska się reperfuzję. Pacjenci różnią się fenotypowo i w różnym tempie przechodzą do pełnego zawału. W jednym badaniu 25% pacjentów określanych jako „szybko postępujący” traciło 27 mln neuronów na minutę, a 55% „wolno postępujących” – 35 000 neuronów na minutę. Głównym czynnikiem wpływającym na wzrost zawału była jakość krążenia obocznego.",
+   "en": "When a large vessel occlusion occurs, deeper structures supplied by the vascular territory that lack collateral blood supply will infarct first. The areas of brain tissue with irreversible ischaemic damage are known as the ischaemic core. However, the part of the vascular territory surviving on collateral flow (ie, small vessels supplying ischaemic tissue through retrograde flow) is known as the ischaemic penumbra; this area of potentially salvageable brain tissue demonstrates reversible ischaemia if reperfusion is achieved. Patients can be phenotypically different and progress to complete infarction at different rates. In one study, 25% of patients termed as fast progressors lose 27 million neurons per minute, compared with 55% of patients termed as slow progressors who lose 35 000 neurons per minute. The quality of collateral flow was the predominant factor influencing infarct growth."
+  },
+  {
+   "t": "p",
+   "pl": "Zaawansowane techniki neuroobrazowania, takie jak rezonans magnetyczny (MR) i perfuzyjna TK, pozwalają ocenić wielkość rdzenia zawału i żywotnego półcienia. Dwa przełomowe badania pacjentów w późnych oknach to **DAWN** (n = 206) i **DEFUSE-3** (n = 182). DEFUSE-3 opierało kryteria włączenia na radiologicznej niezgodności (ang. _mismatch_) między rdzeniem a półcieniem. Włączano pacjentów zgłaszających się 6–16 godzin od momentu, gdy ostatnio widziano ich zdrowych (w tym z udarem przebudzeniowym), jeśli objętość rdzenia zawału wynosiła < 70 ml, a stosunek niezgodności między półcieniem a rdzeniem ≥ 1,8 (przykład – ryc. 6). W DAWN zastosowano inny model – niezgodność kliniczno-radiologiczną do 24 godzin: pacjenci mieli duży deficyt kliniczny, ale mały rdzeń zawału w zaawansowanym obrazowaniu. Deficyt kliniczny mierzony NIHSS służył jako zastępczy wskaźnik objętości półcienia. Oba badania wykazały, że przy użyciu zaawansowanego obrazowania ta starannie wybrana grupa późno zgłaszających się pacjentów ze znaczną niezgodnością rdzeń–półcień uzyskuje lepszą poprawę neurologiczną. Ograniczeniem badań było włączanie pacjentów z nieznanym czasem zachorowania lub udarem przebudzeniowym. Włączano ich na podstawie momentu, gdy ostatnio widziano ich zdrowych, ale objawy mogły się zacząć tuż przed przebudzeniem. Udar przebudzeniowy miało 50% pacjentów w DEFUSE-3 i 55% w DAWN.",
+   "en": "Advanced neuroimaging techniques such as magnetic resonance imaging (MRI) and CT perfusion can be used to evaluate the size of the ischaemic core and viable penumbra. The two landmark trials evaluating patients presenting in the late windows were the DAWN (n=206) and DEFUSE-3 (n=182) trials. The DEFUSE-3 trial incorporated radiological mismatch between core and penumbra to define its inclusion criteria. Patients presenting 6-16 hours from last known being well, inclusive of wake-up syndromes, were included if they had a core infarct volume <70 mL and a mismatch ratio between the core and penumbra of ≥1.8 (figure 6 shows an example). A different paradigm of a clinical radiological mismatch up to 24 hours was used in the DAWN trial. Patients had large clinical deficits but small ischaemic cores on advanced imaging. The clinical deficit, defined by NIHSS, was used as a surrogate marker for penumbra volume. Both trials showed that with the use of advanced imaging techniques, this carefully selected group of late presenters with a substantial core penumbra mismatch had improved functional neurological recovery. A limitation of these trials was inclusion of patients with unclear onset time or wake-up syndromes. Patients were included on the basis of their time last known well, but the true onset of stroke symptoms could have been shortly before waking. Fifty per cent of patients in DEFUSE-3 and 55% of patients in DAWN had a wake-up syndrome."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 6 (w oryginale): perfuzyjna TK i niezgodność radiologiczna (program Rapid.AI) u pacjenta w późnym oknie (6–24 godziny od początku objawów lub od momentu, gdy ostatnio widziano go zdrowego). W DAWN i DEFUSE-3 rdzeń zawału zdefiniowano jako objętość tkanki z przepływem krwi przez mózg (CBF) < 30%, a półcień – jako różnicę objętości między obszarem hipoperfuzji (tkanka, w której kontrast osiąga maksymalne zagęszczenie po > 6 sekundach, Tmax) a rdzeniem. Kluczowe wartości: objętość rdzenia (musi być < 70 ml), stosunek niezgodności (musi być > 1,8) i objętość półcienia/niezgodności (musi być > 15 ml).",
+   "en": "Figure 6 Computed tomography perfusion and radiological mismatch, acquired from the Rapid.AI software package, for a patient presenting to Imperial College Healthcare Trust in the late window (ie, 6-24 hours from symptom onset or last known being well). The DAWN and DEFUSE-3 trials defined core infarct as volume of brain tissue with cerebral blood flow (CBF) <30% (highlighted on the sequences on the left) and penumbra as the mismatch in volume between the hypoperfusion lesion (ie, the volume of brain tissue where it takes >6 seconds for the contrast bolus to reach maximal density (Tmax), seen on the sequences on the right). Key values at the bottom of the figure are the core infarct volume (which must be <70 mL), mismatch ratio (which must be >1.8), and penumbra or mismatch volume (which must be >15 mL)"
+  },
+  {
+   "t": "p",
+   "pl": "Większość pacjentów zgłaszających się w późnym oknie, którzy nie mają jeszcze dużego rdzenia zawału, to „wolno postępujący”, u których czas ma mniejsze znaczenie. Metaanaliza **AURORA** połączyła DAWN i DEFUSE-3 z danymi indywidualnymi pacjentów z badań HERMES zgłaszających się w późnym oknie. Dowody poziomu 1 w szeregu zaplanowanych podgrup wykazały wyraźną korzyść z MT. Główny zarzut wobec DAWN i DEFUSE-3 odparto, bo udary z obserwowanym początkiem w późnym oknie również odnosiły korzyść z MT (iloraz szans 2,78; 95% CI 1,22 do 6,31; P = 0,015). MT u starannie wybranych pacjentów w późnych oknach miała **NNT = 3** – korzyść podobną jak we wczesnych oknach.",
+   "en": "Most patients presenting in the late window who do not yet have large core infarction are slow progressors, and the impact of time is less relevant in this subgroup. The AURORA meta-analysis assimilated DAWN and DEFUSE-3 with individual patient data from the HERMES collaboration when patients presented in the late window. Level 1 evidence across a range of prespecified subgroups showed a clear benefit of MT. The main criticism of DAWN and DEFUSE-3 was countered as witnessed syndromes in the late window benefited from MT (odds ratio 2.78, 95% confidence interval 1.22 to 6.31, P=0.015). MT for highly selected patients in late windows had a number needed to treat of 3, a similar level of benefit to treatment in early windows."
+  },
+  {
+   "t": "more",
+   "title": "Kwalifikacja w późnym oknie bez zaawansowanego obrazowania",
+   "sum": "Badania późnego okna prowadzono w ośrodkach z perfuzyjną TK, której w Wielkiej Brytanii ma < 10% ośrodków (kryteria DAWN/DEFUSE-3 dałyby do 2,7% pacjentów więcej). W rejestrze SSNAP więcej pacjentów leczono w późnym oknie bez perfuzji niż z nią (668 vs 378), bez istotnej różnicy wyniku, z tendencją na korzyść perfuzji i mniejszym odsetkiem daremnej rekanalizacji. W kohorcie Nguyena (1604 pacjentów) wynik nie zależał od metody obrazowania (TK, perfuzja, MR), a 30% pacjentów leczonych „poza kryteriami DAWN/DEFUSE-3” było samodzielnych.\n\n**MR CLEAN-LATE** (500 pacjentów, 6–24 h, kwalifikacja według krążenia obocznego w angio-TK) wykazało korzyść z MT (OR 1,67), podobną jak w HERMES. Trwa RESILIENT-EXTEND (TK bez kontrastu i ASPECTS); w metaanalizie 6 rejestrów kwalifikacja bez perfuzji dawała podobny odsetek mRS 0–2 po 180 dniach, ale większą śmiertelność. Na razie dowody poziomu 1a nadal przemawiają za MR lub perfuzyjną TK w wydłużonym oknie.",
+   "min": 3,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Badania wydłużonego okna prowadzono w dobrze wyposażonych kompleksowych ośrodkach udarowych z dostępem do neuroradiologów i zaawansowanego obrazowania. W wielu częściach świata, także w Wielkiej Brytanii, dostęp do zaawansowanego obrazowania jest jednak ograniczony. Przegląd brytyjskich ośrodków udarowych „Getting It Right First Time” z 2019 r. wykazał, że mniej niż 10% ośrodków miało dostęp do perfuzyjnej TK, a przy kryteriach DAWN/DEFUSE-3 do trombektomii mogłoby się kwalifikować dodatkowo do 2,7% pacjentów z ostrym udarem niedokrwiennym. Analiza danych brytyjskiego rejestru SSNAP (Sentinel Stroke National Audit Programme) wykazała, że w późnym oknie więcej pacjentów leczono bez perfuzyjnej TK niż z nią (668 vs 378). Na razie nie wiadomo, czy pacjenci bez zaawansowanego obrazowania mają gorsze wyniki. W danych SSNAP nie było istotnej różnicy wyniku funkcjonalnego między obiema grupami, ale analiza przesunięcia wykazywała tendencję na korzyść pacjentów kwalifikowanych po perfuzyjnej TK. Iloraz szans daremnej rekanalizacji był mniejszy u pacjentów wybranych na podstawie perfuzyjnej TK. Z kolei wielonarodowe badanie kohortowe Nguyena i wsp. nie wykazało istotnej różnicy w wynikach mRS u 1604 pacjentów kwalifikowanych do trombektomii w późnym oknie na podstawie TK bez kontrastu, perfuzyjnej TK lub MR. Ponadto w retrospektywnej analizie 142 pacjentów niekwalifikujących się według kryteriów DAWN/DEFUSE-3, u których wykonano trombektomię „poza wskazaniami”, 30% osiągnęło samodzielność (więcej niż w grupach najlepszego leczenia zachowawczego w badaniach HERMES).",
+     "en": "Thrombectomy trials of the extended window have been conducted in resource rich, comprehensive stroke centres with access to neuroradiologists and advanced imaging techniques. However, in many parts of the world including the UK, there is limited access to advanced imaging. The “Getting It Right First Time” review in 2019 of stroke services in the UK showed that less than 10% of centres had access to CT perfusion and that up to an additional 2.7% of patients with acute ischaemic stroke could qualify for thrombectomy with the use of the DAWN/DEFUSE-3 criteria. In the UK, a review of Sentinel Stroke National Audit Programme (SSNAP) data showed that more patients were treated in the late window without CT perfusion than those who had CT perfusion (668 v 378). It is unclear at this stage whether patients fare worse without advanced imaging. The review of the SSNAP data showed that despite no significant difference in functional outcome between the two cohorts, the shift analysis did trend in favour of patients treated after CT perfusion. The odds ratio for futile recanalisation was lower in patients selected by CT perfusion. By contrast, a multinational cohort study by Nguyen et al showed no significant difference in modified Rankin score outcomes for 1604 patients selected in the late window for thrombectomy by non-contrast CT, CT perfusion, or MRI. Furthermore, data from a retrospective review looking at 142 patients ineligible for thrombectomy based on DAWN/DEFUSE-3 criteria who had so-called off-label thrombectomy still had a 30% rate of achieving functional independence (which was better than the outcomes for best medical treatment arms of the HERMES collaboration)."
+    },
+    {
+     "t": "p",
+     "pl": "Interpretacja perfuzyjnej TK bywa trudna, a potrzeba alternatyw dla zaawansowanego neuroobrazowania zapoczątkowała dwa kierunki badań. Badanie ESCAPE używało skali krążenia obocznego w angio-TK, porównując krążenie oboczne w dorzeczu niedrożnego naczynia z półkulą przeciwną. **MR CLEAN-LATE** to badanie randomizowane, w którym późno zgłaszających się pacjentów – w tym z udarem przebudzeniowym – z proksymalną LVO w krążeniu przednim (w tym M2) oceniano według stanu krążenia obocznego i losowo przydzielano do MT lub samego najlepszego leczenia zachowawczego. Wykluczano pacjentów bez krążenia obocznego i kwalifikujących się według kryteriów DAWN/DEFUSE-3. W tym wieloośrodkowym badaniu (500 pacjentów) leczenie wewnątrznaczyniowe poprawiało wynik mRS po 90 dniach (skorygowany wspólny iloraz szans 1,67; 95% CI 1,20 do 2,32). Efekt był podobny jak w pierwotnych badaniach HERMES i przemawia za kwalifikacją do MT bez zaawansowanego obrazowania.",
+     "en": "CT perfusion is not without interpretation challenges, and the need for alternatives to advanced neuroimaging techniques has prompted two avenues of research. The ESCAPE trial used CT angiography collateral score to grade the degree of collateral flow in the territory of vessel occlusion in comparison to the contralateral hemisphere. MR CLEAN-LATE is a randomised controlled trial that rated so-called late presenters, including those who had wake-up strokes with proximal, anterior circulation, large vessel occlusion (including M2) according to collateral flow status and randomised to either MT or best medical treatment alone. Patients with absent collaterals and those eligible based on DAWN/DEFUSE-3 criteria were excluded. This multicentre randomised controlled trial recruited 500 patients and those randomised to endovascular treatment arm showed an improvement in modified Rankin score at 90 days (adjusted common odds ratio 1.67, 95% confidence interval 1.20 to 2.32). This treatment effect was similar to that seen in the initial HERMES collaboration trials and supports the selection of patients for MT without advanced imaging techniques."
+    },
+    {
+     "t": "p",
+     "pl": "Drugie podejście bada trwające brazylijskie badanie RESILIENT-EXTEND. Używa ono skorygowanej o wiek zmodyfikowanej niezgodności klinicznej–ASPECTS opartej na TK bez kontrastu i samej ASPECTS, bez zaawansowanego obrazowania. W niedawnej metaanalizie sześciu rejestrów obserwacyjnych dotyczących uproszczonego obrazowania przy kwalifikacji do MT w wydłużonym oknie nie stwierdzono istotnej różnicy w odsetku pacjentów z mRS 0–2 po 180 dniach między kwalifikacją na podstawie TK bez kontrastu/angio-TK a zaawansowanej perfuzyjnej TK. Śmiertelność w grupie bez perfuzyjnej TK była jednak większa.",
+     "en": "The second approach being considered is demonstrated in the RESILIENT-EXTEND trial from Brazil, which is ongoing. The trial uses an age adjusted, modified clinical ASPECTS mismatch based on non-contrast CT and ASPECTS alone without the aid of advanced imaging techniques. In a recent meta-analysis of six observational registries covering simplified stroke imaging selection modality for MT in the extended time window, researchers found no significant difference in proportion of patients with modified Rankin score 0-2 at 180 days, based on selection by either non-contrast CT/CT angiography modality or advanced CT perfusion. However, mortality in the non-CT perfusion group was higher."
+    },
+    {
+     "t": "p",
+     "pl": "Obecnie dowody poziomu 1a nadal przemawiają za stosowaniem zaawansowanego obrazowania – MR lub perfuzyjnej TK – przy kwalifikacji pacjentów w wydłużonym oknie. Niedawna publikacja MR CLEAN-LATE i nadchodzące wyniki RESILIENT-EXTEND mogą jednak doprowadzić do dalszego poszerzenia kryteriów obrazowych.",
+     "en": "At present, level 1a evidence still supports the use of advanced imaging, MRI, or CT perfusion for the selection of patients in the extended time window. However, recent publication of the MR CLEAN-LATE trial and upcoming results from the RESILIENT-EXTEND trial might lead to further widening of these imaging selection criteria."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Trombektomia bez wcześniejszej trombolizy",
+   "en": "Direct mechanical thrombectomy"
+  },
+  {
+   "t": "p",
+   "pl": "Tromboliza dożylna jest standardem leczenia ostrego udaru niedokrwiennego, jeśli nie ma przeciwwskazań, i można ją podać **do 4,5 godziny** od początku objawów. Ma ona swoje ryzyka i korzyści, które trzeba rozważyć, zwłaszcza przed trombektomią. Wiąże się z ryzykiem objawowego krwawienia wewnątrzczaszkowego. Z drugiej strony proponowane korzyści trombolizy to zmiękczenie skrzepliny ułatwiające rekanalizację oraz możliwość rekanalizacji przy niepowodzeniu MT lub przy resztkowych zatorach dystalnych niedostępnych dla MT.",
+   "en": "Intravenous thrombolysis is the standard of care for patients with acute ischaemic stroke where there are no contraindications, and it can be delivered within 4.5 hours of symptom onset. Intravenous thrombolysis has its risks and benefits to consider especially when proceeding to thrombectomy. It has an associated risk of symptomatic intracranial haemorrhage. By contrast, there are proposed benefits of intravenous thrombolysis in terms of thrombus softening to aid recanalisation, and potential for recanalisation in cases of MT failure or residual distal emboli not amenable to MT."
+  },
+  {
+   "t": "p",
+   "pl": "Dotychczas przeprowadzono sześć badań randomizowanych o podobnym schemacie, porównujących samą MT z leczeniem pomostowym (trombolizą dożylną przed MT). Różniły się szczegółami, np. dawką alteplazy czy włączaniem niedrożności M2. Uważa się, że różnica efektu samej MT w porównaniu z leczeniem pomostowym jest niewielka. Dlatego poza MR CLEAN NO-IV badania miały schemat równoważności (ang. _non-inferiority_) z różnymi marginesami. Większość z nich nie osiągnęła progu równoważności, co odzwierciedlają zalecenia grupy ESO-ESMINT po metaanalizie tych sześciu badań na poziomie badań (2331 pacjentów). W porównaniu z leczeniem pomostowym iloraz szans dobrego wyniku przy samej MT wynosił 0,93 (95% CI 0,79 do 1,10; P = 0,38). Kryterium równoważności nie zostało spełnione przy maksymalnym klinicznie akceptowalnym marginesie 5,0%.",
+   "en": "To date, six randomised controlled trials of similar design have been conducted which compare direct MT with bridging intravenous thrombolysis. Minor differences such as the alteplase dose or inclusion of M2 occlusions existed. In direct MT, the effect size as compared with bridging intravenous thrombolysis is thought to be small. Thus, aside from MR CLEAN NO-IV, the trials opted for a non-inferiority trial design with varying margins for significance. Most of these trials did not reach the threshold for non-inferiority, which is reflected in the ESO-ESMINT group’s recommendations after they conducted a study level meta-analysis of these six trials, comprising 2331 patients. Compared with patients randomised to bridging treatment, the odds ratio for good outcome in patients randomised to MT alone was 0.93 (95% confidence interval 0.79 to 1.10, P=0.38). Non-inferiority criteria was not met, based on the maximum clinically acceptable non-inferiority margin of 5.0%."
+  },
+  {
+   "t": "more",
+   "title": "Modele przedszpitalnych ścieżek do trombektomii",
+   "sum": "„Drip and ship”: najbliższy ośrodek podstawowy (szybsza tromboliza, lepszy dobór pacjentów), potem transport do ośrodka kompleksowego. „Mothership”: od razu do ośrodka kompleksowego (łatwiejsza MT, ale przeciążenie i możliwe opóźnienie trombolizy). Metaanalizy (głównie badania obserwacyjne) sugerowały przewagę „mothership” i więcej objawowych krwawień przy „drip and ship” (OR 1,49).\n\nW randomizowanym RACECAT (Katalonia, 1401 pacjentów, skala RACE ≥ 5: PPV 42%, NPV 94% dla LVO) nie było różnicy w mRS 0–3 ani w śmiertelności po 90 dniach; „mothership” – mniej tromboliz (47,5% vs 60,4%), więcej trombektomii (48,8% vs 39,4%). Nowe modele: „drip and drive” (zespół jedzie do pacjenta), mobilny oddział udarowy z TK i bezpośredni transport do pracowni angiografii (Barcelona, 174 pacjentów: nakłucie pachwiny po 18 vs 42 min, mniejsza niepełnosprawność, OR 2,2).",
+   "min": 3,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Badania samej trombektomii rekrutowały zwykle pacjentów zgłaszających się bezpośrednio do kompleksowych ośrodków udarowych wykonujących MT. Większość ośrodków udarowych na świecie nie wykonuje jednak MT, więc konieczny jest transport wtórny. Doprowadziło to do powstania dwóch głównych modeli dostępu do trombektomii: „drip and ship” i „mothership”.",
+     "en": "The trials of direct thrombectomy generally recruited patients who presented directly to MT capable comprehensive stroke centres. However, most centres offering stroke services in the world are not MT capable, and therefore require a secondary transfer. This requirement has led to the development of two main models of access to thrombectomy: namely, the drip and ship model and the mothership model."
+    },
+    {
+     "t": "p",
+     "pl": "W modelu **„drip and ship”** pacjent z podejrzeniem udaru oceniony przez zespół przedszpitalny trafia do najbliższego podstawowego ośrodka udarowego. Po wykryciu LVO w tym ośrodku jest kierowany do najbliższego ośrodka kompleksowego. Trombolizę podaje się w ośrodku podstawowym, jeśli pacjent się kwalifikuje. Model ten zapewnia szybszy dostęp do trombolizy dożylnej i lepszy dobór pacjentów przewożonych do ośrodków kompleksowych.",
+     "en": "In the drip and ship model, patients assessed to have a suspected stroke by pre-hospital healthcare workers are taken to their nearest primary stroke centre. After identification of a large vessel occlusion at the primary stroke centre, patients are referred to the nearest comprehensive stroke centre. Thrombolytic treatment is offered at the primary stroke centre when eligible. This paradigm offers quicker access to intravenous thrombolysis and more refined patient selection for those transferred to comprehensive stroke centres."
+    },
+    {
+     "t": "p",
+     "pl": "W modelu **„mothership”** pacjent oceniony przedszpitalnie jako mający udar trafia bezpośrednio do kompleksowego ośrodka udarowego wykonującego MT. Choć dostęp do MT może być łatwiejszy, zwiększony napływ pacjentów może przeciążać ośrodki kompleksowe pacjentami bez udaru lub bez LVO. Może też opóźniać trombolizę dożylną, jeśli pacjent jedzie do dalszego ośrodka kompleksowego z pominięciem bliższego ośrodka podstawowego wykonującego trombolizę.",
+     "en": "In the mothership model, patients assessed to be having a stroke in the pre-hospital setting are sent directly to comprehensive stroke centres that are MT capable. Although these patients might receive easier access to MT, the increased patient flow could overburden comprehensive stroke centres with patients who have non-strokes or who do not have large vessel occlusions. There might also be delays to the use of intravenous thrombolysis if patients are transferred to comprehensive stroke centres that are further away while bypassing primary stroke centres that are thrombolysis capable."
+    },
+    {
+     "t": "p",
+     "pl": "Dwie główne metaanalizy tych ścieżek objęły kilka badań obserwacyjnych i jedno–dwa badania randomizowane. Obie wykazały, że model „mothership” daje większy odsetek samodzielności niż „drip and ship”, a pacjenci leczeni w modelu „drip and ship” częściej mieli objawowe krwawienie wewnątrzczaszkowe (iloraz szans 1,49; 95% CI 1,22 do 1,81). Wpływ geografii, różnorodność narzędzi przesiewowych i heterogeniczność badań ograniczały wiarygodność tych metaanaliz.",
+     "en": "The two major meta-analyses conducted on these pathways included several observational studies and between one and two randomised controlled trials. Both studies showed that the mothership paradigm had an improved rate of achieving functional independence compared with the drip and ship model, and patients treated under the drip and ship paradigm had higher rates of symptomatic intracranial haemorrhage (odds ratio 1.49, 95% confidence interval 1.22 to 1.81). The effect of geography, variety of pre-hospital screening tools used, and heterogeneity of the studies limited the robustness of findings from these meta-analyses."
+    },
+    {
+     "t": "p",
+     "pl": "Odpowiedzi na część tych pytań szukało badanie RACECAT przeprowadzone na pozamiejskich obszarach Katalonii. Włączono 1401 pacjentów na etapie przedszpitalnym na podstawie skali RACE. Wynik ≥ 5 miał dodatnią wartość predykcyjną 42% i ujemną wartość predykcyjną 94% dla LVO. Zespół przedszpitalny musiał przed randomizacją do modelu „drip and ship” lub „mothership” skonsultować się z neurologiem w ośrodku kompleksowym. Nie było istotnej różnicy w pierwszorzędowym punkcie końcowym (mRS 0–3 po 90 dniach) ani w śmiertelności po 90 dniach. Pacjenci kierowani w modelu „mothership” rzadziej otrzymywali trombolizę dożylną (47,5% vs 60,4%; iloraz szans 0,59; 95% CI 0,45 do 0,76) i częściej trombektomię (48,8% vs 39,4%; 1,13 do 1,89) niż w modelu „drip and ship”. Wskaźniki czasowe zarówno trombolizy (od drzwi do igły), jak i trombektomii (od drzwi do nakłucia pachwiny) były wyjątkowo dobre, co rodzi pytania o porównywalność tych danych z codzienną praktyką.",
+     "en": "The RACECAT trial conducted in a non-urban area of Catalonia looked to answer some of these queries. A total of 1401 patients were enrolled in the pre-hospital setting using the RACE tool. A score ≥5 had a positive predictive value of 42% for large vessel occlusion and negative predictive value of 94% for large vessel occlusion. In this trial, the pre-hospital crew had to discuss with the neurologist at the comprehensive stroke centre before randomisation to either drip and ship or mothership paradigms. No significant difference was seen in the primary outcome (modified Rankin score 0-3 at 90 days) or in mortality at 90 days. Patients triaged to the mothership model were less likely to receive intravenous thrombolysis (47.5% v 60.4%; odds ratio 0.59, 95% confidence interval 0.45 to 0.76) and were more likely to receive thrombectomy (48.8% v 39.4%; 1.13 to 1.89) than those triaged to the drip and ship model. The workflow metrics for both thrombolysis (door to needle) and thrombectomy (door to groin puncture) were particularly impressive and questions might be raised about the comparability of these data to the real world setting."
+    },
+    {
+     "t": "p",
+     "pl": "Testuje się nowsze ścieżki opieki, m.in.:",
+     "en": "Newer pathways of care are being trialled, including:"
+    },
+    {
+     "t": "ul",
+     "pl": [
+      "„Drip and drive”: zespół neurointerwencyjny przyjeżdża do podstawowego ośrodka udarowego, by wykonać MT.",
+      "Mobilny oddział udarowy: karetki z tomografem z możliwością angio-TK i personelem przeszkolonym w trombolizie dojeżdżają bezpośrednio do pacjenta.",
+      "Bezpośredni transport do pracowni angiografii: pacjenci z rozległymi objawami udaru trafiają do pracowni angiografii, gdzie wykonuje się TK z płaskim detektorem. Jednoośrodkowe badanie randomizowane (174 pacjentów, Barcelona) wykazało krótszy czas do nakłucia pachwiny niż przy zwykłej opiece (18 vs 42 minuty; P < 0,001) i mniejszą niepełnosprawność w porządkowej analizie przesunięcia mRS (iloraz szans 2,2; 95% CI 1,2 do 4,1; P = 0,009)."
+     ],
+     "en": [
+      "Drip and drive: the neuro-interventional team are taken to the primary stroke centre to conduct MT.",
+      "Mobile stroke unit: ambulances equipped with CT angiography capability and staff trained to give thrombolytic treatments travel directly to patients.",
+      "Direct transfer to angiography suite: patients with large stroke syndromes are transferred to the angiography suite where flat detector CT is performed. A single centre, randomised controlled trial of 174 patients in Barcelona showed reduced groin puncture times of direct to angiography suite compared with usual care (18 minutes v 42 minutes, P<0.001), with reduced disability on ordinal shift analysis of modified Rankin score (odds ratio 2.2, 95% confidence interval 1.2 to 4.1, P=0.009)."
+     ]
+    },
+    {
+     "t": "p",
+     "pl": "Potrzeba więcej międzynarodowych i wieloośrodkowych badań, by potwierdzić możliwość uogólnienia tych wyników, zwłaszcza na obszary miejskie.",
+     "en": "More international and multicentre trials are needed to confirm the generalisability of these findings, especially in urban areas."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Trombektomia w niedrożności tętnicy podstawnej",
+   "en": "Basilar thrombectomy"
+  },
+  {
+   "t": "p",
+   "pl": "Pięć przełomowych badań HERMES, które w 2015 r. zmieniły leczenie ostrego udaru niedokrwiennego, dotyczyło pacjentów z udarem w proksymalnym krążeniu przednim. Szacuje się jednak, że **ok. 20% udarów dotyczy krążenia tylnego**, zaopatrywanego głównie przez tętnicę podstawną. Udary spowodowane niedrożnością tętnicy podstawnej prowadzą do niesamodzielności lub zgonu w ok. **80%** przypadków.",
+   "en": "The landmark five trials from the HERMES collaboration that led to changes in acute ischaemic stroke care in 2015 focused on patients with stroke in the proximal anterior circulation. However, an estimated 20% of strokes affect the posterior circulation, where the predominant supply is the basilar artery. Strokes secondary to basilar artery occlusions lead to an estimated 80% rate of dependency or mortality."
+  },
+  {
+   "t": "p",
+   "pl": "Udary krążenia tylnego mają często mniej swoisty obraz i zmienny przebieg. Pacjenci mogą mieć wiele różnych objawów, m.in. zawroty głowy, jednostronny niedowład kończyn, dyzartrię i ataksję chodu, które są niedostatecznie reprezentowane w NIHSS. Grupa BATMAN opracowała skalę POST-NIHSS, by pomóc lekarzom rozpoznawać najbardziej obezwładniające objawy niedrożności tętnicy podstawnej.",
+   "en": "Posterior circulation strokes often present in a less specific manner with a fluctuating clinical course. In this patient cohort, patients can present with a myriad of symptoms and signs including dizziness, unilateral limb weakness, dysarthria, and gait ataxia that are under-represented in the NIHSS tool. The BATMAN collaboration has developed a POST-NIHSS score to help physicians identify the most disabling signs and symptoms of basilar artery occlusions."
+  },
+  {
+   "t": "p",
+   "pl": "Inna jest też ocena radiologiczna. Stworzono i zwalidowano skalę **pc-ASPECTS** (wczesna ocena TK w udarze krążenia tylnego, ryc. 7) do prognozowania w niedrożności tętnicy podstawnej. Korzystny wynik funkcjonalny obserwowano głównie u pacjentów z pc-ASPECTS ≥ 8. Ze względu na znaczenie kliniczne niedokrwienia pnia mózgu opracowano też alternatywną skalę – wskaźnik most–śródmózgowie (ang. _pons-midbrain index_, ryc. 8). Retrospektywna analiza 158 pacjentów z bazy BASICS wykazała, że u pacjentów w śpiączce wskaźnik < 3 wiązał się z mniejszą śmiertelnością niż rozleglejszy zawał pnia, ale nie korelował z wynikiem funkcjonalnym.",
+   "en": "The subsequent radiological assessment also differs. A posterior circulation, acute stroke prognosis early CT score (pc-ASPECTS, figure 7) was created and subsequently validated to prognosticate for basilar artery occlusions. Favourable functional outcome was predominantly seen in patients with pc-ASPECTS ≥8. Owing to the clinical importance of brainstem ischaemia, an alternative scoring system known as the pons-midbrain index (figure 8) has been developed. A retrospective analysis of 158 patients in the BASICS dataset showed that for comatose patients, a pons-midbrain index score <3 conferred a lower mortality than those with greater degrees of brainstem infarction; however, the pons-midbrain index score did not correlate with functional outcome."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 7 (w oryginale): pc-ASPECTS – osiem obszarów oceny (10 punktów). Za wczesne zmiany niedokrwienne w każdym ze wzgórz, każdej półkuli móżdżku i każdym płacie potylicznym odejmuje się 1 punkt, a za zmiany w moście i w śródmózgowiu – po 2 punkty. Na przykładzie udar tętnicy podstawnej z pc-ASPECTS 4 (−2 za most i −2 za śródmózgowie) w obrazowaniu dyfuzyjnym MR.",
+   "en": "Figure 7 Use of pc-ASPECTS (posterior circulation acute stroke prognosis early computed tomography scoring) to assess posterior circulation. There are eight areas of assessment. A point is lost for early ischaemic change in each of thalamic, cerebellar, and occipital lobes; and 2 points lost for pontine and midbrain changes. This image, from Imperial College shows Healthcare Trust, shows a basilar artery stroke with a pc-ASPECTS score of 4 (2 for pontine and 2 for midbrain changes). (A) Ischaemia in bilateral pons. (B) Ischaemia of right hemipons. (C) Ischaemia of right midbrain. (D) No ischaemia in thalamus or occipital lobes. In this assessment, pc-ASPECTS scoring was based on diffusion weighted imaging"
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 8 (w oryginale): wskaźnik most–śródmózgowie w obrazach źródłowych angio-TK (CTASI). Każdej połowie mostu i śródmózgowia przypisuje się 0 (brak hipodensji), 1 (< 50% hipodensji) lub 2 punkty (> 50% hipodensji), maksymalnie 8. Na przykładzie wynik 5 (2 prawa połowa mostu, 1 lewa połowa mostu, 1 prawa i 1 lewa połowa śródmózgowia); CTASI dobrze koreluje z obrazowaniem dyfuzyjnym MR.",
+   "en": "Figure 8 Use of pons-midbrain index on computed tomography angiogram source imaging (CTASI) of a basilar artery stroke managed at Imperial College Healthcare Trust. Scores of 0 (no hypoattenuation), 1 (<50% hypoattenuation), or 2 (>50% hypoattenuation) are attributed to each half of the pons and midbrain with a total score of 8. Images A and B show a pons-midbrain index score of 5 (2 right pons, 1 left pons, 1 right midbrain, 1 left midbrain). Image C highlights how closely CTASI can correlate to MRI (magnetic resonance imaging)-DWI (diffusion weighted imaging)"
+  },
+  {
+   "t": "p",
+   "pl": "Cztery badania randomizowane oceniały MT w niedrożności tętnicy podstawnej. Dwa pierwsze, BASICS i BEST, miały odpowiednio powolną rekrutację i wysoki odsetek przejść między grupami i nie wykazały istotnej poprawy pierwszorzędowego punktu końcowego (mRS 0–3 po 90 dniach). W BASICS bardzo wielu pacjentów w obu grupach otrzymało jednocześnie trombolizę dożylną, a analiza podgrup sugerowała możliwą korzyść z MT przy NIHSS > 10. Następnie opublikowano badania **ATTENTION** i **BAOCHE** z wynikami na korzyść MT. ATTENTION rekrutowało pacjentów z niedrożnością tętnicy podstawnej w oknie 0–12 godzin od początku objawów, a BAOCHE – późno zgłaszających się (6–24 godziny).",
+   "en": "Four randomised controlled trials have investigated the use of MT in basilar artery occlusions. The first two, BASICS and BEST, had slow recruitment and high crossover rates, respectively, and did not show significant improvements in achieving the primary outcome measure (modified Rankin score 0-3 at 90 days). The BASICS trial had very high rates of concurrent intravenous thrombolysis treatment in both arms, and subgroup analysis suggested a possible benefit of MT in those patients with NIHSS>10. Subsequently, ATTENTION and BAOCHE have been published with results in favour of MT. ATTENTION recruited patients with basilar artery occlusions within a symptom onset window of 0-12 hours. BAOCHE recruited late presenters with basilar artery occlusions (symptom onset window of 6-24 hours)."
+  },
+  {
+   "t": "p",
+   "pl": "Metaanaliza tych badań (tab. 2) wykazała u leczonych trombektomią w porównaniu z samym najlepszym leczeniem zachowawczym istotnie większy odsetek dobrego wyniku funkcjonalnego (mRS 0–3: ryzyko względne 1,54; 95% CI 1,16 do 2,06; P = 0,003) i samodzielności (mRS 0–2: ryzyko względne 1,69; 95% CI 1,05 do 2,71; P = 0,03). MT wiązała się z większym odsetkiem objawowego krwawienia wewnątrzczaszkowego (ryzyko względne 7,12; 95% CI 2,16 do 23,54; P = 0,001), ale **śmiertelność była istotnie mniejsza** w grupie interwencji (ryzyko względne 0,76; 95% CI 0,65 do 0,89; P < 0,001). Wyniki te rozwiały wątpliwości dotyczące MT w niedrożności tętnicy podstawnej i zmienią praktykę.",
+   "en": "A meta-analysis (table 2) of the randomised controlled trials showed significant improvement in the rates of individuals with a good functional outcome (modified Rankin score 0-3, relative risk 1.54, 95% confidence interval 1.16 to 2.06, P=0.003) and functional independence (modified Rankin score 0-2, relative risk 1.69, 95% confidence intervals 1.05 to 2.71, P=0.03) in those who were treated with thrombectomy when compared with best medical treatment alone. MT was associated with a higher level of symptomatic intracranial haemorrhage (relative risk 7.12, 95% confidence intervals 2.16 to 23.54, P=0.001), although the mortality rate was significantly lower in the intervention group (relative risk 0.76, 95% confidence intervals 0.65 to 0.89, P<0.001). The outcome of these data has successfully answered the uncertainties surrounding MT for basilar artery occlusions and will lead to change in practice."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 2. Najważniejsze cechy czterech badań randomizowanych trombektomii w niedrożności tętnicy podstawnej (metaanaliza Malik i wsp.)",
+   "head": [
+    "Cecha",
+    "BASICS",
+    "BEST",
+    "ATTENTION",
+    "BAOCHE"
+   ],
+   "rows": [
+    [
+     "Miejsce",
+     "międzynarodowe",
+     "Chiny",
+     "Chiny",
+     "Chiny"
+    ],
+    [
+     "Liczba ośrodków",
+     "23",
+     "28",
+     "48",
+     "36"
+    ],
+    [
+     "Czas trwania",
+     "8 lat",
+     "2 lata",
+     "2 lata",
+     "6 lat"
+    ],
+    [
+     "Obrazowanie",
+     "TK lub MR",
+     "TK lub MR",
+     "TK lub MR",
+     "TK lub MR"
+    ],
+    [
+     "Liczebność (uczestnicy)",
+     "300",
+     "131",
+     "507",
+     "217"
+    ],
+    [
+     "Wiek (lata)",
+     "18–85*",
+     "≥ 18",
+     "≥ 18",
+     "18–80"
+    ],
+    [
+     "Początek objawów",
+     "0–6 h",
+     "0–8 h",
+     "0–12 h",
+     "6–24 h"
+    ],
+    [
+     "mRS przed udarem",
+     "≤ 2",
+     "≤ 2",
+     "≤ 2",
+     "≤ 1"
+    ],
+    [
+     "Próg NIHSS",
+     "≥ 10†",
+     "≥ 6",
+     "≥ 10",
+     "≥ 10‡"
+    ],
+    [
+     "pc-ASPECTS",
+     "brak danych§",
+     "≥ 6¶",
+     "≥ 6**",
+     "≥ 6"
+    ],
+    [
+     "Skuteczna rekanalizacja (%)",
+     "72",
+     "71",
+     "91",
+     "88"
+    ],
+    [
+     "mRS 0–2 po 90 dniach – leczenie zachowawcze (%)",
+     "30",
+     "28",
+     "11",
+     "14"
+    ],
+    [
+     "mRS 0–2 po 90 dniach – MT (%)",
+     "35",
+     "33",
+     "33",
+     "39"
+    ],
+    [
+     "Objawowe krwawienie wewnątrzczaszkowe – MT (%)",
+     "4,5",
+     "8,0",
+     "5,0",
+     "8,8"
+    ],
+    [
+     "Zgony – MT (%)",
+     "38,3",
+     "33",
+     "36,7",
+     "30,9"
+    ]
+   ],
+   "note": "* Z powodu powolnej rekrutacji po 91 włączeniach przyjmowano też osoby > 85 lat. † Po analizie pośredniej dopuszczono NIHSS < 10 (powolna rekrutacja). ‡ Próg później obniżono do ≥ 6 (powolna rekrutacja). § pc-ASPECTS nie stosowano, ale wykluczano rozległe obustronne niedokrwienie pnia. ¶ Wykluczano też wskaźnik most–śródmózgowie ≥ 3. ** U osób > 80 lat pc-ASPECTS ≥ 8."
+  },
+  {
+   "t": "more",
+   "title": "Niedrożność tandemowa",
+   "sum": "Niedrożność tandemowa = wewnątrzczaszkowa LVO + niedrożność lub ciężkie zwężenie zewnątrzczaszkowej tętnicy szyjnej wewnętrznej (10–20% LVO; zwykle miażdżyca, rzadziej rozwarstwienie). Pilne stentowanie szyjne może leczyć przyczynę i ułatwić dostęp, ale wymaga silnego leczenia przeciwzakrzepowego (ryzyko ukrwotocznienia, zakrzepicy w stencie).\n\n75% ekspertów nie ma pewności, jak postępować. Metaanaliza Dufort (1373 pacjentów): interwencja szyjna – lepszy mRS po 90 dniach (OR 1,43); rejestr GSR-ET: dostęp wewnątrzczaszkowy najpierw – przepływ ok. 20 min szybciej; ETIS + TITAN (603 pacjentów, 341 stentowanych): więcej korzystnych wyników (OR 1,09) i reperfuzji (1,19) bez wzrostu objawowych krwawień, ale bez korzyści przy rozwarstwieniu. Trwają badania EASI-TOC i TITAN.",
+   "min": 3,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Niedrożność tandemowa (ang. _tandem occlusion_) to ostry udar niedokrwienny spowodowany wewnątrzczaszkową LVO z jednoczesną niedrożnością lub ciężkim zwężeniem zewnątrzczaszkowego odcinka tętnicy szyjnej wewnętrznej. Występuje w ok. 10–20% przypadków LVO. Zmiany tandemowe są zwykle wywołane miażdżycą tętnic szyjnych, rzadziej ostrym rozwarstwieniem. Bywają trudne – zależnie od czynników klinicznych, technicznych i anatomicznych, wpływających na decyzję, czy:",
+     "en": "Tandem occlusion refers to an acute ischaemic stroke secondary to an intracranial large vessel occlusion and concurrent extracranial internal carotid artery occlusion or severe stenosis. This occurs in about 10-20% of presentations of large vessel occlusion. Tandem lesions are typically caused by carotid artery disease and, less frequently, acute dissection. Tandem occlusions can be challenging cases, depending on the clinical, technical, and anatomical factors involved that affect decisions whether to:"
+    },
+    {
+     "t": "ul",
+     "pl": [
+      "zacząć od dostępu zewnątrzczaszkowego czy wewnątrzczaszkowego;",
+      "założyć stent do zewnątrzczaszkowego odcinka tętnicy szyjnej wewnętrznej i/lub wykonać przezskórną angioplastykę;",
+      "nie wykonywać pilnej interwencji na tętnicy szyjnej."
+     ],
+     "en": [
+      "Take an extracranial or intracranial approach first",
+      "Stent the extracranial internal carotid artery and/or perform percutaneous angioplasty",
+      "Not perform an acute carotid intervention"
+     ]
+    },
+    {
+     "t": "p",
+     "pl": "Pilne stentowanie zewnątrzczaszkowego odcinka tętnicy szyjnej wewnętrznej może nasilać rozpuszczanie skrzepliny wewnątrzczaszkowej, leczyć przyczynę udaru i zmniejszać częstość nawrotów. Wymaga jednak wczesnego włączenia silnego leczenia przeciwzakrzepowego, co zwiększa ryzyko ukrwotocznienia, zwłaszcza przy dużym rdzeniu zawału i po trombolizie dożylnej. Dodatkowe manewry interwencyjne niosą też ryzyko okołozabiegowe i ryzyko zakrzepicy w stencie. Z drugiej strony, by dotrzeć do wewnątrzczaszkowej LVO i wykonać MT, może być potrzebna antegradowa angioplastyka lub stentowanie tętnicy szyjnej umożliwiające przejście do krążenia wewnątrzczaszkowego.",
+     "en": "Acute stenting of the extracranial internal carotid artery can increase intracranial clot lysis, treat the cause of the stroke, and reduce the incidence of recurrence. Acute stenting requires early initiation of potent antithrombotic treatment and therefore carries increased potential risk of haemorrhagic transformation, particularly in those individuals with large core infarctions and those receiving intravenous thrombolysis. Additionally, potential periprocedural risks are associated with additional interventional manoeuvres and a risk of in-stent thrombosis. But to reach and perform mechanical thrombectomy of the target intracranial large vessel occlusion, antegrade carotid angioplasty or stenting might be needed to allow passage to the intracranial circulation."
+    },
+    {
+     "t": "p",
+     "pl": "Niedawna międzynarodowa ankieta wśród ekspertów udarowych pokazała tę niepewność – 75% respondentów deklarowało równowagę (brak przekonania) co do optymalnego postępowania w niedrożności tandemowej. Metaanaliza Dufort i wsp. (1373 pacjentów z niedrożnością tandemową) wykazała korzystny wynik mRS po 90 dniach (iloraz szans 1,43; 95% CI 1,07 do 1,91) przy interwencji w porównaniu z brakiem interwencji na tętnicy szyjnej. W niemieckim rejestrze GSR-ET dostęp wewnątrzczaszkowy jako pierwszy przywracał przepływ o ok. 20 minut szybciej, z przesunięciem w stronę dobrych wyników.",
+     "en": "A recent international survey of stroke experts highlighted this treatment uncertainty with equipoise in the optimal management of tandem occlusions reported in 75% of respondents. A meta-analysis by Dufort et al of 1373 patients with tandem occlusions demonstrated a favourable modified Rankin score outcome at 90 days (odds ratio 1.43, 95% confidence interval 1.07 to 1.91) with intervention compared with no carotid intervention. In a German registry (GSR-ET), the intracranial approach was found to result in quicker flow restoration by about 20 minutes with a shift towards good outcomes."
+    },
+    {
+     "t": "p",
+     "pl": "Ponadto połączona analiza francuskiego prospektywnego wieloośrodkowego rejestru obserwacyjnego ETIS (ang. _Endovascular Treatment in Ischaemic Stroke_) i międzynarodowego rejestru TITAN (ang. _Thrombectomy in Tandem Lesions_) objęła 603 pacjentów z niedrożnością tandemową. 341 z nich leczono pilnym stentowaniem zewnątrzczaszkowego odcinka tętnicy szyjnej wewnętrznej; mieli oni większą szansę na korzystny wynik (iloraz szans 1,09; 95% CI 1,01 do 1,19; P = 0,04) i skuteczną reperfuzję (1,19; 1,11 do 1,27; P < 0,001). Mimo większego odsetka jakiegokolwiek krwawienia wewnątrzczaszkowego w grupie stentowania objawowe krwawienie wewnątrzczaszkowe i krwiak miąższowy typu 2 nie różniły się istotnie. Korzyści klinicznej po 90 dniach ze stentowania nie stwierdzono w niedrożności tandemowej spowodowanej rozwarstwieniem.",
+     "en": "Furthermore, pooled analysis from the French, prospective, multicentre observational ETIS (Endovascular Treatment in Ischaemic Stroke) and the international TITAN (Thrombectomy in Tandem Lesions) registries included 603 patients with tandem occlusions. Three hundred and forty one of these patients were treated with acute stenting of the extracranial internal carotid artery and had higher odds of favourable outcome (odds ratio 1.09, 95% confidence interval 1.01 to 1.19, P=0.04) and successful reperfusion (1.19, 1.11 to 1.27, P<0.001). Despite higher rates of any intracranial haemorrhage in the stenting group, symptomatic intracranial haemorrhage, and parenchymal haematoma type 2 were not significantly different. The clinical benefit shown at 90 days from extracranial, internal carotid artery stenting was not found in tandem occlusion secondary to dissection."
+    },
+    {
+     "t": "p",
+     "pl": "Obecne dane obserwacyjne sugerują, że pilne stentowanie zewnątrzczaszkowego odcinka tętnicy szyjnej wewnętrznej w niedrożności tandemowej daje korzystne wyniki funkcjonalne bez istotnego wzrostu objawowego krwawienia wewnątrzczaszkowego czy powikłań okołozabiegowych. Trzeba jednak uwzględnić czynniki pacjenta, zwłaszcza objętość rdzenia zawału, anatomię i hemodynamikę, drożność koła tętniczego Willisa i przyczynę. Trwają dwa badania randomizowane dotyczące niedrożności tandemowej (EASI-TOC i TITAN), które wkrótce dadzą bardziej rozstrzygające odpowiedzi.",
+     "en": "The current observational data suggest that acute stenting of the extracranial internal carotid artery in tandem occlusions results in favourable functional outcomes without substantial increase in symptomatic intracranial haemorrhage or periprocedural complications. But specific patient factors must be considered, particularly core infarct volume, anatomy and haemodynamics, patency of the circle of Willis, and underlying causes. Two randomised controlled trials evaluating the management of tandem occlusions are currently in progress (Tandem Occlusion Trial (EASI-TOC) and the TITAN trial), which will provide more definitive answers soon."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Trombektomia przy dużym rdzeniu zawału",
+   "en": "Large core thrombectomy"
+  },
+  {
+   "t": "p",
+   "pl": "Do niedawna zakładano, że szansa na samodzielność po MT jest mniejsza u pacjentów z niską wyjściową ASPECTS, z powodu większego obszaru dokonanego zawału. Wiąże się to też z większym ryzykiem ukrwotocznienia. Pacjenci ci częściej mają powikłania poudarowe, dłużej przebywają w szpitalu i mają większą śmiertelność. **RESCUE-Japan LIMIT** było pierwszym opublikowanym badaniem randomizowanym z dużym rdzeniem zawału – przydzielono w nim 203 pacjentów z ASPECTS 3–5 do MT lub najlepszego leczenia zachowawczego. Mimo częstszego jakiegokolwiek krwawienia wewnątrzczaszkowego w grupie trombektomii (58% vs 31,4%; P < 0,001) pierwszorzędowy punkt końcowy (samodzielne chodzenie, mRS 0–3 po 90 dniach) osiągnęło 31% leczonych trombektomią wobec 12,7% otrzymujących najlepsze leczenie zachowawcze (ryzyko względne 2,43; 95% CI 1,35 do 4,37).",
+   "en": "The likelihood of achieving functional independence after mechanical thrombectomy has until recently been presumed to be lower in patients with a low ASPECTS at baseline, given the larger area of established tissue infarction. There are also associated higher risks of haemorrhagic transformation. These patients develop an increased frequency of post-stroke complications, have prolonged periods of hospital admission, and have higher mortality rates. RESCUE-Japan LIMIT was the first large core randomised controlled trial to publish and randomised 203 patients between mechanical thrombectomy and best medical treatment for patients who had an ASPECTS between 3 and 5. Despite higher rates of any intracranial haemorrhage in the thrombectomy arm (58% v 31.4%, P<0.001), 31% of patients who received thrombectomy still achieved the primary outcome (ambulatory independence, modified Rankin score 0-3 at 90 days) versus 12.7% who received best medical treatment (relative risk 2.43, 95% confidence interval 1.35 to 4.37)."
+  },
+  {
+   "t": "p",
+   "pl": "Badania **SELECT-2** i **ANGEL-ASPECTS** zakończono przedwcześnie po publikacji RESCUE-Japan LIMIT. Wykazały one, że leczenie wewnątrznaczyniowe przy dużym rdzeniu zawału (ASPECTS 3–5) poprawia wyniki funkcjonalne mierzone pierwszorzędowym punktem końcowym – przesunięciem mRS po 90 dniach (poprawa o 1 punkt). Drugorzędowe punkty końcowe obu badań również wykazały istotnie większy odsetek samodzielności (mRS 0–2). Choć kryteria rdzenia opierały się na ASPECTS w TK bez kontrastu, wyniki często potwierdzano zaawansowanym obrazowaniem – 85% pacjentów w RESCUE-Japan LIMIT miało ASPECTS w MR, a 98% w SELECT-2 perfuzyjną TK. Dzięki tym trzem badaniom trombektomia przy dużym rdzeniu zawału u wybranych pacjentów weszła do najnowszych brytyjskich krajowych wytycznych klinicznych dotyczących udaru.",
+   "en": "The SELECT-2 and ANGEL-ASPECTS trials terminated early after the publication of RESCUE-Japan LIMIT, and showed that endovascular treatment in large core infarction (ASPECTS 3-5) had improved functional outcomes as defined by a primary outcome of modified Rankin score shift at 90 days (1 point improvement). Secondary outcomes for both randomised controlled trials also showed significantly improved rates of achieving functional independence (modified Rankin score 0-2). While the core criteria was based on non-contrast CT ASPECTS, there were high rates of advanced imaging to validate the findings, with 85% of patients in RESCUE-Japan LIMIT having MRI-ASPECTS and 98% of SELECT-2 patients having CT perfusion. As a result of these three trials, large core thrombectomy in selected patients has now been incorporated into the latest Stroke National Clinical Guidelines."
+  },
+  {
+   "t": "more",
+   "title": "Kierunki na przyszłość: lekki udar, niedrożność średnich naczyń, niesamodzielność przed udarem",
+   "sum": "Nierozwiązane: najlepsza ścieżka przedszpitalna. **Lekki udar (NIHSS 0–5) z LVO**: brak dowodów 1a; MT bezpieczna i wykonalna, ale w kohorcie 301 pacjentów bez przewagi (mRS 0–1), a w rejestrze szwajcarskim (312) większa śmiertelność po MT (9,3% vs 2,8%; P = 0,06); trwają MOSTE i ENDOLOW.\n\n**Niedrożność średnich naczyń** (M2/M3, A2/A3, P2/P3; 25–40% udarów): obiecujące rejestry, zwłaszcza M2; trwają ESCAPE-MeVO i DISTAL. **Niesamodzielność przed udarem (mRS 3–5)**: w 6 badaniach obserwacyjnych (591 pacjentów) gorsze wyniki i większa śmiertelność, ale część pacjentów dobrze wracała do zdrowia – potrzebne badania randomizowane i nowa definicja „dobrego wyniku”.",
+   "min": 3,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Nadal nie wiadomo, która ścieżka przedszpitalna najlepiej zapewnia szybki dostęp do MT zarówno w miastach, jak i poza nimi. Pozostaje też kilka pytań o stosowanie trombektomii w szerszej populacji pacjentów. Niektóre ważne obszary trwających badań podsumowano poniżej.",
+     "en": "It is still unclear which is the optimal pre-hospital pathway to enable fast access to MT in both urban and non-urban areas. Several unanswered questions remain about the use of thrombectomy in a wider patient population. Some of the important areas of ongoing research are summarised below."
+    },
+    {
+     "t": "h3",
+     "pl": "Lekki udar / niski wynik NIHSS",
+     "en": "Mild stroke/low NIHSS"
+    },
+    {
+     "t": "p",
+     "pl": "Wynik NIHSS 6 ma dużą dodatnią wartość predykcyjną dla niedrożności jakiegokolwiek naczynia. Trzy z pięciu badań HERMES wykluczały pacjentów z lekkim udarem. Pacjenci mogą jednak mieć niewielkie objawy udaru (NIHSS 0–5) mimo LVO. Mają oni dobre krążenie oboczne, ale grozi im wczesne pogorszenie neurologiczne, jeśli krążenie oboczne zawiedzie. Brak danych poziomu 1a przemawiających za MT w lekkim udarze (NIHSS 0–5). Przegląd systematyczny i metaanaliza badań obserwacyjnych i retrospektywnych wykazały, że MT w lekkim ostrym udarze niedokrwiennym jest bezpieczna i wykonalna. Co do przewagi – wieloośrodkowe badanie kohortowe 301 pacjentów nie wykazało różnicy w samodzielności (mRS 0–1 po 90 dniach) między leczonymi MT a najlepszym leczeniem zachowawczym. Retrospektywna analiza 312 pacjentów ze szwajcarskiego rejestru potwierdziła te wyniki i wykazała większą śmiertelność w grupie MT (9,3% vs 2,8%; P = 0,06). Obecnie trwają dwa badania randomizowane (MOSTE i ENDOLOW), które mają rozstrzygnąć kwestię MT w lekkim udarze.",
+     "en": "An NIHSS score of 6 has been shown to have a high positive predictive value for any vessel occlusion. Three of five HERMES trials excluded patients with mild strokes. However, patients can have minor stroke syndromes (defined by NIHSS 0-5) in the presence of an large vessel occlusion. These patients have good collateralisation but are at risk of early neurological deterioration if the collaterals fail. No level 1a data support the use of MT in minor stroke (defined by NIHSS 0-5). A systematic review and meta-analysis showed the safety and feasibility of MT in minor acute ischaemic stroke across a series of observational and retrospective studies. With respect to superiority, a multicentre cohort study of 301 patients indicated no difference in functional independence outcome (modified Rankin score 0-1 at 90 days) between those patients treated with MT and best medical treatment. A retrospective analysis of 312 patients in the Swiss Registry confirmed these findings and demonstrated a higher mortality in the MT group (9.3% v 2.8%; P=0.06). Currently, two randomised controlled trials are in progress (MOSTE and ENDOLOW), which aim to provide a definitive answer to MT in minor stroke."
+    },
+    {
+     "t": "h3",
+     "pl": "Niedrożność średnich naczyń",
+     "en": "Medium vessel occlusion"
+    },
+    {
+     "t": "p",
+     "pl": "Niedrożność średnich naczyń (ang. _medium vessel occlusion_) dotyczy bardziej dystalnych gałęzi krążenia wewnątrzczaszkowego: M2/M3 tętnicy środkowej mózgu, A2/A3 tętnicy przedniej mózgu i P2/P3 tętnicy tylnej mózgu. W pierwotnych badaniach HERMES pacjentów tych w większości wykluczano. Odpowiadają za 25–40% ostrych udarów niedokrwiennych i mogłyby odnieść korzyść z MT. Dane obserwacyjne z rejestrów są obiecujące, zwłaszcza dla odcinka M2. Trwające badania randomizowane w tym obszarze to ESCAPE-MeVO i DISTAL.",
+     "en": "Medium vessel occlusion refers to occlusions of the more distal branches of the intracranial circulation, namely, M2/3 of the middle cerebral artery, A2/3 of the anterior cerebral artery, and P2/3 of the posterior cerebral artery. These occlusions were largely excluded from the initial HERMES trials. They account for 25-40% of acute ischaemic strokes and could benefit from MT. Observational data from registries show promising results in medium vessel occlusions, especially in relation to the M2 segment. Ongoing randomised controlled trials investigating this area include ESCAPE-MeVO and DISTAL."
+    },
+    {
+     "t": "h3",
+     "pl": "Duża niesamodzielność przed udarem",
+     "en": "High pre-morbid dependency"
+    },
+    {
+     "t": "p",
+     "pl": "Niektóre ośrodki badają korzyść z MT u pacjentów z umiarkowaną do ciężkiej niepełnosprawnością przed udarem (mRS 3–5). Są to zarówno osoby chodzące samodzielnie, ale potrzebujące pomocy w niektórych czynnościach, jak i leżące i całkowicie zależne. Przegląd systematyczny i metaanaliza sześciu badań obserwacyjnych (591 pacjentów niesamodzielnych przed udarem) wykazały częstszy niekorzystny wynik kliniczny i większą śmiertelność po leczeniu wewnątrznaczyniowym niż u osób bez wcześniejszej niepełnosprawności. Znaczna część tych pacjentów dobrze jednak powracała do zdrowia po leczeniu, co wskazuje na możliwą korzyść u wybranych osób. Potrzeba więcej danych z badań randomizowanych, a badacze powinni przemyśleć, co oznacza „dobry wynik”. Pierwszorzędowym punktem końcowym pierwotnych badań trombektomii był powrót do samodzielności, który nie ma znaczenia w tej grupie pacjentów niesamodzielnych.",
+     "en": "Some centres are investigating the benefit of mechanical thrombectomy in patients with moderate to severe disability before stroke (with modified Rankin score scores of 3-5). These patients range from those who are able to independently ambulate but require assistance with some activities, to those who are bedbound and completely dependent. A systematic review and meta-analysis of six observational studies including 591 patients with pre-stroke dependency found a higher rate of unfavourable clinical outcome and a higher mortality rate when undergoing endovascular treatment than in those with no previous disability. However, a substantial proportion of these patients recovered well after treatment, indicating possible benefit in selected patients. More data from randomised controlled trials are needed, and investigators should reconsider what constitutes a so-called good outcome. The primary outcome for the original thrombectomy trial was a return to functional independence, which is not relevant in this cohort of patients with functional dependency."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Wytyczne",
+   "en": "Guidelines"
+  },
+  {
+   "t": "p",
+   "pl": "Tabela 3 porównuje trzy najważniejsze wytyczne: dla Wielkiej Brytanii i Irlandii (National Clinical Guideline for Stroke), Ameryki Północnej (American Heart Association, AHA) i Europy (European Stroke Organisation / European Society of Minimally Invasive Neurological Therapy, ESO/ESMINT). Wytyczne są zgodne w zaleceniach dotyczących trombektomii we wczesnym i późnym oknie. Wszystkie trzy zalecają leczenie pomostowe trombolizą dożylną. American Stroke Association zaleca rozważenie MT u pacjentów z mRS przed udarem 0–1, brytyjskie wytyczne rozszerzają to na mRS 0–2, a ESO skupia się na parametrach radiologicznych. American Stroke Association podaje osobne zalecenia dla niedrożności dużych i średnich naczyń. Wszystkie trzy odnoszą się do rodzaju urządzenia i techniki usuwania skrzepliny. Wytyczne brytyjskie odchodzą od zaawansowanego obrazowania poza bardzo późnym oknem (12–24 godziny), a AHA i ESO podają alternatywy dla zaawansowanego obrazowania i optymalne wartości docelowe ciśnienia tętniczego wokół zabiegu. ESO uwzględnia ścieżki przedszpitalne w trombektomii, ale nie zaleca konkretnej strategii.",
+   "en": "Table 3 compares the three prominent guidelines for UK and Ireland (National Clinical Guideline for Stroke), North America (American Heart Association), and Europe (European Stroke Organisation/European Society of Minimally Invasive Neurological Therapy). The guidelines are concordant with their recommendations for the use of thrombectomy in the early and late windows. Bridging treatment with intravenous thrombolysis is recommended by all three. While the American Stroke Association recommends consideration of MT in patients with a pre-stroke modified Rankin score of 0-1, the National Clinical Guideline for Stroke extends this for a modified Rankin score of 0-2 and the European Stroke Organisation focuses on the radiological parameters. The American Stroke Association provides two separate recommendations for large vessel occlusions and medium vessel occlusions. All three sets of guideiness refer to the type of device and clot extraction technique used. While the National Clinical Guideline for Stroke moves away from advanced imaging except for in the very late windows (12-24 hours), the American Heart Association and European Stroke Organisation offer alternative strategies to advanced imaging and the optimal targets for peri-procedural hypertension management. The European Stroke Organisation considers pre-hospital pathways in thrombectomy but does not recommend one particular strategy."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 3. Najważniejsze zalecenia dotyczące trombektomii mechanicznej w trzech wytycznych",
+   "head": [
+    "Zagadnienie",
+    "Wielka Brytania i Irlandia (National Clinical Guideline for Stroke)",
+    "Ameryka Północna (AHA)",
+    "Europa (ESO/ESMINT)"
+   ],
+   "rows": [
+    [
+     "Leczenie do 6 h od początku objawów",
+     "zaleca",
+     "zaleca",
+     "zaleca"
+    ],
+    [
+     "Leczenie 6–24 h od początku objawów",
+     "zaleca, z zaawansowanym obrazowaniem w oknie 12–24 h",
+     "zaleca, z zaawansowanym obrazowaniem",
+     "zaleca, z zaawansowanym obrazowaniem lub skalą krążenia obocznego w angio-TK do 12 h"
+    ],
+    [
+     "Leczenie pomostowe trombolizą we wczesnym oknie",
+     "zaleca",
+     "zaleca",
+     "zaleca"
+    ],
+    [
+     "Parametry kliniczne",
+     "NIHSS > 5 i mRS 0–2; ASPECTS > 2 w oknie 0–12 h, z zaawansowanym obrazowaniem w 12–24 h",
+     "NIHSS > 5 i mRS 0–1; ASPECTS > 5",
+     "ASPECTS > 5"
+    ],
+    [
+     "Niedrożności, w których zaleca się MT",
+     "proksymalne krążenie przednie, tętnica podstawna i kręgowa",
+     "proksymalne krążenie przednie oraz M2/M3 do 6 h",
+     "nie wspomniano"
+    ],
+    [
+     "Alternatywy dla zaawansowanego obrazowania",
+     "nie wspomniano",
+     "rozważyć stan krążenia obocznego do 12 h",
+     "rozważyć stan krążenia obocznego do 12 h"
+    ],
+    [
+     "Nadciśnienie wokół zabiegu",
+     "nie wspomniano",
+     "utrzymywać < 185/110 mm Hg, także bez trombolizy",
+     "utrzymywać < 180/105 mm Hg"
+    ],
+    [
+     "Przedszpitalna identyfikacja LVO",
+     "odwołuje się do zwalidowanych narzędzi (np. FAST/ROSIER)",
+     "nie wspomniano",
+     "nie preferuje ani „drip and ship”, ani „mothership”"
+    ],
+    [
+     "Tromboaspiracja czy stent wyjmowany",
+     "można stosować obie",
+     "tromboaspiracja zalecana jako nie gorsza od stentów wyjmowanych",
+     "nie zaleca samej tromboaspiracji"
+    ]
+   ],
+   "note": "NIHSS – skala udarowa NIH; ASPECTS – skala wczesnych zmian w TK; FAST – twarz, ręka, mowa, czas; ROSIER – rozpoznawanie udaru na izbie przyjęć; TK – tomografia komputerowa."
+  },
+  {
+   "t": "h",
+   "pl": "Wnioski",
+   "en": "Conclusion"
+  },
+  {
+   "t": "p",
+   "pl": "Medycyna udarowa rozwinęła się szybko w ciągu ostatnich 30 lat, czego najlepszym przykładem jest ogromna zmiana, jaką trombektomia mechaniczna wniosła w życie pacjentów. Na początku XXI wieku chodziło o udowodnienie, że trombektomia jest bezpieczna i wykonalna. Badania HERMES potwierdziły jej przewagę i zasadność w ściśle wybranej grupie pacjentów. W ciągu ostatnich siedmiu lat znacznie rozszerzyliśmy pierwotne kryteria kwalifikacji. W miarę rozwoju technologii, infrastruktury i wiedzy najpilniejszym priorytetem jest teraz równy dostęp do tego przełomowego leczenia dla wszystkich odpowiednich pacjentów.",
+   "en": "Stroke medicine has evolved rapidly in the past 30 years, epitomised by the considerable difference that mechanical thrombectomy has made to the lives of patients. In the early 2000s, the emphasis was on proving that thrombectomy was safe and possible. The HERMES collaboration justified its superiority and use in a tightly selected cohort of patients. In the past seven years, we have come a long way in expanding the initial selection criteria. As our technology, infrastructure, and understanding improves, the most pressing priority now is equal access for all appropriate patients, for this ground breaking treatment."
+  },
+  {
+   "t": "h3",
+   "pl": "Pytania na przyszłość",
+   "en": "Questions for future research"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Czy MT jest skuteczniejsza od najlepszego leczenia zachowawczego u pacjentów z lekkim udarem (NIHSS < 6)?",
+    "Czy MT jest skuteczniejsza od najlepszego leczenia zachowawczego u pacjentów z pierwotną lub wtórną niedrożnością średnich naczyń?",
+    "Czy MT jest skuteczna u pacjentów z umiarkowaną do ciężkiej niepełnosprawnością przed udarem?",
+    "Jakie postępowanie jest najskuteczniejsze w niedrożności tandemowej?"
+   ],
+   "en": [
+    "Is mechanical thrombectomy effective in comparison to best medical treatment in patients presenting with minor stroke syndromes (National Institutes of Health Stroke Scale <6)?",
+    "Is mechanical thrombectomy effective in comparison to best medical treatment in patients identified to have either primary or secondary medium vessel occlusion?",
+    "Is mechanical thrombectomy effective in patients who have moderate to severe disability before stroke?",
+    "What are the most effective interventions for patients presenting with tandem occlusions?"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Udział pacjentów: przy tworzeniu tego artykułu nie pytano pacjentów o opinię.",
+   "en": "No patients were asked for input in the creation of this article."
+  }
+ ],
+ "keyPoints": [
+  "HERMES (5 badań, 2015, > 1200 pacjentów): MT + tromboliza vs sama tromboliza w LVO krążenia przedniego – mRS 0–2 u 46% vs 26,5% (OR 2,49); NNT 2,6 dla poprawy o 1 punkt mRS; korzyść w każdym wieku i bez trombolizy.",
+  "Kwalifikacja we wczesnym oknie (0–6 h): LVO (ICA, M1), mRS przed udarem 0–2, NIHSS ≥ 6, bez rozległego niedokrwienia (np. ASPECTS ≥ 5); tromboliza dożylna do 4,5 h, jeśli brak przeciwwskazań.",
+  "Okno 6–24 h: DAWN (niezgodność klinika–obraz) i DEFUSE-3 (6–16 h; rdzeń < 70 ml, stosunek niezgodności ≥ 1,8) – korzyść u wybranych pacjentów; AURORA: NNT 3, także w udarze przebudzeniowym.",
+  "Sama MT bez trombolizy: nie wykazano równoważności z leczeniem pomostowym (OR 0,93) – tromboliza nadal zalecana przed MT.",
+  "Tętnica podstawna (20% udarów to krążenie tylne; 80% zgonów lub niesamodzielności): ATTENTION i BAOCHE – korzyść z MT (mRS 0–3: RR 1,54; mniej zgonów RR 0,76), choć więcej objawowych krwawień (RR 7,12).",
+  "Duży rdzeń zawału (ASPECTS 3–5): RESCUE-Japan LIMIT, SELECT-2, ANGEL-ASPECTS – MT poprawia wynik (mRS 0–3: 31% vs 12,7%) mimo częstszych krwawień.",
+  "Szczegóły: aspiracja ≈ stent wyjmowany (COMPASS); „efekt pierwszego przejścia” poprawia wynik; po zabiegu bez intensywnego obniżania ciśnienia < 120 mm Hg."
+ ],
+ "practice": [
+  "Przy podejrzeniu udaru ustal czas ostatniej obserwacji „zdrowego” pacjenta, mRS przed udarem i NIHSS – to podstawa kwalifikacji do MT.",
+  "U każdego kandydata do MT wykonaj TK bez kontrastu i angio-TK; nie opóźniaj trombolizy, jeśli się kwalifikuje (do 4,5 h).",
+  "NIHSS ≥ 6 i objawy korowe (afazja, zaniedbywanie, zwrot gałek ocznych) sugerują LVO – pilny kontakt z ośrodkiem trombektomii.",
+  "Pacjent z udarem przebudzeniowym lub zgłaszający się 6–24 h nie jest „za późno” – może kwalifikować się do MT po perfuzyjnej TK lub MR.",
+  "Zawroty głowy, dyzartria, ataksja, zaburzenia świadomości lub nagła śpiączka – myśl o niedrożności tętnicy podstawnej (NIHSS ją niedoszacowuje).",
+  "Przy trombolizie utrzymuj ciśnienie < 185/110 mm Hg; po trombektomii unikaj obniżania skurczowego poniżej 120 mm Hg."
+ ],
+ "safety": [
+  "Tromboliza i MT zwiększają ryzyko objawowego krwawienia wewnątrzczaszkowego – kontrola ciśnienia, neurologiczna obserwacja, TK przy pogorszeniu.",
+  "Intensywne obniżanie ciśnienia po trombektomii (< 120 mm Hg) pogarsza wynik funkcjonalny.",
+  "Pilne stentowanie tętnicy szyjnej w niedrożności tandemowej wymaga silnego leczenia przeciwzakrzepowego – ryzyko ukrwotocznienia, zwłaszcza po trombolizie i przy dużym rdzeniu.",
+  "Lekki udar z LVO (NIHSS 0–5): brak dowodów korzyści z MT; w rejestrze więcej zgonów po MT – decyzja indywidualna."
+ ],
+ "quiz": [
+  {
+   "q": "Jakie kryteria kwalifikacji do trombektomii we wczesnym oknie (do 6 godzin) podaje praca na podstawie badań HERMES?",
+   "options": [
+    "mRS 0–3, NIHSS ≥ 4, ASPECTS ≥ 3",
+    "mRS 0–2, NIHSS ≥ 6, ASPECTS ≥ 5",
+    "mRS 0–1, NIHSS ≥ 10, ASPECTS ≥ 8",
+    "mRS 0–2, NIHSS ≥ 2, ASPECTS ≥ 7"
+   ],
+   "correct": 1,
+   "explain": "Do MT we wczesnym oknie kwalifikują się pacjenci samodzielni przed udarem (mRS 0–2), z co najmniej umiarkowanym udarem (NIHSS ≥ 6) i bez rozległego wczesnego niedokrwienia w TK (np. ASPECTS ≥ 5)."
+  },
+  {
+   "q": "Jakie kryteria obrazowe stosowano w badaniu DEFUSE-3 u pacjentów zgłaszających się 6–16 godzin od ostatniej obserwacji w zdrowiu?",
+   "options": [
+    "rdzeń < 100 ml i stosunek niezgodności ≥ 1,2",
+    "rdzeń < 50 ml i stosunek niezgodności ≥ 2,5",
+    "rdzeń < 70 ml i stosunek niezgodności ≥ 1,8",
+    "ASPECTS ≥ 6 bez badania perfuzyjnego"
+   ],
+   "correct": 2,
+   "explain": "DEFUSE-3 włączało pacjentów 6–16 h (także z udarem przebudzeniowym), jeśli objętość rdzenia zawału wynosiła < 70 ml, a stosunek niezgodności półcień/rdzeń ≥ 1,8; DAWN stosowało niezgodność kliniczno-radiologiczną do 24 h."
+  },
+  {
+   "q": "Co wykazała metaanaliza sześciu badań porównujących samą trombektomię z leczeniem pomostowym (tromboliza + trombektomia)?",
+   "options": [
+    "nie wykazano równoważności samej trombektomii",
+    "sama trombektomia była istotnie lepsza",
+    "leczenie pomostowe zwiększało śmiertelność",
+    "sama trombektomia zmniejszała krwawienia o połowę"
+   ],
+   "correct": 0,
+   "explain": "Iloraz szans dobrego wyniku przy samej MT wynosił 0,93 (95% CI 0,79–1,10); kryterium równoważności (margines 5,0%) nie zostało spełnione, dlatego wytyczne nadal zalecają trombolizę przed MT u kwalifikujących się pacjentów."
+  },
+  {
+   "q": "Jaki był wynik metaanalizy badań trombektomii w niedrożności tętnicy podstawnej w porównaniu z leczeniem zachowawczym?",
+   "options": [
+    "brak różnicy wyniku, ale mniej krwawień",
+    "lepszy wynik, ale więcej zgonów",
+    "gorszy wynik przy mniejszej liczbie zgonów",
+    "lepszy wynik i mniej zgonów, więcej krwawień"
+   ],
+   "correct": 3,
+   "explain": "MT zwiększała odsetek mRS 0–3 (RR 1,54) i mRS 0–2 (RR 1,69) oraz zmniejszała śmiertelność (RR 0,76), choć objawowe krwawienie wewnątrzczaszkowe było częstsze (RR 7,12)."
+  },
+  {
+   "q": "Co wykazało badanie ENCHANTED2-MT dotyczące ciśnienia tętniczego po trombektomii?",
+   "options": [
+    "obniżanie do 140 mm Hg zmniejszało krwawienia",
+    "obniżanie poniżej 120 mm Hg pogarszało wynik",
+    "ciśnienie nie wpływało na wynik funkcjonalny",
+    "obniżanie poniżej 120 mm Hg zmniejszało obrzęk"
+   ],
+   "correct": 1,
+   "explain": "W ENCHANTED2-MT (821 pacjentów) intensywne obniżanie ciśnienia skurczowego poniżej 120 mm Hg pogarszało wynik funkcjonalny (OR 1,37 w analizie przesunięcia mRS); BP-TARGET (100–120 mm Hg) nie zmniejszyło ukrwotocznienia."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Zmodyfikowana skala Rankina (mRS)",
+   "back": "0 – brak objawów/niepełnosprawności … 6 – zgon. mRS 0–2 = samodzielność („dobry wynik” w HERMES); mRS 0–3 = samodzielne chodzenie."
+  },
+  {
+   "front": "ASPECTS",
+   "back": "Ocena wczesnych zmian niedokrwiennych w TK bez kontrastu: dorzecze tętnicy środkowej mózgu = 10 obszarów (6 korowych, 4 głębokie); za każdy zajęty −1 punkt od 10. W HERMES wykluczano ASPECTS < 6; duży rdzeń = ASPECTS 3–5."
+  },
+  {
+   "front": "HERMES – wynik główny",
+   "back": "MT + leczenie standardowe vs samo leczenie: mRS 0–2 po 90 dniach 46% vs 26,5% (OR 2,49; 95% CI 1,76–3,53); NNT 2,6 dla poprawy o 1 punkt mRS; korzyść w każdym wieku, także bez trombolizy."
+  },
+  {
+   "front": "Rdzeń zawału vs półcień",
+   "back": "Rdzeń – nieodwracalnie uszkodzona tkanka (w perfuzji CBF < 30%). Półcień – tkanka niedokrwiona, ale do uratowania dzięki krążeniu obocznemu (Tmax > 6 s minus rdzeń). „Szybko postępujący” tracą 27 mln neuronów/min, „wolno” – 35 000/min."
+  },
+  {
+   "front": "DAWN i DEFUSE-3",
+   "back": "Okno 6–24 h (DEFUSE-3: 6–16 h). DEFUSE-3: rdzeń < 70 ml, stosunek niezgodności ≥ 1,8, półcień > 15 ml. DAWN: duży deficyt w NIHSS przy małym rdzeniu. AURORA: NNT 3, korzyść także przy obserwowanym początku udaru."
+  },
+  {
+   "front": "Niedrożność tętnicy podstawnej – fakty",
+   "back": "20% udarów to krążenie tylne; 80% niesamodzielności lub zgonów. Ocena: pc-ASPECTS (dobry wynik zwykle przy ≥ 8), wskaźnik most–śródmózgowie. ATTENTION (0–12 h) i BAOCHE (6–24 h) – korzyść z MT."
+  },
+  {
+   "front": "„Drip and ship” vs „mothership”",
+   "back": "„Drip and ship”: najbliższy ośrodek – tromboliza – transport na MT. „Mothership”: od razu do ośrodka z MT. RACECAT: bez różnicy w mRS 0–3 i śmiertelności; „mothership” – mniej tromboliz (47,5% vs 60,4%), więcej MT (48,8% vs 39,4%)."
+  },
+  {
+   "front": "Ciśnienie tętnicze a leczenie reperfuzyjne udaru",
+   "back": "Przy trombolizie < 185/110 mm Hg (NICE, AHA; ESO po MT < 180/105). Po trombektomii nie obniżać intensywnie: ENCHANTED2-MT (< 120 mm Hg) – gorszy wynik (OR 1,37)."
+  }
+ ],
+ "gloss": {
+  "MT": "trombektomia mechaniczna",
+  "LVO": "niedrożność dużego naczynia (ang. large vessel occlusion)",
+  "ASPECTS": "skala wczesnych zmian niedokrwiennych w TK (ang. Alberta Stroke Programme Early CT Score)",
+  "pc-ASPECTS": "ASPECTS dla krążenia tylnego",
+  "mRS": "zmodyfikowana skala Rankina",
+  "mTICI": "zmodyfikowana skala reperfuzji po leczeniu wewnątrznaczyniowym (ang. modified thrombolysis in cerebral infarction)",
+  "TICI": "skala reperfuzji po leczeniu wewnątrznaczyniowym (ang. thrombolysis in cerebral infarction)",
+  "IVT": "tromboliza dożylna (ang. intravenous thrombolysis)",
+  "CBF": "mózgowy przepływ krwi (ang. cerebral blood flow)",
+  "Tmax": "czas do maksimum krzywej kontrastu w badaniu perfuzyjnym",
+  "MeVO": "niedrożność średniego naczynia (ang. medium vessel occlusion)",
+  "ICA": "tętnica szyjna wewnętrzna (ang. internal carotid artery)",
+  "ESO": "Europejska Organizacja Udarowa (ang. European Stroke Organisation)",
+  "AHA": "Amerykańskie Towarzystwo Kardiologiczne (ang. American Heart Association)",
+  "NIHSS": "skala udarowa NIH (ang. National Institutes of Health Stroke Scale)"
+ }
+}

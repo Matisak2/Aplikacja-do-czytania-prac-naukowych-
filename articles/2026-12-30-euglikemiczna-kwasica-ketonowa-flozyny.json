@@ -1,0 +1,430 @@
+{
+ "id": "2026-12-30-euglikemiczna-kwasica-ketonowa-flozyny",
+ "date": "2026-12-30",
+ "kind": "podstawy",
+ "domain": "diabetologia",
+ "minutes": 16,
+ "minutesFull": 16,
+ "long": false,
+ "lek": true,
+ "title": "Kwasica ketonowa z prawidłową glikemią (EDKA) w erze flozyn – rozpoznanie i leczenie",
+ "titleOrig": "Euglycemic diabetic ketoacidosis in the era of SGLT-2 inhibitors",
+ "why": "Flozyny (dapagliflozyna, empagliflozyna) przepisuje dziś niemal każdy lekarz – w cukrzycy, niewydolności serca i chorobie nerek. Ich rzadkie, ale groźne powikłanie to **kwasica ketonowa przy glikemii < 200 mg/dl**, którą łatwo przeoczyć, bo „cukier jest dobry”. Praca daje definicję, stopnie ciężkości, algorytm leczenia (insulina + glukoza!) i zasady na dni choroby oraz przed operacją.",
+ "scope": {
+  "full": true,
+  "text": "Pełne tłumaczenie całej pracy (bez bibliografii). Ryciny (schemat patofizjologii i algorytm leczenia) opisano słownie; tabelę stadiów rozpisano na parametry."
+ },
+ "readerNotes": [
+  "**Rodzaj pracy**: przegląd narracyjny trzech autorów z USA (_BMJ Open Diabetes Research & Care_). Definicja, stopnie i „stadia” EDKA oraz część zaleceń (np. glukoza 10%, wlew 2–3 j./godz. przy BMI > 35) to propozycje i doświadczenie autorów, a nie wytyczne.",
+  "**Wytyczne**: konsensus ADA/EASD/JBDS/AACE/DTS 2024 dotyczący przełomów hiperglikemicznych u dorosłych definiuje DKA jako glikemię **≥ 200 mg/dl** (lub cukrzycę w wywiadzie – niezależnie od glikemii), ketonemię β-hydroksymaślanu ≥ 3,0 mmol/l i pH < 7,3 lub wodorowęglany < 18 mmol/l. W praktyce EDKA mieści się więc w nowej definicji DKA. Praca podaje jeszcze starszy próg 250 mg/dl dla klasycznej DKA.",
+  "**Przed operacją**: zalecenie „wstrzymać na 3–4 dni” to stanowisko FDA (ertugliflozyna 4 dni, pozostałe 3 dni). Wytyczne ESC 2022 dotyczące operacji niekardiochirurgicznych zalecają odstawienie flozyny **co najmniej 3 dni** przed zabiegiem pośredniego i wysokiego ryzyka – dla Polski to ten sam wniosek.",
+  "**Jednostki**: glikemia w mg/dl (w Polsce też), 200 mg/dl ≈ 11,1 mmol/l; 250 mg/dl ≈ 13,9 mmol/l; mEq/l wodorowęglanów = mmol/l. Luka anionowa: Na⁺ − (Cl⁻ + HCO₃⁻); „> 10” i „> 15” zależą od laboratorium (bez potasu).",
+  "**Błędy i nieścisłości w oryginale**: „tricyclic acids” – chodzi o trójpierścieniowe leki przeciwdepresyjne (przetłumaczono z dopiskiem); nazwy badań w oryginale z literówkami („DAPA-CK”, „chornic”) – poprawiono na DAPA-CKD. Zdanie o „7-krotnym ryzyku DKA” dotyczy danych ze zgłoszeń spontanicznych (FAERS) – to sygnał, a nie dokładna miara ryzyka. Beksagliflozyna nie jest dostępna w Polsce.",
+  "**Ciąża i T1DM**: w Polsce flozyny nie są zarejestrowane w cukrzycy typu 1 (dapagliflozyna miała krótko takie wskazanie w UE, wycofane w 2021 r.) i są przeciwwskazane w ciąży."
+ ],
+ "source": {
+  "authors": "Chow E, Clement S, Garg R",
+  "journal": "BMJ Open Diabetes Research & Care",
+  "year": 2023,
+  "doi": "10.1136/bmjdrc-2023-003666",
+  "pmid": "37797963",
+  "pmcid": "PMC10551972",
+  "citation": "Chow E, Clement S, Garg R. Euglycemic diabetic ketoacidosis in the era of SGLT-2 inhibitors. BMJ Open Diabetes Res Care. 2023;11(5):e003666."
+ },
+ "license": {
+  "name": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "changes": "Tłumaczenie na język polski całej pracy (bez bibliografii i numerów odnośników); ryciny opisano słownie; tabelę stadiów rozpisano na parametry; poprawiono literówki w nazwach badań; dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, wskazówki praktyczne, quiz i fiszki. Wykorzystanie niekomercyjne."
+ },
+ "blocks": [
+  {
+   "t": "h3",
+   "pl": "Co już wiadomo na ten temat",
+   "en": "WHAT IS ALREADY KNOWN ON THIS TOPIC"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Kwasica ketonowa z prawidłową lub niewiele podwyższoną glikemią (ang. _euglycemic diabetic ketoacidosis_, EDKA) to postać cukrzycowej kwasicy ketonowej znana od początku lat 70.",
+    "Częstość EDKA rośnie wraz z coraz szerszym stosowaniem inhibitorów kotransportera sodowo-glukozowego typu 2 (SGLT-2, „flozyn”)."
+   ],
+   "en": [
+    "Euglycemic diabetic ketoacidosis (EDKA) is a form of diabetic ketoacidosis known since the early 1970s",
+    "The incidence of EDKA is increasing with increasing use of sodium-glucose transporter type 2 (SGLT-2) inhibitor drugs"
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Co wnosi ta praca",
+   "en": "WHAT THIS STUDY ADDS"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Opisuje trudności w rozpoznaniu EDKA, gdy pacjent trafia na szpitalny oddział ratunkowy.",
+    "Proponuje stadia EDKA przy przyjęciu i w trakcie leczenia.",
+    "Proponuje algorytm leczenia EDKA i przestrzega przed zbyt wczesnym przerwaniem wlewu insuliny, bo przy inhibitorach SGLT-2 ryzyko nawrotu kwasicy ketonowej jest duże."
+   ],
+   "en": [
+    "This review describes the difficulty in diagnosing EDKA when a patient presents to the emergency department",
+    "The review suggests stages of EDKA at presentation and during the treatment period",
+    "The review suggests an algorithm for treatment of EDKA and cautions against premature stopping of insulin infusion due to the high risk of relapse into DKA in the presence of SGLT-2 inhibitors"
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Jak może wpłynąć na badania, praktykę lub politykę zdrowotną",
+   "en": "HOW THIS STUDY MIGHT AFFECT RESEARCH, PRACTICE OR POLICY"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Zwraca uwagę na coraz częstszy problem kliniczny.",
+    "Podaje wskazówki dotyczące rozpoznawania, oceny ciężkości i leczenia EDKA, a tym samym poprawi opiekę nad pacjentami z EDKA."
+   ],
+   "en": [
+    "This review will draw attention to an increasing common clinical problem",
+    "The review offers guidelines for diagnosis, grading, and treatment of EDKA. Thus, it will improve clinical care of patients presenting with EDKA"
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Wprowadzenie",
+   "en": "Introduction"
+  },
+  {
+   "t": "p",
+   "pl": "EDKA to ostre powikłanie cukrzycy, które ostatnio przyciąga uwagę z powodu coraz szerszego stosowania inhibitorów SGLT-2. W USA zatwierdzonych przez Agencję Żywności i Leków (FDA) jest obecnie pięć leków z tej grupy: kanagliflozyna, dapagliflozyna, ertugliflozyna, empagliflozyna i beksagliflozyna. Są bardzo skuteczne w osiąganiu docelowego odsetka hemoglobiny glikowanej (HbA1c), a jednocześnie poprawiają inne czynniki ryzyka sercowo-naczyniowego u chorych na cukrzycę typu 2 (T2DM). Poprawiają też rokowanie sercowo-naczyniowe i nerkowe u chorych na T2DM, dlatego są preferowane u osób z chorobą serca lub nerek. Kanagliflozynę zatwierdzono jako pierwszą, w 2013 r. Wkrótce potem, w 2015 r., pojawiły się doniesienia o przypadkach cukrzycowej kwasicy ketonowej (DKA) związanych z inhibitorami SGLT-2. Od tego czasu, wraz ze wzrostem ich stosowania, rozpoznaje się coraz więcej przypadków EDKA. W tym przeglądzie omawiamy epidemiologię, patofizjologię i rozpoznanie EDKA oraz przedstawiamy algorytm leczenia dla klinicystów.",
+   "en": "Euglycemic diabetic ketoacidosis (EDKA) is an acute complication of diabetes that has garnered recent attention due to the growing use of sodium-glucose transporter type 2 (SGLT-2) inhibitor medications. Five SGLT-2 inhibitor drugs (canagliflozin, dapagliflozin, ertugliflozin, empagliflozin, and bexagliflozin) are currently food and drug administartion (FDA)-approved in the USA. These drugs are highly effective in achieving target hemoglobin A1c (HbA1c) levels while improving other cardiovascular risk factors in people with type 2 diabetes mellitus (T2DM). They are also useful in improving cardiovascular and renal outcomes in people with T2DM and therefore, preferred in people who have existing cardiac or renal disease. Canagliflozin was the first to be approved in 2013. Shortly after its approval, reports emerged in 2015 regarding SGLT-2 inhibitor-related cases of diabetic ketoacidosis (DKA). Since then, with the rising use of SGLT-2 inhibitors, there has been increasing recognition of EDKA as more cases are reported. In this review, we discuss the epidemiology, pathophysiology, and diagnosis, and provide a treatment algorithm to guide clinicians in managing EDKA."
+  },
+  {
+   "t": "h",
+   "pl": "Definicja EDKA",
+   "en": "Definition of EDKA"
+  },
+  {
+   "t": "p",
+   "pl": "DKA to dobrze znane i zagrażające życiu powikłanie zarówno cukrzycy typu 1 (T1DM), jak i T2DM. Częściej występuje w T1DM – z częstością 4,6–8,0 na 1000 pacjento-lat – a śmiertelność wynosi 0,65–3,3%. Do rozpoznania DKA potrzebna jest triada: hiperglikemia powyżej 250 mg/dl, ketonemia i kwasica metaboliczna ze zwiększoną luką anionową. EDKA przypomina DKA, ale brakuje w niej typowej hiperglikemii. W EDKA glikemia (BG) wynosi zwykle < 200 mg/dl, choć w niektórych doniesieniach do definicji przyjmowano próg 300 mg/dl. Wolimy definiować EDKA jako: glikemię < 200 mg/dl, ketonemię (β-hydroksymaślan w surowicy ≥ 3,0 mmol/l) i co najmniej jedno z poniższych kryteriów:",
+   "en": "DKA is a well-known and life-threatening complication for both type 1 diabetes mellitus (T1DM) and T2DM. It is more common in patients with T1DM with a prevalence ranging from 4.6 to 8.0 per 1000 patient-years with a mortality rate of 0.65% to 3.3%. To make a diagnosis of DKA a triad of hyperglycemia above 250 mg/dL, ketonemia, and metabolic acidosis with elevated anion gap is required. EDKA is like DKA but lacks the classic hyperglycemia component. In EDKA, blood glucose (BG) is generally <200 mg/dL, although in some reports a cut-off of 300 mg/dL has been used to define EDKA. We prefer to use a BG threshold of <200 mg/dL, ketonemia (serum β-hydroxybutyrate≥3.0 mmol/L), and at least one of the following criteria to define EDKA:"
+  },
+  {
+   "t": "ol",
+   "pl": [
+    "pH krwi tętniczej ≤ 7,3;",
+    "wodorowęglany w surowicy ≤ 18 mEq/l;",
+    "luka anionowa > 10."
+   ],
+   "en": [
+    "1. Arterial pH≤7.3",
+    "2. Serum bicarbonate ≤18 meq/L",
+    "3. Anion gap >10"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "EDKA można dalej podzielić na: **łagodną** – pH 7,25–7,3 i/lub wodorowęglany 15–18 mEq/l; **umiarkowaną** – pH 7,00–7,24 i/lub wodorowęglany 10–15 mEq/l; **ciężką** – pH < 7,0 i/lub wodorowęglany < 10 mEq/l.",
+   "en": "EDKA can be further classified as mild with a pH range of 7.25–7.3 and/or serum bicarbonate 15–18 meq/L, moderate with a pH 7.00–7.24 and/or serum bicarbonate 10–15 meq/L, or severe with a pH<7.0 and/or serum bicarbonate <10 meq/L."
+  },
+  {
+   "t": "h",
+   "pl": "Epidemiologia",
+   "en": "Epidemiology"
+  },
+  {
+   "t": "p",
+   "pl": "EDKA opisał po raz pierwszy Munro w 1973 r. jako rzadkie zjawisko u pacjentów z cukrzycą insulinozależną. Spośród 211 epizodów DKA w tym doniesieniu 37 można było uznać za euglikemiczne, z glikemią < 300 mg/dl. W późniejszych latach podawano, że ok. 2,6–3,2% przypadków DKA przebiega z prawidłową glikemią. Są jednak dowody, że w miarę wzrostu stosowania inhibitorów SGLT-2 ta proporcja się zmienia.",
+   "en": "EDKA was first described in 1973 by Munro as a rare occurrence in patients with insulin-dependent diabetes. Of the 211 episodes of DKA in this report, 37 could be considered euglycemic with BG levels <300 mg/dL. In later years, reports indicated that approximately 2.6%–3.2% cases of DKA presented with euglycemia. However, there is evidence of a changing trend from these early reports of EDKA as the use of SGLT-2 inhibitors increases."
+  },
+  {
+   "t": "p",
+   "pl": "Popularność inhibitorów SGLT-2 rośnie – liczba recept stale się zwiększała w latach 2015–2020. Badanie EMPA-REG (empagliflozyna – usuwanie nadmiaru glukozy) z 2015 r. wykazało korzyści sercowo-naczyniowe i nerkowe tej grupy, co poszerzyło jej zastosowanie i zwiększyło liczbę recept. W latach 2015–2020 wydano 63,2 mln recept na inhibitory SGLT-2, a roczna liczba recept podwoiła się w ciągu 6 lat. Inne badanie podało wzrost wskaźnika przepisywania o 114,6% między 2016 a 2021 r. Wzrost ten można częściowo przypisać zainteresowaniu kardiologów po wynikach EMPA-REG. Badanie to wskazało na korzyść empagliflozyny w niewydolności serca; od tego czasu liczba recept na empagliflozynę stale rośnie (o 51,7%), a rozpoczęć leczenia kanagliflozyną ubywa (spadek o 75,1%). Po opublikowaniu EMPA-REG wskaźnik przepisywania inhibitorów SGLT-2 przez kardiologów wzrósł 12-krotnie. Kolejne korzyści pokazało badanie DAPA-CKD (dapagliflozyna w przewlekłej chorobie nerek) z 2020 r.: u chorych na przewlekłą chorobę nerek dapagliflozyna spowalniała jej postęp i zmniejszała śmiertelność z przyczyn nerkowych, sercowo-naczyniowych i ogólną. Biorąc pod uwagę wielokierunkowe korzyści w chorobach serca i nerek, spodziewamy się dalszego wzrostu popularności inhibitorów SGLT-2.",
+   "en": "SGLT-2 inhibitors have grown in popularity with a consistent rise in prescriptions from 2015 to 2020. The empagliflozin - remove excess glucose (EMPA-REG) trial of 2015 demonstrated the cardiovascular and renal benefits of SGLT-2 inhibitors, further expanding the clinical application of this class and promoting an increase in prescriptions. Between 2015 to 2020, 63.2 million prescriptions for SGLT-2 inhibitors were dispensed, with annual prescriptions doubling over the 6 years. Another study reported a 114.6% increase in prescription rates between 2016 and 2021. This increase in SGLT-2 inhibitor use could be partially attributed to cardiologist interest after the EMPA-REG results. The EMPA-REG Trial indicated cardiovascular benefit in heart failure with empagliflozin; subsequently, there has been a steady increase in the number of empagliflozin prescriptions (51.7% increase), while canagliflozin initiation trended down (75.1% decrease). Cardiologists showed a 12-fold increase in SGLT-2 inhibitor prescription rates after the EMPA-REG Trial was published. Further expounding the potential benefits of this class, the dapagliflozin in chornic kidney disease (DAPA-CK) study of 2020 indicated that patients with chronic kidney disease on dapagliflozin had decreased progression of their kidney disease and decreased renal, cardiovascular, and all-cause mortality. Considering the multivariate benefits for cardiovascular and renal disease, we anticipate that SGLT-2 inhibitors will continue to rise in popularity."
+  },
+  {
+   "t": "p",
+   "pl": "Po zgłoszeniu do systemu FDA Adverse Event Reporting System 20 przypadków DKA związanych z inhibitorami SGLT-2 w 2015 r. wydano ostrzeżenie o zwiększonym ryzyku DKA u chorych na T1DM. W ciągu 6 tygodni podobne komunikaty wydały Health Canada i Europejska Agencja Leków. Inhibitory SGLT-2 nadal nie są zatwierdzone w T1DM, a amerykańskie charakterystyki produktów ostrzegają przed możliwością DKA w T2DM, w tym EDKA. Związek ten potwierdziły liczne duże badania kliniczne. Na przykład w badaniu empagliflozyny jako uzupełnienia insulinoterapii odsetek DKA u chorych na T1DM wynosił 4,3% w grupie empagliflozyny 25 mg i 3,3% w grupie 10 mg wobec 1,2% w grupie placebo. DKA związana z inhibitorami SGLT-2 występuje z częstością 0,5 na 1000 pacjento-lat w T2DM i stanowi ok. jedną trzecią wszystkich przypadków DKA.",
+   "en": "After 20 cases of DKA associated with SGLT-2 inhibitor use were reported using the FDA Adverse Event Reporting System database, a statement was issued in 2015 warning about increased risk of DKA in patients with T1DM. Within 6 weeks, Health Canada and European Medicines Agency also issued statements. SGLT-2 inhibitors remain unapproved for use in the T1DM demographic and US product labels for SGLT-2 inhibitors depict warnings of the potential for DKA in T2DM, which may include EDKA. Numerous studies have corroborated this association in large-scale clinical trials. For instance, in the Empagliflozin as Adjunctive to Insulin Therapy Trial, the DKA rate in patients with T1DM was 4.3% and 3.3% with empagliflozin 25 mg and 10 mg groups, respectively, compared with 1.2% in the placebo group. DKA associated with SGLT-2 inhibitor use occurs at an incidence of 0.5 per 1000 T2DM patient-years and accounts for about a third of all DKA cases."
+  },
+  {
+   "t": "p",
+   "pl": "Mimo dobrych danych o częstości DKA niewiele badań opisuje konkretnie epizody EDKA związane z inhibitorami SGLT-2. Analiza systemu zgłaszania działań niepożądanych FDA wykazała **siedmiokrotnie większe ryzyko DKA** przy stosowaniu inhibitorów SGLT-2, przy czym ok. dwie trzecie zgłoszonych przypadków DKA spełniało kryteria EDKA. W przeglądzie 105 przypadków DKA związanych z inhibitorami SGLT-2 z 2018 r. średnia glikemia wynosiła 294 ± 188 mg/dl; 35,2% z nich spełniało kryteria EDKA przy progu glikemii < 200 mg/dl. Inne badania potwierdzają związek inhibitorów SGLT-2 z EDKA niezależnie od czasu ekspozycji. Czas przyjmowania inhibitora SGLT-2 przed wystąpieniem EDKA był bardzo różny – od 0,3 do 420 dni.",
+   "en": "Despite good data on the incidence of DKA, there are relatively few studies that specifically describe events of EDKA in association with SGLT-2 inhibitors. An analysis of the FDA’s adverse reporting system revealed a sevenfold increased risk of DKA in the setting of SGLT-2 inhibitor use, of which approximately two-thirds of the reported DKA cases fit the criteria for EDKA. In 2018, a review of 105 cases of SGLT-2 inhibitor-associated DKA events revealed average BG levels of 294±188 mg/dL; of these cases, 35.2% qualify as EDKA with a BG threshold of <200 mg/dL. Other studies support an association between the use of SGLT-2 inhibitor medications and EDKA regardless of the duration of exposure. Duration of SGLT-2 inhibitor use before EDKA onset was widely variable with a range of 0.3–420 days."
+  },
+  {
+   "t": "h",
+   "pl": "Chorobowość i śmiertelność",
+   "en": "Morbidity/mortality"
+  },
+  {
+   "t": "p",
+   "pl": "Typowa DKA wiąże się ze śmiertelnością 0,65–3,3%. Z powodu trudności diagnostycznych (prawidłowa lub niższa niż oczekiwana glikemia) **EDKA ma gorsze rokowanie niż klasyczna DKA**. Większość dostępnych danych o chorobowości i śmiertelności w EDKA dotyczy kobiet w ciąży. EDKA u matki może zwiększać odsetek zgonów płodu (do 9%) i śmiertelność matek. Powikłania matczyne EDKA to także rzucawka, stan przedrzucawkowy, zespół ostrej niewydolności oddechowej dorosłych, ostre uszkodzenie nerek, śpiączka i zgon; powikłania płodowe to wady rozwojowe, poród przedwczesny, zaburzenia rytmu, zaburzenia oddychania, hiperbilirubinemia, hipoglikemia, zaburzenia neurologiczne i obumarcie wewnątrzmaciczne. Na szczęście częstość EDKA i DKA w ciąży powikłanej cukrzycą oraz związana z nimi śmiertelność w ostatnich latach istotnie spadły dzięki lepszemu zrozumieniu choroby i lepszej opiece prenatalnej. Brak danych o śmiertelności i chorobowości w EDKA wywołanej inhibitorami SGLT-2.",
+   "en": "Typical DKA has a mortality rate of 0.65%–3.3%. Given the diagnostic dilemma of normoglycemia or lower-than-expected BG levels, EDKA portends worse outcomes compared with classic DKA. Most available data on mortality and morbidity of EDKA relates to the condition occurring in pregnant women. Maternal EDKA can increase the rate of fetal demise (up to 9%) and increases maternal mortality. Maternal complications of EDKA also include eclampsia, pre-eclampsia, adult respiratory distress syndrome, acute kidney injury, coma, and death, while fetal complications include malformations, preterm labor, arrhythmias, respiratory distress, hyperbilirubinemia, hypoglycemia, neurologic disorders, and intrauterine demise. Fortunately, the incidence of EDKA/DKA in diabetic gestations and its associated mortality has significantly declined in more recent years with increased understanding and improved prenatal management. There are no available data on the mortality or morbidity associated with SGLT-2 inhibitor-induced EDKA."
+  },
+  {
+   "t": "h",
+   "pl": "Patofizjologia",
+   "en": "Pathophysiology"
+  },
+  {
+   "t": "p",
+   "pl": "Mechanizm DKA jest dobrze poznany: to stan względnego lub bezwzględnego niedoboru insuliny z nadmierną odpowiedzią hormonów przeciwstawnych – glukagonu, hormonu wzrostu, katecholamin i kortykosteroidów. Mechanizmy EDKA rozumiemy natomiast słabiej. Wczesna teoria zakładała, że EDKA wynika z niskiego progu nerkowego dla glukozurii przy zwiększonej glukoneogenezie i metabolizmie wolnych kwasów tłuszczowych. Nowsze badania rozwinęły tę koncepcję. Inhibitory SGLT-2 zwiększają nerkowy klirens glukozy, hamując jej wchłanianie zwrotne przez transportery SGLT-2 w nabłonku kanalika proksymalnego. Przy mniejszych dawkach insuliny wątrobowa glukoneogeneza się nasila, a inhibitory SGLT-2 dodatkowo zwiększają utratę glukozy z moczem (ryc. 1).",
+   "en": "The mechanism of DKA is well characterized as a clinical state of relative or absolute insulin deficiency and an excessive counter-regulatory hormone response including glucagon, growth hormone, catecholamines, and corticosteroids. Conversely, our understanding of the mechanisms that contribute to EDKA is more limited. An early theory suggested that EDKA may be attributed to a low renal threshold for glucosuria in the presence of an increased rate of gluconeogenesis and free fatty acid metabolism. Recent studies have expanded on this idea. SGLT-2 inhibitors increase renal clearance of glucose by inhibiting reabsorption at the SGLT-2 transporters in the renal proximal tubular epithelium. Hepatic glucogenesis is increased at lower insulin dosing with augmentation of urinary glucose losses with SGLT-2 inhibitors (figure 1)."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 1 (w oryginale): mechanizmy patofizjologiczne prowadzące do EDKA – schemat.",
+   "en": "Figure 1 Pathophysiological mechanisms leading to EDKA. EDKA, euglycemic diabetic ketoacidosis; DKA, diabetic ketoacidosis; SGLT-2, sodium-glucose transporter type 2."
+  },
+  {
+   "t": "p",
+   "pl": "Z niejasnych przyczyn przy stosowaniu inhibitorów SGLT-2 stężenie glukagonu jest zwiększone. Zwiększona aktywność glukagonu sprzyja ketogenezie. Inhibitory SGLT-2 powodują ujemny bilans płynów i sodu. Nasila to hipowolemię w DKA, co prowadzi do zwiększenia stężeń kortyzolu, adrenaliny i glukagonu, a te z kolei dodatkowo nasilają insulinooporność, ketogenezę i lipolizę. Niedawne badanie wykazało, że inhibitory SGLT-2 zwiększają obrót noradrenaliny, co może zwiększać wątrobową produkcję glukozy niezależnie od zmian insuliny i glukagonu.",
+   "en": "Through unclear mechanisms, glucagon levels are elevated in the setting of SGLT-2 inhibitor use. Upregulated glucagon activity favors ketogenesis. SGLT-2 inhibitors promote a negative fluid and sodium balance. This exacerbates the hypovolemic state of DKA, leading to elevated cortisol, epinephrine, and glucagon levels, which in turn further enhance insulin resistance, ketogenesis, and lipolysis. A recent study has shown an increase in norepinephrine turnover in response to SGLT-2 inhibitor use that can increase hepatic glucose production independent of changes in insulin and glucagon."
+  },
+  {
+   "t": "h",
+   "pl": "Czynniki ryzyka",
+   "en": "Risk factors"
+  },
+  {
+   "t": "p",
+   "pl": "W piśmiennictwie opisano wiele czynników ryzyka EDKA; czynniki wyzwalające DKA i EDKA w dużej mierze się pokrywają. Wspólne dla czynników ryzyka EDKA jest to, że przesuwają metabolizm w stronę stanu **względnego lub bezwzględnego głodu**. Opisano przypadki EDKA związane z anhedonią i jadłowstrętem w ciężkiej depresji oraz u pacjenta z zespołem Pradera-Williego na diecie niskowęglowodanowej przyjmującego ipragliflozynę. Inne czynniki wyzwalające EDKA to: zakażenie/posocznica, wysiłek fizyczny, stres fizyczny, zmniejszona podaż kalorii, zatrucie kokainą, uraz, odwodnienie, uporczywe wymioty, zmniejszenie dawki lub pominięcie insuliny, jadłowstręt, gastropareza, awaria pompy insulinowej, ostre zapalenie trzustki, operacje bariatryczne, długotrwałe głodzenie, dieta ketogenna, zaburzenia związane z używaniem alkoholu, glikogenozy i przewlekła choroba wątroby. Szczególnie narażeni na EDKA są pacjenci z niskim lub prawidłowym wskaźnikiem masy ciała przyjmujący inhibitor SGLT-2, a także chorzy na T1DM stosujący te leki. W niektórych przypadkach DKA wystąpiła u pacjentów z rozpoznaną T2DM, u których później stwierdzono autoimmunologiczną cukrzycę o późnym początku (zamiast T2DM). Zauważono też związek z nudnościami, choć mogą one być objawem EDKA, a nie czynnikiem wyzwalającym.",
+   "en": "Various risk factors associated with EDKA are described in the literature, with significant overlap between DKA and EDKA triggers. A common theme with cited risk factors for EDKA is that they influence an individual’s metabolism towards a state of relative or absolute starvation. Cases of EDKA have been reported in association with anhedonia and anorexia with severe depression and in a patient with Prader-Willi syndrome who was on a low-carbohydrate diet and on ipragliflozin. Further examples of EDKA triggers include infection/sepsis, exertion, physical stress, decreased caloric intake, cocaine intoxication, trauma, dehydration, persistent vomiting, insulin dose reduction/omission, anorexia, gastroparesis, insulin pump failure, acute pancreatitis, bariatric surgery, prolonged fasting, ketogenic diet, alcohol use disorder, glycogen storage disease, and chronic liver disease. Patients with low to normal body mass index on SGLT-2 inhibitor are particularly vulnerable to EDKA, as are patients with T1DM when using SGLT-2 inhibitors. Some cases noted DKA events in patients with presumed T2DM who were later found to have late autoimmune diabetes instead of T2DM. An association with nausea was also noted, although this may also be a symptom of the EDKA rather than the inciting factor."
+  },
+  {
+   "t": "p",
+   "pl": "Kobiety w ciąży są szczególnie narażone na DKA i EDKA. Ciążę można uważać za stan „przyspieszonego głodzenia”, prowadzący do zmniejszonej wrażliwości na insulinę z następczym nasileniem lipolizy i ketogenezy. Ryzyko to dotyczy chorych na T1DM i T2DM, a także kobiet z cukrzycą ciążową.",
+   "en": "Pregnant women are at a unique risk of developing both DKA and EDKA. Pregnancy can be considered a state of accelerated starvation, leading to decreased insulin sensitivity, with subsequent increased lipolysis and ketogenesis. This risk applies to patients with T1DM and T2DM, as well as gestational diabetes."
+  },
+  {
+   "t": "p",
+   "pl": "Wreszcie te same mechanizmy, które mogą powodować kwasicę metaboliczną wyzwalającą DKA, mogą też przyczyniać się do EDKA: kwasica mleczanowa, przedawkowanie salicylanów i kwasica kanalikowa nerkowa. Ostre zatrucie alkoholem może powodować kwasicę z luką anionową, co predysponuje do EDKA. Z kolei przewlekłe zaburzenia związane z używaniem alkoholu mogą prowadzić do zależności od alkoholu jako źródła kalorii i przewlekłego niedoboru węglowodanów.",
+   "en": "Finally, the same mechanisms that can cause metabolic acidosis precipitating DKA can also contribute to EDKA. These mechanisms include lactic acidosis, salicylate overdose, and renal tubular acidosis. Acute alcohol intoxication can cause an anion gap acidosis, making individuals prone to developing EDKA. Alternatively, chronic alcohol use disorder can lead to dependence on alcohol for calories and create a state of chronic carbohydrate deficiency."
+  },
+  {
+   "t": "h",
+   "pl": "Obraz kliniczny",
+   "en": "Presentation"
+  },
+  {
+   "t": "p",
+   "pl": "Obraz kliniczny EDKA i DKA w dużej mierze się pokrywa. Objawy EDKA to nudności, wymioty, złe samopoczucie, zmęczenie, brak łaknienia, duszność, tachykardia i ból brzucha. Objawy EDKA mogą jednak narastać wolniej niż w DKA. Istotną różnicą jest to, że z powodu braku wyraźnej hiperglikemii pacjenci mogą nie mieć typowych objawów osmotycznych – **wielomoczu, wzmożonego pragnienia** ani ciężkich zaburzeń świadomości. Maskowanie wielomoczu i wzmożonego pragnienia jest jeszcze wyraźniejsze u osób przyjmujących inhibitory SGLT-2, z powodu nerkowego wydalania glukozy. Nerkowy klirens glukozy (dokładnie: stosunek glukozurii do glikemii) jest w EDKA ok. dwukrotnie większy niż w DKA.",
+   "en": "EDKA and DKA have significant overlaps in their clinical features. Symptoms of EDKA include nausea, vomiting, malaise, fatigue, anorexia, shortness of breath, tachycardia, and abdominal pain. However, the onset of symptoms in EDKA may be more gradual than in DKA. One notable difference is that due to the absence of pronounced hyperglycemia, patients may not experience the characteristic osmotic symptoms of polyuria, polydipsia, or severe mental status changes. This masking of polyuria and polydipsia is more pronounced in individuals taking SGLT-2 inhibitors due to renal excretion of glucose. The renal clearance of glucose (specifically, the ratio of glucosuria to BG levels) is approximately twice as high in EDKA as compared with DKA."
+  },
+  {
+   "t": "p",
+   "pl": "Ponieważ w EDKA brakuje znacznego wzrostu glikemii oczekiwanego w DKA, klinicysta staje przed dylematem diagnostycznym. Pacjenci i lekarze mogą zostać zmyleni przez prawidłowy lub tylko nieznacznie podwyższony wynik glukometru przy łóżku chorego i przedwcześnie wykluczyć metaboliczną przyczynę objawów. Niższa niż oczekiwana glikemia może zaciemnić obraz kliniczny i opóźnić rozpoznanie i leczenie, co pogarsza rokowanie. Do trafnego rozpoznania i szybkiego leczenia potrzebna jest duża czujność kliniczna.",
+   "en": "Since EDKA lacks the marked elevation of BG levels anticipated in DKA, clinicians face a diagnostic dilemma. Patients and clinicians may be misled by relatively normal or only mildly elevated point-of-care glucose testing and prematurely rule out a metabolic cause for their symptoms. The lower-than-anticipated hyperglycemia can confound the clinical picture and delay the time to diagnosis and treatment, leading to worse outcomes for patients with EDKA. A high clinical suspicion is needed for an accurate diagnosis and timely management."
+  },
+  {
+   "t": "h",
+   "pl": "Postępowanie",
+   "en": "Management"
+  },
+  {
+   "t": "h3",
+   "pl": "Rozpoznanie",
+   "en": "Diagnosis"
+  },
+  {
+   "t": "p",
+   "pl": "Należy zebrać dokładny wywiad i koniecznie przejrzeć przyjmowane leki, w tym stosowane poza wskazaniami i w ukryciu. Wywiad powinien ustalić przyjmowanie substancji predysponujących do kwasicy metabolicznej, np. alkoholu. Alkoholowa kwasica ketonowa (ang. _alcohol-associated ketoacidosis_, AKA) może w dużym stopniu przypominać DKA i EDKA. Pomocne może być oznaczenie ciał ketonowych w surowicy – w AKA stosunek β-hydroksymaślanu do acetooctanu jest większy niż w DKA (19:1 w AKA vs 11:1 w DKA).",
+   "en": "A thorough history must be obtained, and assessment of medications is essential, including off-label and surreptitious use. History should elicit ingestion of substances that may predispose to metabolic acidosis, such as alcohol. Presentations of alcohol-associated ketoacidosis (AKA) may have significant overlap with DKA and EDKA. Assessment of serum ketones may be revealing, as AKA exhibits a higher ratio of beta-hydroxybutyrate to acetoacetate as compared with DKA (19:1 AKA vs 11:1 DKA)."
+  },
+  {
+   "t": "p",
+   "pl": "Na początku należy oznaczyć podstawowy panel metaboliczny i ciała ketonowe w surowicy, by ocenić kwasicę i ketonemię. Kwasica z luką anionową bez zwiększonego stężenia ciał ketonowych powinna skłonić do poszukiwania innych przyczyn: posocznicy, kwasicy mleczanowej, niewydolności nerek, spożycia alkoholu, metanolu lub glikolu polietylenowego oraz przedawkowania salicylanów i trójpierścieniowych leków przeciwdepresyjnych (w oryginale „tricyclic acids”). Ponieważ **EDKA jest rozpoznaniem z wykluczenia**, należy wykluczyć inne przyczyny ostrej kwasicy z luką anionową. U chorych na cukrzycę podejrzenie jednego z tych rozpoznań nie powinno jednak wykluczać EDKA, bo stany te mogą wyzwolić epizod EDKA, zwłaszcza u przyjmujących inhibitory SGLT-2. Autorzy proponują system stadiów – zarówno do rozpoznania, jak i do śledzenia postępów leczenia EDKA (tab. 1).",
+   "en": "A metabolic panel and serum ketones should be obtained early in the presentation to evaluate for acidosis and ketonemia. Anion gap acidosis in the absence of elevated ketones should prompt further investigation for other causes including sepsis, lactic acidosis, renal failure, ingestion of alcohol, methanol, or polyethylene glycol, and overdose with salicylates and tricyclic acids. As EDKA is a diagnosis of exclusion, other causes of acute anion gap acidosis must be excluded. In patients with underlying diabetes, suspicion of one or more of these diagnoses should not preclude the possibility of EDKA, as these events may precipitate an EDKA episode, particularly in patients taking SGLT-2 inhibitors. The authors propose a staging system for both diagnosis and for following the progress during treatment of EDKA (table 1)."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 1. Stadia EDKA wywołanej ekspozycją na inhibitory SGLT-2",
+   "head": [
+    "Parametr",
+    "Stadium 0",
+    "Stadium 1",
+    "Stadium 2",
+    "Stadium 3"
+   ],
+   "rows": [
+    [
+     "Ciała ketonowe",
+     "ujemne",
+     "w małej ilości lub ujemne",
+     "w umiarkowanej lub dużej ilości",
+     "w umiarkowanej lub dużej ilości"
+    ],
+    [
+     "Luka anionowa (AG)",
+     "< 15",
+     "< 15",
+     "< 15",
+     "> 15"
+    ],
+    [
+     "Glukozuria",
+     "tak",
+     "tak",
+     "tak",
+     "tak"
+    ]
+   ],
+   "note": "AG – luka anionowa; EDKA – kwasica ketonowa z prawidłową glikemią; SGLT-2 – kotransporter sodowo-glukozowy typu 2. W oryginale tabela ma jeden wiersz z opisem każdego stadium; tu rozpisano go na parametry."
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie",
+   "en": "Treatment"
+  },
+  {
+   "t": "p",
+   "pl": "Leczenie EDKA jest takie jak leczenie DKA, z tą różnicą, że przy stosowaniu inhibitorów SGLT-2 **ryzyko nawrotu DKA jest duże** (ryc. 2). Insulinę należy podawać we wlewie dożylnym ze stałą prędkością, aż luka anionowa się wyrówna, a pacjent będzie mógł przejść na odżywianie doustne. U pacjentów z insulinoopornością (tj. wskaźnik masy ciała > 35 kg/m²) do wyrównania kwasicy często potrzebny jest wlew insuliny ze stałą prędkością 2–3 j./godz. W EDKA zwykle potrzebny jest **wlew glukozy**, najlepiej 10% (D10W), by zapobiec hipoglikemii (doświadczenie autorów). DKA uważa się za ustąpioną, gdy pacjent może jeść, pH > 7,3, wodorowęglany > 15,0 mmol/l, a ciała ketonowe w surowicy < 0,6 mmol/l; te same kryteria zalecamy dla ustąpienia EDKA. Podskórną insulinę bazalną należy rozpocząć **2–3 godziny przed zatrzymaniem wlewu dożylnego**. Dawkę insuliny bazalnej można oprzeć na masie ciała (tj. 0,3 j./kg/d zarówno w T1DM, jak i T2DM) albo na prędkości wlewu dożylnego insuliny potrzebnej w ostatnich 6–8 godzinach przed przejściem na insulinę podskórną. Jeśli oba wyliczenia się różnią, sugerujemy kierować się własną oceną klinicysty lub przyjąć wartość pośrednią. Insulinę posiłkową należy dodać, gdy pacjent zacznie jeść, w dawce 0,1 j./kg na każdy posiłek (w T1DM i T2DM). Dawki insuliny bazalnej i posiłkowej dostosowuje się do glikemii w kolejnych godzinach i dniach.",
+   "en": "Treatment for EDKA parallels that of DKA except that the risk of relapse into DKA is high in the setting of SGLT-2 inhibitor use (figure 2). Insulin should be delivered at a fixed rate of intravenous infusion until the anion gap corrects and the patient can transition to oral intake. For patients with insulin resistance (ie, body mass index >35 kg/m^2^), insulin infusion at a fixed rate of 2–3 units/hour is often necessary to correct the acidosis. Dextrose infusion, preferably 10% dextrose water (D10W) is typically necessary in EDKA to prevent hypoglycemia (author experience). DKA is considered resolved when the patient can eat, pH is >7.3 units, bicarbonate is >15.0 mmol/L, and serum ketones are <0.6 mmol/L, and we recommend the same criteria for resolution of EDKA. Subcutaneous basal insulin should be initiated 2–3 hours before stopping the intravenous insulin infusion. The dose of basal insulin can be based on the patient’s body weight (ie, 0.3 units per kilogram per day in both T1DM and T2DM) or based on the rate of intravenous insulin required in the last 6–8 hours before switching to subcutaneous insulin. If the two calculations are discrepant, we suggest the clinician use their best judgment or split the difference between the two calculations. Prandial insulin should be added when the patient starts eating, with the dose calculated as 0.1 units/kg for each meal (for both T1DM and T2DM). Doses of basal and prandial insulin will be adjusted depending on BG levels in subsequent hours and days."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 2 (w oryginale): proponowany algorytm leczenia EDKA (gwiazdką oznaczono elementy szczególnie ważne w EDKA związanej z inhibitorami SGLT-2). Szczegółowy schemat jest w oryginale; jego najważniejsze elementy omówiono w tekście powyżej i poniżej.",
+   "en": "Figure 2 Proposed treatment algorithm for EDKA. *Especially important for SGLT-2 inhibitor-related EDKA. BG, blood glucose; EDKA, euglycemic diabetic ketoacidosis; IV, intravenous; SQ, subcutaneous; SGLT-2, sodium-glucose transporter type 2."
+  },
+  {
+   "t": "p",
+   "pl": "W stanie ostrym inhibitory SGLT-2 należy **wstrzymać**. Przy stosowaniu inhibitora SGLT-2 leczenie DKA może trwać dłużej. Szansa nawrotu DKA jest duża, jeśli wlew insuliny zostanie przerwany przedwcześnie albo dawka insuliny bazalnej będzie niewystarczająca. Dlatego pacjenta należy ściśle **obserwować przez dodatkowe 24 godziny** po ustąpieniu DKA. Ponowne włączenie inhibitora SGLT-2 bezpośrednio po epizodzie EDKA wiązało się z nawrotem DKA lub objawową ketozą. O ponownym włączeniu leku po ustąpieniu EDKA należy decydować indywidualnie, wspólnie z pacjentem, ustalając czynniki wyzwalające, ograniczając je w miarę możliwości i omawiając możliwość nawrotu. W okresie przedoperacyjnym odstawienie inhibitora SGLT-2 na 24–48 godzin przed operacją nie miało istotnego wpływu. Optymalne metody zapobiegania pooperacyjnej EDKA pozostają niepewne i wymagają dalszych badań. Obecnie należy rozważyć **wstrzymanie inhibitora SGLT-2 na 3–4 dni przed operacją**, a insulinoterapię indywidualizować i odpowiednio dostosowywać.",
+   "en": "SGLT-2 inhibitors should be paused in the acute setting. Patients may need longer treatment for DKA in the setting of SGLT-inhibitor use. The chances of relapsing back into DKA are high if the insulin drip is stopped prematurely or the dose of basal insulin is inadequate. Therefore, the patient should be closely monitored for an additional 24 hours after the DKA has resolved. Restarting a patient’s SGLT-2 inhibitor in the immediate period following EDKA was associated with recurrent DKA or symptomatic ketosis. Restarting the medication after the resolution of EDKA should be a personalized, share the decision with the patient and physician to determine underlying triggers that may have contributed, mitigate these as appropriate, and address the possibility of recurrence. In a preoperative period, stopping the SGLT-2 inhibitor 24–48 hours before surgery did not have a significant effect. Optimal methods for preventing postoperative EDKA remain uncertain and deserve further attention. At this time, clinicians should consider pausing SGLT-2 inhibitor 3–4 days before surgery, and insulin therapy should be personalized and adjusted accordingly."
+  },
+  {
+   "t": "h3",
+   "pl": "Edukacja pacjenta",
+   "en": "Patient education"
+  },
+  {
+   "t": "p",
+   "pl": "Zapobieganie EDKA u osób przyjmujących inhibitory SGLT-2 obejmuje edukację pacjenta o mechanizmach i objawach DKA i EDKA oraz dokładne omówienie czynników ryzyka, które mogą predysponować do tych groźnych stanów. Należy też omówić **„zasady postępowania w dniach choroby”** (ang. _sick day rules_). Pacjentów przyjmujących inhibitory SGLT-2 należy poinformować, że jeśli zaczną źle się czuć, m.in. mieć nudności i/lub wymioty, powinni zmierzyć glikemię i rozważyć użycie paska do badania glukozy i ciał ketonowych w moczu. Trzeba wyjaśnić, że **prawidłowy wynik glukometru lub systemu ciągłego monitorowania glikemii w domu nie wyklucza EDKA**. Brak hiperglikemii w domowym pomiarze nie powinien zniechęcać do zgłoszenia się do lekarza. W czasie między wystąpieniem objawów a oceną lekarską należy przyjmować płyny i węglowodany oraz dodatkowe dawki insuliny szybkodziałającej.",
+   "en": "Prevention of EDKA in patients taking SGLT-2 inhibitors involves patient education about the mechanisms and symptoms of DKA and EDKA, and a thorough review of the risk factors that can predispose to these dangerous conditions. This should also include a discussion on the use of ‘sick day rules’. Patients on SGLT-2 inhibitors should be informed that if they start feeling unwell, including nausea and/or vomiting, they should check their BG and consider using a urinary glucose and ketone strip. Patients should be educated that a normal finger-stick glucose test or continuous glucose monitor readings at home do not preclude the possibility of EDKA. Further evaluation by a medical provider should not be dissuaded by the absence of hyperglycemia on a home BG test. Fluids and carbohydrates should be consumed along with supplemental boluses of rapid-acting insulin in the time between symptoms and presentation for a medical evaluation."
+  },
+  {
+   "t": "h",
+   "pl": "Wnioski",
+   "en": "Conclusion"
+  },
+  {
+   "t": "p",
+   "pl": "EDKA to zagrażający życiu i trudny diagnostycznie stan, coraz częstszy wraz ze wzrostem stosowania inhibitorów SGLT-2. Ten przegląd podkreśla potrzebę większej świadomości EDKA wśród lekarzy. Dzielimy się naszym podejściem do rozpoznawania i leczenia EDKA, by pomóc klinicystom. Szczególnie ważna jest edukacja pacjenta, którą należy przeprowadzić przed rozpoczęciem leczenia inhibitorem SGLT-2. Pracownicy ochrony zdrowia muszą zachować czujność i uczyć pacjentów o ryzyku i objawach ostrzegawczych EDKA, by ograniczyć przeoczone rozpoznania i poprawić wyniki leczenia.",
+   "en": "EDKA is a life-threatening and challenging diagnostic dilemma that is becoming more widespread with the growing use of SGLT-2 inhibitor drugs. This review highlights the need for greater awareness of EDKA among the medical community. We share our approach to diagnosing and treating EDKA to help guide clinicians. Patient education is of particular importance and should be discussed prior to initiating an SGLT-2 inhibitor. Healthcare professionals must remain vigilant and educate patients on the risks and warning signs of EDKA to reduce instances of missed diagnosis and improve overall patient outcomes."
+  }
+ ],
+ "keyPoints": [
+  "EDKA = kwasica ketonowa przy glikemii **< 200 mg/dl**: β-hydroksymaślan ≥ 3,0 mmol/l + co najmniej jedno: pH ≤ 7,3, HCO₃⁻ ≤ 18 mEq/l lub luka anionowa > 10.",
+  "Ciężkość: łagodna pH 7,25–7,3 / HCO₃⁻ 15–18; umiarkowana pH 7,00–7,24 / HCO₃⁻ 10–15; ciężka pH < 7,0 / HCO₃⁻ < 10.",
+  "Flozyny: DKA ok. 0,5/1000 pacjento-lat w T2DM; ok. 2/3 zgłoszonych DKA przy flozynach to EDKA; może wystąpić po 0,3–420 dniach leczenia.",
+  "Mechanizm: utrata glukozy z moczem → mniej insuliny, więcej glukagonu → ketogeneza; odwodnienie (ujemny bilans sodu) nasila hormony stresu.",
+  "Czynniki wyzwalające = stany „głodu”: wymioty, mała podaż kalorii, dieta ketogenna, alkohol, operacja, zakażenie, ciąża, pominięcie insuliny, LADA zamiast T2DM.",
+  "Objawy jak w DKA (nudności, wymioty, ból brzucha, duszność), ale **bez wielomoczu i pragnienia**; glukometr „uspokaja” – trzeba oznaczyć ketony i gazometrię.",
+  "Leczenie: wstrzymać flozynę, stały wlew insuliny + **glukoza 10%**, płyny; koniec, gdy pacjent je, pH > 7,3, HCO₃⁻ > 15, ketony < 0,6 mmol/l; insulina podskórna 2–3 h przed końcem wlewu; obserwacja +24 h."
+ ],
+ "practice": [
+  "U pacjenta na flozynie z nudnościami, wymiotami, bólem brzucha lub dusznością oznacz gazometrię i ketony (β-hydroksymaślan) nawet przy glikemii 120–180 mg/dl.",
+  "Przy włączaniu flozyny omów zasady dni choroby: przy wymiotach, biegunce, gorączce, braku jedzenia – wstrzymać lek, pić, sprawdzić ketony, zgłosić się do lekarza.",
+  "Przed planową operacją odstaw flozynę 3 dni wcześniej (ertugliflozynę 4 dni); wznów, gdy pacjent normalnie je i pije.",
+  "Leczenie EDKA: insulina we wlewie ze stałą prędkością (nie zmniejszaj jej tylko dlatego, że glikemia jest prawidłowa) + glukoza 10% dożylnie; insulina bazalna podskórnie ok. 0,3 j./kg/d 2–3 godziny przed zakończeniem wlewu.",
+  "Po epizodzie EDKA nie włączaj flozyny od razu – ustal i usuń przyczynę, a decyzję podejmij wspólnie z pacjentem."
+ ],
+ "safety": [
+  "Prawidłowy wynik glukometru lub CGM nie wyklucza kwasicy ketonowej u osoby na flozynie.",
+  "Zbyt wczesne zatrzymanie wlewu insuliny lub za mała dawka insuliny bazalnej grozi nawrotem kwasicy.",
+  "Podczas wlewu insuliny przy prawidłowej glikemii potrzebna jest glukoza, by uniknąć hipoglikemii; kontroluj też potas.",
+  "Wyklucz inne przyczyny kwasicy z luką anionową (mleczany, alkohol, metanol, glikole, salicylany, niewydolność nerek) – EDKA jest rozpoznaniem z wykluczenia."
+ ],
+ "quiz": [
+  {
+   "q": "Pacjent z cukrzycą typu 2 leczony empagliflozyną od 3 dni wymiotuje. Glikemia 168 mg/dl, pH 7,18, HCO₃⁻ 11 mEq/l, β-hydroksymaślan 4,5 mmol/l. Jak według pracy sklasyfikować ten stan?",
+   "options": [
+    "łagodna EDKA",
+    "umiarkowana EDKA",
+    "ciężka EDKA",
+    "alkoholowa kwasica ketonowa"
+   ],
+   "correct": 1,
+   "explain": "Glikemia < 200 mg/dl i ketonemia ≥ 3,0 mmol/l spełniają definicję EDKA; pH 7,00–7,24 i/lub HCO₃⁻ 10–15 mEq/l oznaczają postać umiarkowaną (ciężka: pH < 7,0 lub HCO₃⁻ < 10)."
+  },
+  {
+   "q": "Który element leczenia według pracy odróżnia postępowanie w EDKA od typowej DKA?",
+   "options": [
+    "wlew insuliny tylko przy glikemii powyżej 250 mg/dl",
+    "rezygnacja z płynów dożylnych z powodu ryzyka obrzęku",
+    "zwykle potrzebny wlew glukozy, najlepiej 10%",
+    "wodorowęglan sodu podawany rutynowo przy pH < 7,3"
+   ],
+   "correct": 2,
+   "explain": "Insulinę podaje się we wlewie ze stałą prędkością aż do wyrównania luki anionowej, a ponieważ glikemia jest prawidłowa, zwykle potrzebny jest wlew glukozy (najlepiej 10%), by zapobiec hipoglikemii."
+  },
+  {
+   "q": "Kiedy według pracy należy rozpocząć podskórną insulinę bazalną przy przechodzeniu z wlewu dożylnego?",
+   "options": [
+    "2–3 godziny przed zatrzymaniem wlewu",
+    "bezpośrednio po zatrzymaniu wlewu",
+    "6–8 godzin po zatrzymaniu wlewu",
+    "dopiero po 24 godzinach obserwacji"
+   ],
+   "correct": 0,
+   "explain": "Insulinę bazalną podaje się 2–3 godziny przed zatrzymaniem wlewu (np. 0,3 j./kg/d lub na podstawie zużycia insuliny w ostatnich 6–8 godzinach); po ustąpieniu kwasicy pacjenta obserwuje się jeszcze 24 godziny."
+  },
+  {
+   "q": "Na ile dni przed operacją praca zaleca rozważyć wstrzymanie inhibitora SGLT-2?",
+   "options": [
+    "1 dzień",
+    "24–48 godzin",
+    "7 dni",
+    "3–4 dni"
+   ],
+   "correct": 3,
+   "explain": "Odstawienie 24–48 godzin przed operacją nie miało istotnego wpływu; obecnie należy rozważyć wstrzymanie inhibitora SGLT-2 na 3–4 dni przed zabiegiem i indywidualnie dostosować insulinoterapię."
+  },
+  {
+   "q": "Dlaczego u pacjentów z EDKA przyjmujących flozyny wielomocz i wzmożone pragnienie bywają słabo wyrażone?",
+   "options": [
+    "flozyny hamują wydzielanie wazopresyny i zmniejszają diurezę",
+    "glikemia jest niewysoka, a glukoza i tak jest wydalana z moczem",
+    "kwasica ketonowa uszkadza ośrodek pragnienia w podwzgórzu",
+    "flozyny zwiększają wchłanianie zwrotne sodu i wody w kanaliku"
+   ],
+   "correct": 1,
+   "explain": "Z powodu braku wyraźnej hiperglikemii objawy osmotyczne mogą nie wystąpić, a u przyjmujących flozyny maskowanie jest jeszcze silniejsze przez nerkowe wydalanie glukozy (stosunek glukozurii do glikemii ok. 2 razy większy niż w DKA)."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Definicja EDKA (wg pracy)",
+   "back": "Glikemia < 200 mg/dl + β-hydroksymaślan ≥ 3,0 mmol/l + co najmniej jedno: pH ≤ 7,3, HCO₃⁻ ≤ 18 mEq/l, luka anionowa > 10."
+  },
+  {
+   "front": "Stopnie ciężkości EDKA",
+   "back": "Łagodna: pH 7,25–7,3 / HCO₃⁻ 15–18. Umiarkowana: pH 7,00–7,24 / HCO₃⁻ 10–15. Ciężka: pH < 7,0 / HCO₃⁻ < 10 mEq/l."
+  },
+  {
+   "front": "Jak flozyny wywołują kwasicę ketonową?",
+   "back": "Glukozuria obniża glikemię → mniej insuliny; więcej glukagonu → ketogeneza; ujemny bilans sodu i odwodnienie → kortyzol, adrenalina, glukagon → lipoliza i insulinooporność."
+  },
+  {
+   "front": "Czynniki wyzwalające EDKA",
+   "back": "Stany „głodu”: wymioty, mała podaż kalorii, dieta ketogenna, długie głodzenie, alkohol, operacja (też bariatryczna), zakażenie, uraz, ciąża, pominięcie insuliny, awaria pompy, ostre zapalenie trzustki, LADA."
+  },
+  {
+   "front": "Kryteria ustąpienia DKA/EDKA",
+   "back": "Pacjent je, pH > 7,3, HCO₃⁻ > 15 mmol/l, ketony w surowicy < 0,6 mmol/l. Potem obserwacja jeszcze 24 h (ryzyko nawrotu przy flozynie)."
+  },
+  {
+   "front": "Przejście z wlewu na insulinę podskórną po EDKA",
+   "back": "Bazalna 2–3 h przed końcem wlewu: 0,3 j./kg/d albo wg zużycia insuliny z ostatnich 6–8 h; posiłkowa 0,1 j./kg na posiłek, gdy pacjent je."
+  },
+  {
+   "front": "Flozyna a operacja i dni choroby",
+   "back": "Przed operacją wstrzymać 3–4 dni. Przy złym samopoczuciu, nudnościach, wymiotach: zmierzyć glikemię, sprawdzić ketony, pić i jeść węglowodany, dodatkowe dawki insuliny szybkodziałającej, zgłosić się do lekarza."
+  }
+ ],
+ "gloss": {
+  "EDKA": "kwasica ketonowa z prawidłową glikemią (ang. euglycemic diabetic ketoacidosis)",
+  "AKA": "alkoholowa kwasica ketonowa",
+  "AG": "luka anionowa (ang. anion gap)",
+  "D10W": "10% roztwór glukozy w wodzie",
+  "LADA": "autoimmunologiczna cukrzyca o późnym początku u dorosłych"
+ }
+}

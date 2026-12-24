@@ -1,0 +1,651 @@
+{
+ "id": "2026-12-28-leki-przeciwbolowe-ostry-bol-krzyza",
+ "date": "2026-12-28",
+ "kind": "nowosci",
+ "domain": "poz",
+ "minutes": 18,
+ "minutesFull": 31,
+ "long": false,
+ "lek": true,
+ "title": "Który lek przeciwbólowy w ostrym bólu krzyża? Metaanaliza sieciowa 98 badań",
+ "titleOrig": "Comparative effectiveness and safety of analgesic medicines for adults with acute non-specific low back pain: systematic review and network meta-analysis",
+ "why": "Ostry ból krzyża to jeden z najczęstszych powodów wizyt w POZ i na SOR, a prawie każdy pacjent wychodzi z receptą. Ta praca z _BMJ_ zebrała 98 badań (ponad 15 tys. osób) i porównała 69 leków i ich połączeń. Wniosek jest ważny dla codziennej praktyki: dowody są słabe, różnice między lekami niepewne, a tramadol i baklofen częściej szkodzą – podstawą pozostaje aktywność i uspokojenie pacjenta.",
+ "scope": {
+  "full": true,
+  "text": "Pełne tłumaczenie całej pracy (bez bibliografii). W tekście głównym: wprowadzenie, wyniki, dyskusja i wnioski. W rozwijanych omówieniach (z pełnym tekstem pod przyciskiem): metody, ocena przechodniości i budowa sieci oraz mocne strony, ograniczenia i przyszłe badania. Ryciny (wykresy sieci i wykresy leśne) opisano słownie; pełne wyniki dla każdego leku są w suplementach oryginału."
+ },
+ "readerNotes": [
+  "**Pewność dowodów**: prawie wszystkie wyniki dotyczące bólu mają małą lub bardzo małą pewność (87% porównań – bardzo mała). Ranking „tolperyzon – aceklofenak z tyzanidyną – pregabalina” nie oznacza, że te leki są najlepsze: wynik pregabaliny znikał w analizach wrażliwości, a większość porównań to dowody wyłącznie pośrednie.",
+  "**Wytyczne**: NICE NG59 (2016, aktualizacja 2020) zaleca w bólu krzyża przede wszystkim edukację, aktywność i ćwiczenia; z leków – NLPZ w najmniejszej skutecznej dawce i najkrócej; słabe opioidy (z paracetamolem lub bez) tylko w ostrym bólu, gdy NLPZ są przeciwwskazane lub nieskuteczne; nie zaleca paracetamolu w monoterapii, gabapentynoidów, leków przeciwdrgawkowych ani przeciwdepresyjnych. Wytyczne ACP (2017) dopuszczają w ostrym bólu NLPZ lub leki zwiotczające mięśnie.",
+  "**Dostępność w Polsce i w UE**: karyzoprodol wycofano z rynku UE w 2008 r. (nadużywanie). Doustny tolperyzon EMA w 2013 r. ograniczyła do spastyczności po udarze u dorosłych (reakcje nadwrażliwości) – w bólu krzyża stosuje się go poza wskazaniami. Tiokolchikozyd doustnie ma ograniczenia EMA (maks. 7 dni, ryzyko genotoksyczności). Pregabalina nie ma wskazania w ostrym bólu krzyża.",
+  "**Badania słabej jakości**: autorzy usunęli w analizie _post hoc_ dwa badania z czasopism drapieżnych; 41% badań było sponsorowanych przez przemysł. Większe efekty pochodziły z badań gorszej jakości.",
+  "**Zdarzenia niepożądane**: badania na ogół nie odróżniały zdarzenia niepożądanego od działania niepożądanego leku, a część danych była nieużyteczna – dlatego bezpieczeństwo jest raczej zaniżone niż zawyżone.",
+  "**Skala**: różnice podano na skali 0–100 (np. VAS w mm). Zwykle za klinicznie istotną uważa się różnicę ok. 10–15 punktów; autorzy przyjęli 5–10 = mała, > 10–20 = umiarkowana, > 20 = duża."
+ ],
+ "source": {
+  "authors": "Wewege MA, Bagg MK, Jones MD, Ferraro MC, Cashin AG, Rizzo RR, Leake HB, Hagstrom AD, Sharma S, McLachlan AJ, Maher CG, Day R, Wand BM, O’Connell NE, Nikolakopolou A, Schabrun S, Gustin SM, McAuley JH",
+  "journal": "BMJ",
+  "year": 2023,
+  "doi": "10.1136/bmj-2022-072962",
+  "pmid": "36948512",
+  "pmcid": "PMC10540836",
+  "citation": "Wewege MA, et al. Comparative effectiveness and safety of analgesic medicines for adults with acute non-specific low back pain: systematic review and network meta-analysis. BMJ. 2023;380:e072962."
+ },
+ "license": {
+  "name": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "changes": "Tłumaczenie na język polski całej pracy (bez bibliografii i numerów odnośników); metody, ocenę sieci oraz ograniczenia podano jako rozwijane omówienia z pełnym tłumaczeniem; ryciny opisano słownie; dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, wskazówki praktyczne, quiz i fiszki. Wykorzystanie niekomercyjne."
+ },
+ "blocks": [
+  {
+   "t": "h3",
+   "pl": "Co już wiadomo na ten temat",
+   "en": "What is already known on this topic?"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Leki przeciwbólowe są częstym leczeniem ostrego niespecyficznego bólu dolnego odcinka kręgosłupa",
+    "Wcześniejsze przeglądy porównywały leki przeciwbólowe z placebo, ale danych o ich skuteczności względem siebie jest niewiele"
+   ],
+   "en": [
+    "Analgesic medicines are a common treatment for acute non-specific low back pain",
+    "Previous reviews have evaluated analgesic medicines compared with placebo, but the evidence for the comparative effectiveness of these medicines is limited"
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Co wnosi ta praca",
+   "en": "What this study adds"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Dane o małej lub bardzo małej pewności sugerują, że niektóre leki mogą skuteczniej zmniejszać ból – ograniczeniem jest ryzyko błędu systematycznego w badaniach i nieprecyzyjność oszacowań",
+    "Dane o umiarkowanej do bardzo małej pewności sugerują, że niektóre leki mogą zwiększać ryzyko zdarzeń niepożądanych w trakcie leczenia",
+    "Lekarzom i pacjentom zaleca się ostrożność w leczeniu ostrego niespecyficznego bólu krzyża lekami przeciwbólowymi, dopóki nie zostaną opublikowane lepszej jakości badania porównujące leki bezpośrednio"
+   ],
+   "en": [
+    "Low or very low confidence evidence suggests that some analgesic medicines might be superior for reducing pain intensity, limited by trial risk of bias and imprecision in effect estimates",
+    "Evidence of moderate to very low confidence suggests that some analgesic medicines might increase the risk of adverse events during treatment",
+    "Clinicians and patients are recommended to take a cautious approach to managing acute non-specific low back pain with analgesic medicines until higher quality trials of head-to-head comparisons are published"
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Wprowadzenie",
+   "en": "Introduction"
+  },
+  {
+   "t": "p",
+   "pl": "Ostry ból dolnego odcinka kręgosłupa (trwający krócej niż sześć tygodni) to częsty powód wizyt w podstawowej opiece zdrowotnej. Ostry niespecyficzny ból krzyża, w którym nie da się wiarygodnie ustalić przyczyny patoanatomicznej, stanowi ponad 90% tych przypadków. Wytyczne praktyki klinicznej zalecają jako leczenie pierwszego rzutu poradę, uspokojenie pacjenta, zachęcanie do aktywności fizycznej i samodzielne radzenie sobie z objawami. Leczenie drugiego rzutu obejmuje interwencje niefarmakologiczne (np. terapię manualną) i leki przeciwbólowe. Badania ankietowe w podstawowej opiece zdrowotnej wskazują, że wielu dorosłych otrzymuje lek przeciwbólowy (48% w Wielkiej Brytanii i 61% w Australii).",
+   "en": "Acute low back pain (for less than six weeks’ duration) is a common presentation in primary care. Acute non-specific low back pain, in which a pathoanatomical cause of pain cannot be reliably determined, represents more than 90% of these presentations. Clinical practice guidelines recommend advice, reassurance, encouragement of physical activity, and self-management of symptoms as first line care. Second line care includes non-pharmacological interventions (eg, manual therapy) and analgesic medicines. Surveys about primary care indicate many adults receive an analgesic medicine (48% in the UK and 61% in Australia)."
+  },
+  {
+   "t": "p",
+   "pl": "Lekarz przepisujący lek na ból krzyża musi wybierać spośród leków o różnych właściwościach przeciwbólowych i profilach bezpieczeństwa. Przeglądy systematyczne, które porównywały leki tylko z placebo, jedynie częściowo pomagają w tej decyzji. Metaanaliza sieciowa (ang. _network meta-analysis_, NMA) łączy bezpośrednie i pośrednie informacje z sieci randomizowanych badań klinicznych, by oszacować skuteczność wielu metod leczenia względem siebie. Ten typ badania uwzględnia dane z badań z grupą placebo i badań porównujących leczenie aktywne. Wcześniejsza metaanaliza sieciowa porównała skuteczność klas leków przeciwbólowych w ramach szerszej oceny interwencji farmakologicznych i niefarmakologicznych. Nie ma jednak kompleksowej oceny poszczególnych leków, która pomogłaby wybrać najlepszy lek w ostrym niespecyficznym bólu krzyża.",
+   "en": "Clinicians who prescribe medicines for low back pain must choose between medicines with different analgesic properties and safety profiles. Systematic reviews that compared medicines with placebo only partially inform this decision. A network meta-analysis combines direct and indirect information across a network of randomised clinical trials to estimate the comparative effectiveness of multiple treatments. This study type incorporates evidence from placebo controlled trials and trials of comparative effectiveness. A previous network meta-analysis compared the effectiveness of classes of analgesic medicines as part of a broader evaluation of pharmacological and non-pharmacological interventions. However, no comprehensive evaluation of individual medicines is available to inform clinical decision making for the best medicine for acute non-specific low back pain."
+  },
+  {
+   "t": "p",
+   "pl": "W naszym badaniu użyliśmy metaanalizy sieciowej, by porównać skuteczność leków przeciwbólowych u dorosłych z ostrym niespecyficznym bólem dolnego odcinka kręgosłupa.",
+   "en": "Our study used a network meta-analysis to evaluate the comparative effectiveness of analgesic medicines for adults with acute non-specific low back pain."
+  },
+  {
+   "t": "more",
+   "title": "Metody",
+   "sum": "Przegląd systematyczny z metaanalizą sieciową (PRISMA-NMA, protokół PROSPERO CRD42019145257). Włączano badania randomizowane u dorosłych (≥ 18 lat) z ostrym niespecyficznym bólem krzyża, porównujące lek przeciwbólowy podawany ogólnie (NLPZ, paracetamol, opioidy, leki przeciwdrgawkowe, przeciwdepresyjne, zwiotczające mięśnie, kortykosteroidy; zarejestrowane przez FDA, MHRA, EMA lub TGA w 2021 r.) z innym lekiem, placebo lub brakiem leczenia, bez ograniczeń językowych; leczenie lub pomiar co najmniej 24 h po podaniu (wykluczono badania tylko natychmiastowego działania i z „wzbogaconą” rekrutacją). Przeszukano 5 baz i 3 rejestry do 20 lutego 2022 r.; selekcję, ekstrakcję i ocenę ryzyka błędu (RoB 2) robiło niezależnie dwóch autorów.\n\nPunkty końcowe pierwszorzędowe: natężenie bólu (0–100) na koniec leczenia i bezpieczeństwo (liczba osób z jakimkolwiek zdarzeniem niepożądanym); drugorzędowe: sprawność (0–100), ciężkie zdarzenia niepożądane, przerwanie udziału z dowolnego powodu. Skale przeliczano na 0–100; brakujące SD przypisywano (30/100 ból, 35/100 sprawność). Różnicę 5–10 punktów uznano za małą, > 10–20 za umiarkowaną, > 20 za dużą. Model efektów losowych (netmeta w R), wskaźniki P, pewność metodą CINeMA (6 domen). Analizy wrażliwości: bez badań o dużym ryzyku błędu, dawek ponad zakres, bólu wyjściowego > 70/100, badań < 50 osób, danych imputowanych; _post hoc_ bez 2 badań z czasopism drapieżnych i wg sponsorowania przez przemysł. Węzłami były poszczególne leki (analiza pierwszorzędowa) lub klasy (drugorzędowa). Pacjenci nie uczestniczyli formalnie w badaniu.",
+   "min": 10,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Postępowaliśmy zgodnie z wytycznymi PRISMA-NMA (ang. _Preferred Reporting Items for Systematic reviews and Meta-Analyses – network meta-analysis_). Praca jest częścią większego projektu (PROSPERO CRD42019145257) oceniającego leki przeciwbólowe w bólu krzyża. Opublikowany protokół jest w suplemencie 1, a jego aktualizacje w suplemencie 2a i 2b.",
+     "en": "We followed the Preferred Reporting Items for Systematic reviews and Meta-Analyses-network meta-analysis (PRISMA-NMA) statement for this article. This report is part of a larger project (PROSPERO CRD42019145257) evaluating analgesic medicines for low back pain. The published protocol appears in supplement 1, and protocol updates are in supplement 2a and 2b."
+    },
+    {
+     "t": "h3",
+     "pl": "Kryteria włączenia",
+     "en": "Eligibility criteria"
+    },
+    {
+     "t": "p",
+     "pl": "Włączaliśmy randomizowane badania kontrolowane u dorosłych (≥ 18 lat) z ostrym niespecyficznym bólem krzyża, porównujące lek przeciwbólowy z innym lekiem przeciwbólowym, placebo lub brakiem leczenia (w tym kontynuacją zwykłej opieki lub listą oczekujących). Nie ograniczaliśmy kryteriów ze względu na język ani status publikacji. Wykluczaliśmy badania z „wzbogaconą” rekrutacją (ang. _enriched enrolment_), bo ta metoda narusza założenie przechodniości.",
+     "en": "We included randomised controlled trials of adults (≥18 years) with acute non-specific low back pain. We included randomised controlled trials that compared an analgesic medicine with another analgesic medicine, placebo medicine, or no treatment (including continuation of usual care or being placed on a waitlist). We did not restrict our criteria by language or publication status. We excluded randomised controlled trials with enriched enrolment because this method violates the transitivity assumption."
+    },
+    {
+     "t": "p",
+     "pl": "Włączaliśmy niesteroidowe leki przeciwzapalne (NLPZ), paracetamol, opioidy, leki przeciwdrgawkowe, przeciwdepresyjne, zwiotczające mięśnie szkieletowe i kortykosteroidy z klasyfikacji ATC Światowej Organizacji Zdrowia (suplement 2c). Leki musiały mieć w 2021 r. dopuszczenie do stosowania u ludzi wydane przez amerykańską FDA, brytyjską MHRA, Europejską Agencję Leków lub australijską TGA. Włączaliśmy też dodatkowe zarejestrowane leki z tych klas znalezione w trakcie przeglądu. Leki musiały być podawane ogólnie (np. doustnie, dożylnie, domięśniowo), pojedynczo lub w preparatach złożonych, w dowolnej dawce. Wykluczaliśmy podanie miejscowe (np. na skórę i zewnątrzoponowo). Badania z niefarmakologicznymi interwencjami towarzyszącymi włączaliśmy i uwzględnialiśmy je w ocenie przechodniości.",
+     "en": "We included non-steroidal anti-inflammatory drugs, paracetamol, opioids, anticonvulsants, antidepressants, skeletal muscle relaxants, or corticosteroids from the World Health Organization Anatomical Therapeutic Chemical system (supplement 2c). Medicines must have had a license for use in humans in 2021 by the US Food and Drug Administration, UK Medicine and Healthcare Products Regulatory Agency, European Medicines Agency, or Australian Therapeutic Goods Administration. We included additional licensed medicines in these classes that were identified during the review process. Medicines must have been administered systemically (eg, oral, intravenous, and intramuscular) as a single drug or combination formulations, at any dose. We excluded non-systemic administrations (eg, topical and epidural). Trials that used non-pharmacological co-interventions were included and were considered in the assessment of transitivity."
+    },
+    {
+     "t": "p",
+     "pl": "Włączaliśmy tylko badania, w których lek podawano co najmniej 24 godziny albo – przy jednorazowym podaniu – wyniki na koniec leczenia mierzono co najmniej 24 godziny później. Ten próg wykluczał badania oceniające wyłącznie natychmiastowe działanie przeciwbólowe, prowadzone zwykle w ostrej pomocy doraźnej lub w warunkach eksperymentalnych, które różnią się od podstawowej opieki zdrowotnej.",
+     "en": "We only included trials that assessed the effects of medicines that had been administered for a minimum of 24 h or, where single administration was used, outcomes at the end of treatment had to have been measured a minimum of 24 h later. This threshold excluded trials that tested the analgesic effect of medicines on immediate term outcomes only, which typically examined acute emergency care or experimental settings and is different to primary care."
+    },
+    {
+     "t": "h3",
+     "pl": "Źródła danych",
+     "en": "Data sources"
+    },
+    {
+     "t": "p",
+     "pl": "Przeszukaliśmy pięć elektronicznych baz danych i trzy rejestry badań klinicznych (Medline, PubMed, Embase, CINAHL, Cochrane Central Register of Controlled Trials, ClinicalTrials.gov, EU Clinical Trials Register oraz International Clinical Trial Registry Platform WHO) od ich powstania do 20 lutego 2022 r. Pełne strategie wyszukiwania są w suplemencie 2d. Przeszukaliśmy też wcześniejsze przeglądy i piśmiennictwo włączonych badań, co nie dało dodatkowych rekordów.",
+     "en": "We searched five electronic databases and three clinical trial registers (Medline, PubMed, Embase, CINAHL, the Cochrane Central Register of Controlled Trials, ClinicalTrials.gov, EU Clinical Trials Register, and the World Health Organization’s International Clinical Trial Registry Platform) from database inception until 20 February 2022. Full search strategies appear in supplement 2d. We also searched previous reviews and reference lists of included trials, which returned no additional records."
+    },
+    {
+     "t": "h3",
+     "pl": "Identyfikacja badań",
+     "en": "Study identification"
+    },
+    {
+     "t": "p",
+     "pl": "Dwóch autorów (MAW i jeden z: MDJ, MCF, AGC, RRNR, HBL, ADH lub SSh) niezależnie oceniało rekordy na podstawie tytułu i streszczenia oraz pełnego tekstu w programie Covidence. Autorzy mieli doświadczenie z podobnymi kryteriami włączenia i zostali przeszkoleni do tego przeglądu. Rozbieżności rozstrzygano w dyskusji, a w razie potrzeby arbitrażem trzeciego autora (JHM). W razie potrzeby do autora korespondencyjnego badania zwracano się do trzech razy, by ustalić, czy rekord spełnia kryteria. Wszystkie włączone rekordy powiązano, by ustalić unikalne badania.",
+     "en": "Two authors (MAW and one of MDJ, MCF, AGC, RRNR, HBL, ADH, or SSh) independently screened records by title and abstract and full text in Covidence. Authors were experienced with similar eligibility criteria and were trained for this review. Discrepancies were resolved through discussion and arbitration from a third author (JHM). If required, the corresponding author of the trial was contacted up to three times to determine record eligibility. All included records underwent linkage to establish unique trials."
+    },
+    {
+     "t": "h3",
+     "pl": "Punkty końcowe i ekstrakcja danych",
+     "en": "Outcomes and data extraction"
+    },
+    {
+     "t": "p",
+     "pl": "Dwóch autorów (MAW i jeden z: MDJ, MCF, AGC, RRNR, HBL, ADH lub SSh) niezależnie wyodrębniało dane z włączonych badań do standardowych arkuszy, a rozbieżności rozstrzygano w dyskusji. Autorzy mieli doświadczenie z tymi arkuszami.",
+     "en": "Two authors (MAW and one of MDJ, MCF, AGC, RRNR, HBL, ADH, or SSh) independently extracted data from included trials into standardised spreadsheets, with discrepancies resolved through discussion. Authors were experienced with these extraction sheets."
+    },
+    {
+     "t": "p",
+     "pl": "Wyodrębnialiśmy informacje o cechach badań (kraj, miejsce, liczba ośrodków, liczebność próby, czas trwania), uczestnikach (rozpoznanie, czas trwania bólu krzyża, liczba mężczyzn i kobiet, natężenie bólu na początku, choroby współistniejące), interwencjach (lek, droga podania, czas leczenia, dawkowanie, stosowanie leków ratunkowych, zapewnienie zwykłej opieki, interwencje towarzyszące zlecone przez badaczy) i punktach końcowych.",
+     "en": "We extracted information on trial characteristics (country, setting, number of trial sites, sample size, duration), participants (diagnosis, duration of low back pain, numbers of men and women, pain intensity at baseline, comorbidities), interventions (medicine, route of administration, duration of intervention, dosage, usage of rescue medication, provision of usual care, co-interventions prescribed by trial investigators), and outcomes."
+    },
+    {
+     "t": "p",
+     "pl": "Pierwszorzędowymi punktami końcowymi były: natężenie bólu krzyża (skala 0–100, liczby całkowite) na koniec leczenia oraz bezpieczeństwo (liczba uczestników, u których wystąpiło jakiekolwiek zdarzenie niepożądane w okresie leczenia). Punkt „koniec leczenia” uwzględnia różny czas leczenia poszczególnymi lekami. Drugorzędowymi punktami końcowymi były: sprawność swoista dla dolnego odcinka kręgosłupa (skala 0–100, liczby całkowite), szkodliwość (liczba uczestników z ciężkim zdarzeniem niepożądanym w okresie leczenia) i akceptowalność (liczba uczestników, którzy z jakiegokolwiek powodu przerwali udział w badaniu przed końcem leczenia).",
+     "en": "The primary outcomes were low back pain intensity (0-100 scale, values as integers) at the end of treatment, and safety (number of participants who had any adverse event during the treatment period). The end of treatment endpoint accounts for the different treatment durations of medicines. Secondary outcomes were low back specific function (0-100 scale, values as integers), harm (number of participants who had a serious adverse event during the treatment period), and acceptability (number of participants who stopped participation in the trial for any reason before the end of treatment)."
+    },
+    {
+     "t": "p",
+     "pl": "Dla natężenia bólu i sprawności wyodrębniano dane z ciągłych skal samooceny w punkcie czasowym najbliższym końca leczenia. Hierarchia formatów danych: (1) średnia i odchylenie standardowe w grupie na koniec leczenia, (2) średnia zmiana od wartości wyjściowej i odchylenie standardowe, (3) różnice między grupami. Gdy badanie podawało kilka miar natężenia bólu, kolejność pierwszeństwa była taka: 100-milimetrowa wizualna skala analogowa (VAS), 10-centymetrowa VAS, 11-punktowa skala numeryczna, skala z miary złożonej, skala porządkowa. Podobnie dla sprawności: kwestionariusz Oswestry (ang. _Oswestry Disability Index_), kwestionariusz Rolanda-Morrisa, skala z miary złożonej, skala porządkowa. Dane o natężeniu bólu i sprawności przed analizą przeliczono na skalę 0–100, by ułatwić interpretację kliniczną. Dane w innych formach (np. mediana lub błąd standardowy) przekształcono. Gdy miary rozproszenia nie były podane i nie dało się ich uzyskać, przypisywano medianę odchylenia standardowego z włączonych badań o małym ryzyku błędu (30/100 dla natężenia bólu i 35/100 dla sprawności). Dla bezpieczeństwa, szkodliwości i akceptowalności wyodrębniano liczbę uczestników w grupie z co najmniej jednym zdarzeniem.",
+     "en": "For pain intensity and function, data from continuous self-reported scales were extracted at the time point closest to end of treatment. The hierarchy for extraction of data formats was (1) group mean and standard deviation at end of treatment, (2) group mean change from baseline and standard deviation, and (3) between group differences. Data from studies reporting multiple measures for pain intensity were prioritised as follows: 100 mm visual analogue scale, 10 cm visual analogue scale, 11 point numerical rating scale, rating scale from a composite measure, and ordinal scale. Data from studies that reported multiple measures for function were prioritised similarly: Oswestry Disability Index, Roland Morris Disability Questionnaire, rating scale from a composite measure, ordinal scale. Data for pain intensity and function were normalised to 0-100 scales before analysis to improve clinical interpretability. Data presented in other forms (eg, median or standard error) were transformed. If measures of variance were not reported and unobtainable, the median standard deviation value from included studies with low risk of bias was imputed (30/100 for pain intensity and 35/100 for function). The number of participants per group who had one or more events was extracted for safety, harm, and acceptability."
+    },
+    {
+     "t": "p",
+     "pl": "Do autora korespondencyjnego badania pisano e-mailem do trzech razy z prośbą o brakujące wyniki (np. średnia i odchylenie standardowe natężenia bólu lub sprawności, liczba uczestników ze zdarzeniami niepożądanymi) i dane demograficzne (np. wiek, płeć, wyjściowe natężenie bólu).",
+     "en": "The corresponding author of a trial was contacted up to three times via email to request missing outcomes (eg, mean and standard deviation for pain intensity or function and number of participants who had adverse events) and demographic data (eg, age, sex, baseline pain intensity)."
+    },
+    {
+     "t": "h3",
+     "pl": "Ryzyko błędu systematycznego",
+     "en": "Risk of bias"
+    },
+    {
+     "t": "p",
+     "pl": "Dwóch autorów (MAW i jeden z: MDJ, MCF, AGC, RRNR, HBL, ADH lub SSh) niezależnie oceniało ryzyko błędu na poziomie punktu końcowego narzędziem Cochrane do oceny ryzyka błędu w badaniach randomizowanych (RoB 2). Dla każdego punktu końcowego oceniano pięć domen: proces randomizacji, odstępstwa od zaplanowanych interwencji, brakujące dane, pomiar punktu końcowego i wybór raportowanego wyniku. Oceny przedstawiono graficznie narzędziem robvis.",
+     "en": "Two authors (MAW and one of MDJ, MCF, AGC, RRNR, HBL, ADH, or SSh) independently appraised outcome level risk of bias using the Cochrane tool for assessing risk of bias in randomised trials (RoB 2). For each outcome, we assessed risk of bias across five domains: randomisation process, deviations from intended interventions, missing outcome data, measurement of the outcome, and selection of the reported result. We visualised risk of bias ratings using the robvis tool."
+    },
+    {
+     "t": "h3",
+     "pl": "Synteza i analiza danych",
+     "en": "Data synthesis and analysis"
+    },
+    {
+     "t": "p",
+     "pl": "**Ocena przechodniości.** Przechodniość – kluczowe założenie dla wiarygodnego szacowania porównań pośrednich – oceniono przed analizami. Sprawdzono rozkłady zaplanowanych z góry modyfikatorów efektu w porównaniach w sieci: wyjściowe natężenie bólu (zmienna ciągła), obecność interwencji towarzyszących (dwuwartościowa), liczebność próby (ciągła), wymóg, by uczestnicy nie byli wcześniej leczeni badanym lekiem (dwuwartościowa), i dawka leku (dwuwartościowa). Dawkę klasyfikowano jako mieszczącą się w standardowym zakresie lub powyżej niego, na podstawie Prescriber’s Digital Reference, Monthly Index of Medical Specialties lub Australian Medicines Handbook; gdy te były niedostępne – według zarejestrowanego zakresu dawek.",
+     "en": "Transitivity, the key assumption for valid estimation of indirect comparisons, was assessed before conducting analyses. The distributions of prespecified effect modifiers were examined across network comparisons: baseline pain intensity (continuous), presence of co-interventions (binary), sample size (continuous), whether participants were required to be previously untreated to the test medicine (binary), and medicine dose (binary). Dose was classified as within or above the standard dosing range, sourced from the Prescriber’s Digital Reference, Monthly Index of Medical Specialties, or Australian Medicines Handbook. If unavailable, the licensed dosing range was used."
+    },
+    {
+     "t": "p",
+     "pl": "**Miary efektu.** Porównania średnich i odchyleń standardowych natężenia bólu i sprawności na koniec leczenia analizowano jako różnicę średnich (ang. _mean difference_, MD) z 95% przedziałem ufności na skali 0–100 (liczby całkowite). Częstość zdarzeń (bezpieczeństwo, szkodliwość, akceptowalność) porównywano za pomocą ryzyka względnego (RR) z 95% przedziałem ufności. Efekt uznawano za istotny statystycznie, gdy 95% przedział ufności nie obejmował wartości braku efektu. Dla natężenia bólu i sprawności różnice między grupami uznawano za małe przy 5–10 punktach, umiarkowane przy > 10–20 punktach i duże przy > 20 punktach. Pewność oszacowań oceniano metodą CINeMA (ang. _Confidence in Network Meta-Analysis_), uwzględniającą sześć domen: ryzyko błędu w badaniach, błąd publikacji, niebezpośredniość, nieprecyzyjność, heterogeniczność i niespójność. Opis oceny każdej domeny jest w protokole.",
+     "en": "We analysed comparisons of between group level mean and standard deviation values for pain intensity and function at end of treatment using mean difference with 95% confidence intervals on a 0-100 scale (values as integers). We also analysed comparisons of between group level event rates for safety, harm, and acceptability by risk ratio with 95% confidence intervals. Effects were considered statistically significant when the 95% confidence interval did not cross the null. For pain intensity and function, between group differences were considered small if 5-10 points, moderate if more than 10-20 points, and large if more than 20 points. Confidence in the effect estimates was judged using Confidence in Network Meta-Analysis (CINeMA), which considered six domains: trial level risk of bias, reporting bias, indirectness, imprecision, heterogeneity, and incoherence. Descriptions of how we considered each domain are available in our protocol."
+    },
+    {
+     "t": "p",
+     "pl": "**Podejście analityczne.** Przeprowadziliśmy metaanalizę sieciową z efektami losowymi w pakiecie netmeta w R, który stosuje metodę częstościową opartą na teorii grafów, zgodnie z teorią sieci elektrycznych. Metoda jest dwuetapowa: oszacowania efektów z badań i ich wariancje są łączone i ważone odwrotnością wariancji. Założyliśmy wspólną wariancję heterogeniczności w całej sieci dla każdego punktu końcowego, dodawaną do każdego porównania i szacowaną uogólnioną metodą momentów DerSimoniana-Lairda. Zależne obserwacje z badań z więcej niż trzema grupami uwzględniono przez wsteczne przeliczenie wariancji. Wyniki przedstawiono jako zbiorcze względne miary efektu (różnica średnich lub ryzyko względne) z 95% przedziałami ufności, przy założeniu rozkładu normalnego efektów, dla każdej możliwej pary leczenia. Obliczyliśmy wskaźniki P (ang. _P scores_ – częstościowy odpowiednik pola pod skumulowaną krzywą rankingu, SUCRA), mierzące pewność, że dane leczenie jest lepsze od każdego innego. Dla każdego porównania obliczono oszacowania heterogeniczności i odsetek zmienności niewynikający z błędu losowego. Obliczono też statystyki heterogeniczności w całej sieci, w obrębie układów badań i między nimi. Spójność (statystyczną zgodność efektów bezpośrednich i pośrednich w zamkniętych pętlach) oceniano tymi statystykami, a uzupełniająco modelem interakcji układ × leczenie, wykresem „net heat” i podejściem rozdzielania dowodów pośrednich i bezpośrednich (ang. _node splitting_). Efekty małych badań oceniano wykresami lejkowymi skorygowanymi dla porównań, względem placebo (suplement 3).",
+     "en": "We performed a random effects network meta-analysis using the netmeta package in R, which implements a frequentist method based on a graph theoretical approach, according to electrical network theory. The method follows a two stage approach, in which study effect estimates and their variances are synthesised and weighted by the inverse of their variance. We assumed a common heterogeneity variance across the network for each outcome, which was added to each comparison of the network and estimated via the generalised DerSimonian-Laird method of moments estimator. Dependent observations from trials with more than three groups were accounted for with a back calculation of variances. Results from the network meta-analysis were presented as summary relative effect sizes (mean difference or risk ratio) along with 95% confidence intervals, derived assuming a normal distribution of the effects, for each possible pair of treatments. We calculated P scores (the frequentist equivalent of the surface under the cumulative ranking curve (SUCRA)) to measure the extent of certainty that a treatment is better than any other treatment. Estimates of heterogeneity and the proportion of variability that was not due to sampling error were calculated for each comparison. Statistics were also calculated for heterogeneity across the network, within designs, and between designs. We evaluated coherence (statistical agreement between direct and indirect treatment effects in closed loops) by use of these heterogeneity statistics, and complemented with the design by treatment interaction model, the net heat plot, and the Separating Indirect from Direct Evidence (node splitting) approach. Small trial effects were evaluated using comparison adjusted funnel plots, with reference to placebo (supplement 3)."
+    },
+    {
+     "t": "p",
+     "pl": "**Definicje węzłów.** W analizie pierwszorzędowej węzłami sieci były poszczególne leki. Każdy lek pojedynczy lub preparat złożony był osobnym węzłem. Zarejestrowane postaci o przedłużonym uwalnianiu traktowano jako osobne węzły względem konwencjonalnych postaci tego samego leku. Różne drogi podania tego samego leku (lub połączenia) łączono w jeden węzeł. Gdy badanie miało więcej niż jedną grupę interwencji w tym samym zakresie dawek, dane łączono.",
+     "en": "The nodes for the primary analysis of each outcome were defined at the level of the medicines. Each single drug or combination formulation was a separate node. We considered licensed sustained release formulations as separate nodes to conventional formulations of the same medicine. Different routes of administration for the same medicine (or combination) were merged into the same node. Where trials reported more than one intervention group within the same dosing range, we combined the outcome data."
+    },
+    {
+     "t": "p",
+     "pl": "W analizie drugorzędowej węzłami sieci były klasy leków. Leki łączono w klasy na podstawie wiedzy zespołu autorów, wytycznych klinicznych i wcześniejszych przeglądów (suplement 2a).",
+     "en": "The secondary analysis considered classes of medicines as separate nodes in the network for each outcome. Medicines were combined into classes based on expertise of the author team, clinical guidelines, and previous reviews (supplement 2a)."
+    },
+    {
+     "t": "p",
+     "pl": "**Analizy dodatkowe.** Zaplanowane z góry analizy wrażliwości dla pierwszorzędowych punktów końcowych (natężenie bólu i bezpieczeństwo) oceniały wpływ usunięcia: badań o ogólnie dużym ryzyku błędu, leków w dawkach powyżej standardowego lub zarejestrowanego zakresu, grup z wyjściowym natężeniem bólu > 70/100, badań z łączną liczebnością < 50 uczestników oraz badań z przypisanymi (imputowanymi) danymi. Analizy te wykonywano, gdy struktura sieci pozostawała taka sama jak w analizie pierwszorzędowej. Przeprowadziliśmy też analizę wrażliwości _post hoc_, usuwając dwa badania opublikowane w czasopismach drapieżnych, budzące wątpliwości co do rzetelności (suplement 2b). Na prośbę recenzentów wykonaliśmy analizę _post hoc_ dotyczącą sponsorowania przez przemysł.",
+     "en": "Prespecified sensitivity analyses of the primary outcomes (pain intensity and safety) assessed the effect of removing trials with overall high risk of bias, removing medicines with dosages above the standard or licensed dosing range, removing groups with baseline pain intensity above 70/100, removing trials with total sample sizes of fewer than 50 participants, and removing trials where data were imputed. These analyses were done where the network structure remained the same as the primary analysis. We also conducted a post hoc sensitivity analysis in which we removed two trials that were published in predatory journals, with concerns for research integrity (supplement 2b). We were asked during peer review to perform a post hoc sensitivity analysis on industry sponsorship."
+    },
+    {
+     "t": "h3",
+     "pl": "Udział pacjentów i społeczeństwa",
+     "en": "Patient and public involvement"
+    },
+    {
+     "t": "p",
+     "pl": "W badaniu nie uczestniczyli formalnie przedstawiciele pacjentów ani społeczeństwa. Z powodu ograniczonego finansowania nie mogliśmy współpracować z organizacjami pacjentów, a protokół powstał, zanim udział pacjentów i społeczeństwa w przeglądach stał się standardem. Zespół przedstawił wyniki znajomym lekarzom oraz osobom spoza medycyny, z którymi łączą go relacje osobiste, i zebrał od nich nieformalne opinie na podstawie ich doświadczeń z bólem krzyża – jako pacjentów lub lekarzy.",
+     "en": "This study did not involve any patient representatives or members of the public in a formal capacity. As a result of limited funding, we were not able to engage with consumer groups and the review protocol was drafted before the involvement of patients and the public in reviews became standard practice. The review team provided the results of the review to their clinical colleagues and individuals from the general public with whom they had personal relationships. The team sought informal feedback from these individuals based on their experiences with low back pain as either patients or clinicians."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Wyniki",
+   "en": "Results"
+  },
+  {
+   "t": "p",
+   "pl": "Znaleźliśmy 154 kwalifikujące się rekordy odpowiadające 124 badaniom. Rejestracje 26 badań oznaczono jako przerwane, trwające lub o nieznanym statusie. Ostatecznie włączyliśmy 98 randomizowanych badań kontrolowanych opublikowanych w latach 1964–2021 (ryc. 1). 1300 rekordów wykluczonych na etapie pełnego tekstu wymieniono w suplemencie 2e. 98 włączonych badań (n = 15 134 uczestników) oceniało 70 unikalnych interwencji (69 leków lub połączeń oraz placebo; suplement 2f). Żadne badanie nie miało grupy bez leczenia.",
+   "en": "We identified 154 eligible records corresponding to 124 eligible trials. Twenty six trial registrations were noted as terminated, ongoing, or unknown. Therefore, we included 98 randomised controlled trials published between 1964 and 2021 (fig 1). The 1300 records excluded during full text screening are provided in supplement 2e. The 98 included trials (n=15 134 participants) evaluated 70 unique interventions (69 medicines or combinations, and placebo; supplement 2f). No trials included a no treatment group."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 1 (w oryginale): schemat identyfikacji, selekcji i włączania badań.",
+   "en": "Fig 1 Flow diagram of study identification, screening, and inclusion"
+  },
+  {
+   "t": "p",
+   "pl": "Cechy uczestników (tab. 1) odpowiadały typowej populacji z ostrym niespecyficznym bólem krzyża: 49% kobiet, średni wiek przeważnie 30–60 lat, czas trwania bólu od 24 godzin do 21 dni, mediana wyjściowego natężenia bólu 65/100 (rozstęp międzykwartylowy 57–72) w włączonych badaniach. 38 (39%) z 98 badań miało grupę placebo, w 66 badaniach (67%) zaślepieni byli zarówno uczestnicy, jak i lekarze, a 40 badań (41%) podało sponsorowanie przez przemysł. Analizy dotyczące sponsorowania są w suplemencie 2. Cechy uczestników, interwencji i punktów końcowych są w suplementach 2g i 2h. Cechy rejestracji badań przerwanych, trwających lub o nieznanym statusie – w suplemencie 2i.",
+   "en": "Participant characteristics (table 1) reflected typical acute non-specific low back pain populations: 49% women, mean age mostly between 30 and 60 years, low back pain duration ranged from 24 h to 21 days, and median pain intensity at baseline of 65/100 (interquartile range 57-72) across included trials. Thirty eight (39%) of 98 trials were placebo controlled, 66 trials (67%) masked both participants and clinicians, and 40 trials (41%) reported industry sponsorship. Analyses on industry sponsorship are reported in supplement 2. Characteristics about participants, interventions, and outcomes are available in supplement 2g and 2h. Characteristics about trial registrations noted as terminated, ongoing, or unknown are available in supplement 2i."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 1. Podsumowanie badań włączonych do przeglądu",
+   "head": [
+    "Cecha",
+    "Liczba (%)"
+   ],
+   "rows": [
+    [
+     "Kobiety (podane w 71 badaniach)",
+     "5700 (49)"
+    ],
+    [
+     "Mężczyźni (podane w 71 badaniach)",
+     "5927 (51)"
+    ],
+    [
+     "Wyjściowe natężenie bólu (0–100) (podane w 60 badaniach)*",
+     "65 (57–72)"
+    ],
+    [
+     "Leki pojedyncze",
+     "42/69 (61)"
+    ],
+    [
+     "Połączenia leków",
+     "27/69 (39)"
+    ],
+    [
+     "Czas leczenia, dni†",
+     "1–42"
+    ],
+    [
+     "W standardowym/zarejestrowanym zakresie dawek",
+     "168/172 (98)"
+    ],
+    [
+     "Badania z placebo",
+     "38/98 (39)"
+    ],
+    [
+     "Podwójnie zaślepione (uczestnik i lekarz)",
+     "66/98 (67)"
+    ],
+    [
+     "Sponsorowanie/kontrola przez przemysł",
+     "40/98 (41)"
+    ],
+    [
+     "Jednoośrodkowe (podane w 76 badaniach)",
+     "28/76 (37)"
+    ],
+    [
+     "Wieloośrodkowe (podane w 76 badaniach)",
+     "48/76 (63)"
+    ],
+    [
+     "Badania analizowane – leki‡: natężenie bólu",
+     "66/98 (67)"
+    ],
+    [
+     "– bezpieczeństwo",
+     "68/92 (74)"
+    ],
+    [
+     "– sprawność",
+     "33/44 (75)"
+    ],
+    [
+     "– akceptowalność",
+     "74/79 (94)"
+    ],
+    [
+     "Badania analizowane – klasy‡: natężenie bólu",
+     "45/65 (69)"
+    ],
+    [
+     "– bezpieczeństwo",
+     "46/59 (78)"
+    ],
+    [
+     "– sprawność",
+     "23/29 (79)"
+    ],
+    [
+     "– akceptowalność",
+     "53/53 (100)"
+    ]
+   ],
+   "note": "Dane to n (%) lub n/N (%), o ile nie podano inaczej. * Mediana (rozstęp międzykwartylowy); dane z innych skal przeliczono na 0–100. † Zakres. ‡ Liczba badań włączonych do metaanalizy sieciowej (po ocenie diagnostyki sieci) spośród badań mierzących dany punkt końcowy; wartości < 100% oznaczają brak danych z co najmniej jednego badania."
+  },
+  {
+   "t": "p",
+   "pl": "42 leki podawano w monoterapii, a 27 w połączeniach (suplement 2f). Czas leczenia wynosił od jednego dnia (pojedyncze podanie) do 42 dni. W 80 (82%) z 98 badań leki podawano doustnie, a 168 (98%) ze 172 leków podawano w standardowym lub zarejestrowanym zakresie dawek (tab. 1). W dwóch badaniach były co najmniej dwie grupy interwencji w tym samym zakresie dawek; połączyliśmy je.",
+   "en": "Forty two medicines were administered as a monotherapy and 27 as combinations (supplement 2f). Treatment duration ranged from one day (single administration) to 42 days. Eighty (82%) of 98 trials administered medicines orally, and 168 (98%) of 172 medicines were administered within a standard or licensed dosing range (table 1). Two trials reported two or more intervention groups within the same dosing range that we combined."
+  },
+  {
+   "t": "more",
+   "title": "Ocena przechodniości i niespójności; budowa sieci",
+   "sum": "Z powodu niespójności lub heterogeniczności usunięto 4 badania; niektóre porównania (m.in. ibuprofen vs placebo i paracetamol vs placebo dla bólu) nadal wykazywały niespójność (P < 0,10) – wynik należy czytać ostrożnie. Pewność obniżano najczęściej z powodu nieprecyzyjności, heterogeniczności i ryzyka błędu.\n\nDane o bólu analizowano w 66 z 98 badań (10 o małym, 36 z pewnymi zastrzeżeniami, 20 o dużym ryzyku błędu; w 15 przypisano SD). Badania nie tworzyły jednej sieci: sieć placebo – 39 interwencji w 54 badaniach, dowody bezpośrednie tylko dla 52 (7%) z 741 porównań; sieć naproksenu – 13 leków w 10 badaniach, bezpośrednie dla 14 (18%) z 78 porównań; 2 badania poza sieciami.",
+   "min": 3,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Pełną ocenę przechodniości ograniczała mała liczba badań na porównanie (suplement 2j). Podczas oceny diagnostyki sieci znaleziono cztery badania z rozbieżnościami metodologicznymi niezgodnymi z siecią (dwa z powodu niespójności w sieci i dwa z powodu heterogeniczności w porównaniach) i usunięto je ze wszystkich analiz (suplement 2k). Następnie ponownie oceniliśmy diagnostykę zaktualizowanych modeli i zgodziliśmy się przejść do interpretacji oszacowań. Niektóre porównania wykazują jednak niewyjaśnioną niespójność, dlatego należy je interpretować ostrożnie. Ważne przykłady to efekty dla natężenia bólu w porównaniach ibuprofen vs placebo i paracetamol vs placebo, w których rozbieżności między dowodami bezpośrednimi i pośrednimi dały P < 0,10 w podejściu rozdzielania dowodów pośrednich i bezpośrednich. Pełna diagnostyka sieci dla zaktualizowanych modeli jest w suplemencie 3. Pozostałe wątpliwości dotyczące heterogeniczności i niespójności sieci uwzględniono, obniżając pewność oszacowań. Podsumowanie pewności oszacowań jest w suplemencie 2l. Najczęstsze powody obniżenia pewności to nieprecyzyjność, heterogeniczność i ryzyko błędu. Tabele ligowe z oszacowaniami i pewnością dla wszystkich porównań są w suplemencie, a arkusze – w Open Science Framework.",
+     "en": "A comprehensive assessment of transitivity was limited by the small number of trials per comparison (supplement 2j). During the evaluation of network diagnostics, four trials were identified that had methodological discrepancies inconsistent with the network (two based on incoherence within the network and two based on heterogeneity within treatment comparisons) and were removed from all analyses (supplement 2k). We then re-evaluated the diagnostics for the updated models and agreed to proceed to interpreting treatment estimates. However, some comparisons show evidence of unexplained incoherence and, therefore, should be interpreted with caution. Important examples are the network meta-analysis effects for the outcome pain intensity for the comparisons ibuprofen versus placebo and paracetamol versus placebo, in which discrepancies between direct and indirect evidence resulted in a P<0.10 for the Separating Indirect from Direct Evidence approach. The full network diagnostics for the updated models are presented in supplement 3. Any remaining concerns about network heterogeneity and incoherence were addressed via downgrading confidence in estimates. A summary of confidence in effect estimates is provided in supplement 2l. Common reasons for downgrading confidence in estimates were imprecision, heterogeneity, and risk of bias. League tables with estimates and confidence for all comparisons are provided in the supplement and spreadsheets are available on the Open Science Framework."
+    },
+    {
+     "t": "p",
+     "pl": "Natężenie bólu mierzono we wszystkich 98 badaniach. W trzech badaniach mierzono je tylko podczas ruchu. Natężenie bólu mierzono 100-milimetrową VAS (23 badania), 10-centymetrową VAS (16 badań), 11-punktową skalą numeryczną (siedem badań) lub inną skalą porządkową (24 badania). Dane o natężeniu bólu analizowano w 66 (67%) z 98 badań. Dziesięć badań miało małe ryzyko błędu, 36 budziło pewne zastrzeżenia, a 20 miało duże ryzyko błędu (suplement 2m). Dane końcowe podano w 50 badaniach, a zmiany od wartości wyjściowej w 16. W 15 badaniach (23%) trzeba było przypisać odchylenie standardowe. Dane przekształcono w 16 badaniach: 12 podawało dane liczebne, dwa – 95% przedział ufności dla średniej grupy, jedno – medianę, jedno – rozstęp. 66 badań nie utworzyło jednej spójnej sieci (ryc. 2, ryc. 3). Sieć placebo porównywała 39 interwencji (38 leków i centralny węzeł placebo) w 54 badaniach (ryc. 2). Większość porównań opierała się na jednym badaniu (od jednego do trzech), a zamkniętych pętli było niewiele. Dowody bezpośrednie były dostępne dla 52 (7%) z 741 porównań. Sieć naproksenu porównywała 13 leków w 10 badaniach (węzłem centralnym był naproksen), z jednym badaniem na porównanie (ryc. 3). Dowody bezpośrednie były dostępne dla 14 (18%) z 78 porównań. Dwa badania nie weszły do żadnej sieci, bo nie łączyły się z żadną jej częścią.",
+     "en": "Pain intensity was measured in all 98 trials. Three trials measured pain intensity only during movement. Pain intensity was measured with a 100 mm visual analogue scale (23 trials), a 10 cm visual analogue scale (16 trials), a 11 point numerical rating scale (seven trials), or another ordinal scale (24 trials). Data for pain intensity were analysed in 66 (67%) of 98 trials. Ten trials were at low risk of bias, 36 trials had some concerns, and 20 trials were at high risk of bias (supplement 2m). Endpoint data were reported in 50 trials and changes from baseline were reported in 16 trials. Fifteen trials (23%) required standard deviation imputation. Pain intensity data were transformed in 16 trials: 12 used count data, two used 95% confidence interval for group mean, one used median, one used range. The 66 trials did not form a connected network (fig 2, fig 3). The placebo network compared 39 interventions (38 medicines and the central node of placebo) in 54 trials (fig 2). Most comparisons consisted of a single trial, ranging from one to three, and had a limited number of closed loops. Direct evidence was available for 52 (7%) of 741 comparisons. The naproxen network compared 13 medicines in 10 trials (the central node was naproxen) with one trial per comparison (fig 3). Direct evidence was available for 14 (18%) of 78 comparisons. Two trialswere not included in either network because these trials do not connect to any part of the network)."
+    },
+    {
+     "t": "p",
+     "pl": "Ryc. 2 (w oryginale): wykres sieci placebo dla natężenia bólu. Wielkość węzła jest proporcjonalna do liczebności grupy, a grubość linii do liczby badań w porównaniu. Dwa badania niepołączone z siecią: hydrokodon + ibuprofen vs oksykodon + paracetamol (Palangio 2002) oraz etodolak + tiokolchikozyd vs etodolak + tolperyzon (Garg 2019).",
+     "en": "Fig 2 Network plot for pain intensity for medicines for placebo network. Within each network, the node size is proportional to the sample size of each intervention and the line thickness is proportional to the number of trials in the comparison (also indicated by the numbers). Light purple shading indicates trials with more than two arms. The two trials that did not connect to the network and that were not included were hydrocodone plus ibuprofen versus oxycodone plus paracetamol (Palangio 2002; for full details of references see supplement 2); and etodolac plus thiocolchicoside versus etodolac plus tolperisone (Garg 2019)"
+    },
+    {
+     "t": "p",
+     "pl": "Ryc. 3 (w oryginale): wykres sieci naproksenu dla natężenia bólu (oznaczenia jak na ryc. 2).",
+     "en": "Fig 3 Naproxen network plot for pain intensity for medicines. Within each network, the node size is proportional to the sample size of each intervention and the line thickness is proportional to the number of trials in the comparison (also indicated by the numbers). Light purple shading indicates trials with more than two arms"
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Natężenie bólu – poszczególne leki",
+   "en": "Pain intensity"
+  },
+  {
+   "t": "p",
+   "pl": "W sieci placebo dane miały bardzo małą pewność w 648 (87%) z 741 porównań i małą pewność w 93 (13%) z 741 porównań (suplement 2l). Największe zmniejszenie natężenia bólu względem placebo mogą dawać: **tolperyzon** (różnica średnich −26,1 (95% CI −34,0 do −18,2), mała pewność), **aceklofenak z tyzanidyną** (−26,1 (−38,5 do −13,6), bardzo mała pewność) i **pregabalina** (−24,7 (−34,6 do −14,7), mała pewność) (ryc. 4). Ponadto wśród istotnych statystycznie zmniejszeń bardzo małą pewność miały: duże zmniejszenia (różnica średnich > 20 punktów) dla czterech leków, umiarkowane (> 10–20 punktów) dla siedmiu leków i małe (5–10 punktów) dla trzech leków (ryc. 4). Oszacowania skuteczności porównawczej i rankogram są w suplemencie 2n. Między wszystkimi lekami z dużym zmniejszeniem bólu względem placebo nie było istotnych różnic (dane o małej lub bardzo małej pewności). Podobnie dane o małej lub bardzo małej pewności nie wykazały istotnych różnic między lekami z dużym zmniejszeniem bólu a niektórymi lekami z umiarkowanym zmniejszeniem. Odnotowano kilka istotnych różnic między lekami; na przykład dane o małej pewności sugerowały, że tolperyzon skuteczniej niż karyzoprodol zmniejsza natężenie bólu (różnica średnich −13,7 (−24,9 do −2,5)).",
+   "en": "Data were of very low confidence in 648 (87%) of 741 comparisons and of low confidence in 93 (13%) of 741 of comparisons in the placebo network (supplement 2l). Tolperisone (mean difference −26.1 (95% confidence interval −34.0 to −18.2), low confidence), aceclofenac plus tizanidine (−26.1 (−38.5 to −13.6), very low confidence), and pregabalin (−24.7 (−34.6 to −14.7), low confidence) might be associated with the largest reductions in pain intensity compared with placebo (fig 4). Additionally, for statistically significant reductions, very low confidence was reported for large reductions (mean difference of >20 points) for four medicines, moderate reductions (>10-20 points) for seven medicines; and small reductions (5-10 points) for three medicines (fig 4). The estimates of comparative effectiveness and rankogram are in supplement 2n. No significant differences were noted between all medicines with large reductions in pain intensity compared with placebo, with data low or very low confidence. Similarly, low or very low confidence in evidence was reported for no significant differences between the medicines with large reductions in pain intensity and some medicines with moderate reduction in pain intensity compared with placebo. Some significant differences between medicines were noted; for example, low confidence data suggested that tolperisone is superior to carisoprodol at reducing pain intensity (mean difference −13.7 (−24.9 to −2.5))."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 4 (w oryginale): wykres leśny – leki przeciwbólowe a natężenie bólu, uporządkowane według wskaźnika P i porównane z placebo (różnica średnich z 95% CI; model efektów losowych, τ² = 11,51).",
+   "en": "Fig 4 Forest plot for analgesic medicines and pain intensity. Medicines are ordered according to their P score ranking and compared with placebo. Point estimates refer to the mean difference. The bars indicate 95% confidence interval. Direct comparisons refer to the number of included studies comparing the intervention to placebo. Random effects model: τ^2^=11.51. CI=confidence interval; SR=sustained release"
+  },
+  {
+   "t": "p",
+   "pl": "Dla sieci naproksenu pewności nie dało się ocenić z powodu małej liczby badań. Sześć leków mogło wiązać się z istotnym statystycznie zmniejszeniem natężenia bólu w porównaniu z naproksenem (suplement 2o). Oszacowania skuteczności porównawczej i rankogram są w suplemencie 2p. Analizy wrażliwości i _post hoc_ dla natężenia bólu (węzły = leki) przedstawiono w suplemencie 2q.",
+   "en": "Confidence could not be evaluated for the naproxen network because of the small number of trials. Six medicines might be associated with a statistically significant reduction in pain intensity compared with naproxen (supplement 2o). The estimates of comparative effectiveness and rankogram are in supplement 2p. Sensitivity and post hoc analyses for pain intensity with nodes as medicines are reported in supplement 2q."
+  },
+  {
+   "t": "h3",
+   "pl": "Bezpieczeństwo – poszczególne leki",
+   "en": "Safety"
+  },
+  {
+   "t": "p",
+   "pl": "Pomiar bezpieczeństwa podało 92 badania, ale liczbę uczestników ze zdarzeniem niepożądanym dało się przeanalizować tylko w 68 badaniach (74%). Główne powody niedostępności danych to podawanie wyłącznie liczby zdarzeń niepożądanych zamiast liczby uczestników albo brak danych dla podgrupy z ostrym niespecyficznym bólem krzyża. Dziewięć badań miało małe ryzyko błędu, 41 budziło pewne zastrzeżenia, a 18 miało duże ryzyko błędu (suplement 2r). Jedna sieć porównywała 55 interwencji (54 leki i placebo) w 66 badaniach (ryc. 5), a dwa badania nie połączyły się z siecią. Wszystkie porównania w sieci opierały się na jednym lub dwóch badaniach, a zamkniętych pętli było niewiele. Dowody bezpośrednie były dostępne dla 70 (4,7%) z 1485 porównań. Efekty analizowano jako ryzyko względne.",
+   "en": "Ninety two trials reported measuring safety, but only 68 trials (74%) were analysed for the number of participants who reported an adverse event. The primary reasons for data unavailability were reports of only numbers of adverse events, rather than number of participants, or no data for the subset of participants with acute non-specific low back pain. Nine trials were at low risk of bias, 41 trials had some concerns, and 18 trials were at high risk of bias (supplement 2r). One network compared 55 interventions (54 medicines and placebo) in 66 trials (fig 5), and two trials did not connect to the network. All comparisons in the network consisted of a one or two trials and the number of closed loops was small. Direct evidence was available for 70 (4.7%) of 1485 comparisons. Effect estimates were analysed as risk ratios."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 5 (w oryginale): wykres sieci dla bezpieczeństwa (oznaczenia i dwa niepołączone badania jak na ryc. 2).",
+   "en": "Fig 5 Network plot for safety for medicines. The node size in proportional the sample size of each intervention. The line thickness is proportional the number of trials in the comparison (also indicated by the numbers). Light blue shading indicates trials with more than two arms. The two trials that did not connect to the network and were not included were hydrocodone plus ibuprofen versus oxycodone plus paracetamol (Palangio 2002; for full details of references see supplement 2); and etodolac plus thiocolchicoside versus etodolac plus tolperisone (Garg 2019)"
+  },
+  {
+   "t": "p",
+   "pl": "Porównania miały bardzo małą pewność w 34 (2%) z 1485, małą w 1274 (86%), umiarkowaną w 168 (11%) i dużą w dziewięciu (1%) z 1485 (suplement 2l). Ze zwiększeniem liczby zdarzeń niepożądanych w trakcie leczenia względem placebo mogą się wiązać: **tramadol** (ryzyko względne 2,6 (95% CI 1,5 do 4,5), umiarkowana pewność), **paracetamol z tramadolem o przedłużonym uwalnianiu** (2,4 (1,5 do 3,8), umiarkowana pewność), **baklofen** (2,3 (1,5 do 3,4), mała pewność) i **paracetamol z tramadolem** (2,1 (1,3 do 3,4), umiarkowana pewność) (ryc. 6). Oszacowania skuteczności porównawczej i rankogram są w suplemencie 2s. Dane o pewności od dużej do bardzo małej wskazywały, że te cztery leki częściej niż inne leki zwiększają liczbę zdarzeń niepożądanych. Na przykład dane o umiarkowanej pewności sugerowały, że tolperyzon wiązał się z mniejszą liczbą zdarzeń niepożądanych niż tramadol (0,2 (0,1 do 0,7)), a dane o dużej pewności – że paracetamol wiązał się z mniejszą liczbą zdarzeń niepożądanych niż paracetamol z tramadolem o przedłużonym uwalnianiu (0,4 (0,2 do 0,6)).",
+   "en": "Comparisons were of very low confidence in 34 (2%) of 1485, low confidence in 1274 (86%) of 1485, moderate confidence in 168 (11%) of 1485, and high confidence in nine (1%) of 1485 (supplement 2l). Tramadol (risk ratio 2.6 (95% confidence interval 1.5 to 4.5), moderate confidence), paracetamol plus sustained release tramadol (2.4 (1.5 to 3.8), moderate confidence), baclofen (2.3 (1.5 to 3.4), low confidence), and paracetamol plus tramadol (2.1 (1.3 to 3.4), moderate confidence) might be associated with increased adverse events during treatment compared with placebo (fig 6). The estimates of comparative effectiveness and rankogram are provided in supplement 2s. Data had high to very low confidence that these four medicines were also more likely to increase adverse events compared with other medicines. For example, moderate confidence data suggested that tolperisone was associated with fewer adverse events than tramadol (0.2 (0.1 to 0.7)) and high confidence data suggested that paracetamol was associated with fewer adverse events than paracetamol plus sustained release tramadol (0.4 (0.2 to 0.6))."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 6 (w oryginale): wykres leśny – leki przeciwbólowe a bezpieczeństwo (jakiekolwiek zdarzenie niepożądane), uporządkowane według wskaźnika P i porównane z placebo (ryzyko względne z 95% CI; model efektów losowych, τ² = 0,015).",
+   "en": "Fig 6 Forest plot for analgesic medicines with safety (any adverse event). Medicines are ordered according to their P score ranking and compared with placebo. Point estimates refer to the risk ratio. The bars indicate the 95% confidence interval. Direct comparisons refer to the number of included studies comparing the intervention to placebo. Random effects model: τ^2^=0.015.CI=confidence interval; SR=sustained release"
+  },
+  {
+   "t": "p",
+   "pl": "Jakość pomiaru i raportowania zdarzeń niepożądanych była różna. Badania na ogół nie odróżniały zdarzenia niepożądanego (niekorzystnego zdarzenia medycznego) od działania niepożądanego (niekorzystnego zdarzenia uznanego za związane z leczeniem). Krótkie opisy zdarzeń niepożądanych z każdego badania są w suplemencie 2h. Najczęściej zgłaszano zdarzenia ze strony przewodu pokarmowego (nudności, niestrawność, wymioty, biegunka) i układu nerwowego (senność, zawroty głowy, ból głowy). Analizy wrażliwości i _post hoc_ dla bezpieczeństwa (węzły = leki) są w suplemencie 2t.",
+   "en": "The quality of adverse event measurement and reporting varied across trials. Generally, trials did not distinguish between an adverse event (an untoward medical occurrence) and an adverse effect (an untoward medical occurrence judged as related to treatment). Brief descriptions of adverse events reported in each trial are available in supplement 2h. Most commonly reported adverse events were related to the gastrointestinal system (nausea, dyspepsia, vomiting, diarrhoea) and the nervous system (drowsiness, dizziness, headache). Sensitivity and post hoc analyses for safety with nodes as medicines are reported in supplement 2t."
+  },
+  {
+   "t": "h3",
+   "pl": "Analiza drugorzędowa: klasy leków",
+   "en": "Secondary analysis: medicine classes"
+  },
+  {
+   "t": "p",
+   "pl": "Analiza drugorzędowa klas leków obejmowała 65 badań (n = 1107 uczestników; wykluczono 33 badania porównujące tylko leki z tej samej klasy, głównie nieselektywne NLPZ). Listę 22 interwencji (21 różnych klas lub połączeń oraz placebo) podano w suplemencie 2u.",
+   "en": "The secondary analysis of medicine classes included 65 trials (n=1107 participants; 33 trials that only compared medicines within the same class, primarily non-selective non-steroidal anti-inflammatory drugs, were excluded). A list of the 22 interventions (21 different classes or combinations, and placebo) is available in supplement 2u."
+  },
+  {
+   "t": "p",
+   "pl": "**Natężenie bólu.** Natężenie bólu analizowano w 45 badaniach. Jedna sieć porównywała 16 interwencji (15 klas i placebo) w 44 badaniach, a jedno badanie nie połączyło się z siecią (suplement 2v). Dowody bezpośrednie były dostępne dla 22 (18%) ze 120 porównań. Spośród 120 porównań dowody miały bardzo małą pewność w 114 (95%), małą w pięciu (4%) i umiarkowaną w jednym (1%) (suplement 2l).",
+   "en": "Pain intensity was analysed in 45 trials. One network compared 16 interventions (15 classes and placebo) in 44 trials, and one trial did not connect to the network (supplement 2v). Direct evidence was available for 22 (18%) of 120 comparisons. Of the 120 comparisons, evidence was of very low confidence in 114 (95%), low confidence in five (4%), and moderate confidence in one (1%) (supplement 2l)."
+  },
+  {
+   "t": "p",
+   "pl": "Z umiarkowanym zmniejszeniem natężenia bólu względem placebo mogą się wiązać: **leki przeciwdrgawkowe** (różnica średnich −18,6 (95% CI −30,1 do −7,1), bardzo mała pewność), **niebenzodiazepinowe leki rozkurczające mięśnie** (−14,3 (−18,8 do −9,7), bardzo mała pewność), nieselektywne NLPZ z niebenzodiazepinowym lekiem rozkurczającym (−12,7 (−17,9 do −7,5), bardzo mała pewność), nieselektywne NLPZ z silnym opioidem i paracetamolem (−13,1 (−25,0 do −1,1), mała pewność), nieselektywne NLPZ z lekiem przeciwspastycznym (−13,1 (−25,5 do −0,7), mała pewność) oraz nieselektywne NLPZ z lekiem przeciwdrgawkowym (−12,3 (−23,3 do −1,3), bardzo mała pewność) (ryc. 7). Oszacowania skuteczności porównawczej i rankogram są w suplemencie 2w. Dane o bardzo małej pewności nie wykazały istotnych różnic między klasami leków, które zmniejszały ból względem placebo. Odnotowano pewne różnice między klasami; na przykład dane o bardzo małej pewności wskazywały, że leki przeciwdrgawkowe skuteczniej niż słabe opioidy zmniejszały natężenie bólu (−14,5 (−28,7 do −0,4)). Analizy wrażliwości i _post hoc_ dla natężenia bólu (węzły = klasy) są w suplemencie 2x.",
+   "en": "Anticonvulsants (mean difference −18.6 (95% confidence interval −30.1 to −7.1), very low confidence), non-benzodiazepine antispasmodic (−14.3 (−18.8 to −9.7), very low confidence), non-selective non-steroidal anti-inflammatory drugs plus non-benzodiazepine antispasmodic (−12.7 (−17.9 to −7.5), very low confidence), non-selective non-steroidal anti-inflammatory drugs plus strong opioids plus paracetamol (−13.1 (−25.0 to −1.1), low confidence), non-selective non-steroidal anti-inflammatory drugs plus antispastic (−13.1 (−25.5 to −0.7), low confidence), non-selective non-steroidal anti-inflammatory drugs plus anticonvulsants (−12.3 (−23.3 to −1.3), very low confidence) might be associated with the moderate reductions in pain intensity compared with placebo (fig 7). The estimates of comparative effectiveness and rankogram are in supplement 2w. Very low confidence was shown for no statistically significant differences between any of the medicine classes that reduced pain intensity compared with placebo. Some differences between classes were noted; for example, evidence showed very low confidence that anticonvulsants were superior to weak opioids for reducing pain intensity (−14.5 (−28.7 to −0.4)). Sensitivity and post hoc analyses for pain intensity with nodes as medicine classes are reported in supplement 2x."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 7 (w oryginale): wykres leśny – klasy leków a natężenie bólu, uporządkowane według wskaźnika P i porównane z placebo (różnica średnich z 95% CI; model efektów losowych, τ² = 23,93; COX-2 – cyklooksygenaza 2).",
+   "en": "Fig 7 Forest plot for analgesic medicine classes with pain intensity. Medicine classes are ordered according to their P score ranking and compared with placebo. Point estimates refer to the mean difference. The bars indicate 95% confidence interval. Direct comparisons refer to the number of included studies comparing the intervention to placebo. Random effects model: τ^2^=23.93. CI=confidence interval; COX-2=cyclooxygenase 2; NSAIDs=non-steroidal anti-inflammatory drugs"
+  },
+  {
+   "t": "p",
+   "pl": "**Bezpieczeństwo.** Bezpieczeństwo analizowano w 46 badaniach. Jedna sieć porównywała 19 interwencji (18 klas i placebo) w 45 badaniach, a jedno badanie nie połączyło się z siecią (suplement 2y). Dowody bezpośrednie były dostępne dla 27 (16%) ze 171 porównań. Spośród 171 porównań siedem (4%) miało bardzo małą pewność, 109 (64%) małą, 50 (29%) umiarkowaną, a pięć (3%) dużą (suplement 2l).",
+   "en": "Safety was analysed in 46 trials. One network compared 19 interventions (18 classes and placebo) in 45 trials, and one trial did not connect to the network (supplement 2y). Direct evidence was available for 27 (16%) of 171 comparisons. Of 171 comparisons, seven (4%) were of very low confidence, 109 (64%) were of low confidence, 50 (29%) were of moderate confidence, and five (3%) were of high confidence (supplement 2l)."
+  },
+  {
+   "t": "p",
+   "pl": "W porównaniu z placebo ze zwiększeniem liczby zdarzeń niepożądanych w trakcie leczenia mogą się wiązać: **leki przeciwspastyczne** (ryzyko względne 2,3 (95% CI 1,4 do 3,8), mała pewność), **słabe opioidy** (1,9 (1,3 do 2,9), umiarkowana pewność), nieselektywne NLPZ z silnym opioidem i paracetamolem (1,9 (1,1 do 3,2), duża pewność), słabe opioidy z paracetamolem (1,9 (1,3 do 2,7), umiarkowana pewność) oraz nieselektywne NLPZ z niebenzodiazepinowym lekiem rozkurczającym (1,5 (1,1 do 2,1), umiarkowana pewność) (suplement 2z). Oszacowania skuteczności porównawczej i rankogram są w suplemencie 2aa. Wyniki o pewności od dużej do bardzo małej wskazywały, że te klasy częściej niż inne zwiększają liczbę zdarzeń niepożądanych. Na przykład nieselektywne NLPZ z silnym opioidem i paracetamolem (duża pewność) wiązały się z większą liczbą zdarzeń niepożądanych niż paracetamol (2,2 (1,2 do 4,4)). Analizy wrażliwości i _post hoc_ dla bezpieczeństwa (węzły = klasy) są w suplemencie 2ab.",
+   "en": "Compared with placebo, increased adverse events during treatment might be associated with antispastic drugs (risk ratio 2.3 (95% confidence interval 1.4 to 3.8), low confidence), weak opioids (1.9 (1.3 to 2.9), moderate confidence), non-selective non-steroidal anti-inflammatory drugs plus strong opioids plus paracetamol (1.9 (1.1 to 3.2), high confidence), weak opioids plus paracetamol (1.9 (1.3 to 2.7), moderate confidence), and non-selective non-steroidal anti-inflammatory drugs plus non-benzodiazepine antispasmodic (1.5 (1.1 to 2.1), moderate confidence) (supplement 2z). The estimates of comparative effectiveness and the rankogram are in supplement 2aa. Findings were of high to very low confidence that these classes were also more likely to increase adverse events compared with the other classes. For example, non-selective non-steroidal anti-inflammatory drugs plus strong opioids plus paracetamol were of high confidence and was associated with more adverse events than paracetamol (2.2 (1.2 to 4.4)). Sensitivity and post hoc analyses for safety with nodes as medicine classes are reported in supplement 2ab."
+  },
+  {
+   "t": "h3",
+   "pl": "Drugorzędowe punkty końcowe",
+   "en": "Secondary outcomes"
+  },
+  {
+   "t": "p",
+   "pl": "Analizowaliśmy też drugorzędowe punkty końcowe z węzłami jako lekami i jako klasami leków. Nie wykonywaliśmy dla nich analiz wrażliwości ani _post hoc_. Wyniki dla sprawności są w suplementach 2ac (leki) i 2ad (klasy), dla akceptowalności – w 2ae (leki) i 2af (klasy), a dla szkodliwości – w 2ag.",
+   "en": "We also analysed secondary outcomes with nodes as medicines and nodes as medicine classes. We did not perform sensitivity and post hoc analyses for the secondary outcomes. Results for function are reported in supplement 2ac (nodes as medicines) and supplement 2ad (nodes as medicine classes). Results for acceptability are reported in supplement 2ae (nodes as medicines) and supplement 2af (nodes as medicine classes). Results for harm are reported in supplement 2ag."
+  },
+  {
+   "t": "h",
+   "pl": "Dyskusja",
+   "en": "Discussion"
+  },
+  {
+   "t": "p",
+   "pl": "Nasz przegląd leków przeciwbólowych w ostrym niespecyficznym bólu krzyża wykazał dużą niepewność co do ich wpływu na natężenie bólu i bezpieczeństwo. Wyniki o małej lub bardzo małej pewności wskazywały, że kilka leków może się wiązać z dużym zmniejszeniem natężenia bólu względem placebo, a niektóre leki mogą być skuteczniejsze od innych. Kilka innych leków może się wiązać ze zwiększonym ryzykiem zdarzeń niepożądanych w porównaniu z placebo, a także z innymi lekami. W analizie drugorzędowej klas leków dowody o małej lub bardzo małej pewności wskazywały, że siedem klas może się wiązać z małym lub umiarkowanym zmniejszeniem natężenia bólu względem placebo, bez istotnych różnic między tymi klasami. Dane o małej pewności wskazywały jednak, że dwie z tych klas zwiększały ryzyko zdarzeń niepożądanych w porównaniu z placebo.",
+   "en": "Our review of analgesic medicines for acute non-specific low back pain found considerable uncertainty around effects for pain intensity and safety. The findings were of low or very low confidence that several medicines might be associated with large reductions in pain intensity compared with placebo, and some medicines might be more effective than other medicines. Several other medicines might be associated with an increased risk of adverse events compared with placebo, as well as compared with other medicines. In the secondary analysis of medicine classes, low or very low confidence evidence showed that seven classes might be associated with small to moderate reductions in pain intensity compared with placebo, with no statistically significant differences between these classes. However, low confidence showed that two of these classes increased the risk of adverse events compared with placebo."
+  },
+  {
+   "t": "h3",
+   "pl": "Znaczenie dla lekarzy i decydentów",
+   "en": "Implications for clinicians and policy makers"
+  },
+  {
+   "t": "p",
+   "pl": "Oceny małej lub bardzo małej pewności w tym przeglądzie wymagają ostrożności w interpretacji klinicznej tych efektów – mogą się one znacznie zmienić w przyszłych badaniach. Większość efektów wynikała wyłącznie z dowodów pośrednich, a wyniki nie były odporne na analizy wrażliwości – wiele efektów traciło istotność po usunięciu badań z różnych powodów metodologicznych (np. ryzyka błędu). Podobne wyniki – umiarkowane do dużych efekty dla natężenia bólu, ale przy małej pewności – opisano dla kilku metod niefarmakologicznych stosowanych w ostrym niespecyficznym bólu krzyża: ciepła miejscowego, masażu, terapii manualnej i akupunktury. Podobny poziom niepewności stwierdziła opublikowana w 2022 r. metaanaliza sieciowa 46 badań randomizowanych porównujących metody farmakologiczne i niefarmakologiczne w ostrym i podostrym bólu krzyża.",
+   "en": "Judgements of low or very low confidence in this review warrant caution for the clinical interpretation of these effects, which might change markedly with future research. Most effects were derived solely from indirect evidence and the findings were not robust to sensitivity analyses, with many effects becoming non-significant after the removal of trials based on different methodological considerations (eg, risk of bias). Similar findings of moderate to large effects for pain intensity but low confidence have been reported for several non-pharmacological interventions used for acute non-specific low back pain: superficial heat, massage, manual therapy, and acupuncture. Similar levels of uncertainty were identified in a network meta-analysis published in 2022 of 46 randomised controlled trials that compared pharmacological and non-pharmacological interventions for acute and subacute low back pain."
+  },
+  {
+   "t": "p",
+   "pl": "Wytyczne kliniczne zalecają metody niefarmakologiczne w leczeniu pierwszego i drugiego rzutu ostrego niespecyficznego bólu krzyża. Biorąc pod uwagę korzystny naturalny przebieg u większości pacjentów, uważamy, że lekarze i pacjenci powinni **ostrożnie podchodzić do stosowania leków przeciwbólowych**. Podobnie decydenci powinni zalecać ostrożność przy rozważaniu leków przeciwbólowych, stawiając na pierwszym miejscu minimalizowanie szkód. Kolejną kwestią dla lekarzy i twórców wytycznych jest prawna dostępność leków. Włączyliśmy leki zarejestrowane w Wielkiej Brytanii, Australii, USA i Europie; może to nie obejmować leków zarejestrowanych w innych krajach i nie oznacza, że te same leki są dostępne wszędzie. Nasze oszacowania nie wykazały różnic między kilkoma lekami lepszymi od placebo, co oznacza, że przy wyborze leku przeciwbólowego lekarz może łączyć nasze wyniki z dostępnością leku, własnym doświadczeniem klinicznym i preferencjami pacjenta.",
+   "en": "Clinical practice guidelines recommend non-pharmacological treatments in first line and second line care for acute non-specific low back pain. Given the favourable natural history for most patients, we believe that clinicians and patients should take a cautious approach to the use of analgesic medicines. Similarly, policy makers should recommend a cautious approach when considering analgesic medicines, prioritising the minimisation of harm. Another consideration for clinicians and guideline developers is the legal availability of medicines. We included medicines licensed across the UK, Australia, USA, and Europe, which might not include medicines licensed in other countries and does not imply that the same medicines are available everywhere. Our estimates of comparative effectiveness suggest no differences between several medicines that were superior to placebo, meaning clinicians can incorporate our findings, a medicine’s availability, clinical expertise, and patient preferences when choosing an analgesic medicine."
+  },
+  {
+   "t": "more",
+   "title": "Mocne strony i ograniczenia; przyszłe badania",
+   "sum": "Mocne strony: z góry opublikowany protokół, wyszukiwanie w każdym języku i w piśmiennictwie nieopublikowanym, dokładna diagnostyka sieci. Ograniczenia: pacjenci mogą się różnić między miejscami opieki, większość badań budziła zastrzeżenia co do ryzyka błędu, brakujące dane wymagały przypisywania, brak metody uwzględniającej niepewność wariancji (jak Hartung-Knapp), nie dało się zbadać modyfikatorów efektu (czas leczenia, droga podania), a część danych o zdarzeniach niepożądanych była nieużyteczna.\n\nPrzyszłe badania: większość oszacowań opiera się tylko na dowodach pośrednich; leki z większym efektem pochodziły z badań gorszej jakości, a **duży efekt pregabaliny znikał w analizach wrażliwości**. Badania o małym ryzyku błędu nie tworzyły spójnej sieci. Trwa 10 badań, które mogą zasilić aktualizację; kolejne przeglądy nie są potrzebne, dopóki nie powstaną dobre badania porównujące leki bezpośrednio.",
+   "min": 3,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Uważamy, że to najpełniejszy przegląd w tej dziedzinie. Zarejestrowaliśmy i opublikowaliśmy protokół z góry, a jego zmiany opisaliśmy jawnie. Wyczerpujące wyszukiwanie objęło piśmiennictwo opublikowane i nieopublikowane w dowolnym języku. Rygorystyczna metoda pozwoliła włączyć jak najwięcej danych, ocenianych przez zespół ekspertów. Dokładnie zbadaliśmy diagnostykę sieci, by ocenić heterogeniczność, niezgodność i niespójność sieci (kroki często wykonywane niedostatecznie), i próbowaliśmy rozwiązywać te problemy, gdy się pojawiały. Badanie ma jednak ograniczenia. Po pierwsze, staraliśmy się dobrać próbę odzwierciedlającą ostry niespecyficzny ból krzyża, ale pacjenci mogą się różnić w zależności od miejsca opieki. Po drugie, większość włączonych badań budziła zastrzeżenia co do ryzyka błędu. Po trzecie, brakowało danych i mimo prób kontaktu z autorami dla ciągłych punktów końcowych trzeba było przypisywać wartości. Po czwarte, żadna metoda metaanalizy sieciowej nie uwzględnia niepewności oszacowań wariancji (analogicznie do metody Hartunga-Knappa w metaanalizie par), a z powodu ograniczonych danych i słabej struktury sieci nie mogliśmy dokładnie zbadać wpływu możliwych modyfikatorów efektu (np. czasu leczenia, drogi podania). Wreszcie dane o zdarzeniach niepożądanych w niektórych badaniach podano w sposób uniemożliwiający ich włączenie. Zachęcamy badaczy, by w przyszłych badaniach podawali liczbę uczestników z jakimkolwiek zdarzeniem niepożądanym oraz rodzaj i ciężkość tych zdarzeń.",
+     "en": "We believe that this review is the most comprehensive in the field. We preregistered and published the protocol and made our updates transparent. Our comprehensive search included published and unpublished literature in any language. Our rigorous method ensured as much data as possible were included, with scrutiny by an expert team. We closely examined network diagnostics to explore network heterogeneity, inconsistency, and incoherence (steps that are not often adequately undertaken) and we attempted to resolve these issues when they arose. However, this study has limitations. Firstly, we aspired to select a sample reflective of acute non-specific low back pain, but patients might differ across clinical settings. Secondly, most included studies had concerns related to risk of bias. Thirdly, data were missing and imputation was required for continuous outcomes, despite attempts to contact authors. Fourthly, no network meta-analysis methods can account for the uncertainty of variance estimates (analogous to the Hartung-Knapp approach for pairwise meta-analysis) and we were unable to thoroughly explore the influence of potential effect modifiers (eg, treatment duration, route of administration) because of the limited data and poor network structure. Finally, adverse event data in some trials were reported in a way that made them unable to be included in this study. In future trials, we encourage investigators to report the number of participants who had any adverse event, as well as type and severity of those adverse events."
+    },
+    {
+     "t": "h3",
+     "pl": "Przyszłe badania",
+     "en": "Future research"
+    },
+    {
+     "t": "p",
+     "pl": "Dostępne dowody obejmują wiele różnych leków przeciwbólowych lub ich połączeń, porównywanych głównie z placebo. Stosunkowo niewiele badań randomizowanych porównuje leki ze sobą. Struktura tych informacji nie jest jeszcze optymalna do podejmowania decyzji klinicznych, a potencjał metaanalizy sieciowej do poprawy oszacowań efektów nie został w pełni wykorzystany. Większość oszacowań wynikała wyłącznie z dowodów pośrednich, co w dużej mierze odpowiada za małą lub bardzo małą pewność. Analiza drugorzędowa nie poprawiła istotnie pewności.",
+     "en": "The evidence base includes many different analgesic medicines or combinations, mostly compared to placebo. Relatively few randomised controlled trials evaluate comparative effectiveness. The structure of this information is not yet optimal to inform clinical decision making and the potential for network meta-analysis to contribute improved estimates of effects was under-realised. Most estimates were derived solely from indirect evidence, a key contributor to the low or very low confidence. Confidence was not substantially improved in the secondary analysis."
+    },
+    {
+     "t": "p",
+     "pl": "Inne aspekty prowadzenia badań również można poprawić. Główne ograniczenia to umiarkowane do dużego ryzyko błędu i brakujące dane, o znanym wpływie na oszacowania efektów. Leki z większymi efektami pochodziły z badań o gorszej jakości metodologicznej. Podobnie szerokie przedziały ufności wynikały często z mniejszych badań. Ta niepewność się powiela, gdy sieć wykonuje wiele porównań wyłącznie na podstawie dowodów pośrednich. Istnieją wątpliwości co do rzetelności badań, a **duże zmniejszenie bólu przy pregabalinie znikało w analizach wrażliwości**. Synteza badań o małym ryzyku błędu nie była możliwa konwencjonalnymi metodami metaanalizy sieciowej, bo nie tworzyły one spójnej sieci. Nasz przegląd, razem z uznanymi metodami planowania przyszłych badań, może być ważną wskazówką dla dalszych badań. Znaleźliśmy 10 trwających badań, które mogą dostarczyć danych do przyszłych aktualizacji (krótko opisane w suplemencie 2i). Kolejne przeglądy nie są potrzebne, dopóki nie zostaną opublikowane wysokiej jakości badania randomizowane.",
+     "en": "Other aspects of trial conduct might be improved in future work. Key limitations were moderate to high risk of bias and missing data, which have established influences on effect estimates. Analgesic medicines with larger effect sizes came from trials with lower methodological quality. Similarly, wide confidence intervals often arose from smaller studies. This uncertainty is propagated when networks make many comparisons via indirect evidence only. Concerns exist about research integrity and the large decrease in pain intensity from pregabalin was no longer apparent in sensitivity analyses. Synthesis of the trials at low risk of bias was not possible with conventional methods for network meta-analysis because they did not form a connected network. Our review, together with established methods for future trial design, might be an important guiding contribution to further research. We identified 10 ongoing trials that could contribute additional data to future updates of this study, described briefly in supplement 2i. No further reviews are needed until high quality randomised controlled trials are published."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Wnioski",
+   "en": "Conclusion"
+  },
+  {
+   "t": "p",
+   "pl": "Mimo prawie 60 lat badań z udziałem ponad 15 000 pacjentów wysokiej jakości dowodów, które mogłyby kierować decyzjami klinicznymi o lekach przeciwbólowych w ostrym niespecyficznym bólu krzyża, wciąż jest niewiele. Podobnie dowody z analizy drugorzędowej klas leków miały małą pewność. Lekarzom i pacjentom zaleca się ostrożność w stosowaniu leków przeciwbólowych. Kolejne przeglądy nie są potrzebne, dopóki nie zostaną opublikowane badania wysokiej jakości.",
+   "en": "Despite nearly 60 years of research involving more than 15 000 patients, high quality evidence to guide clinical decisions on analgesic medicines for acute non-specific low back pain remains limited. Similarly, evidence from the secondary analysis of medicine classes had low confidence. Clinicians and patients are advised to take a cautious approach to the use of analgesic medicines. No further reviews are needed until high quality studies are published."
+  }
+ ],
+ "keyPoints": [
+  "98 badań randomizowanych (1964–2021), 15 134 dorosłych z ostrym niespecyficznym bólem krzyża, 69 leków lub połączeń; mediana wyjściowego bólu 65/100.",
+  "Największe zmniejszenie bólu względem placebo: tolperyzon (−26,1), aceklofenak z tyzanidyną (−26,1), pregabalina (−24,7) – ale przy małej lub bardzo małej pewności; efekt pregabaliny znikał w analizach wrażliwości.",
+  "Więcej zdarzeń niepożądanych niż placebo: tramadol (RR 2,6), paracetamol + tramadol SR (2,4), baklofen (2,3), paracetamol + tramadol (2,1).",
+  "Klasy: leki przeciwdrgawkowe (−18,6) i niebenzodiazepinowe leki rozkurczające (−14,3) – umiarkowane zmniejszenie bólu, bez istotnych różnic między klasami; słabe opioidy (RR 1,9) i leki przeciwspastyczne (RR 2,3) – więcej działań niepożądanych.",
+  "Najczęstsze działania niepożądane: przewód pokarmowy (nudności, niestrawność, wymioty, biegunka) i układ nerwowy (senność, zawroty i ból głowy).",
+  "Wniosek autorów: po prawie 60 latach badań brak dobrych dowodów – lekarz i pacjent powinni ostrożnie podchodzić do leków przeciwbólowych; podstawą są porada, uspokojenie i aktywność."
+ ],
+ "practice": [
+  "Najpierw wyklucz „czerwone flagi” (np. zespół ogona końskiego, nowotwór, zakażenie, złamanie), potem wyjaśnij korzystny przebieg naturalny i zachęć do pozostania aktywnym.",
+  "Jeśli lek jest potrzebny – rozważ NLPZ w najmniejszej skutecznej dawce i najkrócej, z oceną ryzyka przewodu pokarmowego, nerek i układu krążenia.",
+  "Unikaj rutynowego tramadolu i połączeń z tramadolem – w tej analizie najczęściej powodowały zdarzenia niepożądane; nie przepisuj pregabaliny ani gabapentyny w ostrym bólu krzyża.",
+  "Lek zwiotczający mięśnie (np. tolperyzon) to opcja z niepewnym efektem; pamiętaj o ograniczeniach rejestracyjnych w UE (tolperyzon, tiokolchikozyd) i o senności.",
+  "Ustal z pacjentem realistyczne oczekiwania – różnica wobec placebo jest niepewna, a różnice między lekami mogą zniknąć w lepszych badaniach."
+ ],
+ "safety": [
+  "Tramadol: nudności, zawroty głowy, senność, ryzyko uzależnienia, zespołu serotoninowego (z SSRI) i drgawek – ostrożnie u starszych.",
+  "Baklofen i inne leki przeciwspastyczne: senność i zawroty głowy – ryzyko upadków i ograniczenie prowadzenia pojazdów.",
+  "NLPZ: krwawienie z przewodu pokarmowego, pogorszenie czynności nerek i ryzyko sercowo-naczyniowe – unikać u osób z przeciwwskazaniami.",
+  "Gabapentynoidy: senność, zawroty głowy i potencjał nadużywania; w połączeniu z opioidami ryzyko depresji oddechowej."
+ ],
+ "quiz": [
+  {
+   "q": "Które z leków w tej metaanalizie sieciowej wiązały się z umiarkowaną pewnością ze zwiększeniem liczby zdarzeń niepożądanych względem placebo (RR ok. 2,6)?",
+   "options": [
+    "tolperyzon",
+    "naproksen",
+    "tramadol",
+    "paracetamol"
+   ],
+   "correct": 2,
+   "explain": "Tramadol (RR 2,6; 95% CI 1,5 do 4,5) i połączenia paracetamolu z tramadolem wiązały się ze zwiększeniem zdarzeń niepożądanych przy umiarkowanej pewności; tolperyzon miał ich mniej niż tramadol (RR 0,2)."
+  },
+  {
+   "q": "Jaki był główny wniosek autorów co do stosowania leków przeciwbólowych w ostrym niespecyficznym bólu krzyża?",
+   "options": [
+    "lekiem pierwszego wyboru powinna być pregabalina",
+    "zalecana jest ostrożność, bo dowody mają małą pewność",
+    "połączenie NLPZ z opioidem jest najskuteczniejsze",
+    "paracetamol jest równie skuteczny jak tolperyzon"
+   ],
+   "correct": 1,
+   "explain": "Mimo prawie 60 lat badań i ponad 15 000 pacjentów dowody wysokiej jakości są ograniczone, dlatego lekarzom i pacjentom zaleca się ostrożność w stosowaniu leków przeciwbólowych."
+  },
+  {
+   "q": "Co stało się z dużym efektem przeciwbólowym pregabaliny w analizach wrażliwości?",
+   "options": [
+    "wzrósł po usunięciu małych badań",
+    "potwierdził się przy dużej pewności",
+    "przestał być widoczny",
+    "okazał się większy niż efekt tolperyzonu"
+   ],
+   "correct": 2,
+   "explain": "Autorzy podkreślają wątpliwości co do rzetelności badań; duże zmniejszenie bólu przy pregabalinie nie było już widoczne w analizach wrażliwości."
+  },
+  {
+   "q": "Którą klasę leków w analizie drugorzędowej powiązano ze zwiększeniem liczby zdarzeń niepożądanych przy małej pewności (RR 2,3)?",
+   "options": [
+    "leki przeciwspastyczne",
+    "leki przeciwdrgawkowe",
+    "nieselektywne NLPZ",
+    "inhibitory COX-2"
+   ],
+   "correct": 0,
+   "explain": "Leki przeciwspastyczne (np. baklofen) miały RR 2,3 (1,4 do 3,8) przy małej pewności; leki przeciwdrgawkowe wiązały się z umiarkowanym zmniejszeniem bólu (−18,6), choć przy bardzo małej pewności."
+  },
+  {
+   "q": "Jaki odsetek porównań dotyczących natężenia bólu w sieci placebo miał bardzo małą pewność dowodów?",
+   "options": [
+    "13%",
+    "39%",
+    "67%",
+    "87%"
+   ],
+   "correct": 3,
+   "explain": "Dane miały bardzo małą pewność w 648 (87%) z 741 porównań i małą pewność w 93 (13%); żadne porównanie nie miało umiarkowanej ani dużej pewności."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Ostry niespecyficzny ból krzyża – definicja i częstość",
+   "back": "Ból dolnego odcinka kręgosłupa < 6 tygodni, bez wiarygodnie ustalonej przyczyny patoanatomicznej; > 90% przypadków ostrego bólu krzyża w POZ."
+  },
+  {
+   "front": "Leczenie pierwszego rzutu ostrego bólu krzyża wg wytycznych",
+   "back": "Porada, uspokojenie, zachęta do aktywności fizycznej i samodzielne radzenie sobie z objawami. Drugi rzut: metody niefarmakologiczne (np. terapia manualna) i leki przeciwbólowe."
+  },
+  {
+   "front": "Które leki dały największe zmniejszenie bólu vs placebo (Wewege, BMJ 2023)?",
+   "back": "Tolperyzon −26,1; aceklofenak + tyzanidyna −26,1; pregabalina −24,7 (skala 0–100) – pewność mała lub bardzo mała; efekt pregabaliny znikał w analizach wrażliwości."
+  },
+  {
+   "front": "Które leki zwiększały zdarzenia niepożądane vs placebo?",
+   "back": "Tramadol RR 2,6; paracetamol + tramadol SR 2,4; baklofen 2,3; paracetamol + tramadol 2,1. Klasy: przeciwspastyczne 2,3, słabe opioidy 1,9."
+  },
+  {
+   "front": "Jak autorzy klasyfikowali wielkość różnicy w natężeniu bólu (0–100)?",
+   "back": "Mała: 5–10 punktów; umiarkowana: > 10–20; duża: > 20 punktów."
+  },
+  {
+   "front": "Najczęstsze zdarzenia niepożądane leków przeciwbólowych w bólu krzyża",
+   "back": "Przewód pokarmowy: nudności, niestrawność, wymioty, biegunka. Układ nerwowy: senność, zawroty głowy, ból głowy."
+  },
+  {
+   "front": "Dlaczego pewność wyników metaanalizy była mała?",
+   "back": "Większość efektów tylko z dowodów pośrednich, małe badania z dużym ryzykiem błędu, brakujące dane (imputacja), niespójność sieci (np. ibuprofen i paracetamol vs placebo), brak odporności na analizy wrażliwości."
+  }
+ ],
+ "gloss": {
+  "MD": "różnica średnich (ang. mean difference)",
+  "SR": "postać o przedłużonym uwalnianiu (ang. sustained release)",
+  "CINeMA": "metoda oceny pewności wyników metaanalizy sieciowej (ang. Confidence in Network Meta-Analysis)",
+  "RoB 2": "narzędzie Cochrane do oceny ryzyka błędu w badaniach randomizowanych",
+  "NMA": "metaanaliza sieciowa (ang. network meta-analysis)",
+  "SUCRA": "pole pod skumulowaną krzywą rankingu (ang. surface under the cumulative ranking curve)"
+ }
+}

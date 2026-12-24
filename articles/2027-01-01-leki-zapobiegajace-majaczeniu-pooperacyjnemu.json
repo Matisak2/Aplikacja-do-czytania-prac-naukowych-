@@ -1,0 +1,588 @@
+{
+ "id": "2027-01-01-leki-zapobiegajace-majaczeniu-pooperacyjnemu",
+ "date": "2027-01-01",
+ "kind": "nowosci",
+ "domain": "geriatria",
+ "minutes": 20,
+ "minutesFull": 29,
+ "long": false,
+ "lek": true,
+ "title": "Leki zapobiegające majaczeniu po operacji u osób starszych – metaanaliza sieciowa 158 badań",
+ "titleOrig": "Effectiveness of drug interventions to prevent delirium after surgery for older adults: systematic review and network meta-analysis of randomised controlled trials",
+ "why": "Majaczenie dotyka nawet co czwartą starszą osobę po dużej operacji i trzykrotnie zwiększa ryzyko otępienia. Ta świeża praca z _BMJ_ (2026, 158 badań, 41 tys. pacjentów) pokazuje, że **deksmedetomidyna** zmniejsza ryzyko majaczenia o ponad połowę niezależnie od operacji i znieczulenia, kortykosteroidy pomagają w części operacji, a **haloperydol nie działa** – to temat ważny na każdym oddziale zabiegowym i na LEK-u.",
+ "scope": {
+  "full": true,
+  "text": "Pełne tłumaczenie całej pracy (bez bibliografii). W tekście głównym: wprowadzenie, wyniki, dyskusja, znaczenie dla praktyki i wnioski. W rozwijanych omówieniach (z pełnym tekstem pod przyciskiem): metody, geometria sieci i ryzyko błędu oraz mocne strony i ograniczenia. Ryciny (wykresy sieci i wykresy leśne) opisano słownie."
+ },
+ "readerNotes": [
+  "**Tylko zapobieganie lekami**: podstawą zapobiegania majaczeniu pozostają metody niefarmakologiczne (program typu HELP: orientacja, okulary i aparat słuchowy, sen, nawodnienie, wczesne uruchamianie, unikanie leków delirogennych). Praca ich nie ocenia – lek nie zastępuje dobrej opieki.",
+  "**Wytyczne**: ESAIC 2023 (Europejskie Towarzystwo Anestezjologii i Intensywnej Terapii) dopuszcza rozważenie deksmedetomidyny śródoperacyjnie u pacjentów z grupy ryzyka, z uwagą na bradykardię i hipotensję; NICE nie zaleca rutynowej profilaktyki lekowej. Autorzy postulują zmianę wytycznych – to ich interpretacja, nie obowiązujące zalecenie.",
+  "**Pewność dowodów** od umiarkowanej do bardzo małej; wyniki dla melatoniny, olanzapiny, insuliny donosowej i parekoksybu pochodzą z pojedynczych podgrup (olanzapina – z jednego badania). U osób > 80 lat (tylko 10 badań) efekt deksmedetomidyny był nieistotny (OR 0,34; CrI 0,02–2,44) – za mało danych.",
+  "**Leki w Polsce**: deksmedetomidyna jest dostępna (zarejestrowana do sedacji). Parekoksyb (dożylny inhibitor COX-2) i ramelteon (agonista receptorów melatoninowych) – parekoksyb dostępny, ramelteonu nie ma w UE. Penehyklidyna (lek antycholinergiczny stosowany w Chinach) była jedynym lekiem gorszym od placebo – przypomina, że leki antycholinergiczne sprzyjają majaczeniu.",
+  "**Nieścisłości oryginału**: w części o geometrii sieci autorzy piszą o „założeniu modelu niespójności”, a z liczb (DIC 363,1 vs 636,3) wynika spełnienie założenia **spójności** – zaznaczono w tekście. Zdanie „steroidy badano we wszystkich trzech podgrupach…” nie wyjaśnia, o które podgrupy chodzi (prawdopodobnie podgrupy znieczulenia). Opublikowano erratę (BMJ 2026;392:s496) – poprawiono tylko pisownię nazwiska autorki (Arwa Hagana).",
+  "**Jednostki i miary**: OR < 1 = mniej majaczenia; CrI to bayesowski odpowiednik przedziału ufności. Skala MDAS ma 0–30 punktów – różnica 2,42 punktu to efekt niewielki."
+ ],
+ "source": {
+  "authors": "Luney M, Holdsworth L, Hagana A, Kaminskaite V, Qiu L, Berner J, Pattinson K, Nanchahal J, Collins GS, Costa M",
+  "journal": "BMJ",
+  "year": 2026,
+  "doi": "10.1136/bmj-2025-085539",
+  "pmid": "41690769",
+  "pmcid": "PMC12895303",
+  "citation": "Luney M, et al. Effectiveness of drug interventions to prevent delirium after surgery for older adults: systematic review and network meta-analysis of randomised controlled trials. BMJ. 2026;392:e085539. Errata: BMJ. 2026;392:s496."
+ },
+ "license": {
+  "name": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "changes": "Tłumaczenie na język polski całej pracy (bez bibliografii, numerów odnośników i linku do kodu); metody, geometrię sieci i ograniczenia podano jako rozwijane omówienia z pełnym tłumaczeniem; ryciny opisano słownie; dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, wskazówki praktyczne, quiz i fiszki. Wykorzystanie niekomercyjne."
+ },
+ "blocks": [
+  {
+   "t": "h3",
+   "pl": "Co już wiadomo na ten temat",
+   "en": "What is already known on this topic"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Wytyczne różnych krajów nie są zgodne co do stosowania leków w zapobieganiu majaczeniu",
+    "Nie wiadomo, czy jakikolwiek lek skutecznie zapobiega majaczeniu po operacji",
+    "Najbardziej prawdopodobnie skuteczna jest deksmedetomidyna; wcześniejsze przeglądy dotyczyły jednak wybranych sytuacji (np. kardiochirurgii) i porównywały ją tylko z placebo"
+   ],
+   "en": [
+    "Consensus is lacking in multinational guidance regarding the use of drug interventions to prevent delirium",
+    "Whether any drugs are effective for preventing delirium after surgery is uncertain",
+    "Dexmedetomidine is the most likely intervention to be effective, with previous reviews focused on use in specific settings such as cardiac surgery and compared only with placebo"
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Co wnosi ta praca",
+   "en": "What this study adds"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Dowody o umiarkowanej pewności wskazują, że deksmedetomidyna zapobiega majaczeniu niezależnie od specjalności chirurgicznej, trybu operacji i rodzaju znieczulenia",
+    "Kortykosteroidy, agoniści receptorów melatoninowych, insulina, parekoksyb i olanzapina mogą być skuteczne, ale potrzeba więcej badań, bo dowody są słabej jakości",
+    "Badania zapobiegania majaczeniu bardzo rzadko raportują cierpienie emocjonalne i dane potrzebne do analiz ekonomicznych"
+   ],
+   "en": [
+    "Moderate certainty evidence indicates that dexmedetomidine is effective at preventing delirium across surgical specialties and urgency of surgery and irrespective of type of anaesthesia",
+    "Corticosteroids, melatonin receptor agonists, insulin, parecoxib, and olanzapine are potentially effective, but more studies are needed to overcome low quality evidence",
+    "Reporting of emotional distress and data availability for health economic analysis are very poor among delirium prevention trials"
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Wprowadzenie",
+   "en": "Introduction"
+  },
+  {
+   "t": "p",
+   "pl": "Majaczenie (ang. _delirium_) to częsty, poważny i kosztowny stan, który w starzejącym się społeczeństwie staje się coraz większym wyzwaniem dla pacjentów i personelu medycznego. Cechuje się ostrym, zmiennym w czasie zaburzeniem uwagi i świadomości i wiąże się z **trzykrotnym wzrostem ryzyka otępienia w ciągu pięciu lat**. Po dużych operacjach majaczenia doświadcza nawet co czwarta starsza osoba. Dodatkowe koszty związane z majaczeniem pooperacyjnym przekraczają w USA 32 mld dolarów (24 mld funtów; 27 mld euro) rocznie.",
+   "en": "Delirium is a common, serious, and costly condition that is a growing challenge for both patients and healthcare professionals in the face of an ageing population. The condition is characterised by an acute fluctuating disturbance of attention and consciousness and is associated with a threefold increase in the risk of development of dementia over five years. After major surgery, up to a quarter of older adults experience delirium. The increased economic costs attributable to postoperative delirium exceed $32bn (£24bn; €27bn) per year in the US."
+  },
+  {
+   "t": "p",
+   "pl": "Wciąż nie wiadomo, czy profilaktyczne podawanie leków skutecznie zapobiega majaczeniu – liczne wytyczne krajowe i międzynarodowe (w tym brytyjskiego National Institute for Health and Care Excellence, NICE) uznają, że do sformułowania zaleceń potrzeba więcej danych. Wcześniejsze syntezy dowodów dotyczące lekowej profilaktyki majaczenia skupiały się głównie na pacjentach oddziałów intensywnej terapii i oddziałów internistycznych. Czas i charakter przyjęcia tych pacjentów do szpitala są jednak bardzo nieprzewidywalne. Dzień operacji jest natomiast jasno określonym i dogodnym momentem na profilaktykę lekową. Dzięki czulszym biomarkerom uszkodzenia neuronów przybywa dowodów na neurozapalne podłoże majaczenia. W efekcie istnieje dziś lepsze uzasadnienie mechanistyczne lekowej profilaktyki majaczenia, zwłaszcza lekami hamującymi szlaki prozapalne.",
+   "en": "Uncertainty persists as to whether the prophylactic administration of drugs is an effective strategy to prevent delirium, with multiple national and international guidelines (including the UK’s National Institute for Health and Care Excellence) concluding that further evidence is needed to make practice recommendations. Previous evidence syntheses of drug prevention of delirium primarily focused on intensive care and general medical patients. However, the timing and nature of these patients’ presentation to hospital is highly unpredictable. By contrast, the day of surgery is a clearly defined and opportune time for drug prophylaxis against delirium. With increased availability of more sensitive biomarkers of neuronal dysfunction, the evidence for the neuroinflammatory basis of the pathogenesis of delirium is improving. Consequently, a better mechanistic rationale now exists to justify drug intervention to prevent delirium, particularly with drugs that down regulate pro-inflammatory pathways."
+  },
+  {
+   "t": "p",
+   "pl": "Metaanaliza sieciowa pozwala lekarzom i decydentom porównać skuteczność wszystkich leków badanych w próbach zapobiegania majaczeniu, także tych, których nigdy nie porównano bezpośrednio. Metoda ta z natury pozwala włączać badania wieloramienne i interwencje złożone z więcej niż jednego leku. Wyniki pomagają też badaczom wybrać interwencje, które warto badać w pierwszej kolejności, i dają wiarygodne oszacowania różnic między lekami. Dlatego przeprowadziliśmy przegląd systematyczny z metaanalizą sieciową, porównując skuteczność leków w zapobieganiu majaczeniu u operowanych osób w wieku **60 lat lub starszych**. Pierwszorzędowym punktem końcowym była częstość majaczenia po operacji; dodatkowe punkty końcowe wybrano na podstawie podstawowego zestawu punktów końcowych dla badań nad majaczeniem oraz tego, co było ważne dla naszej grupy pacjentów i przedstawicieli społeczeństwa: ciężkość majaczenia, jakość życia, funkcje poznawcze po operacji, czas hospitalizacji, śmiertelność i powikłania.",
+   "en": "Doing a network meta-analysis allows clinicians and policy makers to compare clinical effectiveness across the range of drugs studied in delirium prevention trials and to assess the relative effectiveness between potential treatments that may not have been directly tested. This method intrinsically facilitates the inclusion of multi-arm trials and interventions using more than one drug. The findings also serve to guide researchers in identifying interventions to prioritise for further research and generate robust estimates of treatment effects between different drugs. Therefore, we did a systematic review and network meta-analysis to compare the effectiveness of drug interventions to prevent delirium in people aged 60 years or over undergoing surgery. The primary outcome was the incidence of delirium after surgery, with additional outcomes based on the core outcome set for delirium trials and outcomes important to our patient and public involvement group, including severity of delirium, quality of life, postoperative cognition, length of stay, mortality, and complications."
+  },
+  {
+   "t": "more",
+   "title": "Metody",
+   "sum": "Przegląd systematyczny z metaanalizą sieciową (PRISMA-NMA, PROSPERO CRD42023488337). Włączano badania randomizowane u osób ≥ 60 lat operowanych w znieczuleniu ogólnym lub regionalnym, w których lek profilaktyczny podano w dniu operacji, a majaczenie oceniano zwalidowanym narzędziem lub według opublikowanych kryteriów (np. DSM); porównanie z placebo, innym lekiem lub standardową opieką. Wykluczano znieczulenie miejscowe, leczenie (a nie zapobieganie) majaczenia, wentylację mechaniczną przed operacją i porównania bez żadnych zdarzeń. Przeszukano Medline, Embase i CENTRAL do 4 marca 2024 r. bez ograniczeń językowych; selekcję i ekstrakcję robiło dwóch recenzentów niezależnie.\n\nRyzyko błędu oceniano narzędziem RoB 2, pewność dowodów – CINeMA (GRADE dla metaanaliz sieciowych). Analiza: bayesowska metaanaliza sieciowa z efektami losowymi (pakiet multinma w R), ilorazy szans z 95% przedziałami wiarygodności (CrI); ciężkość majaczenia w skali MDAS. Osobno analizowano operacje planowe i pilne, znieczulenie ogólne i regionalne oraz (_post hoc_) grupy wiekowe. Spójność sprawdzano (DIC, rozdzielanie węzłów), a przechodniość oceniano jakościowo. W planowaniu uczestniczyła grupa doradcza pacjentów po dużych operacjach.",
+   "min": 6,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Wyniki przedstawiono zgodnie z wytycznymi PRISMA-NMA. Przegląd zarejestrowano w PROSPERO (CRD42023488337) przed rozpoczęciem wyszukiwania.",
+     "en": "The findings are reported according to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses-Network Meta-analyses (PRISMA-NMA) guideline. The review was registered on PROSPERO (CRD42023488337) before searches were conducted."
+    },
+    {
+     "t": "h3",
+     "pl": "Kryteria włączenia",
+     "en": "Eligibility"
+    },
+    {
+     "t": "p",
+     "pl": "Kwalifikowały się randomizowane badania kontrolowane z udziałem osób w wieku 60 lat lub starszych poddawanych operacji wymagającej znieczulenia ogólnego lub regionalnego. Interwencją było okołooperacyjne podanie leku profilaktycznie, by zmniejszyć częstość majaczenia pooperacyjnego. Lek zdefiniowano jako produkt na receptę lub inny lek podany dowolną drogą na zlecenie lekarza lub innego odpowiednio wykwalifikowanego pracownika ochrony zdrowia. Podanie okołooperacyjne oznaczało podanie w dniu operacji. Ocena majaczenia wymagała zwalidowanego narzędzia lub rozpoznania klinicznego postawionego jawnie według opublikowanych kryteriów, np. DSM (ang. _Diagnostic and Statistical Manual of Mental Disorders_). Grupą porównawczą mogło być placebo, inny aktywny lek zapobiegający majaczeniu lub standardowa opieka.",
+     "en": "Eligible studies were randomised controlled trials that included participants aged 60 years or older who were undergoing surgery that required general or regional anaesthesia. The intervention was perioperative administration of a prophylactic drug to reduce postoperative delirium. A drug was defined as a prescription-only medication or other medication given by any route under the direction of a physician or other suitably qualified healthcare professional. Perioperative administration required that the intervention was delivered on the same day as the operation. The assessment of delirium required the use of a validated tool or a clinical diagnosis made explicitly using published criteria such as the Diagnostic and Statistical Manual of Mental Disorders. The comparator could be placebo, another active drug to prevent delirium, or standard care."
+    },
+    {
+     "t": "p",
+     "pl": "Wykluczano badania, w których operację wykonywano w znieczuleniu miejscowym, interwencję podawano w celu leczenia majaczenia lub uczestnicy wymagali wentylacji mechanicznej przed operacją. Wykluczano interwencje bez żadnych zdarzeń we wszystkich ramionach danego porównania (podobnie jak badania z zerem zdarzeń w obu ramionach w metaanalizach par), bo nie pozwalają one wiarygodnie oszacować efektu bez nadmiernych założeń.",
+     "en": "We excluded studies if the surgery was done under local anaesthesia, the intervention was administered to treat delirium, or the participants required mechanical ventilation before surgery. We excluded interventions with zero events across all arms of that comparison (similar to both arm zero event studies in pairwise meta-analyses), as they preclude a reliable estimation of treatment effect without excessive assumptions."
+    },
+    {
+     "t": "h3",
+     "pl": "Źródła informacji",
+     "en": "Information sources"
+    },
+    {
+     "t": "p",
+     "pl": "Przeszukano bazy Ovid Medline, Embase i Cochrane Central Register of Controlled Trials (CENTRAL) od ich powstania do 4 marca 2024 r., bez filtrów i ograniczeń językowych. Pełne strategie wyszukiwania podano w pliku uzupełniającym 1, część 1.",
+     "en": "We searched Ovid Medline, Embase, and the Cochrane Central Register of Controlled Trials (CENTRAL) databases, from inception to 4 March 2024, without filters or language restriction. Full search strategies are reported in supplementary file 1 section 1."
+    },
+    {
+     "t": "h3",
+     "pl": "Selekcja badań i zbieranie danych",
+     "en": "Study selection and data collection"
+    },
+    {
+     "t": "p",
+     "pl": "Duplikaty usunięto w programie Rayyan. Dwóch recenzentów (ML, AH) niezależnie przeglądało tytuły i streszczenia, by znaleźć potencjalnie istotne badania. Dla wszystkich takich badań pobrano pełne teksty. Dwóch recenzentów (ML oraz VK lub LQ) niezależnie oceniało pełne teksty według kryteriów włączenia. W razie wątpliwości na etapie selekcji lub oceny pełnego tekstu konsultowano trzeciego recenzenta (MC), nieznającego decyzji pozostałych. Dwóch autorów (ML, LH) niezależnie i podwójnie wyodrębniało dane.",
+     "en": "Duplicate records were removed in Rayyan. Two reviewers (ML, AH) independently screened titles and abstracts to identify potentially relevant studies. We retrieved full text reports for all potential studies identified during the title and abstract screening. Two reviewers (ML and either VK or LQ) independently reviewed full text reports against review eligibility criteria. When the reviewers were uncertain whether to include a study at screening or full text review, they consulted a third reviewer (MC) masked to the decision of the other reviewers. Two authors (ML, LH) extracted data in duplicate and independently."
+    },
+    {
+     "t": "p",
+     "pl": "Zbierano: nazwę leku, dawkę, drogę i czas podawania; czas podania względem operacji; liczbę uczestników z majaczeniem w każdej grupie; użyte narzędzia oceny majaczenia. Zbierano też dane o rodzaju znieczulenia, by sprawdzić, czy wpływa ono na wyniki. Ogólne dane o badaniu obejmowały wiek i płeć uczestników, rodzaj operacji, tryb (planowy lub pilny) i czas trwania operacji, liczbę osób poddanych ocenie kwalifikacji i odsetek utraconych z obserwacji, rok publikacji, kraj (lub kraje) rekrutacji, zaślepienie uczestników i oceniających oraz dane rejestracji badania. Dla drugorzędowych punktów końcowych zbierano dane o ciężkości majaczenia, czasie hospitalizacji, śmiertelności, częstości powikłań, jakości życia, pooperacyjnych zaburzeniach poznawczych, kosztach opieki i stopniu samodzielności po wypisie.",
+     "en": "The data collected included the intervention drug name, dose, route, and duration of administration; the time of administration relative to time of operation; the number of participants with delirium by allocated intervention; and the delirium assessment tool(s) used. We also collected data on the type of anaesthetic used to explore whether this affected the results. General study data included age and sex of participants, type of operation, urgency (elective or emergency) and duration of surgery, number of participants screened and rate of loss to follow-up, year of publication, country (or countries) of recruitment, masking of participants and assessors, and trial registration details. To assess secondary outcomes, we collected data on the severity of delirium, length of admission, mortality, complication rates, quality of life, postoperative cognitive dysfunction, healthcare costs, and level of independence after discharge."
+    },
+    {
+     "t": "h3",
+     "pl": "Pewność dowodów i ryzyko błędu systematycznego",
+     "en": "Certainty of evidence and risk of bias"
+    },
+    {
+     "t": "p",
+     "pl": "Ryzyko błędu w poszczególnych badaniach oceniano narzędziem Cochrane w wersji 2 (RoB 2). Oceny wykonywano podwójnie (ML, LH), bez wglądu w oceny drugiej osoby; konflikty rozstrzygał trzeci recenzent (MC). Jakość dowodów oceniano narzędziem CINeMA (ang. _Confidence in Network Meta-analysis_), zgodnie z najnowszymi zaleceniami grupy metodologicznej Cochrane ds. porównań wielu interwencji. Ramę CINeMA opracowano na podstawie systemu GRADE specjalnie dla metaanaliz sieciowych. Szczegóły zastosowania CINeMA podano w pliku uzupełniającym 1, część 10.",
+     "en": "We used the Cochrane risk of bias tool version 2 for assessment of bias in individual studies. Assessments were made in duplicate (ML, LH), with reviewers masked to each other’s ratings and a third reviewer (MC) adjudicating conflicts. We used the Confidence in Network Meta-analysis (CINeMA) tool for assessment of the quality of evidence in keeping with the latest review guidance (Cochrane Comparing Multiple Interventions Methods Group). The CINeMA framework has been specifically developed using GRADE (Grading of Recommendations Assessment, Development, and Evaluation) for implementation within network meta-analyses. Detailed implementation of the CINeMA methods is available in supplementary file 1 section 10."
+    },
+    {
+     "t": "h3",
+     "pl": "Synteza",
+     "en": "Synthesis"
+    },
+    {
+     "t": "p",
+     "pl": "Dla pierwszorzędowego punktu końcowego (częstość majaczenia pooperacyjnego), zaplanowanych podgrup i drugorzędowych punktów końcowych zastosowano bayesowską metaanalizę sieciową z efektami losowymi opartą na ramionach badań, analizując m.in. osobno operacje pilne i planowe. Sprawdzono też, czy rodzaj znieczulenia modyfikuje efekt leczenia, porównując badania z operacjami w znieczuleniu ogólnym i w znieczuleniu regionalnym (głównie podpajęczynówkowym lub zewnątrzoponowym). Na prośbę recenzenta wykonano analizę _post hoc_ w kilku grupach wiekowych. Efekty dla zdarzeń porównywano za pomocą ilorazów szans (OR) i 95% przedziałów wiarygodności (CrI). Dla zmiennych ciągłych (czas hospitalizacji i maksymalna ciężkość majaczenia) miarą efektu były średnie z 95% przedziałami wiarygodności. Ciężkość majaczenia mierzono skalą MDAS (ang. _Memorial Delirium Assessment Scale_) lub przeliczano na nią. Gdy podano medianę i rozstęp, w miarę możliwości szacowano średnią i odchylenie standardowe standardowymi metodami z podręcznika Cochrane.",
+     "en": "We used a bayesian random effects arm based network meta-analysis for the primary outcome of incidence of postoperative delirium as well as our pre-specified subgroups and secondary outcomes, including analysing emergency and elective operations separately. We also assessed whether the type of anaesthesia moderated the treatment effect for the primary outcome by comparing trials in which surgery was done under general anaesthesia versus trials with surgery under regional anaesthesia (predominantly spinal or epidural anaesthesia). We did post hoc subgroup analysis by multiple age groups at the request of a reviewer. We compared effect sizes for event outcomes with odds ratios and 95% credible intervals. For the continuous outcomes length of stay and peak delirium severity we used means and 95% credible intervals for the measure of treatment effect. Severity of delirium was measured on the Memorial Delirium Assessment Scale (MDAS) or converted. Where median and range were reported, we used standard methods from the Cochrane Handbook where possible to impute mean and standard deviation."
+    },
+    {
+     "t": "h3",
+     "pl": "Dopasowanie modeli i ich ocena",
+     "en": "Model fitting and assessments"
+    },
+    {
+     "t": "p",
+     "pl": "Bayesowskie modele z efektami losowymi dopasowano, a spójność oceniono w języku R za pomocą pakietu multinma (wersja 4.2.1). Modele z efektami losowymi dopasowano z obiektywnymi rozkładami a priori (plik uzupełniający 1, tabela S1). Zbudowano modele z efektami losowymi oparte na ramionach (pakiet multinma), modelujące efekty względne zarówno w obrębie badań, jak i między interwencjami, tak że skupienie interwencji w obrębie jednego badania uwzględniono w modelu jako dodatkowy składnik. Dla zmiennych dwuwartościowych i ciągłych użyto odpowiednio funkcji wiarygodności dwumianowej i gaussowskiej. Rozkładem a priori dla efektów leczenia był rozkład normalny, a dla heterogeniczności – półnormalny. Niespójność oceniano, porównując średnie a posteriori dewiancji resztowej i kryterium informacyjne dewiancji (DIC) między modelem spójności (model efektów losowych) a modelem niespójności (model niezależnych efektów średnich). Niespójność pętli oceniano metodą rozdzielania węzłów (ang. _node splitting_), porównując oszacowania z dowodów bezpośrednich i pośrednich dla każdej interwencji na wykresach gęstości. Przechodniość oceniano jakościowo na podstawie rozkładu potencjalnych modyfikatorów efektu: wieku, płci, czasu i sposobu podania interwencji, czasu trwania operacji i rodzaju znieczulenia. Kod statystyczny udostępniono w Open Science Framework.",
+     "en": "We did the bayesian random effects meta-analyses model fitting and consistency assessments in the R programming language by using the multinma package in R (version 4.2.1). We fitted random effects models by using objective prior distributions (supplementary file 1 table S1). We constructed arm based random effects models (using the multinma package) to model relative effects both within studies and between interventions, such that clustering of interventions with an individual study was included in the model fit as an additional term in the model specification. We used binomial and gaussian likelihoods for the binary and continuous outcome models, respectively. The prior distribution for treatment effects was a normal distribution, whereas a half normal distribution was used for the model heterogeneity priors and normal distribution for treatment effect priors. We assessed inconsistency by comparing the posterior mean residual deviance and deviance information criterion between the consistency model (random effects model) and inconsistency model (unrelated mean effects model). We assessed loop inconsistency by node splitting, and we compared effect estimates from direct and indirect evidence for each intervention visualised in density plots. We qualitatively assessed studies for transitivity on the basis of the distribution of potential effect modifiers, including age, sex, timing and mode of administration of the intervention, duration of surgery, and type of anaesthesia. The statistical code used for analysis is available on the Open Science Framework (https://osf.io/a63d7/?view_only=59ee035ad2854313b282292246e194b4)."
+    },
+    {
+     "t": "h3",
+     "pl": "Udział pacjentów i społeczeństwa",
+     "en": "Patient and public involvement"
+    },
+    {
+     "t": "p",
+     "pl": "Osoby z brytyjskiej grupy pacjentów i społeczeństwa ds. urazów narządu ruchu (UK Musculoskeletal Trauma Patient and Public Involvement Group), mające doświadczenie dużej operacji, utworzyły grupę doradczą, która na etapie planowania omawiała cele przeglądu, w tym punkty końcowe ważne dla pacjentów. Uczestniczyły też w dyskusji o sposobie przedstawienia wyników i w przygotowaniu streszczenia w prostym języku (plik uzupełniający 1, część 2).",
+     "en": "People from the UK Musculoskeletal Trauma Patient and Public Involvement Group with experience of major surgery formed an advisory group to discuss the objectives of this review during the design phase, including identifying outcomes that were important to them. They also contributed to the discussion on how to present the results and in the production of a plain language summary (supplementary file 1 section 2)."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Wyniki",
+   "en": "Results"
+  },
+  {
+   "t": "h3",
+   "pl": "Wybór badań",
+   "en": "Study selection"
+  },
+  {
+   "t": "p",
+   "pl": "Wyszukiwanie objęło badania do 4 marca 2024 r. i dało 9436 doniesień. Proces wyboru badań przedstawia ryc. 1. Po ocenie pełnych tekstów włączono **158 randomizowanych badań kontrolowanych z udziałem 41 084 uczestników**, 337 ramionami porównań oraz 52 interwencjami i placebo. Cztery interwencje były połączeniami dwóch leków, a jedna – trzech leków. 120 badań miało nieaktywną grupę kontrolną (placebo, n = 113; zwykła opieka, n = 7), a 38 badań obejmowało co najmniej dwa porównania aktywnych interwencji. O ile nie zaznaczono inaczej, „placebo” oznacza nieaktywną grupę kontrolną, łącznie ze standardową opieką. Mediana liczebności badania wynosiła 120 uczestników (rozstęp międzykwartylowy 80–259; zakres 16–7507). Większość badań była jednoośrodkowa (n = 135), 23 były wieloośrodkowe. Badania opublikowano w latach 1999–2024, z czego 55% (87/158) w latach 2021–2024. Ogółem **majaczenie po operacji wystąpiło u 14,5%** (5957/41 084). Cechy włączonych badań, w tym częstość zdarzeń i korzystanie z intensywnej terapii po operacji, oraz pełne piśmiennictwo podano w pliku uzupełniającym 2, tabela S1.",
+   "en": "The searches of the electronic databases included studies up until 4 March 2024 and identified 9436 reports. Figure 1 shows the study selection process. After full text review, we included 158 randomised controlled trials consisting of 41 084 participants, 337 comparison arms, and 52 interventions and placebo. Four interventions consisted of a two drug combination; one intervention was a triple drug intervention. One hundred and twenty trials had an inactive control arm (placebo, n=113; usual care, n=7), and 38 trials involved two or more comparisons of active interventions. Unless otherwise specified, placebo refers to the inactive control arm including standard care. The median study size was 120 (interquartile range 80-259; range 16-7507) participants. Most were single centre trials (n=135), with 23 multicentre trials. The included studies were published between 1999 and 2024, with 55% (87/158) published between 2021 and 2024. Overall, the incidence of delirium after surgery was 14.5% (5957/41 084). The characteristics of included trials are listed in supplementary file 2 table S1, including event rates and postoperative intensive care use, along with full references."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 1 (w oryginale): schemat PRISMA procesu wyboru badań.",
+   "en": "Fig 1 PRISMA flow diagram of study selection process"
+  },
+  {
+   "t": "more",
+   "title": "Geometria sieci i ryzyko błędu systematycznego",
+   "sum": "Model spójny: DIC 363,1 dla modelu efektów losowych vs 636,3 dla modelu niespójności (różnica > 5 punktów oznaczałaby problem – tu przemawia za spójnością); brak niespójności pętli (P > 0,0025). Spójność wyników w podgrupach operacji i znieczulenia potwierdza założenie przechodniości.\n\nDuże ryzyko błędu miało 17 badań, a 48 budziło pewne zastrzeżenia – głównie wybiórcze raportowanie i brak rejestracji. Uczestnicy i oceniający byli niemal zawsze zaślepieni; osoby podające lek – w 58% badań (niezaślepione 28%, brak danych 14%), ale nigdy nie oceniały wyników.",
+   "min": 2,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "Geometria sieci",
+     "en": "Network geometry"
+    },
+    {
+     "t": "p",
+     "pl": "Ryciny 2–6 przedstawiają wykresy sieci, w których węzłami są leki, połączenia leków i ramiona placebo. Dodatkowe wykresy sieci dla podgrup i drugorzędowych punktów końcowych są w pliku uzupełniającym 1 (ryc. S5, S7 i S9). Założenie modelu niespójności [tak w oryginale – w domyśle: spójności] zostało spełnione w ocenie globalnej (DIC modelu efektów losowych 363,1 vs 636,3 dla modelu niezależnych efektów średnich; średnie a posteriori dewiancji resztowej odpowiednio 358,0 vs 355,9), przy czym różnica DIC > 5 punktów sugerowałaby niespójność. Nie znaleziono dowodów niespójności pętli (P > 0,0025, z poprawką na wielokrotne porównania) (plik uzupełniający 1, część 8). Zmienność między badaniami wynikającą z różnych rodzajów operacji i znieczulenia zbadano w zaplanowanych podgrupach; spójność wyników między grupami dodatkowo potwierdza spełnienie założenia przechodniości.",
+     "en": "Figure 2, figure 3, figure 4, figure 5, and figure 6 show the network plots with nodes representing the drugs, drug combinations, and placebo arms. Additional network plots for subgroups and secondary outcomes are reported in supplementary file 1 figures S5, S7, and S9. The assumption of the inconsistency model held for the global assessment (random effects model DIC 363.1 versus unrelated mean effects model 636.3, and posterior mean residual deviances 358.0 versus 355.9, respectively), in which a difference of >5 points in DIC would suggest inconsistency. We did not find evidence of loop inconsistency (P>0.0025, correcting for multiple comparisons) (supplementary file 1 section 8). We explored between study variation arising from different types of surgery and different types of anaesthesia in the pre-specified subgroups, with consistency in findings between groups further supporting the transitivity assumption holding."
+    },
+    {
+     "t": "p",
+     "pl": "Ryc. 2–6 (w oryginale): wykresy sieci badań randomizowanych nad lekową profilaktyką majaczenia pooperacyjnego – dla wszystkich operacji i operacji niekardiochirurgicznych (ryc. 2), kardiochirurgii i złamań bliższego końca kości udowej (ryc. 3), ortopedii i chirurgii jamy brzusznej (ryc. 4), według trybu operacji (ryc. 5) oraz po wykluczeniu badań o dużym ryzyku błędu i interwencji badanych w małych/pojedynczych badaniach (ryc. 6). Wielkość węzła odpowiada liczbie uczestników w ramieniu, a grubość krawędzi – liczbie badań w danej parze porównań bezpośrednich.",
+     "en": "Fig 2 Network graphs of randomised controlled trials of drug prophylaxis against postoperative delirium depicting connectedness of networks for all operations and non-cardiac surgery. Node sizes correspond to number of participants in comparison arm; thickness of edges correspond to number of studies within that pair of direct comparisons"
+    },
+    {
+     "t": "h3",
+     "pl": "Ryzyko błędu systematycznego",
+     "en": "Risk of bias"
+    },
+    {
+     "t": "p",
+     "pl": "Ogółem 17 badań oceniono jako obarczone dużym ryzykiem błędu, a 48 budziło pewne zastrzeżenia – głównie z powodu wybiórczego raportowania i złych praktyk rejestracji badań (ryc. 7). Ryzyko błędu poszczególnych badań podano w pliku uzupełniającym 3. Zaślepienie uczestników i oceniających wyniki było niemal powszechne. Zaślepienie osób podających interwencję było bardziej zróżnicowane (zaślepione 58% (n = 91/158), niezaślepione 28% (n = 45/158), brak danych 14% (n = 22/158)). We wszystkich badaniach, w których osoby podające interwencję znały przydział, nie uczestniczyły one jednak w ocenie wyników.",
+     "en": "Overall, we rated 17 studies as being at high risk of bias and 48 studies had some concerns, predominantly selective reporting bias and poor trial registration practices (fig 7). The risk of bias for individual studies is available in supplementary file 3. Masking of participants and outcome assessors to group allocation was near universal. Masking to allocation for those administering the intervention was more variable (masked 58% (n=91/158), unmasked 28% (n=45/158), unreported 14% (n=22/158)). However, in all studies in which those administering the intervention were aware of the allocation, none of these staff participated in outcome assessment."
+    },
+    {
+     "t": "p",
+     "pl": "Ryc. 7 (w oryginale): podsumowanie ocen ryzyka błędu włączonych badań narzędziem Cochrane RoB 2.",
+     "en": "Fig 7 Summary plot of risk of bias assessments for included randomised controlled trials, using Cochrane Risk of Bias tool (version 2)"
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Synteza wyników",
+   "en": "Synthesis of results"
+  },
+  {
+   "t": "p",
+   "pl": "Najczęściej używanym narzędziem oceny majaczenia była metoda oceny splątania (ang. _Confusion Assessment Method_, CAM) wraz z odmianami (CAM-ICU i 3D-CAM) – w 82% włączonych badań (n = 130/158). Wykresy leśne przedstawiają oszacowania efektów leków w zapobieganiu majaczeniu pooperacyjnemu dla modelu globalnego (wszystkie specjalności chirurgiczne) (ryc. 8), dla zaplanowanych specjalności (analiza podgrup) (ryc. 9–11) oraz osobno dla operacji planowych (ryc. 12) i pilnych (ryc. 13). Dodatkowe wykresy leśne dla specjalności i drugorzędowych punktów końcowych są w pliku uzupełniającym 1 (części 5 i 12) i pliku uzupełniającym 4. **Deksmedetomidyna** konsekwentnie okazywała się skuteczna w zapobieganiu majaczeniu: w modelu globalnym iloraz szans 0,45 (95% przedział wiarygodności (CrI) 0,36 do 0,56; n = 7828; 73 badania), w większości specjalności chirurgicznych (poza torakochirurgią) oraz zarówno w operacjach planowych (OR 0,47; 0,37 do 0,59; n = 6742; 62 badania), jak i pilnych (OR 0,22; 0,08 do 0,46; n = 464; 7 badań).",
+   "en": "The confusion assessment method (CAM) including variants (CAM-ICU and 3D-CAM), were the most used delirium assessment tools (82% of included studies; n=130/158). Forest plots shows the effect estimates of drug interventions to prevent postoperative delirium for the global model (all surgical specialties) (fig 8), pre-specified individual specialties (subgroup analysis) (fig 9, fig 10, fig 11), and the estimated treatment effects for trials in elective (fig 12) and emergency settings (fig 13) separately. Additional forest plots by specialty and secondary outcomes are reported in supplementary file 1 sections 5 and 12 and supplementary file 4. Dexmedetomidine was consistently found to be effective in prevention of delirium (odds ratio 0.45, 95% credible interval (CrI) 0.36 to 0.56; n=7828; studies=73) in the global model, across most surgical specialties (not thoracic surgery) and in both elective (odds ratio 0.47, 0.37 to 0.59; n=6742; studies=62) and emergency settings (odds ratio 0.22, 0.08 to 0.46; n=464; studies=7)."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 8–13 (w oryginale): wykresy leśne wyników metaanalizy sieciowej (punkt odniesienia: placebo; wielkość kwadratu odpowiada liczbie uczestników) – wszystkie operacje (ryc. 8), operacje niekardiochirurgiczne (ryc. 9), kardiochirurgia i złamania bliższego końca kości udowej (ryc. 10), ortopedia i chirurgia jamy brzusznej (ryc. 11), operacje planowe (ryc. 12) i pilne (ryc. 13).",
+   "en": "Fig 8 Forest plot of network meta-analysis results for randomised controlled trials of drugs to prevent delirium after surgery (all operations). Reference intervention is placebo. Box sizes correspond to number of participants. CrI=credible interval"
+  },
+  {
+   "t": "p",
+   "pl": "**Kortykosteroidy** były skuteczne w wielu sytuacjach (OR 0,48; 95% CrI 0,29 do 0,79; n = 4493; 9 badań; model globalny), w tym w zaplanowanych podgrupach operacji planowych, pilnych, złamań bliższego końca kości udowej i innych dużych operacji niekardiochirurgicznych. W przeciwieństwie do deksmedetomidyny kortykosteroidy nie zapobiegały majaczeniu po operacjach kardiochirurgicznych (OR 0,76; 0,34 do 1,58; n = 4165; 3 badania). Agoniści receptorów melatoninowych (OR 0,34; 0,14 do 0,89) i olanzapina (0,26; 0,08 do 0,91) były skuteczne w planowych operacjach ortopedycznych. Insulina donosowa była skuteczna w planowej chirurgii jamy brzusznej (OR 0,12; 0,02 do 0,54), a parekoksyb – w złamaniach bliższego końca kości udowej (0,28; 0,10 do 0,76) i innych dużych operacjach niekardiochirurgicznych (0,35; 0,15 do 0,77).",
+   "en": "Corticosteroids were effective across many settings (odds ratio 0.48, 95% CrI 0.29 to 0.79; n=4493; studies=9; global model), including the pre-specified subgroups of elective surgery, emergency surgery, hip fracture, and other major non-cardiac operations. Unlike dexmedetomidine, corticosteroids were not effective at preventing delirium after cardiac surgery (odds ratio 0.76, 0.34 to 1.58; n=4165; studies=3). Melatonin receptor agonists (odds ratio 0.34, 0.14 to 0.89) and olanzapine (0.26, 0.08 to 0.91) were effective in elective orthopaedic surgery. Intranasal insulin was effective for elective abdominal surgery (odds ratio 0.12, 0.02 to 0.54), and parecoxib was effective for hip fracture (0.28, 0.10 to 0.76) and other major non-cardiac surgery (0.35, 0.15 to 0.77)."
+  },
+  {
+   "t": "p",
+   "pl": "Niektóre interwencje wydawały się skuteczne w wybranych podgrupach, ale żadna z nich nie pozostała skuteczna po wykluczeniu badań o dużym ryzyku błędu. Były to: ketamina (operacje planowe i pilne, kardiochirurgiczne i niekardiochirurgiczne); lidokaina, propofol, rywastygmina i remimazolam (zespolenie złamania bliższego końca kości udowej); błękit metylenowy (operacje planowe); diazepam + flunitrazepam + petydyna (planowa chirurgia jamy brzusznej) oraz deksmedetomidyna dotchawiczo (planowa ortopedia).",
+   "en": "We found potential effectiveness for some interventions in specific subgroup analyses; however, none of these was effective when trials at high risk of bias were excluded. These interventions were ketamine (elective and emergency surgery, cardiac and non-cardiac surgery); lidocaine, propofol, rivastigmine, and remimazolam (hip fracture repair); methylene blue (elective surgery); diazepam+flunitrazepam+pethidine (elective abdominal surgery); and intratracheal dexmedetomidine (elective orthopaedic surgery)."
+  },
+  {
+   "t": "p",
+   "pl": "Żadna interwencja nie zapobiegała majaczeniu po operacjach torakochirurgicznych. **Penehyklidyna** jako jedyna była istotnie gorsza od placebo (OR 6,2; 95% CrI 1,19 do 35,37).",
+   "en": "We found no interventions to be effective in preventing delirium following thoracic surgery. Penehyclidine was the only intervention to perform significantly worse than placebo (odds ratio 6.2, 95% CrI 1.19 to 35.37)."
+  },
+  {
+   "t": "h3",
+   "pl": "Ocena wiarygodności",
+   "en": "Credibility assessment"
+  },
+  {
+   "t": "p",
+   "pl": "Pewność co do skuteczności profilaktyki lekowej, oceniona narzędziem CINeMA (wdrożenie systemu GRADE), była od umiarkowanej do bardzo małej (plik uzupełniający 1, część 10). Wynikało to głównie z błędu w obrębie badań, związanego z obawami o wybiórcze raportowanie w badaniach bez rejestracji. Błąd publikacji było trudno ocenić, bo niewiele porównań badano w 10 lub więcej badaniach (ilościowe metody oceny błędu publikacji przy mniejszej liczbie badań są zawodne). Wielkość i kierunek efektu były spójne dla wielu interwencji, a heterogeniczność była na ogół mała. Interwencje bez zastrzeżeń co do nieprecyzyjności to: deksmedetomidyna, kortykosteroidy, insulina, ketamina, olanzapina, parekoksyb, penehyklidyna, błękit metylenowy i agoniści receptorów melatoninowych. Żadne badanie nie budziło poważnych zastrzeżeń co do niespójności. Dwa badania obniżono w ocenie z powodu słabego zaślepienia oceniających wyniki: błękit metylenowy oraz diazepam + flunitrazepam + petydyna.",
+   "en": "Confidence in the effectiveness of drug prophylaxis, assessed using the CINeMA implementation of the GRADE framework, was moderate to very low (supplementary file 1 section 10). This was predominantly driven by within study bias arising from concerns about selective reporting in trials without registration. Publication bias was difficult to assess as few comparisons were studied in 10 or more trials (as quantitative methods for assessing publication bias with fewer studies are unreliable). The magnitude and direction of effect were consistent across many interventions, with heterogeneity generally being low. The interventions with no concerns for imprecision were dexmedetomidine, corticosteroids, insulin, ketamine, olanzapine, parecoxib, penehyclidine, methylene blue, and melatonin receptor agonists. No studies had major concerns for incoherence. Two trials were downgraded owing to poor masking of outcome assessors to the allocated interventions: methylene blue and diazepam+flunitrazepam+pethidine."
+  },
+  {
+   "t": "h3",
+   "pl": "Analiza wrażliwości",
+   "en": "Sensitivity analysis"
+  },
+  {
+   "t": "p",
+   "pl": "W analizie wrażliwości z wykluczeniem badań o dużym ryzyku błędu deksmedetomidyna (OR 0,46; 95% CrI 0,36 do 0,57) i kortykosteroidy (0,53; 0,31 do 0,87) pozostały skuteczne (ryc. 14). Wyniki dla poszczególnych specjalności dla agonistów receptorów melatoninowych, parekoksybu, olanzapiny i insuliny donosowej również pozostały istotne. Ketamina i połączenie diazepam + flunitrazepam + petydyna nie okazały się skuteczne w tej analizie wrażliwości. By uwzględnić możliwy efekt małych badań, wykonano analizę z wykluczeniem interwencji badanych tylko w jednym badaniu i badań z mniej niż 100 uczestnikami – deksmedetomidyna pozostała skuteczna (OR 0,52; 0,41 do 0,63) (ryc. 15).",
+   "en": "In sensitivity analysis excluding studies at high risk of bias, dexmedetomidine (odds ratio 0.46, 95% CrI 0.36 to 0.57) and corticosteroids (0.53, 0.31 to 0.87) remained effective (fig 14). The surgical specialty specific findings for melatonin receptor agonists, parecoxib, olanzapine, and intranasal insulin also remained effective. Ketamine and combination diazepam+flunitrazepam+pethidine were not shown to be effective in this sensitivity analysis. To account for potential bias from small study effects, analysis excluding intervention studied in only one trial and trials of fewer than 100 participants showed efficacy for dexmedetomidine (odds ratio 0.52, 0.41 to 0.63), as shown in figure 15."
+  },
+  {
+   "t": "p",
+   "pl": "Ryc. 14 i 15 (w oryginale): wykresy leśne analiz wrażliwości – z wykluczeniem badań o dużym ryzyku błędu (ryc. 14) oraz porównań z < 100 uczestnikami lub badanych w jednym badaniu (ryc. 15).",
+   "en": "Fig 14 Sensitivity analysis forest plot of network meta-analysis results for randomised controlled trials of drugs to prevent delirium after surgery, excluding trials at high risk of bias. Reference intervention is placebo. Box sizes correspond to number of participants. CrI=credible interval"
+  },
+  {
+   "t": "h3",
+   "pl": "Modyfikacja efektu",
+   "en": "Effect modification"
+  },
+  {
+   "t": "p",
+   "pl": "Sprawdzono, czy na wyniki analizy pierwszorzędowej wpływał główny rodzaj znieczulenia – ogólne lub regionalne (w tym podpajęczynówkowe). Dane o rodzaju znieczulenia były dostępne dla 95% (150/158) badań. Ogółem rodzaj znieczulenia (ogólne lub regionalne) nie był istotnym modyfikatorem oszacowań efektu leczenia. Żadna interwencja nie wykazała istotnych różnic wielkości ani kierunku efektu między grupami znieczulenia ogólnego i regionalnego, choć nie dało się ocenić wszystkich interwencji – np. insulinę i lidokainę badano tylko w badaniach ze znieczuleniem ogólnym. Deksmedetomidyna była skuteczna niezależnie od znieczulenia: OR 0,45 (95% CrI 0,35 do 0,57; n = 6050; 62 badania) w znieczuleniu ogólnym i 0,28 (0,11 do 0,64; n = 1306; 9 badań) w znieczuleniu regionalnym (plik uzupełniający 1, ryc. S6 i S8). Steroidy badano we wszystkich trzech podgrupach, ale w tych podgrupach nie wykazano przewagi nad placebo. Średni wiek uczestników przekraczał 80 lat w 6,3% (n = 10) badań. U osób najstarszych (średni wiek w badaniu > 80 lat) OR dla deksmedetomidyny wynosił 0,34 (0,02 do 2,44; n = 213; 2 badania), a dla kortykosteroidów 0,36 (0,08 do 1,06; n = 150; 3 badania) (plik uzupełniający 1, ryc. S14).",
+   "en": "We studied whether the results of our primary analysis were affected by the main type of anaesthesia the participants received for their surgery, either general or regional (including spinal) anaesthesia. Data on anaesthesia type were available for 95% (150/158) of trials. Overall, the type of anaesthesia used (general or regional) was not an important moderator of the treatment effect estimates. No interventions showed important between group differences in magnitude or direction of treatment effect between general anaesthesia and regional anaesthesia groups, although assessing all interventions was not possible. For instance, insulin and lidocaine were studied only in trials using general anaesthesia. Dexmedetomidine was effective irrespective of anaesthesia group: odds ratio 0.45 (95% CrI 0.35 to 0.57; n=6050; studies=62) for general anaesthesia and 0.28 (0.11 to 0.64; n=1306; studies=9) for regional anaesthesia trials (supplementary file 1 figures S6 and S8). Steroids were studied in all three subgroups; however, efficacy over placebo was not demonstrated in these subgroups. The mean age of participants was over 80 years in 6.3% (n=10) of trials. Among very old participants (mean trial age >80 years), the odds ratio for the effectiveness of dexmedetomidine was 0.34 (0.02 to 2.44; n=213; studies=2) and that for corticosteroids was 0.36 (0.08 to 1.06; n=150; studies=3) (supplementary file 1 figure S14)."
+  },
+  {
+   "t": "h3",
+   "pl": "Drugorzędowe punkty końcowe",
+   "en": "Secondary outcomes"
+  },
+  {
+   "t": "p",
+   "pl": "Analizowano też wpływ każdej interwencji na ciężkość majaczenia, czas hospitalizacji, śmiertelność, częstość powikłań, jakość życia i pooperacyjne zaburzenia poznawcze. Dane o stopniu samodzielności po wypisie były zbyt skąpe, by je zsyntetyzować. Podobnie bardzo rzadko raportowano oceny ekonomiczne. Choć oceny ekonomiczne bywają publikowane osobno, wpisy w rejestrach badań nie sugerowały, by dane były dostępne gdzie indziej.",
+   "en": "We also analysed the effectiveness for each intervention on severity of delirium, length of hospital admission, mortality, complication rates, quality of life, and postoperative cognitive dysfunction. Insufficient data were reported on level of independence after hospital discharge to allow synthesis of evidence. Similarly, reporting of health economics assessments for any of the interventions studied was very limited. Although we recognise that economic evaluations are sometimes reported separately from clinical results, the trial registration entries did not imply that the data were available elsewhere."
+  },
+  {
+   "t": "p",
+   "pl": "Kortykosteroidy umiarkowanie zmniejszały ciężkość majaczenia: różnica średnich −2,42 (95% CrI −4,72 do −0,12) punktu MDAS w porównaniu z placebo. Żadna inna interwencja nie zmniejszała ciężkości majaczenia względem placebo. Deksmedetomidyna zwiększała częstość **bradykardii** (OR 1,60; 95% CrI 1,32 do 2,00) i **hipotensji** (1,40; 1,08 do 1,81), ale zmniejszała częstość pooperacyjnych nudności i wymiotów (0,67; 0,49 do 0,87). Steroidy nie zwiększały częstości powikłań infekcyjnych (OR 0,97; 0,66 do 1,65), a dla lidokainy nie odnotowano ogólnoustrojowej toksyczności leków miejscowo znieczulających (zero zdarzeń). Pozostałe drugorzędowe punkty końcowe przedstawiono w pliku uzupełniającym 1, część 12.",
+   "en": "We found a modest reduction in severity of delirium with corticosteroids: mean difference −2.42 (95% CrI −4.72 to −0.12) MDAS points compared with placebo. No other interventions reduced the severity of delirium compared with placebo. Bradycardia (odds ratio 1.60, 95% CrI 1.32 to 2.00) and hypotension (1.40, 1.08 to 1.81) were increased with dexmedetomidine, but postoperative nausea and vomiting was decreased (0.67, 0.49 to 0.87). Infection related complications were not increased by steroids (odds ratio 0.97, 0.66 to 1.65), and no evidence of local anaesthetic systemic toxicity was reported for lidocaine (zero events). The remaining secondary outcomes are reported in supplementary file 1 section 12."
+  },
+  {
+   "t": "h",
+   "pl": "Dyskusja",
+   "en": "Discussion"
+  },
+  {
+   "t": "p",
+   "pl": "W tym przeglądzie systematycznym z metaanalizą sieciową deksmedetomidyna okazała się skuteczna w zapobieganiu majaczeniu. Wynik był spójny w szerokim zakresie zaplanowanych specjalności chirurgicznych oraz w operacjach pilnych i planowych; utrzymał się po usunięciu badań o dużym ryzyku błędu i po uwzględnieniu efektu małych badań. Deksmedetomidyna była też skuteczna niezależnie od tego, czy głównym rodzajem znieczulenia było znieczulenie ogólne czy regionalne. Leki skuteczne w określonych sytuacjach to kortykosteroidy, agoniści receptorów melatoninowych, parekoksyb, insulina i olanzapina. Dowody skuteczności innych interwencji były mniej pewne z powodu badań o dużym ryzyku błędu. Korzyści insuliny, olanzapiny i agonistów receptorów melatoninowych wykazano w określonych podgrupach planowych operacji niekardiochirurgicznych, a parekoksybu – w operacjach złamań bliższego końca kości udowej. Lekowa profilaktyka majaczenia nie poprawiała drugorzędowych punktów końcowych, z wyjątkiem zmniejszenia ciężkości majaczenia przez kortykosteroidy. Badane interwencje nie wiązały się z istotnym wzrostem ciężkich powikłań.",
+   "en": "In this systematic review and network meta-analysis, we found dexmedetomidine to be effective at preventing delirium. This finding was consistent across a broad range of pre-specified surgical specialties and emergency and elective surgery; it remained after removal of trials at high risk of bias and after we accounted for small study effects. Dexmedetomidine was also effective irrespective of whether the main type of anaesthesia used was general or regional anaesthesia. Drugs that showed effectiveness in specific settings included corticosteroids, melatonin receptor agonists, parecoxib, insulin, and olanzapine. The evidence for effectiveness of other interventions was less certain owing to trials at high risk of bias. The benefits for insulin, olanzapine, and melatonin receptor agonists were demonstrated in specific elective, non-cardiac surgical subgroups, and those for parecoxib were demonstrated for hip fracture surgery. Secondary outcome measures were not improved by drug prophylaxis against delirium except for a reduction in the severity of delirium with corticosteroids. The interventions studied were not associated with a significant increase in serious complications."
+  },
+  {
+   "t": "h3",
+   "pl": "Porównanie z dotychczasowym piśmiennictwem",
+   "en": "Comparison with existing literature"
+  },
+  {
+   "t": "p",
+   "pl": "Nasz przegląd to największe badanie dowodów na leki zapobiegające majaczeniu po operacji – pod względem liczby uczestników i ocenianych leków oraz zastosowania podstawowego zestawu punktów końcowych dla badań nad majaczeniem. Wcześniejsze metaanalizy i metaanalizy sieciowe miały bardziej ograniczone strategie wyszukiwania (o czym świadczą małe liczebności), włączały wiele niezaślepionych badań randomizowanych lub badania z udziałem osób nieoperowanych.",
+   "en": "Our review is the largest study of the evidence for drug interventions to prevent delirium after surgery, in terms of the number of participants and drugs assessed and the application of the core outcome set for delirium trials. Previous meta-analyses and network meta-analyses have been conducted with more limited search strategies as evidenced by the small sample sizes, included multiple non-masked randomised trials, or included studies of participants not undergoing surgery."
+  },
+  {
+   "t": "p",
+   "pl": "Deksmedetomidyna była skuteczna w całym spektrum specjalności chirurgicznych oraz w operacjach planowych i pilnych. Jest to zgodne z wcześniejszymi przeglądami poświęconymi deksmedetomidynie. Nasza analiza dodaje jednak analizy dla poszczególnych specjalności i – co kluczowe – pozwala porównać ją z innymi aktywnymi interwencjami. Pokazaliśmy też, że choć deksmedetomidyna zmniejszała częstość majaczenia, **nie przekładało się to na inne korzyści okołooperacyjne** – nie zmniejszała śmiertelności, czasu hospitalizacji ani ciężkości majaczenia.",
+   "en": "We found dexmedetomidine to be effective across the spectrum of surgical specialties, and in both elective and emergency surgical settings. This aligns with previous reviews focused specifically on dexmedetomidine. However, our analysis adds to the existing data by including surgical specialty specific analyses, and crucially our analyses allow comparison with other active interventions. We were also able to show that although dexmedetomidine reduced the incidence of delirium, this did not translate into other perioperative benefits; we found no reductions in mortality, length of stay, or severity of delirium."
+  },
+  {
+   "t": "p",
+   "pl": "Wiele danych wskazuje, że neurozapalenie odgrywa ważną rolę w rozwoju majaczenia pooperacyjnego. Wyjaśnia to też większą podatność na majaczenie wraz z wiekiem i u osób z istniejącymi zaburzeniami poznawczymi. Osoby z przewlekle uszkodzoną lub słabo działającą barierą krew–mózg mają mniejszą rezerwę, by poradzić sobie ze stanem prozapalnym wywołanym urazem operacyjnym, zwłaszcza przy złożonych (długich) i pilnych operacjach. Wiele leków, które okazały się skuteczne w zapobieganiu majaczeniu po operacji, ma właściwości przeciwzapalne: deksmedetomidyna, kortykosteroidy, ketamina, lidokaina i parekoksyb. Kortykosteroidy jako jedyne zmniejszały też ciężkość majaczenia. Wszystkie te leki mają też działanie przeciwbólowe, co daje wiarygodny mechanizm oszczędzania opioidów.",
+   "en": "A substantial body of evidence shows that neuroinflammation is important in the development of postoperative delirium. This also explains the increased vulnerability to delirium seen with ageing and in people with existing cognitive impairment. People with an already chronically disrupted or poorly functioning blood-brain barrier will have less reserve to cope with the pro-inflammatory state arising from a surgical insult, especially complex (long) and emergency operations. Many of the drugs we found to be effective in preventing delirium after surgery have anti-inflammatory properties: dexmedetomidine, corticosteroids, ketamine, lidocaine, and parecoxib. Corticosteroids were also the only intervention to reduce the severity of delirium. These interventions also all have analgesic properties, offering a plausible opioid sparing mechanism of action too."
+  },
+  {
+   "t": "p",
+   "pl": "Agoniści receptorów melatoninowych działają inaczej – ułatwiają sen przez jądro nadskrzyżowaniowe podwzgórza. Korzyść z przywracania rytmu dobowego jest w tym kontekście zgodna z danymi, że naturalny sen jest zaburzony po operacji i w majaczeniu. Podobne badania nad zapobieganiem majaczeniu na oddziałach intensywnej terapii nie wykazały jednak skuteczności. Korzyść w ortopedii, zwłaszcza w znieczuleniu regionalnym, a nie ogólnym, wymaga dalszych badań, bo wynik może być zakłócony przez choroby współistniejące, które wpływają na wybór znieczulenia w ortopedii.",
+   "en": "Melatonin receptor agonists act differently, promoting sleep via the suprachiasmatic nucleus of the hypothalamus. The benefit of circadian rhythm promotion in this context is consistent with evidence that natural sleep is disrupted in the postoperative period and with delirium. However, similar research in prevention of delirium in the intensive care setting did not find effectiveness. The benefit in orthopaedic surgery, particularly under regional anaesthesia rather than general anaesthesia, needs further study as this finding may be confounded by patients’ comorbidities influencing the choice of anaesthetic in orthopaedic surgery."
+  },
+  {
+   "t": "p",
+   "pl": "Olanzapina, atypowy lek przeciwpsychotyczny o działaniu antagonistycznym wobec dopaminy, okazała się skuteczna w jednym badaniu planowych operacji niekardiochirurgicznych. W pięciu badaniach nie stwierdzono korzyści z **haloperydolu** w zapobieganiu majaczeniu. Jest to zgodne z wcześniejszymi pracami, że leki przeciwpsychotyczne nie mają zastosowania w zapobieganiu majaczeniu, i obala sugestię z nowszych, ale znacznie mniejszych przeglądów, że haloperydol może być skuteczny. Przed zaleceniem leków przeciwpsychotycznych w zapobieganiu majaczeniu potrzebne byłyby kolejne badania.",
+   "en": "Olanzapine, an atypical antipsychotic with dopamine antagonism effects, was found to be effective in one trial of elective non-cardiac surgery. Across five trials, we found no benefit to using haloperidol to prevent delirium. This is in agreement with previous work that antipsychotics do not have a role in delirium prevention and refutes the suggestion made in recent but much smaller reviews that haloperidol may be effective. Further trials would be needed before antipsychotic use could be recommended for prevention of delirium."
+  },
+  {
+   "t": "p",
+   "pl": "Insulina podawana donosowo poprawia metabolizm mózgu i poprawia wyniki zadań poznawczych. W przeciwieństwie do insuliny dożylnej i podskórnej nie wpływa na homeostazę glukozy we krwi. Możliwa rola insuliny donosowej w zapobieganiu majaczeniu pasuje do hipotezy, że kluczową rolę w rozwoju majaczenia odgrywają zaburzenia metabolizmu mózgu. Trwają badania nad insuliną donosową jako możliwym leczeniem majaczenia.",
+   "en": "Intranasal insulin acts to improve intracerebral metabolism and has been shown to improve performance on cognitive tasks. In contrast to intravenous and subcutaneous insulin, it does not affect blood glucose homoeostasis. The potential role for intranasal insulin for the prevention of delirium fits the hypothesis that impaired cerebral metabolism plays a crucial role in the development of delirium. Related work investigating intranasal insulin as a potential treatment for delirium is ongoing."
+  },
+  {
+   "t": "p",
+   "pl": "Nasze wyniki podważają narrację o braku dowodów na lekową profilaktykę majaczenia, dostarczając dowodów skuteczności deksmedetomidyny, kortykosteroidów, parekoksybu, agonistów receptorów melatoninowych, insuliny i olanzapiny. Zgadzają się jednak z wcześniejszymi przeglądami, że ogólna jakość dowodów pozostaje na ogół niska – głównie z powodu błędu raportowania wynikającego ze złych praktyk rejestracji badań, a w niektórych przypadkach braku rejestracji.",
+   "en": "Our findings challenge the narrative that evidence for drug prevention of delirium is lacking, providing evidence of effectiveness for dexmedetomidine, corticosteroids, parecoxib, melatonin receptor agonists, insulin, and olanzapine. However, they are in agreement with previous reviews that the overall quality of evidence remains generally low, driven predominantly by reporting bias from poor trial registration practices or some cases no registration at all."
+  },
+  {
+   "t": "p",
+   "pl": "Jeśli chodzi o znieczulenie, wielkość i kierunek skuteczności deksmedetomidyny były zgodne z analizą pierwszorzędową niezależnie od rodzaju znieczulenia, co sugeruje mechanizm niezależny od znieczulenia. Jest to zgodne z nowymi danymi z dużych badań, że wybór znieczulenia nie wpływa na częstość majaczenia.",
+   "en": "Considering the effect of anaesthesia, we found that the magnitude and direction of the effectiveness of interventions were consistent with the primary analyses for dexmedetomidine irrespective of anaesthetic type, suggesting mechanisms independent from anaesthesia. This is consistent with recent evidence from large trials showing that the choice of anaesthetic does not affect the incidence of delirium."
+  },
+  {
+   "t": "more",
+   "title": "Mocne strony, ograniczenia i możliwość uogólnienia",
+   "sum": "Mocne strony: wyczerpujące wyszukiwanie, spójne modele (globalny i w podgrupach), jasno zdefiniowana populacja (≥ 60 lat, lek w dniu operacji, zwalidowane narzędzie), mała heterogeniczność, w większości badań lek podawany dożylnie w trakcie lub tuż po operacji, CAM o dużej zgodności oceniających. Wyniki dla deksmedetomidyny, kortykosteroidów, agonistów melatoninowych, olanzapiny i insuliny donosowej nie zależały od wykluczenia 17 badań o dużym ryzyku błędu (w przeciwieństwie do ketaminy, lidokainy, rywastygminy, błękitu metylenowego, remimazolamu i diazepamu + flunitrazepamu + petydyny).\n\nOgraniczenia: różne narzędzia drugorzędowych punktów końcowych (5 skal ciężkości majaczenia, 6 – jakości życia, ≥ 8 – zaburzeń poznawczych), brak osób < 60 lat i mało osób > 80 lat, trudna ocena błędu publikacji, możliwa rola interwencji towarzyszących i wielolekowości. Bezpieczeństwo: powikłania jak po placebo, poza bradykardią i hipotensją po deksmedetomidynie (bez wzrostu powikłań nerkowych i sercowych), mniej nudności i wymiotów. Brak analiz ekonomicznych, choć leki są tanie (kortykosteroidy – znikomy koszt). Częstość majaczenia 14,5% w 41 084 osób – oszacowanie rzetelne, bo w badaniach majaczenie ocenia się zwykle ≥ 2 razy na dobę.",
+   "min": 4,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Wyczerpujące wyszukiwanie dało dużą liczbę prac, na podstawie których oceniono potencjalnie skuteczne interwencje. W ocenie przechodniości i spójności modele się sprawdziły – zarówno model globalny dla wszystkich badanych operacji, jak i zaplanowane podgrupy specjalności i trybu operacji. By ograniczyć możliwą nieprzechodniość, jasno zdefiniowano populację: badania randomizowane z udziałem dorosłych powyżej 60 lat, którzy w dniu operacji otrzymali co najmniej jeden lek w profilaktyce majaczenia, z obowiązkową oceną wyniku zwalidowanym narzędziem. Jak we wszystkich metaanalizach sieciowych leków nie można wykluczyć stosowania interwencji towarzyszących. Biorąc pod uwagę wielkość i geometrię sieci, prawdopodobieństwo wpływu na wyniki jest bardzo małe. Geometria sieci nie wykazała niepokojących wzorców, takich jak unikanie określonych porównań czy problemy ze spójnością połączeń. Duża liczba badań pozwoliła ocenić skuteczność w szerokim zakresie specjalności chirurgicznych i wykazać spójny efekt w różnych warunkach, zwłaszcza dla deksmedetomidyny.",
+     "en": "Our comprehensive search terms identified a large body of literature from which to appraise evidence for potentially effective interventions. When assessing the transitivity and consistency, we found that our models held, both for the global model of delirium prevention among all operations studied and for our pre-specified subgroups of individual surgical specialties and by urgency of surgery. To mitigate against potential intransitivity, we clearly defined our study population to be randomised controlled trials recruiting adults aged over 60 years, who on the day of surgery received one or more drugs as prophylaxis against delirium, and we mandated use of a validated tool for the outcome assessment. As is common to all network meta-analyses of drug interventions, we cannot exclude the possibility of co-intervention use. Given the size and geometry of the networks, the probability of this affecting the results is very low. The network geometry for the comparisons did not show concerning patterns such as avoidance of specific comparisons or problems with respect to connectedness. The large number of trials identified in our review has allowed us to appraise effectiveness across a wide range of surgical specialties and thus show a consistent treatment effect across different settings, particularly for dexmedetomidine."
+    },
+    {
+     "t": "p",
+     "pl": "Choć heterogeniczność jest nieunikniona w syntezie tej wielkości, statystyczna heterogeniczność wariancji między badaniami oraz porównanie przedziałów wiarygodności z przedziałami predykcji nie wykazały dużej heterogeniczności. W większości badań interwencje podawano dożylnie w trakcie lub tuż po operacji, co ograniczało zmienność z tego powodu. Nie można wykluczyć heterogeniczności oszacowań wynikającej z różnej czułości narzędzi oceny majaczenia lub różnej częstości wielolekowości w badaniach. Większość badań używała jednak metody CAM o dużej zgodności między oceniającymi, a dokładny związek wielolekowości z zapobieganiem majaczeniu pozostaje sporny.",
+     "en": "Although heterogeneity is inevitable in an evidence synthesis of this size, statistical heterogeneity for between study variance and comparison between the credible intervals and prediction intervals for treatment effect did not show high levels of heterogeneity. Most trials administered interventions intravenously during or immediately after surgery, minimising potential variation arising from this. We cannot exclude the potential for heterogeneity in the estimation of treatment effect arising from variation in sensitivity of delirium assessment tools or differing incidence of polypharmacy between studies. However, most trials used the Confusion Assessment Method, which has been shown to have high inter-rater reliability, and the exact relation between polypharmacy and delirium prevention remains contentious."
+    },
+    {
+     "t": "p",
+     "pl": "Znaleziono 17 badań o dużym ryzyku błędu, głównie z powodu złych praktyk raportowania, takich jak brak rejestracji badania lub z góry określonego planu analizy. Co uspokaja, wyniki dla deksmedetomidyny, kortykosteroidów, agonistów receptorów melatoninowych, olanzapiny i insuliny donosowej nie zależały od wykluczenia badań o dużym ryzyku błędu, choć miało to wpływ na dowody dla ketaminy, lidokainy, rywastygminy, błękitu metylenowego, remimazolamu oraz diazepamu + flunitrazepamu + petydyny. Błąd raportowania (publikacji) był trudniejszy do wykrycia z powodu małej liczby badań niektórych interwencji; ryzyko to uwzględniono w ocenie CINeMA. Duże ryzyko błędu często skutkowało małą lub bardzo małą jakością dowodów w ocenie CINeMA.",
+     "en": "We identified 17 trials with high risk of bias, mainly driven by poor trial reporting practices such as failure to register the trial or pre-specify an analysis plan. Reassuringly, our findings for dexmedetomidine, corticosteroids, melatonin receptor agonists, olanzapine, and intranasal insulin were not sensitive to exclusion of high trials with risk of bias, although this did affect the evidence for ketamine, lidocaine, rivastigmine, methylene blue, remimazolam, and diazepam+flunitrazepam+pethidine. Reporting (publication) bias was more difficult to detect owing to the small number of trials for certain interventions, and this risk of bias was accounted for in the CINeMA rating. High risk of bias commonly resulted in the quality of evidence CINeMA rating being low to very low."
+    },
+    {
+     "t": "p",
+     "pl": "Interpretację drugorzędowych punktów końcowych ograniczał brak jednolitości miar w badaniach, zwłaszcza dla jakości życia i długoterminowych zaburzeń poznawczych. Znaleziono pięć różnych narzędzi oceny ciężkości majaczenia, sześć narzędzi jakości życia związanej ze zdrowiem i co najmniej osiem narzędzi pooperacyjnych zaburzeń poznawczych (nie licząc różnych kombinacji składowych baterii testów). Prowadzono prace nad ujednoliceniem nazewnictwa, ale nie ma jeszcze zgody co do najwłaściwszych narzędzi. Narzędzia oceny samego wystąpienia majaczenia były bardziej jednolite – większość badań używała CAM (lub CAM-ICU). Mimo tych trudności duża liczba badań pozwoliła przeanalizować większość zaplanowanych drugorzędowych punktów końcowych i pokazać bezpieczeństwo skutecznych interwencji oraz granice ich korzyści (brak wpływu na czas hospitalizacji, ciężkość majaczenia i śmiertelność).",
+     "en": "Interpretation of the secondary outcomes was limited by a lack of consistency in measures used between trials, particularly for quality of life and longer term cognitive dysfunction. We identified five different tools used to assess severity of delirium, six tools for health related quality of life, and at least eight tools for postoperative cognitive dysfunction (not including different combinations of subcomponents of assessment batteries). Work has been done to harmonise nomenclature, but no consensus yet exists on the most appropriate assessment tools. Consistency in tools to measure the presence of delirium was greater, with the Confusion Assessment Method (or CAM-ICU) used by most studies. Despite these challenges, the large number of identified studies meant that we were still able to analyse most of our pre-specified secondary outcomes, thus showing the safety of the effective interventions and limitations of their benefits (lack of effect on length of stay, delirium severity, and mortality)."
+    },
+    {
+     "t": "p",
+     "pl": "Przegląd wykluczał badania zapobiegania majaczeniu u osób poniżej 60 lat. Majaczenie jest znacznie rzadsze u młodszych dorosłych, a włączenie tych danych osłabiłoby możliwość wykrycia ważnych wyników w populacji najbardziej zagrożonej. Należy ostrożnie uogólniać wyniki na zapobieganie majaczeniu poza chirurgią osób starszych. Jak w wielu badaniach okołooperacyjnych dorośli powyżej 80 lat byli niedostatecznie reprezentowani, co ograniczyło dane o skuteczności u najstarszych operowanych.",
+     "en": "Our review excluded studies of delirium prevention for participants under 60 years of age. Delirium is considerably less common in younger than in older adults, and including these data would have impaired our ability to detect important findings in the population most at risk. Caution should be exercised when generalising these findings to delirium prevention outside of older adult surgical settings. Common to many perioperative randomised controlled trials, we found that adults over 80 years of age were underrepresented, which limited the data on the effectiveness of interventions in the oldest surgical patients."
+    },
+    {
+     "t": "p",
+     "pl": "Drugorzędowe punkty końcowe uspokajają też co do bezpieczeństwa i tolerancji interwencji. Częstość powikłań w grupach interwencji była porównywalna z placebo. Zgodnie z wcześniejszymi pracami jedynymi istotnymi powikłaniami, których przybywało po interwencji, były śródoperacyjna bradykardia i hipotensja przy deksmedetomidynie. Nie wiązało się to jednak ze wzrostem powikłań nerkowych ani sercowych, co sugeruje, że nie były one ciężkie. Stwierdzono też dodatkową korzyść – mniej pooperacyjnych nudności i wymiotów niż po placebo. Danych o cierpieniu emocjonalnym i potrzebie opieki instytucjonalnej po wypisie było niewiele.",
+     "en": "Our secondary outcomes also provide reassurance regarding safety and tolerability of the interventions. The complication rates in intervention arms were comparable to those for placebo. Consistent with previous work, the only complications of relevance that were increased with intervention were intraoperative bradycardia and hypotension with dexmedetomidine. However, this was not associated with any increase in renal or cardiac complications, suggesting that these effects were not severe. We also found an additional benefit of reduced postoperative nausea and vomiting compared with placebo. Data on emotional distress and institutional care needs after discharge were scarce."
+    },
+    {
+     "t": "p",
+     "pl": "W piśmiennictwie wyraźnie brakuje ocen ekonomicznych interwencji zmniejszających częstość majaczenia. Na tle ogólnych kosztów opieki zdrowotnej i społecznej nad pacjentami chirurgicznymi żadna z badanych interwencji nie jest droga. Koszt niektórych, np. kortykosteroidów, jest znikomy, a Djaiani i wsp. wykazali, że koszt okołooperacyjnego stosowania nowszych leków, takich jak deksmedetomidyna, również jest niski. Brakuje jednak formalnych analiz opłacalności.",
+     "en": "An obvious gap in the literature exists with regard to the economic evaluation of interventions to reduce delirium. In the context of the overall costs of the provision of health and social care for surgical patients, none of the interventions studied is expensive. The cost of some interventions such as corticosteroids is negligible, and Djaiani and colleagues have shown that the cost of perioperative use of more recently developed drugs such as dexmedetomidine is also low. However, formal evaluations of cost effectiveness are lacking."
+    },
+    {
+     "t": "p",
+     "pl": "Podajemy też wyczerpujące oszacowanie częstości majaczenia pooperacyjnego (14,5%) w dużej populacji pacjentów chirurgicznych (n = 41 084), zgodne z wcześniejszymi pracami epidemiologicznymi. Siłą tego oszacowania jest to, że w badaniach klinicznych majaczenie ocenia się zwykle częściej i rzetelniej – zwykle co najmniej dwa razy na dobę, a w rutynowej praktyce raz na dobę lub rzadziej.",
+     "en": "We also provide a comprehensive estimate of the incidence of postoperative delirium (14.5%), from a large population of surgical patients (n=41 084), consistent with previous epidemiological work. The strength of this estimate is that the frequency of delirium assessment in the trial setting is generally more robust, typically at least twice daily, in contrast to routine clinical practice of once daily or less."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Znaczenie dla praktyki klinicznej, polityki zdrowotnej i badań",
+   "en": "Implications for clinical practice, policy, and research"
+  },
+  {
+   "t": "p",
+   "pl": "Zaburzenia poznawcze należą do największych obaw starszych pacjentów dotyczących powrotu do zdrowia po operacji, zwłaszcza po operacjach pilnych i urazowych. Mimo to większość pacjentów nie otrzymuje żadnego leku zapobiegającego majaczeniu, bo obecne wytyczne wielonarodowe i starsze przeglądy systematyczne powołują się na brak skuteczności. W Ameryce Północnej rośnie otwartość na profilaktykę lekową, choć wytyczne nie zalecają konkretnych interwencji.",
+   "en": "Cognitive impairment ranks among older patients’ greatest concerns for recovery after surgery, especially after emergency and trauma surgery. Despite this priority, most patients do not receive any drug intervention to prevent delirium owing to current multinational clinical guidance and older systematic reviews citing lack of efficacy. Openness to using drug prophylaxis is increasing in North America, although clinical guidance stops short of recommending specific interventions."
+  },
+  {
+   "t": "p",
+   "pl": "Nasze wyniki przemawiają za zmianą wytycznych w kierunku zalecenia **rozważnego okołooperacyjnego stosowania deksmedetomidyny** w zapobieganiu majaczeniu pooperacyjnemu u starszych dorosłych wymagających operacji, niezależnie od trybu operacji i rodzaju znieczulenia, z wyjątkiem torakochirurgii, w której korzyści nie wykazano. Korzyść z mniejszej częstości majaczenia trzeba zestawić ze zwiększonym ryzykiem bradykardii i hipotensji. Nie obserwowano jednak wzrostu powikłań nerkowych, sercowych ani płucnych; ponadto deksmedetomidyna zmniejszała częstość pooperacyjnych nudności i wymiotów.",
+   "en": "Our findings support revision of existing clinical guidance to recommend judicious use of dexmedetomidine perioperatively to prevent postoperative delirium in older adults requiring surgery irrespective of surgical urgency or type of anaesthesia, except thoracic surgery for which benefit was not demonstrated. The benefits of a reduced incidence of delirium should be weighed against the increased risk of bradycardia and hypotension. However, no increase in renal, cardiac, or pulmonary complications was seen; furthermore, postoperative nausea and vomiting were also reduced by dexmedetomidine."
+  },
+  {
+   "t": "p",
+   "pl": "Dla pacjentów nasz przegląd dostarcza informacji o potencjalnych korzyściach leków (deksmedetomidyna, kortykosteroidy, agoniści receptorów melatoninowych, parekoksyb, insulina donosowa i olanzapina) w zmniejszaniu ryzyka majaczenia pooperacyjnego. Opisujemy też granice tych korzyści (niewielki lub żaden wpływ na ciężkość majaczenia, czas hospitalizacji, śmiertelność i powikłania pooperacyjne). Kluczowe pozostają rozmowy przed operacją z udziałem lekarzy, pacjentów i opiekunów, prowadzące do wspólnej decyzji, uwzględniające preferencje i aktualny stan zdrowia pacjenta oraz te najnowsze dane.",
+   "en": "For patients, our review provides information on the potential benefits of drug interventions (dexmedetomidine, corticosteroids, melatonin receptor agonists, parecoxib, intranasal insulin, and olanzapine) to reduce the risk of developing postoperative delirium. We also describe the limits to these benefits (little to no effect on severity of delirium, length of stay, mortality, or postoperative complications). Shared decision making conversations held before surgery between clinicians, patients, and carers remain paramount, encompassing individual patients’ preferences and current health as well as this latest evidence."
+  },
+  {
+   "t": "p",
+   "pl": "Przegląd wskazał, co można poprawić w planowaniu i prowadzeniu badań interwencji zmniejszających częstość majaczenia pooperacyjnego. Bardzo brakuje danych o wpływie tych interwencji na odsetek wypisów do opieki instytucjonalnej, czas do powrotu do dotychczasowego miejsca zamieszkania i opłacalność. Obciążenie emocjonalne rzadko jest raportowane, choć pacjenci bardzo je cenią. Choć część badań przeprowadzono przed publikacją podstawowego zestawu punktów końcowych dla badań nad majaczeniem, nasze wyniki pokazują, że jego późniejsze stosowanie pozostaje rzadkie.",
+   "en": "Our review identified areas for potential improvement in the design and conduct of trials testing interventions to reduce postoperative delirium. Data are severely lacking on the impact these interventions have on the rate of discharge to institutional care, time to return to original residence, and cost effectiveness. We also found that emotional burden is rarely reported despite this being highly valued by patients. Although some trials were conducted before the publication of the core outcome set for delirium trials, our findings show that subsequent uptake remains low."
+  },
+  {
+   "t": "p",
+   "pl": "Wyraźnie potrzeba rygorystycznie prowadzonych badań oceniających wpływ tych interwencji na ciężkość majaczenia, cierpienie emocjonalne, jakość życia, funkcje poznawcze, samodzielność i zużycie zasobów, by umożliwić analizy ekonomiczne. Potrzeba też większego ujednolicenia punktów końcowych badań nad majaczeniem, by skuteczniej oceniać dowody.",
+   "en": "A clear need exists for rigorously conducted trials to appraise the effects of these interventions on severity of delirium, emotional distress, quality of life, cognitive function, level of independence, and resource use to inform health economic analysis. A need also exists for increased harmonisation of delirium trial outcomes for more effective evidence appraisal."
+  },
+  {
+   "t": "h",
+   "pl": "Wnioski",
+   "en": "Conclusion"
+  },
+  {
+   "t": "p",
+   "pl": "W naszej metaanalizie sieciowej badań randomizowanych deksmedetomidyna okazała się klinicznie skuteczna w zapobieganiu majaczeniu po operacji u starszych dorosłych. Wynik był spójny w operacjach planowych i pilnych oraz w niemal każdej specjalności chirurgicznej. Kortykosteroidy, agoniści receptorów melatoninowych, parekoksyb, insulina i olanzapina były skuteczne w określonych podgrupach. Potrzeba jednak bardziej rygorystycznie prowadzonych badań randomizowanych, by ograniczyć częste duże ryzyko błędu w dotychczasowym piśmiennictwie.",
+   "en": "In our network meta-analysis of randomised controlled trials, dexmedetomidine was found to be clinically effective for preventing delirium after surgery in older adults. This finding was consistent across elective and emergency surgery and almost every surgical specialty. Corticosteroids, melatonin receptor agonists, parecoxib, insulin, and olanzapine were effective in specific subgroup settings. However, more rigorously conducted, randomised studies are needed to reduce the frequent high risk of bias in the existing literature."
+  }
+ ],
+ "keyPoints": [
+  "158 badań randomizowanych, 41 084 osób ≥ 60 lat, 52 interwencje; majaczenie po operacji u 14,5%.",
+  "Deksmedetomidyna: OR 0,45 (CrI 0,36–0,56; 73 badania) – skuteczna w operacjach planowych (0,47) i pilnych (0,22), w znieczuleniu ogólnym (0,45) i regionalnym (0,28), także po wykluczeniu badań o dużym ryzyku błędu (0,46); bez korzyści w torakochirurgii.",
+  "Kortykosteroidy: OR 0,48 (0,29–0,79) – skuteczne m.in. w złamaniach bliższego końca kości udowej, ale nie w kardiochirurgii (0,76; 0,34–1,58); jako jedyne zmniejszały ciężkość majaczenia (−2,42 pkt MDAS).",
+  "Skuteczne w podgrupach: agoniści receptorów melatoninowych (0,34) i olanzapina (0,26) w planowej ortopedii, insulina donosowa (0,12) w planowej chirurgii brzusznej, parekoksyb (0,28) w złamaniach bliższego końca kości udowej.",
+  "Haloperydol (5 badań) – brak korzyści; penehyklidyna – gorsza od placebo (OR 6,2).",
+  "Deksmedetomidyna zwiększa bradykardię (OR 1,60) i hipotensję (1,40), zmniejsza nudności i wymioty (0,67); nie zmniejsza śmiertelności, czasu hospitalizacji ani ciężkości majaczenia."
+ ],
+ "practice": [
+  "U starszego pacjenta przed dużą operacją oceń ryzyko majaczenia (wiek, otępienie, operacja pilna i długa) i wdroż metody niefarmakologiczne dla wszystkich.",
+  "Deksmedetomidyna okołooperacyjnie to opcja z najlepszymi dowodami – decyzja należy do anestezjologa; monitoruj tętno i ciśnienie (bradykardia, hipotensja).",
+  "Nie stosuj haloperydolu w zapobieganiu majaczeniu – nie działa.",
+  "Unikaj leków antycholinergicznych i benzodiazepin u starszych operowanych – sprzyjają majaczeniu.",
+  "Oceniaj majaczenie zwalidowanym narzędziem (CAM, CAM-ICU, 3D-CAM; w praktyce też 4AT) – najlepiej co najmniej 2 razy na dobę."
+ ],
+ "safety": [
+  "Deksmedetomidyna: bradykardia i hipotensja – ostrożnie przy blokach przewodzenia, bradykardii wyjściowej i hipowolemii.",
+  "Kortykosteroidy: w analizie nie zwiększały zakażeń (OR 0,97), ale kontroluj glikemię, zwłaszcza u chorych na cukrzycę.",
+  "Parekoksyb (inhibitor COX-2): przeciwwskazany po pomostowaniu aortalno-wieńcowym i przy niewydolności nerek; ryzyko sercowo-naczyniowe.",
+  "Leki przeciwpsychotyczne u starszych (w tym olanzapina): sedacja, upadki, wydłużenie QT, zwiększona śmiertelność u osób z otępieniem."
+ ],
+ "quiz": [
+  {
+   "q": "Który lek w metaanalizie Luney i wsp. konsekwentnie zmniejszał częstość majaczenia pooperacyjnego u osób starszych w operacjach planowych i pilnych?",
+   "options": [
+    "haloperydol",
+    "deksmedetomidyna",
+    "ketamina",
+    "rywastygmina"
+   ],
+   "correct": 1,
+   "explain": "Deksmedetomidyna: OR 0,45 w modelu globalnym, 0,47 w operacjach planowych i 0,22 w pilnych; efekt utrzymywał się po wykluczeniu badań o dużym ryzyku błędu. Ketamina i rywastygmina tracą skuteczność po takim wykluczeniu, a haloperydol nie działał."
+  },
+  {
+   "q": "W jakiej grupie operacji kortykosteroidy NIE zapobiegały majaczeniu?",
+   "options": [
+    "w kardiochirurgii",
+    "w złamaniach bliższego końca kości udowej",
+    "w operacjach pilnych",
+    "w operacjach planowych"
+   ],
+   "correct": 0,
+   "explain": "Kortykosteroidy były skuteczne w operacjach planowych i pilnych, w złamaniach bliższego końca kości udowej i innych dużych operacjach niekardiochirurgicznych, ale nie w kardiochirurgii (OR 0,76; CrI 0,34 do 1,58)."
+  },
+  {
+   "q": "Jakie działania niepożądane deksmedetomidyny były częstsze niż po placebo?",
+   "options": [
+    "hiperglikemia i zakażenia rany",
+    "tachykardia i nadciśnienie",
+    "nudności i wymioty pooperacyjne",
+    "bradykardia i hipotensja"
+   ],
+   "correct": 3,
+   "explain": "Deksmedetomidyna zwiększała częstość bradykardii (OR 1,60) i hipotensji (OR 1,40), a zmniejszała pooperacyjne nudności i wymioty (OR 0,67); nie zwiększała powikłań nerkowych, sercowych ani płucnych."
+  },
+  {
+   "q": "Jaki był wynik dla haloperydolu w zapobieganiu majaczeniu pooperacyjnemu?",
+   "options": [
+    "skuteczny tylko w ortopedii planowej",
+    "brak korzyści w pięciu badaniach",
+    "skuteczny tylko w znieczuleniu regionalnym",
+    "istotnie gorszy od placebo"
+   ],
+   "correct": 1,
+   "explain": "W pięciu badaniach haloperydol nie przynosił korzyści – to zgodne z wcześniejszymi pracami, że leki przeciwpsychotyczne nie mają zastosowania w zapobieganiu majaczeniu. Gorsza od placebo była tylko penehyklidyna."
+  },
+  {
+   "q": "Który lek jako jedyny zmniejszał ciężkość majaczenia (skala MDAS) w porównaniu z placebo?",
+   "options": [
+    "deksmedetomidyna",
+    "agoniści receptorów melatoninowych",
+    "kortykosteroidy",
+    "parekoksyb"
+   ],
+   "correct": 2,
+   "explain": "Kortykosteroidy zmniejszały ciężkość majaczenia o 2,42 punktu MDAS (CrI −4,72 do −0,12); deksmedetomidyna zmniejszała częstość, ale nie ciężkość majaczenia, czas hospitalizacji ani śmiertelność."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Majaczenie – definicja i znaczenie",
+   "back": "Ostre, zmienne w czasie zaburzenie uwagi i świadomości; po dużej operacji nawet u co czwartej starszej osoby; trzykrotnie zwiększa ryzyko otępienia w ciągu 5 lat."
+  },
+  {
+   "front": "Częstość majaczenia pooperacyjnego u osób ≥ 60 lat (Luney, BMJ 2026)",
+   "back": "14,5% (5957/41 084) w 158 badaniach randomizowanych."
+  },
+  {
+   "front": "Deksmedetomidyna w zapobieganiu majaczeniu – wynik",
+   "back": "OR 0,45 (CrI 0,36–0,56); planowe 0,47, pilne 0,22; znieczulenie ogólne 0,45, regionalne 0,28; bez korzyści w torakochirurgii; nie zmniejsza śmiertelności ani czasu hospitalizacji."
+  },
+  {
+   "front": "Kortykosteroidy a majaczenie pooperacyjne",
+   "back": "OR 0,48 (0,29–0,79); skuteczne m.in. w złamaniach bliższego końca kości udowej, nieskuteczne w kardiochirurgii; jedyne zmniejszały ciężkość majaczenia (−2,42 pkt MDAS); nie zwiększały zakażeń."
+  },
+  {
+   "front": "Leki skuteczne tylko w wybranych podgrupach operacji",
+   "back": "Agoniści receptorów melatoninowych (OR 0,34) i olanzapina (0,26) – planowa ortopedia; insulina donosowa (0,12) – planowa chirurgia brzuszna; parekoksyb (0,28) – złamania bliższego końca kości udowej."
+  },
+  {
+   "front": "Które leki NIE zapobiegają majaczeniu po operacji?",
+   "back": "Haloperydol (5 badań – brak korzyści); ketamina, lidokaina, propofol, rywastygmina, remimazolam – efekt znika po wykluczeniu badań o dużym ryzyku błędu; penehyklidyna – gorsza od placebo (OR 6,2)."
+  },
+  {
+   "front": "Dlaczego leki przeciwzapalne mogą zapobiegać majaczeniu?",
+   "back": "Neurozapalenie i uszkodzona bariera krew–mózg odgrywają rolę w majaczeniu; deksmedetomidyna, kortykosteroidy, ketamina, lidokaina i parekoksyb działają przeciwzapalnie i przeciwbólowo (oszczędzanie opioidów)."
+  }
+ ],
+ "gloss": {
+  "CrI": "przedział wiarygodności (bayesowski odpowiednik przedziału ufności, ang. credible interval)",
+  "MDAS": "skala ciężkości majaczenia (ang. Memorial Delirium Assessment Scale)",
+  "CAM": "metoda oceny splątania (ang. Confusion Assessment Method)",
+  "CAM-ICU": "odmiana CAM dla oddziałów intensywnej terapii",
+  "DIC": "kryterium informacyjne dewiancji (ang. deviance information criterion)",
+  "NMA": "metaanaliza sieciowa (ang. network meta-analysis)",
+  "COX-2": "cyklooksygenaza 2"
+ }
+}

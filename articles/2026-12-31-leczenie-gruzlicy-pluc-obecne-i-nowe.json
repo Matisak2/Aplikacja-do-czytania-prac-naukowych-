@@ -1,0 +1,1211 @@
+{
+ "id": "2026-12-31-leczenie-gruzlicy-pluc-obecne-i-nowe",
+ "date": "2026-12-31",
+ "kind": "podstawy",
+ "domain": "zakazne",
+ "minutes": 24,
+ "minutesFull": 43,
+ "long": false,
+ "lek": true,
+ "title": "Leczenie gruźlicy płuc u dorosłych – schematy obecne i nowe (2HRZE/4HR, BPaLM, lekooporność)",
+ "titleOrig": "Current and emerging therapies for pulmonary tuberculosis in adults",
+ "why": "Gruźlica nadal zabija więcej ludzi niż jakakolwiek inna choroba zakaźna, a pytania o 2HRZE/4HR, działania niepożądane leków przeciwprątkowych i definicje MDR/XDR-TB to klasyka LEK-u. Ten świeży przegląd z _BMJ Medicine_ (2026) porządkuje standardowe leczenie, nowe w pełni doustne schematy 6- i 9-miesięczne w gruźlicy lekoopornej oraz leki w badaniach.",
+ "scope": {
+  "full": true,
+  "text": "Pełne tłumaczenie całej pracy (bez bibliografii i suplementu). W tekście głównym: wprowadzenie, leczenie gruźlicy lekowrażliwej (z tabelą leków), leczenie lekoopornej (definicje, schematy 6-, 9- i 18–20-miesięczne z tabelami), szczególne grupy i wnioski. W rozwijanych omówieniach (pełny tekst pod przyciskiem): źródła, kalendarz rejestracji leków, wyniki badań BPaL i schematów 9-miesięcznych, nowe leki ukierunkowane na prątka (tab. 4) i na gospodarza (tab. 5). Ryciny opisano słownie."
+ },
+ "readerNotes": [
+  "**Polska**: gruźlicę leczą wyspecjalizowane ośrodki (pulmonologia, choroby płuc); leki drugiego rzutu i schematy dla MDR-TB są dostępne w ośrodkach referencyjnych. Standard 2HRZE/4HR obowiązuje także w Polsce; pirydoksynę (witaminę B6) podaje się zwykle osobom z grupy ryzyka neuropatii (cukrzyca, alkohol, ciąża, HIV, niedożywienie) – praca pisze o „zwykle”, wytyczne różnią się w szczegółach.",
+  "**Błędy w oryginale**: w ramce 2 przy pretomanidzie „2013: zalecenie WHO” (pretomanid zarejestrowano dopiero w 2019 r.; WHO zaleciła BPaL w 2022 r.); „TB-PRACTEAL” zamiast TB-PRACTECAL; „cortezolid” zamiast kontezolid; „culture conversation” zamiast _conversion_; „Clofazamine” zamiast klofazymina. Zdanie, że analiza zgodna z protokołem „obejmowała pacjentów przerywających leczenie wcześnie”, jest odwrotne do zwykłej definicji (taka analiza zwykle ich wyklucza) – czytaj ostrożnie.",
+  "**Dane z jednego kraju**: liczby o oporności i koszty dotyczą Wielkiej Brytanii; w Polsce oporność i dostępność leków mogą się różnić. Nie podajemy polskiej zapadalności – sprawdź aktualny raport NIZP PZH–PIB.",
+  "**Nowe leki** (DprE1, ganfeborol, telacebek, nowe oksazolidynony) są w badaniach fazy 2/3 – to wiedza „na przyszłość”, nie do praktyki. BDLLfxC (BEAT Tuberculosis) – raport jeszcze niezrecenzowany.",
+  "**Etambutol a wzrok**: przed leczeniem i w trakcie badaj ostrość wzroku i widzenie barw (czerwień–zieleń); u dzieci, które nie zgłaszają objawów, i przy niewydolności nerek ryzyko jest większe."
+ ],
+ "source": {
+  "authors": "Mahmood A, Ashfaq MB, Drain C, Melby E, Hunter M, Shaw TD",
+  "journal": "BMJ Medicine",
+  "year": 2026,
+  "doi": "10.1136/bmjmed-2025-001836",
+  "pmid": "42046646",
+  "pmcid": "PMC13110555",
+  "citation": "Mahmood A, Ashfaq MB, Drain C, et al. Current and emerging therapies for pulmonary tuberculosis in adults. BMJ Med. 2026;5(1):e001836."
+ },
+ "license": {
+  "name": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "changes": "Tłumaczenie na język polski całej pracy (bez bibliografii, numerów odnośników i suplementu); część rozdziałów podano jako rozwijane omówienia z pełnym tłumaczeniem; ramkę 2 ułożono w listę; w tabelach 3–5 mechanizm działania podano skrótowo przy nazwie leku; ryciny opisano słownie; dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, wskazówki praktyczne, quiz i fiszki. Wykorzystanie niekomercyjne."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Wprowadzenie",
+   "en": "Introduction"
+  },
+  {
+   "t": "p",
+   "pl": "Gruźlica (ang. _tuberculosis_, TB) pozostaje główną przyczyną zgonów z powodu chorób zakaźnych na świecie – w 2023 r. szacunkowo 1,25 mln zgonów. Światowa Organizacja Zdrowia (WHO) szacuje ok. 10 mln nowych zachorowań rocznie, z największym obciążeniem w krajach o niskim i średnim dochodzie; jedna czwarta z tych pacjentów pozostanie nierozpoznana. Pandemia covid-19 spowodowała w 2020 r. globalny spadek rozpoznań, a w wielu krajach odnotowuje się teraz ponowny wzrost zachorowań. Wielka Brytania wciąż jest uważana za kraj o niskiej zapadalności na gruźlicę (< 10 przypadków na 100 000 osób), ale spadkowy trend liczby zachorowań zatrzymał się w ostatniej dekadzie.",
+   "en": "Tuberculosis (TB) remains the leading cause of death from infectious diseases globally, with an estimated 1.25 million deaths in 2023. The World Health Organization (WHO) estimates around 10 million new cases each year, with the greatest burden in low income and middle income countries, and one quarter of these patients will go undiagnosed. The covid-19 pandemic was responsible for a global fall in diagnoses in 2020, with a rebound in cases now reported in many countries. The UK is still considered a low incidence country for TB (defined as <10 cases per 100 000 people) but the downward trend in case numbers has stagnated in the past decade."
+  },
+  {
+   "t": "p",
+   "pl": "Praktykę leczenia gruźlicy zmieniają trzy ważne trendy. Po pierwsze, poprawia się naukowe zrozumienie zakażenia i choroby wywołanej przez _Mycobacterium tuberculosis_ (_M. tuberculosis_): tradycyjny podział na gruźlicę „czynną” i „utajoną” zastępuje się spektrum choroby – od nieaktywnej obecności kontrolowanych prątków, przez chorobę subkliniczną, po klinicznie wykrywalną chorobę o różnym nasileniu. To bardziej zniuansowane rozumienie wpływa na decyzje o czasie rozpoczęcia, schemacie i długości leczenia.",
+   "en": "Three important trends are changing the practice of TB medicine. Firstly, the scientific understanding of Mycobacterium tuberculosis (M tuberculosis) infection and disease is improving: traditional dichotomous categories of TB into so-called active disease and latent disease is being replaced by a disease spectrum of inactive presence of controlled bacilli, to subclinical disease, to clinically detectable disease of graduated severity. This nuanced understanding shapes decisions regarding timing, regimen, and duration of treatment."
+  },
+  {
+   "t": "p",
+   "pl": "Po drugie, przybywa przypadków lekooporności i nietolerancji leków: od 2021 r. ok. 10% osób z gruźlicą potwierdzoną posiewem w Wielkiej Brytanii ma oporność na co najmniej jeden z czterech leków pierwszego rzutu, a na świecie szacuje się 400 000 nowych przypadków gruźlicy wielolekoopornej rocznie. WHO kilkakrotnie zmieniała definicję gruźlicy wielolekoopornej; obecnie wyróżnia się pięć kategorii oporności (ramka 1).",
+   "en": "Secondly, cases of drug resistance and intolerances are rising: since 2021 around 10% of people with TB confirmed by culture testing in the UK have exhibited resistance to at least one of the four first line antibiotics, with global estimations of 400 000 new multidrug resistant TB cases per year. WHO has revised the definition of multidrug resistant TB several times, with five categories of resistance now recognised (box 1)."
+  },
+  {
+   "t": "h3",
+   "pl": "Ramka 1. Pięć kategorii gruźlicy lekoopornej według WHO",
+   "en": "Box 1 Five categories of drug resistant tuberculosis recognised by the World Health Organization"
+  },
+  {
+   "t": "ol",
+   "pl": [
+    "Gruźlica oporna na izoniazyd (Hr-TB)",
+    "Gruźlica oporna na ryfampicynę (RR-TB)",
+    "Gruźlica wielolekooporna (MDR-TB): oporna zarówno na izoniazyd, jak i na ryfampicynę",
+    "Gruźlica przed-XDR (pre-XDR-TB): oporna na ryfampicynę i fluorochinolon",
+    "Gruźlica o rozszerzonej lekooporności (XDR-TB): oporna na ryfampicynę, dowolny fluorochinolon i co najmniej jeden dodatkowy lek priorytetowej grupy A (bedakilinę lub linezolid)"
+   ],
+   "en": [
+    "1. Isoniazid resistant (HR) tuberculosis",
+    "2. Rifampicin resistant (RR) tuberculosis",
+    "3. Multidrug resistant (MDR) tuberculosis: resistant to both isoniazid and rifampicin",
+    "4. Pre-extensively drug-resistant (pre-XDR) tuberculosis: resistant to rifampicin and a fluoroquinolone",
+    "5. Extensively drug-resistant (XDR) tuberculosis: resistant to rifampicin, plus any fluoroquinolone, plus at least one further priority group A drug (bedaquiline or linezolid)"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Po trzecie, postęp badań nad lekami sprawił, że wiele nowych terapii trafiło do późnych faz badań klinicznych – nowe leki i leki stosowane dotąd w innych wskazaniach, a także różne połączenia, dawki i modyfikacje chemiczne znanych leków. Ponadto leczenie ukierunkowane na gospodarza (ang. _host-directed therapy_), które wzmacnia eliminację prątków przez układ odpornościowy, daje nadzieję na leczenie wspomagające skracające obecne schematy. Duża część tego postępu wynika z połączenia zasobów przez instytucje krajowe i międzynarodowe (np. WHO, TB Alliance i Partnerstwo StopTB) oraz wielu innych partnerów humanitarnych, akademickich i politycznych. Choć ta praca skupia się na obecnych i nowych strategiach farmakologicznych, działania tych organizacji obejmują wiele aspektów zdrowia pacjentów i populacji wykraczających poza leki.",
+   "en": "Thirdly, advances in therapeutics research have led to many new treatments reaching late stage clinical trials, comprising novel agents and repurposed drugs, as well as variable combinations, doses, and chemical modifications of established agents. In addition, host directed treatments that target and enhance immune clearance raise the prospect of adjunct treatments used to shorten existing drug regimens. Much of this progress can be attributed to consolidation of resources by national and international bodies (eg, WHO, the TB Alliance, and the StopTB Partnership) and many other humanitarian, academic, and political partners. Although this work focuses on current and emerging pharmacological strategies, endeavours by these organisations to improve TB management encompass many aspects of patient health and population health beyond drugs."
+  },
+  {
+   "t": "more",
+   "title": "Źródła i kryteria wyboru",
+   "sum": "Przegląd narracyjny: PubMed i wytyczne (styczeń–lipiec 2025 r.), z pierwszeństwem prac z ostatnich 10 lat – badań klinicznych fazy 2–4 i przeglądów systematycznych; ClinicalTrials.gov dla trwających badań. Zakres: dorośli (nie w ciąży) z gruźlicą płuc; dzieci, ciąża i gruźlica pozapłucna omówione na końcu.",
+   "min": 1,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Gruźlica to prastara choroba o zasięgu światowym i odpowiednio ogromnym piśmiennictwie: wyszukiwanie hasła „tuberculosis” w PubMed daje ponad 1000 artykułów rocznie od 1946 r., a w ostatnich pięciu latach ok. 10 000 rocznie. Chcieliśmy zebrać dla klinicystów najnowsze dowody dotyczące obecnych i nowych strategii leczenia gruźlicy płuc u dorosłych. Od stycznia do lipca 2025 r. wyszukiwaliśmy artykuły w PubMed oraz ręcznie przeglądaliśmy wytyczne międzynarodowe i krajowe. W PubMed używaliśmy haseł „tuberculosis” i „clinical trial” z „antimicrobial” lub „host-directed”. Pierwszeństwo miały nowsze artykuły (z ostatnich 10 lat) o leczeniu farmakologicznym, w tym badania kliniczne (fazy 2–4), przeglądy systematyczne i metanarracje. Wykluczyliśmy opisy przypadków, małe serie przypadków i artykuły nie po angielsku. W leczeniu ukierunkowanym na gospodarza uwzględniliśmy tylko interwencje w gruźlicy czynnej, bez danych o profilaktyce (np. szczepionkach). Dane o badaniach i nowych strategiach wyszukiwaliśmy w ClinicalTrials.gov (hasło „tuberculosis”, filtry „interventional” i „adult”). Przełomowe badania, które wpłynęły na wytyczne WHO, szczegółowo podsumowano w tabeli uzupełniającej S1. Zakres ograniczyliśmy do dorosłych (nie w ciąży) z gruźlicą płuc; luki w dowodach dla innych grup (np. dzieci, kobiet karmiących piersią i w ciąży) i dla gruźlicy pozapłucnej omówiono w dalszej części artykułu.",
+     "en": "TB is an ancient affliction with a worldwide spread and a correspondingly vast literature base: a search for “tuberculosis” on PubMed returns more than 1000 articles published per year since 1946, with around 10 000 published per year in the last five years alone. We sought to condense the latest evidence for clinicians on current and emerging treatment strategies for pulmonary TB in adults. Between January and July 2025, we identified articles using PubMed and by manually searching international and national guidelines. For PubMed, we searched using terms “tuberculosis” and “clinical trial” with the terms “antimicrobial” or “host-directed.” We prioritised more recent articles (published within the past 10 years) focused on pharmacological treatment strategies, including clinical trials (phases 2-4), systematic reviews, and meta-narratives. We excluded case reports, small case series, and articles not published in English. For host directed treatments, we included interventions for active tuberculosis only and excluded data on preventative therapies such as vaccines. For data on trials and emerging treatment strategies, we searched ClinicalTrials.gov using the term “tuberculosis,” with filters for “interventional” and “adult.” Seminal trials that have influenced WHO guidelines have been summarised in detail in a supplementary table (online supplemental Table S1). We limited our scope to non-pregnant adults with pulmonary TB, and discussion on the evidence gap for current and emerging TB treatments for other populations (eg, children, women who are breast feeding, and pregnant women) and extrapulmonary disease is discussed later in the article."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Obecne leczenie gruźlicy lekowrażliwej",
+   "en": "Current treatments for drug sensitive TB"
+  },
+  {
+   "t": "h3",
+   "pl": "Standardowe leczenie gruźlicy lekowrażliwej",
+   "en": "Standard treatment for drug sensitive TB"
+  },
+  {
+   "t": "p",
+   "pl": "Na świecie ponad 96% nowych przypadków gruźlicy płuc to gruźlica lekowrażliwa, czyli wrażliwa na cztery leki stosowane w standardowym leczeniu skojarzonym od lat 80.: **ryfampicynę, izoniazyd, pirazynamid i etambutol**. Leki te są dostępne w tabletkach i w postaci płynnej (poza etambutolem), a także w preparatach złożonych o stałych dawkach. Ryfampicyna i izoniazyd są też dostępne w postaci pozajelitowej. Wyniki leczenia są dobre u pacjentów, którzy ukończą zalecany **sześciomiesięczny** kurs (dwa miesiące ryfampicyny, izoniazydu, pirazynamidu i etambutolu, potem cztery miesiące izoniazydu i ryfampicyny – **2HRZE/4HR**); odsetek wyleczeń na świecie stale przekracza 85%. Pomogło w tym m.in. szersze stosowanie preparatów złożonych, które zmniejszają liczbę tabletek, błędy w przepisywaniu i niesprawności w zaopatrzeniu w leki. Mimo to działania niepożądane stopnia 3–4 są częste – w badaniach klinicznych dotyczą do 10% uczestników, co pokazuje potrzebę bezpieczniejszych i krótszych schematów. Najważniejsze informacje kliniczne o lekach schematu 2HRZE/4HR podsumowuje tabela 1.",
+   "en": "Globally, over 96% of new pulmonary TB cases are drug sensitive, meaning they are susceptible to the four drugs widely used as standard combination treatment since the 1980s: rifampicin, isoniazid, pyrazinamide, and ethambutol. These drugs are currently available as a single tablet and in liquid form (except for ethambutol), as well as fixed dose combinations. Parenteral forms are available for rifampicin and isoniazid. Treatment outcomes are favourable for patients who complete the recommended six month course (two months of rifampicin, isoniazid, pyrazinamide, and ethambutol and four months of isoniazid and rifampicin, or 2HRZE/4HR), with cure rates now consistently above 85% globally. This has been partly helped by the wider use of fixed dose combinations which reduces the number of pills required for treatment, prescribing errors, and drug supply inefficacies. Nevertheless, grade 3-4 adverse drug reactions are common, affecting up to 10% of participants in clinical trials, highlighting the need for safer and shorter regimens. Important clinical considerations for agents used in the 2HRZE/4HR regimen are summarised in table 1."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 1. Najważniejsze cechy leków standardowego leczenia gruźlicy lekowrażliwej według WHO",
+   "head": [
+    "Lek",
+    "Mechanizm działania",
+    "Mechanizm oporności",
+    "Częste lub ważne działania niepożądane",
+    "Interakcje"
+   ],
+   "rows": [
+    [
+     "Ryfampicyna",
+     "Hamuje transkrypcję DNA, wiążąc się z podjednostką β polimerazy RNA prątka (kodowaną przez gen _rpoB_)",
+     "Mutacje genu _rpoB_ zmieniające miejsce wiązania, zwykle po ekspozycji na ryfampicynę; u 3,2% nowych przypadków (95% CI 2,5–3,8%) i 16% wcześniej leczonych (9,0–24,0%)",
+     "Dolegliwości żołądkowo-jelitowe; pomarańczowe zabarwienie płynów ustrojowych; hepatotoksyczność (< 5%, zwykle jako wzrost aminotransferaz)",
+     "Silny induktor cytochromu P450 (zwłaszcza CYP3A4); zmniejsza stężenia doustnych środków antykoncepcyjnych, kortykosteroidów, leków przeciwzakrzepowych, przeciwpadaczkowych i przeciwretrowirusowych (zwłaszcza inhibitorów proteazy i NNRTI)"
+    ],
+    [
+     "Izoniazyd",
+     "Prolek przekształcany przez enzym prątka KatG w postać czynną, która hamuje syntezę kwasów mykolowych potrzebnych do stabilności ściany komórkowej",
+     "Mutacje promotora _inhA_ oraz genów _katG_, _kasA_ i/lub _ndh_; ok. 6–8% nowych i 9–13% wcześniej leczonych przypadków",
+     "Hepatotoksyczność (do 2% w monoterapii; większe ryzyko przy wieku > 35 lat, alkoholu i chorobie wątroby); neuropatia obwodowa (< 1%) z powodu antagonizmu wobec witaminy B6 – zwykle podaje się witaminę B6",
+     "Hamuje cytochrom P450 (zwłaszcza CYP2C19 i CYP3A4) – może zwiększać stężenia niektórych leków przeciwpadaczkowych i przeciwzakrzepowych"
+    ],
+    [
+     "Pirazynamid",
+     "Prolek przekształcany wewnątrzkomórkowo w postać czynną, która wiąże dekarboksylazę asparaginianu i hamuje syntezę koenzymu A, a tym samym procesy wytwarzania energii i regulacji rybosomów",
+     "Mutacje genu _pncA_ kodującego enzym aktywujący prolek; ok. 1 na 6 nowych przypadków i ponad połowa przypadków MDR-TB na świecie",
+     "Polekowe uszkodzenie wątroby (do 10%); hiperurykemia i dna moczanowa",
+     "Większe ryzyko uszkodzenia wątroby z alkoholem, statynami, metotreksatem, tetracyklinami, azolowymi lub echinokandynowymi lekami przeciwgrzybiczymi"
+    ],
+    [
+     "Etambutol",
+     "Wiąże arabinozylotransferazę (gen _embB_) i blokuje polimeryzację arabinogalaktanu, niezbędną dla stabilności ściany komórkowej",
+     "Mutacje locus _embCAB_ (geny _embC_, _embA_, _embB_); 1–14% przypadków, zależnie od regionu",
+     "Zapalenie nerwu wzrokowego (1–6% – pogorszenie ostrości wzroku i/lub zaburzenia widzenia barw czerwonej i zielonej); neuropatia obwodowa",
+     "Większe ryzyko neuropatii nerwu wzrokowego z izoniazydem"
+    ]
+   ],
+   "note": "CI – przedział ufności; NNRTI – nienukleozydowe inhibitory odwrotnej transkryptazy."
+  },
+  {
+   "t": "h3",
+   "pl": "Krótsze schematy w gruźlicy lekowrażliwej",
+   "en": "Shorter treatment regimens for drug sensitive TB"
+  },
+  {
+   "t": "p",
+   "pl": "Próby znalezienia czteromiesięcznego schematu dla dorosłych, równie skutecznego i bezpiecznego jak schemat ryfampicyna–izoniazyd–pirazynamid–etambutol, okazały się trudne. Z czterech dotychczas opublikowanych badań fazy 3 tylko jedno (TBTC Study 31) wykazało równoważność pod względem przeżycia bez gruźlicy po 12 miesiącach dla czteromiesięcznego kursu **ryfapentyny, izoniazydu i moksyfloksacyny** z dwoma miesiącami pirazynamidu w porównaniu z 2HRZE/4HR (84,5% vs 85,4%); stwierdzono w nim niewielki wzrost działań niepożądanych stopnia 3–4 w grupie czteromiesięcznej (ryzyko względne 1,01; 95% CI 1 do 1,02). Przegląd Cochrane z 2019 r. wykazał, że skuteczność leczenia i działania niepożądane są podobne w schematach cztero- i sześciomiesięcznych, ale schematy czteromiesięczne niosą większe ryzyko nawrotu. Mimo to WHO włączyła ten schemat jako zalecenie warunkowe dla niektórych grup pacjentów, zależnie od zasobów, równości dostępu i wykonalności.",
+   "en": "Attempts to find a four month regimen to match the efficacy and safety of the rifampicin, isoniazid, pyrazinamide, and ethambutol regimen for drug sensitive TB for adults have proven challenging. Of four phase 3 trials reported to date, only one (TBTC Study 31) has demonstrated non-inferiority in TB disease-free survival at 12 months for a four month course of rifapentine, isoniazid, and moxifloxacin, with two months of pyrazinamide, against 2HRZE/4HR (84.5% v 85.4%), which found a modest increase in grade 3–4 adverse drug reactions in the four month treatment group compared with standard treatment (risk ratio 1.01, 95% confidence interval (CI) 1 to 1.02). A 2019 Cochrane review found that treatment success and adverse drug reactions were similar for four month and six month regimens for drug sensitive TB, but that the four month regimens carried higher risk of relapse. Nevertheless, WHO has incorporated the regimen as a conditional recommendation for certain patient groups dependent on resources, equity, and feasibility."
+  },
+  {
+   "t": "h3",
+   "pl": "Duże dawki ryfampicyny w gruźlicy lekowrażliwej",
+   "en": "High dose rifampicin in drug sensitive TB"
+  },
+  {
+   "t": "p",
+   "pl": "Standardowa dawka ryfampicyny w gruźlicy lekowrażliwej to **10 mg/kg**, wybrana w latach 60. ze względu na koszt i obawy o hepatotoksyczność. Badania przedkliniczne potwierdzają, że ryfampicyna działa przeciwprątkowo zależnie od dawki i stężenia. Dotychczas co najmniej osiem badań oceniało dawki 20–35 mg/kg w gruźlicy płuc lekowrażliwej, a inne – większe dawki (40 mg/kg) w gruźliczym zapaleniu opon mózgowo-rdzeniowych. Przegląd systematyczny 19 badań wykazał, że większe dawki ryfampicyny nie były lepsze od standardowych pod względem skuteczności leczenia. Zgony z jakiejkolwiek przyczyny i ciężkie zdarzenia niepożądane (np. polekowe uszkodzenie wątroby) obserwowano przy dawkach > 20 mg/kg, choć dowody były niepewne i nie stwierdzono zależności między dawką a odpowiedzią.",
+   "en": "The standard dose of rifampicin in drug sensitive TB is 10 mg/kg, chosen in the 1960s owing to cost and hepatotoxicity concerns. Preclinical studies confirm that rifampicin exerts a dose responsive, concentration dependent antimycobacterial effect. To date, at least eight trials have tested rifampicin dosages between 20-35 mg/kg in drug sensitive pulmonary TB, with other studies testing higher doses (40 mg/kg) in meningeal TB. A systematic review of 19 studies found higher rifampicin doses were not superior to standard dosing in rates of treatment success. However, all cause mortality and serious adverse events (eg, drug induced liver injury) were observed at dosages >20 mg/kg, although the evidence was uncertain and no correlation between dose and response was seen."
+  },
+  {
+   "t": "h",
+   "pl": "Obecne leczenie gruźlicy lekoopornej",
+   "en": "Current treatments for drug resistant TB"
+  },
+  {
+   "t": "p",
+   "pl": "WHO wydała pierwsze wytyczne leczenia gruźlicy lekoopornej w 1996 r., z kolejnymi aktualizacjami: w 2005 r. wprowadzono kategorię gruźlicy o rozszerzonej lekooporności, początkowo oznaczającą oporność na izoniazyd, ryfampicynę i co najmniej trzy z sześciu głównych klas leków drugiego rzutu (aminoglikozydy, polipeptydy, fluorochinolony, tioamidy, cykloseryna i kwas _p_-aminosalicylowy). W 2006 r. definicję zmieniono na oporność na ryfampicynę, izoniazyd, fluorochinolony i co najmniej jeden z trzech leków drugiego rzutu podawanych we wstrzyknięciach (kapreomycyna, kanamycyna i amikacyna). Od 2021 r. WHO wyróżnia pięć kategorii gruźlicy lekoopornej (ramka 1).",
+   "en": "WHO released its first guidelines on the management of drug resistant TB in 1996, with several subsequent revisions: in 2005, the category of extensively drug resistant TB was introduced, initially referring to TB resistant to isoniazid, rifampicin, and at least three of the six main classes of second line drugs (aminoglycosides, polypeptides, fluoroquinolones, thioamides, cycloserine and p-aminosalicylic acid). In 2006, the definition of extensively drug resistant TB was revised to TB resistant to rifampicin, isoniazid, fluoroquinolones, and at least one of three second line injectable drugs (capreomycin, kanamycin, and amikacin). Since 2021, WHO has recognised five categories of drug resistant TB (box 1)."
+  },
+  {
+   "t": "p",
+   "pl": "Do 2018 r. WHO zalecała w gruźlicy lekoopornej 18 miesięcy leczenia pięcioma lub więcej lekami, w tym lekiem we wstrzyknięciach, co wymagało długiej hospitalizacji i wiązało się z ryzykiem toksyczności. Leczenie gruźlicy lekoopornej zrewolucjonizowało wprowadzenie **schematów w pełni doustnych**. Są one krótsze (6–9 miesięcy), skuteczniejsze i lepiej tolerowane oraz wymagają krótszej hospitalizacji, co poprawia przestrzeganie zaleceń i wyniki leczenia. Z powodu ograniczonych dowodów i wybiórczych kryteriów kwalifikacji do krótszych schematów nadal często stosuje się jednak dłuższe kursy.",
+   "en": "Until 2018, WHO recommendations for drug resistant TB comprised 18 months of five or more drugs, including an injectable agent, which required protracted hospital admission with attendant toxicity risks. The management of drug resistant TB has since been revolutionised by the introduction of all oral TB drug regimens. These regimens are shorter (6-9 months), have greater efficacy and tolerability, and require shorter hospital admissions, leading to improved adherence and treatment outcomes for patients. Nevertheless, the limited evidence base and selective criteria for these shorter regimens mean the longer courses remain commonly used."
+  },
+  {
+   "t": "p",
+   "pl": "WHO zaleca obecnie trzy strategie leczenia gruźlicy płuc lekoopornej, ze schematami dobieranymi spośród ponad piętnastu leków (tab. 2). Pierwsza to **sześciomiesięczne schematy w pełni doustne** w MDR/RR-TB lub pre-XDR-TB. Druga to **dziewięciomiesięczne schematy w pełni doustne** w MDR/RR-TB bez oporności na fluorochinolony. Trzecia to schematy **18–20-miesięczne**, które mogą obejmować lek we wstrzyknięciach. Kluczowe czynniki wyboru schematu to wiek pacjenta, choroby przewlekłe, profil lekooporności (także osób z bliskiego kontaktu), wcześniejsze leczenie przeciwprątkowe, rozległość gruźlicy płuc i obecność gruźlicy pozapłucnej.",
+   "en": "WHO now recommends three strategies for treating pulmonary drug resistant TB using regimens selected from more than fifteen individual agents (table 2). The first strategy comprises six month all oral regimens for multidrug resistant/rifampicin resistant TB or pre-extensively drug resistant TB. The second comprises nine month all oral regimens for multidrug resistant/rifampicin resistant TB in the absence of fluoroquinolone resistance. The third comprises regimens of 18-20 months that may include an injectable agent. The key factors that define regimen choice include patient age, coexisting long term conditions, drug resistance profile (and that of close contacts), earlier exposure to TB medicines, the extent of pulmonary TB, and the presence of extrapulmonary TB."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 2. Najważniejsze cechy dodatkowych leków w zaleceniach WHO dla gruźlicy lekoopornej",
+   "head": [
+    "Lek (schemat)",
+    "Proponowany mechanizm działania",
+    "Częste i/lub ważne działania niepożądane",
+    "Wymagane monitorowanie"
+   ],
+   "rows": [
+    [
+     "Bedakilina (schematy 6–9 mies.)",
+     "Zaburza wytwarzanie energii, hamując syntazę ATP prątka",
+     "Wydłużenie QTc; zaburzenia prób wątrobowych; ból głowy",
+     "EKG; próby wątrobowe, mocznik i elektrolity, wapń, magnez"
+    ],
+    [
+     "Pretomanid (6–9 mies.)",
+     "Hamuje syntezę kwasu mykolowego w ścianie komórkowej",
+     "Neuropatia obwodowa i nerwu wzrokowego; wydłużenie QTc; mielosupresja; wzrost aminotransferaz",
+     "EKG; morfologia, próby wątrobowe, mocznik i elektrolity, wapń, magnez; ostrość wzroku i rozróżnianie barw"
+    ],
+    [
+     "Linezolid (6–9 mies.)",
+     "Hamuje syntezę białek, wiążąc kompleks inicjacyjny 70S rybosomu",
+     "Mielosupresja; neuropatia obwodowa; neuropatia nerwu wzrokowego",
+     "Morfologia; ostrość wzroku; rozróżnianie barw"
+    ],
+    [
+     "Fluorochinolony: moksyfloksacyna, lewofloksacyna (6–9 mies.)",
+     "Hamują replikację DNA, wiążąc gyrazę DNA",
+     "Wydłużenie QTc; działania nerwowo-mięśniowe; pęknięcie tętniaka",
+     "EKG; morfologia, mocznik i elektrolity, próby wątrobowe; glikemia"
+    ],
+    [
+     "Klofazymina (6–9 mies.)",
+     "Nasila zabijanie prątków przez uwalnianie reaktywnych form tlenu",
+     "Wydłużenie QTc; brązowe przebarwienie skóry, suchość, świąd; dolegliwości żołądkowo-jelitowe",
+     "EKG"
+    ],
+    [
+     "Delamanid (6–9 mies.)",
+     "Hamuje syntezę kwasu mykolowego w ścianie komórkowej",
+     "Mało danych; wydłużenie QTc; cytopenie",
+     "EKG (co miesiąc); albumina, mocznik i elektrolity, wapń, magnez"
+    ],
+    [
+     "Cykloseryna, terizydon (schematy dłuższe)",
+     "Hamują tworzenie ściany komórkowej, wiążąc racemazę alaninową i ligazę D-alaniny",
+     "Działania neuropsychiatryczne; nagła zastoinowa niewydolność serca",
+     "Monitorowanie stężeń leku (minimalne i maksymalne)"
+    ],
+    [
+     "Beta-laktamy: amoksycylina z klawulanianem, meropenem, imipenem z cylastatyną (dłuższe)",
+     "Hamują białka wiążące penicylinę (PBP) uczestniczące w syntezie peptydoglikanu",
+     "Nadwrażliwość na penicylinę; dolegliwości żołądkowo-jelitowe; zapalenie jelita grubego związane z antybiotykiem",
+     "Bez szczególnego monitorowania"
+    ],
+    [
+     "Aminoglikozydy: amikacyna, streptomycyna (dłuższe)",
+     "Hamują syntezę białek, wiążąc podjednostkę 30S rybosomu",
+     "Nefrotoksyczność; ototoksyczność; zaburzenia elektrolitowe",
+     "Monitorowanie stężeń leku; czynność nerek"
+    ],
+    [
+     "Etionamid, protionamid (dłuższe)",
+     "Hamują wydłużanie kwasów tłuszczowych w syntezie kwasu mykolowego, wiążąc enzym InhA",
+     "Dolegliwości żołądkowo-jelitowe i brak łaknienia; przemijające zaburzenia prób wątrobowych; działania neuropsychiatryczne",
+     "Badania czynności tarczycy co 3 miesiące (co miesiąc z PAS); glikemia"
+    ],
+    [
+     "Kwas _p_-aminosalicylowy (PAS) (dłuższe)",
+     "Hamuje wytwarzanie folianów przez _M. tuberculosis_, wiążąc syntazę dihydropteroinianu",
+     "Reakcja nadwrażliwości (wysypka, gorączka); hemoliza przy niedoborze G6PD; cytopenie",
+     "Badania czynności tarczycy co 3 miesiące (co miesiąc z protionamidem)"
+    ]
+   ],
+   "note": "PAS – kwas p-aminosalicylowy; PBP – białka wiążące penicylinę; G6PD – dehydrogenaza glukozo-6-fosforanowa."
+  },
+  {
+   "t": "h3",
+   "pl": "Schematy sześciomiesięczne: BPaL, BPaLM i BDLLfxC",
+   "en": "The six month regimens: BPaL, BPaLM, and BDLLfxC"
+  },
+  {
+   "t": "p",
+   "pl": "Sześciomiesięczny schemat w pełni doustny wprowadzono do wytycznych WHO w 2022 r. Ramka 2 podsumowuje kalendarz rejestracji poszczególnych leków. Schemat pierwszego wyboru to **bedakilina–pretomanid–linezolid (BPaL)** w pre-XDR-TB, a z dodatkiem moksyfloksacyny (**BPaLM**) – w MDR/RR-TB. Moksyfloksacynę można zastąpić klofazyminą (BPaLC), co może być przydatne w MDR/RR-TB powikłanej opornością na fluorochinolony lub ich nietolerancją. BPaLC wydaje się lepszy od dłuższych schematów (9–18 miesięcy), ale obecnie dowody nie wystarczają, by zalecić BPaLC zamiast BPaL, dlatego WHO go nie zaleca.",
+   "en": "The six month all oral treatment regimen was introduced to WHO guidelines in 2022. Box 2 shows a summary timeline for individual agent approval. The first line regimen comprises bedaquiline-pretomanid-linezolid (BPaL) for pre-extensively resistant TB, plus moxifloxacin (BPaLM) in multidrug resistant/rifampicin resistant TB. Clofazimine can be exchanged for moxifloxacin (BPaLC), which may be useful for multidrug resistant/rifampicin resistant TB complicated by fluoroquinolone resistance or intolerance. BPaLC appears to be superior to the longer regimens (9-18 months), but there is currently insufficient evidence to recommend BPaLC over BPaL, and therefore BPaLC is not recommended by WHO."
+  },
+  {
+   "t": "more",
+   "title": "Ramka 2. Kalendarz rejestracji leków schematów sześciomiesięcznych",
+   "sum": "Bedakilina: FDA 2012, WHO 2013, EMA 2014. Pretomanid: FDA 2019, EMA 2020 (w oryginale „WHO 2013” – prawdopodobnie błąd). Linezolid: WHO 2018, FDA/EMA 2019. Moksyfloksacyna i klofazymina: zalecenia WHO (2022 i 2018), bez rejestracji FDA/EMA w tym wskazaniu. Delamanid: WHO i EMA 2014.",
+   "min": 1,
+   "blocks": [
+    {
+     "t": "ul",
+     "pl": [
+      "Bedakilina: 2012 – zatwierdzenie przez amerykańską Agencję Żywności i Leków (FDA); 2013 – zalecenie WHO; 2014 – zatwierdzenie przez Europejską Agencję Leków (EMA); 2015 – finansowanie przez NHS England",
+      "Pretomanid: 2019 – FDA; 2020 – EMA; 2013 – zalecenie WHO [tak w oryginale; prawdopodobnie błąd – WHO zaleciła BPaL w 2022 r.]; 2024 – NHS England",
+      "Linezolid: 2018 – zalecenie WHO; 2019 – FDA i EMA; 2024 – NHS England",
+      "Moksyfloksacyna: 2022 – zalecenie WHO; 2024 – NHS England; jeszcze niezatwierdzona przez FDA ani EMA (w tym wskazaniu)",
+      "Klofazymina: 2018 – zalecenie WHO; jeszcze niezatwierdzona przez FDA ani EMA (w tym wskazaniu)",
+      "Delamanid: 2014 – zalecenie WHO i zatwierdzenie przez EMA; 2015 – NHS England"
+     ],
+     "en": [
+      "Bedaquiline: 2012 FDA; 2013 WHO; 2014 EMA; 2015 NHS England",
+      "Pretomanid: 2019 FDA; 2020 EMA; 2013 WHO; 2024 NHS England",
+      "Linezolid: 2018 WHO; 2019 FDA and EMA; 2024 NHS England",
+      "Moxifloxacin: 2022 WHO; 2024 NHS England; not yet approved by FDA or EMA",
+      "Clofazamine: 2018 WHO; not yet approved by FDA or EMA",
+      "Delamanid: 2014 WHO and EMA; 2015 NHS England"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Schematy te zaleca się u osób **powyżej 14 lat**, także z HIV, i w gruźlicy pozapłucnej z wyjątkiem gruźlicy ośrodkowego układu nerwowego, kostno-stawowej lub rozsianej. Obecnie wykluczone są kobiety w ciąży i karmiące piersią (z powodu braku danych o bezpieczeństwie pretomanidu), a także pacjenci, którzy przez ponad miesiąc otrzymywali którykolwiek z tych leków, chyba że potwierdzono wrażliwość prątków na leki schematu.",
+   "en": "These regimens are recommended for people older than 14 years, including for people with HIV, and in extrapulmonary TB except for central nervous system, osteoarticular, or disseminated disease. Pregnant women and breastfeeding women are currently excluded (because of lack of safety data for pretomanid), as are patients who have been exposed to more than one month's treatment comprising any of the agents, unless mycobacterial isolates are confirmed to be susceptible to the drugs in the regimen."
+  },
+  {
+   "t": "p",
+   "pl": "Alternatywny sześciomiesięczny schemat, który można stosować w MDR/RR-TB i pre-XDR-TB u pacjentów w każdym wieku (w tym u dzieci i kobiet w ciąży lub karmiących), to **bedakilina–delamanid–linezolid–lewofloksacyna–klofazymina (BDLLfxC)**. Dane z badania BEAT Tuberculosis wskazują, że schemat ten daje podobny odsetek wyleczeń, ukończenia leczenia i działań niepożądanych stopnia 3–4 jak schematy dłuższe niż dziewięć miesięcy w gruźlicy opornej na ryfampicynę. Raport z badania nie przeszedł jednak jeszcze recenzji (stan na styczeń 2026 r.), a szerokie stosowanie schematu może ograniczać wysoka cena delamanidu. Poza tym delamanid sprawdzał się dobrze w badaniach obserwacyjnych – łączny odsetek skutecznego leczenia schematami z delamanidem wynosił ok. 81%.",
+   "en": "An alternative six month regimen, which can be used in multidrug resistant/RR TB and pre-extensively drug resistant TB in patients of all ages (including children and pregnant/breastfeeding women), comprises bedaquiline-delamanid-linezolid-levofloxacin-clofazimine (BDLLfxC). Data from the BEAT Tuberculosis trial indicated this regimen had similar rates of cure, treatment completion, and grade 3-4 adverse drug reactions to regimens of more than nine months in treating cases of rifampicin resistant TB. However, the trial report has yet to be peer reviewed (as of January 2026) and the regimen's broad use may be limited by the high cost of delamanid. Delamanid has otherwise performed well in observational studies, with pooled treatment success rate for regimens containing delamanid around 81%."
+  },
+  {
+   "t": "more",
+   "title": "Skuteczność, bezpieczeństwo i opłacalność schematów opartych na BPaL",
+   "sum": "Nix-TB (n = 109): BPaL – 90% korzystnych wyników w MDR- i XDR-TB, ale linezolid 1200 mg/d powodował działania hematologiczne i neurologiczne u 85%. ZeNix (n = 181): 84–93% korzystnych wyników; **linezolid 600 mg/d** – mniej działań niepożądanych. TB-PRACTECAL (n = 552, 24 tygodnie): BPaL/BPaLM/BPaLC vs standard – konwersja po 12 tyg. 81/88/87% vs 79%, wynik po 72 tyg. 86/88/77% vs 59%, działania stopnia ≥ 3: 25/23/32% vs 50%; w analizie zgodnej z protokołem różnice mniejsze.\n\nMetaanalizy: nawroty 2%, oporność nabyta rzadka (3 przypadki na > 1000 pacjentów). Ale w europejskiej kohorcie 188 chorych z XDR-TB oporność na bedakilinę 48%, linezolid 32%, oba 18%, a sukces leczenia tylko 40% – kluczowe są testy lekowrażliwości. BPaL jest opłacalny, zwłaszcza w krajach o dużym obciążeniu. Moksyfloksacynę WHO zaleciła w 2022 r. (REMoxTB, RIFAQUIN, NC-005).",
+   "min": 4,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Dotychczas co najmniej 10 badań wykazało skuteczność i bezpieczeństwo leków schematów BPaLM (tabela uzupełniająca S1). Badanie Nix-TB (2015–2020) było badaniem jednoramiennym (n = 109), w którym BPaL dał korzystny wynik u 90% (95% CI 83–95%) pacjentów z MDR-TB i XDR-TB (korzystny wynik = trwała konwersja posiewu plwociny lub brak niepowodzenia leczenia, ponownego leczenia albo zgonu z powodu gruźlicy). Pełna dawka linezolidu (1200 mg na dobę) wiązała się jednak z hematologicznymi i neurologicznymi działaniami niepożądanymi u 85% uczestników, co skłoniło do zmniejszenia dawki w kolejnych badaniach. Badanie ZeNix (2017–2022) było badaniem fazy 3 (n = 181), w którym pacjentów z MDR-TB, pre-XDR-TB lub XDR-TB przydzielano losowo do BPaL z różnymi dawkami linezolidu. BPaL ponownie dał wysoki odsetek korzystnych wyników (84–93% pacjentów; definicja jak w Nix-TB), a zmniejszona dawka linezolidu (600 mg na dobę) wiązała się z mniejszą liczbą działań niepożądanych. Badanie TB-PRACTECAL (2017–2022; w oryginale „TB-PRACTEAL”) było badaniem równoważności fazy 2/3 (n = 552), porównującym 24-tygodniowe kursy BPaL, BPaLM lub BPaLC ze standardowym leczeniem (schematy 9–20-miesięczne) u pacjentów z gruźlicą oporną na ryfampicynę. Wszystkie trzy schematy oparte na BPaL dawały większy odsetek konwersji posiewu po 12 tygodniach (odpowiednio 81%, 88% i 87% vs 79% w grupie kontrolnej) i po 72 tygodniach bez niepowodzenia leczenia lub zgonu (86%, 88% i 77% vs 59%) oraz mniej działań niepożądanych stopnia ≥ 3 (25%, 23%, 32% vs 50%). Różnice te były jednak mniej wyraźne w analizie zgodnej z protokołem (która w oryginale „obejmowała pacjentów przerywających leczenie wcześnie”), co sugeruje, że leczenie standardowe było równie skuteczne, jeśli było tolerowane.",
+     "en": "To date, at least 10 trials have demonstrated efficacy and safety of agents in the BPaLM regimens (online supplemental table S1). The Nix-TB trial (2015-2020) was a single group study (n=109) that found BPaL had favourable outcomes of 90% (95% CI 83-95%) in patients with multidrug resistant and extensively drug resistant TB, defined as sustained sputum culture conversion or avoidance of treatment failure, retreatment or TB related death. However, full dose linezolid (1200 mg daily) was associated with haematological and neurological adverse drug reactions in 85% of participants, prompting dose reductions in subsequent studies. The ZeNix study (2017-22) was a phase 3 trial (n=181) that randomised patients with multidrug resistant, pre-extensively drug resistant, or extensively drug resistant TB to receive BPAL with variable linezolid doses. BPaL again demonstrated high rates of favourable outcomes in patients with multidrug resistant TB, pre-extensively drug resistant TB, or extensively drug resistant TB (84–93% patients reported favourable outcomes), defined similarly as for Nix-TB, with reduced dose linezolid (600 mg daily) resulting in fewer adverse drug reactions. The TB-PRACTEAL study (2017-22) was a phase 2/3 non-inferiority trial (n=552) that compared 24 week courses of BPaL, BPaLM, or BPALC versus standard of care (9-20 month regimens) in patients with rifampicin resistant TB. All three BPaL based regimens had higher culture conversion rates after 12 weeks (81%, 88, and 87%, respectively v 79% of control) and at 72 weeks with absence of treatment failure or death (86%, 88%, and 77%, respectively v 59% of control) and fewer adverse drug reactions of grade 3 or higher (25%, 23%, 32%, respectively v 50% of control). However, these differences were less pronounced in the per protocol analysis (which included patients who discontinued therapy early), suggesting that standard care was as efficacious when tolerated."
+    },
+    {
+     "t": "p",
+     "pl": "Następnie badania retrospektywne opisały korzystne wyniki BPaL zarówno w krajach o wysokim, jak i niskim dochodzie. Metaanalizy potwierdzają, że schemat jest dobrze tolerowany przy mniejszej dawce linezolidu (600 mg na dobę) i wiąże się z małym odsetkiem nawrotów (2%; 95% CI 1% do 3%). Oporność nabyta w trakcie leczenia jest rzadka. U ponad 1000 pacjentów oporność na bedakilinę i pretomanid rozwinęła się tylko u trzech, z których dwóch źle przestrzegało leczenia, i nie było przypadków nabytej oporności na linezolid. Mimo to oporność na bedakilinę i linezolid coraz częściej stwierdza się u pacjentów z pre-XDR-TB lub XDR-TB. W niedawnym europejskim retrospektywnym badaniu kohortowym 188 pacjentów z XDR-TB często miało oporność na bedakilinę (48%), linezolid (32%) lub oba leki (18%). Tylko 40% leczonych pacjentów z XDR-TB osiągnęło sukces leczenia (wyleczenie kliniczne i/lub ukończenie leczenia bez cech niepowodzenia). Zgon i niepowodzenie leczenia wiązały się z opornością na jeden lub oba leki oraz z leczeniem w kraju o średnio-wysokim, a nie wysokim dochodzie. Jako główną przeszkodę skutecznego stosowania bedakiliny i linezolidu często podaje się dostęp do wiarygodnych testów lekowrażliwości, co jest szczególnie ważne w biedniejszych regionach, gdzie XDR-TB występuje najczęściej.",
+     "en": "Subsequently, retrospective studies have reported favourable outcomes for BPaL from both high income and low income settings. Meta-analyses confirm the regimen is well tolerated at lower doses of linezolid (600 mg daily) and carries a low frequency of relapse (2%, 95% CI 1% to 3%). Resistance acquired during treatment is uncommon. In more than 1000 patients, bedaquiline and pretomanid resistance developed in only three patients, of whom two had poor adherence to treatment, and there were no cases of acquired linezolid resistance. Despite this, bedaquiline and linezolid resistance are increasingly recognised among patients with pre-extensively drug resistant TB or extensively drug resistant TB. In a recent European retrospective cohort study, 188 patients with extensively drug resistant TB showed high rates of resistance to bedaquiline (48%), linezolid (32%), or both (18%). Only 40% of treated patients with extensively drug resistant TB attained treatment success, defined by achieving clinical cure and/or completion of treatment without evidence of failure. Death and treatment failure correlated with resistance to one or both agents, as did treatment in an upper-middle income country compared with a high income country. Access to reliable drug susceptibility testing for bedaquiline and linezolid is commonly cited a primary obstacle to their effective use, which is particularly important for poorer socioeconomic regions where extensively drug resistant TB is most prevalent."
+    },
+    {
+     "t": "p",
+     "pl": "Analizy ekonomiczne wskazują na korzystną opłacalność BPaL. W MDR/RR-TB, pre-XDR-TB i XDR-TB koszt na pacjenta był przy BPaL stale niższy niż przy standardowym leczeniu w kilku krajach o dużej zapadalności i niskim dochodzie. Argumenty za BPaL są silniejsze w miejscach o dużym obciążeniu pre-XDR-TB i XDR-TB, gdzie jest więcej uzasadnienia i doświadczenia ze zwalidowanymi testami wrażliwości na leki BPaL. Dlatego oszczędności z BPaL są mniejsze w niektórych krajach o niskim obciążeniu i wysokim dochodzie – z powodu opóźnień w wynikach testów wrażliwości, które wydłużają hospitalizację i izolację.",
+     "en": "Economic evaluations suggest a favourable cost effectiveness for BPaL. For multidrug resistant/rifampicin resistant, pre-extensively drug resistant, and extensively drug resistant TB, the cost per patient for BPaL was consistently lower than standard of care in several high incidence, low income countries. The case for BPaL use is stronger in high burden settings of pre-extensively drug resistant and extensively drug resistant TB, where there is greater justification and experience of validated drug susceptibility testing for BPaL agents. For this reason, BPaL cost savings are less pronounced in some low burden, high income settings due to delays in receiving susceptibility results which leads to prolonged hospital admission and isolation."
+    },
+    {
+     "t": "p",
+     "pl": "Moksyfloksacynę WHO zaleciła w 2022 r. po badaniach REMoxTB i RIFAQUIN, w których miała porównywalną skuteczność (wyleczenie bakteriologiczne bez nawrotu w ciągu roku od zakończenia leczenia) i bezpieczeństwo (odsetek działań niepożądanych stopnia 3–4) jako zamiennik izoniazydu i/lub etambutolu w gruźlicy lekowrażliwej przez pierwsze cztery miesiące. W badaniu NC-005 w połączeniu z bedakiliną, pretomanidem i pirazynamidem dawała też większy odsetek wczesnej konwersji posiewu w gruźlicy opornej na ryfampicynę.",
+     "en": "Moxifloxacin was recommended by WHO in 2022 following the REMoxTB and RIFAQUIN trials where it was shown to have comparable efficacy (bacteriological cure with no relapse within one year of therapy completion) and safety (rate of grade 3-4 adverse drug reactions) when substituted for isoniazid and/or ethambutol for drug sensitive TB for the first four months. It also demonstrated higher rate of early culture conversion in combination with bedaquiline, pretomanid, and pyrazinamide against rifampicin resistant TB in the NC-005 trial."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Schematy dziewięciomiesięczne w pełni doustne",
+   "en": "The nine month all oral regimens"
+  },
+  {
+   "t": "p",
+   "pl": "Schematy dziewięciomiesięczne zaleca się u pacjentów z MDR/RR-TB, u których wykluczono oporność na fluorochinolony i nie ma rozległego lub ciężkiego zajęcia pozapłucnego. W przeciwieństwie do kursu sześciomiesięcznego schematem dziewięciomiesięcznym można leczyć dzieci oraz kobiety w ciąży i karmiące piersią. Główny schemat dziewięciomiesięczny to bedakilina (tylko przez pierwsze sześć miesięcy) z czterema miesiącami lewofloksacyny/moksyfloksacyny–klofazyminy–etambutolu–pirazynamidu–izoniazydu–etionamidu, a następnie pięć miesięcy lewofloksacyny/moksyfloksacyny–klofazyminy–etambutolu–pirazynamidu. Dopuszcza się pewne modyfikacje, m.in. przedłużenie o dwa miesiące przy braku konwersji posiewu w czwartym miesiącu oraz zastąpienie czterech miesięcy etionamidu dwoma miesiącami linezolidu. Cechy poszczególnych leków (mechanizm działania, działania niepożądane i zalecane monitorowanie) podsumowano w tabelach 1 i 2.",
+   "en": "The nine month regimens are recommended for patients with multidrug resistant/rifampicin resistant TB in whom resistance to fluoroquinolones has been excluded and without extensive or severe extrapulmonary involvement. In contrast to the six month course, children, pregnant women, and breastfeeding women can be treated with the nine month regimen. The main nine month regimen consists of bedaquiline (first six months only) with four months of levofloxacin/moxifloxacin-clofazimine-ethambutol-pyrazinamide-isoniazid-ethionamide, followed by five months of levofloxacin/moxifloxacin-clofazimine-ethambutol-pyrazinamide. Some modifications are permitted, including a two month extension in the absence of culture conversion at month four, and the replacement of four months of ethionamide with two months of linezolid. The characteristics of these individual agents (mechanism of action, adverse drug reactions, and recommended monitoring) are summarised in tables 1 and 2."
+  },
+  {
+   "t": "p",
+   "pl": "WHO uznaje też zmodyfikowane wersje dziewięciomiesięcznego schematu doustnego, wciąż zalecane w pierwszej kolejności przed dłuższymi (> 18 miesięcy) schematami. Badano je w badaniu endTB; opierają się na szkielecie bedakilina–linezolid–pirazynamid z dodatkiem fluorochinolonu (lewofloksacyny/moksyfloksacyny), klofazyminy i/lub delamanidu. W kolejności preferencji WHO: bedakilina–linezolid–moksyfloksacyna–pirazynamid (**BLMZ**), bedakilina–linezolid–lewofloksacyna–klofazymina–pirazynamid (BLLfxCZ) oraz bedakilina–delamanid–linezolid–lewofloksacyna–pirazynamid (BDLLfxZ). W razie oporności na fluorochinolony WHO uznaje też schemat bedakilina–delamanid–linezolid–klofazymina (BDLC).",
+   "en": "Modified versions of this nine month all oral regimen are also recognised by WHO, which are still recommended in preference to longer (>18 month long) regimens. These regimens were investigated in the endTB trial and are based on a backbone of bedaquiline-linezolid-pyrazinamide, with additional agents including a fluoroquinolone (levofloxacin/moxifloxacin), clofazimine and/or delamanid. In order of WHO preference: bedaquiline-linezolid-moxifloxacin-pyrazinamide (BLMZ), bedaquiline-linezolid-levofloxacin-clofazimine-pyrazinamide (BLLfxCZ), and bedaquiline-delamanid-linezolid-levofloxacin-pyrazinamide (BDLLfxZ). In the event of fluoroquinolone resistance, WHO also recognise a regimen of bedaquiline-delamanid-linezolid-clofazimine (BDLC)."
+  },
+  {
+   "t": "p",
+   "pl": "WHO odradza zmodyfikowane schematy dziewięciomiesięczne, w których bedakilinę zastępuje się delamanidem, bo w badaniach odsetek sukcesu leczenia, zgonów i lekooporności był zmienny.",
+   "en": "WHO recommends against modified nine month regimens that substitute bedaquiline for delamanid, as trial data reported variable levels of treatment success, deaths, and drug resistance."
+  },
+  {
+   "t": "more",
+   "title": "Skuteczność, bezpieczeństwo i opłacalność schematów dziewięciomiesięcznych",
+   "sum": "ChiCTR2000029012 (n = 264): 9 miesięcy bedakilina–linezolid–lewofloksacyna–klofazymina–cykloseryna vs 18 miesięcy – sukces 83,5% vs 77,6%, działania stopnia 3–4: 34% vs 42%. endTB-Q (pre-XDR-TB, BDLC): 6 miesięcy wystarcza w ograniczonej chorobie, ale 9 miesięcy w rozległej chorobie nie było równoważne (87% vs 89%) – dłuższe leczenie przy cięższej chorobie.\n\nW dużym badaniu retrospektywnym schemat 9-miesięczny doustny był lepszy od schematów z lekami we wstrzyknięciach (sukces +14%, przeżycie bez choroby +2% po 24 miesiącach). Bedakilina kosztuje ok. 18 700 funtów za 6 miesięcy, ale w Wielkiej Brytanii koszt równoważy krótsza hospitalizacja; w krajach biednych opłacalność jest słabsza.",
+   "min": 2,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Duże badanie fazy 3 (ChiCTR2000029012, n = 264) przydzielało losowo pacjentów z MDR/RR-TB płuc do dziewięciomiesięcznego schematu doustnego bedakilina–linezolid–lewofloksacyna–klofazymina–cykloseryna albo do 18-miesięcznego leczenia standardowego. Odsetek sukcesu leczenia był większy w grupie dziewięciomiesięcznej (83,5%) niż 18-miesięcznej (77,6%), przy podobnej liczbie pacjentów ze zdarzeniami niepożądanymi stopnia 3–4 (odpowiednio 34% i 42%). Badanie endTB-Q oceniało natomiast schemat BDLC w kursach sześcio- lub dziewięciomiesięcznych (zależnie od rozległości choroby i utrzymywania się dodatnich posiewów) w porównaniu z dłuższymi schematami zalecanymi przez WHO u dorosłych z pre-XDR-TB. Pacjenci z ograniczoną chorobą otrzymujący BDLC przez sześć miesięcy mieli wyniki podobne jak przy dłuższych schematach, ale dziewięciomiesięczny kurs BDLC w rozległej chorobie nie okazał się równoważny leczeniu standardowemu (87% vs 89% osiągnęło ustąpienie choroby bakteriologiczne, radiologiczne i kliniczne). Odsetek zdarzeń niepożądanych stopnia 3–4 był podobny (68% vs 73%). Wyniki te przemawiają za indywidualnym doborem schematu w pre-XDR-TB – z dłuższymi kursami u pacjentów z cięższą chorobą lub opóźnioną konwersją posiewu.",
+     "en": "A large phase 3 trial (ChiCTR2000029012, n=264) randomised patients with pulmonary multidrug resistant/rifampicin resistant TB to receive either a nine month oral regimen bedaquiline-linezolid-levofloxacin-clofazimine-cycloserine or 18 month standard of care regimens. Rates of treatment success were higher in the nine month group (83.5%) than the 18 month group (77.6%), with similar numbers of patients reporting grade 3-4 adverse events (34% and 42%, respectively). However, the endTB-Q trial studied the BDLC regimen in six month or nine month courses (dependent on extent of disease and persistent of culture positivity), compared with longer regimens recommended by WHO in adults with pre-extensively drug resistant TB. Patients with limited disease who received BDLC for six months had similar outcomes to longer regimens, but a nine month course of BDLC was not non-inferior to standard care for extensive disease (87% v 89% achieved bacteriological, radiological, and clinical resolution of disease). Rates of grade 3-4 adverse events were similar (68% v 73%). These findings support a personalised approach in regimen selection for pre-extensively drug resistant TB, favouring longer courses for patients with greater disease severity or delayed culture conversion."
+    },
+    {
+     "t": "p",
+     "pl": "Badania retrospektywne pokazują, że dziewięciomiesięczne schematy z bedakiliną dawały lepsze wyniki niż dłuższe schematy z lekami doustnymi i we wstrzyknięciach. W jednym dużym badaniu dziewięciomiesięczny schemat doustny przewyższał schematy z lekami we wstrzyknięciach pod względem sukcesu leczenia (o 14%; 95% CI 8% do 20%) i przeżycia bez choroby (o 2%; 0% do 5%) po 24 miesiącach obserwacji.",
+     "en": "Retrospective studies show that nine month regimens containing bedaquiline had favourable outcomes compared with longer regimens containing oral and injectable agents. In one large study, the nine month oral regimen performed better than regimens containing injectable agents in rates of treatment success (by 14%, 95% CI 8% to 20%) and disease-free survival (by 2%, 0% to 5%) at 24 month follow-up."
+    },
+    {
+     "t": "p",
+     "pl": "Opłacalność bedakiliny poza schematami BPaL zależy od warunków. Choć bedakilina jest droga (szacunkowo 18 700 funtów (21 648 euro; 24 836 dolarów) za sześć miesięcy), w Wielkiej Brytanii koszty te niemal całkowicie równoważy krótsza hospitalizacja dzięki uniknięciu leków we wstrzyknięciach. W krajach o ograniczonych zasobach argumenty za opłacalnością są słabsze. W krajach o niskim i średnim dochodzie sześciomiesięczny schemat doustny z bedakiliną był równie opłacalny jak standardowy schemat dziewięciomiesięczny tylko wtedy, gdy obejmował ośmiotygodniową fazę wstępną z lekiem we wstrzyknięciach.",
+     "en": "The cost effectiveness of bedaquiline outside of BPaL regimens is dependent on setting. Although bedaquiline is expensive (estimated to cost £18 700 (€21 648; $24 836) for six months), in the UK these costs are almost entirely offset by reductions in costs associated with inpatient stays through avoiding injectable agents. However, the case for cost effectiveness is not as strong in resource poor settings. For low income and middle income countries, a six month oral regimen containing bedaquiline was only as cost effective as a standard nine month regimen if it also included an eight week induction phase with an injectable agent."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Dłuższe schematy indywidualizowane",
+   "en": "Longer individualised regimens"
+  },
+  {
+   "t": "p",
+   "pl": "WHO nadal zaleca dłuższe schematy indywidualizowane u pacjentów z MDR/RR-TB, którzy nie kwalifikują się do krótszych schematów doustnych lub nie uzyskali po nich korzystnego wyniku, a także u pacjentów z pre-XDR-TB lub XDR-TB i nietolerancją kluczowych składników krótszych schematów. Schematy te wymagają co najmniej czterech leków wybranych z hierarchicznych grup leków przeciwprątkowych drugiego rzutu (tab. 3), na podstawie profilu lekooporności i wywiadu pacjenta.",
+   "en": "WHO continue to recommend longer individualised regimens for patients with multidrug resistant/rifampicin resistant TB who are not eligible for, or had no favourable treatment outcome using, the shorter all oral regimens, as well as for patients with pre-extensively drug resistant or extensively drug resistant TB and intolerance to key components of the shorter all oral regimens. These individualised regimens require at least four drugs chosen from a hierarchical grouping of second line TB medicines (table 3), based on clinician consideration of the drug resistance profile and the patient's medical history."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 3. Grupy leków w dłuższych schematach WHO dla gruźlicy lekoopornej",
+   "head": [
+    "Grupa priorytetowa",
+    "Lek",
+    "Skrót"
+   ],
+   "rows": [
+    [
+     "Grupa A: włączyć wszystkie trzy",
+     "lewofloksacyna lub moksyfloksacyna",
+     "Lfx lub M"
+    ],
+    [
+     "",
+     "bedakilina",
+     "B"
+    ],
+    [
+     "",
+     "linezolid",
+     "L"
+    ],
+    [
+     "Grupa B: dodać jeden lub oba",
+     "klofazymina",
+     "C"
+    ],
+    [
+     "",
+     "cykloseryna lub terizydon",
+     "Cs lub Trd"
+    ],
+    [
+     "Grupa C: dodać, by uzupełnić schemat, gdy leków z grup A i B nie można użyć (oporność, toksyczność, nietolerancja)",
+     "etambutol",
+     "E"
+    ],
+    [
+     "",
+     "delamanid",
+     "D"
+    ],
+    [
+     "",
+     "pirazynamid",
+     "Z"
+    ],
+    [
+     "",
+     "imipenem z cylastatyną lub meropenem z amoksycyliną/klawulanianem",
+     "Ipm-Cln lub Mpm, AMC"
+    ],
+    [
+     "",
+     "amikacyna (lub streptomycyna)",
+     "Am (S)"
+    ],
+    [
+     "",
+     "etionamid lub protionamid",
+     "Eto lub Pto"
+    ],
+    [
+     "",
+     "kwas _p_-aminosalicylowy",
+     "PAS"
+    ]
+   ],
+   "note": ""
+  },
+  {
+   "t": "p",
+   "pl": "Dowody dla tych schematów są w najlepszym razie niskiej jakości i opierają się głównie na metaanalizie danych indywidualnych pacjentów z badań obserwacyjnych, zebranych po otwartym naborze WHO w 2018 r. Całkowity czas leczenia wynosi zwykle 18–20 miesięcy, z zalecanym okresem 15–17 miesięcy po konwersji posiewu plwociny (w oryginale literówka „conversation”) i/lub z uwzględnieniem innych czynników oceny odpowiedzi na leczenie.",
+   "en": "The evidence base for these regimens is oflow quality at best, relying primarily on meta-analysis of individual patient data captured in observational studies following an open call by WHO in 2018. The total treatment duration for these regimens are typically 18-20 months, with a recommended duration of 15-17 months after sputum culture conversation and/or consideration of other factors to determine patient response to treatment."
+  },
+  {
+   "t": "more",
+   "title": "Nowe strategie ukierunkowane na prątka",
+   "sum": "WHO prowadzi od 2023 r. TB Trials Tracker. Nowe leki działają na ścianę komórkową, wytwarzanie energii lub syntezę białek prątka (tab. 4). Beta-laktamy (meropenem + amoksycylina z klawulanianem, COMRAD): lepsza eliminacja prątków przy dużych dawkach, ale słaba tolerancja i konieczność podania dożylnego. Nowe oksazolidynony: delpazolid i sutezolid – skuteczne i lepiej tolerowane niż linezolid; kontezolid – mniej mielosupresji (badania wczesne).\n\nInhibitory DprE1 (BTZ-043, kwabodepistat, TBA-7371, TBI-166) – bezpieczne, z wczesnym działaniem bakteriobójczym; duże badanie PARADIGM4TB (n = 2500) w toku. Ganfeborol (inhibitor LeuRS) i telacebek (Q203) – dobrze tolerowane, z działaniem bakteriobójczym w większych dawkach; SQ109 – nieskuteczny; TBAJ-876 i sudapirydyna – nowe diarylochinoliny (ta druga z myślą o mniejszym wpływie na QT); alpibektir nasila działanie etionamidu. Długo działające wstrzyknięcia (ryfapentyna, ryfabutyna, bedakilina) – na razie badania przedkliniczne i faza 1.",
+   "min": 8,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "W czerwcu 2023 r. WHO uruchomiła TB Trials Tracker, by wspierać badania i rozwój leków przeciwprątkowych. Ta platforma cyfrowa śledzi światowy postęp prac nad nowymi lekami i połączeniami oraz nowymi drogami podania znanych leków (np. klofazymina wziewna, NCT06418711). Są to głównie strategie ukierunkowane na prątka, działające zwykle na jedno z trzech miejsc: ścianę komórkową prątka, wytwarzanie energii w komórce albo transkrypcję i translację (ryc. 1). Cechy i najnowsze wyniki leków ukierunkowanych na prątka badanych w fazie 2/3 w gruźlicy płuc podsumowano na ryc. 1 i w tab. 4.",
+     "en": "WHO launched their TB Trials Tracker in June 2023 to support research and development into TB treatments. This digital platform monitors global progress on novel drug candidates and combinations, and alternative routes for existing agents (such as inhaled clofazimine, NCT06418711). These are primarily pathogen directed approaches, which typically act by targeting one of three sites: the mycobacterial cell wall, cellular energy production, or transcription and translation (figure 1). The characteristics and latest findings for pathogen directed treatments that have been investigated in phase 2/3 trials for pulmonary TB are summarised in figure 1 and table 4."
+    },
+    {
+     "t": "p",
+     "pl": "Ryc. 1 (w oryginale): mechanizmy działania obecnych i nowych (badania fazy 2–4) leków ukierunkowanych na prątka.",
+     "en": "Figure 1 Mechanism of action behind current and emerging (phase 2-4 trials) pathogen directed treatments for tuberculosis"
+    },
+    {
+     "t": "table",
+     "cap": "Tabela 4. Leki ukierunkowane na prątka w badaniach fazy 2/3 u dorosłych z gruźlicą płuc (o znanym statusie lub wyniku)",
+     "head": [
+      "Lek (mechanizm)",
+      "Badanie",
+      "Faza",
+      "Status"
+     ],
+     "rows": [
+      [
+       "Beta-laktamy (hamowanie PBP i syntezy peptydoglikanu)",
+       "NCT03174184 (amoksycylina/klawulanian + meropenem)",
+       "faza 2",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "",
+       "NCT04629378 (amoksycylina/klawulanian + meropenem)",
+       "faza 2",
+       "zakończone; wyniki oczekiwane"
+      ],
+      [
+       "",
+       "NCT05896930 (amoksycylina/klawulanian + meropenem lub ertapenem)",
+       "faza 2",
+       "zakończone; wyniki oczekiwane"
+      ],
+      [
+       "",
+       "NCT02381470 (amoksycylina/klawulanian + faropenem lub cefadroksyl)",
+       "faza 2",
+       "zakończone; wyniki oczekiwane"
+      ],
+      [
+       "",
+       "NCT02349841 (amoksycylina/klawulanian + faropenem lub meropenem)",
+       "faza 2",
+       "zakończone; wyniki oczekiwane"
+      ],
+      [
+       "",
+       "NCT05388448 (sanfetrinem cyleksetyl)",
+       "faza 2",
+       "zakończone; wyniki oczekiwane"
+      ],
+      [
+       "Oksazolidynony: delpazolid, sutezolid (wiążą podjednostkę 50S rybosomu)",
+       "NCT02836483 (delpazolid)",
+       "faza 2",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "",
+       "NCT04550832 (delpazolid)",
+       "faza 2",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "",
+       "NCT03959566 (sutezolid)",
+       "faza 2",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "",
+       "NCT05686356 (sutezolid)",
+       "faza 2/3",
+       "rekrutacja"
+      ],
+      [
+       "",
+       "NCT06192160 (sutezolid)",
+       "faza 2",
+       "rekrutacja"
+      ],
+      [
+       "Ganfeborol (GSK-3036656; doustny inhibitor syntetazy leucylo-tRNA, LeuRS)",
+       "NCT03557281",
+       "faza 2",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "",
+       "NCT06114628 (BTZ-043 i GSK3036656)",
+       "faza 2",
+       "rekrutacja"
+      ],
+      [
+       "Nowe diarylochinoliny (hamują syntazę ATP prątka)",
+       "NCT06058299 (TBAJ-876)",
+       "faza 2",
+       "aktywne, bez rekrutacji"
+      ],
+      [
+       "Inhibitory DprE1: BTZ-043, kwabodepistat (OPC-167832), TBA-7371, pyrifazymina (TBI-166) (synteza składników ściany komórkowej)",
+       "NCT04044001 (BTZ-043)",
+       "faza 1/2",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "",
+       "NCT06114628 (BTZ-043 i GSK3036656)",
+       "faza 2",
+       "rekrutacja"
+      ],
+      [
+       "",
+       "NCT03678688 (kwabodepistat)",
+       "faza 2",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "",
+       "NCT05221502 (kwabodepistat)",
+       "faza 2",
+       "zakończone; wyniki oczekiwane"
+      ],
+      [
+       "",
+       "NCT04176250 (TBA-7371)",
+       "faza 2",
+       "zakończone; wyniki oczekiwane"
+      ],
+      [
+       "",
+       "NCT04670120 (pyrifazymina)",
+       "faza 2",
+       "aktywne, bez rekrutacji"
+      ],
+      [
+       "BVL-GSK098 (alpibektir; hamuje represory bioaktywacji etionamidu)",
+       "NCT05473195 (alpibektir + etionamid)",
+       "faza 2",
+       "zakończone; wyniki oczekiwane"
+      ],
+      [
+       "Telacebek (Q203; hamuje kompleks cytochromu bc1 prątka)",
+       "NCT01218217",
+       "faza 2",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "",
+       "NCT03563599",
+       "faza 2",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "SQ109 (hamuje transporter MmpL3 i zaburza siłę protonomotoryczną)",
+       "NCT01785186",
+       "faza 2",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "Sudapirydyna (WX-081; hamuje syntazę ATP prątka)",
+       "NCT04608955",
+       "faza 2",
+       "zakończone; wyniki oczekiwane"
+      ]
+     ],
+     "note": ""
+    },
+    {
+     "t": "h3",
+     "pl": "Beta-laktamy",
+     "en": "Beta lactams"
+    },
+    {
+     "t": "p",
+     "pl": "Badanie fazy 2 COMRAD porównywało kilka dawek meropenemu w połączeniu z amoksycyliną z kwasem klawulanowym i ryfampicyną u pacjentów z gruźlicą płuc (NCT03174184). Największe dawki meropenemu poprawiały eliminację prątków, ale wszystkie dawki były źle tolerowane z powodu działań niepożądanych ze strony przewodu pokarmowego i dróg żółciowych. Zakończono kolejnych pięć badań fazy 2 karbapenemów z amoksycyliną z kwasem klawulanowym lub bez niej, a ich wyniki są oczekiwane (tab. 4). Ograniczeniem leczenia karbapenemami pozostaje konieczność podawania dożylnego.",
+     "en": "The COMRAD phase 2 trial compared several doses of meropenem in combination with co-amoxiclav and rifampicin in patients with pulmonary TB (NCT03174184). Highest doses of meropenem did improve bacterial clearance, but all doses were poorly tolerated due to gastrointestinal/biliary adverse drug reactions. A further five phase 2 trials investigating carbapenems with or without co-amoxiclav have now completed with results awaited (table 4). The need for intravenous administration remains a limitation for carbapenem therapy."
+    },
+    {
+     "t": "h3",
+     "pl": "Oksazolidynony",
+     "en": "Oxazolidinones"
+    },
+    {
+     "t": "p",
+     "pl": "Delpazolid, nowy oksazolidynon, stosowano zamiast linezolidu w leczeniu skojarzonym w badaniach fazy 2 w gruźlicy płuc – sprawdził się dobrze i wydaje się lepiej tolerowany niż linezolid (NCT02836483; NCT04550832). Podobnie sutezolid okazał się skuteczny i dobrze tolerowany w połączeniu z bedakiliną, delamanidem i moksyfloksacyną u dorosłych z gruźlicą płuc lekowrażliwą (NCT03959566). Sutezolid jest dalej badany w dwóch trwających badaniach fazy 2/3 (NCT05686356; NCT06192160). Kontezolid to kolejny nowy oksazolidynon, który w kilku małych badaniach kohortowych w Chinach wykazał wczesne działanie bakteriobójcze wobec _M. tuberculosis_. Wstępne dane przedkliniczne i kliniczne wskazują, że kontezolid (w oryginale „cortezolid”) rzadziej niż linezolid powoduje mielosupresję, choć nie wszedł jeszcze do badań fazy 2/3.",
+     "en": "Delpazolid, a novel oxazolidinone, has been substituted for linezolid in combination therapy in phase 2 trials for pulmonary TB where it performed well and appears to be better tolerated than linezolid (NCT02836483; NCT04550832). Similarly, sutezolid was found to efficacious and well tolerated in combination with bedaquiline-delamanid-moxifloxacin in adults with pulmonary drug sensitive TB (NCT03959566). Sutezolid remains under investigation in two active phase 2/3 trials (NCT05686356; NCT06192160). Contezolid is another novel oxazolidinone that has demonstrated early bactericidal activity against M tuberculosis in several small clinical cohort studies in China. There is early preclinical and clinical evidence that cortezolid causes less myelosuppression than linezolid, though it has yet to enter phase 2/3 trials."
+    },
+    {
+     "t": "h3",
+     "pl": "Inhibitory DprE1 (2′-oksydazy dekaprenylofosforylo-β-D-rybozy)",
+     "en": "Decaprenylphosphoryl-β-d-ribose 2′-oxidase (DprE1) inhibitors"
+    },
+    {
+     "t": "p",
+     "pl": "Badanie fazy 1/2 PanACEA-BTZ-043-02 oceniało BTZ-043, nowy inhibitor DprE1, w połączeniu ze standardowym leczeniem gruźlicy płuc lekowrażliwej i wykazało korzystny profil bezpieczeństwa oraz wczesne działanie bakteriobójcze w plwocinie (NCT04044001). Kolejne wieloramienne badanie fazy 2 PARADIGM4TB (n = 2500), obecnie rekrutujące, porówna BTZ-043 w różnych schematach z bedakiliną ze standardowym leczeniem gruźlicy lekowrażliwej (NCT06114628). Oceni wpływ na konwersję posiewu plwociny po 12 tygodniach i korzystny wynik (ujemny posiew bez niepowodzenia leczenia ani nawrotu) po 48 tygodniach. Kwabodepistat (dawniej OPC-167832) to kolejny inhibitor DprE1, który w badaniu fazy 2/3 wykazał bezpieczeństwo i wczesne działanie bakteriobójcze w połączeniu z bedakiliną lub delamanidem w porównaniu ze standardowym leczeniem gruźlicy lekowrażliwej (NCT03678688). Kwabodepistat wszedł do badania fazy 2 (n = 112) z podobnymi schematami przez cztery miesiące; wyniki są oczekiwane (NCT05221502). Inne inhibitory DprE1, np. TBA-7371 (NCT04176250) i TBI-166 (NCT04670120), są badane w fazie 2; wyniki są oczekiwane.",
+     "en": "The phase 1/2 PanACEA-BTZ-043-02 trial examined BTZ-043, the novel DprE1 inhibitor in combination with standard therapy for pulmonary drug sensitive TB, finding it to have favourable safety profile and early bactericidal activity in sputum (NCT04044001). The subsequent multi-arm phase 2 PARADIGM4TB trial (n=2500), which is currently recruiting, will compare BTZ-043 in various combinations of regimens that contain bedaquiline with standard therapy for drug sensitive TB (NCT06114628). This trial will assess the effect on sputum culture conversion at 12 weeks and favourable outcome (culture negative without treatment failure or relapse) at 48 weeks. Quabodepistat (formerly known as OPC-167832) is another DprE1 inhibitor that has demonstrated safety and early bactericidal efficacy in combination with bedaquiline or delamanid, compared with standard therapy, for drug sensitive TB in a phase 2/3 trial (NCT03678688). Quabodepistat has now entered a phase 2 trial (n=112) testing similar combination regimens for a four month duration with results awaited (NCT05221502). Other DpRE1 inhibitors, such as TBA-7371 (NCT04176250) and TBI-166 (NCT04670120), are being tested in phase 2 trials, with results anticipated."
+    },
+    {
+     "t": "h3",
+     "pl": "Inne nowe leki ukierunkowane na prątka",
+     "en": "Other emerging pathogen directed candidates"
+    },
+    {
+     "t": "p",
+     "pl": "Ganfeborol (GSK3036656) to nowy benzoksaborol badany w badaniu fazy 2 (n = 76), w którym porównywano rosnące dawki ganfeborolu z HRZE przez pierwsze 14 dni leczenia, mierząc wpływ na liczbę prątków w plwocinie i zmiany w płucach w PET/TK (pozytonowa tomografia emisyjna/tomografia komputerowa) (NCT03557281). Lek był dobrze tolerowany i wykazywał wczesne działanie bakteriobójcze, zwłaszcza w większych dawkach; obecnie wchodzi w skład różnych schematów w trwającym badaniu PARADIGM4TB (NCT06114628).",
+     "en": "Ganfeborole (GSK3036656) is a new benzoxaborole that was studied in a phase 2 trial (n=76) comparing graduated doses of ganfeborole against HRZE for the first 14 days of therapy, measuring effect on bacterial counts in sputum and PET (positron emission tomography)/CT (computed tomography) lung changes (NCT03557281). The drug was well tolerated and demonstrated early bactericidal activity, particularly at higher dosages, and is now included in various combination therapies in the ongoing PARADIGM4TB trial (NCT06114628)."
+    },
+    {
+     "t": "p",
+     "pl": "TBAJ-876 to pochodna diarylochinoliny badana obecnie w badaniu fazy 2 (n = 309), w którym zastępuje bedakilinę w schemacie BPaL, w porównaniu ze standardowym BPaL lub HRZE w gruźlicy płuc lekowrażliwej (NCT06058299). Badanie oceni wpływ TBAJ-876 na konwersję posiewu plwociny po ośmiu tygodniach i korzystny wynik po 26 tygodniach.",
+     "en": "TBAJ-876 is a diarylquinoline derivative currently under investigation in a phase 2 trial (n=309), in which it is substituting for bedaquiline in a BPaL regimen in comparison with standard BPaL or HRZE for pulmonary drug sensitive TB (NCT06058299). This trial will assess the effect of TBAJ-876 on sputum culture conversion at eight weeks and favourable outcome after 26 weeks."
+    },
+    {
+     "t": "p",
+     "pl": "BVL-GSK098 (alpibektir) nasila działanie etionamidu, hamując represory cząsteczek aktywujących etionamid _in vivo_, co zmniejsza doustną dawkę etionamidu potrzebną do uzyskania efektu – zwiększa skuteczność i zmniejsza działania niepożądane. Bezpieczeństwo i wpływ na liczbę prątków w plwocinie w pierwszych siedmiu dniach, w połączeniu z etionamidem lub izoniazydem, oceniało niedawno zakończone badanie fazy 2; wyniki są oczekiwane (NCT05473195).",
+     "en": "BVL-GSK098 (alpibectir) enhances the activity of ethionamide by inhibiting repressors of molecules that activate ethionamide in vivo, which lowers the oral dose of ethionamide required to achieve therapeutic effect, improving efficacy while reducing side effects. The safety and effect on sputum bacterial burden of the drug in the first seven days, in combination with ethionamide or isoniazid, is being studied in a phase 2 trial that has recently completed with results awaited (NCT05473195)."
+    },
+    {
+     "t": "p",
+     "pl": "Telacebek (Q203) to kolejny nowy lek pierwszy w swojej klasie, który przeszedł badanie kliniczne fazy 2 (NCT03563599). W badaniu tym 60 uczestników przydzielono losowo do różnych dawek telacebeku lub HRZE przez pierwsze 14 dni leczenia. Telacebek był dobrze tolerowany i bezpieczny, a w większych dawkach dawał mniejszą liczbę prątków w plwocinie niż standardowe leczenie w 14. dniu.",
+     "en": "Telacebec (Q203) is another novel first-in-class drug which has come through a phase 2 clinical trial (NCT 03563599). In this study, 60 participants were randomised to receive various doses of telacebec or HRZE for the first 14 days of therapy. Telacebec was well tolerated, safe, and, at higher doses, resulted in lower sputum bacterial burden than standard therapy at day 14."
+    },
+    {
+     "t": "p",
+     "pl": "SQ109 to małocząsteczkowy związek badany w dwóch badaniach fazy 2 w połączeniu z ryfampicyną w dawkach standardowych i dużych. Choć był bezpieczny i dobrze tolerowany w obu badaniach, nie zmniejszał liczby prątków w plwocinie po 14 dniach ani nie poprawiał odsetka konwersji posiewu po 12 tygodniach.",
+     "en": "SQ109 is a small molecule that has been studied in two phase 2 trials, in combination with rifampicin at standard and high doses. Although safe and well-tolerated in both trials, SQ109 did not reduce bacterial burden in sputum at 14 days, nor improve culture conversion rates by 12 weeks."
+    },
+    {
+     "t": "p",
+     "pl": "Sudapirydyna (WX-081) to związek zmodyfikowany chemicznie na bazie struktury bedakiliny, opracowany w poszukiwaniu chinoliny o korzystniejszym profilu działań sercowo-naczyniowych. Jest obecnie badana w badaniu fazy 2 (n = 99) w porównaniu z bedakiliną i standardowym leczeniem gruźlicy lekowrażliwej przez pierwsze 14 dni (NCT04608955). Badanie oceni liczbę prątków w plwocinie w 14. dniu oraz wpływ na odstęp QT.",
+     "en": "Sudapyridine (WX-081) is a chemically modified compound based on the structure of bedaquiline, developed in search of a quinoline drug with a better cardiovascular side effect profile. It is currently being tested in a phase 2 trial (n=99) in comparison to bedaquiline and standard therapy for drug sensitive TB for the first 14 days (NCT04608955). This study will measure sputum bacterial burden at day 14, as well as effect on QT interval."
+    },
+    {
+     "t": "h3",
+     "pl": "Długo działające leki we wstrzyknięciach",
+     "en": "Long acting injectable agents"
+    },
+    {
+     "t": "p",
+     "pl": "Długo działające postaci znanych i nowych leków przeciwprątkowych we wstrzyknięciach mogłyby uprościć dawkowanie, poprawić przestrzeganie zaleceń i poszerzyć możliwości leczenia i profilaktyki gruźlicy. Dane przedkliniczne i modelowe sugerują, że ryfapentyna i ryfabutyna dzięki swoim właściwościom farmakologicznym i fizykochemicznym nadają się do postaci depot lub długo działających wstrzyknięć. Podobnie długo działające postaci bedakiliny wykazały korzystną farmakokinetykę i skuteczność w badaniach na zwierzętach. Wyniki wskazują, że postaci o przedłużonym uwalnianiu mogłyby pomóc pokonać jedno z głównych wyzwań leczenia gruźlicy – długotrwałe dawkowanie codzienne lub cotygodniowe, które często prowadzi do złego przestrzegania zaleceń i niepowodzenia leczenia lub lekooporności. Obecnie żaden długo działający lek przeciwprątkowy we wstrzyknięciach nie jest zatwierdzony do stosowania klinicznego; niektóre strategie są na etapie przedklinicznym i wczesnym translacyjnym. Rozpoczęto badanie fazy 1 długo działającej postaci bedakiliny we wstrzyknięciach u zdrowych ochotników (EU Clinical Trial No 2023-508810-41-00).",
+     "en": "Long acting injectable formulations of established and new TB drugs could simplify dosing, improve adherence, and expand options for both TB treatment and preventative treatment. Preclinical and modelling data suggest that rifapentine and rifabutin are suitable candidates for depot or long acting injectable formulations owing to their pharmacological and physicochemical characteristics. Similarly, long acting formulations of bedaquiline have demonstrated favourable pharmacokinetics and efficacy in animal studies. The findings indicate that sustained release formulations could help overcome one of the major challenges in TB treatment: prolonged daily or weekly dosing, which often leads to poor compliance to treatment and treatment failure/drug resistance. Currently, no long acting injectable TB drug is approved for clinical use, with some strategies at the preclinical and early translational stage. A phase 1 trial of a long acting injectable bedaquiline formulation has been initiated in healthy volunteers (EU Clinical Trial No 2023-508810-41-00)."
+    }
+   ]
+  },
+  {
+   "t": "more",
+   "title": "Nowe leczenie ukierunkowane na gospodarza",
+   "sum": "Leczenie ukierunkowane na gospodarza ma skrócić leczenie i ograniczyć uszkodzenie płuc; żadne nie jest jeszcze zalecane przez WHO. TBHDT (n = 200): CC-11050 i ewerolimus poprawiały FEV₁ (o 6,30% i 6,56%), witamina D2 i auranofina – nie. Witaminy A i D: brak wpływu na śmiertelność i konwersję posiewu (wyjątek – polimorfizm receptora witaminy D, ewentualnie MDR-TB).\n\nAzytromycyna i doksycyklina zmniejszały markery zapalenia (doksycyklina – też jamy); trwa Doxy-TB. N-acetylocysteina zwiększała glutation i poprawiała czynność płuc bez wpływu na konwersję. Ibuprofen (XDR-TB, n = 24) bezpieczny, bez wpływu na konwersję. Statyny: rosuwastatyna bez efektu, atorwastatyna (ATORTUB) poprawiała konwersję i obraz RTG. Rekombinowana IL-2 w MDR-TB: konwersja 74% vs 59%, trwałe wyleczenie 56% vs 36%.",
+   "min": 8,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Leczenie ukierunkowane na gospodarza moduluje działanie układu odpornościowego, by wzmocnić eliminację prątków przez komórki odpornościowe, ograniczyć nadmierny stan zapalny lub zwiększyć skuteczność leczenia przeciwprątkowego (ryc. 2). W gruźlicy spodziewane korzyści to skrócenie i zwiększenie skuteczności leczenia przeciwprątkowego, a właściwości przeciwzapalne mogą też łagodzić chorobę płuc rozwijającą się po leczeniu. Dlatego wiele badań takiego leczenia ma punkty końcowe mierzące czynność płuc (natężona objętość wydechowa pierwszosekundowa, FEV₁) i radiologiczne następstwa (wielkość jam). Choć część terapii weszła do późnych faz badań, dane nie są jeszcze na tyle dojrzałe, by którakolwiek trafiła do zaleceń WHO. Przy niektórych terapiach, takich jak inhibitory kinazy mTOR, NLPZ i mezenchymalne komórki zrębu, pozostają teoretyczne obawy o bezpieczeństwo modulowania odporności wrodzonej i komórkowej, potrzebnej do skutecznej kontroli i eliminacji wewnątrzkomórkowego _M. tuberculosis_. Najnowsze wyniki i cechy terapii ukierunkowanych na gospodarza i/lub wspomagających, badanych w fazie 2/3 w gruźlicy płuc, podsumowano poniżej i w tab. 5.",
+     "en": "Host directed treatments modulate immune function to enhance immune cell clearance, suppress excessive inflammation or improve the efficacy of antimicrobial treatment (figure 2). For TB, the anticipated benefits of host directed therapies are to shorten antimicrobial courses and enhance their efficacy, but their anti-inflammatory properties may also be useful in attenuating lung disease that develops after treatment. Many host directed treatment trials therefore incorporate endpoints to measure functional lung activity (forced expiratory volume in one second (FEV_1_)) and radiological evidence of sequelae (cavity size). Although some prospective host directed treatments have progressed to late phase trials, the data have not matured sufficiently for any to enter WHO recommendations. For some host directed treatments, such as mammalian target of rapamycin (mTOR) inhibitors, non-steroidal anti-inflammatory drugs (NSAIDs), and mesenchymal stromal cells, theoretical safety concerns remain over modulating the innate immunity and cell mediated immunity that are required for effective control and clearance of intracellular M tuberculosis. We summarise the latest findings and characteristics of host directed treatments and/or adjunctive therapies that have been investigated in phase 2/3 trials for pulmonary TB below and in table 5."
+    },
+    {
+     "t": "p",
+     "pl": "Ryc. 2 (w oryginale): mechanizmy działania nowych (badania fazy 2–4) terapii ukierunkowanych na gospodarza (MMP – metaloproteinazy macierzy; mTOR – ssaczy cel rapamycyny; NLPZ; ROS – reaktywne formy tlenu).",
+     "en": "Figure 2 Mechanism of action behind emerging (phase 2-4 trials) host directed treatments for tuberculosis. MMP=matrix metalloprotease; mTOR=mammalian target of rapamycin; NSAID=non-steroidal anti-inflammatory drug; ROS=reactive oxygen species"
+    },
+    {
+     "t": "table",
+     "cap": "Tabela 5. Terapie ukierunkowane na gospodarza w badaniach fazy 2–4 u dorosłych z gruźlicą płuc (o znanym statusie lub wyniku)",
+     "head": [
+      "Lek (proponowany mechanizm)",
+      "Badanie",
+      "Faza",
+      "Status"
+     ],
+     "rows": [
+      [
+       "Auranofina (wiąże reduktazę tioredoksyny prątka, nasila gromadzenie reaktywnych form tlenu)",
+       "NCT02968927",
+       "faza 2",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "CC-11050 (inhibitor fosfodiesterazy typu 4; zwiększa cAMP, hamuje zapalenie)",
+       "NCT02968927",
+       "faza 2",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "Ewerolimus (inhibitor mTOR; indukuje autofagię)",
+       "NCT02968927",
+       "faza 2",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "Doksycyklina (hamuje metaloproteinazy macierzy; możliwe bezpośrednie działanie przeciwprątkowe)",
+       "NCT02774993",
+       "faza 2",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "",
+       "NCT05473520",
+       "faza 3",
+       "rekrutacja"
+      ],
+      [
+       "N-acetylocysteina (prekursor glutationu, zmniejsza stres oksydacyjny, możliwe działanie przeciwprątkowe)",
+       "NCT03702738",
+       "faza 2",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "",
+       "NCT03281226",
+       "faza 2",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "",
+       "NCT05686356",
+       "faza 3",
+       "aktywne, bez rekrutacji"
+      ],
+      [
+       "",
+       "NCT06909799",
+       "faza 3",
+       "rekrutacja"
+      ],
+      [
+       "NLPZ (hamują cyklooksygenazę; mogą nasilać działanie leków przeciwprątkowych)",
+       "NCT02781909 (ibuprofen)",
+       "faza 2",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "",
+       "NCT04575519 (ibuprofen i kwas acetylosalicylowy)",
+       "faza 2",
+       "rekrutacja"
+      ],
+      [
+       "Rekombinowana interleukina 2 (pobudza limfocyty)",
+       "NCT03069534",
+       "faza 2",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "",
+       "NCT04766307",
+       "faza 4",
+       "rekrutacja"
+      ],
+      [
+       "Statyny (dojrzewanie fagosomów, autofagia, modulacja odporności)",
+       "NCT04504851 (rosuwastatyna)",
+       "faza 2",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "",
+       "NCT03456102 (prawastatyna)",
+       "faza 2",
+       "zakończone; wyniki oczekiwane"
+      ],
+      [
+       "",
+       "NCT04147286 (atorwastatyna)",
+       "faza 2/3",
+       "rekrutacja"
+      ],
+      [
+       "",
+       "NCT04721795 (atorwastatyna)",
+       "faza 2",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "Witaminy A i D (wspierają komórki odpornościowe i wytwarzanie peptydów przeciwdrobnoustrojowych)",
+       "NCT00057434 (witamina A)",
+       "faza 3",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "",
+       "NCT00419068 (witamina D3)",
+       "faza 3",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "",
+       "NCT02968927 (witamina D2)",
+       "faza 2",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "",
+       "NCT00311298 (mikroelementy)",
+       "faza 3",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "",
+       "NCT01130311 (witamina D3)",
+       "faza 3",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "",
+       "NCT00677339 (witamina D3)",
+       "faza 3",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "",
+       "NCT02169570 (witamina D3)",
+       "faza 4",
+       "zakończone; wyniki oczekiwane"
+      ],
+      [
+       "",
+       "NCT02464683 (witamina D3)",
+       "faza 4",
+       "zakończone; wyniki oczekiwane"
+      ],
+      [
+       "",
+       "NCT00366470 (witamina D3)",
+       "faza 3",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "",
+       "NCT01580007 (witamina D3 i fenylomaślan)",
+       "faza 2",
+       "zakończone; wyniki opublikowane"
+      ],
+      [
+       "",
+       "NCT01698476 (witamina D3 i fenylomaślan)",
+       "faza 2",
+       "zakończone; wyniki opublikowane"
+      ]
+     ],
+     "note": ""
+    },
+    {
+     "t": "p",
+     "pl": "Badanie TBHDT (TB Host Directed Therapy) było otwartym badaniem fazy 2, w którym 200 uczestników z gruźlicą lekowrażliwą przydzielono losowo do standardowego leczenia z jedną z czterech wspomagających terapii ukierunkowanych na gospodarza: CC-11050 (inhibitor fosfodiesterazy typu 4), ewerolimus (inhibitor mTOR), auranofina (sól złota) lub ergokalcyferol (witamina D2). Pierwszorzędowym punktem końcowym było bezpieczeństwo i tolerancja w 210. dniu, a drugorzędowymi m.in. konwersja posiewu plwociny i czynność płuc. CC-11050 i ewerolimus były bezpieczne i poprawiały odzyskiwanie FEV₁ – średnio o 6,30% (P = 0,048) i 6,56% (P = 0,044) więcej niż w grupie kontrolnej. Nie stwierdzono natomiast poprawy czynności płuc po witaminie D2 ani auranofinie.",
+     "en": "The TB Host Directed Therapy (TBHDT) trial was an open label, phase 2 trial that randomised 200 participants with drug sensitive TB to receive standard treatment with one of four adjunctive host directed treatments: CC-11050 (type four phosphodiesterase inhibitor), everolimus (mTOR inhibitor), auranofin (a gold salt), or ergocalciferol (vitamin D2). The primary end point was safety and tolerability at day 210, with secondary end points including sputum culture conversion and pulmonary function. CC-11050 and everolimus were found to be safe and increased recovery of FEV_1_, with mean improvement above control group of 6.30% (P=0.048) and 6.56% (P=0.044), respectively. By contrast, no improvement in pulmonary function was observed in patients receiving vitamin D2 or auranofin."
+    },
+    {
+     "t": "h3",
+     "pl": "Witaminy i mikroelementy",
+     "en": "Vitamins and micronutrients"
+    },
+    {
+     "t": "p",
+     "pl": "Badania kliniczne witamin i suplementów diety w gruźlicy w większości rozczarowały. Wczesne badanie fazy 3 (n = 1140) wykazało, że suplementacja witaminy A nie wpływała na śmiertelność pacjentów z HIV i gruźlicą płuc w porównaniu z placebo (NCT00057434). Później badanie fazy 3 przydzieliło losowo 126 uczestników do standardowego leczenia gruźlicy lekowrażliwej z dużą dawką witaminy D3 lub bez niej. Nie było istotnej różnicy w czasie do konwersji posiewu plwociny, z wyjątkiem uczestników z polimorfizmem receptora witaminy D (homozygotyczny recesywny genotyp tt). Od tego czasu witaminę D badano w co najmniej dziewięciu badaniach fazy 2–4 u dorosłych z gruźlicą płuc (tab. 5). Niedawna metaanaliza wykazała, że witamina D nie wpływa na konwersję posiewu plwociny, z wyjątkiem wielolekoopornej gruźlicy płuc.",
+     "en": "Clinical studies for vitamin and dietary supplements in TB have largely been disappointing. An early phase 3 trial (n=1140) found that vitamin A supplements did not affect mortality in patients with HIV and pulmonary TB compared with placebo (NCT00057434). Later, a phase 3 trial randomised 126 participants to receive standard therapy for drug sensitive TB with or without high dose vitamin D3. There was no significant difference in time to sputum culture conversion, except in participants with a vitamin D receptor polymorphism (the homozygote recessive tt genotype). Since then, vitamin D has been tested in at least nine phase 2-4 trials in adults with pulmonary TB (table 5). A recent meta-analysis found that vitamin D has no effect on sputum culture conversion, except in pulmonary multidrug resistant TB."
+    },
+    {
+     "t": "h3",
+     "pl": "Leki przeciwbakteryjne działające na gospodarza",
+     "en": "Antimicrobials with host directed activity"
+    },
+    {
+     "t": "p",
+     "pl": "Azytromycynę oceniano jako leczenie wspomagające w małym badaniu fazy 2 (n = 28) u dorosłych z gruźlicą płuc lekowrażliwą (NCT03160638). Była dobrze tolerowana i zmniejszała stężenia biomarkerów choroby we krwi, liczbę neutrofili i elastazy neutrofilowej w plwocinie. Doxy-TB to badanie randomizowane fazy 3 doustnej doksycykliny vs placebo jako uzupełnienia leczenia gruźlicy lekowrażliwej (NCT05473520). Jest kontynuacją badania fazy 2, w którym doksycyklina zmniejszała stężenie metaloproteinaz macierzy w plwocinie i wielkość jam w płucach (NCT02774993). Badanie fazy 3 oceni podobne parametry oraz wpływ na FEV₁.",
+     "en": "Azithromycin was studied as an adjunct treatment to standard of care in a small phase 2 study (n=28) in adults with pulmonary drug sensitive TB (NCT03160638). Azithromycin was well tolerated and reduced blood biomarker levels of TB disease, as well as sputum neutrophil counts and neutrophil elastase. Doxy-TB is a phase 3 randomised controlled trial investigating oral doxycycline versus placebo as an adjunct to drug sensitive TB (NCT05473520). It follows a phase 2 study in which doxycycline reduced sputum concentration of matrix metalloproteases and the size of pulmonary cavities (NCT02774993). This phase 3 study will assess similar measures, plus its effect on FEV_1_."
+    },
+    {
+     "t": "h3",
+     "pl": "N-acetylocysteina",
+     "en": "N-acetylcysteine"
+    },
+    {
+     "t": "p",
+     "pl": "NAC-TB było badaniem fazy 2 oceniającym, czy N-acetylocysteina pomaga w konwersji plwociny u pacjentów z gruźlicą lekowrażliwą (NCT03702738). Choć uczestnicy otrzymujący N-acetylocysteinę mieli lepszą czynność płuc i większe stężenie glutationu we krwi, konwersja plwociny się nie różniła. Podobny wzrost glutationu obserwowano w równoległym badaniu N-acetylocysteiny u pacjentów z koinfekcją gruźlicy i HIV (NCT03281226). Po NAC-TB rozpoczęto dwa większe badania: badanie fazy 3 PanTB-HM (n = 352) oceni skuteczność i bezpieczeństwo N-acetylocysteiny dodanej do schematu bedakilina, pretomanid i sutezolid (nowy oksazolidynon) (NCT05686356). Drugie, NAC-PTBL (n = 242), oceni wpływ dodania N-acetylocysteiny do standardowego leczenia na czynność płuc w 12. miesiącu, po zakończeniu leczenia gruźlicy (NCT06909799).",
+     "en": "The NAC-TB trial was a phase 2 trial that investigated N-acetylcysteine in assisting sputum conversion in patients with drug sensitive TB (NCT03702738). Although participants who received N-acetylcysteine had improved pulmonary function and higher blood levels of glutathione, there were no differences in sputum conversion. A similar finding of raised glutathione levels was observed in a contemporaneous study, that assessed N-acetylcysteine in patients with TB and HIV co-infection (NCT03281226). Two larger trials have followed the NAC-TB study: the phase 3 PanTB-HM study (n=352) will test the efficacy and safety of N-acetylcysteine when added to a regimen of bedaquiline, pretomanid, and sutezolid, a new oxazolidinone (NCT05686356). The other is the NAC-PTBL study (n=242) which will assess the effect of adding N-acetylcysteine to standard treatment on pulmonary function at month 12, after completion of TB therapy (NCT06909799)."
+    },
+    {
+     "t": "h3",
+     "pl": "Niesteroidowe leki przeciwzapalne",
+     "en": "Non-steroidal anti-inflammatory drugs"
+    },
+    {
+     "t": "p",
+     "pl": "Badanie NSAIDS-XDR-TB, zakończone w 2019 r., z wynikami niedawno zamieszczonymi w medRxiv (NCT02781909), było małym badaniem fazy 2 (n = 24), które oceniało ibuprofen jako uzupełnienie standardowego leczenia XDR-TB. Mierzono odsetek konwersji posiewu plwociny i zmiany w RTG klatki piersiowej po sześciu miesiącach. Mimo braku istotnych różnic w tych pierwszorzędowych punktach końcowych ibuprofen był bezpieczny i zmniejszał stężenia cytokin prozapalnych w osoczu. Badanie SMA-TB obecnie rekrutuje, by ocenić kwas acetylosalicylowy i ibuprofen jako uzupełnienie standardowego leczenia gruźlicy lekowrażliwej i wielolekoopornej (NCT04575519). Oceni czas do trwałej konwersji posiewu plwociny i poprawę kliniczną w skali TB score – złożonej mierze zgłaszanych objawów i objawów przedmiotowych.",
+     "en": "The NSAIDS-XDR-TB trial, completed in 2019 with results recently posted on medRxiv (NCT02781909), was a small, phase 2 trial (n=24) that tested the non-steroidal anti-inflammatory drug ibuprofen as an adjunct to standard treatment for extensively drug resistant TB. The trial measured rates of sputum culture conversion and chest x ray image changes at six months. Despite no significant differences between groups in these primary outcomes, ibuprofen was found to be safe and resulted in reduced plasma levels of pro-inflammatory cytokines. The SMA-TB trial is currently recruiting to investigate aspirin and ibuprofen as adjuncts to standard of care in drug sensitive and multidrug resistant TB (NCT04575519). This trial will measure time to sustained sputum culture conversion and clinical improvement using the TB score, a composite measure of self reported symptoms and clinical signs."
+    },
+    {
+     "t": "h3",
+     "pl": "Statyny",
+     "en": "Statins"
+    },
+    {
+     "t": "p",
+     "pl": "Badanie ROSETTE (n = 154) przydzielało losowo uczestników z gruźlicą lekowrażliwą do standardowego leczenia z rosuwastatyną lub bez niej (NCT04504851). Rosuwastatyna była bezpieczna, ale nie poprawiła odsetka konwersji posiewu plwociny. Badanie StAT-TB, fazy 2 (n = 16), zakończone w 2022 r. (recenzowane wyniki są oczekiwane), oceniało bezpieczeństwo wspomagającej prawastatyny, z drugorzędowymi punktami końcowymi obejmującymi konwersję posiewu plwociny i badania czynnościowe płuc. Badanie fazy 2/3 ATORTUB wykazało niedawno, że atorwastatyna jako uzupełnienie standardowego leczenia zwiększała odsetek konwersji posiewu plwociny i zmniejszała nasilenie zmian w RTG klatki piersiowej. Badanie StatinTB obecnie rekrutuje i przydzieli losowo 220 uczestników w fazie 2/3 do standardowego leczenia z atorwastatyną lub placebo (NCT04147286). Pierwszorzędowym punktem końcowym będzie aktywność metaboliczna w płucach w PET/TK.",
+     "en": "The ROSETTE trial (n=154) randomised participants with drug sensitive TB to receive standard treatment with or without rosuvastatin (NCT04504851). Rosuvastatin was safe but did not improve rates of sputum culture conversion. The StAT-TB study, a phase 2 trial (n=16) that completed in 2022 with peer reviewed results awaited, investigated the safety of adjunctive pravastatin with secondary outcomes examining effects on sputum culture conversion and pulmonary function tests. The phase 2/3 ATORTUB trial recently found that atorvastatin, as an adjunct to standard treatment, improved rates of sputum culture conversion and reduced chest x ray severity score. The StatinTB trial is currently recruiting and will randomise 220 participants in a phase 2/3 trial to receive standard treatment plus atorvastatin versus placebo (NCT04147286). The primary outcome will be level of pulmonary metabolic activity seen on PET/CT imaging."
+    },
+    {
+     "t": "h3",
+     "pl": "Rekombinowana interleukina 2",
+     "en": "Recombinant interleukin 2"
+    },
+    {
+     "t": "p",
+     "pl": "Pacjentów z MDR-TB przydzielano losowo do standardowego leczenia z podskórnymi kursami rekombinowanej interleukiny 2 lub bez nich (NCT03069534). Leczenie było bezpieczne, a odsetek konwersji posiewu plwociny był większy w grupie leczonej (74% vs 59%; P < 0,05), podobnie jak trwałe wyleczenie po 24 miesiącach (56% vs 36%; P < 0,01). Obecnie trwa badanie fazy 4 oceniające wpływ wspomagającej interleukiny 2 na konwersję posiewu i nawroty zakażenia (NCT04766307).",
+     "en": "Patients with multidrug resistant TB were randomised to receive standard therapy with or without subcutaneous courses of recombinant interleukin 2 (NCT03069534). Treatment was found to be safe and the rate of sputum culture conversion was higher in the treatment group (74% v 59%, P<0.05) as was sustained cure at 24 months (56% v 36%, P<0.01). This has been followed by a phase 4 study currently looking at effect of adjunctive interleukin 2 on culture conversion and infectious relapse (NCT04766307)."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Szczególne grupy pacjentów – pytania na przyszłość",
+   "en": "Questions for future research"
+  },
+  {
+   "t": "p",
+   "pl": "Gwałtowny rozwój nowych strategii leczenia gruźlicy przyniósł dużo danych klinicznych, ale z powodu ograniczeń w planowaniu badań dane te zwykle niedostatecznie reprezentują szczególne grupy, zwłaszcza dzieci, kobiety karmiące piersią i w ciąży, pacjentów z gruźlicą i HIV oraz pacjentów z gruźlicą pozapłucną.",
+   "en": "The upsurge in novel TB treatment strategies has produced large amounts of clinical data, although limitations around trial design has meant these data tend to underrepresent special populations, particularly children, breastfeeding women, and pregnant women, patients with TB and HIV, and patients with extrapulmonary TB."
+  },
+  {
+   "t": "h3",
+   "pl": "Dzieci",
+   "en": "Children"
+  },
+  {
+   "t": "p",
+   "pl": "Międzynarodowe badanie fazy 3 SHINE wykazało, że czteromiesięczny schemat – 2 miesiące izoniazyd–ryfampicyna–pirazynamid ± etambutol, a potem 2 miesiące izoniazyd–ryfampicyna (2HRZ(E)/2HR) – jest równoważny standardowemu schematowi sześciomiesięcznemu u dzieci w wieku od 3 miesięcy do 16 lat z nieciężką gruźlicą lekowrażliwą. WHO przyjęła ten czteromiesięczny schemat dla dzieci z niepowikłaną chorobą. Alternatywny czteromiesięczny schemat izoniazyd–ryfapentyna–moksyfloksacyna–pirazynamid jest dostępny dla dzieci powyżej 12 lat ważących ponad 40 kg. W MDR/RR-TB istnieją warunkowe zalecenia stosowania bedakiliny, delamanidu, fluorochinolonów, klofazyminy i cykloseryny, a także etionamidu/protionamidu i kwasu _p_-aminosalicylowego. Należy unikać aminoglikozydów, a dowody nie wystarczają, by zalecić pretomanid u dzieci poniżej 14 lat. Pozwala to stosować zmodyfikowane sześcio- i dziewięciomiesięczne schematy BLMZ, BLLfxCZ i BDLLfxZ. Priorytety badań nad leczeniem gruźlicy u dzieci to znalezienie bezpiecznych i skutecznych leków – z tolerowanymi dawkami, postaciami i połączeniami – dla dzieci poniżej 14 lat, ważących mniej niż 40 kg (często z powodu niedożywienia), z gruźlicą pozapłucną lub ciężką.",
+   "en": "The international phase 3 SHINE trial found a four month regimen of 2 months isoniazid-rifampicin-pyrazinamide+/-ethambutol, followed by 2 months isoniazid-rifampicin (2HRZ(E)/2HR) was non-inferior to standard six month regimen in children aged 3 months to 16 years with non-severe, drug sensitive TB. The four month regimen has now been adapted by WHO for children with uncomplicated disease. An alternative four month isoniazid-rifapentine-moxifloxacin-pyrazinamide regimen is also available for children older than 12 years who weigh more than 40 kg. In cases of multidrug resistant/rifampicin resistant TB, there are conditional recommendations to use bedaquiline, delamanid, fluoroquinolones, clofazimine, and cycloserine, as well as ethionamide/prothionamide and p-aminosalicylic acid. Aminoglycosides should be avoided and there is insufficient evidence to recommend pretomanid in children younger than 14 years. This allows the use of modified six month and nine month BLMZ, BLLfxCZ, and BDLLfxZ regimens. Research priorities for TB treatments for children include identifying safe and efficacious agents, including tolerable dosages, formulations, and combinations for children younger than 14, who weigh less than 40 kg (commonly through malnutrition) and have extrapulmonary or severe TB."
+  },
+  {
+   "t": "h3",
+   "pl": "Kobiety karmiące piersią lub w ciąży",
+   "en": "People who are breastfeeding or pregnant"
+  },
+  {
+   "t": "p",
+   "pl": "Brakuje danych o bezpieczeństwie nowych leków przeciwprątkowych u kobiet karmiących, w ciąży i w połogu, bo grupy te wykluczano z dużych badań (m.in. ZeNix, TB-PRACTECAL i endTB). Choć dane przedkliniczne dotyczące pretomanidu u kobiet karmiących i w ciąży nie wskazują na szkodliwość, dane u ludzi nie wystarczają, by go zalecić. Ta grupa jest wykluczona ze schematów zalecanych przez WHO, w tym z czteromiesięcznego schematu w gruźlicy lekowrażliwej i sześciomiesięcznych schematów BPaL/M. Włączenie kobiet karmiących i w ciąży do badania BEAT Tuberculosis pozwoliło jednak na warunkowe zalecenia sześciomiesięcznego schematu BDLLfxC i dziewięciomiesięcznych schematów BLMZ, BLLfxCZ i BDLLfxZ, które stosuje się w pierwszej kolejności przed dłuższymi schematami indywidualizowanymi. Według najnowszych szacunków roczna zapadalność na gruźlicę na świecie obejmuje 239 500 kobiet w ciąży (95% CI 216 300 do 262 800) i 97 600 kobiet w połogu (90 100 do 105 200), co pokazuje potrzebę włączania tych pacjentek do przyszłych badań.",
+   "en": "Human safety data for emerging TB treatments in breastfeeding, pregnant, and postpartum women are lacking because of the exclusion of these groups from major trials (including ZeNix, TB-PRACTECAL, and endTB trials). Although preclinical data on use of pretomanid in breastfeeding women and pregnant women suggest no harmful effects to the patient, human data are insufficient to recommend its use. This population is excluded from regimens recommended by WHO, including the four month drug sensitive TB regimen and the six month BPaL/M regimens. However, the inclusion of breastfeeding women and pregnant women in the BEAT Tuberculosis trial allowed for conditional recommendations for the six month BDLLfxC and nine month BLMZ, BLLfxCZ, and BDLLfxZ regimens, which are offered in preference to the individualised longer regimens. Recent estimations suggest annual global TB incidence includes 239 500 pregnant women (95% CI 216 300 to 262 800) and 97 600 postpartum women (90 100 to 105 200), highlighting the need to include these patients in future trial design."
+  },
+  {
+   "t": "h3",
+   "pl": "Osoby z HIV",
+   "en": "People with HIV"
+  },
+  {
+   "t": "p",
+   "pl": "Liczba nowych rozpoznań koinfekcji gruźlicy i HIV w ciągu ostatnich 20 lat znacznie spadła; zapadalność na świecie wynosi obecnie ok. 660 000 (95% CI 590 000 do 740 000). Koinfekcja HIV i gruźlicy nadal wiąże się jednak z nieproporcjonalnie większą śmiertelnością – umiera 24% tych pacjentów wobec 11% osób z samą gruźlicą. Decyzje terapeutyczne przy koinfekcji zależą od liczby limfocytów CD4 oraz rozpoczęcia i utrzymania skutecznego leczenia przeciwretrowirusowego. Trzeba uwzględnić interakcje między ryfamycynami a inhibitorami proteazy, między bedakiliną/delamanidem/klofazyminą a efawirenzem oraz możliwe – słabo zbadane – interakcje między lekami BDLLfxC a inhibitorami integrazy. Dorośli z HIV muszą mieć **CD4 > 100 komórek/mm³**, by kwalifikować się do schematów czteromiesięcznych. Dzieci z HIV i gruźlicą lekowrażliwą kwalifikują się do schematu czteromiesięcznego niezależnie od liczby CD4, ale przez pierwsze dwa miesiące schemat musi zawierać etambutol. Priorytety badań u dzieci z HIV wymagających leczenia gruźlicy to dostosowanie dawek przy przewidywanych interakcjach (co zrobiono dla ryfampicyny i dolutegrawiru) oraz długoterminowe wyniki leczenia krótszymi schematami. Ponadto badane są terapie ukierunkowane na gospodarza, które mogłyby wzmocnić odpowiedź immunologiczną przeciw HIV i gruźlicy bez szkodliwej immunosupresji.",
+   "en": "New diagnoses of TB/HIV co-infection have fallen markedly in the past 20 years, with global incidence currently around 660 000 (95% CI 590 000 to 740 000). However, co-infection of HIV and TB still accounts for disproportionately higher mortality, with 24% of these patients dying compared with 11% of people with TB alone. Treatment decisions for people with TB/HIV co-infection revolve around CD4 count and the initiation and maintenance of effective antiretroviral treatment. Considerations include interactions between rifamycins and protease inhibitors, bedaquiline/delamanid/clofazimine and efavirenz, and possibly between BDLLfxC agents and integrase inhibitors, which have not been extensively studied. Adults with HIV must have a CD4 count >100 cells/mm^3^ to be eligible for four month regimens. Children with HIV and drug sensitive TB are eligible for four month regimen irrespective of CD4 count, but ethambutol must be included in the regimen for the first two months. Research priorities for children with HIV requiring TB treatment include dosage adjustments in anticipated drug interactions (which has been done for rifampicin and dolutegravir) and long term outcomes in patients treated with shorter regimens. In addition, host directed treatments are being pursued that may enhance immune response against HIV and TB, without causing immune suppression which could be harmful to the patient."
+  },
+  {
+   "t": "h3",
+   "pl": "Gruźlica pozapłucna",
+   "en": "Extrapulmonary disease"
+  },
+  {
+   "t": "p",
+   "pl": "Gruźlica pozapłucna stanowi ok. 15% światowego obciążenia gruźlicą, ale często ma ciężki przebieg. WHO nadal zaleca dłuższe leczenie standardowe (**9–12 miesięcy**) w gruźlicy lekowrażliwej rozsianej, opon mózgowo-rdzeniowych lub kostno-stawowej. Pacjentów z gruźlicą pozapłucną nie włączano do badań ZeNix i TB-PRACTECAL, dlatego nie kwalifikują się oni do sześciomiesięcznych schematów doustnych w MDR/RR-TB i wymagają dłuższego, indywidualizowanego leczenia, które wiąże się z gorszymi wynikami. To ważny priorytet badawczy – trwają badania tych leków w gruźlicy pozapłucnej, w tym w zapaleniu opon i gruźlicy kostno-stawowej (NCT05040126, NCT07227779, NCT04021121, NCT06811012).",
+   "en": "Extrapulmonary cases represent around 15% of the global TB burden but are often clinically severe. WHO continue to recommend longer treatment duration (9-12 months) of standard therapy for drug sensitive, disseminated, meningeal, or osteoarticular TB. Patients with extrapulmonary TB were not included in the ZeNix and TB-PRACTECAL trials and are therefore are ineligible for the six month oral regimens in multidrug resistant/rifampicin resistant TB cases, requiring a longer individualised course which is associated with poor outcomes. This represents an important research priority and trials are currently underway to test these agents against extrapulmonary TB, including meningitis and osteoarticular disease (NCT05040126, NCT07227779, NCT04021121, NCT06811012)."
+  },
+  {
+   "t": "h",
+   "pl": "Wnioski",
+   "en": "Conclusion"
+  },
+  {
+   "t": "p",
+   "pl": "Po dekadach skromnego postępu w leczeniu gruźlicy nowe leki i ich połączenia coraz częściej wchodzą do badań klinicznych i je kończą. Niektóre wykazały już wystarczające bezpieczeństwo i skuteczność, by uzyskać poparcie WHO, a w pełni doustne schematy sześcio- i dziewięciomiesięczne mają poprawić wyniki leczenia gruźlicy lekoopornej. Potrzeba dalszych prac, by rozszerzyć kryteria tych nowych strategii na niedostatecznie objęte grupy pacjentów, skrócić całkowity czas leczenia i znaleźć bezpieczne leczenie wspomagające.",
+   "en": "After decades of modest progress in TB therapeutics, novel agents and drug combinations are increasingly entering and completing clinical trials. Some of these have already demonstrated sufficient safety and efficacy to merit WHO endorsement and all oral six month and nine month regimens are anticipated to improve patient outcomes in cases of drug resistant TB. Further work is needed to expand the criteria for these novel treatment strategies for underserved patient populations, to shorten total course duration, and to identify safe adjunctive treatments."
+  },
+  {
+   "t": "h3",
+   "pl": "Pytania na przyszłość",
+   "en": "Questions for future research"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Czy istnieją bezpieczne i skuteczne schematy czteromiesięczne dla dorosłych z gruźlicą?",
+    "Czy nowe strategie leczenia gruźlicy okażą się bezpieczne i skuteczne u dzieci poniżej 14 lat oraz u kobiet karmiących i w ciąży?",
+    "Czy schematy sześcio- i dziewięciomiesięczne można bezpiecznie stosować w gruźlicy pozapłucnej?",
+    "Jak długo działające leki we wstrzyknięciach mogłyby zmienić leczenie gruźlicy?",
+    "Czy terapie ukierunkowane na gospodarza zmniejszą zależność od leków przeciwprątkowych i skrócą leczenie?"
+   ],
+   "en": [
+    "Are four month regimens that are safe and efficacious in adults with tuberculosis available?",
+    "Can new strategies against tuberculosis be shown to be safe and efficacious in children younger than 14 years and in people who are breastfeeding or pregnant?",
+    "Can the six month and nine month regimens be given to people with extrapulmonary tuberculosis safely?",
+    "How could long acting injectable agents transform tuberculosis management?",
+    "Can host directed treatments reduce dependence on antimicrobials and shorten tuberculosis drug courses?"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Gruźlica: 1,25 mln zgonów (2023), ok. 10 mln zachorowań rocznie; ok. 10% przypadków w Wielkiej Brytanii z opornością na ≥ 1 lek pierwszego rzutu; 400 000 nowych MDR-TB rocznie na świecie.",
+  "Kategorie oporności (WHO): Hr-TB, RR-TB, MDR-TB (izoniazyd + ryfampicyna), pre-XDR-TB (ryfampicyna + fluorochinolon), XDR-TB (ryfampicyna + fluorochinolon + bedakilina lub linezolid).",
+  "Gruźlica lekowrażliwa (> 96% nowych przypadków): 2HRZE/4HR – wyleczenie > 85%; działania niepożądane stopnia 3–4 u do 10%. Schemat 4-miesięczny (ryfapentyna + izoniazyd + moksyfloksacyna + 2 mies. pirazynamidu, Study 31) – zalecenie warunkowe WHO.",
+  "Działania niepożądane: ryfampicyna – pomarańczowe płyny, indukcja CYP3A4; izoniazyd – hepatotoksyczność, neuropatia (B6); pirazynamid – uszkodzenie wątroby (do 10%), hiperurykemia/dna; etambutol – zapalenie nerwu wzrokowego (1–6%).",
+  "Gruźlica lekooporna: od 2022 r. 6-miesięczny BPaL (pre-XDR) / BPaLM (MDR/RR) dla > 14 lat (nie w ciąży); 9-miesięczne schematy doustne (też dzieci i ciąża) bez oporności na fluorochinolony; 18–20 mies. schematy indywidualne (grupy A–C).",
+  "Linezolid 600 mg/d zamiast 1200 mg/d – mniej mielosupresji i neuropatii przy zachowanej skuteczności (ZeNix).",
+  "Gruźlica pozapłucna: 9–12 miesięcy w postaci rozsianej, oponowej i kostno-stawowej; HIV: 24% zgonów vs 11% bez HIV; schemat 4-miesięczny tylko przy CD4 > 100/mm³."
+ ],
+ "practice": [
+  "Przed rozpoczęciem 2HRZE oznacz próby wątrobowe, kreatyninę, kwas moczowy i zbadaj wzrok (ostrość, barwy); kontroluj je w trakcie leczenia.",
+  "Ryfampicyna osłabia działanie wielu leków (antykoncepcja hormonalna, warfaryna, DOAC, steroidy, leki przeciwpadaczkowe, przeciwretrowirusowe) – przejrzyj listę leków i uprzedź o pomarańczowym moczu i łzach (soczewki kontaktowe).",
+  "U chorych z ryzykiem neuropatii dołącz pirydoksynę do izoniazydu.",
+  "Przy pogorszeniu wzroku lub zaburzeniach widzenia barw na etambutolu odstaw lek i skieruj pilnie do okulisty.",
+  "Każdą gruźlicę zbadaj na lekowrażliwość (testy molekularne na ryfampicynę) – od tego zależy wybór schematu."
+ ],
+ "safety": [
+  "Hepatotoksyczność (izoniazyd, ryfampicyna, pirazynamid): ryzyko rośnie z wiekiem, alkoholem i chorobą wątroby – przy żółtaczce lub dużym wzroście aminotransferaz wstrzymaj leki.",
+  "Bedakilina, delamanid, klofazymina, fluorochinolony wydłużają QTc – EKG i elektrolity (K, Mg, Ca).",
+  "Linezolid: mielosupresja, neuropatia obwodowa i nerwu wzrokowego – morfologia i badanie wzroku.",
+  "Aminoglikozydy: nefro- i ototoksyczność – monitoruj stężenia i czynność nerek."
+ ],
+ "quiz": [
+  {
+   "q": "Jak według WHO zdefiniowana jest gruźlica pre-XDR?",
+   "options": [
+    "oporność na izoniazyd i ryfampicynę",
+    "oporność na ryfampicynę i fluorochinolon",
+    "oporność na ryfampicynę, fluorochinolon i linezolid",
+    "oporność na izoniazyd i fluorochinolon"
+   ],
+   "correct": 1,
+   "explain": "Pre-XDR-TB to oporność na ryfampicynę i fluorochinolon; MDR-TB – na izoniazyd i ryfampicynę; XDR-TB – na ryfampicynę, fluorochinolon i co najmniej jeden lek grupy A (bedakilinę lub linezolid)."
+  },
+  {
+   "q": "Które działanie niepożądane jest typowe dla etambutolu?",
+   "options": [
+    "hiperurykemia i napad dny",
+    "pomarańczowe zabarwienie moczu i łez",
+    "zapalenie nerwu wzrokowego z zaburzeniem widzenia barw",
+    "neuropatia obwodowa wynikająca z niedoboru witaminy B6"
+   ],
+   "correct": 2,
+   "explain": "Etambutol powoduje zapalenie nerwu wzrokowego (1–6%, osłabienie ostrości wzroku i zaburzenia widzenia barw czerwonej i zielonej); hiperurykemia to pirazynamid, pomarańczowe płyny – ryfampicyna, neuropatia z niedoboru B6 – izoniazyd."
+  },
+  {
+   "q": "Jaki schemat WHO zaleca jako sześciomiesięczny schemat pierwszego wyboru w gruźlicy MDR/RR-TB?",
+   "options": [
+    "BPaLM",
+    "BDLC",
+    "BLMZ",
+    "HRZE"
+   ],
+   "correct": 0,
+   "explain": "W MDR/RR-TB schematem pierwszego wyboru jest bedakilina–pretomanid–linezolid z moksyfloksacyną (BPaLM), a w pre-XDR-TB – BPaL; BLMZ to zmodyfikowany schemat 9-miesięczny, BDLC – schemat przy oporności na fluorochinolony."
+  },
+  {
+   "q": "Jaka dawka linezolidu w schematach BPaL wiązała się z mniejszą liczbą działań niepożądanych przy zachowanej skuteczności?",
+   "options": [
+    "300 mg na dobę",
+    "1200 mg na dobę",
+    "600 mg dwa razy na dobę",
+    "600 mg na dobę"
+   ],
+   "correct": 3,
+   "explain": "W Nix-TB linezolid 1200 mg na dobę powodował działania hematologiczne i neurologiczne u 85% uczestników; w ZeNix zmniejszona dawka 600 mg na dobę dawała mniej działań niepożądanych przy 84–93% korzystnych wyników."
+  },
+  {
+   "q": "Jaki jest zalecany czas leczenia standardowego w gruźlicy lekowrażliwej opon mózgowo-rdzeniowych, rozsianej lub kostno-stawowej?",
+   "options": [
+    "4 miesiące",
+    "9–12 miesięcy",
+    "6 miesięcy",
+    "18–20 miesięcy"
+   ],
+   "correct": 1,
+   "explain": "WHO nadal zaleca dłuższe leczenie standardowe (9–12 miesięcy) w gruźlicy lekowrażliwej rozsianej, oponowej i kostno-stawowej; 6 miesięcy to standard w gruźlicy płuc, a 18–20 miesięcy – dłuższe schematy w gruźlicy lekoopornej."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Standardowe leczenie gruźlicy lekowrażliwej",
+   "back": "2HRZE/4HR: 2 miesiące ryfampicyna + izoniazyd + pirazynamid + etambutol, potem 4 miesiące ryfampicyna + izoniazyd. Wyleczenie > 85%."
+  },
+  {
+   "front": "Kategorie gruźlicy lekoopornej (WHO)",
+   "back": "Hr-TB (izoniazyd); RR-TB (ryfampicyna); MDR-TB (izoniazyd + ryfampicyna); pre-XDR-TB (ryfampicyna + fluorochinolon); XDR-TB (ryfampicyna + fluorochinolon + bedakilina lub linezolid)."
+  },
+  {
+   "front": "Ryfampicyna – mechanizm, działania niepożądane, interakcje",
+   "back": "Hamuje polimerazę RNA (gen rpoB). Pomarańczowe płyny ustrojowe, dolegliwości żołądkowe, hepatotoksyczność < 5%. Silny induktor CYP3A4 – słabsza antykoncepcja, leki przeciwzakrzepowe, steroidy, przeciwpadaczkowe, ARV."
+  },
+  {
+   "front": "Izoniazyd – działania niepożądane",
+   "back": "Hepatotoksyczność (do 2% w monoterapii; ryzyko ↑ przy wieku > 35 lat, alkoholu, chorobie wątroby), neuropatia obwodowa < 1% (antagonizm B6 – podaje się pirydoksynę). Inhibitor CYP2C19 i CYP3A4."
+  },
+  {
+   "front": "Pirazynamid i etambutol – działania niepożądane",
+   "back": "Pirazynamid: uszkodzenie wątroby do 10%, hiperurykemia i dna. Etambutol: zapalenie nerwu wzrokowego 1–6% (ostrość wzroku, widzenie barw czerwonej i zielonej), neuropatia obwodowa."
+  },
+  {
+   "front": "Schematy w pełni doustne w gruźlicy lekoopornej (WHO)",
+   "back": "6 mies.: BPaLM (MDR/RR-TB), BPaL (pre-XDR-TB) – wiek > 14 lat, nie w ciąży; BDLLfxC – każdy wiek i ciąża. 9 mies.: bedakilina + fluorochinolon + klofazymina + E + Z (+ H + etionamid) – bez oporności na fluorochinolony; też dzieci i ciąża."
+  },
+  {
+   "front": "Grupy leków w dłuższych schematach WHO",
+   "back": "A (wszystkie): lewofloksacyna/moksyfloksacyna, bedakilina, linezolid. B (1–2): klofazymina, cykloseryna/terizydon. C (uzupełnienie): etambutol, delamanid, pirazynamid, karbapenemy z klawulanianem, amikacyna, etionamid, PAS. Co najmniej 4 leki, 18–20 miesięcy."
+  },
+  {
+   "front": "Gruźlica i HIV",
+   "back": "Śmiertelność 24% vs 11% bez HIV. Interakcje ryfamycyn z inhibitorami proteazy oraz bedakiliny/delamanidu/klofazyminy z efawirenzem. Schemat 4-miesięczny u dorosłych z HIV tylko przy CD4 > 100/mm³."
+  }
+ ],
+ "gloss": {
+  "MDR-TB": "gruźlica wielolekooporna (izoniazyd + ryfampicyna)",
+  "XDR-TB": "gruźlica o rozszerzonej lekooporności",
+  "pre-XDR-TB": "gruźlica oporna na ryfampicynę i fluorochinolon",
+  "RR-TB": "gruźlica oporna na ryfampicynę",
+  "Hr-TB": "gruźlica oporna na izoniazyd",
+  "HRZE": "izoniazyd, ryfampicyna, pirazynamid, etambutol",
+  "BPaL": "bedakilina, pretomanid, linezolid",
+  "BPaLM": "bedakilina, pretomanid, linezolid, moksyfloksacyna",
+  "DprE1": "enzym syntezy ściany komórkowej prątka (cel nowych leków)",
+  "mTOR": "ssaczy cel rapamycyny (kinaza regulująca autofagię)",
+  "NNRTI": "nienukleozydowe inhibitory odwrotnej transkryptazy",
+  "PAS": "kwas p-aminosalicylowy",
+  "FEV₁": "natężona objętość wydechowa pierwszosekundowa"
+ }
+}
