@@ -1,0 +1,96 @@
+{
+ "text": "Martwicze zakażenia tkanek miękkich. Triada objawów to obrzęk, zaczerwienienie i ból niewspółmierny do zmian w badaniu przedmiotowym. Wynik w skali LRINEC co najmniej 8 punktów oznacza około 75-procentowe ryzyko zakażenia martwiczego, ale niski wynik go nie wyklucza. Tomografia komputerowa ma czułość 88,5 procent i swoistość 93,3 procent. Operacja w ciągu 6 godzin zmniejsza śmiertelność z 32 do 19 procent. U chorego niestabilnego podajemy piperacylinę z tazobaktamem 4,5 grama co 6 godzin, linezolid 600 miligramów co 12 godzin i klindamycynę.",
+ "chars": 4923,
+ "all": [
+  "pl-PL-Chirp3-HD-Achernar (FEMALE)",
+  "pl-PL-Chirp3-HD-Achird (MALE)",
+  "pl-PL-Chirp3-HD-Algenib (MALE)",
+  "pl-PL-Chirp3-HD-Algieba (MALE)",
+  "pl-PL-Chirp3-HD-Alnilam (MALE)",
+  "pl-PL-Chirp3-HD-Aoede (FEMALE)",
+  "pl-PL-Chirp3-HD-Autonoe (FEMALE)",
+  "pl-PL-Chirp3-HD-Callirrhoe (FEMALE)",
+  "pl-PL-Chirp3-HD-Charon (MALE)",
+  "pl-PL-Chirp3-HD-Despina (FEMALE)",
+  "pl-PL-Chirp3-HD-Enceladus (MALE)",
+  "pl-PL-Chirp3-HD-Erinome (FEMALE)",
+  "pl-PL-Chirp3-HD-Fenrir (MALE)",
+  "pl-PL-Chirp3-HD-Gacrux (FEMALE)",
+  "pl-PL-Chirp3-HD-Iapetus (MALE)",
+  "pl-PL-Chirp3-HD-Kore (FEMALE)",
+  "pl-PL-Chirp3-HD-Laomedeia (FEMALE)",
+  "pl-PL-Chirp3-HD-Leda (FEMALE)",
+  "pl-PL-Chirp3-HD-Orus (MALE)",
+  "pl-PL-Chirp3-HD-Puck (MALE)",
+  "pl-PL-Chirp3-HD-Pulcherrima (FEMALE)",
+  "pl-PL-Chirp3-HD-Rasalgethi (MALE)",
+  "pl-PL-Chirp3-HD-Sadachbia (MALE)",
+  "pl-PL-Chirp3-HD-Sadaltager (MALE)",
+  "pl-PL-Chirp3-HD-Schedar (MALE)",
+  "pl-PL-Chirp3-HD-Sulafat (FEMALE)",
+  "pl-PL-Chirp3-HD-Umbriel (MALE)",
+  "pl-PL-Chirp3-HD-Vindemiatrix (FEMALE)",
+  "pl-PL-Chirp3-HD-Zephyr (FEMALE)",
+  "pl-PL-Chirp3-HD-Zubenelgenubi (MALE)",
+  "pl-PL-Standard-F (FEMALE)",
+  "pl-PL-Standard-G (MALE)",
+  "pl-PL-Wavenet-F (FEMALE)",
+  "pl-PL-Wavenet-G (MALE)"
+ ],
+ "voices": [
+  {
+   "name": "pl-PL-Chirp3-HD-Aoede",
+   "kind": "Chirp 3 HD",
+   "gender": "FEMALE",
+   "file": "pl-PL-Chirp3-HD-Aoede.mp3"
+  },
+  {
+   "name": "pl-PL-Chirp3-HD-Charon",
+   "kind": "Chirp 3 HD",
+   "gender": "MALE",
+   "file": "pl-PL-Chirp3-HD-Charon.mp3"
+  },
+  {
+   "name": "pl-PL-Chirp3-HD-Kore",
+   "kind": "Chirp 3 HD",
+   "gender": "FEMALE",
+   "file": "pl-PL-Chirp3-HD-Kore.mp3"
+  },
+  {
+   "name": "pl-PL-Chirp3-HD-Leda",
+   "kind": "Chirp 3 HD",
+   "gender": "FEMALE",
+   "file": "pl-PL-Chirp3-HD-Leda.mp3"
+  },
+  {
+   "name": "pl-PL-Chirp3-HD-Orus",
+   "kind": "Chirp 3 HD",
+   "gender": "MALE",
+   "file": "pl-PL-Chirp3-HD-Orus.mp3"
+  },
+  {
+   "name": "pl-PL-Chirp3-HD-Puck",
+   "kind": "Chirp 3 HD",
+   "gender": "MALE",
+   "file": "pl-PL-Chirp3-HD-Puck.mp3"
+  },
+  {
+   "name": "pl-PL-Chirp3-HD-Zephyr",
+   "kind": "Chirp 3 HD",
+   "gender": "FEMALE",
+   "file": "pl-PL-Chirp3-HD-Zephyr.mp3"
+  },
+  {
+   "name": "pl-PL-Wavenet-F",
+   "kind": "WaveNet",
+   "gender": "FEMALE",
+   "file": "pl-PL-Wavenet-F.mp3"
+  },
+  {
+   "name": "pl-PL-Wavenet-G",
+   "kind": "WaveNet",
+   "gender": "MALE",
+   "file": "pl-PL-Wavenet-G.mp3"
+  }
+ ]
+}
