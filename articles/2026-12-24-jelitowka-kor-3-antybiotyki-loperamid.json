@@ -1,0 +1,446 @@
+{
+ "id": "2026-12-24-jelitowka-kor-3-antybiotyki-loperamid",
+ "date": "2026-12-24",
+ "kind": "podstawy",
+ "domain": "zakazne",
+ "extra": "jelitowka",
+ "minutes": 16,
+ "minutesFull": 16,
+ "long": false,
+ "lek": true,
+ "title": "Ostra biegunka infekcyjna u dorosłych – wytyczne koreańskie 2019, cz. 3/3: antybiotyki, loperamid i probiotyki",
+ "titleOrig": "Guideline for the Antibiotic Use in Acute Gastroenteritis (KQ3–KQ6)",
+ "why": "Najważniejsza praktycznie część: **kiedy dać antybiotyk w biegunce** (rzadko!), który (fluorochinolon czy **azytromycyna**), w jakiej dawce i jak długo, dlaczego **nie leczyć STEC** i zwykle salmonellozy niedurowej, a także kiedy wolno dać **loperamid** i czy probiotyki mają sens.",
+ "scope": {
+  "full": true,
+  "text": "Część 3 z 3 pełnego tłumaczenia (bez bibliografii): KQ3 – empiryczna antybiotykoterapia (tabela 5, algorytm z ryc. 2), KQ4 – leczenie celowane według patogenu (tabela 6), KQ5 – leki przeciwbiegunkowe, KQ6 – probiotyki."
+ },
+ "readerNotes": [
+  "**Polska a Korea:** to wytyczne koreańskie – dane o patogenach i oporności dotyczą Korei. W Polsce wciąż dominują wirusy (noro- i rotawirusy), z bakterii _Salmonella_ i _Campylobacter_; oporność _Campylobacter_ na fluorochinolony jest w Europie (także w Polsce) bardzo duża, dlatego w razie potrzeby antybiotyku lekiem pierwszego wyboru jest zwykle **azytromycyna**. Ogólna zasada jest ta sama: większość biegunek leczy się nawodnieniem, bez antybiotyku.",
+  "**Siła zaleceń „niska”:** w kilku miejscach oryginał podaje siłę zalecenia „Low” – w przyjętej skali są tylko „silne” i „słabe”; to prawdopodobnie pomyłka (chodzi o zalecenie słabe). Zaznaczono to w tekście.",
+  "**Fluorochinolony w UE:** od 2019 r. EMA ograniczyła fluorochinolony w łagodnych zakażeniach z powodu działań niepożądanych (ścięgna, nerwy, aorta). W Europie w biegunce częściej wybiera się azytromycynę. Oryginał pisze o „zapaleniu i zerwaniu więzadeł” – chodzi o **ścięgna**.",
+  "**Ryfaksymina:** w Polsce zarejestrowana głównie w biegunce podróżnych i encefalopatii wątrobowej; nie działa na bakterie inwazyjne.",
+  "**Zasadowy salicylan bizmutu:** w Polsce praktycznie niedostępny w aptekach; racekadotryl jest dostępny.",
+  "**Loperamid u dzieci:** wytyczne piszą „poniżej 18. roku życia”; w Polsce dolna granica wieku zależy od preparatu (sprawdź ChPL), a wytyczne pediatryczne (ESPGHAN) loperamidu u dzieci nie zalecają.",
+  "**Probiotyki:** wymieniony przegląd Cochrane (63 badania) później zaktualizowano (2020) – nowsza wersja nie potwierdziła wyraźnego skrócenia biegunki. Dane u dorosłych są słabe."
+ ],
+ "source": {
+  "authors": "Youn Jeong Kim, Ki Ho Park, Dong Ah Park, Joonhong Park, Byoung Wook Bang, Seung Soon Lee, Eun Jung Lee, Hyo Jin Lee, Sung Kwan Hong, Yang Ree Kim",
+  "journal": "Infection & Chemotherapy",
+  "year": 2019,
+  "doi": "10.3947/ic.2019.51.2.217",
+  "pmid": "31271003",
+  "pmcid": "PMC6609748",
+  "citation": "Kim YJ, Park KH, Park DA, et al. Guideline for the Antibiotic Use in Acute Gastroenteritis. Infect Chemother. 2019;51(2):217-243."
+ },
+ "license": {
+  "name": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "changes": "Tłumaczenie na język polski (część 3 z 3); pominięte bibliografia i numery odnośników; zalecenia z ramek graficznych przepisano jako listy (tabela zbiorcza zaleceń podana raz – przy pytaniach); ryciny opisane słownie; dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "KQ3. Kiedy stosować empiryczną antybiotykoterapię w ostrej biegunce infekcyjnej i jakie antybiotyki wybrać?",
+   "en": "KQ3. What are indications for empirical antibiotic therapy for acute infectious diarrhea and which antibiotics should be used?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenia:**"
+  },
+  {
+   "t": "ol",
+   "pl": [
+    "Na ogół **nie zaleca się antybiotyków** w większości przypadków ostrej biegunki wodnistej. _(zalecenie silne, jakość danych: niska)_",
+    "Empiryczną antybiotykoterapię można rozważyć: ① przy stolcu z krwią lub śluzem i gorączce albo objawach czerwonki (częste, skąpe stolce z krwią, gorączka, kurczowy ból brzucha i parcie na stolec) _(zalecenie słabe, opinia ekspertów)_ oraz ② w biegunce podróżnych z wysoką gorączką powyżej 38,5°C lub objawami posocznicy _(siła zalecenia w oryginale „niska”, jakość danych: niska)_.",
+    "Antybiotykoterapia jest zalecana u chorych z upośledzoną odpornością i biegunką krwistą. _(zalecenie silne, jakość danych: niska)_",
+    "W empirycznej antybiotykoterapii stosuj **fluorochinolon lub azytromycynę**, biorąc pod uwagę występowanie i wrażliwość patogenów w danej społeczności lub w rejonie, do którego pacjent podróżował. _(zalecenie silne, jakość danych: wysoka)_",
+    "Ryfaksyminę można stosować w podejrzeniu zakażenia bakteriami nieinwazyjnymi, bez biegunki krwistej. _(siła zalecenia w oryginale „niska”, jakość danych: niska)_",
+    "Nie zaleca się antybiotyków u chorych z podejrzeniem zakażenia STEC. _(zalecenie silne, jakość danych: umiarkowana)_"
+   ],
+   "en": [
+    "In general, antibiotic treatment is not recommended for most cases of acute watery diarrhea. (Strong; Low)",
+    "Empirical antibiotic therapy can be considered in the following cases: ① If bloody or mucoid stool and fever, or Shigellosis symptoms (frequent scant bloody stools, fever, cramping abdominal pain, and tenesmus) are present and ② in traveler's diarrhea accompanied by high fever above 38.5°C or septic findings. (① Weak; Expert opinion. ② Low; Low)",
+    "Antibiotic treatment is recommended for immune-suppressed patients with bloody diarrhea. (Strong; Low)",
+    "For empirical antibiotic therapy, use fluoroquinolone antibiotics or azithromycin upon consideration of the distribution and antibiotic sensitivity of pathogens in local communities or areas where the patient traveled. (Strong; High)",
+    "Rifaximin may be used for suspected infection with non-invasive bacteria without bloody diarrhea. (Low; Low)",
+    "The use of antibiotics is not recommended for patients with suspected STEC infection. (Strong; Moderate)"
+   ]
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 5. Antybiotyki w empirycznym leczeniu ostrej biegunki infekcyjnej",
+   "head": [
+    "Antybiotyk",
+    "Dawka",
+    "Czas leczenia"
+   ],
+   "rows": [
+    [
+     "Cyprofloksacyna",
+     "500 mg p.o. dwa razy na dobę lub",
+     "3 dni"
+    ],
+    [
+     "",
+     "500 mg p.o. raz na dobę",
+     "3 dni"
+    ],
+    [
+     "",
+     "750 mg p.o.",
+     "dawka jednorazowa"
+    ],
+    [
+     "Lewofloksacyna",
+     "500 mg p.o.",
+     "3 dni"
+    ],
+    [
+     "Azytromycyna",
+     "500 mg p.o.",
+     "3 dni"
+    ],
+    [
+     "",
+     "1000 mg p.o.",
+     "dawka jednorazowa"
+    ],
+    [
+     "Ryfaksymina",
+     "200 mg p.o. trzy razy na dobę",
+     "3 dni"
+    ]
+   ],
+   "note": "p.o. – doustnie (łac. _per os_)."
+  },
+  {
+   "t": "p",
+   "pl": "Ostra biegunka wodnista ma często przyczynę wirusową (norowirusy, rotawirusy i adenowirusy). Nawet gdy przyczyna jest bakteryjna, objawy często ustępują samoistnie bez leczenia, a leczenie niekoniecznie skraca czas ich trwania. Biorąc pod uwagę działania niepożądane i koszt antybiotyków oraz oporność, antybiotykoterapia nie daje dużych korzyści. Dlatego nie zaleca się antybiotyków poza szczególnymi sytuacjami, np. u chorych z upośledzoną odpornością. Biegunkę można podzielić na łagodną, umiarkowaną i ciężką. **Łagodna** to biegunka znośna – do trzech luźnych stolców dziennie; pacjent może podróżować i wykonywać inne czynności zgodnie z planem. **Umiarkowana** to cztery lub więcej stolców dziennie; biegunka zakłóca podróż lub inne plany. **Ciężka** to sześć lub więcej stolców dziennie; biegunka zakłóca codzienne czynności i uniemożliwia zaplanowane podróże i inne czynności. **Każda biegunka krwista jest uznawana za ciężką.** Empiryczna antybiotykoterapia w umiarkowanej biegunce podróżnych skracała biegunkę średnio o 1,5 dnia, a w ciężkiej – o 16–30 godzin.",
+   "en": "Acute watery diarrhea is often viral in etiology (norovirus, rotavirus, and adenovirus). Even when bacterial in etiology, the symptoms often improve spontaneously without treatment, and treatment does not necessarily shorten the duration of symptoms. Considering the side effects and cost of antibiotics as well as antibiotic resistance, antibiotic treatment does not offer much benefit. Therefore, antibiotic treatment is not recommended with the exception of special cases, including immune-suppressed patients. Diarrhea can be classified as mild, moderate, and severe. Mild diarrhea is defined as bearable and is characterized by three or less loose bowel movements per day; patients can still travel or engage in other activities as scheduled. Moderate diarrhea is characterized by four or more bowel movements per day, and patients travel or activity plans are interfered by diarrhea. Severe diarrhea is defined as six or more bowel movements per day, and it interferes with daily activities and prevents planned trips or other activities. All bloody diarrhea is defined as severe. When empirical antibiotic therapy was used for moderate traveler's diarrhea, the treatment was found to decrease the duration of diarrhea by 1.5 days on average, and by 16 - 30 hours for severe traveler's diarrhea."
+  },
+  {
+   "t": "p",
+   "pl": "Najczęstsze bakterie wywołujące ostrą biegunkę krwistą to _Salmonella_, _Campylobacter_, _Shigella_ i STEC. Liczne badania z randomizacją wykazały, że empiryczna antybiotykoterapia u tych chorych skraca objawy o 1 dzień w porównaniu z placebo. Antybiotyk wydłuża jednak czas wydalania _Salmonella_, a może też prowadzić do wydalania _Campylobacter_ opornych na fluorochinolony. Dlatego – rozważając korzyści i ryzyko – empirycznej antybiotykoterapii nie zaleca się u większości chorych, poza chorymi z upośledzoną odpornością i ciężkimi zakażeniami. Choć nie znaleziono danych, że antybiotyk wyraźnie pomaga, wytyczne – uwzględniając koreańskie warunki kliniczne i opinię ekspertów – formułują zalecenie: antybiotyk można rozważyć przy stolcu z krwią lub śluzem i gorączce albo objawach czerwonki (częste, skąpe stolce z krwią, gorączka, kurczowy ból brzucha i parcie na stolec) oraz w biegunce podróżnych z wysoką gorączką powyżej 38,5°C lub objawami posocznicy (ryc. 2).",
+   "en": "Salmonella, Campylobacter, Shigella, and STEC are the most common pathogenic bacteria causing acute bloody diarrhea. Multiple randomized controlled studies demonstrated that empirical antibiotic therapy in these patients lead to 1-day reduction in the duration of symptoms compared to placebo treatment. However, antibiotic treatment increases the time for excretion of Salmonella, and can also cause the excretion of fluoroquinolone-resistant Campylobacter. Therefore, considering the benefits and risks of treatment, empirical antibiotic therapy is not recommended for most patients except immune-suppressed patients and those with severe infections. Although no evidence supporting that antibiotic use is clearly beneficial could be found, this guideline considered clinical environment in South Korea as well as expert opinions for the following recommendation: antibiotic use can be considered if bloody or mucoid stool and fever, or Shigellosis symptoms (frequent scant bloody diarrhea fever, cramping abdominal pain, and tenesmus) are present and in traveler's diarrhea accompanied by high fever above 38.5°C or septic findings (Fig. 2)."
+  },
+  {
+   "t": "p",
+   "pl": "**Rycina 2** (opis słowny). Algorytm postępowania w biegunce infekcyjnej. Punkt wyjścia: trzy lub więcej luźnych, wodnistych stolców dziennie + nudności, wymioty, ból brzucha. Przy podejrzeniu przyczyny nieinfekcyjnej – diagnostyka i leczenie zależnie od przyczyny. Przy podejrzeniu przyczyny infekcyjnej: (1) **stolec z krwią lub śluzem + gorączka albo objawy czerwonki** → badania kału (konwencjonalne ± panelowe wielopatogenowe badanie molekularne) + rozważ empiryczną antybiotykoterapię; (2) **biegunka wodnista** – zależnie od wywiadu podróży: bez podróży – ciężka → badania kału + rozważ empiryczny antybiotyk; łagodna–umiarkowana → rozważ badania kału, leczenie objawowe; po podróży – temperatura ciała < 38,5°C → rozważ badania kału, leczenie objawowe; temperatura ≥ 38,5°C lub objawy posocznicy → badania kału + rozważ empiryczny antybiotyk. Definicje: łagodna – biegunka znośna, pacjent może podróżować i wykonywać inne czynności zgodnie z planem; umiarkowana – biegunka zakłóca zaplanowane podróże lub inne czynności; ciężka – biegunka zakłóca codzienne czynności i uniemożliwia zaplanowane podróże lub inne czynności.",
+   "en": "Figure 2 Algorithm for treatment of infectious diarrhea. - Mild: Diarrhea is bearable, and the patient is capable of travelling or other activities as planned. - Moderate: Diarrhea interferes planned travels or other activities. - Severe: Diarrhea interferes with daily activities and prevents planned travels or other activities."
+  },
+  {
+   "t": "p",
+   "pl": "Wybierając antybiotyk do empirycznego leczenia ostrej biegunki infekcyjnej, trzeba uwzględnić występowanie i wrażliwość patogenów w danej społeczności lub w rejonie, do którego pacjent podróżował. Fluorochinolony, w tym cyprofloksacyna i lewofloksacyna, były zalecane jako leczenie pierwszego rzutu, ale oporność na nie ostatnio wzrosła. Ponadto fluorochinolony niosą ryzyko poważnych działań niepożądanych, takich jak zapalenie i zerwanie ścięgien (w oryginale: „więzadeł”), neuropatia obwodowa i działania niepożądane ze strony ośrodkowego układu nerwowego, dlatego wymagają ostrożności.",
+   "en": "Selection of antibiotics for empirical antibiotic therapy of acute infectious diarrhea should consider the distribution and antibiotic sensitivity of pathogens in local communities or areas where the patient traveled. Although fluoroquinolone antibiotics, including ciprofloxacin and levofloxacin, have been recommended for first-line therapy, resistance against these antibiotics has increased recently. Moreover, fluoroquinolone antibiotics have risks of serious side effects, such as ligament inflammation, ligament rupture, peripheral neuropathy, and central nervous system side effects, and thus require caution."
+  },
+  {
+   "t": "p",
+   "pl": "W niektórych rejonach z powodu narastającej oporności _Campylobacter_ na fluorochinolony zaleca się makrolidy, np. azytromycynę. W Europie w 2012 r. zakażenia _Campylobacter_ były trzy razy częstsze niż zakażenia _Salmonella_ niedurowymi, a oporność _Campylobacter_ na cyprofloksacynę sięgała w niektórych krajach europejskich 44%. Dużą oporność _Campylobacter_ na fluorochinolony opisano też w Meksyku (56%) i Tajlandii (> 92%). W związku z tym w rejonach, gdzie _Campylobacter_ jest częsty i silnie oporny na fluorochinolony, w empirycznej antybiotykoterapii można rozważyć makrolidy, w tym azytromycynę.",
+   "en": "In some areas, macrolides, such as azithromycin, is recommended due to increased resistance of Campylobacter to fluoroquinolone. In Europe in 2012, Campylobacter infections were three times more common than nontyphoidal Salmonella infections, and ciprofloxacin resistance of Campylobacter was reported to be as high as 44% in some European countries. Fluoroquinolone resistance of Campylobacter has also been reported to be high in Mexico (56%) and Thailand (>92%). Considering these, macrolides including azithromycin may be considered for empirical antibiotic therapy in areas where Campylobacter is common and has high resistance to fluoroquinolone."
+  },
+  {
+   "t": "p",
+   "pl": "Według analizy KCDC 3526 izolatów od chorych z biegunką infekcyjną w 2014 r. _Salmonella_ stanowiły 13,5%, a _Campylobacter_ 6,1%. Według doniesienia z jednego ośrodka 29% (63/218) szczepów _Campylobacter_ było opornych na fluorochinolony. Dlatego w biegunce infekcyjnej w Korei należy uwzględniać udział _Campylobacter_ i narastającą oporność na fluorochinolony oraz rozważać makrolidy, np. azytromycynę.",
+   "en": "According to the KCDC's analysis of 3,526 samples isolated from infectious diarrhea patients in 2014, Salmonella species accounted for 13.5%, and Campylobacter species accounted for 6.1%. Moreover, 29% (63/218) of Campylobacter have been reported to be resistant to fluoroquinolones although this report was made from a single institution. Therefore, the percentage of Campylobacter and increase in fluoroquinolone resistance should be considered in infectious diarrhea in South Korea, and the use of macrolides, such as azithromycin, should also be considered."
+  },
+  {
+   "t": "p",
+   "pl": "Ryfaksymina jest niewchłanialną pochodną ryfamycyny, więc jest stosunkowo bezpieczna. W badaniu z randomizacją skracała objawy w porównaniu z placebo, a jej skuteczność była porównywalna z fluorochinolonami. Ryfaksymina jest często skuteczna wobec _E. coli_, a mniej wobec bakterii inwazyjnych, takich jak _Campylobacter_, _Salmonella_ i _Shigella_. Problemem jest zwłaszcza oporność _Campylobacter_. Dlatego ryfaksyminy nie zaleca się w rejonach, gdzie częste są bakterie inwazyjne, ani u chorych z podejrzeniem zakażenia bakteriami inwazyjnymi (biegunka krwista).",
+   "en": "Since rifaximin is a non-absorbable rifamycin derivative, it is relatively safe. It shortened the duration of symptoms compared to placebo in a randomized controlled trial, and its effects were comparable to those of fluoroquinolones. Rifaximin is often effective against E. coli and less effective against invasive bacteria, such as Campylobacter, Salmonella, and Shigella. In particular, resistance is an issue in Campylobacter. Therefore, rifaximin is not recommended in areas where invasive bacteria are common or in patients with suspected infection with invasive bacteria (bloody diarrhea)."
+  },
+  {
+   "t": "p",
+   "pl": "W modelach zwierzęcych i modelach _in vitro_ zakażenia STEC fluorochinolony i trimetoprim-sulfametoksazol (TMP/SMX, kotrimoksazol) wiązały się ze zwiększonym wydzielaniem toksyny Shiga, natomiast fosfomycyna, azytromycyna i ryfaksymina nie zwiększały jej uwalniania. Nowe metaanalizy u chorych zakażonych STEC nie wykazały istotnego związku stosowania antybiotyków z zespołem hemolityczno-mocznicowym. Gdy jednak analizę powtórzono tylko dla badań o małym ryzyku błędu systematycznego i z właściwą definicją zespołu hemolityczno-mocznicowego, ryzyko tego zespołu przy stosowaniu antybiotyków **podwajało się**. Dlatego nie zaleca się antybiotyków u chorych z podejrzeniem lub potwierdzeniem zakażenia STEC.",
+   "en": "In studies employing animal models and in vitro models of STEC infection, fluoroquinolone and trimethoprim-sulfamethoxazole (TMP/SMX) antibiotics were associated with increased secretion of Shiga toxin, but fosfomycin, azithromycin, and rifaximin did not increase the excretion of Shiga toxin. Recent meta-analyses of STEC patients did not show a significant correlation between antibiotic use and hemolytic uremic syndrome. However, when the analysis was repeated only on studies with low risk of bias and appropriate definition of the hemolytic uremic syndrome, the risk of hemolytic uremic syndrome doubled when antibiotics were used. Therefore, the use of antibiotics is not recommended for patients with suspected or confirmed STEC infections."
+  },
+  {
+   "t": "p",
+   "pl": "W empirycznej antybiotykoterapii większości niepowikłanych przypadków zaleca się dawkę jednorazową lub schemat trzydniowy. W jednym badaniu w nieżycie żołądkowo-jelitowym wywołanym przez _Shigella dysenteriae_ schemat pięciodniowy był jednak skuteczniejszy niż dawka jednorazowa lub schemat trzydniowy.",
+   "en": "For empirical antibiotic therapy, single administration or three-day regimen is recommended for most uncomplicated cases. However, a previous study suggested that five-day regimen, rather than single administration or three-day regimen, is more effective in gastroenteritis caused by Shigella dysenteriae."
+  },
+  {
+   "t": "h",
+   "pl": "KQ4. Jak zmodyfikować antybiotykoterapię, gdy ustalono bakterię wywołującą ostrą biegunkę infekcyjną?",
+   "en": "KQ4. How should antibiotics be modified when the bacterial strain causing acute infectious diarrhea is identified?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenia:**"
+  },
+  {
+   "t": "ol",
+   "pl": [
+    "Gdy znana jest bakteria i jej wrażliwość na antybiotyki, należy odpowiednio zmodyfikować leczenie. _(zalecenie silne, jakość danych: wysoka)_",
+    "W biegunce wywołanej przez _Campylobacter_ zaleca się **azytromycynę**. _(zalecenie silne, jakość danych: wysoka)_",
+    "W salmonellozie niedurowej **nie zaleca się antybiotyków**, z wyjątkiem niemowląt poniżej 3. miesiąca życia, chorych po 50. roku życia z podejrzeniem miażdżycy, chorych z upośledzoną odpornością, z wadami zastawek serca i z istotnymi chorobami stawów. _(zalecenie słabe, jakość danych: niska)_",
+    "W szigelozie zaleca się azytromycynę, cyprofloksacynę lub ceftriakson. _(zalecenie silne, jakość danych: wysoka)_",
+    "W zakażeniu _Vibrio cholerae_ zaleca się **doksycyklinę**; można też stosować cyprofloksacynę, azytromycynę i ceftriakson. _(zalecenie silne, jakość danych: wysoka)_"
+   ],
+   "en": [
+    "When the bacteria and antimicrobial susceptibility results are identified, antibiotics should be modified accordingly. (Strong; High)",
+    "For infectious diarrhea caused by Campylobacter, the use of azithromycin is recommended. (Strong; High)",
+    "For nontyphoidal salmonellosis, antibiotic treatment is not recommended with the exception of infants less than 3 months of age, patients over 50 with suspected atherosclerosis, immune-suppressed patients, patients with valvulopathy, and patients with significant joint diseases. (Weak; Low)",
+    "Azithromycin, ciprofloxacin, or ceftriaxone is recommended for shigellosis. (Strong; High)",
+    "Doxycycline is recommended for Vibrio cholerae infections, and ciprofloxacin, azithromycin, and ceftriaxone may also be used. (Strong; High)"
+   ]
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 6. Antybiotyki zalecane zależnie od patogenu",
+   "head": [
+    "Patogen",
+    "Antybiotyki pierwszego rzutu",
+    "Antybiotyki drugiego rzutu"
+   ],
+   "rows": [
+    [
+     "_Campylobacter_",
+     "azytromycyna",
+     "cyprofloksacyna (b)"
+    ],
+    [
+     "_Salmonella_ niedurowe",
+     "zwykle niewskazane (a)",
+     "–"
+    ],
+    [
+     "_Salmonella enterica_ Typhi lub Paratyphi",
+     "ceftriakson lub cyprofloksacyna",
+     "ampicylina (b), TMP/SMX (b) lub azytromycyna"
+    ],
+    [
+     "_Shigella_",
+     "azytromycyna, cyprofloksacyna (b) lub ceftriakson",
+     "TMP/SMX (b) lub ampicylina (b)"
+    ],
+    [
+     "_Vibrio cholerae_",
+     "doksycyklina",
+     "cyprofloksacyna, azytromycyna lub ceftriakson"
+    ],
+    [
+     "_Vibrio_ inne niż cholery",
+     "postać nieinwazyjna: zwykle niewskazane; postać inwazyjna: ceftriakson + doksycyklina",
+     "postać nieinwazyjna: zwykle niewskazane; postać inwazyjna: TMP/SMX + aminoglikozyd"
+    ]
+   ],
+   "note": "(a) przy ryzyku zakażenia inwazyjnego można stosować ceftriakson, cyprofloksacynę, TMP/SMX lub amoksycylinę. (b) w Korei duże ryzyko oporności; stosować na podstawie antybiogramu, ostrożnie, gdy wrażliwość nie jest znana (np. jest tylko dodatni wynik PCR). TMP/SMX – trimetoprim-sulfametoksazol (kotrimoksazol); „–” – brak danych (w oryginale NA)."
+  },
+  {
+   "t": "p",
+   "pl": "Choć liczne badania z randomizacją wykazały istotne skrócenie objawów nieżytu żołądkowo-jelitowego wywołanego przez _Campylobacter_ dzięki antybiotykom, efekt nie był duży. W metaanalizie fluorochinolon lub makrolid skracał objawy o 1,32 dnia. W biegunce u żołnierzy amerykańskich stacjonujących w Tajlandii azytromycyna skuteczniej niż cyprofloksacyna zmniejszała wydalanie bakterii; wiązało się to prawdopodobnie z częstym występowaniem _Campylobacter_ i opornością na fluorochinolony w tym rejonie. Ponieważ w salmonellozie niedurowej antybiotyk zwiększa częstość nawrotów i wydłuża wydalanie bakterii, w większości przypadków nie jest zalecany. W badaniu z randomizacją u dzieci z zapaleniem jelit wywołanym przez _Salmonella_ nawrót bakteriologiczny wystąpił w 53% przypadków leczonych ampicyliną lub amoksycyliną, a w grupie placebo nie było nawrotów. Ponadto 38% chorych z nawrotem bakteriologicznym miało nawrót objawowy. Wynika to prawdopodobnie z uszkodzenia flory jelitowej przez antybiotyk. W metaanalizie 12 badań z 767 chorymi antybiotykoterapia nie dawała istotnej korzyści w zakresie poprawy i czasu trwania objawów u dorosłych, poza tym zdrowych chorych z salmonellozą niedurową. Antybiotyki można stosować, gdy ryzyko bakteriemii lub powikłań zakażenia przewodu pokarmowego jest duże. Gdy KCDC przeanalizowało 219 szczepów _Salmonella_ niedurowych wyizolowanych klinicznie w latach 2006–2008, oporność na ampicylinę, kwas nalidyksowy, cyprofloksacynę i TMP/SMX wynosiła odpowiednio 49%, 50%, < 1% i 8%. W szigelozie zaleca się azytromycynę, cyprofloksacynę lub ceftriakson. TMP/SMX lub ampicylinę można stosować, gdy wyizolowana bakteria jest wrażliwa, ale w badaniu koreańskim opisano dużą oporność. W 67 szczepach _Shigella sonnei_ wyizolowanych w prowincji Jeollanam-do w latach 1999–2000 oporność na trimetoprim, sulfonamid, kwas nalidyksowy i ampicylinę wynosiła odpowiednio 100%, 99%, 70% i 49%, a nie stwierdzono oporności na cefotaksym ani cyprofloksacynę.",
+   "en": "Although multiple randomized controlled trials showed significant decreases in the duration of symptoms of Campylobacter gastroenteritis with antibiotic treatment, the degree of significance was not great. A meta-analysis showed that treatment with fluoroquinolone or macrolide shortened the duration of symptoms by 1.32 days. Azithromycin was more effective in decreasing the excretion of bacteria than ciprofloxacin in diarrhea observed in American soldiers deployed to Thailand; this finding seems to have been related to the high Campylobacter prevalence and fluoroquinolone resistance in the area. Since antibiotic use increases recurrence and prolongs bacterial excretion in nontyphoidal salmonellosis, it is not recommended in most cases. According to a randomized controlled trial on pediatric patients with Salmonella enteritis, bacteriological recurrence was observed in 53% of cases treated with ampicillin or amoxicillin, but no recurrence was found in the placebo control group. Moreover, 38% of patients with bacteriological recurrence had symptomatic recurrence. This seems to be because antibiotic treatment in this population of patients damages the gut flora. In a meta-analysis on 767 patients in 12 studies, antibiotic treatment did not yield significant benefit in symptomatic improvement and duration in adult nontyphoidal salmonellosis patients who were otherwise healthy. In cases where there is a high risk of bacteremia or high risks of complications from gastrointestinal infection, antibiotics may be used. When the KCDC analyzed 219 bacterial strains of nontyphoidal Salmonella clinically isolated between 2006 and 2008, the resistance to ampicillin, nalidixic acid, ciprofloxacin, and TMP/SMX was 49%, 50%, <1%, and 8%, respectively. The use of azithromycin, ciprofloxacin, or ceftriaxone is recommended for shigellosis. Although TMP/SMX or ampicillin may be used when isolated bacteria are sensitive, a Korean study reported a high resistance rate. In 67 strains of Shigella sonnei isolated in Jeollanam-do in 1999 - 2000, the resistance to trimethoprim, sulfonamide, nalidixic acid, and ampicillin was 100%, 99%, 70%, and 49%, respectively, but no resistance to cefotaxime or ciprofloxacin was observed."
+  },
+  {
+   "t": "h",
+   "pl": "KQ5. Czy leki przeciwbiegunkowe skracają objawy ostrej biegunki infekcyjnej?",
+   "en": "KQ5. Do anti-diarrheal agents decrease the duration of symptoms in acute infectious diarrhea?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenia:**"
+  },
+  {
+   "t": "ol",
+   "pl": [
+    "Zasadowy salicylan bizmutu łagodzi objawy, zmniejszając ilość stolców w łagodnej lub umiarkowanej ostrej biegunce. _(zalecenie silne, jakość danych: wysoka)_",
+    "**Loperamid** pomaga skrócić objawy ostrej biegunki wodnistej u dorosłych poza tym zdrowych. _(zalecenie słabe, jakość danych: umiarkowana)_",
+    "Loperamidu nie należy stosować u dzieci poniżej 18. roku życia. _(zalecenie silne, jakość danych: umiarkowana)_",
+    "Należy unikać loperamidu, gdy możliwy jest megacolon toxicum lub utrzymuje się gorączka. _(zalecenie silne, jakość danych: niska)_",
+    "Loperamid razem z właściwym antybiotykiem może łagodzić objawy biegunki podróżnych. _(zalecenie silne, jakość danych: umiarkowana)_"
+   ],
+   "en": [
+    "Bismuth subsalicylates provide symptomatic improvement by regulating the amount of stool in mild or moderate acute diarrhea. (Strong; High)",
+    "Loperamide is helpful in shortening the duration of symptoms of acute watery diarrhea in otherwise healthy adults. (Weak; Moderate)",
+    "Loperamide should not be used for children below the age of 18. (Strong; Moderate)",
+    "Loperamide should be avoided when there is a possibility of toxic megacolon or when fever continues. (Strong; Low)",
+    "Loperamide may improve symptoms in traveler's diarrhea with appropriate antibiotic treatment. (Strong; Moderate)"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Leki przeciwbiegunkowe obejmują leki hamujące perystaltykę jelit, adsorbenty i leki hamujące wydzielanie jelitowe. Leki hamujące wydzielanie lub perystaltykę mogą pomóc zmniejszyć częstość lub skrócić biegunkę, łagodząc objawy u chorych z umiarkowanymi objawami ostrej biegunki infekcyjnej.",
+   "en": "Antidiarrheal agents include intestinal motility inhibitors, adsorbents, and intestinal secretion inhibitors. Intestinal secretion or motility inhibitors may be helpful in decreasing the frequency or duration of diarrhea for symptomatic improvement of acute infectious diarrhea patients with moderate symptoms."
+  },
+  {
+   "t": "p",
+   "pl": "Zasadowy salicylan bizmutu, lek hamujący wydzielanie jelitowe, zmniejsza częstość stolców i łagodzi nudności i ból brzucha w ciągu 24 godzin od rozpoczęcia leczenia ostrej biegunki. Skutecznie łagodzi objawy biegunki podróżnych i szczególnie pomaga zapobiegać objawom zapalenia jelit wywołanego przez ETEC. W Korei dla chorych z ostrą biegunką dostępne są preparaty złożone z azotanem bizmutu. Racekadotryl to swoisty inhibitor enkefalinazy – lek hamujący wydzielanie, który zmniejsza biegunkę bez wpływu na perystaltykę jelit. Jest skuteczny w biegunce u dzieci, a w ostrej biegunce u dorosłych działał podobnie jak loperamid.",
+   "en": "Bismuth subsalicylates, which are intestinal secretion inhibitors, decrease the frequency of diarrhea and improve nausea and abdominal pain within 24 hours of treatment in acute diarrhea patients. They are effective in improving the symptoms of traveler's diarrhea and are particularly helpful in preventing symptoms in ETEC enteritis. Coformulations with bismuth subnitrate are available in Korea for acute diarrhea patients. Racecadotril is an enkephalinase-specific inhibitor, which is a secretion inhibitor that decreases diarrhea without influence on intestinal motility. It is effective in diarrhea in pediatric patients and had similar effects as loperamide in acute diarrhea in adults."
+  },
+  {
+   "t": "p",
+   "pl": "Loperamid hamuje perystaltykę jelit, spowalniając przesuwanie treści jelitowej i sprzyjając wchłanianiu, co zmniejsza biegunkę. Hamuje też wydzielanie błony śluzowej jelita, co również zmniejsza biegunkę. U dorosłych poza tym zdrowych skraca biegunkę o 1 dzień oraz zmniejsza ilość i częstość wodnistych stolców. Metaanalizy wykazały, że działania niepożądane przeważają nad korzyściami u dzieci – zwłaszcza poniżej 3. roku życia – u niedożywionych, z umiarkowanym lub ciężkim odwodnieniem, z objawami ogólnymi i z biegunką krwistą. Działania niepożądane to niedrożność jelit, wzdęcie brzucha, letarg, a nawet zgon. Loperamid można stosować z antybiotykiem, by szybko złagodzić objawy biegunki podróżnych. Choć efekt leczniczy nie jest jasny, łagodzi objawy i uchodzi za stosunkowo bezpieczny, z nielicznymi doniesieniami o działaniach niepożądanych. W metaanalizie porównującej sam antybiotyk z antybiotykiem i loperamidem (**4 mg na początek, następnie 2 mg po każdym luźnym stolcu, maksymalnie 16 mg na dobę**) poprawa kliniczna po 24 godzinach od rozpoczęcia leczenia była większa w grupie leczenia skojarzonego, a biegunka po leczeniu krótsza. Odsetek niepowodzeń leczenia też był mniejszy w grupie leczenia skojarzonego. Pod względem bezpieczeństwa grupy nie różniły się istotnie i nie było poważnych działań niepożądanych. Gdy porównano loperamid z zasadowym salicylanem bizmutu w biegunce podróżnych, loperamid działał silniej, bez istotnej różnicy w działaniach niepożądanych. Loperamid w ostrej biegunce może wywołać zaparcie. W ciężkim zapaleniu jelit może doprowadzić do rozdęcia okrężnicy (megacolon) i wydłużyć objawy. Dlatego należy unikać loperamidu, gdy możliwy jest megacolon albo gdy utrzymuje się gorączka z powodu ciężkiej reakcji zapalnej. Zwłaszcza w zapaleniu jelit wywołanym przez _C. difficile_ lub _C. perfringens_ nie należy stosować loperamidu, bo może doprowadzić do megacolon toxicum lub rozdęcia jelit. Działania niepożądane były częstsze, gdy loperamid stosowano sam, bez właściwego antybiotyku.",
+   "en": "Loperamide inhibits intestinal motility to decrease the movement of intestinal contents and promote the absorption, thereby decreasing diarrhea. It also suppresses the secretion of intestinal mucosal secretion, which contributes to decreasing diarrhea. It shortens the duration by 1 day, and decreases amount and frequency of watery diarrhea in otherwise healthy adults. Meta-analyses have reported that side effects outweigh treatment effects in pediatric patients, especially those younger than 3, patients with poor nutrition, patients with moderate or severe dehydration, patients with systemic symptoms, and patients with bloody diarrhea. Side effects include intestinal obstruction, abdominal distension, lethargy, and even death. Loperamide may be used with antibiotics for fast symptomatic improvement of traveler's diarrhea. Although the treatment effects are not clear, it helps to decrease the symptoms and is known to be relatively safe with few reports of side effects. When a meta-analysis compared single use of antibiotics and combined use of loperamide (4 mg administration initially, additional administration of 2 mg with each episode of diarrhea, up to 16 mg per day), clinical improvement was greater in the combined treatment group 24 hours after the start of treatment, and the duration of diarrhea was also shorter in the combined treatment group after treatment. The treatment failure rate was also lower in the combined treatment group. In terms of the safety, the two groups did not differ significantly without any major side effects. When the effects of loperamide in traveler's diarrhea was compared to those of bismuth subsalicylates, the effects were greater in the group receiving loperamide, and there was no significant difference in side effects. When loperamide is used in acute diarrhea, constipation may arise. When used in severe intestinal inflammation, megacolon can arise, and the duration of symptoms may increase. Therefore, the use of loperamide should be avoided when there is a possibility of megacolon or when fever persists from severe inflammatory responses. In particular, for enteritis caused by C. difficile or C. perfringens, loperamide should not be used as it may lead to toxic megacolon or intestinal expansion. The side effects were more common when loperamide was used on its own without appropriate antibiotic treatment."
+  },
+  {
+   "t": "p",
+   "pl": "Adsorbenty, takie jak kaolin, pektyna, węgiel i attapulgit, nie zmniejszają częstości ani nie skracają biegunki, dlatego nie są zalecane w biegunce infekcyjnej.",
+   "en": "Adsorbents, such as kaolin, pectin, charcoal, and attapulgite, do not decrease the frequency or duration of diarrhea and, thus, are not recommended in infectious diarrhea."
+  },
+  {
+   "t": "h",
+   "pl": "KQ6. Czy probiotyki skracają objawy ostrej biegunki infekcyjnej?",
+   "en": "KQ6. Do probiotics decrease the duration of symptoms in acute infectious diarrhea?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenia:**"
+  },
+  {
+   "t": "ol",
+   "pl": [
+    "Probiotyki łagodzą objawy i skracają ostrą biegunkę infekcyjną u dorosłych i dzieci poza tym zdrowych. _(zalecenie słabe, jakość danych: umiarkowana)_",
+    "Nie zaleca się probiotyków w zapobieganiu biegunce podróżnych. _(zalecenie słabe, jakość danych: niska)_"
+   ],
+   "en": [
+    "Probiotics decrease the symptoms and duration of acute infectious diarrhea in otherwise healthy adult and pediatric patients. (Weak; Moderate)",
+    "Probiotics are not recommended to prevent traveler's diarrhea. (Weak; Low)"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Światowa Organizacja Zdrowia definiuje probiotyki jako żywe drobnoustroje, które podane w odpowiedniej ilości przynoszą korzyść zdrowotną gospodarzowi. Teoretycznie podanie pożytecznych bakterii w ostrej biegunce infekcyjnej hamuje namnażanie szkodliwych bakterii, a tym samym leczy ostrą biegunkę infekcyjną lub jej zapobiega. Wiele badań nad probiotykami przeprowadzono u dzieci z ostrą biegunką bakteryjną i większość wykazała, że probiotyki skracają ostrą biegunkę infekcyjną i zmniejszają częstość stolców. W przeglądzie Cochrane 63 badań z 8014 chorymi z ostrą biegunką infekcyjną, w większości dziećmi, w grupach otrzymujących probiotyki biegunka trwała średnio o jeden dzień krócej niż w grupach kontrolnych, a częstość stolców w 2. dniu podawania była o 0,8/dobę mniejsza. Najczęściej stosowanymi probiotykami w tych badaniach były _Lactobacillus_ GG i _Saccharomyces boulardii_. Ponieważ jednak u dorosłych przeprowadzono mniej badań niż u dzieci, trudno wnioskować o skuteczności u dorosłych. Ponadto badania nad probiotykami różniły się definicją biegunki, jej przyczyną, interpretacją wyników, metodami i szczepami probiotyków, co utrudnia porównania. W badaniu u dorosłych, w którym _Enterococcus_ SF 68 podano doustnie 211 chorym, biegunka trwała 1,69 dnia w grupie leczonej i 2,81 dnia w grupie kontrolnej. W 4. dniu leczenia biegunka ustąpiła u wszystkich chorych w grupie leczonej, a w grupie kontrolnej utrzymywała się u 15,2% – probiotyk skracał więc ostrą biegunkę infekcyjną. Podobnie gdy 123 dorosłym z ostrą biegunką podano _Enterococcus_ SF 68, poprawę w 4. dniu leczenia stwierdzono u 87,2% chorych w grupie leczonej wobec 59,5% w grupie kontrolnej, bez działań niepożądanych probiotyku. Mitra AK i wsp. podawali jednak _Enterococcus_ SF 68 przez 3 dni 183 chorym z ostrą biegunką bakteryjną i nie stwierdzili skrócenia biegunki ani zmniejszenia częstości stolców. W Korei od 2011 r. publiczne ubezpieczenie zdrowotne refunduje probiotyki u dzieci z ostrą biegunką infekcyjną, biegunką poantybiotykową i martwiczym zapaleniem jelit, ale nie u dorosłych (komunikat nr 2011-74). Probiotyki uchodzą za bezpieczne, z bardzo nielicznymi działaniami niepożądanymi, ale ostrożność jest konieczna, bo u chorych z upośledzoną odpornością opisano grzybicę krwi (fungemię) i bakteriemię wywołane przez probiotyki.",
+   "en": "The World Health Organization defined probiotics as live microorganisms that are beneficial for the host when administered in adequate amounts. Theoretically, the administration of beneficial bacteria in acute infectious diarrhea suppresses the proliferation of harmful bacteria and thus treats or prevents acute infectious diarrhea. Many studies have been conducted on probiotics in pediatric patients with acute bacterial diarrhea, and most studies found that probiotics were effective in decreasing the duration and frequency of acute infectious diarrhea. In a Cochrane analysis of 63 studies on 8,014 patients with acute infectious diarrhea, most of whom were pediatric patients, the groups receiving probiotics had diarrhea for one day less on average compared to control groups, and the frequency of bowel movements on day 2 of administration was 0.8/day less in the probiotics groups than in the control groups. Lactobacillus GG and Saccharomyces boulardii were the most commonly used probiotics in these studies. However, since less studies have been conducted on adult patients than on pediatric patients with acute infectious diarrhea, it is difficult to draw conclusion on the effects in adults. Moreover, as many probiotics studies had different definition of diarrhea, cause of diarrhea, interpretation of results, methods, and probiotic strains, it is difficult to compare their effects. According to research conducted on adults, when Enterococcus SF 68 was administered per os in 211 patients, the duration of diarrhea was 1.69 days in the group receiving the treatment and 2.81 days in the control group. At day 4 of treatment, diarrhea resolved in all patients in the treatment group whereas it persisted in 15.2% of patients in the control group; in other words, probiotics were found to decrease the duration of acute infectious diarrhea. Similarly, when Enterococcus SF 68 was administered in 123 adult patients with acute diarrhea, diarrhea improved in 87.2% of patients in the treatment group on day 4 of treatment, compared to 59.5% improvement observed in the control group, and no side effects of probiotics were reported. However, Mitra AK et al. administered enterococcus SF 68 to 183 acute bacterial diarrhea patients for 3 days and observed no decrease in the duration and frequency of bowel movement. Although probiotics have been covered by the public health insurance in South Korea for pediatric patients with acute infectious diarrhea, antibiotic-associated diarrhea, and necrotizing enteritis since 2011, the same coverage does not apply for adults (notice number 2011-74). Probiotics are known to be safe with very little side effects, but caution is still required as cases of fungemia or bacteremia from probiotics have been reported in immune-suppressed patients."
+  },
+  {
+   "t": "p",
+   "pl": "Trudno stwierdzić, by któreś szczepy probiotyków były lepsze od innych w ostrej biegunce infekcyjnej. Ponieważ działanie probiotyków zależy od szczepu, trudno też przenosić wyniki badania na inne, blisko spokrewnione gatunki. Brakuje ponadto badań nad zależnością efektu od dawki, a wyniki nie wykazały związku dawki z efektem leczenia. W pięciu z sześciu badań z różnymi dawkami probiotyków obserwowano jednak zależny od dawki wzrost ilości probiotyku w kale, co świadczy o jego odzyskiwaniu z kału. Brakuje też badań porównujących stosowanie jednego i kilku szczepów w ostrej biegunce infekcyjnej.",
+   "en": "It is difficult to conclude that certain probiotic strains are superior to others in acute infectious diarrhea. Since the effects of probiotics are strain-specific, it is also difficult to apply the findings of a study to other closely related species. Moreover, research on dose-dependent effects is lacking, and the results indicated no correlation between dose and treatment effects. However, in five out of six studies where different doses of probiotics were administered, dose-dependent increases in probiotics in stool were observed, indicating a recovery in stool. Research is also lacking in comparison of single and combined therapy in acute infectious diarrhea."
+  },
+  {
+   "t": "p",
+   "pl": "Choć prowadzono badania nad ostrą biegunką infekcyjną u dorosłych po niedawnych podróżach, ich wyniki trudno interpretować z powodu różnych warunków badań, różnorodności szczepów probiotyków i krótkiej obserwacji. Ponadto, choć dwie metaanalizy wykazały skuteczność w zapobieganiu biegunce podróżnych, profilaktyczne stosowanie probiotyków nie jest zalecane z powodu niewystarczających danych.",
+   "en": "Although research has been conducted to evaluate acute infectious diarrhea in adults in the context of recent travels, it is difficult to interpret the results due to different research environments, variability in probiotic strains, and short follow-up duration. Moreover, two meta-analyses showed preventive efficacy against traveler's diarrhea, the prophylactic use of probiotics is not recommended due to insufficient evidence. (Table 5)(Table 6)"
+  }
+ ],
+ "keyPoints": [
+  "Większości ostrych biegunek wodnistych nie leczy się antybiotykiem (zalecenie silne).",
+  "Antybiotyk rozważ przy: krwi lub śluzie w stolcu z gorączką, objawach czerwonki, biegunce podróżnych z gorączką > 38,5°C lub objawami posocznicy; zalecany u chorych z upośledzoną odpornością i biegunką krwistą.",
+  "Empirycznie: cyprofloksacyna 500 mg 2× na dobę 3 dni (lub 750 mg jednorazowo), lewofloksacyna 500 mg 3 dni, azytromycyna 500 mg 3 dni lub 1000 mg jednorazowo.",
+  "STEC – bez antybiotyków (w badaniach dobrej jakości ryzyko HUS ×2).",
+  "_Campylobacter_ – azytromycyna; _Shigella_ – azytromycyna, cyprofloksacyna lub ceftriakson; _V. cholerae_ – doksycyklina; _Salmonella_ niedurowe – zwykle bez antybiotyku.",
+  "Salmonelloza niedurowa – antybiotyk tylko: niemowlęta < 3 mies., > 50 lat z miażdżycą, immunosupresja, wady zastawek, istotne choroby stawów.",
+  "Loperamid: 4 mg, potem 2 mg po każdym luźnym stolcu, maks. 16 mg/dobę; nie przy gorączce, krwi w stolcu, ryzyku megacolon, zakażeniu _C. difficile_ lub _C. perfringens_.",
+  "Adsorbenty (kaolin, pektyna, węgiel) nie skracają biegunki; probiotyki – zalecenie słabe; w zapobieganiu biegunce podróżnych niezalecane."
+ ],
+ "practice": [
+  "Nudności i wodnista biegunka bez krwi i gorączki: doustne nawadnianie, dieta, ewentualnie loperamid u dorosłego – bez antybiotyku.",
+  "Podróżny z gorączką 39°C i krwistą biegunką: posiew kału, potem azytromycyna 1000 mg jednorazowo lub 500 mg przez 3 dni.",
+  "Wynik posiewu _Salmonella_ niedurowa u zdrowego 30-latka, który już czuje się lepiej – nie włączaj antybiotyku (wydłuża nosicielstwo i zwiększa nawroty).",
+  "Loperamid łącz z antybiotykiem w biegunce podróżnych – szybciej ustępują objawy; sam loperamid w biegunce zapalnej szkodzi."
+ ],
+ "safety": [
+  "Podejrzenie STEC (krwista biegunka bez gorączki): bez antybiotyku i bez loperamidu; kontroluj płytki i kreatyninę.",
+  "Loperamid w ciężkim zapaleniu jelit lub zakażeniu _C. difficile_ może wywołać megacolon toxicum.",
+  "Fluorochinolony: zapalenie i zerwanie ścięgien, neuropatia obwodowa, działania ośrodkowe – ostrożnie u osób starszych.",
+  "Probiotyki u chorych z ciężkim upośledzeniem odporności – opisano fungemię i bakteriemię."
+ ],
+ "quiz": [
+  {
+   "q": "Mężczyzna, 45 lat, 2 dni wodnistej biegunki, 4 stolce na dobę, bez krwi i gorączki, nie podróżował. Jakie postępowanie odpowiada wytycznym?",
+   "options": [
+    "Azytromycyna 500 mg przez 3 dni",
+    "Nawadnianie i leczenie objawowe",
+    "Ryfaksymina 200 mg 3× na dobę",
+    "Cyprofloksacyna 750 mg jednorazowo"
+   ],
+   "correct": 1,
+   "explain": "Większość ostrych biegunek wodnistych nie wymaga antybiotyku (zalecenie silne); w algorytmie łagodna–umiarkowana biegunka bez podróży → leczenie objawowe."
+  },
+  {
+   "q": "Którą grupę antybiotyków wytyczne wiążą z większym uwalnianiem toksyny Shiga w modelach zakażenia STEC?",
+   "options": [
+    "Fluorochinolony i kotrimoksazol",
+    "Azytromycynę i ryfaksyminę",
+    "Fosfomycynę i azytromycynę",
+    "Ryfaksyminę i fosfomycynę"
+   ],
+   "correct": 0,
+   "explain": "W modelach zwierzęcych i _in vitro_ fluorochinolony i TMP/SMX zwiększały wydzielanie toksyny Shiga; fosfomycyna, azytromycyna i ryfaksymina – nie."
+  },
+  {
+   "q": "Posiew kału: _Campylobacter jejuni_, chory wymaga leczenia. Który antybiotyk jest lekiem pierwszego rzutu wg tabeli 6?",
+   "options": [
+    "Cyprofloksacyna",
+    "Doksycyklina",
+    "Ceftriakson",
+    "Azytromycyna"
+   ],
+   "correct": 3,
+   "explain": "Przy _Campylobacter_ zaleca się azytromycynę (zalecenie silne); cyprofloksacyna to lek drugiego rzutu z powodu dużej oporności."
+  },
+  {
+   "q": "Zdrowa 35-latka z salmonellozą niedurową. Komu z poniższych wytyczne zalecają jednak antybiotyk w tej chorobie?",
+   "options": [
+    "Kobiecie w wieku 25 lat bez chorób",
+    "Chorej z cukrzycą typu 2 bez powikłań",
+    "Choremu z wadą zastawki aortalnej",
+    "Choremu z biegunką trwającą 3 dni"
+   ],
+   "correct": 2,
+   "explain": "Antybiotyk w salmonellozie niedurowej tylko u niemowląt < 3 mies., osób > 50 lat z podejrzeniem miażdżycy, z upośledzoną odpornością, z wadami zastawek i istotnymi chorobami stawów."
+  },
+  {
+   "q": "Jaki schemat dawkowania loperamidu w skojarzeniu z antybiotykiem podaje metaanaliza opisana w wytycznych?",
+   "options": [
+    "2 mg, potem 1 mg po stolcu, maks. 8 mg/d",
+    "8 mg, potem 4 mg po stolcu, maks. 24 mg/d",
+    "4 mg, potem 2 mg po stolcu, maks. 16 mg/d",
+    "4 mg co 6 godzin, maks. 16 mg/d"
+   ],
+   "correct": 2,
+   "explain": "W metaanalizie: 4 mg na początek, następnie 2 mg po każdym epizodzie biegunki, maksymalnie 16 mg na dobę."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Biegunka łagodna / umiarkowana / ciężka – definicje",
+   "back": "Łagodna ≤ 3 luźne stolce/d, znośna; umiarkowana ≥ 4/d, zakłóca plany; ciężka ≥ 6/d, zakłóca codzienne czynności; każda krwista = ciężka."
+  },
+  {
+   "front": "Kiedy rozważyć empiryczny antybiotyk w biegunce?",
+   "back": "Krew/śluz + gorączka, objawy czerwonki, biegunka podróżnych z gorączką > 38,5°C lub posocznicą; immunosupresja + biegunka krwista – zalecany."
+  },
+  {
+   "front": "Azytromycyna w biegunce – dawki",
+   "back": "500 mg p.o. przez 3 dni albo 1000 mg p.o. jednorazowo."
+  },
+  {
+   "front": "Cyprofloksacyna w biegunce – dawki",
+   "back": "500 mg 2× lub 1× na dobę przez 3 dni albo 750 mg jednorazowo."
+  },
+  {
+   "front": "Lek z wyboru: _Campylobacter_, _Shigella_, _V. cholerae_",
+   "back": "_Campylobacter_ – azytromycyna; _Shigella_ – azytromycyna, cyprofloksacyna lub ceftriakson; _V. cholerae_ – doksycyklina."
+  },
+  {
+   "front": "Dlaczego nie leczyć salmonellozy niedurowej?",
+   "back": "Antybiotyk wydłuża wydalanie bakterii i zwiększa nawroty (53% nawrotów bakteriologicznych vs 0% w placebo u dzieci)."
+  },
+  {
+   "front": "Loperamid – kiedy nie?",
+   "back": "Gorączka, krew w stolcu, ryzyko megacolon, _C. difficile_, _C. perfringens_; dzieci (wg wytycznych < 18 lat)."
+  },
+  {
+   "front": "Ryfaksymina w biegunce – kiedy?",
+   "back": "Podejrzenie bakterii nieinwazyjnych (np. ETEC) bez krwi w stolcu; 200 mg 3× na dobę przez 3 dni."
+  }
+ ],
+ "gloss": {
+  "STEC": "_E. coli_ wytwarzające toksynę Shiga (ang. Shiga toxin-producing E. coli); dawniej EHEC; ryzyko zespołu hemolityczno-mocznicowego.",
+  "ETEC": "Enterotoksyczne _E. coli_ – najczęstsza przyczyna biegunki podróżnych.",
+  "EIEC": "Enteroinwazyjne _E. coli_ – biegunka krwista, podobna do czerwonki.",
+  "EHEC": "Enterokrwotoczne _E. coli_ – praktycznie to samo co STEC.",
+  "EPEC": "Enteropatogenne _E. coli_.",
+  "EAEC": "Enteroagregacyjne _E. coli_.",
+  "KCDC": "Koreańskie Centrum Kontroli i Zapobiegania Chorobom (ang. Korea Centers for Disease Control and Prevention).",
+  "KQ": "Pytanie kluczowe (ang. key question) wytycznych.",
+  "PICO": "Schemat pytania klinicznego: populacja, interwencja, porównanie, wynik (ang. outcome).",
+  "PCR": "Reakcja łańcuchowa polimerazy – wykrywanie DNA drobnoustroju.",
+  "TMP/SMX": "Trimetoprim-sulfametoksazol (kotrimoksazol).",
+  "CMV": "Cytomegalowirus.",
+  "AIDS": "Zespół nabytego niedoboru odporności.",
+  "HUS": "Zespół hemolityczno-mocznicowy: niedokrwistość hemolityczna, małopłytkowość, ostre uszkodzenie nerek."
+ }
+}

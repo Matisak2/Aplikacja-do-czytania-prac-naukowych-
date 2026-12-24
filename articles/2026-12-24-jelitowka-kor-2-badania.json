@@ -1,0 +1,352 @@
+{
+ "id": "2026-12-24-jelitowka-kor-2-badania",
+ "date": "2026-12-24",
+ "kind": "podstawy",
+ "domain": "zakazne",
+ "extra": "jelitowka",
+ "minutes": 16,
+ "minutesFull": 16,
+ "long": false,
+ "lek": true,
+ "title": "Ostra biegunka infekcyjna u dorosłych – wytyczne koreańskie 2019, cz. 2/3: badania kału, krwi, TK i endoskopia",
+ "titleOrig": "Guideline for the Antibiotic Use in Acute Gastroenteritis (KQ2)",
+ "why": "Kiedy w ogóle zlecać posiew kału, a kiedy posiew krwi? Ta część mówi, **u kogo badać kał**, w jakim kierunku, jak szybko dowieźć próbkę (**2 godziny**), czym różni się PCR panelowy od posiewu, dlaczego **odczyn Widala i leukocyty w kale** odchodzą do lamusa i jak w porę wyłapać HUS w morfologii.",
+ "scope": {
+  "full": true,
+  "text": "Część 2 z 3 pełnego tłumaczenia (bez bibliografii): KQ2-1 – badanie kału (posiew, testy antygenowe, PCR panelowy), KQ2-2 – leukocyty i laktoferyna w kale, KQ2-3 – morfologia, biochemia, serologia, posiewy krwi, KQ2-4 – TK, KQ2-5 – endoskopia. Część 1 – wywiad i powikłania, część 3 – leczenie."
+ },
+ "readerNotes": [
+  "**Polska a Korea:** to wytyczne koreańskie – dane o patogenach i oporności dotyczą Korei. W Polsce wciąż dominują wirusy (noro- i rotawirusy), z bakterii _Salmonella_ i _Campylobacter_; oporność _Campylobacter_ na fluorochinolony jest w Europie (także w Polsce) bardzo duża, dlatego w razie potrzeby antybiotyku lekiem pierwszego wyboru jest zwykle **azytromycyna**. Ogólna zasada jest ta sama: większość biegunek leczy się nawodnieniem, bez antybiotyku.",
+  "**Siła zaleceń „niska”:** w kilku miejscach oryginał podaje siłę zalecenia „Low” – w przyjętej skali są tylko „silne” i „słabe”; to prawdopodobnie pomyłka (chodzi o zalecenie słabe). Zaznaczono to w tekście.",
+  "**Odczyn Widala:** w Polsce praktycznie nieużywany; w podejrzeniu duru podstawą są posiewy krwi (i kału).",
+  "**„Hyperplasia” ściany jelita:** oryginał używa słowa „hiperplazja” dla pogrubienia ściany jelita w TK – w radiologii mówi się o pogrubieniu (obrzęku) ściany; przetłumaczono jako „pogrubienie”.",
+  "**Hemoglobina bliska normy a odwodnienie:** zdanie w oryginale jest niejasne; chodzi zapewne o to, że przy HUS hemoglobina może pozornie wyglądać na prawidłową z powodu zagęszczenia krwi."
+ ],
+ "source": {
+  "authors": "Youn Jeong Kim, Ki Ho Park, Dong Ah Park, Joonhong Park, Byoung Wook Bang, Seung Soon Lee, Eun Jung Lee, Hyo Jin Lee, Sung Kwan Hong, Yang Ree Kim",
+  "journal": "Infection & Chemotherapy",
+  "year": 2019,
+  "doi": "10.3947/ic.2019.51.2.217",
+  "pmid": "31271003",
+  "pmcid": "PMC6609748",
+  "citation": "Kim YJ, Park KH, Park DA, et al. Guideline for the Antibiotic Use in Acute Gastroenteritis. Infect Chemother. 2019;51(2):217-243."
+ },
+ "license": {
+  "name": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "changes": "Tłumaczenie na język polski (część 2 z 3); pominięte bibliografia i numery odnośników; zalecenia z ramek graficznych przepisano jako listy (tabela zbiorcza zaleceń podana raz – przy pytaniach); ryciny opisane słownie; dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "KQ2. Które badania pomagają ustalić patogen u dorosłych z podejrzeniem ostrej biegunki infekcyjnej?",
+   "en": "KQ2. Which tests are helpful in identifying the pathogen in adult patients with suspected acute infectious diarrhea?"
+  },
+  {
+   "t": "h3",
+   "pl": "KQ2-1. Czy do rozpoznania ostrej biegunki infekcyjnej potrzebne jest badanie kału? Jakie badania są właściwe?",
+   "en": "KQ2-1. Is the stool test necessary for diagnosis of acute infectious diarrhea? Which tests are appropriate?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenia:**"
+  },
+  {
+   "t": "ol",
+   "pl": [
+    "Przy stolcu z krwią lub śluzem, silnym bólu lub tkliwości brzucha albo biegunce z objawami posocznicy – wykonaj badanie kału w kierunku _Salmonella_, _Shigella_, _Campylobacter_, _Yersinia_, _C. difficile_ i _E. coli_ wytwarzających toksynę Shiga (STEC). _(zalecenie silne, jakość danych: umiarkowana)_",
+    "Choć ostra biegunka wodnista lub niepowikłana biegunka podróżnych u dorosłych w większości przypadków ustępuje w ciągu kilku dni bez antybiotyków, gdy trzeba ustalić patogen – rozważ oprócz tradycyjnych badań kału także badania niehodowlane. _(siła zalecenia w oryginale: „niska” – zapewne chodzi o słabe; jakość danych: opinia ekspertów)_",
+    "Badania kału w kierunku _Vibrio_, norowirusów i rotawirusów wykonuj zależnie od objawów lub wywiadu epidemiologicznego. _(zalecenie silne, jakość danych: umiarkowana)_",
+    "Przy ryzyku lub podejrzeniu ogniska biegunki – wykonaj badania kału. _(zalecenie silne, jakość danych: umiarkowana)_",
+    "Ponieważ tradycyjne badania kału (posiew, badanie mikroskopowe i wykrywanie antygenów) często nie pozwalają ustalić przyczyny ostrej biegunki – rozważ diagnostykę molekularną. _(zalecenie silne, jakość danych: bardzo niska)_",
+    "Ponieważ panelowe wielopatogenowe (multipleksowe) badanie molekularne wykrywa DNA niezależnie od tego, czy drobnoustroje są żywe – wynik interpretuj w kontekście klinicznym. _(zalecenie silne, jakość danych: niska)_"
+   ],
+   "en": [
+    "If bloody or mucoid stool, severe abdominal pain or tenderness, or diarrhea with septic findings are present, conduct stool test to test for Salmonella, Shigella, Campylobacter, Yersinia, C. difficile, and Shiga toxin-producing E. coli (STEC). (Strong; Moderate)",
+    "Although acute watery diarrhea or uncomplicated traveler's diarrhea in adults improves within days without antibiotics in most cases, consider non-culture tests in addition to traditional stool tests when pathogens should be identified. (Low; Expert opinion)",
+    "Conduct stool tests for Vibrio, norovirus, and rotavirus upon consideration of symptoms or epidemiological relevance. (Strong; Moderate)",
+    "If there is a risk or suspicion of an outbreak of diarrhea, conduct stool tests. (Strong; Moderate)",
+    "Since traditional stool tests (culture, microscopic analysis, and antigen analysis) often cannot identify pathogens responsible for acute diarrheal diseases, consider the molecular diagnosis. (Strong; Very low)",
+    "Since panel-based multiplex molecular analysis for diarrhea detects DNA regardless of the survival of microorganisms, consider clinical situations in interpreting the results. (Strong; Low)"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Ostra biegunka wodnista zwykle ustępuje samoistnie bez szczególnego leczenia. Badania kału są potrzebne, gdy z punktu widzenia zdrowia publicznego trzeba potwierdzić patogen – z powodu ryzyka dalszego postępu choroby lub ryzyka ognisk.",
+   "en": "In general, acute watery diarrhea improves spontaneously without particular treatment. Stool tests are necessary when pathogens should be confirmed from a public health perspective due to risks of further progression of the disease or risks of outbreaks."
+  },
+  {
+   "t": "p",
+   "pl": "Ponieważ na podstawie objawów biegunki infekcyjnej trudno ustalić patogen, w celu jego identyfikacji należy wykonać badania diagnostyczne _in vitro_ próbek kału. Mikrobiologiczne badania _in vitro_ obejmują posiewy bakteryjne i hodowle wirusów, preparaty w kierunku pasożytów i ich jaj, testy immunoenzymatyczne – wykrywające antygeny wirusów (norowirusy i rotawirusy), antygeny pasożytów (_Giardia_ i _Entamoeba histolytica_) i toksyny bakteryjne (_C. difficile_) – oraz wprowadzone niedawno badania mikrobiologii molekularnej. Ostrą biegunkę infekcyjną mogą wywołać różne patogeny, a badania _in vitro_ są ograniczone złożonością i kosztem. Dlatego wybiórczo hoduje się tylko bakterie silnie chorobotwórcze, takie jak _Salmonella_, _Shigella_, _Campylobacter_, _Yersinia_, _C. difficile_, STEC i _Vibrio_, a testami immunoenzymatycznymi bada się tylko niektóre wirusy, jak norowirusy i rotawirusy; testy immunoenzymatyczne są szybkie, ale mają stosunkowo małą czułość i swoistość.",
+   "en": "Since it is difficult to identify responsible pathogens based on clinical symptoms of infectious diarrhea, in vitro diagnostic tests should be conducted on stool samples to identify the pathogens. In vitro tests of microorganisms include bacterial and viral culture, parasite/parasitic egg smears, enzyme-based immunological assays such as viral antigen test (norovirus and rotavirus), parasitic antigen test (Giardia and Entamoeba histolytica), and bacterial toxin test (C. difficile), as well as recently introduced molecular microbiological tests. Various pathogens can cause acute infectious diarrhea, and in vitro tests are limited in terms of the complexity and cost. Therefore, only highly pathogenic bacteria, such as Salmonella, Shigella, Campylobacter, Yersinia, C. difficile, STEC, and Vibrio et al., are selectively cultured, and only certain viruses, such as norovirus and rotavirus, are tested in enzyme-based immunological assays; here, although enzyme-based immunological assays take a short amount of time, they have relatively low sensitivity and specificity."
+  },
+  {
+   "t": "p",
+   "pl": "W rutynowym posiewie bakteryjnym świeży kał posiewa się na podłoża w celu wykrycia _Salmonella_, _Shigella_ i _C. jejuni_. W kierunku ostrej biegunki wywołanej przez _Y. enterocolitica_, _C. difficile_, _Vibrio_ lub STEC bada się dodatkowo, gdy istnieje podejrzenie kliniczne. Aby wykryć _Y. enterocolitica_, próbki posiewa się na podłoże CIN (cefsulodyna–irgasan–nowobiocyna) i hoduje w temperaturze pokojowej; w kierunku _Vibrio_ – na podłoże TCBS (tiosiarczan–cytrynian–sole żółciowe–sacharoza), a w kierunku STEC – na podłoże MacConkeya z sorbitolem. Gdy biegunka trwa ponad dwa tygodnie, przyczyną jest często _Giardia_; rozpoznanie stawia się, stwierdzając pierwotniaki w preparacie kału lub antygeny cyst w testach immunologicznych. Bakterie wywołujące ostrą biegunkę przez toksyny to ETEC, STEC, _Clostridium botulinum_, _C. difficile_, _B. cereus_ i _S. aureus_. STEC i _C. difficile_ można też wykrywać komercyjnymi testami immunologicznymi lub zestawami mikrobiologii molekularnej.",
+   "en": "For usual bacterial cultures, fresh stool is seeded onto culture media to detect Salmonella, Shigella, and C. jejuni. Acute diarrhea caused by Y. enterocolitica, C. difficile, Vibrio, or STEC is tested additionally when there is clinical suspicion. To detect Y. enterocolitica, samples are seeded on cefsulodin-irgasan-novobiocin (CIN) medium for culture at room temperature; samples are seeded on thiosulfate citrate bile salt sucrose (TCBS) medium for Vibrio and on sorbitol-MacConkey medium for STEC. When diarrhea persists for more than two weeks, Giardia is often responsible; for diagnosis, protozoa is confirmed in stool smear or cyst antigens are confirmed through immunological assays. Bacteria that cause acute diarrhea through toxins include ETEC, STEC, Clostridium botulinum, C. difficile, B. cereus, and S. aureus. STEC and C. difficile can also be tested through commercialized immunological test or molecular microbiological kits."
+  },
+  {
+   "t": "p",
+   "pl": "Do badań bakteriologicznych w ostrej biegunce preferuje się świeży kał; można też użyć wymazów z odbytnicy. Wymazy z odbytnicy transportuje się w zmodyfikowanym podłożu transportowym Stuarta. Wszystkie próbki powinny trafić do laboratorium **w ciągu dwóch godzin**, bo opóźnienie może obniżyć pH kału i zahamować wzrost niektórych bakterii, w tym _Shigella_. Jeśli szybkie dostarczenie do laboratorium jest trudne, próbki można krótko przechowywać w lodówce i przewozić na lodzie. Jeśli próbki trzeba przewieźć na duże odległości do laboratoriów zewnętrznych, należy je głęboko zamrozić na suchym lodzie (−70°C).",
+   "en": "Fresh stool is preferred for bacterial tests for acute diarrhea, and rectal swabs may also be used. Rectal swabs are transported in modified Stuart transport medium. All samples should be delivered to the laboratory within two hours as delays in delivery may lead to drops in stool pH, thus suppressing the growth of some bacteria including Shigella. If timely delivery to the laboratory is difficult, the samples may be refrigerated for a short period of time and transported on ice. If samples should be delivered to over long distances to contracted testing institutions, the samples should be deep-frozen on dry ice (−70°C)."
+  },
+  {
+   "t": "p",
+   "pl": "Panelowe wielopatogenowe badanie molekularne w kierunku przyczyn biegunki wykorzystuje reakcję łańcuchową polimerazy (PCR), szeroko stosowaną w mikrobiologii molekularnej, by na podstawie DNA z próbki jednocześnie wykryć różne patogeny wywołujące biegunkę – bakterie, wirusy i pasożyty; często ma większą czułość niż stosowane zwykle posiewy. Jest więc przydatne w wykrywaniu patogenów ostrej biegunki infekcyjnej, których często nie udaje się łatwo znaleźć w zwykłym posiewie kału. Według jednego doniesienia, gdy porównano badanie multipleksowe i badania konwencjonalne w wykrywaniu wirusów, bakterii i pasożytów w 1758 próbkach kału od 1516 pacjentów, badanie molekularne wykryło patogen w 530 próbkach (30%), a badania konwencjonalne – tylko w 324 (18%). W innym badaniu porównującym badanie multipleksowe z badaniami konwencjonalnymi (posiew w kierunku bakterii i mikroskopia elektronowa w kierunku wirusów) badanie molekularne wykryło wirusy w wielu próbkach ujemnych w mikroskopii elektronowej i miało dużą czułość wobec wielu bakterii niewykrytych w posiewie, w tym enteropatogennych _E. coli_ (EPEC), enteroagregacyjnych _E. coli_ (EAEC) i STEC innych niż O157. Ogółem badanie multipleksowe (60/135, 44,4%) wykryło patogeny w ponad dwukrotnie większej liczbie przypadków niż badania konwencjonalne (24/135, 17,8%).",
+   "en": "Panel-based multiplex molecular analysis for diarrhea employs polymerase chain reaction (PCR), which is widely used for molecular microbiological analyses, to use DNA from samples to simultaneously test for various pathogens causing diarrhea, such as bacteria, viruses, and parasites, and often has a higher sensitivity compared to conventionally used culture tests. Therefore, it is useful in detecting pathogens causing acute infectious diarrhea, which are often not found easily through conventional stool culture. According to a previous report, when multiplex molecular analysis and conventional diagnostic test were compared for detection of viruses, bacteria, and parasites in 1,758 stool samples collected from 1,516 patients, molecular analysis identified pathogens in 530 samples (30%) whereas conventional test identified pathogens in only 324 samples (18%). Another study comparing multiplex molecular analysis and conventional tests (culture to identify bacteria and electron microscopy to identify viruses) reported that molecular analysis identified pathogenic viruses in many samples that were negative in electron microscopy and multiplex molecular analysis had high sensitivity to many bacteria that were not detected in culture, including enteropathogenic E. coli (EPEC hereafter), enteroaggregative E. coli (EAEC hereafter), and non-O157 STEC. Overall, multiplex molecular analysis (60/135, 44.4%) identified pathogens in more than double of cases identified by conventional tests (24/135, 17.8%)."
+  },
+  {
+   "t": "p",
+   "pl": "Niedawno opracowano urządzenia mikroprzepływowe, w których wstępne przygotowanie próbki, mieszanie, izolacja i analiza odbywają się na jednym chipie. Zastosowano je jako przyłóżkowe testy oparte na kwasach nukleinowych (ang. _point-of-care_), które zachowują dużą czułość i swoistość amplifikacji kwasów nukleinowych przy jednoczesnej szybkiej ekstrakcji; testy te okazały się bardzo przydatne we wczesnym rozpoznawaniu biegunki infekcyjnej.",
+   "en": "Recently, microfluidic devices that enable sample pre-processing, mixing, isolation, and analysis to be performed on one chip have been developed and have been applied as nucleic acid-based point-of-care assays, where the high sensitivity and specificity of nucleic acid amplification are maintained with simultaneous nucleic acid extraction within short amounts of time; these assays have been very useful in early diagnosis of infectious diarrhea."
+  },
+  {
+   "t": "p",
+   "pl": "Ponieważ jednak badania molekularne wykrywają obecność DNA drobnoustrojów, nie odróżniają bakterii żywych od martwych. Wynik może więc być dodatni nawet po leczeniu, a wynik dodatni mogą też dać kolonizujące szczepy chorobotwórcze lub prawidłowa flora jelitowa. Z tych powodów wynik trzeba interpretować w kontekście klinicznym. Potrzebne są też dalsze badania nad opłacalnością i koreańskie dane o przydatności panelowych badań multipleksowych.",
+   "en": "However, since molecular tests identify the presence of DNA from microorganisms, they cannot distinguish between live and dead bacteria. Therefore, the tests may come out as positive even after treatment, and pathogenic colonies or normal gut flora may also lead to positive results. For these reasons, clinical situations should be considered when interpreting the results. Further research is also required on the cost-effectiveness and South Korean data on the utility of panel-based multiplex molecular analysis."
+  },
+  {
+   "t": "h3",
+   "pl": "KQ2-2. Czy badanie leukocytów lub laktoferyny w kale pomaga w rozpoznaniu ostrej biegunki infekcyjnej u dorosłych?",
+   "en": "KQ2-2. Is stool leukocyte or lactoferrin test helpful in clinical diagnosis of acute infectious diarrhea in adults?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** Nie zaleca się badania leukocytów ani laktoferyny w kale w celu ustalenia przyczyny ostrej biegunki infekcyjnej. _(zalecenie silne, jakość danych: umiarkowana)_"
+  },
+  {
+   "t": "p",
+   "pl": "Większość ostrych biegunek zapalnych wywołują _Campylobacter_, _C. difficile_, enterokrwotoczne _E. coli_ (EHEC), EIEC, _Salmonella_, _Shigella_ i _Yersinia_, a biegunki niezapalne – zatrucia pokarmowe laseczkami _Clostridium_, ETEC, gronkowce, _Vibrio cholerae_, wirusy (norowirusy i rotawirusy) i pasożyty (_Giardia_ i _Cryptosporidium_). Większość patogenów wywołujących biegunkę niezapalną działa przez toksyny i nie wywołuje zapalenia błony śluzowej jelita, dlatego leukocyty lub krew utajona rzadko występują w kale. Badanie leukocytów lub laktoferyny w kale nie jest w Korei szeroko stosowane u chorych z ostrą biegunką, ale za granicą służy jako badanie przesiewowe w rozpoznawaniu zapalenia jelit. Ponieważ neutrofile w kale z czasem ulegają rozpadowi, badanie trzeba wykonać szybko. Dodatni wynik badania leukocytów w kale silnie przemawia za zapalnym podłożem biegunki, a w biegunce wirusowej, pasożytniczej lub toksynowej wynik jest zwykle ujemny. Leukocyty w kale stwierdza się jednak w biegunce zapalnej tylko czasami, są nierównomiernie rozmieszczone, a badanie ma ograniczoną czułość. Ponadto preparaty z kału, choć stosowane w różnicowaniu zakażeń inwazyjnych, często dają wyniki fałszywie dodatnie lub fałszywie ujemne. Laktoferyna nie ulega rozpadowi podczas transportu ani przygotowania próbki, więc może zastępować badanie leukocytów w kale. Ponieważ jednak laktoferyna występuje też w nieinfekcyjnych zapaleniach jelit, konieczne jest różnicowanie z zakaźną biegunką zapalną; w laboratoriach klinicznych badanie to nie jest powszechnie stosowane.",
+   "en": "Most acute inflammatory diarrhea is caused by Campylobacter, C. difficile, enterohemorrhagic E. coli (EHEC hereafter), EIEC, Salmonella, Shigella, and Yersinia, and non-inflammatory diarrhea is caused by Clostridium food poisoning, ETEC, Staphylococcus, Vibrio cholerae, viruses (norovirus and rotavirus), and parasites (Giardia and Cryptosporidium). Most pathogens causing non-inflammatory diarrhea cause diarrhea through toxins but do not cause inflammation in intestinal mucosa; therefore, leukocytes or occult blood is rarely found in stool. Although stool leukocyte or lactoferrin test is not widely used in acute diarrhea patients in Korea, they are screening tests used for diagnosis of intestinal inflammation abroad. Since neutrophils in stool denature with time, the tests should be conducted in a timely manner. If stool leukocyte test is positive, it is highly likely that the diarrhea is of inflammatory origin, and the test is often negative in viral, parasitic, or toxin-caused diarrhea. However, stool leukocytes are only occasionally observed in inflammatory diarrhea, are not uniformly distributed, and have limited sensitivity. Moreover, although stool smears are used for differential diagnosis of invasive infections, the smears often result in false positives or negatives. Lactoferrin does not denature during transport or pre-processing and can thus be used as an alternative marker to stool leukocytes. However, since lactoferrin is also present in inflammatory enteritis of non-infectious etiologies, differential diagnosis from infectious inflammatory diarrhea is necessary, and it is not used commonly in clinical laboratories."
+  },
+  {
+   "t": "h3",
+   "pl": "KQ2-3. Czy badania laboratoryjne (morfologia, biochemia, serologia, posiewy) pomagają w rozpoznaniu ostrej biegunki infekcyjnej lub przewidywaniu powikłań?",
+   "en": "KQ2-3. Are laboratory tests (CBC, chemistry, serology, culture) helpful in diagnosing acute infectious diarrhea or predicting complications?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenia:**"
+  },
+  {
+   "t": "ol",
+   "pl": [
+    "Posiewy krwi pomagają w rozpoznaniu u chorych z podejrzeniem biegunki infekcyjnej w następujących sytuacjach: ① objawy posocznicy, ② podejrzenie gorączki jelitowej (duru), ③ ogólnoustrojowe objawy zakażenia, ④ upośledzona odporność, ⑤ sytuacje wysokiego ryzyka, np. niedokrwistość hemolityczna, ⑥ gorączka o niejasnej przyczynie u osób, które podróżowały do rejonów endemicznego występowania gorączki jelitowej lub miały kontakt z osobami, które tam podróżowały. _(zalecenie silne, jakość danych: umiarkowana)_",
+    "Nie zaleca się odczynu Widala w rozpoznawaniu przyczyn gorączki jelitowej. _(zalecenie silne, jakość danych: umiarkowana)_",
+    "W podejrzeniu biegunki infekcyjnej liczba leukocytów i rozmaz mogą pomóc ustalić, czy jest bakteryjna. _(zalecenie słabe, jakość danych: niska)_",
+    "U zakażonych _E. coli_ O157 lub innymi STEC powtarzane oznaczenia hemoglobiny, liczby płytek krwi, elektrolitów i azotu mocznikowego/kreatyniny – w celu wczesnego wykrycia zespołu hemolityczno-mocznicowego lub uszkodzenia nerek – mogą pomóc przewidywać powikłania. Przy podejrzeniu zespołu hemolityczno-mocznicowego pomocny jest też rozmaz krwi obwodowej w poszukiwaniu fragmentów erytrocytów (schistocytów). _(zalecenie silne, jakość danych: wysoka)_"
+   ],
+   "en": [
+    "Blood cultures are helpful in diagnosing patients with suspected infectious diarrhea in the following cases: ① patients with septic findings, ② suspected enteric fever, ③ systemic infectious symptoms, ④ immune-suppressed patients, ⑤ high-risk situations, such as hemolytic anemia, ⑥ patients with fever of unclear etiology who have travel history to areas with endemic enteric fever or contact history with individuals who traveled to area with endemic enteric fever. (Strong; Moderate)",
+    "Widal test is not recommended for diagnosis of pathogens causing enteric fever. (Strong; Moderate)",
+    "If infectious diarrhea is suspected, total white cell count and differential count may be helpful in determining whether it is bacterial. (Weak; Low)",
+    "Repeat hemoglobin, platelet count, electrolytes, blood urea nitrogen/creatinine to detect early findings of hemolytic uremic syndrome or renal damage may help in predicting complications in patients infected with E. coli O157 or other STEC. Moreover, peripheral blood smear to confirm red blood cell fragments is helpful when the hemolytic uremic syndrome is suspected. (Strong; High)"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "W podejrzeniu biegunki infekcyjnej posiew krwi może pomóc ustalić patogen u chorych z objawami posocznicy, podejrzeniem gorączki jelitowej oraz u chorych z upośledzoną odpornością i gorączką. U wielu chorych z upośledzoną odpornością _Salmonella_ niedurowe, _Campylobacter_, _Shigella_, _Listeria_, _Vibrio_ inne niż cholery i _Yersinia_ mogą wywoływać zakażenia inwazyjne i biegunkę infekcyjną; posiew krwi pozwala wtedy ustalić patogen i jego wrażliwość na antybiotyki. Aby potwierdzić bakteriemię, należy wykonać 2–3 posiewy z krwi pobranej z różnych miejsc. Zaleca się pobranie 20 ml krwi, a posiewy należy wykonać przed podaniem antybiotyku. Nowe automatyczne systemy posiewów krwi, takie jak BacT/ALERT 3D, odczytują każdą butelkę w regularnych, krótkich odstępach, dając szybkie wyniki; mają też bardzo dużą czułość – 95–98%.",
+   "en": "When infectious diarrhea is suspected, blood culture may be helpful in identifying the pathogen in patients with septic findings, patients with suspected enteric fever, and suppressed patients with fever. Non-typhoidal Salmonella, Campylobacter, Shigella, Listeria, non-cholera Vibrio, and Yersinia may cause invasive infections and infectious diarrhea in many immune-suppressed patients, and blood culture may be employed to identify the pathogen and test for antibiotic sensitivity. In order to confirm bacteremia, cultures of blood samples drawn from different sites should be conducted in 2-3 repeats. It is advisable to collect 20ml of samples, and the cultures should be done prior to antibiotic use. Recently developed automated blood culture instruments, such as BacT/ALERT 3D automated microbial detection system, perform automated reads of each culture bottle at regular, short intervals to generate rapid test results; these instruments also have very high sensitivity at 95 - 98%."
+  },
+  {
+   "t": "p",
+   "pl": "Odczyn Widala wykrywa aglutyniny reagujące z antygenami O (somatycznymi) i H (rzęskowymi) _Salmonella_, służąc do szybkiej diagnostyki serologicznej gorączki jelitowej. Ponieważ jest tani i prosty, był dawniej powszechnie stosowany, ale nie jest już zalecany z powodu małej swoistości i czułości wobec gorączki jelitowej. Wyniki odczynu Widala należy interpretować z uwzględnieniem przebytej gorączki jelitowej, szczepień i poziomu przeciwciał u zdrowych osób w danej populacji. Coraz częstsze szczepienia przeciw gorączce jelitowej i zakażenia innymi _S. enterica_ mogą obniżać swoistość odczynu Widala, a w rejonach endemicznych gorączki jelitowej możliwe są też reakcje krzyżowe w zakażeniach innych niż _Salmonella_ (np. malaria, denga i bruceloza). Ponadto poziom aglutynin u zdrowych osób w populacji znacznie się różni, bo może się zmieniać w czasie i zależy od tego, jak powszechna jest gorączka jelitowa w danym rejonie.",
+   "en": "The Widal test detects agglutinin, which responds to Salmonella O (somatic) antigens and H (flagella) antigens, for rapid serological diagnosis of enteric fever. Since it is cheap and simple, it was widely used previously, but it is no longer recommended due to its low specificity and sensitivity to enteric fever. The Widal test results should be interpreted upon consideration of the past history of enteric fever, vaccination history, and antigen levels in healthy individuals in community. Increased vaccination against enteric fever and other infections by S. enterica may decrease the specificity of Widal test, and cross-reaction may also be observed in non-Salmonella infections (e.g., malaria, dengue fever, and brucellosis) in areas with endemics of enteric fever. There also are significant deviations in agglutinin levels in healthy populations in community; this is because the level may change with time and vary depending on how endemic enteric fever is in a given area."
+  },
+  {
+   "t": "p",
+   "pl": "Liczba leukocytów we krwi obwodowej i rozmaz mogą pomóc ustalić, czy biegunka infekcyjna ma podłoże bakteryjne, wirusowe czy pasożytnicze. W biegunce bakteryjnej całkowita liczba leukocytów i neutrofili często rośnie. W posocznicy bakteryjnej liczba leukocytów i płytek krwi może spaść poniżej normy. W szigelozie może wystąpić odczyn białaczkowy. W biegunce wirusowej liczba leukocytów może być prawidłowa ze zwiększonym odsetkiem limfocytów, a w zakażeniach pasożytniczych może rosnąć liczba eozynofili. Liczba monocytów może rosnąć w zakażeniach patogenami wewnątrzkomórkowymi, np. _Salmonella_.",
+   "en": "Peripheral total and differential white cell count may be helpful in diagnosing whether infectious diarrhea is of bacterial, viral, or parasitic etiology. When infectious diarrhea is caused by bacteria, total leukocyte and neutrophil count often increase. In bacterial sepsis, total leukocyte and platelet count may decrease below the normal range. The leukemoid reaction may be observed in shigellosis. If infectious diarrhea is of viral etiology, the total white cell count may be within normal range with increases in lymphocyte fraction, and eosinophil count may increase in parasitic infections. Monocytes may increase in intracellular pathogenic infections such as Salmonella infections."
+  },
+  {
+   "t": "p",
+   "pl": "Ponieważ zespół hemolityczno-mocznicowy w biegunce infekcyjnej rozwija się z czasem, jednorazowa morfologia krwi nie wystarcza do oceny ryzyka. Stężenie hemoglobiny bliskie normy może świadczyć o odwodnieniu (zagęszczeniu krwi). Spadek liczby płytek krwi w 1.–14. dniu od początku biegunki zwiększa ryzyko zespołu hemolityczno-mocznicowego. Jeśli u zdrowiejącego chorego liczba płytek rośnie lub się stabilizuje, można przerwać kontrolowanie morfologii. Chorych z narastającym stężeniem kreatyniny, ciśnieniem tętniczym i objętością płynów ustrojowych należy ściśle obserwować i rozważyć leczenie ostrej niewydolności nerek.",
+   "en": "Since hemolytic uremic syndrome arises with time in infectious diarrhea, single complete blood count (CBC) is not enough for evaluation of its risks. Hemoglobin levels close to normal ranges may indicate dehydration. If platelet count decreases for 1 - 14 days from the onset of diarrhea, the risk of hemolytic uremic syndrome increases. If platelet count increases or stabilizes in patients in recovery, CBC monitoring can be discontinued. Patients with increasing serum creatinine, blood pressure, and body fluid volume should be closely monitored, and treatment for acute renal failure should be considered."
+  },
+  {
+   "t": "h3",
+   "pl": "KQ2-4. Czy tomografia komputerowa (TK) pomaga w rozpoznaniu ostrej biegunki infekcyjnej lub przewidywaniu jej powikłań?",
+   "en": "KQ2-4. Is computed tomography (CT) helpful in diagnosing or predicting complications of acute infectious diarrhea?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenia:**"
+  },
+  {
+   "t": "ol",
+   "pl": [
+    "TK może pomóc w rozpoznaniu powikłań – zapalenia aorty, tętniaka zakażonego, zapalenia otrzewnej, perforacji jelita i megacolon toxicum – gdy mimo właściwego antybiotyku utrzymuje się gorączka u starszych chorych z inwazyjnym zakażeniem _Salmonella enterica_ lub _Yersinia_ albo u chorych z miażdżycą. _(zalecenie słabe, jakość danych: niska)_",
+    "TK może pomóc w różnicowaniu ostrej biegunki infekcyjnej i nieinfekcyjnej. _(zalecenie słabe, jakość danych: niska)_"
+   ],
+   "en": [
+    "CT may be helpful in diagnosing complications, such as aortitis, infectious aneurysm, peritonitis, intestinal perforation, and toxic megacolon, when fever continues despite appropriate antibiotic treatment in elderly patients with invasive Salmonella enterica or Yersinia infections or when patients have atherosclerosis. (Weak; Low)",
+    "CT may be helpful in differential diagnosis of acute infectious diarrhea and non-infectious diarrhea. (Weak; Low)"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Zapalenie aorty i tętniak zakażony są bardzo rzadkie, ale często mają złe rokowanie; wywołują je bakterie Gram-dodatnie, w tym gronkowce, enterokoki i _Streptococcus pneumoniae_. Mogą jednak wystąpić także jako powikłanie ostrej biegunki infekcyjnej: zakażenie _Salmonella_ może prowadzić do zapalenia aorty brzusznej, częstszego u osób z dużym ryzykiem miażdżycy. TK pozwala szybko rozpoznać zapalenie aorty, rozwarstwienie aorty i krwiak ściany naczynia. Zakażenie _Yersinia_ może powodować powikłania, w tym bakteriemię, zapalenie węzłów chłonnych krezki, zapalenie wsierdzia i tętniak zakażony; są one częste u chorych na cukrzycę, przewlekłą chorobę wątroby, niedożywionych, z nowotworem oraz u osób starszych. Gdy w posiewach krwi wyhodowano bakterie, TK może pomóc w rozpoznaniu zapalenia aorty. Po zakażeniu _Campylobacter_, zwłaszcza _Campylobacter fetus_, opisywano tętniak zakażony aorty brzusznej. Choć to bardzo rzadkie, ryzyko pęknięcia jest duże. Wczesne rozpoznanie jest więc bardzo ważne dla rokowania, a oprócz antybiotykoterapii konieczne jest leczenie chirurgiczne.",
+   "en": "Although aortitis and infectious aneurysm are very rare, they often have unfavorable prognosis and are caused by Gram-positive bacteria including Staphylococcus, Enterococcus, and Streptococcus pneumoniae. However, they also may occur as complications of acute infectious diarrhea; Salmonella infections may lead to abdominal aortitis, and the incidence is high in individuals at high risks of atherosclerosis. CT enables rapid diagnosis of aortitis, aortic dissection, and hematoma of vascular walls. Yersinia infection may cause complications, including bacteremia, mesenteric lymphadenitis, endocarditis, and infectious aneurysm, and these complications are common in patients with diabetes, chronic liver disease, poor nutrition status, and tumor, as well as in elderly patients. When bacteria are identified in blood cultures, CT may be helpful in diagnosis of aortitis. Infectious abdominal aneurysm has been reported following Campylobacter infection, particularly Campylobacter fetus infection. Although this is a very rare condition, there is a high risk of rupture. Therefore, early diagnosis is very important for prognosis, and surgical treatment is necessary along with antibiotic treatment."
+  },
+  {
+   "t": "p",
+   "pl": "Ostra biegunka może też występować w nieswoistych zapaleniach jelit i niedokrwiennym zapaleniu jelit, a TK może pomóc je odróżnić. W obrazie radiologicznym biegunki infekcyjnej pogrubienie ściany jelita (w oryginale: „hyperplasia”) może dawać „objaw pustego światła” (ang. _empty lumen sign_), a „pasmowate zagęszczenia tkanki tłuszczowej” (ang. _fat stranding_) są stosunkowo mniej nasilone niż w nieswoistych zapaleniach jelit lub niedokrwiennym zapaleniu jelit. W nieswoistych zapaleniach jelit mogą występować zagęszczenia tkanki tłuszczowej, „objaw grzebienia” (ang. _comb sign_), przetoki lub ropnie. Niedokrwienne zapalenie jelit często obejmuje esicę lub zagięcie śledzionowe, a głównym objawem radiologicznym jest naciek krezki. Te obrazy w TK mogą pomóc w ustaleniu przyczyny ostrej biegunki. Zależnie od przyczyny zapalenie różnie zmienia grubość ściany jelita. Jeśli zakażenie obejmuje jelito cienkie, ściana jelita w TK może być prawidłowa lub tylko nieznacznie obrzęknięta. Zakażenie _E. coli_ O157 lub zapalenie jelit wywołane przez _C. difficile_ cechuje w TK znaczne pogrubienie ściany okrężnicy.",
+   "en": "Acute diarrhea may also be present in inflammatory bowel diseases and ischemic enteritis, and CT may help in the differential diagnosis of these. On radiological findings, hyperplasia of bowel walls may lead to ‘empty lumen sign’ in infectious diarrhea, as well as relatively less ‘fat stranding’ compared to inflammatory bowel disease or ischemic enteritis. ‘Fat stranding’, ‘comb’ sign, fistula, or abscess may be found in inflammatory bowel diseases. Ischemic enteritis often invades the sigmoid colon or splenic flexure, and mesenteric infiltration is a major radiological finding. These CT findings may help in differential diagnosis of the cause of acute diarrhea. Different changes in the intestinal wall thickness caused by inflammation may be observed depending on the cause. If the infection invades the small intestine, the intestinal wall may be normal on CT or may only show mild edema. Infection by E. coli O157 or enteritis caused by C. difficile infection is characterized by severe hyperplasia of colon wall on CT."
+  },
+  {
+   "t": "h3",
+   "pl": "KQ2-5. Czy endoskopia pomaga w rozpoznaniu biegunki infekcyjnej?",
+   "en": "KQ2-5. Is endoscopy helpful in diagnosis of infectious diarrhea?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenia:**"
+  },
+  {
+   "t": "ol",
+   "pl": [
+    "Endoskopia nie jest zalecana u większości chorych z ostrą i przewlekłą biegunką infekcyjną. _(zalecenie silne, jakość danych: bardzo niska)_",
+    "Endoskopię lub sigmoidoskopię należy rozważyć w ostrej biegunce bez poprawy, w przetrwałej biegunce o niejasnej przyczynie u chorych na AIDS, w przetrwałej biegunce u osób uprawiających seks analny i w przetrwałej biegunce po niedawnej podróży. _(zalecenie silne, jakość danych: niska)_",
+    "Aspirację treści dwunastnicy można rozważyć w podejrzeniu zakażenia _Giardia_, _Strongyloides_, _Cystoisospora_ lub mikrosporydiami (_Microsporidia_). _(zalecenie słabe, jakość danych: niska)_"
+   ],
+   "en": [
+    "Endoscopy is not recommended in most acute and chronic infectious diarrhea patients. (Strong; Very low)",
+    "Endoscopy or sigmoidoscopy should be considered in acute diarrhea patients without improvement, in persistent unexplained diarrhea in acquired immune deficiency syndrome patients, persistent diarrhea in patients who have anal sexual intercourse, and persistent diarrhea in patients with recent travel history. (Strong; Low)",
+    "Duodenal aspiration may be considered when Giardia, Strongyloides, Cystoisospora, or Microsporidia infection is suspected. (Weak; Low)"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Choć ostra biegunka infekcyjna jest częsta u zdrowych osób, większość przypadków nie wymaga badań ani leczenia, bo szybko ustępuje samoistnie. Podobnie nie zaleca się endoskopii w celu ustalenia przyczyny biegunki. Biegunkę dzieli się na **ostrą (poniżej 14 dni), przetrwałą (14–29 dni) i przewlekłą (30 dni lub dłużej)**; endoskopię zaleca się w ostrej biegunce bez poprawy, w przetrwałej biegunce o niejasnej przyczynie u chorych na AIDS i w przetrwałej biegunce związanej z seksem analnym. Endoskopia może też być pomocna w przetrwałej biegunce po podróży w rejony tropikalne lub subtropikalne.",
+   "en": "Although acute infectious diarrhea is common in healthy individuals, most cases do not require tests or treatment as they recover spontaneously within short period. Likewise, endoscopy to evaluate the cause of diarrhea is also not recommended. Diarrhea is categorized into acute (less than 14 days), persistent (14 - 29 days), and chronic (30 days or longer), and endoscopy is recommended for acute diarrhea without improvement, persistent diarrhea of unclear etiology in AIDS patients, and persistent diarrhea associated with anal sexual intercourse. Endoscopy may also be helpful in persistent diarrhea after traveling to tropical or subtropical regions."
+  },
+  {
+   "t": "p",
+   "pl": "Do różnicowania ostrej biegunki wystarcza sigmoidoskopia. Kolonoskopia nie odgrywa istotnej roli w rozpoznawaniu ostrej biegunki infekcyjnej i nie jest zalecana, ale można ją rozważyć, gdy podejrzewa się inne choroby, np. raka jelita grubego. Nawet gdy wykonuje się kolonoskopię, należy w miarę możliwości unikać silnych środków przeczyszczających i przygotować chorego łagodną lewatywą. Endoskopia pozwala ocenić stan zapalny błony śluzowej okrężnicy i – dzięki biopsjom z różnych miejsc – różnicować rodzaje zapalenia jelit; jest szczególnie przydatna w rozpoznawaniu zapalenia jelit wywołanego przez CMV i _C. difficile_. Podczas endoskopii można też aspirować treść jelitową, co daje przydatne informacje do różnicowania zapaleń jelit. W jednym badaniu posiew treści jelitowej pobranej podczas endoskopii i posiew kału były zgodne w 91,2%, co sugeruje przydatność aspiracji treści jelitowej w diagnostyce. Ogólnie endoskopia jest bardziej przydatna w różnicowaniu biegunki przewlekłej niż ostrej, a szczególnie pomaga w rozpoznawaniu lambliozy, celiakii, choroby Leśniowskiego-Crohna, choroby Whipple’a i eozynofilowego zapalenia żołądka i jelit. Ponieważ ostra biegunka infekcyjna wynika głównie z zakażenia dolnego odcinka przewodu pokarmowego, gastroskopia nie jest w niej zalecana, choć u części chorych może być przydatna. Stwierdzenie trofozoitów w bioptacie lub aspiracie z dwunastnicy pozwala rozpoznać lambliozę, a aspiracja treści dwunastnicy jest też przydatna w podejrzeniu zakażenia _Strongyloides_, _Cystoisospora_ lub mikrosporydiami.",
+   "en": "Sigmoidoscopy is sufficient for differential diagnosis of acute diarrhea. Although colonoscopy does not play a significant role in the diagnosis of acute infectious diarrhea and is thus not recommended, it may be considered if other conditions, such as colon cancer, are suspected. Even when colonoscopy is used, strong laxatives should be avoided whenever possible, and the test should be done with light enema. Endoscopy may be used to confirm inflammation state of colon mucosa and to differentially diagnose various types of enteritis through biopsy at different sites; endoscopy is particularly useful in diagnosis of CMV enteritis and C. difficile enteritis. Moreover, intestinal juice may be aspirated during endoscopy to obtain useful information for differential diagnosis of enteritis. A previous study reported that bacterial culture of intestinal juice aspirated during endoscopy and stool culture had a 91.2% concordance rate, thus suggesting that intestinal juice aspiration may be useful in the diagnosis. In general, endoscopy is more useful for differential diagnosis of chronic diarrhea than acute diarrhea, and it is particularly helpful for diagnosis of Giardiasis, celiac disease, Crohn's disease, Whipple's disease, and eosinophilic gastroenteritis. Since acute infectious diarrhea is mostly caused by lower gastrointestinal tract infections, gastroscopy is not recommended for this; however, gastroscopy may still be useful for a subset of patients. If trophozoite is found in duodenal biopsy and aspiration, Giardiasis can be diagnosed, and duodenal aspiration is also useful for suspected Strongyloides, Cystoisospora, or Microsporidia infection."
+  }
+ ],
+ "keyPoints": [
+  "Badanie kału przy: krwi lub śluzie w stolcu, silnym bólu brzucha, objawach posocznicy, podejrzeniu ogniska – w kierunku _Salmonella_, _Shigella_, _Campylobacter_, _Yersinia_, _C. difficile_, STEC.",
+  "Próbka do laboratorium w ciągu 2 h (spadek pH hamuje wzrost _Shigella_); dalekie przewożenie – zamrożenie na suchym lodzie (−70°C).",
+  "PCR panelowy wykrywa więcej (30% vs 18%; 44,4% vs 17,8%), ale wykrywa też DNA martwych bakterii – wynik czytaj z obrazem klinicznym.",
+  "Leukocyty i laktoferyna w kale – niezalecane do ustalania przyczyny (zalecenie silne).",
+  "Posiew krwi: posocznica, podejrzenie duru, objawy ogólne, immunosupresja, niedokrwistość hemolityczna, gorączka po podróży; 2–3 posiewy, 20 ml, przed antybiotykiem.",
+  "STEC: powtarzaj Hb, płytki, elektrolity, mocznik/kreatyninę i szukaj schistocytów w rozmazie – spadek płytek w 1.–14. dniu zwiększa ryzyko HUS.",
+  "Endoskopia zwykle niepotrzebna; wystarcza sigmoidoskopia – gdy brak poprawy, u chorych na AIDS, po seksie analnym, po podróży z przetrwałą biegunką."
+ ],
+ "practice": [
+  "Zdrowy dorosły z wodnistą biegunką od 2 dni, bez krwi i gorączki – nie zlecaj posiewu kału; nawadnianie i obserwacja.",
+  "Gdy zlecasz posiew kału, poproś o świeży kał i dostarczenie do laboratorium w ciągu 2 godzin (lub przechowanie w lodówce).",
+  "Dodatni PCR po wyleczeniu nie oznacza czynnego zakażenia – nie lecz samego wyniku.",
+  "Podejrzenie STEC: morfologia z płytkami i kreatynina co 1–2 dni; spadek płytek to sygnał ostrzegawczy HUS."
+ ],
+ "safety": [
+  "Starszy chory z miażdżycą i salmonellozą, z utrzymującą się gorączką mimo leczenia – pomyśl o zapaleniu aorty lub tętniaku zakażonym (TK).",
+  "Przy biegunce krwistej unikaj silnych środków przeczyszczających przed kolonoskopią; wystarcza sigmoidoskopia po łagodnej lewatywie.",
+  "Ujemne leukocyty w kale nie wykluczają biegunki zapalnej – badanie ma małą czułość."
+ ],
+ "quiz": [
+  {
+   "q": "Do ilu godzin od pobrania próbka kału na posiew powinna trafić do laboratorium wg wytycznych?",
+   "options": [
+    "W ciągu 6 godzin",
+    "W ciągu 12 godzin",
+    "W ciągu 24 godzin",
+    "W ciągu 2 godzin"
+   ],
+   "correct": 3,
+   "explain": "Wszystkie próbki powinny dotrzeć w ciągu dwóch godzin, bo spadek pH kału hamuje wzrost m.in. _Shigella_; inaczej krótko w lodówce i transport na lodzie."
+  },
+  {
+   "q": "Dlaczego wytyczne zalecają ostrożną interpretację dodatniego wyniku panelowego PCR z kału?",
+   "options": [
+    "Bo PCR ma mniejszą czułość niż posiew",
+    "Bo wykrywa DNA także martwych bakterii",
+    "Bo nie wykrywa wirusów ani pasożytów",
+    "Bo wynik jest znany dopiero po tygodniu"
+   ],
+   "correct": 1,
+   "explain": "Badania molekularne wykrywają DNA niezależnie od żywotności drobnoustroju – wynik bywa dodatni po leczeniu, przy kolonizacji lub od flory prawidłowej."
+  },
+  {
+   "q": "Którego badania wytyczne nie zalecają w rozpoznawaniu przyczyn gorączki jelitowej (duru)?",
+   "options": [
+    "Posiewu krwi przed antybiotykiem",
+    "Odczynu Widala",
+    "Morfologii z rozmazem",
+    "Posiewu kału"
+   ],
+   "correct": 1,
+   "explain": "Odczyn Widala nie jest zalecany z powodu małej czułości i swoistości, reakcji krzyżowych i zmienności poziomu aglutynin w populacji."
+  },
+  {
+   "q": "Chory z zakażeniem _E. coli_ O157. Spadek którego parametru w 1.–14. dniu biegunki najbardziej zwiększa ryzyko zespołu hemolityczno-mocznicowego?",
+   "options": [
+    "Liczby płytek krwi",
+    "Liczby limfocytów",
+    "Stężenia albumin",
+    "Stężenia sodu"
+   ],
+   "correct": 0,
+   "explain": "Jeśli liczba płytek spada w ciągu 1–14 dni od początku biegunki, rośnie ryzyko HUS; gdy rośnie lub się stabilizuje, kontrole morfologii można zakończyć."
+  },
+  {
+   "q": "Chory na AIDS ma od 3 tygodni biegunkę o niejasnej przyczynie mimo badań kału. Co zalecają wytyczne?",
+   "options": [
+    "Gastroskopię z biopsją żołądka",
+    "Wyłącznie powtarzane posiewy kału",
+    "Endoskopię lub sigmoidoskopię",
+    "Tomografię komputerową jamy brzusznej"
+   ],
+   "correct": 2,
+   "explain": "Endoskopię lub sigmoidoskopię należy rozważyć m.in. w przetrwałej biegunce o niejasnej przyczynie u chorych na AIDS (zalecenie silne)."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Kiedy badać kał w ostrej biegunce (KQ2-1)?",
+   "back": "Krew lub śluz w stolcu, silny ból/tkliwość brzucha, objawy posocznicy, ryzyko ogniska; zależnie od wywiadu – _Vibrio_, noro-, rotawirusy."
+  },
+  {
+   "front": "Ile czasu na dostarczenie kału na posiew?",
+   "back": "Do 2 godzin (spadek pH hamuje _Shigella_); inaczej lodówka i transport na lodzie, daleko – suchy lód −70°C."
+  },
+  {
+   "front": "Podłoża: _Yersinia_, _Vibrio_, STEC",
+   "back": "_Yersinia_ – CIN (temp. pokojowa); _Vibrio_ – TCBS; STEC – MacConkey z sorbitolem."
+  },
+  {
+   "front": "Leukocyty/laktoferyna w kale – zalecane?",
+   "back": "Nie (zalecenie silne) – mała czułość, laktoferyna dodatnia też w nieinfekcyjnych zapaleniach jelit."
+  },
+  {
+   "front": "Posiew krwi w biegunce – wskazania",
+   "back": "Posocznica, podejrzenie duru, objawy ogólne, immunosupresja, niedokrwistość hemolityczna, gorączka po podróży w rejony duru."
+  },
+  {
+   "front": "Monitorowanie STEC",
+   "back": "Powtarzane Hb, płytki, elektrolity, mocznik/kreatynina; rozmaz – schistocyty."
+  },
+  {
+   "front": "Biegunka a krew obwodowa – co sugeruje eozynofilia, monocytoza, odczyn białaczkowy?",
+   "back": "Eozynofilia – pasożyty; monocytoza – patogeny wewnątrzkomórkowe (_Salmonella_); odczyn białaczkowy – szigeloza."
+  }
+ ],
+ "gloss": {
+  "STEC": "_E. coli_ wytwarzające toksynę Shiga (ang. Shiga toxin-producing E. coli); dawniej EHEC; ryzyko zespołu hemolityczno-mocznicowego.",
+  "ETEC": "Enterotoksyczne _E. coli_ – najczęstsza przyczyna biegunki podróżnych.",
+  "EIEC": "Enteroinwazyjne _E. coli_ – biegunka krwista, podobna do czerwonki.",
+  "EHEC": "Enterokrwotoczne _E. coli_ – praktycznie to samo co STEC.",
+  "EPEC": "Enteropatogenne _E. coli_.",
+  "EAEC": "Enteroagregacyjne _E. coli_.",
+  "KCDC": "Koreańskie Centrum Kontroli i Zapobiegania Chorobom (ang. Korea Centers for Disease Control and Prevention).",
+  "KQ": "Pytanie kluczowe (ang. key question) wytycznych.",
+  "PICO": "Schemat pytania klinicznego: populacja, interwencja, porównanie, wynik (ang. outcome).",
+  "PCR": "Reakcja łańcuchowa polimerazy – wykrywanie DNA drobnoustroju.",
+  "TMP/SMX": "Trimetoprim-sulfametoksazol (kotrimoksazol).",
+  "CMV": "Cytomegalowirus.",
+  "AIDS": "Zespół nabytego niedoboru odporności.",
+  "HUS": "Zespół hemolityczno-mocznicowy: niedokrwistość hemolityczna, małopłytkowość, ostre uszkodzenie nerek."
+ }
+}

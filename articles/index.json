@@ -110,6 +110,58 @@
    "why": "Szycie krocza po porodzie to codzienność stażu na położnictwie, a powikłania gojenia ma co **czwarta** kobieta. Duńskie badanie z placebo pokazuje, że **3 tabletki amoksycyliny z klawulanianem** w pierwszej dobie zmniejszają klinicznie istotne powikłania gojenia z **17% do 9%** (NNT 12) – choć główny punkt końcowy nie osiągnął istotności. Dobra lekcja czytania badań: punkt pierwszo- vs drugorzędowy."
   },
   {
+   "id": "2026-12-24-jelitowka-dzieci-konsensus",
+   "date": "2026-12-24",
+   "kind": "podstawy",
+   "domain": "pediatria",
+   "minutes": 25,
+   "long": false,
+   "lek": true,
+   "title": "Ostry nieżyt żołądkowo-jelitowy u dzieci – konsensus jordański 2022 (na podstawie ESPGHAN): nawadnianie, ondansetron, kiedy antybiotyk",
+   "titleOrig": "National Consensus for the Management of Acute Gastroenteritis in Jordanian Children: Consensus Recommendations Endorsed by the Jordanian Paediatric Society",
+   "why": "Jelitówka to najczęstszy powód telefonu od rodziców i wizyty dziecka na SOR. Ten krótki konsensus streszcza **wytyczne ESPGHAN** w 18 punktach: jak ocenić odwodnienie (**skala CDS**), kiedy hospitalizować, czym nawadniać (ORS o zmniejszonej osmolarności), kiedy karmić (**po 4–6 h**), kiedy **ondansetron**, racekadotryl, diosmektyt, probiotyki i cynk – a kiedy antybiotyk (rzadko) – z dawkami w mg/kg.",
+   "extra": "jelitowka"
+  },
+  {
+   "id": "2026-12-24-jelitowka-kor-1-wywiad-okres-wylegania",
+   "date": "2026-12-24",
+   "kind": "podstawy",
+   "domain": "zakazne",
+   "minutes": 15,
+   "long": false,
+   "lek": true,
+   "title": "Ostra biegunka infekcyjna u dorosłych – wytyczne koreańskie 2019, cz. 1/3: wywiad, okres wylęgania i powikłania",
+   "titleOrig": "Guideline for the Antibiotic Use in Acute Gastroenteritis (Introduction, Development of clinical guideline, KQ1)",
+   "why": "Przy biegunce najwięcej mówi **wywiad**: co i kiedy pacjent zjadł, czy podróżował, czy brał antybiotyki. Ta część uczy kojarzyć **okres wylęgania** z patogenem (1–6 h – gotowa toksyna _S. aureus_ / _B. cereus_; 8–16 h – _C. perfringens_; 16–72 h – _Salmonella_, _Shigella_, ETEC), pokarm z bakterią i objawy z powikłaniami (HUS, Guillain-Barré, reaktywne zapalenie stawów) – typowe pytania LEK.",
+   "extra": "jelitowka"
+  },
+  {
+   "id": "2026-12-24-jelitowka-kor-2-badania",
+   "date": "2026-12-24",
+   "kind": "podstawy",
+   "domain": "zakazne",
+   "minutes": 16,
+   "long": false,
+   "lek": true,
+   "title": "Ostra biegunka infekcyjna u dorosłych – wytyczne koreańskie 2019, cz. 2/3: badania kału, krwi, TK i endoskopia",
+   "titleOrig": "Guideline for the Antibiotic Use in Acute Gastroenteritis (KQ2)",
+   "why": "Kiedy w ogóle zlecać posiew kału, a kiedy posiew krwi? Ta część mówi, **u kogo badać kał**, w jakim kierunku, jak szybko dowieźć próbkę (**2 godziny**), czym różni się PCR panelowy od posiewu, dlaczego **odczyn Widala i leukocyty w kale** odchodzą do lamusa i jak w porę wyłapać HUS w morfologii.",
+   "extra": "jelitowka"
+  },
+  {
+   "id": "2026-12-24-jelitowka-kor-3-antybiotyki-loperamid",
+   "date": "2026-12-24",
+   "kind": "podstawy",
+   "domain": "zakazne",
+   "minutes": 16,
+   "long": false,
+   "lek": true,
+   "title": "Ostra biegunka infekcyjna u dorosłych – wytyczne koreańskie 2019, cz. 3/3: antybiotyki, loperamid i probiotyki",
+   "titleOrig": "Guideline for the Antibiotic Use in Acute Gastroenteritis (KQ3–KQ6)",
+   "why": "Najważniejsza praktycznie część: **kiedy dać antybiotyk w biegunce** (rzadko!), który (fluorochinolon czy **azytromycyna**), w jakiej dawce i jak długo, dlaczego **nie leczyć STEC** i zwykle salmonellozy niedurowej, a także kiedy wolno dać **loperamid** i czy probiotyki mają sens.",
+   "extra": "jelitowka"
+  },
+  {
    "id": "2026-12-24-odbyt-wses-1-ropien",
    "date": "2026-12-24",
    "kind": "podstawy",

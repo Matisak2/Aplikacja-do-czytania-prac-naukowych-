@@ -1,0 +1,634 @@
+{
+ "id": "2026-12-24-jelitowka-dzieci-konsensus",
+ "date": "2026-12-24",
+ "kind": "podstawy",
+ "domain": "pediatria",
+ "extra": "jelitowka",
+ "minutes": 25,
+ "minutesFull": 27,
+ "long": false,
+ "lek": true,
+ "title": "Ostry nieżyt żołądkowo-jelitowy u dzieci – konsensus jordański 2022 (na podstawie ESPGHAN): nawadnianie, ondansetron, kiedy antybiotyk",
+ "titleOrig": "National Consensus for the Management of Acute Gastroenteritis in Jordanian Children: Consensus Recommendations Endorsed by the Jordanian Paediatric Society",
+ "why": "Jelitówka to najczęstszy powód telefonu od rodziców i wizyty dziecka na SOR. Ten krótki konsensus streszcza **wytyczne ESPGHAN** w 18 punktach: jak ocenić odwodnienie (**skala CDS**), kiedy hospitalizować, czym nawadniać (ORS o zmniejszonej osmolarności), kiedy karmić (**po 4–6 h**), kiedy **ondansetron**, racekadotryl, diosmektyt, probiotyki i cynk – a kiedy antybiotyk (rzadko) – z dawkami w mg/kg.",
+ "scope": {
+  "full": true,
+  "text": "Całość pracy (bez bibliografii). Tło, metodyka i sytuacja epidemiologiczna w Jordanii (z 2. stanowiskiem) – w omówieniu z pełnym tekstem pod przyciskiem."
+ },
+ "readerNotes": [
+  "**Czasopismo i rodzaj pracy:** _International Journal of Pediatrics_ to czasopismo wydawnictwa Hindawi (masowe wydawnictwo otwartego dostępu, obecnie Wiley); to konsensus ekspertów jednego kraju, bez systematycznego przeglądu i bez oceny jakości danych (GRADE). Wartość pracy polega na tym, że wiernie streszcza **wytyczne ESPGHAN/ESPID 2014** – w razie wątpliwości sprawdzaj je w oryginale.",
+  "**Biegunka „przewlekająca się” > 14 dni:** w ESPGHAN biegunka **przetrwała** to trwająca ≥ 14 dni (w Polsce też tak się ją definiuje); przewlekła – zwykle > 4 tygodni.",
+  "**_C. difficile_ – metronidazol:** to zalecenie z 2014 r.; nowsze wytyczne IDSA/SHEA (2017, obejmujące też dzieci, i aktualizacja 2021) jako leczenie pierwszego rzutu podają **wankomycynę doustnie** lub fidaksomycynę; metronidazol – tylko w łagodnych postaciach u dzieci.",
+  "**Ondansetron 4 mg:** w tabeli stała dawka 4 mg; w badaniach i wytycznych ESPGHAN stosuje się **0,15 mg/kg** (zwykle 2 mg przy 8–15 kg, 4 mg przy 15–30 kg, 8 mg > 30 kg). Uwaga na wydłużenie QT.",
+  "**Błędy w oryginale:** w algorytmie odsyłacze do „stanowiska 7” (powinno być 8 – nawadnianie) i „tabeli 3” (powinno być 2 – antybiotyki); w tabeli 2 przy ceftriaksonie „50–mg/kg” (w ESPGHAN 50–100 mg/kg); w tabeli 3 przy racekadotrylu numeracja wskazań jest pomieszana.",
+  "**Polska:** ORS o zmniejszonej osmolarności (np. 60 mmol/l Na+ wg ESPGHAN – w Polsce popularne preparaty mają zwykle 60 mmol/l); loperamid i metoklopramid u dzieci – nie; dostępne są racekadotryl, diosmektyt, _L. rhamnosus_ GG i _S. boulardii_. **Cynk:** w Europie (dobrze odżywione dzieci) ESPGHAN go nie zaleca – to zalecenie dla krajów z niedoborami cynku.",
+  "**Szczepienie przeciw rotawirusom** jest w Polsce obowiązkowe i bezpłatne od 2021 r. (program szczepień ochronnych)."
+ ],
+ "source": {
+  "authors": "Mohammed Rawashdeh, Basim Al-Zoubi, Maha Barbar Aliwat, Salma Burayzat, Esam Alhindawi, Ali Attia Al-Matti, Eyad Altamimi",
+  "journal": "International Journal of Pediatrics",
+  "year": 2022,
+  "doi": "10.1155/2022/4456232",
+  "pmid": "36082204",
+  "pmcid": "PMC9448628",
+  "citation": "Rawashdeh M, Al-Zoubi B, Aliwat MB, et al. National Consensus for the Management of Acute Gastroenteritis in Jordanian Children: Consensus Recommendations Endorsed by the Jordanian Paediatric Society. Int J Pediatr. 2022;2022:4456232."
+ },
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Pełne tłumaczenie na język polski (bez bibliografii i numerów odnośników); 18 stanowisk konsensusu (w oryginale ramki graficzne) przepisano w tekście; rycinę 1 (algorytm) opisano słownie; poprawiono oczywiste odsyłacze w algorytmie (zaznaczone); dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "more",
+   "title": "Tło, metodyka i sytuacja w Jordanii",
+   "sum": "Biegunki to jedna z głównych możliwych do uniknięcia przyczyn zgonów dzieci < 5 lat (440 521 zgonów na świecie w 2017 r.); najczęstszą przyczyną ciężkiej biegunki są rotawirusy (na Bliskim Wschodzie do 78% hospitalizowanych AGE). W Jordanii prawie połowa dzieci nie dostaje optymalnego leczenia, a biegunce przypisano 3% zgonów dzieci < 5 lat w 2017 r. Szczepienie przeciw rotawirusom wprowadzono w 2015 r. FISPGHAN za priorytety uznaje: powszechne szczepienie, wczesne ORS i ograniczenie zbędnych interwencji.\n\nMetodyka: panel pediatrów i gastroenterologów dziecięcych przejrzał wytyczne międzynarodowe i piśmiennictwo; stanowiska przegłosowano na dwóch spotkaniach (przyjęcie przy zgodzie ≥ 70%), dostosowując je do dostępności leków w Jordanii. Konsensus poparło Jordańskie Towarzystwo Pediatryczne.\n\nSytuacja w Jordanii: rotawirusy dominowały (prawie połowa przypadków w 2011 r.); obciążenie biegunkami zwiększają miliony uchodźców, pandemia COVID-19, kryzys ekonomiczny, złe warunki w domach i niewłaściwe postępowanie domowe. **Stanowisko 2** (zgoda 100%): obciążenie AGE w Jordanii jest duże; potrzebne są badania lokalnej epidemiologii i etiologii.",
+   "min": 3,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "1. Tło",
+     "en": "1. Background"
+    },
+    {
+     "t": "p",
+     "pl": "Choroby biegunkowe są jedną z głównych na świecie możliwych do uniknięcia przyczyn zgonów dzieci poniżej 5. roku życia. W 2017 r. choroby biegunkowe u dzieci w wieku do 5 lat odpowiadały za 440 521 zgonów na świecie. Najczęstszą przyczyną ciężkiej biegunki u dzieci były rotawirusy, które w istotny sposób przyczyniają się do zachorowalności, umieralności i hospitalizacji dzieci poniżej 5. roku życia. Na Bliskim Wschodzie rotawirusy odpowiadały za do 78% hospitalizowanych przypadków ostrego nieżytu żołądkowo-jelitowego (ang. _acute gastroenteritis_, AGE). Mimo częstych bakteryjnych i wirusowych nieżytów żołądkowo-jelitowych w Jordanii prawie połowa dzieci nie otrzymuje optymalnego leczenia AGE. Szczepienie przeciw rotawirusom wprowadzono do krajowego programu szczepień w 2015 r. i najwyraźniej skutecznie ograniczyło ono nieżyty rotawirusowe. Mimo to nadal odnotowuje się zgony dzieci z powodu chorób biegunkowych – w 2017 r. biegunce przypisano 3% zgonów jordańskich dzieci poniżej 5. roku życia. Federacja Międzynarodowych Towarzystw Gastroenterologii, Hepatologii i Żywienia Dzieci (FISPGHAN) uznała za priorytety w AGE u dzieci powszechne szczepienie przeciw rotawirusom, wczesne stosowanie doustnego płynu nawadniającego (ang. _oral rehydration solution_, ORS) i ograniczenie niewłaściwych interwencji medycznych. Ponieważ brak regionalnych i krajowych wytycznych dotyczących AGE, osiągnięto konsensus w sprawie postępowania w AGE u dzieci w Jordanii. Stanowiska konsensusu dostosowują międzynarodowe zalecenia do warunków Jordanii i jej systemu opieki zdrowotnej. Zalecenia poparło Jordańskie Towarzystwo Pediatryczne.",
+     "en": "Diarrhoeal diseases are one of the leading worldwide preventable causes of death among children under 5 years of age. In 2017, diarrhoeal diseases in children 5 years and younger were responsible for 440,521 deaths globally. Rotavirus was the most common cause of severe diarrhoea in children and is therefore an important contributor to morbidity, mortality, and hospitalisation among children under 5 years. In the Middle East, up to 78% of hospitalised acute gastroenteritis (AGE) cases were attributable to rotavirus. Despite the high rate of bacterial and viral gastroenteritis in Jordan, almost half of children do not receive optimal AGE treatment. Rotavirus vaccination was introduced in 2015 to the national immunisation program and seemingly proved effective in reducing rotavirus-related gastroenteritis. Despite this, child mortality due to diarrhoeal diseases is still reported, with 3% of deaths among Jordanian children under 5 years in 2017 attributed to diarrhoea. The Federation of International Societies of Paediatric Gastroenterology, Hepatology and Nutrition (FISPGHAN) has prioritised universal rotavirus immunisation, early use of oral rehydration solution (ORS), and the limitation of inappropriate medical interventions when addressing paediatric AGE. With neither regional nor local guidelines available for AGE, a consensus was reached on the management of paediatric AGE in Jordan. Consensus statements were provided that adapt international recommendations on AGE management to the national context of Jordan and its healthcare system. Consensus recommendations are endorsed by the Jordanian Paediatric Society."
+    },
+    {
+     "t": "h3",
+     "pl": "2. Metodyka",
+     "en": "2. Methodology"
+    },
+    {
+     "t": "p",
+     "pl": "Panel doświadczonych pediatrów i gastroenterologów dziecięcych przejrzał międzynarodowe wytyczne i dostępne piśmiennictwo w odniesieniu do sytuacji AGE i systemu opieki zdrowotnej w Jordanii. Stanowiska dotyczące rozpoznawania, leczenia i zapobiegania AGE zaproponowano i przedyskutowano na pierwszym spotkaniu. Następnie opracowano projekty stanowisk – przyjętych lub zaadaptowanych z wytycznych międzynarodowych – i głosowano nad nimi na drugim spotkaniu. Ostateczne brzmienie stanowisk panel uzgadniał i ustalał większością głosów (zgoda ≥ 70%). Zalecenia dotyczące nawadniania i farmakoterapii oparto na dowodach i uzgodniono z wytycznymi międzynarodowymi. Tam, gdzie to stosowne, zalecenia dostosowano do lokalnej dostępności leków i lokalnych charakterystyk produktów. Następnie opracowano krajowy konsensus postępowania w AGE u dzieci w Jordanii, przejrzany przez wszystkich autorów.",
+     "en": "A panel of senior paediatricians and paediatric gastroenterologists reviewed international guidelines and available relevant literature in relation to the AGE landscape and the healthcare system in Jordan. Statements on the diagnosis, clinical management, and prevention of AGE were suggested and discussed in an initial meeting. Draft statements were then developed, adopted or adapted from international guidelines, and voted upon in a second meeting. The final statement wording was deliberated by the panel and established based on a majority voting system (≥70% agreement). Rehydration and pharmacological therapy were evidence-based and consistent with international guidelines. Where applicable, recommendations were adjusted to reflect local availability and local labels. The national consensus on the management of paediatric AGE in Jordan was then drafted and reviewed by all authors."
+    },
+    {
+     "t": "h3",
+     "pl": "4. Obciążenie AGE w Jordanii",
+     "en": "4. Burden of AGE in Jordan"
+    },
+    {
+     "t": "p",
+     "pl": "Nieliczne i rozproszone w czasie badania epidemiologiczne próbowały opisać sytuację AGE w Jordanii. Rotawirusy przez lata pozostawały dominującą przyczyną AGE u jordańskich dzieci i w 2011 r. odpowiadały za prawie połowę wszystkich przypadków. Mimo stałych lokalnych działań i kampanii szczepień przeciw rotawirusom umieralność, zachorowalność i hospitalizacje z powodu biegunki pozostają w Jordanii duże – z powodu obecności milionów uchodźców, pandemii choroby koronawirusowej 2019 (COVID-19), pogarszającej się sytuacji ekonomicznej i słabego korzystania z opieki medycznej. W 2017 r. biegunce przypisano łącznie 3% zgonów jordańskich dzieci poniżej 5. roku życia, a złe warunki w gospodarstwach domowych odgrywają dużą rolę w występowaniu biegunki w środowiskach o niskich dochodach i wiejskich. Częste są też problemy związane z wykształceniem matek i niewłaściwym postępowaniem z AGE w domu, co dodatkowo zwiększa obciążenie tą chorobą wśród dzieci. Potrzebne są dalsze ogólnokrajowe badania i kampanie zdrowia publicznego, by zwiększać świadomość AGE i ustalić wpływ poprawy warunków sanitarnych, szczepień przeciw rotawirusom i obecności uchodźców na epidemiologię, ciężkość i etiologię biegunki u dzieci w Jordanii.",
+     "en": "While few and widely dispersed across the years, epidemiological studies have attempted to paint the AGE landscape in Jordan. Rotavirus was shown to be a persistently predominant cause of AGE in Jordanian children across the years, accounting for almost half of all AGE cases in 2011. Despite continued local efforts and rotavirus vaccination campaigns, diarrhoea-related mortality, morbidity, and hospital admission remain high in Jordan due to the presence of millions of refugees in the country, the pandemic of the coronavirus disease 2019 (COVID-19), the worsening economic status, and the poor utilisation of medical services. In total, 3% of deaths among Jordanian children under 5 years of age were attributed to diarrhoea in 2017, and poor household conditions play a major role in the occurrence of diarrhoea in low-income/rural settings. Maternal education and inadequate home-based AGE management practices are also prevalent, which further contribute to the burden of this disease among children. Further nationwide studies and public health campaigns are needed in order to promote AGE-related awareness and establish the impact of improved sanitation, rotavirus immunisation, and the burden of refugees on the epidemiology, severity, and aetiology of diarrhoea among paediatric populations in Jordan."
+    },
+    {
+     "t": "p",
+     "pl": "**Stanowisko 2** (zgoda 100%). Obciążenie AGE w Jordanii jest duże. Potrzebne są dalsze badania lokalnej epidemiologii i etiologii (czynników sprawczych) AGE.",
+     "en": "Consensus Statement 2 (100% agreement). The burden of AGE is high in Jordan. Further research is needed on the local epidemiology and aetiology (causative agents) of AGE."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "3. Definicja AGE",
+   "en": "3. Definition of AGE"
+  },
+  {
+   "t": "p",
+   "pl": "Dotąd brak powszechnie przyjętej definicji AGE. W praktyce klinicznej i badaniach szeroko akceptowane są jednak wspólne europejskie wytyczne postępowania w AGE u dzieci z 2014 r., dlatego ich definicję zaadaptowano w Jordanii. Uznano za właściwe pominięcie liczby typowych wypróżnień na dobę jako kryterium AGE, by uniknąć nadrozpoznawania, bo częstość stolców zależy od wieku i diety. Częste wypróżnienia nie są rzadkością w pierwszym miesiącu życia – niemowlęta mogą wtedy oddawać stolec ponad 6 razy na dobę. Pominięcie to podkreśla też, że w rozpoznaniu AGE ważniejsza jest konsystencja stolca niż ich częstość. Biegunka przewlekająca się wykraczała poza zakres konsensusu, który dotyczy ostrej biegunki u niemowląt i dzieci. Biegunkę przetrwałą dobrze omawiają wytyczne międzynarodowe, np. wytyczne Europejskiego Towarzystwa Gastroenterologii, Hepatologii i Żywienia Dzieci i Europejskiego Towarzystwa Pediatrycznych Chorób Zakaźnych (ESPGHAN/ESPID) z 2014 r. W związku z tym uzgodniono następującą uproszczoną definicję AGE.",
+   "en": "To date, there is no universal definition for AGE. However, the 2014 joint European guidelines for the management of AGE in children is widely accepted in clinical practice; also, studies and its definition of AGE were therefore adapted in Jordan. It was found appropriate to omit the number of typical evacuations per day as a criterion for AGE to avoid AGE overdiagnosis since stool frequency varies by age and diet. High bowel frequency is not uncommon in the first month of life, in which period infants can evacuate more than 6 times per day. This omission also serves to further emphasise the importance of considering stool consistency rather than stool frequency in the diagnosis of AGE. Persistent diarrhoea was beyond the scope of this consensus, which focuses on the management of acute diarrhoea in both infants and children. The concept of persistent diarrhoea is well addressed in international guidelines, such as the European Society for Paediatric Gastroenterology Hepatology and Nutrition/European Society for Paediatric Infectious Diseases (ESPGHAN/ESPID) 2014 guidelines. Consequently, the following simplified definition of AGE was agreed on as follows."
+  },
+  {
+   "t": "p",
+   "pl": "**Stanowisko 1** (zgoda 85,7%). AGE u niemowląt i dzieci definiuje się jako zmniejszenie konsystencji stolców (luźne lub płynne) i/lub zwiększenie częstości wypróżnień, z gorączką lub wymiotami albo bez nich. Zmiana konsystencji stolca w porównaniu z wcześniejszą bardziej wskazuje na AGE niż liczba stolców, zwłaszcza w pierwszych miesiącach życia. Ostra biegunka trwa zwykle **krócej niż 7 dni**; jeśli trwa **dłużej niż 14 dni**, nazywa się ją biegunką przewlekającą się (ang. _prolonged_).",
+   "en": "Consensus Statement 1 (85.7% agreement). AGE in infants and children is defined as a decrease in the consistency of stools (loose or liquid) and/or an increase in the frequency of evacuations, with or without fever or vomiting. However, a change in stool consistency versus previous stool consistency is more indicative of AGE than stool number, particularly in the first months of life. Acute diarrhoea usually lasts less than 7 days; if it lasts longer than 14 days, it is called prolonged diarrhoea."
+  },
+  {
+   "t": "h",
+   "pl": "5. Zapobieganie AGE",
+   "en": "5. Prevention of AGE"
+  },
+  {
+   "t": "p",
+   "pl": "W krajach bez rutynowych szczepień przeciw rotawirusom obciążenie nieżytem rotawirusowym widać zarówno w kosztach opieki zdrowotnej, jak i w korzystaniu z niej (wizyty w podstawowej opiece, na SOR i hospitalizacje) – nawet w krajach o wysokich dochodach. Korzyść z wprowadzenia szczepionek przeciw rotawirusom do krajowych programów szczepień w zapobieganiu biegunkom rotawirusowym jest więc jednoznaczna, zwłaszcza w krajach wysokiego ryzyka z dużą zachorowalnością i umieralnością. Wprowadzenie szczepionki przeciw rotawirusom w Jordanii w 2015 r. doprowadziło do wyraźnego spadku udziału nieżytów rotawirusowych wśród przypadków AGE u dzieci – z około 50% do 6%. Wysoki odsetek zaszczepionych (90–95%) w Jordanii jest zgodny z priorytetami FISPGHAN. Same szczepienia przeciw rotawirusom nie wystarczą jednak, by zmniejszyć obciążenie AGE. Priorytetami zdrowia publicznego powinny być też inne częste przyczyny wirusowe i bakteryjne, których udział ma wzrosnąć po powszechnym szczepieniu przeciw rotawirusom. Trzeba też uwzględniać przejściowe kryzysy humanitarne i globalne, takie jak pandemia COVID-19 i napływ uchodźców, ze względu na ich wpływ na sytuację AGE. Złe odżywianie i niebezpieczna woda oraz złe warunki sanitarne to główne czynniki ryzyka zgonu z powodu biegunki i były istotnie związane z epizodami biegunki u dzieci w Jordanii. Dlatego niezbędna jest edukacja zdrowotna podkreślająca znaczenie dobrej higieny i odżywiania (mycie rąk, dostęp do czystej wody i czystych toalet), zwłaszcza w środowiskach wysokiego ryzyka o ograniczonych zasobach (np. obozy dla uchodźców i obszary wiejskie) w Jordanii.",
+   "en": "The burden of rotavirus-related gastroenteritis is evident on economic level (healthcare cost) and healthcare utilisation (primary care visits, emergency department visits, and hospitalization) in countries with no routine rotavirus immunisation, even in high-income settings. As such, the benefit of the introduction of rotavirus vaccines into national immunisation programs has been clear-cut in regard to the prevention of rotavirus diarrhoeal episodes, particularly in high-risk countries with high morbidity and mortality. The introduction of the rotavirus vaccine in Jordan in 2015 led to a notable decrease in rotavirus-related gastroenteritis from approximately 50% to 6% of paediatric AGE cases. The high rotavirus vaccination rate (90 to 95%) reported in Jordan is in line with the FISPGHAN priorities in AGE management. However, rotavirus vaccination alone is not sufficient to address the burden of AGE. Other common viral and bacterial aetiologies that are expected to increase in prevalence after comprehensive rotavirus vaccination should also be included in public health priorities. Additionally, transient humanitarian/global emergencies such as the COVID-19 pandemic and refugees should be accounted for considering their influence on the AGE landscape. Poor nutrition and unsafe water/sanitation are the leading risk factors of diarrhoea-related mortality and were significantly associated with diarrhoeal episodes among children in Jordan. Thus, it is essential to provide health education promoting the importance of good sanitation and nutrition (i.e., hand washing, access to clean water, and access to clean toilets), particularly among high-risk low-resource settings (e.g., refugee camps and rural areas) within Jordan."
+  },
+  {
+   "t": "p",
+   "pl": "**Stanowisko 3** (zgoda 100%). Szczepionki przeciw rotawirusom zmieniają epidemiologię, liczbę hospitalizacji i umieralność związaną z AGE i należy je stosować. Inne działania zapobiegawcze to dobre odżywianie, edukacja zdrowotna oraz właściwe warunki sanitarne i higiena.",
+   "en": "Consensus Statement 3 (100% agreement). Rotavirus vaccines affect the epidemiology, hospital admissions and mortality related to AGE and should be used. Other preventative measures include good nutrition, health education and adequate sanitation and hygiene."
+  },
+  {
+   "t": "h",
+   "pl": "6. Ocena odwodnienia",
+   "en": "6. Dehydration Assessment"
+  },
+  {
+   "t": "p",
+   "pl": "Odwodnienie jest jednym z głównych skutków biegunki i od dawna służy do oceny jej nasilenia i ciężkości. Najdokładniej można je ocenić na podstawie odsetka utraconej masy ciała, choć zwykle jest to niewykonalne. Uniwersalne zalecenia FISPGHAN dotyczące AGE proponują zamiast tego ocenę parametrów fizykalnych: napięcia (turgoru) skóry, zapadnięcia gałek ocznych, wyglądu ogólnego, czasu powrotu kapilarnego i błon śluzowych. W tym duchu w praktyce można stosować skale odwodnienia oparte na tych kryteriach; najbardziej wiarygodna jest **Kliniczna Skala Odwodnienia** (ang. _Clinical Dehydration Scale_, CDS) (tabela 1). CDS to zwalidowane narzędzie oceniające odwodnienie na podstawie czterech cech klinicznych: wyglądu ogólnego, oczu, błon śluzowych i łez. Punktacja pozwala zaliczyć pacjenta do grupy bez odwodnienia, z pewnym (niewielkim) odwodnieniem lub z odwodnieniem umiarkowanym do ciężkiego. Niektóre badania wskazują jednak, że łączne dane ujawniają ograniczenia wartości diagnostycznej CDS, zwłaszcza w krajach o niskich dochodach. Danych na ten temat jest jednak niewiele. Gdy to możliwe, dzieci z AGE powinny przejść pełne badanie przedmiotowe, a CDS można stosować w warunkach ograniczonych zasobów, ambulatoryjnych lub w podstawowej opiece, gdy nie da się ocenić potrzebnych parametrów fizykalnych.",
+   "en": "Dehydration is one of the major consequences of diarrhoea and has long been used to assess its extent and severity. While generally impracticable, dehydration can most accurately be assessed through percentage body weight lost. Alternatively, the FISPGHAN universal recommendations for AGE suggest the use of physical parameters such as skin turgor, sunken eyes, general appearance, capillary refill time, and mucous membranes for the assessment of dehydration. In this spirit, the dehydration scales incorporating these criteria can be used in practice, the most reliable of which is the Clinical Dehydration Scale (CDS) (Table 1). The CDS is a validated tool which assesses dehydration based on four clinical characteristics, namely, general appearance, eyes, mucous membranes, and tears. The scoring system allows physicians to classify patients as having no dehydration, some dehydration, or moderate-to-severe dehydration. However, some studies suggest that collective evidence reveals the limitations of the diagnostic value of CDS, particularly in low-income settings. That being said, data in this regard remain limited. When possible, children presenting with AGE should undergo complete physical evaluation and the CDS can be used in low-resource, outpatient, or primary care settings where necessary physical parameters cannot be assessed."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 1. Kliniczna Skala Odwodnienia (CDS)",
+   "head": [
+    "Cecha",
+    "0 pkt",
+    "1 pkt",
+    "2 pkt"
+   ],
+   "rows": [
+    [
+     "Wygląd ogólny",
+     "prawidłowy",
+     "pragnienie, niepokój lub ospałość, ale drażliwość przy dotyku",
+     "senność, wiotkość, chłodna lub spocona skóra; ± śpiączka"
+    ],
+    [
+     "Oczy",
+     "prawidłowe",
+     "lekko zapadnięte",
+     "bardzo zapadnięte"
+    ],
+    [
+     "Błony śluzowe",
+     "wilgotne",
+     "lepkie",
+     "suche"
+    ],
+    [
+     "Łzy",
+     "obecne",
+     "zmniejszone",
+     "brak łez"
+    ]
+   ],
+   "note": "0 pkt – bez odwodnienia; 1–4 pkt – pewne (niewielkie) odwodnienie; 5–8 pkt – odwodnienie umiarkowane/ciężkie. Tabela przedrukowana w oryginale za zgodą z pracy Friedmana i wsp."
+  },
+  {
+   "t": "p",
+   "pl": "**Stanowisko 4** (zgoda 100%). Odwodnienie należy oceniać na podstawie pełnego badania przedmiotowego. W warunkach ograniczonych zasobów, ambulatoryjnych lub w podstawowej opiece odwodnienie można ocenić Kliniczną Skalą Odwodnienia (CDS, tabela 1).",
+   "en": "Consensus Statement 4 (100% agreement). Dehydration assessment should be carried out through complete physical evaluation. In a low-resource, outpatient or primary care setting, dehydration can be evaluated through the clinical dehydration scale (CDS, Table 1)."
+  },
+  {
+   "t": "h",
+   "pl": "7. Diagnostyka",
+   "en": "7. Diagnostic Workup"
+  },
+  {
+   "t": "p",
+   "pl": "Zarówno zalecenia ESPGHAN/ESPID, jak i nowsze FISPGHAN podkreślają, że u ogromnej większości dzieci z AGE diagnostyka jest zbędna. Wyjątki to przypadki, w których mogą wystąpić groźne dla życia powikłania: objawy trwające ponad 7 dni, skrajnie ciężki obraz kliniczny (np. posocznica), podróż do rejonów wysokiego ryzyka lub w czasie epidemii oraz choroby przewlekłe zwiększające podatność na zakażenia (np. nowotwór i niedobór odporności). Konsensus przyjmuje te kryteria, dodając granicę wieku 6 miesięcy. Wirusowy AGE występuje najczęściej w najmłodszych grupach wieku, bardziej podatnych na choroby. Ponadto dzieci poniżej 6. miesiąca życia często korzystają dzięki karmieniu piersią z ochronnego działania przeciwciał matki, chroniących też przed patogenami wirusowymi. Okres noworodkowy i wczesnoniemowlęcy cechuje ograniczona, niedojrzała odporność, a w konsekwencji zależność od odporności matki i duża podatność na zakażenia. Dlatego u dzieci w wieku 6 miesięcy lub młodszych należy poważnie rozważyć badania diagnostyczne, by właściwie rozpoznać ewentualne ciężkie zakażenie przebiegające pod postacią AGE. O potrzebie badań decyduje ocena kliniczna i nie należy ich nadużywać. Jest to szczególnie ważne w Jordanii, gdzie badanie wszystkich dzieci poniżej 6. miesiąca życia z AGE może być niewykonalne w ośrodkach o dużym obciążeniu. Ponadto niektóre ośrodki w regionach o ograniczonych zasobach nie mogą wykonać nawet prostych badań krwi, więc zalecenie to nie będzie możliwe do zastosowania w całej Jordanii.",
+   "en": "Both the ESPGHAN/ESPID and more recent FISPGHAN recommendations emphasise the dispensability of diagnostic workup for the vast majority of children with AGE. Exceptions include cases where complications might arise and be life-threatening, such as symptoms persisting for more than 7 days, extremely severe clinical presentation (e.g., sepsis), travel to high-risk areas or during disease outbreaks, and patients who have underlying chronic conditions that render them susceptible to infections (e.g., cancer and immune deficiency). Consistently, these criteria are adopted in the current consensus, with the addition of an age cut-off of 6 months. Viral AGE most often occurs in younger age groups, who are more susceptible to diseases. Moreover, children below the age of 6 months often benefit through breastfeeding from the protective effect of maternal antibodies, which also protect against viral pathogens. The neonatal and early infancy period is characterised by limited/immature immune defences and consequently reliance on maternal immunity and high susceptibility to infections. Diagnostic investigations should therefore be strongly considered in children aged 6 months or younger in order to adequately address any possibly severe infection that might be manifesting as AGE. To note that clinical judgment is essential in determining the need for diagnostic investigations, this should not be abused. This is particularly important in Jordan, where conducting diagnostic investigations for all children below the age of 6 months presenting with AGE might not be feasible in high-volume centres. Moreover, some centres in low-resource regions do not have the capacity to conduct simple bloodwork, and as such, this recommendation would not be applicable across all Jordan."
+  },
+  {
+   "t": "p",
+   "pl": "**Stanowisko 5** (zgoda 71,42%). Dzieci z AGE nie wymagają badań diagnostycznych, z wyjątkiem pacjentów: ① **poniżej 6. miesiąca życia**; ② z chorobami przewlekłymi (np. nowotwór, nieswoiste zapalenie jelit, niedobory odporności, cukrzyca); ③ w bardzo ciężkim stanie przy przyjęciu; ④ z biegunką przewlekającą się, gorączkową biegunką inwazyjną lub biegunką krwistą z gorączką lub bez; ⑤ po podróży do rejonów wysokiego ryzyka lub w czasie epidemii.",
+   "en": "Consensus Statement 5 (71.42% agreement). Children presenting with AGE require no diagnostic investigations, except in patients: younger than 6 months; with underlying chronic conditions (e.g. cancer, inflammatory bowel diseases, immune deficiency disorders, diabetes mellitus); that are very sick at time of presentation; with prolonged diarrhoea, febrile invasive diarrhoea or bloody diarrhoea with or without fever; with known travel to high-risk areas or during disease outbreak."
+  },
+  {
+   "t": "h",
+   "pl": "8. Wskazania do hospitalizacji",
+   "en": "8. Indications for Hospital Admission"
+  },
+  {
+   "t": "p",
+   "pl": "W AGE lekarz powinien wiedzieć, kiedy przyjąć dziecko do szpitala. Pozwala to zapewnić właściwą opiekę w przypadkach krytycznych lub wysokiego ryzyka, a jednocześnie zmniejszyć obciążenie i tak przeciążonego systemu opieki zdrowotnej dzięki unikaniu zbędnych przyjęć. Dlatego w konsensusie przyjęto wskazania do hospitalizacji z wytycznych ESPGHAN/ESPID 2014, dodając zaburzenia elektrolitowe i/lub kwasowo-zasadowe. Podkreśla to znaczenie wyrównywania zaburzeń u odwodnionego dziecka i zapobiegania przejściu w poważne powikłania. Zaleca się więc przyjmowanie pacjentów wysokiego ryzyka i ścisłe monitorowanie do czasu odpowiedzi na leczenie i poprawy. Kryteria wypisu pozostawiono ocenie klinicznej lekarza prowadzącego.",
+   "en": "In case of AGE, physicians should know when to admit patients to the hospital. This not only would allow providing adequate medical care for critical or high-risk cases but also would serve to reduce the burden on the already-struggling healthcare system through the prevention of overadmission. The indications for hospital admission set forth by the ESPGHAN/ESPID 2014 guidelines were therefore adopted in this consensus, with the addition of cases presenting with electrolyte and/or acid/base imbalance. The latter serves to emphasise the importance of correcting imbalances in the dehydrated child and of preventing progression to serious clinical complications. Accordingly, it is recommended that high-risk patients be admitted and closely monitored until response to treatment and improvement. Discharge criteria are left to the clinical judgment of the treating physician."
+  },
+  {
+   "t": "p",
+   "pl": "**Stanowisko 6** (zgoda 100%). Wskazania do hospitalizacji: ① wstrząs; ② odwodnienie umiarkowane do ciężkiego; ③ zaburzenia neurologiczne (letarg, drgawki itp.); ④ uporczywe wymioty; ⑤ niepowodzenie nawadniania doustnego; ⑥ podejrzenie choroby chirurgicznej; ⑦ zaburzenia elektrolitowe i/lub kwasowo-zasadowe; ⑧ brak warunków do bezpiecznej obserwacji i leczenia w domu.",
+   "en": "Consensus Statement 6 (100% agreement). Indications for hospital admission: shock; moderate-to-severe dehydration; neurological abnormalities (lethargy, seizures, etc.); intractable vomiting; failure of oral rehydration; suspected surgical condition; electrolyte and/or acid/base imbalance; unmet conditions for safe follow-up and home management."
+  },
+  {
+   "t": "h",
+   "pl": "9. Powikłania AGE",
+   "en": "9. Complications of AGE"
+  },
+  {
+   "t": "p",
+   "pl": "AGE u dzieci wiąże się z wieloma powikłaniami, które mogą prowadzić do poważnych skutków. Nieleczony AGE może prowadzić do pogorszenia stanu w postaci ostrego uszkodzenia nerek, kwasicy metabolicznej, objawów neurologicznych i encefalopatii, a także innych poważnych powikłań, w tym wstrząsu z ciężkiego odwodnienia i zgonu. Wczesna interwencja i zapobieganie są więc kluczowe, by nie dopuścić do postępu objawów AGE i złych wyników leczenia, zwłaszcza w grupach dzieci wysokiego ryzyka.",
+   "en": "Many clinical complications are associated with AGE in children, which could lead to serious and severe outcomes. If untreated, AGE can lead to clinical deterioration manifesting as acute kidney injury, metabolic acidosis, neurologic manifestations, and encephalopathy, among other serious complications in addition to severe dehydration-related shock and death. Early intervention and prophylaxis are therefore essential for the prevention of AGE symptom progression and poor clinical outcomes, particularly among high-risk paediatric populations."
+  },
+  {
+   "t": "p",
+   "pl": "**Stanowisko 7** (zgoda 100%). Powikłania AGE u dzieci to: odwodnienie prowadzące do wstrząsu i zgonu; ostre uszkodzenie nerek; kwasica metaboliczna; objawy neurologiczne; posocznica i rozsiane wykrzepianie wewnątrznaczyniowe; zespół hemolityczno-mocznicowy.",
+   "en": "Consensus Statement 7 (100% agreement). Complications of AGE in children include: dehydration leading to shock and death; acute kidney injury; metabolic acidosis; neurologic manifestations; sepsis and disseminated intravascular coagulation; haemolytic uremic syndrome."
+  },
+  {
+   "t": "h",
+   "pl": "10. Leczenie AGE",
+   "en": "10. Management of AGE"
+  },
+  {
+   "t": "h3",
+   "pl": "10.1. Nawadnianie",
+   "en": "10.1. Rehydration"
+  },
+  {
+   "t": "p",
+   "pl": "Nawadnianie pozostaje podstawą leczenia AGE. Większość wytycznych zgodnie zaleca ORS jako leczenie pierwszego rzutu w odwodnieniu łagodnym do umiarkowanego, a nawadnianie dożylne w ciężkim odwodnieniu. W ostatnich latach zaleca się i stosuje coraz częściej płyny o zmniejszonej osmolarności (60–75 mmol Na+) u dzieci z odwodnieniem łagodnym do umiarkowanego, które tolerują płyny doustne. W odwodnieniu umiarkowanym ORS okazał się porównywalny z nawadnianiem dożylnym (i.v.), co pozwala uniknąć ryzyka i dłuższego pobytu w szpitalu związanych z leczeniem i.v. Dostępne są różne składy ORS, z dużą zmiennością geograficzną. W Jordanii wybór ORS ogranicza się do płynów o zmniejszonej osmolarności według receptury Światowej Organizacji Zdrowia (WHO) (75 mmol Na+). W ciężkim odwodnieniu lub przy niepowodzeniu nawadniania doustnego należy w miarę możliwości podjąć nawadnianie i.v. Nawadnianie przez zgłębnik nosowo-żołądkowy to skuteczny i bezpieczny sposób podawania płynu, który można zastosować, jeśli nie udaje się założyć dostępu dożylnego. W konsensusie przyjęto zalecenia grupy roboczej FISPGHAN z niewielkimi zmianami uwzględniającymi dostępne stężenia ORS. Metaanalizy dostępnych danych wykazują niewielkie różnice lub ich brak między szybkim (1–2 godziny) a wolnym (2–4 godziny) nawadnianiem i.v. u stabilnych dzieci pod względem niepowodzeń leczenia i skuteczności nawodnienia. Szybkie nawadnianie może jednak wydłużać hospitalizację i zwiększać ryzyko ponownego przyjęcia. Jest to zgodne z tym, że nawadnianie i.v. na ogół niesie większe ryzyko niż nawadnianie doustne.",
+   "en": "Rehydration remains the cornerstone of AGE treatment. The majority of available clinical guidelines agree on the use of ORS for the first-line management of mild to moderate dehydration and intravenous rehydration in case of severe dehydration. Recent years have seen a general trend towards the recommendation and use of reduced osmolarity solutions (60–75 mmol Na+) for the rehydration of children with mild to moderate dehydration who can tolerate oral solutions. ORS was found to be comparable to intravenous (IV) rehydration for moderately dehydrated patients, which can thus spare the risks and increased hospital stay associated with IV therapy. Different ORS compositions are available with wide geographical variability. In Jordan, ORS options remain limited to reduced osmolarity World Health Organization (WHO) formulation solutions (75 mmol Na+). In the case of severe dehydration or failure of oral rehydration, IV rehydration should be attempted when possible. Rehydration through a nasogastric tube is an effective and safe way to deliver rehydration fluid that can be attempted if an IV line cannot be established. The recommendations of the FISPGHAN Working Group were adopted in the present consensus with minor modifications taking into consideration available ORS concentrations. Meta-analyses of available evidence show little to no differences between rapid (1-2 hours) and slow (2-4 hours) IV rehydration among stable children in terms of treatment failure and rehydration rates. However, rapid rehydration might lead to longer hospitalisation and higher risk of readmission. This is in line with the use of IV rehydration, which generally carries higher risks compared to oral rehydration therapy."
+  },
+  {
+   "t": "p",
+   "pl": "**Stanowisko 8** (zgoda 71,4%). **ORS o zmniejszonej osmolarności (75 mmol/l Na+)** zaleca się jako leczenie pierwszego rzutu u dzieci z AGE z odwodnieniem łagodnym lub umiarkowanym. Wszystkie inne metody leczenia należy w razie potrzeby stosować jako dodatek do ORS. U dzieci, u których nawadnianie doustne zawiodło lub które są ciężko odwodnione, podawanie płynów i.v. lub przez zgłębnik nosowo-żołądkowy jest skuteczne i powinno być zalecane. Dojelitowe podawanie ORS przez zgłębnik nosowo-żołądkowy to skuteczna i bezpieczna metoda nawadniania w AGE u dzieci. Wiedza, postawy i praktyka personelu medycznego w zakresie nawadniania są kluczowe i należy je wspierać.",
+   "en": "Consensus Statement 8 (71.4% agreement). Reduced osmolality ORS (75 mmol/L Na+) is recommended for the first-line management of children with AGE with mild or moderate dehydration. All other therapies should be administered as add-on to ORS, if needed. In children who fail on oral rehydration or who are severely dehydrated, IV or nasogastric tube administration of rehydration fluids is effective and should be recommended. Enteral administration of ORS through a nasogastric tube is an effective and safe rehydration strategy for paediatric AGE. Knowledge, attitude and practice about rehydration therapy by healthcare providers are essential and should be promoted."
+  },
+  {
+   "t": "h3",
+   "pl": "10.2. Żywienie",
+   "en": "10.2. Nutritional Management"
+  },
+  {
+   "t": "p",
+   "pl": "Zgodnie z dostępnymi danymi ogromna większość wytycznych popiera wczesne realimentację i odradza przerywanie karmienia lub zmiany diety. W Jordanii wczesna realimentacja dzieci z biegunką jest jednak rzadko stosowana. Według danych Funduszu Narodów Zjednoczonych na rzecz Dzieci (UNICEF) w 2018 r. tylko 46,2% dzieci poniżej 5. roku życia otrzymywało w AGE nawadnianie doustne i kontynuację karmienia. Potrzebna jest więc edukacja zdrowotna promująca dobre postępowanie w ostrej biegunce. Rodzinom należy tłumaczyć znaczenie wczesnego powrotu do diety sprzed biegunki i przestrzegać przed tradycyjnymi domowymi sposobami, takimi jak płyny o dużej zawartości cukru (soki), rozcieńczone mieszanki mleczne i napoje gazowane. Realimentację (dietę sprzed biegunki) należy podjąć **4–6 godzin** od rozpoczęcia nawadniania. Nie dotyczy to karmienia piersią, które należy kontynuować przez cały czas nawadniania. Przejście na dietę bezlaktozową na ogół nie jest zalecane, choć może zmniejszać odsetek niepowodzeń leczenia i skracać czas do ustąpienia biegunki. Dostępne dane są jednak niskiej jakości i brak danych z krajów o niskich dochodach, takich jak Jordania, dlatego dietę bezlaktozową należy zarezerwować dla przewlekającego się AGE i hospitalizowanych dzieci karmionych mieszanką.",
+   "en": "In line with available evidence, the vast majority of guidelines support early refeeding and recommend against food discontinuation or diet modification. However, the concept of early refeeding of children with diarrhoea remains poorly practiced in Jordan. United Nations Children's Fund (UNICEF) data shows that in 2018, only 46.2% of children under 5 years of age were receiving oral rehydration and continued feeding as treatment for AGE. As such, health education is needed to promote good management practices for acute diarrhoea. Families should be counselled on the importance of early reestablishment of prediarrhoeal diet and should be warned against the use of traditional home remedies such as liquids with high sugar content (i.e., juices), diluted formulas, and carbonated drinks. Refeeding (prediarrhoeal diet) should be attempted 4 to 6 hours after initiation of rehydration therapy. This is not applicable to breastfeeding, which should continue throughout rehydration therapy. Switching to a lactose-free diet is generally not recommended but could be beneficial for the reduction of treatment failure and time till resolution of diarrhoea. However, available data are of low quality and none are available from low-income countries such as Jordan, and lactose-free diets should be reserved for persistent AGE and hospitalised formula-fed children."
+  },
+  {
+   "t": "p",
+   "pl": "**Stanowisko 9** (zgoda 100%). Dietę sprzed biegunki (karmienie butelką lub pokarmy odpowiednie do wieku) należy wznowić po nawodnieniu, nie później niż 4–6 godzin od rozpoczęcia nawadniania. Karmienie piersią należy kontynuować przez cały czas nawadniania.",
+   "en": "Consensus Statement 9 (100% agreement). Pre-diarrhoeal diet (bottle-feeding or age-appropriate food) should be resumed after rehydration therapy and not later than 4 to 6 hours after the onset of rehydration. Breastfeeding should continue all through rehydration therapy."
+  },
+  {
+   "t": "p",
+   "pl": "**Stanowisko 10** (zgoda 100%). Rutynowe stosowanie diety bezlaktozowej obecnie nie jest zalecane w AGE, ale można ją stosować w AGE trwającym ponad 7 dni i u dzieci karmionych mieszanką hospitalizowanych z powodu AGE.",
+   "en": "Consensus Statement 10 (100% agreement). The routine use of lactose-free diets is presently not recommended in AGE but may be used in AGE of more than 7 days duration and in formula-fed children hospitalised for AGE."
+  },
+  {
+   "t": "p",
+   "pl": "**Stanowisko 11** (zgoda 100%). Potrzebna jest edukacja zdrowotna promująca wczesną realimentację dzieci z AGE.",
+   "en": "Consensus Statement 11 (100% agreement). Health education is needed to promote the concept of early refeeding of children with AGE."
+  },
+  {
+   "t": "h3",
+   "pl": "10.3. Leczenie farmakologiczne",
+   "en": "10.3. Pharmacological Management"
+  },
+  {
+   "t": "h3",
+   "pl": "10.3.1. Leki hamujące perystaltykę",
+   "en": "10.3.1. Motility Inhibitors"
+  },
+  {
+   "t": "p",
+   "pl": "Spośród interwencji ocenianych pod kątem skracania biegunki u dzieci tylko loperamid okazał się nieść większe ryzyko niż leczenie standardowe. Loperamid nie jest dopuszczony do stosowania u dzieci w wieku 12 lat i młodszych. Brak mocnych danych klinicznych za skutecznością loperamidu i innych leków hamujących perystaltykę, takich jak difenoksylat z atropiną, w AGE u dzieci. Zgodnie z wytycznymi międzynarodowymi leki hamujące perystaltykę nie są zalecane w leczeniu AGE. Szczególnie należy unikać loperamidu w ciężkich przypadkach AGE (tj. związanych z zakażeniem i/lub biegunką krwistą).",
+   "en": "Loperamide was the only intervention that proved to carry a higher risk when compared to standard therapy among those examined for efficacy in the reduction of diarrhoea duration in children. Loperamide is not approved for use in children aged 12 years or below. There is no strong clinical evidence supporting the effectiveness of loperamide and other antimotility drugs, such as diphenoxylate/atropine, for the management of paediatric AGE. In line with international guidelines, motility inhibitors are not recommended for active AGE treatment. Loperamide should be especially avoided for serious cases of AGE (i.e., associated with infection and/or bloody diarrhoea)."
+  },
+  {
+   "t": "p",
+   "pl": "**Stanowisko 12** (zgoda 100%). **Loperamid** i difenoksylat z atropiną **nie są zalecane** w leczeniu AGE u dzieci.",
+   "en": "Consensus Statement 12 (100% agreement). Loperamide and diphenoxylate-atropine are not recommended in the management of paediatric AGE."
+  },
+  {
+   "t": "h3",
+   "pl": "10.3.2. Leki przeciwwymiotne",
+   "en": "10.3.2. Antiemetics"
+  },
+  {
+   "t": "p",
+   "pl": "Ponieważ głównym celem leczenia AGE jest zapobieganie odwodnieniu i jego wyrównywanie, u dzieci powyżej 6. miesiąca życia można rozważyć leki przeciwwymiotne, by ograniczyć odwodnienie z powodu wymiotów. Dostępne badania popierają stosowanie jednorazowej dawki ondansetronu w AGE u dzieci i wskazują, że zmniejsza on odsetek niepowodzeń nawadniania doustnego i potrzebę nawadniania i.v., a także odsetek hospitalizacji. Choć dane są stosunkowo niskiej jakości, ondansetron jako jedyny lek przeciwwymiotny okazał się bezpieczny i skuteczny w AGE u dzieci i jest jedynym lekiem przeciwwymiotnym zalecanym lub rozważanym w wytycznych międzynarodowych. Przed jego zastosowaniem należy jednak starannie rozważyć koszt i działania niepożądane ondansetronu (wydłużenie odstępu QT, ciężkie zaburzenia rytmu serca).",
+   "en": "Seeing as the primary goal of AGE management is the prevention/correction of dehydration, the use of antiemetics could be considered in children older than 6 months of age for the reduction of dehydration due to vomiting. Available studies support the use of a single dose of ondansetron in paediatric AGE and report its efficacy in reducing the failure of oral rehydration therapy and the subsequent need for IV rehydration, in addition to reducing hospitalisation rates. While evidence remains of relatively low quality, ondansetron was the only antiemetic that proved safe and effective in paediatric AGE and is the only antiemetic recommended or considered in international guidelines. That being said, both the cost and the side effects (QT prolongation, severe cardiac arrhythmias) of ondansetron should be carefully considered prior to its use in this setting."
+  },
+  {
+   "t": "p",
+   "pl": "**Stanowisko 13** (zgoda 100%). Leki przeciwwymiotne nie są zalecane u dzieci z AGE poniżej 6. miesiąca życia z powodu powikłań. **Jednorazową dawkę ondansetronu doustnie** można rozważyć u dzieci w wieku 6 miesięcy i starszych, które zgłaszają się na SOR z wymiotami w przebiegu podejrzewanego AGE i mają odwodnienie łagodne do umiarkowanego lub u których zawiodło nawadnianie doustne. **Metoklopramid nie jest zalecany** w leczeniu AGE.",
+   "en": "Consensus Statement 13 (100% agreement). Antiemetics are not recommended in children with AGE below 6 months of age due to associated complications. Single-dose oral ondansetron may be considered for children aged 6 months and older who present to the emergency department with vomiting related to suspected AGE, and who have mild to moderate dehydration or who have failed oral rehydration therapy. Metoclopramide is not recommended in the management of AGE."
+  },
+  {
+   "t": "h3",
+   "pl": "10.3.3. Adsorbenty",
+   "en": "10.3.3. Adsorbents"
+  },
+  {
+   "t": "p",
+   "pl": "Inne adsorbenty (kaolin z pektyną i attapulgit z węglem aktywnym) nie są zalecane.",
+   "en": "Other absorbents (kaolin-pectin and attapulgite-activated charcoal) are not recommended."
+  },
+  {
+   "t": "p",
+   "pl": "Badania sugerują, że smektyt jako leczenie wspomagające może skracać AGE, przyspieszać powrót do zdrowia i zmniejszać objętość stolców. Smektyt w połączeniu z cynkiem może być skuteczną metodą leczenia biegunki u dzieci. Smektyt to jedyny adsorbent zalecany w wytycznych międzynarodowych i przyjęto go też w tym konsensusie dla dzieci w wieku 2 lat i starszych. Jest to zgodne z zaleceniem francuskiej Krajowej Agencji Bezpieczeństwa Leków i Produktów Zdrowotnych, by nie stosować leków na bazie glinki u dzieci poniżej 2. roku życia z powodu możliwego zatrucia ołowiem.",
+   "en": "Studies suggest that adjuvant smectite may reduce the duration of AGE, speed recovery, and reduce stool output. Smectite in combination with zinc could be an effective intervention in the treatment of diarrhoea in children. Smectite is the only adsorbent recommended in international guidelines and was also adopted in this consensus for children aged 2 years and older. This is in line with the recommendation of the French National Agency for the Safety of Medicines and Health Products against the use of clay-based medicine in children below 2 years of age due to possible lead poisoning."
+  },
+  {
+   "t": "p",
+   "pl": "**Stanowisko 14** (zgoda 100%). **Diosmektyt** można rozważyć w leczeniu AGE u dzieci w wieku **2 lat i starszych** jako uzupełnienie podstawowego leczenia. Inne adsorbenty (kaolin z pektyną i attapulgit z węglem aktywnym) nie są zalecane.",
+   "en": "Consensus Statement 14 (100% agreement). Diosmectite can be considered in the management of AGE in children aged 2 years and above as adjunct to primary therapy. Other absorbents (kaolin–pectin and attapulgite-activated charcoal) are not recommended."
+  },
+  {
+   "t": "h3",
+   "pl": "10.3.4. Leczenie przeciwdrobnoustrojowe",
+   "en": "10.3.4. Anti-Infective Therapy"
+  },
+  {
+   "t": "p",
+   "pl": "Ponieważ AGE u dzieci na ogół ustępuje samoistnie, leczenie przeciwdrobnoustrojowe u dzieci poza tym zdrowych nie jest rutynowo potrzebne. Podejście ESPGHAN/ESPID do leczenia przeciwinfekcyjnego, zależne od patogenu i sytuacji, uznano za właściwe i przyjęto w tym konsensusie (tabela 2 i stanowisko 15). Zalecany lek z wyboru i dawki mogą być zmieniane według uznania lekarza prowadzącego zgodnie z lokalnymi przepisami.",
+   "en": "Considering that AGE in children is generally a self-limiting condition, anti-infective therapy is not needed routinely for otherwise healthy children. The ESPGHAN/ESPID pathogen- and setting-based approach for infective therapy was deemed appropriate and adopted in the present consensus (see Table 2 and consensus statement 15). Recommended drug of choice and dosages are subject to change at the treating physician's discretion in accordance with local regulations."
+  },
+  {
+   "t": "p",
+   "pl": "**Stanowisko 15** (zgoda 100%). Leczenie przeciwdrobnoustrojowe AGE **nie jest rutynowo potrzebne** u dzieci poza tym zdrowych. Można je rozważyć: ① **poniżej 3. miesiąca życia**; ② przy przewlekłych lub poważnych chorobach współistniejących; ③ po wyizolowaniu lub zidentyfikowaniu niektórych drobnoustrojów chorobotwórczych; ④ przy biegunce krwistej u dzieci w złym stanie.",
+   "en": "Consensus Statement 15 (100% agreement). Anti-infective therapy for AGE is not needed routinely in otherwise healthy children. Treatment can be considered in: age below 3 months; chronic/serious underlying conditions; isolation/identification of certain pathogenic microorganisms; bloody diarrhoea in sick children."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 2. Leczenie przeciwdrobnoustrojowe infekcyjnego nieżytu żołądkowo-jelitowego (za ESPGHAN/ESPID 2014)",
+   "head": [
+    "Patogen",
+    "Wskazanie do antybiotyku",
+    "Lek z wyboru*",
+    "Leki alternatywne"
+   ],
+   "rows": [
+    [
+     "_Shigella_ spp.",
+     "potwierdzona lub podejrzewana szigeloza",
+     "doustnie: azytromycyna (12 mg/kg w 1. dniu, następnie 6 mg/kg przez 4 dni); pozajelitowo i.v., i.m.: ceftriakson (50 [–100] mg/kg przez 2–5 dni)",
+     "cefiksym (8 mg/kg/dobę); cyprofloksacyna (z) p.o. (20–30 mg/kg/dobę). Przy potwierdzonej wrażliwości: TMP/SMX (y) (8 mg/kg/dobę TMP) lub ampicylina (100 mg/kg/dobę) lub kwas nalidyksowy (55 mg/kg/dobę)"
+    ],
+    [
+     "_Salmonella_ spp. (niedurowe)",
+     "tylko u dzieci wysokiego ryzyka – by zmniejszyć ryzyko bakteriemii i ognisk pozajelitowych",
+     "ceftriakson (50–100 mg/kg/dobę)",
+     "azytromycyna (10 mg/kg/dobę); cyprofloksacyna (z) p.o. (20–30 mg/kg/dobę); przy potwierdzonej wrażliwości TMP/SMX (8 mg/kg/dobę TMP)"
+    ],
+    [
+     "_Campylobacter_ spp.",
+     "głównie w czerwonkowej postaci zapalenia jelit; najskuteczniejsze, gdy włączone w ciągu 3 dni od początku choroby",
+     "azytromycyna (10 mg/kg/dobę przez 3 dni lub jednorazowo 30 mg/kg)",
+     "doksycyklina (> 8 lat) lub cyprofloksacyna (> 17 lat), jeśli wrażliwy"
+    ],
+    [
+     "_E. coli_ wytwarzające toksynę Shiga",
+     "antybiotyk niezalecany",
+     "—",
+     "—"
+    ],
+    [
+     "Enterotoksyczne _E. coli_",
+     "antybiotyk zalecany, głównie w biegunce podróżnych",
+     "azytromycyna (10 mg/kg/dobę przez 3 dni)",
+     "cefiksym (8 mg/kg/dobę przez 5 dni); TMP/SMX (8 mg/kg/dobę TMP); cyprofloksacyna p.o. (20–30 mg/kg/dobę); ryfaksymina (> 12 lat, 600 mg/dobę przez 3 dni)"
+    ],
+    [
+     "_Vibrio cholerae_",
+     "zalecany w przypadku potwierdzonym lub podejrzewanym na podstawie wywiadu podróży",
+     "azytromycyna (10 mg/kg/dobę przez 3 dni lub jednorazowo 20 mg/kg)",
+     "doksycyklina (> 8 lat), cyprofloksacyna (> 17 lat) lub TMP/SMX (jeśli wrażliwy)"
+    ],
+    [
+     "_Clostridium difficile_",
+     "zalecany w postaci umiarkowanej i ciężkiej",
+     "metronidazol (30 mg/kg/dobę przez 10 dni)",
+     "wankomycyna p.o. (40 mg/kg/dobę)"
+    ]
+   ],
+   "note": "p.o. – doustnie. * Zależnie od lokalnej wrażliwości, którą należy monitorować. (y) TMP/SMX – trimetoprim-sulfametoksazol. (z) Cyprofloksacyny zwykle nie zaleca się u dzieci, ale można ją stosować u dzieci < 17 lat, gdy alternatywa nie jest możliwa. Tabela przedrukowana w oryginale za zgodą z wytycznych Guarino i wsp. (ESPGHAN/ESPID); dawki mogą być zmieniane zgodnie z lokalnymi przepisami według uznania lekarza. W oryginale przy ceftriaksonie w szigelozie „50–mg/kg” – brak górnej granicy; w ESPGHAN/ESPID 50–100 mg/kg (uzupełniono w nawiasie)."
+  },
+  {
+   "t": "h3",
+   "pl": "10.3.5. Leczenie przeciwwydzielnicze",
+   "en": "10.3.5. Antisecretory Therapy"
+  },
+  {
+   "t": "p",
+   "pl": "Dostępne dane wskazują, że racekadotryl można bezpiecznie stosować u dorosłych, dzieci i niemowląt od 1. miesiąca życia. Dane potwierdzają tolerancję i skuteczność racekadotrylu u dzieci w różnych punktach końcowych: skraca czas do wyleczenia AGE zarówno w leczeniu ambulatoryjnym, jak i szpitalnym, zmniejsza liczbę ponownych wizyt na SOR przed ustąpieniem epizodu biegunki oraz klinicznie zmniejsza biegunkę – objętość i liczbę stolców oraz czas trwania biegunki – niezależnie od stanu wyjściowego (stopnia odwodnienia, zakażenia rotawirusem czy wieku), warunków leczenia i środowiska kulturowego. Racekadotryl u dzieci może też ograniczać niepowodzenia nawadniania, a okazał się skuteczniejszy od innych metod (np. probiotyków i smektytu) i lepiej tolerowany niż loperamid. Jego stosowanie w AGE u dzieci jako uzupełnienia ORS popierają wytyczne ESPGHAN/ESPID i kilka innych.",
+   "en": "Available evidence shows that racecadotril can be safely used in both adults, children, and infants aged 1 month and older. Data support the tolerability and efficacy of racecadotril among children on different outcomes, including the reduction of time to AGE cure in both outpatient and hospital settings, ensuring fewer repeated visits to the emergency department before recovery from a diarrhoeal episode, and the clinical reduction of diarrhoea in terms of stool output, stool number, and diarrhoea duration, regardless of baseline conditions (level of dehydration, rotavirus status, or age), treatment conditions, or cultural environment. Racecadotril in children could also help in limiting the failure of rehydration therapy, and the drug has been shown to be more efficacious than other treatments (e.g., probiotics and smectite), with a higher tolerability than loperamide. Its use in paediatric AGE was supported by the ESPGHAN/ESPID guidelines and several others as adjunct to ORS."
+  },
+  {
+   "t": "p",
+   "pl": "**Stanowisko 16** (zgoda 100%). **Racekadotryl** można rozważyć w leczeniu AGE u dzieci i niemowląt od **1. miesiąca życia**.",
+   "en": "Consensus Statement 16 (100% agreement). Racecadotril can be considered in the management of AGE in children and infants aged 1 month and above."
+  },
+  {
+   "t": "h3",
+   "pl": "10.3.6. Probiotyki",
+   "en": "10.3.6. Probiotics"
+  },
+  {
+   "t": "p",
+   "pl": "Skuteczność probiotyków w leczeniu biegunki w populacji ogólnej pozostaje dyskusyjna, gdy objawy trwają dłużej niż 48 godzin. Niektóre badania nie wykazały korzyści z _Lactobacillus rhamnosus_ GG u dzieci niezależnie od wieku, masy ciała i dawki w porównaniu z placebo. Rutynowe podawanie probiotyków nie znajduje też poparcia niezależnie od wirusa wywołującego AGE, a brak skuteczności leczniczej utrzymuje się nawet po połączeniu dwóch szczepów probiotycznych. Inne badanie wykazało też, że podawanie _L. reuteri_ nie zapobiega biegunce u dzieci. Z drugiej strony dodanie probiotyku (_L. reuteri_) do standardowego nawadniania istotnie skróciło hospitalizację dzieci z AGE, choć nie wpłynęło na czas trwania objawów. Choć więc same probiotyki mogą nie być skuteczne w leczeniu lub zapobieganiu AGE, ich stosowanie jako uzupełnienia standardowego nawadniania zmniejsza częstość biegunki i skraca czas choroby oraz pobyt w szpitalu, i w tej sytuacji jest zalecane (≥ 10¹⁰ CFU/dobę _Lactobacillus rhamnosus_ GG i 250–750 mg/dobę _Saccharomyces boulardii_).",
+   "en": "The efficacy of probiotics for the treatment of diarrhoea in the general population remains debatable when symptoms last longer than 48 hours. Some studies show no benefit of Lactobacillus rhamnosus GG on the outcomes of children regardless of age, weight, and dose administered when compared to placebo. Routine probiotic administration is also not supported irrespective of the viral pathogen responsible for AGE, and the lack of efficacy as a treatment persists even if two probiotic strains are combined. Another study also showed that L. reuteri administration cannot prevent the occurrence of diarrhoea in children. That being said, the addition of a probiotic (L. reuteri) to standard rehydration therapy significantly reduced duration of hospitalisation of children with AGE, while not affecting duration of symptoms. As such, while probiotics alone might not be effective as AGE treatment or prophylaxis, their use as add-on therapy to standard rehydration ensures an improvement in diarrhoea frequency and duration of the condition as well as hospital stay and is recommended in this setting (≥10^10^ CFU/day for Lactobacillus rhamnosus GG and 250-750 mg/day for Saccharomyces boulardii)."
+  },
+  {
+   "t": "p",
+   "pl": "**Stanowisko 17** (zgoda 100%). Wybrane probiotyki – _Lactobacillus rhamnosus_ GG i _Saccharomyces boulardii_ – można stosować u dzieci z AGE jako uzupełnienie nawadniania.",
+   "en": "Consensus Statement 17 (100% agreement). Selected probiotics can be used in the management of children with AGE as an adjunct to rehydration therapy: Lactobacillus rhamnosus GG and Saccharomyces boulardii."
+  },
+  {
+   "t": "h3",
+   "pl": "10.3.7. Cynk",
+   "en": "10.3.7. Zinc"
+  },
+  {
+   "t": "p",
+   "pl": "Dostępne dane popierają stosowanie cynku u dzieci w wieku 6 miesięcy i starszych, jeśli są niedożywione lub mają duże ryzyko niedoboru cynku. W tych sytuacjach doustna suplementacja cynku skraca objawy, zapobiegając biegunce przetrwałej w tej grupie wieku, bez efektu u dzieci poniżej 6. miesiąca życia. Dodanie cynku do ORS skutecznie zmniejsza nasilenie i skraca biegunkę u dzieci. Dodanie samego cynku albo cynku z probiotykiem (_Saccharomyces boulardii_) lub smektytem wydaje się jedną z najskuteczniejszych metod skracania biegunki u dzieci. Wzbogacenie ORS o cynk i probiotyki okazało się też korzystne u dobrze odżywionych, niehospitalizowanych niemowląt. Na tej podstawie, a także biorąc pod uwagę niewystarczające spożycie cynku w regionie wschodniego Morza Śródziemnego i potencjalnie częsty niedobór cynku u dzieci w Jordanii, w miarę możliwości zaleca się suplementację cynku jako dodatek do ORS.",
+   "en": "Available evidence supports the use of zinc in children aged 6 months or older should they be malnourished or be at a high-risk of zinc deficiency. In these settings, oral zinc supplementation helps by reducing the duration of symptoms, thereby preventing persistent diarrhoea in this age group, with no effect in children younger than 6 months. The addition of zinc to ORS has proven effective in the reduction of diarrhoea severity and duration among children. The addition of zinc alone or concomitantly with probiotics (Saccharomyces boulardii) or smectite seems to be one of the most effective strategies for the reduction of diarrhoea duration in children. The enrichment of ORS with both zinc and probiotics was also shown to be beneficial in well-nourished, nonhospitalised infants. Based on this and considering the suboptimal zinc intake in the Eastern Mediterranean region and the potentially high rate of zinc deficiency among Jordanian children, zinc supplementation is recommended as add-on to ORS when possible."
+  },
+  {
+   "t": "p",
+   "pl": "**Stanowisko 18** (zgoda 100%). Jeśli jest dostępny, **cynk** zaleca się razem z ORS u dzieci **powyżej 6. miesiąca życia**. Cynk podaje się zwykle jako siarczan, octan lub glukonian cynku – wszystkie są rozpuszczalne w wodzie. WHO i UNICEF zalecają u dzieci z AGE 10–20 mg cynku na dobę.",
+   "en": "Consensus Statement 18 (100% agreement). If available, zinc is recommended along with ORS in children older than 6 months. Zinc is usually given as zinc sulphate, zinc acetate, or zinc gluconate, which are all water-soluble compounds. The WHO and the UNICEF recommend 10 mg to 20 mg of zinc per day for children with AGE."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 3. Leki wspomagające ORS w leczeniu AGE u dzieci w Jordanii",
+   "head": [
+    "Lek",
+    "Dawkowanie",
+    "Czas",
+    "Uwagi"
+   ],
+   "rows": [
+    [
+     "Ondansetron",
+     "4 mg",
+     "dawka jednorazowa",
+     "od 6. miesiąca życia; podejrzenie AGE; niepowodzenie nawadniania doustnego"
+    ],
+    [
+     "Diosmektyt",
+     "4 saszetki (po 3 g) na dobę przez 3 dni, następnie 2 saszetki (po 3 g) na dobę",
+     "5 dni",
+     "2 lata i starsze"
+    ],
+    [
+     "Racekadotryl",
+     "1,5 mg/kg na dawkę, 3 razy na dobę (plus jedna dawka początkowa w 1. dniu); (i) 1–9 miesięcy (< 9 kg): 1 saszetka (10 mg) na dawkę; (ii) 9–30 miesięcy (ok. 9–13 kg): 2 saszetki na dawkę",
+     "do 7 dni",
+     "od 1. miesiąca życia"
+    ],
+    [
+     "Leki przeciwdrobnoustrojowe",
+     "zależnie od patogenu – tabela 2",
+     "zależnie od patogenu – tabela 2",
+     "rozważ: (i) wiek < 3 miesięcy; (ii) przewlekłe/poważne choroby współistniejące; (i) wyizolowanie/identyfikacja niektórych patogenów; (ii) biegunka krwista u dziecka w złym stanie"
+    ],
+    [
+     "_Lactobacillus rhamnosus_ GG",
+     "≥ 10¹⁰ CFU/dobę",
+     "5–7 dni",
+     "wszystkie dzieci"
+    ],
+    [
+     "_Saccharomyces boulardii_",
+     "250–750 mg/dobę",
+     "5–7 dni",
+     "wszystkie dzieci"
+    ],
+    [
+     "Cynk",
+     "10–20 mg",
+     "10–14 dni",
+     "u dzieci powyżej 6. miesiąca życia"
+    ]
+   ],
+   "note": "Numeracja (i), (ii) w ostatniej kolumnie wiersza „Leki przeciwdrobnoustrojowe” – jak w oryginale. CFU – jednostki tworzące kolonie."
+  },
+  {
+   "t": "h",
+   "pl": "11. Algorytm leczenia AGE",
+   "en": "11. AGE Treatment Algorithm"
+  },
+  {
+   "t": "p",
+   "pl": "Konsensus podał zalecenia postępowania w AGE u dzieci w Jordanii, które można podsumować w proponowanym algorytmie leczenia (ryc. 1). Opcje farmakoterapii zebrano w tabeli 3, a leczenie przeciwdrobnoustrojowe – w tabeli 2.",
+   "en": "This consensus guideline provided recommendations for the management of paediatric AGE in Jordan, which could be summarised in the following proposed treatment algorithm (Figure 1). Pharmacological treatment options are summarised in Table 3, while antimicrobial treatment options are provided in Table 2."
+  },
+  {
+   "t": "p",
+   "pl": "**Rycina 1** (opis słowny). Algorytm leczenia AGE u dzieci w Jordanii. AGE (↓ konsystencji stolca i/lub ↑ liczby wypróżnień, ± gorączka lub wymioty, < 14 dni) → ocena pacjenta: (i) ocena kliniczna, (ii) ocena odwodnienia (CDS), (iii) wywiad. **Bez odwodnienia (CDS 0)** → wypis do domu. **Pewne odwodnienie (CDS 1–4)** → nawadnianie doustne* (w oryginale: „patrz stanowisko 7” – chodzi o stanowisko 8). **Co najmniej jedno z:** (i) odwodnienie umiarkowane/ciężkie (CDS 5–8), (ii) wstrząs, (iii) zaburzenia neurologiczne, (iv) uporczywe wymioty, (v) niepowodzenie nawadniania doustnego, (vi) podejrzenie choroby chirurgicznej, (vii) zaburzenia elektrolitowe i/lub kwasowo-zasadowe, (viii) brak warunków do bezpiecznej obserwacji w domu → **hospitalizacja** → nawadnianie doustne lub i.v.*. **Co najmniej jedno z:** (i) wiek < 6 miesięcy, (ii) choroby przewlekłe/poważne, (iii) dziecko w bardzo ciężkim stanie, (iv) biegunka przewlekająca się, gorączkowa biegunka inwazyjna lub krwista ± gorączka, (v) podróż do rejonów wysokiego ryzyka, (vi) epidemia choroby biegunkowej → **rozważ diagnostykę**: wynik ujemny → ORS i realimentacja w ciągu 4–6 h od rozpoczęcia nawadniania*, rozważ hospitalizację; wynik dodatni → ORS i realimentacja w ciągu 4–6 h*, rozważ leczenie przeciwdrobnoustrojowe (w oryginale „tabela 3” – chodzi o tabelę 2). *W razie potrzeby rozważ dodatkowo: ondansetron (a), diosmektyt (b), racekadotryl (c), probiotyki (d) i cynk (e). a – jednorazowa dawka doustna u dzieci ≥ 6 miesięcy na SOR z wymiotami w przebiegu podejrzewanego AGE, z odwodnieniem łagodnym do umiarkowanego lub po niepowodzeniu nawadniania doustnego; b – tylko u dzieci ≥ 2 lat; c – tylko u dzieci ≥ 1 miesiąca; d – tylko _Lactobacillus rhamnosus_ GG i _Saccharomyces boulardii_; e – tylko u dzieci > 6 miesięcy.",
+   "en": "Figure 1 Treatment algorithm for paediatric AGE in Jordan. AGE (↓stool consistency and/or ↑evacuation, ± fever or vomiting for <14 days) → patient assessment: (i) clinical assessment, (ii) dehydration assessment (CDS), (iii) medical history. No dehydration (CDS score 0) → discharge. Some dehydration (CDS score 1-4) → oral rehydration* (refer to consensus statement 7). At least one of: (i) moderate/severe dehydration (CDS score 5-8), (ii) shock, (iii) neurological abnormalities, (iv) intractable vomiting, (v) failure of oral rehydration, (vi) suspected surgical condition, (vii) electrolyte and/or acid/base imbalance, (viii) unmet conditions for safe follow-up and home management → hospitalisation → oral or IV rehydration* (refer to consensus statement 7). At least one of: (i) age < 6 months, (ii) chronic/serious underlying conditions, (iii) very sick patients, (iv) prolonged diarrhea, febrile invasive diarrhea or bloody diarrhea ± fever, (v) known travel to high-risk areas, (vi) diarrheal disease outbreak → consider diagnostic workup: negative → ORS and refeeding within 4-6hrs of onset of rehydration*, consider hospitalization; positive → ORS and refeeding within 4-6hrs of onset of rehydration*, consider antimicrobial therapy (refer to table 3). *If needed, consider add-on ondansetron (a), diosmectite (b), racecadotril (c), probiotics (d) and zinc supplementation (e). a: single-dose oral ondansetron may be considered for children aged six months and older who present to the emergency department with vomiting related to suspected acute gastroenteritis, and who have mild to moderate dehydration or who have failed oral rehydration therapy; b: only in children ≥ 2 years old; c: only in children ≥ 1 month old; d: only Lactobacillus rhamnosus GG and Saccharomyces boulardii; e: only in children > 6 months old."
+  },
+  {
+   "t": "h",
+   "pl": "12. Wnioski",
+   "en": "12. Conclusions"
+  },
+  {
+   "t": "p",
+   "pl": "Obciążenie AGE w Jordanii pozostaje znaczące. Krajowy konsensus postępowania w AGE u dzieci może pomóc poprawić niewystarczające przestrzeganie wytycznych międzynarodowych i zalecanego postępowania, a w efekcie poprawić wyniki leczenia dzieci. Zapobieganie chorobom biegunkowym powinno się skupiać na poprawie odżywiania, higieny i warunków sanitarnych, wprowadzeniu rutynowych szczepień przeciw rotawirusom i przyjęciu jednolitego podejścia do leczenia AGE (ORS ± leczenie wspomagające, kontynuacja karmienia i unikanie rutynowego stosowania antybiotyków). Należy uzupełnić braki lokalnych danych, by lepiej dostosować zalecenia międzynarodowe do potrzeb Jordanii, jej mieszkańców i systemu opieki zdrowotnej.",
+   "en": "The burden of AGE remains notable in Jordan. A national consensus on paediatric AGE management might help alleviate the suboptimal adherence to international guidelines and recommended AGE management and by extension improve AGE outcomes in children. The prevention of diarrhoeal diseases should focus on the improvement of nutrition, hygiene, and sanitation, the introduction of routine vaccination against rotavirus, and the adoption of a standardised approach for AGE management (ORS use±adjunct therapies, continued feeding, and avoiding routine antibiotic use). Local data gaps should be addressed in order to better adapt international recommendations to the particular needs of Jordan, its population, and its healthcare system."
+  }
+ ],
+ "keyPoints": [
+  "AGE = luźniejsze stolce i/lub częstsze wypróżnienia, ± gorączka lub wymioty; ważniejsza konsystencja niż liczba stolców; zwykle < 7 dni.",
+  "Skala CDS (wygląd, oczy, błony śluzowe, łzy; 0–2 pkt każda): 0 – bez odwodnienia, 1–4 – pewne odwodnienie, 5–8 – umiarkowane/ciężkie.",
+  "Badania tylko u wybranych: < 6. mies. życia, choroby przewlekłe, ciężki stan, biegunka krwista lub gorączkowa inwazyjna, przewlekająca się, podróż/epidemia.",
+  "Hospitalizacja: wstrząs, odwodnienie umiarkowane/ciężkie, zaburzenia neurologiczne, uporczywe wymioty, niepowodzenie nawadniania doustnego, podejrzenie choroby chirurgicznej, zaburzenia elektrolitowe, brak warunków w domu.",
+  "Pierwszy rzut: ORS o zmniejszonej osmolarności; przy niepowodzeniu lub ciężkim odwodnieniu – i.v. albo przez zgłębnik nosowo-żołądkowy.",
+  "Realimentacja najpóźniej 4–6 h od początku nawadniania; karmienie piersią bez przerwy; dieta bezlaktozowa tylko przy biegunce > 7 dni lub u hospitalizowanych karmionych mieszanką.",
+  "Ondansetron jednorazowo ≥ 6. mies. na SOR; nie: loperamid, difenoksylat, metoklopramid, kaolin, attapulgit; można: diosmektyt (≥ 2 lat), racekadotryl (≥ 1 mies.), LGG, _S. boulardii_, cynk (> 6 mies.).",
+  "Antybiotyk niepotrzebny rutynowo; rozważ < 3. mies. życia, przy chorobach przewlekłych, zidentyfikowanym patogenie, biegunce krwistej u dziecka w złym stanie; STEC – nie leczyć."
+ ],
+ "practice": [
+  "Dziecko z biegunką, CDS 0 – do domu z instrukcją podawania ORS i normalnego jedzenia.",
+  "CDS 1–4: ORS małymi porcjami (łyżeczka co 1–2 min przy wymiotach); po 4–6 h wróć do zwykłej diety; nie soki, nie napoje gazowane, nie rozcieńczona mieszanka.",
+  "Dziecko > 6 mies. na SOR z wymiotami uniemożliwiającymi picie: ondansetron jednorazowo, potem próba ORS – często pozwala uniknąć kroplówki.",
+  "Nie da się założyć wenflonu? Nawadnianie ORS przez zgłębnik nosowo-żołądkowy jest skuteczne i bezpieczne.",
+  "Czerwonka (_Shigella_) u dziecka: azytromycyna 12 mg/kg w 1. dniu, potem 6 mg/kg przez 4 dni, albo ceftriakson i.v./i.m."
+ ],
+ "safety": [
+  "Niemowlę < 6. mies. z „biegunką” – szukaj ciężkiego zakażenia (posocznica, ZUM); niski próg diagnostyki.",
+  "Senność, wiotkość, drgawki, oliguria, krwista biegunka z bladością – myśl o ciężkim odwodnieniu, zaburzeniach elektrolitowych i HUS.",
+  "Loperamid u dzieci – ryzyko niedrożności, letargu, a nawet zgonu.",
+  "Diosmektyt i inne glinki – nie poniżej 2. roku życia (możliwe zanieczyszczenie ołowiem)."
+ ],
+ "quiz": [
+  {
+   "q": "Dziecko z biegunką: senne, wiotkie, gałki oczne bardzo zapadnięte, błony śluzowe suche, brak łez. Ile punktów w skali CDS i jaki stopień odwodnienia?",
+   "options": [
+    "4 pkt – pewne (niewielkie) odwodnienie",
+    "8 pkt – odwodnienie umiarkowane/ciężkie",
+    "6 pkt – pewne (niewielkie) odwodnienie",
+    "2 pkt – bez odwodnienia"
+   ],
+   "correct": 1,
+   "explain": "Każda z czterech cech w najcięższej postaci daje 2 pkt, razem 8; wynik 5–8 oznacza odwodnienie umiarkowane do ciężkiego."
+  },
+  {
+   "q": "Najpóźniej kiedy od rozpoczęcia nawadniania należy wrócić do diety sprzed biegunki u dziecka karmionego mieszanką?",
+   "options": [
+    "Po 24 godzinach",
+    "Po 12 godzinach",
+    "Po 4–6 godzinach",
+    "Po ustąpieniu biegunki"
+   ],
+   "correct": 2,
+   "explain": "Stanowisko 9: dietę sprzed biegunki wznawia się po nawodnieniu, nie później niż 4–6 godzin od początku nawadniania; karmienie piersią trwa przez cały czas."
+  },
+  {
+   "q": "Czterolatek na SOR z wymiotami w przebiegu jelitówki i łagodnym odwodnieniem nie przyjmuje płynów. Który lek przeciwwymiotny dopuszcza konsensus?",
+   "options": [
+    "Metoklopramid doustnie",
+    "Ondansetron jednorazowo",
+    "Domperidon przez 3 dni",
+    "Prometazyna doodbytniczo"
+   ],
+   "correct": 1,
+   "explain": "Jednorazowy doustny ondansetron można rozważyć u dzieci ≥ 6 miesięcy na SOR z wymiotami, odwodnieniem łagodnym–umiarkowanym lub po niepowodzeniu nawadniania; metoklopramid nie jest zalecany."
+  },
+  {
+   "q": "U którego dziecka z AGE konsensus wymienia wiek jako wskazanie do rozważenia leczenia przeciwdrobnoustrojowego?",
+   "options": [
+    "W wieku poniżej 3 miesięcy",
+    "W wieku poniżej 6 miesięcy",
+    "W wieku poniżej 12 miesięcy",
+    "W wieku poniżej 2 lat"
+   ],
+   "correct": 0,
+   "explain": "Stanowisko 15: leczenie można rozważyć poniżej 3. miesiąca życia; granica 6 miesięcy dotyczy wskazań do diagnostyki i ondansetronu."
+  },
+  {
+   "q": "Od jakiego wieku konsensus dopuszcza diosmektyt w AGE u dzieci?",
+   "options": [
+    "Od 1. miesiąca życia",
+    "Od 6. miesiąca życia",
+    "Od 12. roku życia",
+    "Od 2. roku życia"
+   ],
+   "correct": 3,
+   "explain": "Diosmektyt – u dzieci w wieku 2 lat i starszych (ryzyko zanieczyszczenia ołowiem leków na bazie glinki u młodszych); racekadotryl – od 1. miesiąca."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Skala CDS – składowe i interpretacja",
+   "back": "Wygląd ogólny, oczy, błony śluzowe, łzy (0–2 pkt każda). 0 – bez odwodnienia; 1–4 – pewne; 5–8 – umiarkowane/ciężkie."
+  },
+  {
+   "front": "Wskazania do hospitalizacji dziecka z AGE",
+   "back": "Wstrząs, odwodnienie umiarkowane/ciężkie, objawy neurologiczne, uporczywe wymioty, niepowodzenie ORS, podejrzenie choroby chirurgicznej, zaburzenia elektrolitowe/kw.-zas., brak warunków w domu."
+  },
+  {
+   "front": "Kiedy diagnostyka w AGE u dziecka?",
+   "back": "< 6 mies., choroby przewlekłe, ciężki stan, biegunka przewlekająca się, gorączkowa inwazyjna lub krwista, podróż/epidemia."
+  },
+  {
+   "front": "Ondansetron w AGE – u kogo?",
+   "back": "Dzieci ≥ 6 mies. na SOR z wymiotami, odwodnieniem łagodnym–umiarkowanym lub po niepowodzeniu nawadniania doustnego; jednorazowo."
+  },
+  {
+   "front": "Leki niezalecane w AGE u dzieci",
+   "back": "Loperamid, difenoksylat z atropiną, metoklopramid, kaolin z pektyną, attapulgit z węglem."
+  },
+  {
+   "front": "Racekadotryl i diosmektyt – od jakiego wieku?",
+   "back": "Racekadotryl od 1. miesiąca (1,5 mg/kg 3× na dobę); diosmektyt od 2 lat."
+  },
+  {
+   "front": "Probiotyki w AGE – które i w jakiej dawce?",
+   "back": "_L. rhamnosus_ GG ≥ 10¹⁰ CFU/dobę lub _S. boulardii_ 250–750 mg/dobę, przez 5–7 dni."
+  },
+  {
+   "front": "Szigeloza u dziecka – leczenie",
+   "back": "Azytromycyna 12 mg/kg w 1. dniu, potem 6 mg/kg przez 4 dni; lub ceftriakson 50–100 mg/kg i.v./i.m. przez 2–5 dni."
+  }
+ ],
+ "gloss": {
+  "AGE": "Ostry nieżyt żołądkowo-jelitowy (ang. acute gastroenteritis).",
+  "ORS": "Doustny płyn nawadniający (ang. oral rehydration solution).",
+  "CDS": "Kliniczna Skala Odwodnienia (ang. Clinical Dehydration Scale) – 0–8 pkt.",
+  "ESPGHAN": "Europejskie Towarzystwo Gastroenterologii, Hepatologii i Żywienia Dzieci.",
+  "ESPID": "Europejskie Towarzystwo Pediatrycznych Chorób Zakaźnych.",
+  "FISPGHAN": "Federacja Międzynarodowych Towarzystw Gastroenterologii, Hepatologii i Żywienia Dzieci.",
+  "CFU": "Jednostki tworzące kolonie (ang. colony-forming units) – miara liczby żywych drobnoustrojów.",
+  "TMP/SMX": "Trimetoprim-sulfametoksazol (kotrimoksazol).",
+  "UNICEF": "Fundusz Narodów Zjednoczonych na rzecz Dzieci.",
+  "WHO": "Światowa Organizacja Zdrowia."
+ }
+}
