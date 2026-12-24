@@ -1,0 +1,397 @@
+{
+ "id": "2026-12-24-odbyt-wses-2-zgorzel-fourniera",
+ "date": "2026-12-24",
+ "kind": "podstawy",
+ "domain": "chirurgia",
+ "extra": "odbyt-skora",
+ "minutes": 16,
+ "minutesFull": 16,
+ "long": false,
+ "lek": true,
+ "title": "Stany nagłe odbytu – wytyczne WSES-AAST 2021, cz. 2/7: zgorzel Fourniera",
+ "titleOrig": "Anorectal emergencies: WSES-AAST guidelines (2) Fournier’s gangrene)",
+ "why": "Zgorzel Fourniera jest rzadka, ale śmiertelność bywa ogromna, a o rokowaniu decydują **godziny**. Ta część uczy: co dają skale **LRINEC** i **FGSI**, dlaczego TK nie może opóźniać operacji, jak często rewidować ranę i **jaki antybiotyk podać od razu** (z dawkami).",
+ "scope": {
+  "full": true,
+  "text": "Część 2 z 7 pełnego tłumaczenia wytycznych WSES-AAST 2021 (bez bibliografii): rozdział 2 – martwicze zapalenie powięzi krocza (zgorzel Fourniera, 2.A–2.E) z proponowanymi schematami antybiotykoterapii. Tabela 1 (zestawienie zaleceń) nie jest powtórzona – zawiera te same zalecenia co tekst."
+ },
+ "readerNotes": [
+  "**Jak czytać siłę zaleceń:** „zalecamy” = zalecenie silne (1), „sugerujemy” = słabe (2); litera to jakość danych – A wysoka, B umiarkowana, C niska, D bardzo niska.",
+  "**LRINEC to słaby test przesiewowy:** czułość w badaniach 43–80% (u Cribba 60%). Niski wynik **nie wyklucza** martwiczego zakażenia – decyduje obraz kliniczny i ocena chirurga.",
+  "**Literówka w oryginale:** w schematach jest „Televancin” – chodzi o telawancynę (ang. _telavancin_). W Polsce telawancyna, tedyzolid i daptomycyna w dużych dawkach są mało dostępne; w praktyce zwykle wankomycyna lub linezolid.",
+  "**Wankomycyna co 8 h:** tu podano 15–20 mg/kg co 8 h (po dawce nasycającej 25–30 mg/kg); w innych wytycznych (np. WSES dla zakażeń skóry) częściej co 12 h. Dawkowanie i tak koryguje się wg stężeń i czynności nerek.",
+  "**Daptomycyna:** gwiazdka w oryginale – zarejestrowana dawka 4 mg/kg/24 h, w ciężkich zakażeniach stosuje się większe (6–8 mg/kg), czyli poza rejestracją."
+ ],
+ "source": {
+  "authors": "Antonio Tarasconi, Gennaro Perrone, Justin Davies, Raul Coimbra, Ernest Moore, Francesco Azzaroli, Hariscine Abongwa, Belinda De Simone, Gaetano Gallo, Giorgio Rossi, Fikri Abu-Zidan, Vanni Agnoletti, Gianluigi de’Angelis, Nicola de’Angelis, Luca Ansaloni, Gian Luca Baiocchi, Paolo Carcoforo, Marco Ceresoli, Alain Chichom-Mefire, Salomone Di Saverio, Federica Gaiani, Mario Giuffrida, Andreas Hecker, Kenji Inaba, Michael Kelly, Andrew Kirkpatrick, Yoram Kluger, Ari Leppäniemi, Andrey Litvin, Carlos Ordoñez, Vittoria Pattonieri, Andrew Peitzman, Manos Pikoulis, Boris Sakakushev, Massimo Sartelli, Vishal Shelat, Edward Tan, Mario Testini, George Velmahos, Imtiaz Wani, Dieter Weber, Walter Biffl, Federico Coccolini, Fausto Catena",
+  "journal": "World Journal of Emergency Surgery",
+  "year": 2021,
+  "doi": "10.1186/s13017-021-00384-x",
+  "pmid": "34530908",
+  "pmcid": "PMC8447593",
+  "citation": "Tarasconi A, Perrone G, Davies J, et al. Anorectal emergencies: WSES-AAST guidelines. World J Emerg Surg. 2021;16(1):48."
+ },
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Tłumaczenie na język polski (część 2 z 7); pominięte bibliografia, numery odnośników oraz Tabela 1 i lista pytań (powtarzają dosłownie zalecenia z tekstu – każde zalecenie podano raz, przy pytaniu); dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "2. Martwicze zapalenie powięzi krocza (zgorzel Fourniera)",
+   "en": "2. Perineal necrotizing fasciitis (Fournier’s gangrene)"
+  },
+  {
+   "t": "h3",
+   "pl": "2.A – Jaka jest rola badania przedmiotowego i badań biochemicznych u pacjenta z podejrzeniem zgorzeli Fourniera?",
+   "en": "2.A - in patients with suspected Fournier’s gangrene, what is the role of clinical examination and biochemical investigations?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z podejrzeniem zgorzeli Fourniera sugerujemy zebranie ukierunkowanego wywiadu i pełne badanie przedmiotowe, w tym badanie per rectum (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with suspected Fournier’s gangrene, we suggest to collect a focused medical history and a complete physical examination, including a digital rectal examination (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z podejrzeniem zgorzeli Fourniera i objawami zakażenia uogólnionego lub sepsy sugerujemy morfologię, oznaczenie kreatyniny i elektrolitów w surowicy, markerów zapalnych (np. białka C-reaktywnego, prokalcytoniny) i gazometrię, by ocenić stan pacjenta (zalecenie słabe, dowody niskiej jakości, 2C). Zalecamy też oznaczenie glukozy w surowicy, HbA1c i ciał ketonowych w moczu w poszukiwaniu nierozpoznanej cukrzycy (zalecenie silne, dowody niskiej jakości, 1C).",
+   "en": "In patients with suspected Fournier’s gangrene and signs of systemic infection or sepsis, we suggest to request complete blood count and the dosage of serum creatinine and electrolytes, inflammatory markers (e.g., C-reactive protein, procalcitonin) and blood gas analysis, to assess the status of the patient (weak recommendation based on low-quality evidence, 2C). We also recommend to check serum glucose, hemoglobin a1c, and urine ketones to investigate an undetected diabetes mellitus (strong recommendation based on low-quality evidence, 1C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z podejrzeniem zgorzeli Fourniera sugerujemy skalę LRINEC (ang. _Laboratory Risk Indicator for Necrotising Fasciitis_) do wczesnego rozpoznania oraz wskaźnik FGSI (ang. _Fournier’s Gangrene Severity Index_) do oceny rokowania i stratyfikacji ryzyka (zalecenie słabe, dowody umiarkowanej jakości, 2B).",
+   "en": "In patients with suspected Fournier’s gangrene, we suggest to use Laboratory Risk Indicator for Necrotising Fasciitis (LRINEC) score for an early diagnosis and Fournier’s Gangrene Severity Index (FGSI) for prognosis and risk stratification (weak recommendation based on moderate quality evidence, 2B)."
+  },
+  {
+   "t": "p",
+   "pl": "Martwicze zapalenie powięzi krocza, zwane też zgorzelą Fourniera, to rzadkie i potencjalnie zagrażające życiu zakażenie martwicze powięzi i tkanki podskórnej zewnętrznych narządów płciowych lub krocza, które może przebiegać ze wstrząsem septycznym i niewydolnością wielonarządową. Dyskusja o dokładnej definicji wciąż trwa, ale najczęściej przyjmuje się definicję Smitha i wsp.: „zakaźne martwicze zapalenie powięzi okolicy krocza, narządów płciowych lub okołoodbytowej”. Duże populacyjne badanie epidemiologiczne z USA wykazało ogólną zapadalność 1,6 przypadku zgorzeli Fourniera na 100 000 mężczyzn rocznie, co stanowiło mniej niż 0,02% wszystkich przyjęć do szpitala. Chorują głównie mężczyźni – stosunek mężczyzn do kobiet wynosi 42 : 1. Średni wiek zachorowania to 51 lat. Śmiertelność w niektórych badaniach sięga 88%, ale Sorensen i wsp. podają 7,5%. Chorzy mają zwykle choroby współistniejące – najczęściej cukrzycę i otyłość – ale ze zwiększonym ryzykiem zgorzeli Fourniera wiążą się wszystkie stany upośledzające odporność przez osłabienie odporności komórkowej (np. alkoholizm, HIV, białaczka). Według pierwotnego opisu etiologia była idiopatyczna, ale lepsze poznanie choroby pozwoliło wskazać trzy możliwe źródła zakażenia: skórę krocza (24% przypadków), okolicę jelita grubego i odbytnicy (21%) i układ moczowo-płciowy (19%); w pozostałych 36% źródło pozostaje nieznane. Patofizjologia zapalenia powięzi zaczyna się od miejscowego zakażenia, które pozwala normalnie komensalnym bakteriom wniknąć do krocza (zakażenie jest typowo wielobakteryjne – często występują paciorkowce, gronkowce i _Escherichia coli_); następująca reakcja zapalna prowadzi do zarostowego zapalenia błony wewnętrznej tętnic z zakrzepicą okolicznych naczyń i znacznym zmniejszeniem przepływu krwi w tej okolicy. Wynikające niedokrwienie tkanek sprzyja dalszemu namnażaniu bakterii beztlenowych oraz martwicy i rozpadowi powięzi. Rozpoznanie jest głównie kliniczne, a ukierunkowany, szczegółowy wywiad i pełne badanie przedmiotowe z dokładnym oglądaniem krocza są obowiązkowe. Najczęstsze objawy zgorzeli Fourniera to ból krocza i/lub moszny, obrzęk i rumień. Ból jest zwykle silny nawet przy skąpych zmianach w badaniu krocza. Często występują objawy ogólne, takie jak gorączka i tachykardia. W badaniu można stwierdzić ropny wyciek, trzeszczenia (odma podskórna) i ogniska martwiczej tkanki z otaczającym obrzękiem. Zmiany skórne pojawiają się zwykle później, gdy ogniska przechodzą w jawną zgorzel. Zakażenie szybko szerzy się ku górze na ścianę brzucha i ku dołowi na kończyny dolne, wzdłuż powięzi powierzchownej krocza, która przechodzi w powięź Collesa i powięź Scarpy. Co ciekawe, jądra są zajęte rzadko, co tłumaczy się ich unaczynieniem spoza krocza.",
+   "en": "Perineal necrotizing fasciitis, also called Fournier’s gangrene, is a rare and potentially life-threatening necrotizing infection involving the fascia and subcutaneous tissues of the external genitalia or perineum, with potential manifestations that may include septic shock and multiple organ failure. Debate on the precise definition of this condition is still ongoing, but the most commonly accepted was proposed by Smith et al. As “an infective necrotizing fasciitis of the perineal, genital, or perianal region”. A large population-based epidemiological study from the USA found an overall incidence of 1.6 Fournier’s gangrene cases per 100,000 males annually, accounting for less than 0.02% of all hospital admissions. Males are predominantly affected, with a male to female ratio of 42:1. The mean age of presentation is 51 years. Mortality rates reach 88% in some studies, but Sorensen and colleagues report a mortality rate of 7.5%. Patients affected tend to have comorbidities, with diabetes and obesity the most frequently associated pathologies, but all those conditions that result in an impaired host resistance from reduced cellular immunity (i.e., alcoholism, HIV, leukemia) are associated with increased risk of Fournier’s gangrene. According to the original description, the etiology was idiopathic, but the increased knowledge of this disease has identified three possible sites of origin of the infection: the perineal skin (24% of the cases), the colorectal region (21%), and the genito-urinary tract (19%); an unknown origin still remains for the remaining 36% of the cases. The pathophysiology of the fasciitis starts with the presence of a localized infection that allows the entrance of normally commensal bacteria into the perineum (the infection is typically polymicrobial, with Streptococcus, Staphylococcus, and Escherichia coli commonly present); the subsequent inflammatory response results in an obliterative endarteritis, with thrombosis of the surrounding vessels and important reduction in blood flow to this region. The following tissue ischemia promotes further anerobic bacteria proliferation and fascial necrosis and digestion. Diagnosis is mainly clinical and a focused and detailed medical history as well as a complete physical examination including a careful inspection of the perineum is mandatory. The most common symptoms of Fournier’s gangrene include perineal and/or scrotal pain, swelling, and erythema. Pain is usually intense even in the presence of scarce clinical findings at the perineal examination. Systemic features such as fever and tachycardia are often present. The examination may reveal purulent discharge, crepitus (subcutaneous emphysema), and patches of the necrotic tissue with surrounding edema. Cutaneous manifestations tend to appear later in the disease process as these patches progress to florid gangrene. The infection rapidly spreads cranially to the abdominal wall and caudally to the legs, following the course of the superficial perineal fascia that is in continuity with Colle’s fascia and Scarpa’s fascia. Interestingly, testicular involvement is rare and this has been attributed to their non-perineal blood supply."
+  },
+  {
+   "t": "p",
+   "pl": "Skłonność do bardzo szerokiego i szybkiego szerzenia się sprawia, że zgorzel Fourniera to choroba, w której liczy się czas: szybkie rozpoznanie i leczenie są niezwykle ważne, ale nie zawsze łatwe. Zaproponowano kilka skal ryzyka; najczęściej stosowane to LRINEC, FGSI i jego uproszczona wersja (SFGSI). Skale te wydają się wiarygodnymi narzędziami rozpoznania i oceny rokowania w zgorzeli Fourniera, choć ich trafność wciąż jest przedmiotem dyskusji.",
+   "en": "The tendency to spread widely and extremely quickly makes Fournier’s Gangrene a time-sensitive disease: prompt recognition and treatment are of utmost importance but are not always easy. Several risk scores have been proposed and the most commonly used are the Laboratory Risk Indicator for Necrotising Fasciitis (LRINEC), the Fournier’s Gangrene Severity Index (FGSI), and its simplified version (SFGSI). These scores seem to be reliable tools for diagnosis and prognosis in Fournier’s gangrene, even if their accuracy is still a matter of debate."
+  },
+  {
+   "t": "p",
+   "pl": "Co do skali LRINEC, niedawne metaanalizy dają rozbieżne wyniki. Pierwsza, Bechar i wsp., wykazała statystycznie dodatnią korelację między wynikiem LRINEC a rozpoznaniem martwiczego zapalenia powięzi i uznała LRINEC za przydatne narzędzie w rozpoznawaniu i leczeniu operacyjnym tych pacjentów. W 2019 r. Fernando i wsp. wnioskowali, że z powodu małej czułości skali LRINEC nie należy jej używać do wykluczania martwiczego zakażenia tkanek miękkich, a przy dużym podejrzeniu klinicznym potrzebna jest wczesna konsultacja chirurgiczna. W tym samym roku trzecia metaanaliza wykazała zmienną czułość (43,2–80%), wartość predykcyjną dodatnią (57–64%) i ujemną (42–86%) skali LRINEC oraz że pacjenci z wyższym wynikiem SOFA, dłuższym pobytem na OIT i w szpitalu oraz zgonem mają zwykle wyższy wynik LRINEC. Co ważniejsze, metaanaliza ta wykazała, że skala LRINEC nie jest czuła u pacjentów z obniżoną odpornością. Podsumowując, badania te wydają się zgodne, że z powodu małej czułości LRINEC należy stosować tylko do potwierdzania rozpoznania martwiczego zapalenia powięzi, a nie do jego wykluczania. Potwierdzeniem małej czułości LRINEC jest niedawne badanie Cribba i wsp.: to retrospektywne badanie objęło 138 pacjentów z martwiczym zapaleniem powięzi i wykazało 60% czułość LRINEC w odróżnianiu martwiczego zapalenia powięzi od grupy kontrolnej z ciężkim zapaleniem tkanki podskórnej. Autorzy zaproponowali nową skalę SIARI (umiejscowienie poza kończyną dolną, immunosupresja, wiek < 60 lat, upośledzenie czynności nerek, markery zapalne) i stwierdzili, że SIARI lepiej różnicowała niż LRINEC zarówno w kohorcie tworzenia, jak i walidacyjnej. Skala ta nie została jednak jeszcze zwalidowana w innych badaniach.",
+   "en": "Regarding the LRINEC, some recent meta-analyses reach discordant results. The first by Bechar et al. found a statistically positive correlation between LRINEC score and diagnosis of necrotizing fasciitis, defining the LRINEC score as a useful tool in the diagnosis and surgical treatment of patients with necrotizing fasciitis. In 2019, Fernando et al. concluded that, given its poor sensitivity, LRINEC score should not be used to rule out a necrotizing soft-tissue infection and that in case of high clinical suspicion an early surgical consultation is required. In the same year, a third meta-analysis found a variable range of sensitivity (43.2–80%), positive predictive value (57–64%), and negative predictive value (42–86%)” for the LRINEC and that patients with higher SOFA score, prolonged ICU and hospital stay, and mortality usually presents with higher LRINEC scores. More importantly, this meta-analysis demonstrated the LRINEC score is not sensitive in immunocompromised patients. In conclusion, these studies seem to agree that LRINEC should only be used to confirm the diagnosis of necrotizing fasciitis and not to exclude it, due to its poor sensitivity. Confirmation of the poor sensitivity of LRINEC score comes from a recent study by Cribb et al.: this retrospective study included 138 patients with necrotizing fasciitis and found a 60% sensitivity for the LRINEC score for differentiating between cases of necrotizing fasciitis from controls with severe cellulitis. The authors then proposed a novel scoring system, the SIARI score (site other than lower limb, immunosuppression, age < 60 years, renal impairment, inflammatory markers) and stated that the SIARI score demonstrated superior discriminative ability compared with the LRINEC score in both the developmental and validation cohorts. However, this scoring system has not been validated in other studies yet."
+  },
+  {
+   "t": "p",
+   "pl": "Skalę FGSI opracowali w 1995 r. Laor i wsp. specjalnie do oceny zgorzeli Fourniera. FGSI obejmuje dziewięć parametrów klinicznych i laboratoryjnych (temperatura, częstość akcji serca, częstość oddechów, sód, potas i kreatynina w surowicy, hematokryt, liczba leukocytów, wodorowęglany w surowicy) i pozostaje najczęściej stosowaną skalą przewidywania zgonu, o czułości 65–88% i swoistości 70–100%. Większość badań zgadza się z wartością odcięcia Laora i wsp.: pacjenci z **FGSI > 9** mają 75% prawdopodobieństwo zgonu. Dyskusja, która skala działa najlepiej, trwa, a w piśmiennictwie są sprzeczne wyniki co do wiarygodności FGSI. W 2010 r. Yilmazlar i wsp. zaproponowali modyfikację, dodając do FGSI wiek i rozległość choroby: nowa skala, nazwana Uludag FGSI (UFGSI), w jednym badaniu przewyższała FGSI w przewidywaniu zgonu, ale w innym nie. Później, w 2014 r., Lin i wsp. przeanalizowali 84 pacjentów i porównali parametry FGSI u przeżywających i zmarłych. Na tej podstawie utworzyli uproszczoną FGSI (SFGSI), obejmującą tylko parametry istotnie różniące obie grupy (kreatynina, hematokryt i potas w surowicy). Skala ta miała czułość 87% i swoistość 77% w przewidywaniu zgonu. Została zwalidowana w innych badaniach i wykazała dobrą wiarygodność w stratyfikacji ryzyka.",
+   "en": "FGSI score was developed in 1995 by Laor et al. specifically for the evaluation of Fournier’s gangrene. FGSI includes nine clinical/laboratory parameters (i.e., temperature, heart rate, respiration rate, serum sodium, serum potassium, serum creatinine, hematocrit, white blood count, serum bicarbonate) and remains the most commonly used scoring system to predict patient mortality, with a reported sensitivity of 65–88% and specificity of 70–100%. Most of the studies agree with the cutoff value set by Laor et al. as patients with a FGSI >9 have a 75% probability of death. The debate on which scoring system performs best is still ongoing and contrasting results on FGSI’s reliability can be found in the literature. In 2010, Yilmazlar et al. proposed a modification, adding age and extent of disease to the FGSI: the novel scoring system, called Uludag FGSI (UFGSI), was reported to be superior to FGSI in predicting patient mortality in one study, but not in another. Later on in 2014, Lin et al. analyzed 84 patients and compared the parameters of FGSI between survivors and non-survivors. Based on the results of this analysis, they generated a simplified FGSI (SFGSI), including only the parameters that showed a significant difference between the two groups (serum creatinine, hematocrit, and serum potassium levels). The resulting scoring system provided sensitivity and specificity of 87% and 77% in predicting patient mortality, respectively. This scoring system has been validated in other studies and showed a good reliability for risk stratification."
+  },
+  {
+   "t": "p",
+   "pl": "Podsumowując, wciąż nie ma zgody, którą skalę przyjąć, ale na podstawie dostępnego piśmiennictwa można stwierdzić, że wczesne rozpoznanie z użyciem skali LRINEC i stratyfikacja pacjentów do kategorii ryzyka skalą FGSI (lub jej modyfikacjami SFGSI i UFGSI) mogą pomóc w prawidłowym postępowaniu.",
+   "en": "In conclusion, there is still no agreement on which scoring system should be adopted but, based on the available literature, we can state that early diagnosis using LRINEC score and stratification of patients into risk categories using FGSI score (or its modified versions SFGSI and UFGSI) may help in guiding correct management."
+  },
+  {
+   "t": "p",
+   "pl": "Co do badań laboratoryjnych, w świetle powyższych informacji sugerujemy rozpoczęcie diagnostyki każdego pacjenta z podejrzeniem zgorzeli Fourniera od morfologii; sodu, potasu, glukozy, kreatyniny i magnezu w surowicy; mocznika; markerów zapalnych (np. białka C-reaktywnego, prokalcytoniny); oceny krzepnięcia i mleczanów.",
+   "en": "Regarding laboratory tests, in the light of the above information, we suggest to start the diagnostic workup of every patient with suspected FG with complete blood cell count; serum sodium, potassium, glucose, creatinine, and magnesium; urea; inflammatory markers (e.g., C-reactive protein, procalcitonin); and coagulation assessment and lactate."
+  },
+  {
+   "t": "h3",
+   "pl": "2.B – Jakie badania obrazowe są właściwe u pacjenta z podejrzeniem zgorzeli Fourniera?",
+   "en": "- 2.B - in patients with suspected Fournier’s gangrene which are the appropriate imaging investigations?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u stabilnych pacjentów z podejrzeniem zgorzeli Fourniera sugerujemy rozważenie TK (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In stable patients with suspected Fournier’s gangrene, we suggest to consider performing a CT scan (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów ze zgorzelą Fourniera zalecamy, by obrazowanie nie opóźniało leczenia operacyjnego (zalecenie silne, dowody umiarkowanej jakości, 1B).",
+   "en": "In patients with Fournier’s gangrene, we recommend that imaging should not delay surgical intervention (strong recommendation based on moderate quality evidence, 1B)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów ze zgorzelą Fourniera i niestabilnością hemodynamiczną utrzymującą się mimo właściwej resuscytacji sugerujemy rezygnację z TK (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with Fournier’s gangrene and hemodynamic instability persisting after proper resuscitation, we suggest against CT imaging (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "Rozpoznanie zgorzeli Fourniera jest głównie kliniczne. Zdjęcia przeglądowe, USG, TK i MR mogą uwidocznić gaz w przestrzeniach tkanek miękkich i pomóc określić rozległość choroby. Gaz występuje u blisko połowy pacjentów ze zgorzelą Fourniera i jest objawem bardzo swoistym (94%). W USG typowo stwierdza się wyraźne pogrubienie skóry moszny, zapalenie tkanek miękkich, zbiorniki/ropnie i gaz w tkance podskórnej. Ponadto USG może uwidocznić płyn wokół jąder, widoczny jeszcze przed klinicznymi trzeszczeniami, i pozwala ocenić zawartość moszny oraz przepływ w badaniu dopplerowskim. Ponieważ obrazowanie w zgorzeli Fourniera mogą ograniczać różne czynniki, w tym współistniejące ostre uszkodzenie nerek czy niestabilność hemodynamiczna, przy której transport do pracowni jest niebezpieczny, przyłóżkowe USG stało się przydatnym narzędziem rozpoznawania. USG ma wiele zalet: można je szybko wykonać przy łóżku, pozwala ocenić zawartość moszny i nie wymaga promieniowania ani dożylnego kontrastu. Dlatego można je sugerować, gdy TK jest niedostępna lub niewykonalna. W pozostałych przypadkach ważną rolę w rozpoznaniu i planowaniu leczenia odgrywa TK z kontrastem, bo ocenia rozległość choroby swoiściej niż zdjęcia przeglądowe, USG czy samo badanie przedmiotowe i może też wskazać możliwą przyczynę. TK ma czułość bliską 90% w rozpoznawaniu martwiczych zakażeń tkanek miękkich i dużą swoistość (93,3%). MR z kontrastem gadolinowym to doskonała metoda obrazowania tkanek miękkich, ale w stanach nagłych ma ograniczoną wartość z powodu długiego czasu badania i ograniczonego dostępu do pilnego MR w wielu ośrodkach. Ponadto, wobec ogromnego znaczenia szybkiego leczenia operacyjnego, obrazowanie nie jest obowiązkowe w pilnych przypadkach zgorzeli Fourniera z pogorszeniem klinicznym lub hemodynamicznym i sugerujemy, by nie opóźniać u tych pacjentów leczenia operacyjnego w celu wykonania jakiegokolwiek badania obrazowego.",
+   "en": "Diagnosis of Fournier’s gangrene is mainly clinical. Plain radiographs, ultrasonography, computed tomography (CT), and magnetic resonance imaging (MRI) may demonstrate gas in the soft tissue planes as well as help determine the extent of the disease. Evidence of gas formation is present in nearly half of all patients with FG and is highly specific (94%). Ultrasonographic findings typically include marked thickening of the scrotal skin, soft tissue inflammation, collections/abscesses, and subcutaneous gas. In addition, US can demonstrate paratesticular fluid, which is seen prior to clinical crepitus, and scrotal contents along with Doppler blood flow can be examined. As imaging evaluation in patients with FG may be limited by several factors, including the presence of concurrent acute renal failure or patient hemodynamic instability, making transport to the imaging department unsafe, bedside and point-of-care ultrasound have emerged as useful tools for FG diagnosis. US has multiple advantages: it can be promptly performed at the patient’s bedside, can evaluate the scrotal contents, and does not require radiation or intravenous contrast. For these reasons, US can be suggested in cases where a CT scan is not available or not feasible. Otherwise, a contrast-enhanced CT-scan plays an important role in diagnosing and planning the treatment of Fournier’s gangrene, because it has greater specificity for evaluating disease extent than plain radiography, US, or physical examination alone and may also identify a potential underlying cause. CT has a sensitivity approaching 90% for the diagnosis of necrotizing soft tissue infections, in addition to high specificity (93.3%). MRI with gadolinium contrast is an excellent soft tissue imaging modality, but is of limited value in an emergency setting due to its extended time of examination and limited access to emergency MRI scanning in many centers. Furthermore, given the utmost importance of a timely surgical treatment, imaging is not mandatory in treating emergent cases of Fournier’s gangrene with clinical or hemodynamical impairment and we suggest not delaying surgical treatment in these patients to obtain any form of imaging."
+  },
+  {
+   "t": "h3",
+   "pl": "2.C – Jakie są wskazania do leczenia operacyjnego zgorzeli Fourniera i kiedy operować?",
+   "en": "- 2.C - in patients with Fournier’s gangrene, what are the indications for surgical treatment and what is the appropriate timing for surgery?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów ze zgorzelą Fourniera zalecamy leczenie operacyjne tak szybko, jak to możliwe (zalecenie silne, dowody niskiej jakości, 1C).",
+   "en": "In patients with Fournier’s gangrene, we recommend surgical intervention as soon as possible (strong recommendation based on low-quality evidence, 1C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów ze zgorzelą Fourniera sugerujemy planowanie kolejnych rewizji chirurgicznych (eksploracji i opracowania) zależnie od stanu pacjenta (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with Fournier’s gangrene, we suggest planning repeat surgical revisions (exploration and debridement) according to patient conditions (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów ze zgorzelą Fourniera sugerujemy seryjne rewizje chirurgiczne do usunięcia całej martwiczej tkanki (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with Fournier’s gangrene, we suggest seriated surgical revisions until the patient is free of necrotic tissue (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "Zgorzel Fourniera to szybko szerząca się choroba o dużej śmiertelności, zwłaszcza przy opóźnionym leczeniu. Podstawą leczenia są antybiotykoterapia, właściwa resuscytacja hemodynamiczna i pilne leczenie operacyjne z drenażem zbiorników płynu i pełnym opracowaniem (usunięciem) tkanek martwiczych. Wykazano, że wczesne i agresywne opracowanie chirurgiczne poprawia przeżycie i zmniejsza liczbę rewizji. Dlatego przy dużym podejrzeniu zgorzeli Fourniera operację należy wykonać jak najszybciej, a kolejne rewizje planować zależnie od stanu pacjenta (najlepiej co **12–24 h**). Rewizje należy kontynuować do usunięcia całej martwiczej tkanki.",
+   "en": "Fournier’s gangrene is a rapidly spreading disease with a high mortality rate, especially in cases of delayed treatment. Cornerstones of treatment are represented by antibiotic therapy, appropriate hemodynamic resuscitation, and emergent surgical therapy, with drainage of fluid collection and complete debridement of necrotic tissue. It has been shown that early and aggressive surgical debridement improves survival and reduces the number of surgical revisions. Thus, surgical intervention should be performed as soon as possible in the presence of high suspicion for Fournier’s gangrene and subsequent surgical revisions should be planned based on the patient conditions (ideally every 12–24 h). Surgical revisions should be continued until the patient is free of necrotic tissue."
+  },
+  {
+   "t": "h3",
+   "pl": "2.D – Jakie postępowanie operacyjne jest właściwe w zgorzeli Fourniera?",
+   "en": "- 2.D - in patients with Fournier’s gangrene, what is the appropriate surgical approach?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów ze zgorzelą Fourniera sugerujemy usunięcie całej martwiczej tkanki (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with Fournier’s gangrene, we suggest to remove all the necrotic tissue (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów ze zgorzelą Fourniera sugerujemy wielodyscyplinarne i indywidualne podejście, zależne od rozległości zajęcia krocza, stopnia skażenia kałem i ewentualnego uszkodzenia zwieraczy lub cewki moczowej (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with Fournier’s gangrene, we suggest a multidisciplinary and tailored approach based upon the extent of perineal involvement, the degree of fecal contamination, and the possible presence of sphincter or urethral damage (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów ze zgorzelą Fourniera sugerujemy wykonywanie orchidektomii lub innych operacji narządów płciowych tylko w razie bezwzględnej konieczności i najlepiej po konsultacji urologicznej (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with Fournier’s gangrene, we suggest to perform orchiectomy or other genital surgery only if strictly necessary and possibly based on a urologic consultation (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów ze zgorzelą Fourniera sugerujemy planowanie leczenia operacyjnego wczesnych i późnych następstw przez wielodyscyplinarny, doświadczony zespół (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with Fournier’s gangrene, we suggest planning the surgical management of early and delayed surgical sequelae with a multidisciplinary and skilled team (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "Radykalna operacja z pełnym usunięciem całej widocznej martwiczej tkanki może wystarczyć do opanowania zakażenia. W najcięższych przypadkach, z zajęciem tkanek głębokich, można rozważyć orchidektomię, kolostomię i przezskórną cystostomię nadłonową. Typowe wskazania do kolostomii to zajęcie zwieracza odbytu, nietrzymanie stolca i stałe skażenie rany kałem. Wyłączenie pasażu kału przez kolostomię oczywiście sprzyja gojeniu rany, ale niesie ryzyko powikłań (i zwykle wymaga kolejnej operacji zamknięcia stomii). Ponadto retrospektywne badanie Ozturka i wsp. wykazało, że czasowa stomia istotnie zwiększa koszty opieki, nie wpływając na śmiertelność ani długość pobytu. Autorzy ci sugerują też odroczenie decyzji o stomii o co najmniej 48 h obserwacji od pierwszej operacji, by ustąpiły ostre zapalenie i obrzęk, co pozwala prawidłowo ocenić zwieracze i tkanki okołoodbytowe. W świetle powyższego potrzebne jest podejście wielodyscyplinarne, z wczesnym udziałem chirurgów ogólnych lub dyżurnych, urologów i intensywistów, a tam, gdzie to możliwe – chirurgów plastycznych. Alternatywą dla kolostomii do wyłączenia pasażu kału są czasowe systemy zbiórki stolca (ang. _fecal management system_), ale ich stosowanie należy ograniczyć do krótkich okresów, by uniknąć uszkodzenia odbytnicy przez samo urządzenie. Co do odprowadzenia moczu, typowe wskazania do nadłonowego odprowadzenia moczu to rozległe opracowanie prącia i krocza, zajęcie cewki moczowej i ropnie okołocewkowe, choć większość autorów uważa, że cewnik w pęcherzu zapewnia zadowalające odprowadzenie moczu, a cystostomię nadłonową stosuje tylko u pacjentów z przerwaniem lub zwężeniem cewki moczowej. Podsumowując, decyzję o potrzebie wyłączenia pasażu kału lub odprowadzenia moczu i najlepszym sposobie ich wykonania powinien podejmować zespół wielodyscyplinarny, dostosowując ją do cech konkretnego pacjenta.",
+   "en": "Radical surgery, with complete removal of all visible necrotic tissue, may be sufficient to treat the infection. In most severe cases, with deep tissue involvement, orchiectomy, colostomy, and percutaneous suprapubic cystostomy may be considered. Common indications for colostomy are anal sphincter involvement, fecal incontinence, and continued fecal contamination of the wound. Fecal diversion via colostomy is obviously beneficial for wound healing, but carries a potential burden of morbidity (and usually requires a subsequent surgical procedure for stoma closure). Furthermore, a retrospective study by Ozturk et al. shows that temporary stoma formation significantly increases healthcare costs without affecting mortality rates and hospital length of stay. These authors also suggest to postpone the decision regarding stoma creation for at least a 48-h period of observation from the initial surgery, to allow acute inflammation and edema regression, thus enabling a correct evaluation of sphincters and perianal tissues. In the light of the above, a multidisciplinary approach is needed, with early involvement of general or emergency surgeons, urologists and intensivists, and plastic surgeons where available. Alternatively to colostomy, temporary fecal management system has been introduced for fecal diversion, but its use should be limited to short periods of time to avoid intra-rectal damage due to the device itself. Regarding urinary diversion, common indications for suprapubic urinary diversion include extensive penile and perineal debridement, urethral involvement, and periurethral abscesses, although most suggest that urinary catheterization provides satisfactory diversion utilizing suprapubic cystotomy only in patients experiencing urethral disruption or stricture. In conclusion, the decision regarding the need for fecal or urinary diversion and the best way to achieve them should be made by a multidisciplinary team and should be tailored to the characteristics of the individual patient."
+  },
+  {
+   "t": "p",
+   "pl": "Leczenie ran podciśnieniem (ang. _negative pressure wound therapy_, NPWT) odgrywa ważną rolę w leczeniu zakażeń tkanek miękkich. NPWT ma wiele zalet w porównaniu z tradycyjnymi opatrunkami: zwiększa ukrwienie i sprzyja napływowi komórek zapalnych do rany; usuwa wysięk, bakterie i ich produkty oraz pobudza tworzenie ziarniny. Główną wadą NPWT w zgorzeli Fourniera jest częste zajęcie okolicy odbytu, które wymaga albo zmiany opatrunku po każdym wypróżnieniu, albo systemu wyłączenia pasażu kału.",
+   "en": "Negative pressure wound therapy (NPWT) plays an important role in managing soft tissue infections. NPWT has multiple advantages when compared to traditional dressings: it increases blood supply and encourages migration of inflammatory cells into the wound region; removes exudate, bacteria, and their products; and promotes the formation of granulation tissue. The main downside of NPWT for the management of FG is the frequent involvement of the anal area that requires either a NPWT dressing change after every bowel movement or a bowel diversion system."
+  },
+  {
+   "t": "p",
+   "pl": "Ze względu na okolicę zajętą chorobą okaleczająca operacja i zaburzenia czynności seksualnych mogą być nieuniknione z powodu koniecznie agresywnego leczenia i mogą wymagać późniejszej złożonej rekonstrukcji narządów płciowych i przeszczepów skóry. Chirurgia rekonstrukcyjna wykracza poza zakres tych wytycznych, ale złożoność rekonstrukcji i obciążenie psychiczne pacjenta wymagają wyspecjalizowanego zespołu wielodyscyplinarnego.",
+   "en": "Due to the anatomical region involved, disfiguring surgery and sexual dysfunction may be unavoidable due to the necessarily aggressive surgery and may require subsequent complex genital reconstructive surgery and skin grafting. Reconstructive surgery goes beyond the aims of these guidelines, but the complexity of the reconstructive procedure and the psychological burden for the patient require a dedicated multidisciplinary team."
+  },
+  {
+   "t": "h3",
+   "pl": "2.E – Jaki schemat antybiotykoterapii jest właściwy w zgorzeli Fourniera?",
+   "en": "- 2.E - in patients with Fournier’s gangrene, which is the appropriate antibiotic regimen?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów ze zgorzelą Fourniera zalecamy rozpoczęcie empirycznej antybiotykoterapii, gdy tylko pojawi się podejrzenie rozpoznania (zalecenie silne, dowody umiarkowanej jakości, 1B).",
+   "en": "In patients with Fournier’s gangrene, we recommend starting an empiric antimicrobial therapy as soon as the diagnosis is suspected (strong recommendation based on moderate quality evidence, 1B)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów ze zgorzelą Fourniera zalecamy, by empiryczna antybiotykoterapia obejmowała bakterie Gram-dodatnie, Gram-ujemne, tlenowe i beztlenowe oraz lek działający na MRSA (zalecenie silne, dowody umiarkowanej jakości, 1B).",
+   "en": "In patients with Fournier’s gangrene, we recommend that empiric antimicrobial therapy should include cover for gram-positive, gram-negative, aerobic and anaerobic bacteria, and an anti-MRSA agent (strong recommendation based on moderate quality evidence, 1B)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów ze zgorzelą Fourniera zalecamy pobranie materiału do badań mikrobiologicznych podczas pierwszej operacji (zalecenie silne, dowody umiarkowanej jakości, 1B).",
+   "en": "In patients with Fournier’s gangrene, we recommend to obtain microbiological samples at the index operation (strong recommendation based on moderate quality evidence, 1B)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów ze zgorzelą Fourniera zalecamy deeskalację antybiotykoterapii na podstawie poprawy klinicznej, wyhodowanych patogenów i wyników szybkich testów diagnostycznych, jeśli są dostępne (zalecenie silne, dowody umiarkowanej jakości, 1B).",
+   "en": "In patients with Fournier’s gangrene, we recommend to base antimicrobial de-escalation on clinical improvement, cultured pathogens, and results of rapid diagnostic tests where available (strong recommendation based on moderate quality evidence, 1B)."
+  },
+  {
+   "t": "h3",
+   "pl": "Proponowane schematy",
+   "en": "Proposed regimens"
+  },
+  {
+   "t": "p",
+   "pl": "**U pacjentów stabilnych:**",
+   "en": "In stable patients"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "piperacylina z tazobaktamem 4,5 g co 6 h",
+    "+ klindamycyna 600 mg co 6 h"
+   ],
+   "en": [
+    "Piperacillin/tazobactam 4.5 g 6-hourly",
+    "Clindamycin 600 mg 6-hourly"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**U pacjentów niestabilnych:**",
+   "en": "In unstable patients"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "jeden z antybiotyków: piperacylina z tazobaktamem 4,5 g co 6 h",
+    "lub meropenem 1 g co 8 h",
+    "lub imipenem z cylastatyną 500 mg co 6 h"
+   ],
+   "en": [
+    "Piperacillin/tazobactam 4.5 g 6-hourly",
+    "Meropenem 1 g 8-hourly",
+    "Imipenem/Cilastatin500 mg 6-hourly"
+   ]
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "+ jeden z antybiotyków: linezolid 600 mg co 12 h",
+    "lub tedyzolid 200 mg co 24 h",
+    "lub inny antybiotyk działający na MRSA, np.: wankomycyna – dawka nasycająca 25–30 mg/kg, potem 15–20 mg/kg/dawkę co 8 h",
+    "teikoplanina – dawka nasycająca 12 mg/kg co 12 h przez 3 dawki, potem 6 mg/kg co 12 h",
+    "daptomycyna 6–8 mg/kg co 24 h*",
+    "telawancyna 10 mg/kg co 24 h"
+   ],
+   "en": [
+    "Linezolid 600 mg 12-hourly",
+    "Tedizolid 200 mg 24-hourly",
+    "Vancomycin 25–30 mg/kg loading dose then 15–20 mg/kg/dose 8-hourly",
+    "Teicoplanin loading dose 12 mg/kg 12-hourly for 3 doses, then 6 mg/kg 12-hourly",
+    "Daptomycin 6–8 mg/kg 24-hourly*",
+    "Televancin 10 mg/kg 24-hourly"
+   ]
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "+ klindamycyna 600 mg co 6 h",
+    "*Zarejestrowana w dawce 4 mg/kg/24 h, obecnie stosowana w większych dawkach"
+   ],
+   "en": [
+    "Clindamycin 600 mg 6-hourly",
+    "*Approved at the dosage of 4 mg/kg/24 h, it is currently used at higher dosages"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Antybiotykoterapia zgorzeli Fourniera powinna być szybka i agresywna – empiryczną terapię rozpoczyna się, gdy tylko rozważa się rozpoznanie. Początkowe pokrycie powinno być szerokie: bakterie Gram-dodatnie, Gram-ujemne, tlenowe i beztlenowe oraz – zależnie od lokalnej epidemiologii – lek działający na gronkowca złocistego opornego na metycylinę (MRSA). Podczas pierwszej operacji trzeba pobrać materiał mikrobiologiczny, by uzyskać antybiogram i zmodyfikować leczenie na podstawie wyhodowanych patogenów. Jeśli markery zapalne się nie poprawiają, trzeba wykluczyć inne lub dodatkowe źródło zakażenia albo resztkowy obszar zgorzeli – zaleca się kolejną eksplorację chirurgiczną. Tlenoterapia hiperbaryczna może pomagać w leczeniu zakażeń tkanek miękkich. Szczegółowe omówienie leczenia zakażeń skóry i tkanek miękkich – zob. wytyczne WSES/SIS-E.",
+   "en": "Antibiotic treatment of FG should be prompt and aggressive, starting empiric antimicrobial therapy as soon as the diagnosis is considered. Initial coverage should be broad, including for gram-positive, gram-negative, aerobic and anaerobic organisms and, based on local epidemiology, an anti-methicillin-resistant S. aureus (MRSA) agent. Microbiological samples must be sent at the index operation to obtain an antibiogram, thus allowing modification of the drug regimen based on the specific cultured pathogens. If inflammatory markers do not improve, it is mandatory to rule out an alternative or additional source of infection or a residual area of gangrene with further surgical exploration advised. Hyperbaric oxygen therapy may help in treating soft tissue infections. For a detailed discussion of the management of skin and soft-tissue infections, we refer to the WSES/SIS-E guidelines."
+  }
+ ],
+ "keyPoints": [
+  "Zgorzel Fourniera: ok. 1,6/100 000 mężczyzn rocznie, mężczyźni : kobiety 42 : 1; źródło – skóra krocza, jelito grube/odbytnica lub układ moczowo-płciowy.",
+  "Skala **LRINEC** – pomoc we wczesnym rozpoznaniu, **FGSI** – rokowanie; FGSI > 9 = ok. 75% ryzyko zgonu (2B).",
+  "TK pomaga u stabilnych (2C), ale **obrazowanie nie może opóźniać operacji** (1B); u niestabilnych mimo resuscytacji – bez TK.",
+  "Operacja **jak najszybciej** (1C), wycięcie całej martwiczej tkanki, seryjne rewizje (najlepiej co 12–24 h) aż do czystej rany.",
+  "Empiryczny antybiotyk od razu przy podejrzeniu (1B): Gram(+), Gram(−), tlenowce, beztlenowce **i MRSA**; materiał na posiew przy pierwszej operacji; potem deeskalacja.",
+  "Orchidektomia tylko w razie bezwzględnej konieczności, najlepiej po konsultacji urologa; decyzję o stomii można odroczyć o ≥ 48 h."
+ ],
+ "practice": [
+  "Ból krocza nieproporcjonalny do wyglądu skóry, trzeszczenie, gorączka, cukrzyca → myśl o zgorzeli Fourniera i wzywaj chirurga od razu.",
+  "Policz LRINEC i FGSI, ale nie czekaj na wynik ani na TK z decyzją o sali operacyjnej.",
+  "Schematy z wytycznych: chory stabilny – piperacylina z tazobaktamem 4,5 g co 6 h + klindamycyna 600 mg co 6 h; niestabilny – piperacylina z tazobaktamem lub meropenem 1 g co 8 h (lub imipenem) + lek na MRSA (np. linezolid 600 mg co 12 h) + klindamycyna.",
+  "Pobierz materiał na posiew w czasie pierwszego opracowania i zaplanuj kolejną rewizję w ciągu 12–24 h."
+ ],
+ "safety": [
+  "Niski wynik LRINEC nie wyklucza zgorzeli – kieruj się kliniką.",
+  "Niestabilność hemodynamiczna mimo resuscytacji = sala operacyjna, nie pracownia TK.",
+  "Czasowa stomia zwiększa koszty, nie zmniejszając śmiertelności – decyzję o niej można odroczyć o co najmniej 48 h od pierwszej operacji."
+ ],
+ "quiz": [
+  {
+   "q": "Mężczyzna, 58 lat, cukrzyca, silny ból i obrzęk moszny z trzeszczeniem, ciśnienie 85/50 mm Hg mimo płynów. Co wg WSES-AAST?",
+   "options": [
+    "Pilna TK miednicy przed decyzją o operacji",
+    "Operacja bez TK, jak najszybciej",
+    "MR krocza, by ocenić zasięg martwicy",
+    "USG moszny i konsultacja urologa"
+   ],
+   "correct": 1,
+   "explain": "Obrazowanie nie może opóźniać operacji (1B), a przy niestabilności utrzymującej się mimo resuscytacji sugeruje się rezygnację z TK (2C). Operacja – jak najszybciej (1C)."
+  },
+  {
+   "q": "Do czego służy wskaźnik FGSI w zgorzeli Fourniera?",
+   "options": [
+    "Do oceny rokowania i ryzyka zgonu",
+    "Do wczesnego rozpoznania martwicy",
+    "Do wyboru antybiotyku empirycznego",
+    "Do kwalifikacji do wyłonienia stomii"
+   ],
+   "correct": 0,
+   "explain": "LRINEC – wczesne rozpoznanie, FGSI – rokowanie i stratyfikacja ryzyka (2B). FGSI > 9 wiąże się z ok. 75% prawdopodobieństwem zgonu."
+  },
+  {
+   "q": "Jakie spektrum powinna obejmować empiryczna antybiotykoterapia w zgorzeli Fourniera?",
+   "options": [
+    "Tylko beztlenowce i paciorkowce grupy A",
+    "Gram(−) pałeczki i grzyby z rodzaju Candida",
+    "Gram(+), Gram(−), beztlenowce oraz MRSA",
+    "Gram(+) ziarniaki z wyłączeniem MRSA"
+   ],
+   "correct": 2,
+   "explain": "Zalecenie 1B: empiryczne leczenie obejmujące bakterie Gram-dodatnie, Gram-ujemne, tlenowe i beztlenowe oraz lek działający na MRSA."
+  },
+  {
+   "q": "Jak często wytyczne proponują planować kolejne rewizje chirurgiczne w zgorzeli Fourniera?",
+   "options": [
+    "Co 48–72 h, aż do wygojenia",
+    "Najlepiej co 12–24 h, zależnie od stanu",
+    "Raz na tydzień, z opatrunkiem NPWT",
+    "Tylko przy narastaniu CRP lub gorączce"
+   ],
+   "correct": 1,
+   "explain": "Kolejne rewizje planuje się zależnie od stanu chorego, najlepiej co 12–24 h, aż do usunięcia całej martwiczej tkanki."
+  },
+  {
+   "q": "Co wiadomo o czułości skali LRINEC w odróżnianiu martwiczego zapalenia powięzi od ciężkiego cellulitis?",
+   "options": [
+    "Jest bliska 100%, więc wynik niski wyklucza",
+    "Jest mała – w badaniu Cribba 60%",
+    "Wynosi 94%, tyle co gaz w tkankach",
+    "Jest wysoka tylko u kobiet i dzieci"
+   ],
+   "correct": 1,
+   "explain": "Czułość LRINEC w metaanalizach wynosiła 43,2–80%, a w badaniu Cribba i wsp. 60% – niski wynik nie wyklucza choroby."
+  }
+ ],
+ "cards": [
+  {
+   "front": "LRINEC vs FGSI – do czego która skala?",
+   "back": "LRINEC – wczesne rozpoznanie martwiczego zakażenia (mała czułość). FGSI – rokowanie; FGSI > 9 ≈ 75% ryzyko zgonu (2B)."
+  },
+  {
+   "front": "Zgorzel Fourniera – rola TK?",
+   "back": "Rozważ u stabilnych (2C); obrazowanie nie może opóźniać operacji (1B); przy niestabilności mimo resuscytacji – bez TK (2C)."
+  },
+  {
+   "front": "Zgorzel Fourniera – zasady leczenia operacyjnego?",
+   "back": "Jak najszybciej (1C); usunąć całą martwiczą tkankę; seryjne rewizje co 12–24 h; orchidektomia tylko gdy konieczna; stomię można odroczyć ≥ 48 h."
+  },
+  {
+   "front": "Zgorzel Fourniera – przykładowy empiryczny schemat (WSES-AAST)?",
+   "back": "Stabilny: piperacylina/tazobaktam 4,5 g co 6 h + klindamycyna 600 mg co 6 h. Niestabilny: piperacylina/tazobaktam lub meropenem 1 g co 8 h / imipenem 500 mg co 6 h + lek na MRSA (linezolid 600 mg co 12 h, wankomycyna…) + klindamycyna."
+  },
+  {
+   "front": "Zgorzel Fourniera – epidemiologia?",
+   "back": "≈ 1,6/100 000 mężczyzn/rok; M : K = 42 : 1; średni wiek 51 lat; źródła: skóra krocza 24%, jelito grube/odbytnica 21%, układ moczowo-płciowy 19%."
+  },
+  {
+   "front": "Co zrobić z antybiotykiem po posiewach w zgorzeli Fourniera?",
+   "back": "Deeskalacja wg poprawy klinicznej, wyhodowanych patogenów i szybkich testów (1B). Materiał na posiew – przy pierwszej operacji (1B)."
+  }
+ ],
+ "gloss": {
+  "LRINEC": "Laboratory Risk Indicator for Necrotising Fasciitis – skala laboratoryjna martwiczego zapalenia powięzi (CRP, leukocyty, Hb, Na, kreatynina, glukoza).",
+  "FGSI": "Fournier’s Gangrene Severity Index – wskaźnik ciężkości zgorzeli Fourniera (9 parametrów); > 9 ≈ 75% ryzyko zgonu.",
+  "UFGSI": "Uludag FGSI – FGSI uzupełniony o wiek i rozległość choroby.",
+  "SFGSI": "Uproszczony FGSI (ang. simplified) – tylko kreatynina, hematokryt i potas.",
+  "SIARI": "Skala martwiczego zakażenia: umiejscowienie (Site), immunosupresja, wiek (Age), nerki (Renal), markery zapalne (Inflammation).",
+  "NPWT": "Leczenie ran podciśnieniem (ang. negative pressure wound therapy).",
+  "SIS-E": "Surgical Infection Society Europe – europejskie towarzystwo zakażeń chirurgicznych.",
+  "SOFA": "Skala niewydolności narządów (Sequential Organ Failure Assessment)."
+ }
+}

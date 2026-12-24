@@ -1,0 +1,340 @@
+{
+ "id": "2026-12-24-odbyt-wses-3-guzki-krwawnicze",
+ "date": "2026-12-24",
+ "kind": "podstawy",
+ "domain": "chirurgia",
+ "extra": "odbyt-skora",
+ "minutes": 16,
+ "minutesFull": 16,
+ "long": false,
+ "lek": true,
+ "title": "Stany nagłe odbytu – wytyczne WSES-AAST 2021, cz. 3/7: powikłane guzki krwawnicze",
+ "titleOrig": "Anorectal emergencies: WSES-AAST guidelines (3) Complicated hemorrhoids)",
+ "why": "Zakrzepły guzek krwawniczy i krwawienie z odbytu to codzienność SOR-u i POZ. Ta część porządkuje: kogo zbadać szerzej (kolonoskopia), co dać na ból (**maść z nifedypiną**, błonnik, flawonoidy), kiedy wycinać guzek, a czego **nie robić** (nacięcie i wyciśnięcie skrzepu).",
+ "scope": {
+  "full": true,
+  "text": "Część 3 z 7 pełnego tłumaczenia wytycznych WSES-AAST 2021 (bez bibliografii): rozdział 3 – powikłane guzki krwawnicze: zakrzepłe, uwięźnięte lub krwawiące (3.A–3.G). Tabela 1 (zestawienie zaleceń) nie jest powtórzona – zawiera te same zalecenia co tekst."
+ },
+ "readerNotes": [
+  "**Jak czytać siłę zaleceń:** „zalecamy” = zalecenie silne (1), „sugerujemy” = słabe (2); litera to jakość danych – A wysoka, B umiarkowana, C niska, D bardzo niska.",
+  "**Maść z nifedypiną i lidokainą:** w Polsce nie ma gotowego preparatu – robi się ją jako lek recepturowy (0,3% nifedypina + 1,5% lidokaina). Wynik 92% vs 45,8% pochodzi z jednego małego badania (98 osób).",
+  "**Flawonoidy (np. diosmina z hesperydyną):** korzyść w metaanalizie Cochrane dotyczyła świądu, krwawienia i ogólnych objawów; badania nie rozróżniały objawów ostrych i przewlekłych.",
+  "**Steroid miejscowo – maks. 7 dni:** dłużej grozi ścieńczeniem skóry i błony śluzowej. Wiele popularnych czopków i maści „na hemoroidy” zawiera steroid – warto sprawdzić skład.",
+  "**Nie zrzucaj krwawienia na hemoroidy:** autorzy przypominają, że krwawienie z odbytu może być objawem raka jelita grubego czy NChZJ. W Polsce warto znać też ogólnodostępny program badań przesiewowych (kolonoskopia)."
+ ],
+ "source": {
+  "authors": "Antonio Tarasconi, Gennaro Perrone, Justin Davies, Raul Coimbra, Ernest Moore, Francesco Azzaroli, Hariscine Abongwa, Belinda De Simone, Gaetano Gallo, Giorgio Rossi, Fikri Abu-Zidan, Vanni Agnoletti, Gianluigi de’Angelis, Nicola de’Angelis, Luca Ansaloni, Gian Luca Baiocchi, Paolo Carcoforo, Marco Ceresoli, Alain Chichom-Mefire, Salomone Di Saverio, Federica Gaiani, Mario Giuffrida, Andreas Hecker, Kenji Inaba, Michael Kelly, Andrew Kirkpatrick, Yoram Kluger, Ari Leppäniemi, Andrey Litvin, Carlos Ordoñez, Vittoria Pattonieri, Andrew Peitzman, Manos Pikoulis, Boris Sakakushev, Massimo Sartelli, Vishal Shelat, Edward Tan, Mario Testini, George Velmahos, Imtiaz Wani, Dieter Weber, Walter Biffl, Federico Coccolini, Fausto Catena",
+  "journal": "World Journal of Emergency Surgery",
+  "year": 2021,
+  "doi": "10.1186/s13017-021-00384-x",
+  "pmid": "34530908",
+  "pmcid": "PMC8447593",
+  "citation": "Tarasconi A, Perrone G, Davies J, et al. Anorectal emergencies: WSES-AAST guidelines. World J Emerg Surg. 2021;16(1):48."
+ },
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Tłumaczenie na język polski (część 3 z 7); pominięte bibliografia, numery odnośników oraz Tabela 1 i lista pytań (powtarzają dosłownie zalecenia z tekstu – każde zalecenie podano raz, przy pytaniu); dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "3. Powikłane guzki krwawnicze (zakrzepłe, uwięźnięte lub krwawiące)",
+   "en": "3) Complicated hemorrhoids (thrombosed, strangulated, or bleeding)"
+  },
+  {
+   "t": "h3",
+   "pl": "3.A – Jaka jest rola badania przedmiotowego i badań biochemicznych u pacjenta z podejrzeniem powikłanych guzków krwawniczych?",
+   "en": "3.A - in patients with suspected complicated hemorrhoids, what is the role of clinical examination and biochemical investigations?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** na podstawie dostępnego piśmiennictwa nie można sformułować zalecenia co do roli badań biochemicznych u pacjentów z podejrzeniem zakrzepłych lub uwięźniętych guzków krwawniczych.",
+   "en": "No recommendation can be made regarding the role of biochemical investigations in patients with suspected thrombosed or strangulated hemorrhoids, based on the available literature."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z podejrzeniem krwawiących guzków krwawniczych sugerujemy zebranie ukierunkowanego wywiadu i pełne badanie przedmiotowe, w tym per rectum, by wykluczyć inne przyczyny krwawienia z dolnego odcinka przewodu pokarmowego (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with suspected bleeding hemorrhoids, we suggest to collect a focused medical history and to perform a complete physical examination, including a digital rectal examination, to rule out other causes of lower gastrointestinal bleeding (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z podejrzeniem krwawiących guzków krwawniczych sugerujemy ocenę parametrów życiowych, oznaczenie hemoglobiny i hematokrytu oraz ocenę krzepnięcia, by określić ciężkość krwawienia (zalecenie słabe, dowody niskiej jakości, 2C). Przy ciężkim krwawieniu sugerujemy oznaczenie grupy krwi i próbę krzyżową (zalecenie słabe, dowody bardzo niskiej jakości, 2D).",
+   "en": "In patients with suspected bleeding hemorrhoids, we suggest to check vital signs, to determine hemoglobin and hematocrit, and to assess coagulation to evaluate the severity of the bleeding (weak recommendation based on low-quality evidence, 2C). In case of severe bleeding, we suggest blood typing and cross-matching (weak recommendation based on very low-quality evidence, 2D)."
+  },
+  {
+   "t": "p",
+   "pl": "Pacjenci z powikłanymi guzkami krwawniczymi zgłaszają się zwykle z ostrym bólem odbytu (tzw. przełomem hemoroidalnym, ang. _hemorrhoidal crisis_) albo z krwawieniem z odbytu. W obu przypadkach pełny wywiad, ukierunkowany na ostrą dolegliwość, i pełne badanie przedmiotowe (z badaniem per rectum) są obowiązkowe, by wykluczyć inne przyczyny ostrego bólu lub krwawienia z odbytu. Ten podział według głównej dolegliwości przy zgłoszeniu na SOR stosujemy też w dalszych częściach o guzkach krwawniczych. Brak piśmiennictwa o roli badań biochemicznych w przełomie hemoroidalnym: w tej sytuacji badania laboratoryjne służą wykluczeniu innych przyczyn ostrego bólu odbytu (np. ropni okołoodbytniczych, zgorzeli Fourniera, szczelin odbytu). Łatwo zrozumieć, jak ważne są wywiad i badanie przedmiotowe w rozpoczęciu i prowadzeniu diagnostyki. Z kolei pacjenci z krwawieniem z odbytu należą do szerszej kategorii ostrego krwawienia z dolnego odcinka przewodu pokarmowego i trzeba ich zbadać, by wykluczyć inne przyczyny krwawienia. Kluczowe jest wtedy określenie ciężkości krwawienia i prawidłowa stratyfikacja ryzyka każdego pacjenta. Badania krwi powinny obejmować morfologię, elektrolity, azot mocznika (BUN), kreatyninę i ocenę krzepnięcia. U pacjentów z objawami ciężkiego krwawienia już przy pierwszej ocenie należy też zlecić oznaczenie grupy krwi i próbę krzyżową do ewentualnego przetoczenia składników krwi. W piśmiennictwie opisano wiele skal stratyfikacji ryzyka; większość obejmuje parametry życiowe i hemodynamiczne, obecność krwi w badaniu per rectum, wyniki badań laboratoryjnych, takie jak hematokryt, kreatynina i albumina, choroby współistniejące oraz przyjmowanie leków przeciwkrzepliwych lub przeciwpłytkowych. Podsumowując, diagnostykę pacjenta ze świeżą krwią w stolcu (ang. _hematochezia_) z podejrzeniem krwawiących guzków krwawniczych należy zacząć od oceny parametrów życiowych, potem zebrać dokładny wywiad i wykonać wnikliwe badanie przedmiotowe z badaniem per rectum, a następnie badania krwi potrzebne do określenia ciężkości krwawienia i prawidłowej stratyfikacji ryzyka. Wskazane jest też wykonanie testu ciążowego za zgodą kobiety, jeśli są wątpliwości, czy może być w ciąży.",
+   "en": "The usual presentation of patients with complicated hemorrhoids is either acute anal pain (also called hemorrhoidal crisis) or anorectal bleeding. In both cases, a complete medical history, with a focus on the acute complaint, and a complete physical examination (comprehensive of digital rectal examination) are mandatory to rule out other possible causes of acute anal pain or bleeding. This division according to the main complaint at the ER referral will be used also for the following paragraphs on hemorrhoids. There is no literature regarding the role of biochemical investigations in case of a hemorrhoidal crisis: in this specific setting, the laboratory tests should be performed to exclude other causes of acute anal pain (i.e., anorectal abscesses, Fournier’s gangrene, anal fissures). It is easy to understand how important medical history and physical examination are in starting and driving the diagnostic process. On the other hand, patients referring with anorectal bleeding fall under the bigger category of acute lower gastrointestinal bleeding (LIGB) and should be investigated to exclude other causes of bleeding. In these cases, it is crucial to define the severity of bleeding and to correctly stratify the risk for every patient. Blood test should include a complete blood count (CBC), serum electrolytes, blood urea nitrogen (BUN), creatinine, and the coagulation assessment. Blood type and crossmatch for possible transfusion of blood components should also be ordered at the time of initial assessment for patients with signs of severe bleeding. Multiple risk stratification scores are described in literature and most of them include vital signs and hemodynamic parameters; presence of blood at rectal examination; laboratory tests, such as hematocrit, creatinine, and albumin; presence of comorbidities; and use of anticoagulant or antiplatelet drugs. In conclusion, the diagnostic workup of a patient presenting with hematochezia deriving from suspected bleeding hemorrhoids should start with the assessment of vital signs, followed by the collection of an accurate medical history and a thorough physical examination including digital rectal examination; then it should proceed with the execution of the blood tests necessary to determine the severity of the bleeding and to correctly stratify the risk for this patient. It is also advisable to carry out a pregnancy test with the woman’s consent if there is any doubt about whether she could be pregnant."
+  },
+  {
+   "t": "h3",
+   "pl": "3.B – Jakie badania obrazowe są właściwe u pacjenta z podejrzeniem powikłanych guzków krwawniczych?",
+   "en": "- 3.B - in patients with suspected complicated hemorrhoids, which are the appropriate imaging investigations?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z podejrzeniem powikłanych guzków krwawniczych sugerujemy badania obrazowe (TK, MR lub USG endoanalne) tylko przy podejrzeniu współistniejących chorób odbytu i odbytnicy (sepsa/ropień, NChZJ, nowotwór) (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with suspected complicated hemorrhoids, we suggest to perform imaging investigation (CT scan, MRI, or endoanal ultrasound) only if there is suspicion of concomitant anorectal diseases (sepsis/abscess, inflammatory bowel disease, neoplasm) (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "Piśmiennictwo o powikłanych guzkach krwawniczych jest bardzo skąpe i żadne badanie nie dotyczy roli obrazowania w tej grupie pacjentów. Ostry ból odbytu to typowy objaw wielu chorób odbytu, w tym przełomu hemoroidalnego, ropni okołoodbytniczych i szczelin odbytu. Obecność towarzyszącego guza w okolicy odbytu może dodatkowo komplikować sytuację, bo jako guz mogą się przedstawiać nie tylko zakrzepłe i wypadnięte guzki krwawnicze, lecz także kłykciny, ropnie, polipy, wypadanie odbytnicy czy rak odbytu i odbytnicy. Wreszcie trzeba pamiętać, że ostre powikłane guzki krwawnicze mogą być objawem współistniejącej choroby zapalnej odbytu i okolicy okołoodbytowej, czego dowodzi częstość objawowych guzków krwawniczych u chorych na NChZJ wynosząca 3,3–20,7%. Dlatego dokładny wywiad i pełne badanie przedmiotowe są kluczowe w kierowaniu diagnostyką ostrego bólu odbytu. Badania obrazowe należy rozważyć przy podejrzeniu choroby podstawowej. Jedyne badanie oceniające rolę endosonografii (EUS) w chorobie guzków krwawniczych, Poena i wsp., wykazało, że guzki krwawnicze wiążą się z endosonograficznym pogrubieniem tkanki podśluzówkowej oraz zwieracza wewnętrznego i zewnętrznego, ale zmiany w EUS nie przewidują wyniku leczenia ani nawrotu objawów. Wnioski z wcześniej omówionych badań o obrazowaniu ropni okołoodbytniczych można przenieść na diagnostykę powikłanych guzków krwawniczych, choć nie dotyczyły one wprost tej choroby; zalecenia są jednak słabe.",
+   "en": "The literature regarding complicated hemorrhoids is extremely scarce, and none of the studies investigate the role of imaging techniques in this specific subset of patients. Acute anal pain is the typical manifestation of multiple anal diseases, including hemorrhoidal crisis, anorectal abscesses, and anal fissures. The presence of an associated anorectal mass may further complicate the scenario, considering that not only thrombosed and prolapsed hemorrhoids could present as an anorectal mass, but also condylomas, abscesses, polyps, anorectal prolapse, or anorectal cancer can present in the same way. Lastly, it is important to remember that acute complicated hemorrhoids could be the clinical manifestation of a concomitant inflammatory anal and perianal condition, as demonstrated by the reported incidence of symptomatic hemorrhoids in patients with inflammatory bowel disease (IBD) ranging from 3.3 to 20.7%. Therefore, a thorough medical history and a complete physical examination are key factors to drive the diagnostic workup of acute anal pain. Imaging studies should be considered when there is suspicion of an underlying diseases. The only study investigating the role of EUS in hemorrhoidal disease is from Poen et al. and concluded that hemorrhoids are associated with endosonographic thickening of submucosal tissue, internal and external anal sphincter, but EUS changes cannot predict treatment outcome or symptom recurrence. The conclusions of the abovementioned studies regarding imaging techniques in anorectal abscesses can be extended to complicated hemorrhoids workup, even if they were not aimed to analyze specifically the role of imaging in hemorrhoidal disease; however, the recommendations are weak."
+  },
+  {
+   "t": "h3",
+   "pl": "3.C – Jaka jest rola endoskopii u pacjenta z powikłanymi guzkami krwawniczymi?",
+   "en": "- 3.C - in patients with complicated hemorrhoids, what is the role of endoscopy?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z powikłanymi guzkami krwawniczymi sugerujemy anoskopię jako część badania przedmiotowego, jeśli jest wykonalna i dobrze tolerowana (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with complicated hemorrhoids, we suggest to perform anoscopy as part of the physical examination, whenever feasible and well tolerated (low recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z powikłanymi guzkami krwawniczymi sugerujemy kolonoskopię przy podejrzeniu NChZJ lub raka wynikającym z wywiadu osobniczego i rodzinnego albo z badania przedmiotowego (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with complicated hemorrhoids, we suggest to perform colonoscopy in case of concern for inflammatory bowel disease or cancer arising from patient personal and family history, or from physical examination (low recommendation based on low quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "Endoskopia odgrywa kluczową rolę w rozpoznawaniu i leczeniu krwawienia z dolnego odcinka przewodu pokarmowego. Większość autorów zaleca anoskopię u wszystkich pacjentów z powikłanymi guzkami krwawniczymi, co potwierdzają liczne badania pokazujące dobrą trafność anoskopii w wykrywaniu guzków krwawniczych i innych zmian odbytu w porównaniu z endoskopią giętką. Pacjenci z zakrzepłymi i uwięźniętymi guzkami krwawniczymi odczuwają jednak zwykle rozdzierający ból odbytu, dlatego u przytomnego pacjenta dokładna anoskopia w tej sytuacji jest niemożliwa. Anoskopia może być opcją w ocenie bezbolesnego krwawienia z odbytu, natomiast w przełomie hemoroidalnym zwykle wymaga odpowiedniej sedacji. Kolejnym krokiem jest ustalenie, którzy pacjenci wymagają pełnej kolonoskopii; niezwykle ważne jest, by nie przypisywać bezrefleksyjnie bezbolesnego krwawienia z odbytnicy guzkom krwawniczym, bo może ono być objawem innych chorób (np. raka jelita grubego, NChZJ lub innego zapalenia jelita grubego, choroby uchyłkowej, angiodysplazji). Według American Society of Colon and Rectal Surgeons dalsza ocena endoskopowa jest uzasadniona przy podejrzeniu NChZJ lub raka wynikającym ze szczegółowego wywiadu osobniczego i rodzinnego oraz z badania przedmiotowego, które może obejmować anoskopię/proktoskopię i/lub sigmoidoskopię giętką. Czynniki ryzyka to oczywiście niedokrwistość, nietypowe krwawienie, zmiana rytmu wypróżnień, wcześniejsza utrata masy ciała oraz rak jelita grubego lub NChZJ w wywiadzie osobniczym i rodzinnym.",
+   "en": "Endoscopy has a pivotal role in the diagnosis and management of LGIB. Most authors recommend the use of anoscopy in all patients referred with complicated hemorrhoids, and this opinion is supported by multiple studies that highlight the good accuracy of anoscopy in detecting hemorrhoids and other anorectal lesions, when compared to flexible endoscopy. However, patients with trombosed and strangulated hemorrhoids usually experience excruciating anal pain and therefore it is not possible to perform an accurate anoscopy in an awake patient in this setting. Anoscopy could be an option for the evaluation of painless anorectal bleeding, while its application in case of hemorrhoidal crisis usually requires proper sedation. The next step is to determine which patients requires a full colonoscopy; it is extremely important not to blindly attribute painless rectal bleeding to hemorrhoids, because it may be a sign of other diseases (i.e., colorectal cancer, inflammatory bowel disease or other colitis, diverticular disease, angiodysplasia). According to the American Society of Colon and Rectal Surgeons, further endoscopic evaluation is warranted if there is concern for inflammatory bowel disease or cancer arising from a detailed patient personal and family history, and from a physical examination which may include anoscopy/proctoscopy and/or flexible sigmoidoscopy. Obviously, risk factors include anemia, atypical bleeding, alteration of bowel habits, preceding weight loss, and personal and family history of colorectal cancer or IBD."
+  },
+  {
+   "t": "h3",
+   "pl": "3.D – Jakie leczenie farmakologiczne jest właściwe w powikłanych guzkach krwawniczych?",
+   "en": "- 3.D - in patients with complicated hemorrhoids, which is the appropriate pharmacological regimen?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z powikłanymi guzkami krwawniczymi zalecamy leczenie zachowawcze jako leczenie pierwszego rzutu, ze zmianą diety i stylu życia (tj. zwiększeniem spożycia błonnika i płynów oraz właściwymi nawykami wypróżniania) (zalecenie silne, dowody umiarkowanej jakości, 1B).",
+   "en": "In patients with complicated hemorrhoids, we recommend non-operative management as the first-line therapy, with dietary and lifestyle changes (i.e., increased fiber and water intake together with adequate bathroom habits) (strong recommendation based on moderate quality evidence, 1B)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z powikłanymi guzkami krwawniczymi sugerujemy flawonoidy w celu złagodzenia objawów (zalecenie słabe, dowody umiarkowanej jakości, 2B).",
+   "en": "In patients with complicated hemorrhoids, we suggest to administer flavonoids to relieve symptoms (weak recommendation based on moderate quality evidence, 2B)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z zakrzepłymi lub uwięźniętymi guzkami krwawniczymi sugerujemy miejscowy lek rozkurczający mięśnie (zwieracz) (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with thrombosed or strangulated hemorrhoids, we suggest the use of topical muscle relaxant (weak recommendation based on low quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** na podstawie dostępnego piśmiennictwa nie można sformułować zalecenia co do roli NLPZ, miejscowych steroidów, innych leków miejscowych ani wstrzyknięć leków miejscowo znieczulających w powikłanych guzkach krwawniczych.",
+   "en": "No recommendation can be made regarding the role of NSAIDs, topical steroids, other topical agents, or injection of local anesthetics for complicated hemorrhoids, based on the available literature."
+  },
+  {
+   "t": "p",
+   "pl": "Leczenie zachowawcze i farmakologiczne to zdecydowanie najczęściej stosowane leczenie powikłanych guzków krwawniczych, poparte kilkoma badaniami. Przegląd Cochrane z 2005 r. oceniał środki przeczyszczające w leczeniu objawowych guzków krwawniczych i objął siedem badań z randomizacją, łącznie 378 uczestników przydzielonych do błonnika lub grupy kontrolnej bez błonnika: metaanalizy w modelu efektów losowych wykazały korzystny wpływ środków przeczyszczających w postaci błonnika, największy w zmniejszeniu krwawienia. Autorzy ostrzegali jednak, że ryzyko błędu publikacji i umiarkowana jakość badań mogą ograniczać siłę wyników. Inna metaanaliza tego samego autora, dotycząca tylko błonnika vs brak błonnika, dała te same wyniki.",
+   "en": "Medical and pharmacological therapies are by far the most widely adopted therapy for complicated hemorrhoids and are supported by several studies. A Cochrane review from 2005 investigated the role of laxatives for the treatment of symptomatic hemorrhoids and included seven randomized trials enrolling a total of 378 participants to fiber or a non-fiber control: meta-analyses using random-effects models showed that laxatives in the form of fiber had a beneficial effect in the treatment of symptomatic hemorrhoids, with the greatest effect in the reduction of bleeding. The authors warned however that the risk of publication bias and the moderate quality of the included studies may limit the strength of the results of the meta-analysis. Another meta-analysis from the same author focusing only on fiber intakes versus non-fiber controls found the same results."
+  },
+  {
+   "t": "p",
+   "pl": "Rolę flawonoidów i leków flebotropowych dokładnie zbadano. Leki flebotropowe to niejednorodna grupa – wyciągi roślinne (np. flawonoidy) i związki syntetyczne (np. dobezylan wapnia) – stosowana głównie w przewlekłej niewydolności żylnej. Przeprowadzono dwie duże metaanalizy: pierwszą w 2006 r., drugą – Cochrane – w 2012 r. Ta druga objęła 24 badania z randomizacją: 20 z nich (łącznie 2344 uczestników) porównywało leki flebotropowe z interwencją kontrolną, dwa porównywały różne postaci leków flebotropowych, jedno – leki flebotropowe z innym leczeniem, a jedno – z fotokoagulacją podczerwienią. Leki flebotropowe miały istotny statystycznie korzystny wpływ na świąd, krwawienie, krwawienie po hemoroidektomii, wydzielinę i brudzenie bielizny oraz ogólną poprawę objawów. Korzyść w zakresie bólu, nasilenia bólu po hemoroidektomii i zużycia leków przeciwbólowych po operacji była obecna, ale nie osiągnęła istotności statystycznej. I tu definicja „objawowych” guzków krwawniczych w tych badaniach jest niejasna, co utrudnia ustalenie, czy objawy były ostre, czy przewlekłe; dlatego nie możemy sformułować silnych zaleceń dla ostrej opieki.",
+   "en": "The role of flavonoids and phlebotonics has been extensively studied. Phlebotonics are a heterogeneous class of drugs, consisting of plant extracts (i.e., flavonoids) and synthetic compounds (i.e., calcium dobesilate), mainly used to treat chronic venous insufficiency. Two major meta-analyses were performed, the first one in 2006 and the second one, developed by the Cochrane Collaboration, in 2012. The latter included twenty-four randomized controlled trials: twenty of these studies (enrolling a total of 2344 participants) evaluated the use of phlebotonics versus a control intervention, two compared different forms of phlebotonics with each other, one study evaluated phlebotonics with a medical intervention, and one study compared the use of phlebotonics with infrared photocoagulation. Phlebotonics demonstrated a statistically significant beneficial effect for the outcomes of pruritus, bleeding, bleeding post-hemorrhoidectomy, discharge and leakage, and overall symptom improvement. On the other hand, the benefit for pain, pain scores post-hemorrhoidectomy, or post-operative analgesic consumption is present but did not reach statistical significance. Again, the definition of “symptomatic” hemorrhoids used in these studies is unclear and makes it difficult to determine whether the symptoms are acute or chronic; for these reasons, we cannot make strong recommendations for an acute care setting."
+  },
+  {
+   "t": "p",
+   "pl": "Silny ból odbytu to najczęstszy objaw ostrych zakrzepłych zewnętrznych guzków krwawniczych; wzmożone napięcie zwieracza wewnętrznego odbytu jest zarówno skutkiem, jak i przyczyną tego rozdzierającego bólu. Ponadto skurcz zwieracza nasila przekrwienie wypadniętych guzków. Dlatego do leczenia zakrzepłych guzków krwawniczych zaproponowano leki rozkurczające mięśnie, takie jak miejscowe azotany i antagoniści kanału wapniowego. Rolę antagonistów wapnia oceniało w 2001 r. prospektywne badanie z randomizacją Perrottiego i wsp. z udziałem 98 pacjentów z zakrzepłymi guzkami krwawniczymi: grupa badana (50 pacjentów) stosowała miejscowo maść z **0,3% nifedypiną i 1,5% lidokainą co 12 h przez 2 tygodnie**, a grupa kontrolna (48 pacjentów) – tylko maść z 1,5% lidokainą. Autorzy stwierdzili wyraźnie częstsze ustąpienie ostrych zakrzepłych zewnętrznych guzków krwawniczych po 14 dniach leczenia miejscową nifedypiną (92% w grupie badanej wobec 45,8% w kontrolnej), bez działań ogólnoustrojowych. Mała liczba pacjentów oczywiście ogranicza moc badania, ale wyniki są zachęcające. Działanie miejscowych azotanów analizowano w innym badaniu prospektywnym z dobrymi wynikami, ale leki te często powodują ból głowy, co może ograniczać ich stosowanie.",
+   "en": "Severe anal pain is the most common symptom associated with acute thrombosed external hemorrhoids; internal anal sphincter hypertonicity is both deriving from and causing this excruciating pain. Furthermore, the spasm of anal sphincter worsens the congestion of the prolapsed piles. For these reasons, the use of muscle relaxant, like topical nitrates and calcium channels antagonists, has been proposed for the treatment of thrombosed hemorrhoids. The role of calcium antagonists was studied in 2001 in a prospective randomized study by Perrotti et al. that enrolled 98 patients with thrombosed hemorrhoids: the study group (50 patients) received topical 0.3% nifedipine and 1.5% lidocaine ointment every 12 h for 2 weeks, while the control group (48 patients) received only topical 1.5% lidocaine ointment. The authors found a sharp increase in resolution rate of acute thrombosed external hemorrhoids after 14 days of therapy with topical Nifedipine (92% resolution rate in the study group as opposed to 45.8% in the control group), without observing any systemic side effect. The small number of enrolled patients obviously limits the power of this study, but the results are encouraging. The effects of topical nitrates were analyzed in another prospective study and showed good results, but these drugs are burdened by a high incidence of headache that may limit their use."
+  },
+  {
+   "t": "p",
+   "pl": "Rola miejscowych leków przeciwzakrzepowych nie jest jeszcze jasna. Tylko jedno badanie dotyczyło wprost miejscowego leczenia przeciwzakrzepowego ostrych guzków krwawniczych – heparyna istotnie poprawiała gojenie i ustępowanie zmian. Mała liczba pacjentów nie pozwala jednak sformułować zalecenia co do roli tych leków w powikłanych guzkach krwawniczych.",
+   "en": "The role of topical anti-thrombotic is not yet clear. Only one study focused specifically on the use of topical anti-thrombotic therapy for acute hemorrhoids and heparin treatment was found to significantly improve healing and resolution of acute hemorrhoids. However, the small number of patients included in this study does not consent to make any recommendation regarding the role of this drugs in the treatment of complicated hemorrhoids."
+  },
+  {
+   "t": "p",
+   "pl": "Kremu ze steroidem nie należy stosować dłużej niż **7 dni** i trzeba unikać długotrwałego stosowania z powodu możliwego ścieńczenia skóry okołoodbytowej i błony śluzowej odbytu oraz większego ryzyka urazu. Brak danych naukowych o NLPZ, kortyzonie i jego pochodnych ani o wstrzyknięciach leków miejscowo znieczulających w leczeniu powikłanych guzków krwawniczych.",
+   "en": "Steroid cream should be applied for no more than 7 days, and a long-term use should be avoided because of potential thinning of perianal and anal mucosa and increasing risk of injury. There are no scientific data evaluating either NSAIDS, cortisone, and its derivates or injection of local anesthetics for the treatment of complicated hemorrhoids."
+  },
+  {
+   "t": "h3",
+   "pl": "3.E – Jaka jest rola zabiegów ambulatoryjnych w powikłanych guzkach krwawniczych?",
+   "en": "- 3.E - in patients with complicated hemorrhoids, what is the role of office-based procedures?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** na podstawie dostępnego piśmiennictwa nie można sformułować zalecenia co do roli zabiegów ambulatoryjnych (tj. podwiązywania gumkami, skleroterapii, koagulacji podczerwienią) w powikłanych guzkach krwawniczych.",
+   "en": "No recommendation can be made regarding the role of office-based procedures (i.e., rubber band ligation, sclerotherapy, infrared coagulation) in complicated hemorrhoids, based on the available literature."
+  },
+  {
+   "t": "p",
+   "pl": "Piśmiennictwo o zabiegach ambulatoryjnych (podwiązywanie gumkami, skleroterapia, koagulacja podczerwienią, krioterapia, ablacja falami radiowymi, laseroterapia itp.) jest obszerne, ale zwykle niejednorodne i niskiej jakości: opublikowano ogromną liczbę badań, a definicja krwawiących lub objawowych guzków krwawniczych jest zawsze niejasna. Co do skleroterapii – istnieją pojedyncze doniesienia o jej zastosowaniu u pacjentów z ostro krwawiącymi guzkami krwawniczymi.",
+   "en": "The literature regarding the utilization of office-based procedures (i.e., rubber band ligation, injection sclerotherapy, infrared coagulation, cryotherapy, radiofrequency ablation, laser therapy, etcetera) is significant but generally heterogeneous and of low quality: the number of published studies is enormous and the definition of bleeding or symptomatic hemorrhoids is always unclear. Regarding sclerotherapy, there are anecdotal reports of its application in patients with acutely bleeding hemorrhoids."
+  },
+  {
+   "t": "p",
+   "pl": "Dlatego nie ma wystarczających danych dobrej jakości, by sformułować zalecenia co do zabiegów ambulatoryjnych w leczeniu powikłanych guzków krwawniczych.",
+   "en": "For these reasons, there is not enough quality data to make any recommendation regarding the application of office-based procedures to manage complicated hemorrhoids."
+  },
+  {
+   "t": "h3",
+   "pl": "3.F – Jakie są wskazania do leczenia operacyjnego powikłanych guzków krwawniczych i kiedy operować?",
+   "en": "- 3.F - in patients with complicated hemorrhoids, what are the indications for surgical treatment and what is the appropriate timing for surgery?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z zakrzepłymi guzkami krwawniczymi sugerujemy, by wybór między leczeniem zachowawczym a wczesnym wycięciem chirurgicznym zależał od lokalnego doświadczenia i preferencji pacjenta (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with thrombosed hemorrhoids, we suggest to base the decision between non-operative management and early surgical excision on local expertise and patient’s preference (weak recommendation based on low quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z zakrzepłymi guzkami krwawniczymi sugerujemy rezygnację z nacięcia i ewakuacji zakrzepu (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with thrombosed hemorrhoids, we suggest against the use of incision and drainage of the thrombus (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** na podstawie dostępnego piśmiennictwa nie można sformułować zalecenia co do roli operacji u pacjentów z krwawiącymi guzkami krwawniczymi.",
+   "en": "No recommendation can be made regarding the role of surgery in patients with bleeding hemorrhoids, based on the available literature."
+  },
+  {
+   "t": "p",
+   "pl": "Mimo dużej częstości powikłanych guzków krwawniczych w populacji jest tylko kilka badań o leczeniu operacyjnym zakrzepłych guzków i żadne o krwawiących. Ponadto definicje „zakrzepłych guzków krwawniczych”, „przełomu hemoroidalnego”, „wypadniętych guzków” i „krwawiących guzków” są liczne i mylące, a większość dostępnych badań dotyczy dolegliwości przewlekłych i zabiegów planowych. Dowody są więc skąpe i niskiej jakości, co bardzo utrudnia sformułowanie zaleceń opartych na dowodach.",
+   "en": "Despite the high incidence of complicated hemorrhoids among the general population, there are only few studies on the surgical treatment of thrombosed hemorrhoids and none on bleeding hemorrhoids. Furthermore, the definitions of “thrombosed hemorrhoids,” “hemorrhoidal crisis,” “prolapsed hemorrhoids,” and “bleeding hemorrhoids” are multiple and confusing, and most of the currently available studies focus on chronic complaints and elective procedures. The evidence is thus scarce and of low quality, making it extremely difficult to provide evidence-based recommendations."
+  },
+  {
+   "t": "p",
+   "pl": "Co do zakrzepłych guzków krwawniczych – badania porównujące leczenie zachowawcze (ang. _non-operative management_, NOM) z operacją dały sprzeczne wyniki. Prospektywne badanie Allana i wsp. porównało pilną hemoroidektomię z leczeniem zachowawczym wypadniętych zakrzepłych guzków wewnętrznych i wykazało, że leczenie zachowawcze wiązało się z krótszym pobytem i mniejszym uszkodzeniem zwieracza odbytu niż operacja. Inne badania sugerują jednak, że operacja może przewyższać leczenie zachowawcze, ale właściwy czas trwania leczenia zachowawczego i czas operacji nie są znane, co potwierdził przegląd piśmiennictwa Chana i wsp. U pacjentów leczonych zachowawczo objawy w końcu ustępują, ale odsetek nawrotów jest duży, a są pewne dowody, że wycięcie chirurgiczne daje szybsze ustąpienie objawów, rzadsze nawroty i dłuższe remisje. Proste nacięcie zakrzepłego guzka z usunięciem skrzepu było kiedyś popularne, ale większość specjalistów od niego odeszła z powodu przetrwałego krwawienia i istotnie częstszych nawrotów. Prospektywne badanie z randomizacją Cavcicia i wsp. podzieliło 150 pacjentów z ostro zakrzepłymi guzkami krwawniczymi na trzy grupy: miejscowa nitrogliceryna 0,2%, nacięcie i ewakuacja zakrzepu oraz wycięcie guzka; analiza nasilenia bólu w 4. dniu po leczeniu wykazała najgorsze wyniki po ewakuacji zakrzepu. Inne badanie, Greenspoona i wsp., retrospektywnie przeanalizowało 231 pacjentów leczonych z powodu zakrzepicy zewnętrznych guzków krwawniczych w latach 1990–2002, z których 51,5% leczono zachowawczo, a 48,5% operacyjnie. Co ciekawe, czas do ustąpienia objawów był istotnie krótszy po leczeniu operacyjnym (3,9 vs 24 dni), a nawroty rzadsze (6,3% vs 25,4%). W tym badaniu pacjenci mogli wybrać między wycięciem a leczeniem zachowawczym, a autorzy stwierdzili, że „decyzja o leczeniu operacyjnym odzwierciedla preferencje zarówno pacjenta, jak i lekarza”. Jongen i wsp. retrospektywnie przeanalizowali 340 pacjentów po wycięciu zakrzepłych zewnętrznych guzków krwawniczych w znieczuleniu miejscowym w latach 1995–2000 i wnioskowali, że ambulatoryjne wycięcie w znieczuleniu miejscowym można bezpiecznie wykonywać z małym odsetkiem nawrotów i powikłań. Z kolei Ceulemans i wsp. porównali wyniki planowej i pilnej hemoroidektomii i stwierdzili, że wczesne powikłania, reoperacje i późne zwężenie odbytu były częstsze po pilnej niż po planowej hemoroidektomii. Starsza praca Eu i wsp. potwierdza częstsze późne zwężenie odbytu po pilnej hemoroidektomii, ale wykazała podobne wyniki co do nawrotów i innych powikłań. Kilka innych badań próbowało odpowiedzieć, czy hemoroidopeksja staplerowa jest porównywalna z klasyczną hemoroidektomią w zakrzepłych guzkach krwawniczych. Te cztery badania są prospektywne i z randomizacją, ale obejmują małe grupy (najwyżej 40 pacjentów na ramię); ich wnioski są podobne – lepsze wyniki po zabiegu staplerowym: mniejszy ból pooperacyjny, krótszy czas operacji i pobytu oraz szybszy powrót do normalnej aktywności.",
+   "en": "Focusing on thrombosed hemorrhoids, the studies comparing non-operative management (NOM) and surgery led to contrasting results. A prospective study from Allan et al. compared the outcome of urgent hemorrhoidectomy with conservative treatment for prolapsed thrombosed internal hemorrhoids and found that conservative treatment was associated with shorter patient stay and less anal sphincter damage compared with operative treatment. On the other hand, other studies suggest that surgery may be superior to conservative management, but the correct duration of NOM and the timing for surgery are not known, as confirmed by the literature research performed by Chan et al.. Patients treated conservatively will eventually have a resolution of symptoms, but recurrence rate is high and there is some evidence that surgical excision may result in more rapid symptom resolution, lower incidence of recurrence, and longer remission intervals. Simple incision of thrombosed hemorrhoids with clot removal used to be a popular procedure but has been abandoned by most specialists because of persistent bleeding and the significantly higher recurrence rates seen. A randomized prospective study by Cavcić et al. divided 150 patients with acutely thrombosed hemorrhoids into three different arms: topical application of 0.2% nitroglycerin, incision and evacuation of thrombus, and excision of the hemorrhoid; the analysis of pains scores on day 4 after treatment showed that thrombus evacuation provided the worst results. Another study from Greenspoon et al. retrospectively reviewed 231 patients who underwent treatment for external hemorrhoid thrombosis from 1990 to 2002, of which 51.5% was managed conservatively and 48.5% underwent surgical treatment. Interestingly, they found a significantly shorter time to symptom resolution in patients treated surgically (3.9 days vs 24 days), as well as a reduced incidence of recurrence (6.3% vs 25.4%). In this study, patients were allowed to choose between excision or conservative therapy and the authors stated that “the decision to manage patients surgically reflects both patient and physician preference”. Jongen et al. retrospectively analyzed 340 patients undergoing excision of thrombosed external hemorrhoids under local anesthesia between 1995 and 2000 and concluded that outpatient excision under local anesthesia can be safely performed with a low recurrence and complication rate. On the other hand, Ceulemans et al. compared results after elective and emergency hemorrhoidectomy and found that early complications, reoperation, and late anal stenosis were more common after emergency than elective hemorrhoidectomy. Older work by Eu et al. confirm the increased rate of late anal stenosis after emergency hemorrhoidectomy, but found similar results in terms of recurrence and other complications. A couple of other studies tried to answer the question of whether stapled hemorrhoidectomy was comparable to conventional hemorrhoidectomy for thrombosed hemorrhoids. These four studies are prospective and randomized but are based on small cohorts of patients (maximum 40 patients per arm); their conclusions are similar, reporting better results after stapled hemorrhoidectomy in terms of less postoperative pain, shorter operation time and hospital stay, and earlier return to normal activity."
+  },
+  {
+   "t": "p",
+   "pl": "Podsumowując, z uwagi na niewiele dostępnych badań i małe liczebności uważamy, że hemoroidektomia może przynieść korzyść wybranym pacjentom, a wybór między leczeniem zachowawczym a wczesnym wycięciem powinien zależeć od doświadczenia lekarza i preferencji pacjenta; ponadto sugerujemy rezygnację z nacięcia i ewakuacji zakrzepu z powodu częstszego krwawienia i nawrotu objawów. Dowody dotyczące zabiegu staplerowego są skąpe, a wobec możliwych zagrażających życiu powikłań tego zabiegu nawet w trybie planowym nie formułujemy zalecenia co do jego stosowania w ostrej opiece / trybie pilnym.",
+   "en": "In conclusion, based on the paucity of available studies and on the small numbers of patients included, we believe that hemorrhoidectomy can be beneficial in selected patients and the decision between NOM and early surgical excision should be based on physician’s expertise and patient’s preference; furthermore, we suggest against the use of incision and drainage of the thrombus, given the higher incidence of bleeding and relapse of symptoms. The evidence about stapled hemorrhoidectomy is scarce and, also given the potential for life-threatening complications of this procedure in the elective setting, we do not make any recommendation for its application in an acute care - emergency setting."
+  },
+  {
+   "t": "p",
+   "pl": "Ten przegląd piśmiennictwa nie znalazł żadnych danych o roli operacji w krwawiących guzkach krwawniczych, więc nie możemy sformułować zaleceń w tej sytuacji.",
+   "en": "This literature review could not identify any data regarding the role of surgery for bleeding hemorrhoids, so we cannot make any recommendations in this setting."
+  },
+  {
+   "t": "h3",
+   "pl": "3.G – Jaka jest rola angiografii w powikłanych guzkach krwawniczych?",
+   "en": "- 3.G - in patients with complicated hemorrhoids, what is the role of angiography?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** na podstawie dostępnego piśmiennictwa nie można sformułować zalecenia co do roli angiografii w powikłanych guzkach krwawniczych.",
+   "en": "No recommendation can be made regarding the role of angiography in complicated hemorrhoids, based on the available literature."
+  },
+  {
+   "t": "p",
+   "pl": "Przybywa dowodów, że angiografia i embolizacja mogą mieć rolę w planowym leczeniu guzków krwawniczych. Opisywane wyniki są zachęcające, ale brakuje danych, by sformułować zalecenie co do ich stosowania w ostrej opiece / trybie pilnym.",
+   "en": "There is growing evidence that angiography and angioembolization could have a role for the treatment of hemorrhoids in an elective setting. The reported results are encouraging, but there are not enough data to make any recommendation regarding its application to an acute care - emergency setting."
+  }
+ ],
+ "keyPoints": [
+  "Krwawiące guzki: wywiad, badanie z per rectum, parametry życiowe, Hb/Ht, krzepnięcie (2C); przy ciężkim krwawieniu – grupa krwi i próba krzyżowa (2D).",
+  "Obrazowanie tylko przy podejrzeniu innej choroby (ropień, NChZJ, nowotwór); anoskopia, jeśli tolerowana; kolonoskopia przy podejrzeniu NChZJ lub raka.",
+  "Leczenie pierwszego rzutu – zachowawcze: **błonnik, płyny, nawyki wypróżniania (1B)**; flawonoidy (2B); w zakrzepłych/uwięźniętych – miejscowy lek rozkurczowy (2C).",
+  "Maść z **0,3% nifedypiną + 1,5% lidokainą co 12 h przez 2 tygodnie**: ustąpienie 92% vs 45,8% (sama lidokaina).",
+  "Steroid miejscowo **≤ 7 dni**. Brak danych dla NLPZ, zabiegów ambulatoryjnych (gumki, skleroterapia) i angiografii w stanach ostrych.",
+  "Zakrzepły guzek: leczenie zachowawcze albo wczesne wycięcie – wg doświadczenia i preferencji chorego (2C); **nie nacinać i nie wyciskać skrzepu** (2C)."
+ ],
+ "practice": [
+  "Zakrzepły guzek zewnętrzny: zaproponuj błonnik, płyny, maść recepturową z nifedypiną i lidokainą; omów z pacjentem opcję wycięcia w znieczuleniu miejscowym.",
+  "Nie wykonuj „szybkiego nacięcia i wyciśnięcia skrzepu” – więcej krwawień i nawrotów.",
+  "Krwawienie z odbytu + niedokrwistość, zmiana rytmu wypróżnień, utrata masy ciała lub wywiad rodzinny raka/NChZJ → skieruj na kolonoskopię.",
+  "Kobieta w wieku rozrodczym z krwawieniem – test ciążowy, jeśli są wątpliwości."
+ ],
+ "safety": [
+  "Krwawienie z odbytu u chorego niestabilnego to krwotok z dolnego odcinka przewodu pokarmowego – postępuj jak w ciężkim krwawieniu (płyny, krew, krzepnięcie), nie zakładaj z góry hemoroidów.",
+  "Miejscowe azotany często dają ból głowy.",
+  "Zabieg staplerowy w trybie pilnym – brak zalecenia z powodu możliwych groźnych powikłań."
+ ],
+ "quiz": [
+  {
+   "q": "Kobieta, 38 lat, od 2 dni bardzo bolesny, sinoniebieski guzek na brzegu odbytu. Czego wytyczne WSES-AAST sugerują unikać?",
+   "options": [
+    "Nacięcia guzka i ewakuacji skrzepu",
+    "Wczesnego wycięcia guzka w znieczuleniu",
+    "Maści z nifedypiną i lidokainą",
+    "Zwiększenia podaży błonnika i płynów"
+   ],
+   "correct": 0,
+   "explain": "Sugeruje się rezygnację z nacięcia i ewakuacji zakrzepu (2C) – wiąże się z przetrwałym krwawieniem i częstszymi nawrotami; ból w 4. dniu był po nim największy (Cavcić)."
+  },
+  {
+   "q": "Jaki skład i dawkowanie maści badali Perrotti i wsp. u chorych z zakrzepłymi guzkami krwawniczymi?",
+   "options": [
+    "2% diltiazem + 5% lidokaina co 8 h przez tydzień",
+    "0,4% nitrogliceryna co 12 h przez 4 tygodnie",
+    "0,3% nifedypina + 1,5% lidokaina co 12 h przez 2 tygodnie",
+    "1% hydrokortyzon + 1,5% lidokaina co 12 h przez 3 tygodnie"
+   ],
+   "correct": 2,
+   "explain": "Maść z 0,3% nifedypiną i 1,5% lidokainą co 12 h przez 2 tygodnie: ustąpienie 92% vs 45,8% przy samej lidokainie, bez działań ogólnoustrojowych."
+  },
+  {
+   "q": "Jak długo najwyżej stosować krem ze steroidem przy powikłanych guzkach krwawniczych?",
+   "options": [
+    "Do 3 dni",
+    "Do 7 dni",
+    "Do 14 dni",
+    "Do 28 dni"
+   ],
+   "correct": 1,
+   "explain": "Kremu ze steroidem nie należy stosować dłużej niż 7 dni – ryzyko ścieńczenia skóry okołoodbytowej i błony śluzowej."
+  },
+  {
+   "q": "Mężczyzna, 62 lata, krwawienie świeżą krwią przy defekacji, niedokrwistość, schudł 5 kg. Guzki krwawnicze widoczne w anoskopii. Co dalej wg wytycznych?",
+   "options": [
+    "Opaskowanie guzków i kontrola za 3 miesiące",
+    "Flawonoidy i maść, kolonoskopia przy nawrocie",
+    "Kolonoskopia – podejrzenie innej przyczyny",
+    "Angiografia z embolizacją tętnic odbytniczych"
+   ],
+   "correct": 2,
+   "explain": "Kolonoskopię sugeruje się przy podejrzeniu NChZJ lub raka; czynniki ryzyka to m.in. niedokrwistość, zmiana rytmu wypróżnień, utrata masy ciała. Krwawienia nie wolno bezrefleksyjnie przypisywać guzkom."
+  },
+  {
+   "q": "Co wykazało retrospektywne badanie Greenspoona (231 chorych z zakrzepicą zewnętrznych guzków) dla leczenia operacyjnego vs zachowawczego?",
+   "options": [
+    "Szybsze ustąpienie objawów i rzadsze nawroty",
+    "Podobny czas objawów, ale więcej zwężeń odbytu",
+    "Wolniejsze ustąpienie objawów, mniej nawrotów",
+    "Brak różnic w objawach i nawrotach po roku"
+   ],
+   "correct": 0,
+   "explain": "Po operacji objawy ustępowały szybciej (3,9 vs 24 dni), a nawroty były rzadsze (6,3% vs 25,4%)."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Powikłane guzki krwawnicze – leczenie pierwszego rzutu?",
+   "back": "Zachowawcze: błonnik, płyny, właściwe nawyki wypróżniania (1B); flawonoidy (2B); w zakrzepłych/uwięźniętych – miejscowy lek rozkurczowy, np. nifedypina (2C)."
+  },
+  {
+   "front": "Maść z nifedypiną (Perrotti) – skład, dawkowanie, wynik?",
+   "back": "0,3% nifedypina + 1,5% lidokaina co 12 h przez 2 tygodnie; ustąpienie 92% vs 45,8% (sama lidokaina)."
+  },
+  {
+   "front": "Zakrzepły guzek zewnętrzny – nacięcie czy wycięcie?",
+   "back": "Zachowawczo albo wczesne wycięcie (doświadczenie + preferencje chorego, 2C). Nie nacinać i nie ewakuować skrzepu (2C)."
+  },
+  {
+   "front": "Greenspoon: operacja vs leczenie zachowawcze zakrzepłych guzków?",
+   "back": "Ustąpienie objawów 3,9 vs 24 dni; nawroty 6,3% vs 25,4%."
+  },
+  {
+   "front": "Steroid miejscowo na guzki krwawnicze – limit?",
+   "back": "Najwyżej 7 dni (ścieńczenie skóry i śluzówki, większe ryzyko urazu)."
+  },
+  {
+   "front": "Krwawiące guzki – kiedy kolonoskopia?",
+   "back": "Przy podejrzeniu NChZJ lub raka z wywiadu (niedokrwistość, zmiana rytmu wypróżnień, utrata masy ciała, wywiad rodzinny) lub badania (2C)."
+  },
+  {
+   "front": "Częstość objawowych guzków krwawniczych w NChZJ?",
+   "back": "3,3–20,7% – ostre powikłane guzki mogą być objawem zapalnej choroby odbytu."
+  }
+ ],
+ "gloss": {
+  "BUN": "Azot mocznika we krwi (ang. blood urea nitrogen)."
+ }
+}

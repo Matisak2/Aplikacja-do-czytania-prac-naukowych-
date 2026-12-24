@@ -1,0 +1,946 @@
+{
+ "id": "2026-12-24-skora-wses-1-ropien-roza-cellulitis",
+ "date": "2026-12-24",
+ "kind": "podstawy",
+ "domain": "zakazne",
+ "extra": "odbyt-skora",
+ "minutes": 24,
+ "minutesFull": 24,
+ "long": false,
+ "lek": true,
+ "title": "Zakażenia skóry i tkanek miękkich – ścieżki WSES 2022, cz. 1/4: ropień, róża, cellulitis i antybiotyki na MRSA",
+ "titleOrig": "WSES/GAIS/WSIS/SIS-E/AAST global clinical pathways for patients with skin and soft tissue infections (Introduction, Classifications, Principles of treatment, Simple abscess, Erysipelas, Cellulitis)",
+ "why": "Ropień, róża i cellulitis to chleb powszedni POZ, SOR-u i chirurgii. Ta część daje **gotowe schematy antybiotyków z dawkami** (ambulatoryjnie i w szpitalu), mówi, **kiedy w ogóle antybiotyk przy ropniu**, jak odróżnić różę od cellulitis, ile dni leczyć (zwykle **5**) i którymi lekami pokryć MRSA.",
+ "scope": {
+  "full": true,
+  "text": "Część 1 z 4 pełnego tłumaczenia (bez bibliografii): wprowadzenie, klasyfikacje, zasady antybiotykoterapii i kontroli źródła, prosty ropień, róża, cellulitis (typowe i ropne), cellulitis oczodołu i angina Ludwiga. Dalej: część 2 – ropnie okołoodbytowe i uszkodzona skóra, części 3–4 – zakażenia martwicze."
+ },
+ "readerNotes": [
+  "**To nie są wytyczne GRADE:** autorzy przeprowadzili przegląd **niesystematyczny** i podają „ścieżki kliniczne” bez siły zaleceń i jakości dowodów – to opinia ekspertów oparta na piśmiennictwie.",
+  "**Dawki** podano dokładnie jak w oryginale, dla dorosłych z prawidłową czynnością nerek. Wybór leku w Polsce warto sprawdzić z „Rekomendacjami postępowania w pozaszpitalnych zakażeniach” (NPOA) i lokalną epidemiologią – MRSA pozaszpitalny jest u nas rzadszy niż w USA.",
+  "**Róża – amoksycylina z klawulanianem lub cefaleksyna:** w Polsce w typowej róży (paciorkowce) lekiem z wyboru jest zwykle penicylina (fenoksymetylpenicylina doustnie lub penicylina i.v.); autorzy proponują leki działające też na _S. aureus_.",
+  "**MRSA w liczbach:** 46% izolatów _S. aureus_ to MRSA – to dane z jednego amerykańskiego badania populacyjnego; w Europie oporność wynosiła 22,8%.",
+  "**Cefaleksyna:** w Polsce w jej miejsce często stosuje się cefadroksyl – cefalosporynę I generacji o podobnym spektrum."
+ ],
+ "source": {
+  "authors": "Massimo Sartelli, Federico Coccolini, Yoram Kluger, Ervis Agastra, Fikri M. Abu-Zidan, Ashraf El Sayed Abbas, Luca Ansaloni, Abdulrashid Kayode Adesunkanmi, Goran Augustin, Miklosh Bala, Oussama Baraket, Walter L. Biffl, Marco Ceresoli, Elisabetta Cerutti, Osvaldo Chiara, Enrico Cicuttin, Massimo Chiarugi, Raul Coimbra, Daniela Corsi, Francesco Cortese, Yunfeng Cui, Dimitris Damaskos, Nicola de’Angelis, Samir Delibegovic, Zaza Demetrashvili, Belinda De Simone, Stijn W. de Jonge, Stefano Di Bella, Salomone Di Saverio, Therese M. Duane, Paola Fugazzola, Joseph M. Galante, Wagih Ghnnam, George Gkiokas, Carlos Augusto Gomes, Ewen A. Griffiths, Timothy C. Hardcastle, Andreas Hecker, Torsten Herzog, Aleksandar Karamarkovic, Vladimir Khokha, Peter K. Kim, Jae Il Kim, Andrew W. Kirkpatrick, Victor Kong, Renol M. Koshy, Kenji Inaba, Arda Isik, Rao Ivatury, Francesco M. Labricciosa, Yeong Yeh Lee, Ari Leppäniemi, Andrey Litvin, Davide Luppi, Ronald V. Maier, Athanasios Marinis, Sanjay Marwah, Cristian Mesina, Ernest E. Moore, Frederick A. Moore, Ionut Negoi, Iyiade Olaoye, Carlos A. Ordoñez, Mouaqit Ouadii, Andrew B. Peitzman, Gennaro Perrone, Tadeja Pintar, Giuseppe Pipitone, Mauro Podda, Kemal Raşa, Julival Ribeiro, Gabriel Rodrigues, Ines Rubio-Perez, Ibrahima Sall, Norio Sato, Robert G. Sawyer, Vishal G. Shelat, Michael Sugrue, Antonio Tarasconi, Matti Tolonen, Bruno Viaggi, Andrea Celotti, Claudio Casella, Leonardo Pagani, Sameer Dhingra, Gian Luca Baiocchi, Fausto Catena",
+  "journal": "World Journal of Emergency Surgery",
+  "year": 2022,
+  "doi": "10.1186/s13017-022-00406-2",
+  "pmid": "35033131",
+  "pmcid": "PMC8761341",
+  "citation": "Sartelli M, Coccolini F, Kluger Y, et al. WSES/GAIS/WSIS/SIS-E/AAST global clinical pathways for patients with skin and soft tissue infections. World J Emerg Surg. 2022;17(1):3."
+ },
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Tłumaczenie na język polski (część 1 z 4); pominięte bibliografia i numery odnośników; schematy antybiotyków podano jako listy; dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Wprowadzenie",
+   "en": "Introduction"
+  },
+  {
+   "t": "p",
+   "pl": "Zakażenia skóry i tkanek miękkich (ang. _skin and soft-tissue infections_, SSTI) obejmują różne stany chorobowe dotyczące skóry i leżącej pod nią tkanki podskórnej, powięzi lub mięśni – od prostych zakażeń powierzchownych po ciężkie zakażenia martwicze. Martwicze zakażenia tkanek miękkich (ang. _necrotizing soft-tissue infections_, NSTI) są rzadkie, ale mogą zagrażać życiu i prowadzić do niepełnosprawności.",
+   "en": "Skin and soft-tissue infections (SSTIs) encompass a variety of pathological conditions that involve the skin and underlying subcutaneous tissue, fascia, or muscle, ranging from simple superficial infections to severe necrotizing infections. Necrotizing soft-tissue infections (NSTIs) are rare but potentially life-threatening and disabling infections."
+  },
+  {
+   "t": "p",
+   "pl": "Ok. 20–30% pacjentów z NSTI umiera w czasie hospitalizacji. Ponadto pacjenci z NSTI mogą mieć znaczną długotrwałą niepełnosprawność czynnościową. W jednym badaniu tylko połowa z nich mogła wrócić bezpośrednio do domu, a pozostali wymagali dalszej hospitalizacji lub przeniesienia do ośrodka rehabilitacji stacjonarnej.",
+   "en": "About 20–30% of patients with NSTI die during the hospital stay. Moreover, patients with NSTIs may have considerable long-term functional disabilities. In one study, only half of them could return directly home while the others needed further hospitalization or transfer to an inpatient rehabilitation facility."
+  },
+  {
+   "t": "p",
+   "pl": "Skuteczne leczenie pacjentów z NSTI wymaga szybkiego rozpoznania, właściwej antybiotykoterapii, szybkiego chirurgicznego opracowania lub drenażu oraz w razie potrzeby resuscytacji. Ścisła współpraca chirurgów, mikrobiologów, specjalistów chorób zakaźnych i intensywistów jest podstawą leczenia ciężko chorych z NSTI.",
+   "en": "Successful management of patients with NSTIs involves prompt recognition, appropriate antibiotic therapy, timely surgical debridement or drainage, and resuscitation when required. Close cooperation between surgeons, microbiologists, infectious diseases specialists, and intensivists is fundamental in treating severely ill patients with NSTI."
+  },
+  {
+   "t": "p",
+   "pl": "Światowe Towarzystwo Chirurgii Ratunkowej (WSES), Globalny Sojusz na rzecz Zakażeń w Chirurgii (GAIS), Europejskie Towarzystwo Zakażeń Chirurgicznych (SIS-E), Światowe Towarzystwo Zakażeń Chirurgicznych (WSIS) i Amerykańskie Towarzystwo Chirurgii Urazowej (AAST) wspólnie opracowały międzynarodowy dokument wielu towarzystw, by promować globalne standardy opieki w SSTI i prowadzić klinicystów, opisując rozsądne sposoby postępowania.",
+   "en": "Together, the World Society of Emergency Surgery (WSES), the Global Alliance for Infections in Surgery (GAIS), the Surgical Infection Society-Europe (SIS-E), The World Surgical Infection Society (WSIS), and the American Association for the Surgery of Trauma (AAST) have jointly completed an international multi-society document to promote global standards of care in SSTIs guiding clinicians by describing reasonable approaches to the management of SSTIs."
+  },
+  {
+   "t": "p",
+   "pl": "Przeprowadzono obszerny, niesystematyczny przegląd baz PubMed i MEDLINE, ograniczony do języka angielskiego. Uzyskane dane omówił międzynarodowy zespół ekspertów o różnym przygotowaniu klinicznym.",
+   "en": "An extensive non-systematic review was conducted using the PubMed and MEDLINE databases, limited to the English language. The resulting evidence was shared by an international task force with varying backgrounds."
+  },
+  {
+   "t": "h",
+   "pl": "Klasyfikacje",
+   "en": "Classifications"
+  },
+  {
+   "t": "p",
+   "pl": "Do opisu SSTI stosowano różne klasyfikacje, uwzględniające m.in. umiejscowienie anatomiczne, drobnoustroje wywołujące, tempo postępu, głębokość zakażenia i ciężkość obrazu klinicznego.",
+   "en": "Various classification systems have been used to describe SSTIs, including variables such as anatomic location, causative pathogen(s), rate of progression, depth of infection, and severity of clinical presentation."
+  },
+  {
+   "t": "p",
+   "pl": "W 1998 r. amerykańska Agencja Żywności i Leków (FDA) podzieliła SSTI na potrzeby badań klinicznych nowych leków przeciwdrobnoustrojowych na dwie szerokie kategorie: niepowikłane i powikłane. Niepowikłane SSTI obejmowały zakażenia powierzchowne, takie jak zapalenie tkanki podskórnej (cellulitis), proste ropnie, liszajec i czyraki, wymagające antybiotyków albo samego nacięcia i drenażu ropnia. Powikłane SSTI obejmowały natomiast głębokie zakażenia tkanek miękkich, takie jak zakażenia martwicze, zakażone owrzodzenia, zakażone oparzenia i duże ropnie, wymagające istotnej interwencji chirurgicznej z drenażem i opracowaniem.",
+   "en": "In 1998, the US Food and Drug Administration (FDA) classified SSTIs into two broad categories for clinical trials evaluating new antimicrobials for their treatment: uncomplicated and complicated. Uncomplicated SSTIs included superficial infections such as cellulitis, simple abscesses, impetigo, and furuncles and required antibiotics or surgical incision to drain abscess alone. In contrast, complicated SSTIs included deep soft-tissue infections such as necrotizing infections, infected ulcers, infected burns, and major abscesses, requiring significant surgical intervention with drainage and debridement."
+  },
+  {
+   "t": "p",
+   "pl": "W 2003 r. Eron i wsp. sklasyfikowali SSTI według nasilenia objawów miejscowych i ogólnych oraz obecności chorób współistniejących u pacjentów zgłaszających się ambulatoryjnie, by ułatwić decyzje o postępowaniu, leczeniu i przyjęciu do szpitala. W tej klasyfikacji SSTI podzielono na cztery klasy:",
+   "en": "In 2003, Eron et al. classified SSTIs according to the severity of local and systemic signs and the presence or absence of comorbid conditions in patients presenting in the outpatient setting to guide the clinical management, treatment, and admission decisions. In this classification system, SSTIs were divided in four classes:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Klasa 1 – pacjenci z SSTI bez objawów toksyczności ogólnoustrojowej i bez chorób współistniejących.",
+    "Klasa 2 – pacjenci w złym stanie ogólnym ze stabilnymi chorobami współistniejącymi albo w dobrym stanie ogólnym, ale z chorobą współistniejącą (np. cukrzycą, otyłością), która może powikłać lub opóźnić wyleczenie.",
+    "Klasa 3 – pacjenci wyglądają na zatrutych i chorych (gorączka, tachykardia, przyspieszony oddech i/lub hipotensja).",
+    "Klasa 4 – pacjenci z zespołem sepsy i zakażeniem zagrażającym życiu, np. martwiczym zapaleniem powięzi."
+   ],
+   "en": [
+    "Class 1 patients with SSTI, but no signs or symptoms of systemic toxicity or co-morbidities.",
+    "Class 2 patients are either systemically unwell with stable co-morbidities or systemically well, but with comorbidity (e.g., diabetes, obesity) that may complicate or delay resolution.",
+    "Class 3 patients appear toxic and unwell (fever, tachycardia, tachypnoea, and/or hypotension).",
+    "Class 4 patients have sepsis syndrome and life-threatening infection; for example, necrotizing fasciitis."
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "SSTI można też klasyfikować według zajętych warstw tkanek. Zakażenia powierzchowne, takie jak róża, liszajec, zapalenie mieszków włosowych, czyraki i czyraki gromadne, dotyczą naskórka i skóry właściwej, a cellulitis – skóry właściwej i tkanki podskórnej. Zakażenia głębokie sięgają poniżej tkanki podskórnej, mogą obejmować płaszczyzny powięziowe lub przedziały mięśniowe i przebiegać jako złożone ropnie, zapalenie powięzi lub martwica mięśni. SSTI można również dzielić na niemartwicze i martwicze.",
+   "en": "SSTIs may be classified according to the anatomical tissue layers involved. Superficial infections such as erysipelas, impetigo, folliculitis, furuncles, and carbuncles are located at the epidermal and dermal layers, while cellulitis is located in the dermis and subcutaneous tissue. Deep infections extend below the subcutaneous tissue may involve fascial planes, or muscular compartments presenting as complex abscesses, fasciitis, or myonecrosis. SSTIs may also be classified as non-necrotizing or necrotizing infections."
+  },
+  {
+   "t": "p",
+   "pl": "W 2014 r. Amerykańskie Towarzystwo Chorób Zakaźnych (IDSA) zaktualizowało wytyczne rozpoznawania i leczenia zakażeń skóry i tkanek miękkich. Wytyczne podzieliły zakażenia na ropne i nieropne, według ciężkości (łagodne, umiarkowane i ciężkie) oraz według martwicy tkanek (martwicze i niemartwicze).",
+   "en": "In 2014, the Infectious Diseases Society of America (IDSA) updated practice guidelines for the diagnosis and management of skin and soft-tissue infections. The guidelines divided infections by purulent and non-purulent, severity (mild, moderate, and severe), and tissue necrosis (necrotizing versus non-necrotizing)."
+  },
+  {
+   "t": "p",
+   "pl": "W 2018 r. FDA wprowadziła nową definicję ostrego bakteryjnego zakażenia skóry i jej struktur (ang. _acute bacterial skin and skin structure infection_, ABSSSI), by dokładniej określić powikłane zakażenie tkanek miękkich na potrzeby badań rejestracyjnych. ABSSSI obejmują cellulitis/różę, zakażenia ran i duże ropnie skóry. FDA definiuje więc ABSSSI jako bakteryjne zakażenie skóry ze zmianą o powierzchni **≥ 75 cm²** (mierzonej jako powierzchnia zaczerwienienia, obrzęku lub stwardnienia).",
+   "en": "In 2018, the US FDA introduced the new definition of acute bacterial skin and skin structure infection (ABSSSI) to more closely define complicated soft-tissue infection for the purposes of registration trials. ABSSSIs include cellulitis/erysipelas, wound infections, and major cutaneous abscesses. Thus, an ABSSSI is defined by FDA as a bacterial skin infection with a lesion size area of ≥ 75 cm^2^ (lesion size measured by the area of redness, edema, or induration)."
+  },
+  {
+   "t": "p",
+   "pl": "W 2015 r. WSES opublikowało wytyczne leczenia SSTI, proponując nowy podział na trzy główne grupy: zakażenia miejsca operowanego (ang. _surgical site infections_, SSI), niemartwicze SSTI i martwicze SSTI. SSI dzielą się na dwie podgrupy: (a) zakażenia w obrębie rany i (b) zakażenia narządu/przestrzeni. Zakażenia w obrębie rany dzielą się na powierzchowne (skóra i tkanka podskórna) i głębokie (głębokie tkanki miękkie – mięśnie i powięź). Zakażenia narządu/przestrzeni nie są w istocie zakażeniami tkanek miękkich. SSI to odrębny temat wśród zakażeń tkanek miękkich – są zakażeniami pooperacyjnymi i wyodrębnia się je z powodu ich wielu aspektów. Niemartwicze SSTI, w tym róża, liszajec, zapalenie mieszków włosowych, prosty ropień i złożony ropień, można leczyć antybiotykami albo samym drenażem. Martwicze SSTI wymagają interwencji chirurgicznej – drenażu i opracowania tkanek martwiczych – oprócz antybiotykoterapii.",
+   "en": "In 2015, WSES published its guidelines for the management of SSTIs, proposing a new definition dividing SSTIs into three main groups: surgical site infections (SSIs), non-necrotizing SSTIs, and necrotizing SSTIs. SSIs are classified into two subgroups: (a) incisional and (b) organ and organ/space. The incisional SSIs are divided into superficial (skin and subcutaneous tissue) and deep (deep soft-tissue muscle and fascia). Organ and organ/space infections are not truly soft-tissue infections. SSIs represent a separate topic among soft-tissue infections. They are post-operative infections, and they are framed into a separate group because of their multifaceted aspects. Non-necrotizing SSTIs, including erysipelas, impetigo, folliculitis, simple abscess, and a complex abscess, may be treated by antibiotics or drainage alone. Necrotizing SSTIs require surgical intervention, including drainage and debridement of necrotic tissue in addition to antibiotic therapy."
+  },
+  {
+   "t": "p",
+   "pl": "W 2018 r. panel ekspertów WSES i SIS-E zalecił, by przy klasyfikacji pacjentów z SSTI zawsze niezależnie oceniać martwiczy lub niemartwiczy charakter zakażenia, zasięg anatomiczny, cechy zakażenia (ropne czy nieropne) i stan kliniczny pacjenta.",
+   "en": "In 2018 an expert panel from the WSES and SIS-E recommended the necrotizing or non-necrotizing character of the infection, the anatomical extension, the characteristics of the infection (purulent or not purulent), and the clinical condition of the patient should always be assessed independently to classify patients with SSTIs."
+  },
+  {
+   "t": "h",
+   "pl": "Zasady leczenia",
+   "en": "Principles of treatment"
+  },
+  {
+   "t": "h3",
+   "pl": "Zasady antybiotykoterapii",
+   "en": "Principles of antibiotic therapy"
+  },
+  {
+   "t": "p",
+   "pl": "Główną barierą przed inwazją drobnoustrojów jest skóra. Stale styka się ze środowiskiem zewnętrznym i jest skolonizowana przez różne populacje bakterii. Nieuszkodzona i dobrze ukrwiona skóra jest wysoce odporna na inwazję bakterii.",
+   "en": "The principal barrier against microbial invasion is the skin. It constantly interacts with the external environment and is colonized with different populations of bacteria. Intact and well vascularized skin is highly resistant to bacterial invasion."
+  },
+  {
+   "t": "p",
+   "pl": "Większość SSTI na zdrowej skórze wywołują tlenowe ziarniaki Gram-dodatnie, zwłaszcza _S. aureus_ i paciorkowce. Szczepy _S. aureus_ i paciorkowców grupy A (ang. _group A streptococci_, GAS) mogą wytwarzać różne toksyny, które zwiększają ich zjadliwość, działają na tkanki miękkie i umożliwiają inwazję skóry właściwej. Zakażenia wielobakteryjne występują, gdy do tkanek miękkich wnikają tlenowe bakterie Gram-ujemne i beztlenowce.",
+   "en": "Most SSTIs involving healthy skin are caused by aerobic Gram-positive cocci, specifically S. aureus, and streptococci. Strains of S. aureus and group A streptococci (GAS) can produce a variety of toxins that may both potentiate their virulence and affect the soft tissues and allow invasion of the dermis. Polymicrobial infections occur when aerobic Gram-negative and anaerobes invade soft tissues."
+  },
+  {
+   "t": "p",
+   "pl": "Retrospektywne badanie populacyjne objęło 376 262 osoby z 471 550 epizodami SSTI, z których 23% miało wykonany posiew. Wśród epizodów z posiewem patogen zidentyfikowano w 54%. _S. aureus_ był zdecydowanie najczęstszym patogenem – wyizolowano go w 81% dodatnich próbek wyjściowych. Spośród izolatów _S. aureus_ 46% stanowił gronkowiec złocisty oporny na metycylinę (MRSA). Inne ważne patogeny to paciorkowce beta-hemolizujące i bakterie Gram-ujemne. SSTI wiązały się ze starszym wiekiem i cukrzycą. Zakażenia _S. aureus_ wiązały się z młodszym wiekiem, czyrakami gromadnymi i czyrakami. Zakażenia MRSA wiązały się ze skrajnymi grupami wieku (starszy wiek i wiek < 5 lat), czyrakami gromadnymi i czyrakami, cellulitis i ropniem.",
+   "en": "A retrospective population-based study, analyzed 376,262 individuals experienced 471,550 SSTI episodes, of which 23% were cultured. Among episodes with a culture, 54% had a pathogen identified. S. aureus was by far the most common pathogen, isolated in 81% of pathogen-positive index specimens. Among S. aureus isolates, 46% were methicillin-resistant S. aureus (MRSA). Other important pathogens were beta-hemolytic streptococci and Gram-negative bacteria. SSTIs were associated with older age and diabetes. S. aureus infections were associated with younger age, carbuncle and furuncle. MRSA infections were associated with extreme age (older age and age < 5 years), carbuncle and furuncle, cellulitis and abscess."
+  },
+  {
+   "t": "p",
+   "pl": "Odsetki oporności _S. aureus_ na metycylinę (lub oksacylinę) u pacjentów z SSTI znacznie różnią się między kontynentami – są największe w Ameryce Północnej (35,9%), następnie w Ameryce Łacińskiej (29,4%) i w Europie (22,8%). Choć MRSA nabywano zwykle podczas pobytu w szpitalach i innych placówkach opieki zdrowotnej, przybywa zakażeń MRSA pozaszpitalnych (ang. _community-acquired_, CA-MRSA). CA-MRSA różni się genetycznie od MRSA szpitalnego (HA-MRSA): jest oporny na mniej antybiotyków niebeta-laktamowych i często wytwarza cytotoksynę – leukocydynę Pantona-Valentine’a (PVL). Oporność na metycylinę, wynikająca ze zmienionego białka wiążącego penicylinę (PBP-2a), jest kodowana przez gen _mecA_. Opisano 14 typów sekwencji SCC_mec_. Badania wykazały, że CA-MRSA zawiera SCC_mec_ typu IV i V, zwykle z genem PVL, a HA-MRSA – SCC_mec_ typu I, II i III.",
+   "en": "Considerable variation in the resistance rates of S. aureus to methicillin (or oxacillin) in patients with SSTIs has been noted between continents, with the highest rates in North America (35.9%), followed by Latin America (29.4%) and Europe (22.8%). Although MRSA has been usually acquired during exposure in hospitals and other healthcare facilities, there has been an increase in MRSA infections presenting in the community (CA-MRSA). CA-MRSA is genetically distinct from hospital-associated MRSA (HA-MRSA), being resistant to fewer non-beta-lactam antibiotics, and often producing a cytotoxin, Panton-Valentine leukocidin (PVL). Methicillin resistance, due to altered penicillin binding protein (PBP-2a), is encoded by the mecA gene. Fourteen SCCmec sequence types have been reported. Studies showed that CA-MRSA contain SCCmec types IV and V, mostly with the PVL gene, while HA-MRSA carry SCCmec types I, II and III."
+  },
+  {
+   "t": "p",
+   "pl": "Częstość CA-MRSA różni się na świecie – od mniej niż 1% w niektórych krajach do ponad 50% w innych – i jest większa u dzieci niż u dorosłych.",
+   "en": "The prevalence of CA-MRSA varies worldwide, ranging from less than 1% in some countries to more than 50% in others, with the prevalence been higher in children than in adults."
+  },
+  {
+   "t": "p",
+   "pl": "Do leczenia CA-MRSA stosowano klindamycynę, choć oporność na nią jest obecnie bardzo częsta. Podobnie jak penicylina, klindamycyna działa na paciorkowce grupy A i B oraz _S. aureus_. Praktycznie nie działa na bakterie Gram-ujemne. Ponadto klindamycyna działa bakteriostatycznie, a jej stosowanie wiąże się z dużym ryzykiem zakażenia _Clostridioides difficile_.",
+   "en": "Clindamycin has been used to treat CA-MRSA, although clindamycin resistance is now very common. Like penicillin, clindamycin has activity against group A and B streptococci and S. aureus. It has virtually no activity against Gram-negative bacteria. Furthermore, clindamycin is bacteriostatic, and its use is at high risk for the development of Clostridioides difficile infection."
+  },
+  {
+   "t": "p",
+   "pl": "Kilka badań obserwacyjnych i jedno małe badanie z randomizacją sugerują, że trimetoprim z sulfametoksazolem (TMP-SMX, kotrimoksazol), doksycyklina i minocyklina są skuteczne wobec CA-MRSA. Nie działają one jednak na paciorkowce grupy A i B. Dlatego jeśli w leczeniu doustnym potrzebne jest pokrycie zarówno paciorkowców, jak i MRSA, opcje to klindamycyna, linezolid lub tedyzolid w monoterapii albo połączenie TMP-SMX lub doksycykliny z beta-laktamem (amoksycyliną, cefaleksyną) lub – przy alergii na beta-laktamy – z azytromycyną.",
+   "en": "Several observational studies and one small randomized trial suggest that trimethoprim and sulfamethoxazole (TMP-SMX), doxycycline, and minocycline are effective against CA-MRSA. However, they have no activity against group A and B streptococci. Therefore, if coverage for both streptococci and MRSA is desired for oral therapy, options include clindamycin, linezolid or tedizolid alone or the combination of either TMP-SMX or doxycycline with a beta-lactam agent (amoxicillin, cephalexin) or azithromycin in the case of beta-lactam allergy."
+  },
+  {
+   "t": "p",
+   "pl": "Przez wiele lat glikopeptydy były lekami z wyboru w powikłanych zakażeniach bakteriami Gram-dodatnimi. Częste stosowanie wankomycyny jako leku z wyboru w zakażeniach MRSA prawdopodobnie doprowadziło do selekcji szczepów o zmniejszonej wrażliwości na wankomycynę.",
+   "en": "For many years glycopeptides have been the microbiological agents of choice in complicated Gram-positive infections. Frequent use of vancomycin as the drug of choice for treatment of infections caused by MRSA has putatively led to selection of the isolates with reduced susceptibility to vancomycin."
+  },
+  {
+   "t": "p",
+   "pl": "Na szczęście oporność gronkowców na glikopeptydy – jak u _S. aureus_ średniowrażliwego na wankomycynę (VISA) i opornego na wankomycynę (VRSA) – pozostaje rzadka, choć rosnące minimalne stężenia hamujące (MIC) glikopeptydów mogą wpływać na skuteczność tych antybiotyków. Heterogenny _S. aureus_ średniowrażliwy na wankomycynę (hVISA) ma MIC w zakresie wrażliwości (≤ 2 μg/ml), bo jego subpopulacja wykazuje fenotyp oporny. Zakażenia VRSA, VISA i hVISA mogą prowadzić do częstszych niepowodzeń leczenia wankomycyną i wiążą się z dłuższą hospitalizacją, większym ryzykiem przetrwałego zakażenia i większymi kosztami leczenia.",
+   "en": "Fortunately, staphylococcal resistance to glycopeptides such as in vancomycin intermediate S. aureus (VISA) and in vancomycin resistant S. aureus (VRA) remains rare, although rising minimal inhibitory concentrations (MICs) of glycopeptides may affect the efficacy of these antibiotics. Heterogeneous vancomycin intermediate S. aureus (hVISA) shows MICs in the susceptible range (≤ 2 μg/mL), because of a sub-population that expresses a resistant phenotype. Infections caused by VRSA, VISA and hVISA can lead to higher rates of vancomycin treatment failure and are associated with extended hospitalization, higher risk of persistent infection, and elevated treatment costs."
+  },
+  {
+   "t": "p",
+   "pl": "Narastająca oporność na glikopeptydy wraz z poszukiwaniem leków o lepszej penetracji do tkanek i hamujących syntezę białek skłoniły do opracowania nowych leków działających na bakterie Gram-dodatnie, takich jak linezolid i daptomycyna – zwłaszcza do ciężkich zakażeń tkanek miękkich, w których zawsze zaleca się agresywną antybiotykoterapię. Linezolid uważa się za lek z wyboru w powikłanych SSTI. Jego zalety to lipofilność i możliwość wczesnej zamiany drogi dożylnej na doustną (postać doustna ma bardzo dużą biodostępność); ponadto hamuje syntezę białek (np. wytwarzanie toksyn).",
+   "en": "Increased resistance to glycopeptides alongside with the search for a better tissue penetration and for protein synthesis inhibition has encouraged the development of new agents active against Gram-positive bacteria, particularly for severe soft-tissue infections where aggressive antibiotic management is always recommended, such as linezolid and daptomycin. Linezolid has been considered an agent of choice in complicated SSTIs. It has the advantages to be a lipophilic drug with possibility of early intravenous-to-oral switch with the oral preparation having very high bioavailability, moreover it inhibits proteic synthesis (for example toxin production inhibition)."
+  },
+  {
+   "t": "p",
+   "pl": "Daptomycyna ma udowodnioną skuteczność u pacjentów z powikłanymi SSTI wywołanymi przez bakterie Gram-dodatnie, w tym MRSA. Wykazano, że osiąga bardzo dobre stężenia w skórze i tkankach miękkich i szybko działa bakteriobójczo.",
+   "en": "Daptomycin has proven efficacy in patients with Gram-positive complicated SSTIs, including those caused by MRSA. Daptomycin has been shown to achieve very good concentrations in the skin and soft tissues and to have a rapid bactericidal effect."
+  },
+  {
+   "t": "p",
+   "pl": "Telawancyna to półsyntetyczny lipoglikopeptyd, pochodna wankomycyny, zarejestrowana przez FDA w 2009 r. do leczenia powikłanych zakażeń skóry i jej struktur wywołanych przez bakterie Gram-dodatnie, w tym MRSA (_S. aureus_, _Streptococcus agalactiae_, _Streptococcus pyogenes_, grupa _Streptococcus anginosus_ lub _Enterococcus faecalis_). Dzięki silnemu wiązaniu z białkami osocza, długiemu okresowi półtrwania i długiemu efektowi poantybiotykowemu poszerza możliwości leczenia zakażeń opornymi bakteriami Gram-dodatnimi, w tym MRSA.",
+   "en": "Telavancin is a semisynthetic lipoglycopeptide vancomycin-derivative approved by the US FDA in 2009 for the treatment of complicated skin and skin structure infections caused by Gram-positive bacteria, including MRSA (S. aureus, Streptococcus agalactiae, Streptococcus pyogenes, Streptococcus anginosus group, or Enterococcus faeca is). Given its extensive binding to plasma proteins, long half-life, and a long post-antibiotic effect, it represents an addition to the therapeutic armamentarium in combating infections caused by resistant Gram-positive pathogens, including MRSA."
+  },
+  {
+   "t": "p",
+   "pl": "Ceftarolina to oksyiminowa cefalosporyna zaawansowanej generacji o szerokim spektrum, działająca in vitro zarówno na _S. aureus_ wrażliwy na metycylinę, jak i na MRSA. Fosamil ceftaroliny okazał się podobnie skuteczny jak wankomycyna z aztreonamem w leczeniu powikłanych SSTI. Był też dobrze tolerowany, z profilem bezpieczeństwa zgodnym z innymi cefalosporynami.",
+   "en": "Ceftaroline is an oxyimino advanced-generation broad-spectrum cephalosporin which has in vitro activity against both methicillin-susceptible S. aureus and MRSA. Ceftaroline fosamil has been found to be similar efficacy compared to vancomycin plus aztreonam for the treatment of cSSTI. Ceftaroline fosamil acetate was also well-tolerated and had a safety profile concordant with other antibiotics in the cephalosporin class."
+  },
+  {
+   "t": "p",
+   "pl": "Niedawno zarejestrowano w ABSSSI nowe leki o istotnym działaniu na MRSA, zwłaszcza dalbawancynę i tedyzolid. Tedyzolid – nowy oksazolidynon działający na bakterie Gram-dodatnie, w tym MRSA – jest obiecujący, bo można go podawać raz na dobę doustnie lub dożylnie, a dalbawancynę – lipoglikopeptyd drugiej generacji działający na MRSA – można podawać dożylnie nawet raz w tygodniu.",
+   "en": "More recently, new drugs have been approved for ABSSSI and have an important activity against MRSA, especially dalbavancin and tedizolid. Tedizolid, a novel oxazolidinone with Gram-positive activity including MRSA, is promising because it can be administered daily in oral or intravenous forms, and dalbavancin, a second-generation lipoglycopeptide that covers MRSA, can be administered intravenously as infrequently as once weekly."
+  },
+  {
+   "t": "p",
+   "pl": "Antybiotyki zalecane w zakażeniach MRSA wymieniono poniżej.",
+   "en": "Antibiotics recommended for MRSA infections are listed below."
+  },
+  {
+   "t": "p",
+   "pl": "**Leki doustne:**",
+   "en": "Oral options:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "minocyklina 100 mg co 12 h",
+    "trimetoprim z sulfametoksazolem 160/800 lub 320/1600 co 12 h",
+    "doksycyklina 100 mg co 12 h",
+    "klindamycyna 300–450 mg co 8 h (częsta oporność)",
+    "linezolid 600 mg co 12 h",
+    "tedyzolid 200 mg co 24 h"
+   ],
+   "en": [
+    "Minocycline 100 mg every 12 h",
+    "Trimethoprim and sulfamethoxazole 160/800 or 320/1600 every 12 h",
+    "Doxycycline 100 mg every 12 h",
+    "Clindamycin 300–450 mg every 8 h (high resistance rate)",
+    "Linezolid 600 mg every 12 h",
+    "Tedizolid 200 mg every 24 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**Leki dożylne:**",
+   "en": "Intravenous options:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "klindamycyna 600–900 mg co 8 h",
+    "trimetoprim z sulfametoksazolem 320/1600 co 12 h",
+    "wankomycyna – dawka nasycająca 25–30 mg/kg, potem 15–20 mg/kg/dawkę co 12 h",
+    "tygecyklina 100 mg i.v. jednorazowo, potem 50 mg i.v. co 12 h",
+    "linezolid 600 mg co 12 h",
+    "daptomycyna 6 mg/kg co 24 h",
+    "ceftarolina 600 mg co 12 h",
+    "dalbawancyna 1000 mg jednorazowo, potem 500 mg po tygodniu, albo 1500 mg w jednej dawce",
+    "tedyzolid 200 mg co 24 h",
+    "telawancyna 10 mg/kg co 24 h"
+   ],
+   "en": [
+    "Clindamycin 600–900 mg every 8 h",
+    "Trimethoprim and sulfamethoxazole 320/1600 every 12 h",
+    "Vancomycin 25–30 mg/kg loading dose then 15–20 mg/kg/dose every 12 h",
+    "Tigecycline 100 mg IV as a single dose, then 50 mg IV every 12 h",
+    "Linezolid 600 mg every 12 h",
+    "Daptomycin 6 mg/kg every 24 h",
+    "Ceftaroline 600 mg every 12 h",
+    "Dalbavancin 1000 mg once followed by 500 mg after 1 week or 1500 mg one dose",
+    "Tedizolid 200 mg every 24 h",
+    "Telavancin 10 mg/kg every 24 h"
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Zasady kontroli źródła zakażenia",
+   "en": "Principles of source control"
+  },
+  {
+   "t": "p",
+   "pl": "Kontrola źródła zakażenia obejmuje drenaż zakażonych płynów, opracowanie zakażonych tkanek miękkich, usunięcie zakażonych urządzeń lub ciał obcych. Powinna też obejmować ostateczne działania korygujące zaburzenia anatomiczne, które powodują ciągłe skażenie drobnoustrojami, i przywracające optymalną czynność. Właściwa kontrola źródła ma pierwszorzędne znaczenie w leczeniu SSTI.",
+   "en": "Source control includes drainage of infected fluids, debridement of infected soft tissues, removal of infected devices or foreign bodies. It should also include definite measures to correct any anatomic derangement resulting in ongoing microbial contamination and restoring optimal function. Appropriate source control is of utmost importance in the management of SSTIs."
+  },
+  {
+   "t": "p",
+   "pl": "Kontrola źródła jest najważniejszym czynnikiem decydującym o wyniku leczenia NSTI. Opóźniona lub niewystarczająca kontrola źródła prowadzi u pacjentów z NSTI do możliwej do uniknięcia chorobowości i śmiertelności.",
+   "en": "Source control is the most important determinant of outcome in NSTIs. Delayed or inadequate source control results in preventable morbidity and mortality in patients with NSTIs."
+  },
+  {
+   "t": "p",
+   "pl": "Niedawny przegląd systematyczny z metaanalizą wykazał istotnie mniejszą śmiertelność u pacjentów operowanych w ciągu **6 h** od zgłoszenia niż przy opóźnieniu leczenia ponad 6 h (OR 0,43; 95% CI 0,26–0,70; 10 badań). Operacja w ciągu 6 h wiązała się ze śmiertelnością **19%** wobec **32%** przy opóźnieniu ponad 6 h.",
+   "en": "A recent systematic review and meta-analysis demonstrated that mortality was significantly lower for patients with surgery within 6 h after presentation compared to when treatment was delayed more than 6 h (OR 0.43; 95% CI 0.26–0.70; 10 studies included). Surgical treatment within 6 h resulted in a 19% mortality rate compared to 32% when surgical treatment was delayed over 6 h."
+  },
+  {
+   "t": "p",
+   "pl": "Przeszczepy skóry i intensywna rehabilitacja są potrzebne, by ograniczyć oszpecenie po rozległych opracowaniach, ograniczenie ruchomości stawów i przewlekły ból. Gdy opracowanie obejmuje tylko tkanki bezpośrednio zajęte martwicą, żywotną skórę i tkankę podskórną można zachować mimo szerokiego opracowania głębszych warstw.",
+   "en": "Skin grafting and extensive rehabilitation are necessary to mitigate disfigurement after invasive debridements, limited joint mobility, and chronic pain. When debridement focuses only on tissue directly involved in necrosis, viable skin and subcutaneous tissue can remain in place despite wide debridement of deeper tissue planes."
+  },
+  {
+   "t": "p",
+   "pl": "Brakuje piśmiennictwa o wynikach w NSTI przy kolejnych opracowaniach planowanych z wyprzedzeniem w porównaniu z wykonywanymi na żądanie. Uważamy jednak, że planowe rewizje należy wykonywać co najmniej co **12–24 h** od pierwszej operacji, a czasem wcześniej, gdy pojawią się miejscowe lub ogólne objawy nasilenia zakażenia albo pogorszą się wyniki badań laboratoryjnych. Rewizje należy powtarzać do czasu, gdy rana wymaga niewielkiego opracowania lub nie wymaga go wcale. Prospektywne badanie obserwacyjne Okoye i wsp. wykazało, że opóźnione ponowne opracowanie po pierwotnej kontroli źródła w zakażeniach martwiczych wiąże się z gorszym przeżyciem i częstszym ostrym uszkodzeniem nerek.",
+   "en": "There is a lack of literature examining outcomes in NSTIs when surgical re-debridements are performed pre-emptively versus on-demand intervals. However, we believe scheduled re-explorations should be done at least every 12–24 h after the initial operation, at times earlier if clinical local or systemic signs of worsening infection become evident, as well as with worsening laboratory parameters. Re-explorations should be repeated until the wound demonstrates little or no debridement is required. A prospective observational study by Okoye et al. showed that delayed re-debridement after initial source control in necrotizing infections results in worse survival and an increased incidence of acute kidney injury."
+  },
+  {
+   "t": "h",
+   "pl": "Prosty ropień",
+   "en": "Simple abscess"
+  },
+  {
+   "t": "p",
+   "pl": "Ropnie skóry to zbiorniki ropy w skórze właściwej i głębszych tkankach.",
+   "en": "Cutaneous abscesses are collections of pus within the dermis and deeper tissues."
+  },
+  {
+   "t": "p",
+   "pl": "Aby ropień uznać za prosty, stwardnienie i zaczerwienienie powinny ograniczać się do wyraźnego obszaru ropnia i nie wykraczać poza jego granice. Ponadto prosty ropień nie powinien szerzyć się do głębszych tkanek ani mieć wielu komór.",
+   "en": "To be considered a simple abscess, induration and erythema should be limited only to a defined area of the abscess and should not extend beyond its the borders of the abscess. Additionally, simple abscesses should not have extension into deeper tissues or multiloculated extension."
+  },
+  {
+   "t": "p",
+   "pl": "Torbiele naskórkowe, często nazywane „torbielami łojowymi”, wynikają zwykle z zakażenia gruczołu łojowo-włosowego i mogą występować w każdym miejscu ciała wysłanym nabłonkiem płaskim.",
+   "en": "Epidermoid cysts, often named “sebaceous cysts,” are usually due to infection of pilosebaceous gland and are present anywhere in the body lined by squamous epithelium."
+  },
+  {
+   "t": "p",
+   "pl": "Czyraki to powierzchowne zakażenia z ropieniem mieszka włosowego, wywoływane zwykle przez _S. aureus_. Szerzą się przez skórę właściwą do tkanki podskórnej, gdzie tworzą mały ropień. Mogą występować w każdym miejscu owłosionej skóry. Grupa zakażonych mieszków włosowych z ropą to czyrak gromadny (karbunkuł). Czyraki gromadne są większe i głębsze niż czyraki. Czyraki często pękają i opróżniają się samoistnie lub po leczeniu wilgotnym ciepłem. Większość dużych czyraków i wszystkie czyraki gromadne należy leczyć nacięciem i drenażem. Alternatywą jest wycięcie czyraka gromadnego z pierwotnym przeszczepem skóry pośredniej grubości.",
+   "en": "Furuncles also named “boils” are superficial infections with suppuration of the hair follicle, usually caused by S. aureus. They extend through the dermis into the subcutaneous tissue, where form a small abscess. Furuncles can occur anywhere on hairy skin. A group of infected hair follicles with pus is named carbuncle. Carbuncles are larger and deeper than furuncles. Furuncles often rupture and drain spontaneously or following treatment with moist heat. Most large furuncles and all carbuncles should be treated with incision and drainage. Excision of carbuncle with primary split-thickness skin grafting is an alternative treatment modality."
+  },
+  {
+   "t": "p",
+   "pl": "Nawracający ropień w miejscu wcześniejszego zakażenia może mieć przyczyny miejscowe, takie jak torbiel włosowa (pilonidalna), ropne zapalenie apokrynowych gruczołów potowych (ang. _hidradenitis suppurativa_) czy materiał obcy. Dlatego zawsze wymaga poszukiwania przyczyny miejscowej.",
+   "en": "A recurrent abscess at a site of previous infection may be caused by local causes such as a pilonidal cyst, hidradenitis suppurativa, or foreign material. Therefore, it always requires research of a local cause."
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie",
+   "en": "Treatment"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "nacięcie i drenaż",
+    "antybiotykoterapia tylko u wybranych pacjentów, przez **5 dni**; można ją przedłużyć do 7–10 dni, jeśli po 5 dniach objawy nie ustępują"
+   ],
+   "en": [
+    "Incision and drainage",
+    "Antibiotic therapy only in selected patients for 5 days. You may extend therapy up to 7–10 days if lack of symptom resolution at 5 days"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Nacięcie, ewakuacja ropy i resztek oraz rozdzielenie przegród w jamie przez jej penetrację to skuteczne leczenie ropni skóry. Powstałą ranę należy zostawić otwartą i luźno wypełnić zwiniętą gazą nasączoną roztworem antyseptycznym.",
+   "en": "Incision, evacuation of pus and debris, and probing of the cavity to break up loculations provide effective treatment of cutaneous abscesses. The resultant wound should be left open and lightly packed with roll gage soaked with antiseptic solution."
+  },
+  {
+   "t": "p",
+   "pl": "Antybiotyk należy przepisać przy ropniach **większych niż 5 cm**, w okolicach trudnych do drenażu (np. twarz, ręka, narządy płciowe), przy braku odpowiedzi na samo nacięcie i drenaż, przy mnogich ropniach oraz u pacjentów z immunosupresją.",
+   "en": "Antibiotic therapy should be prescribed for abscesses greater than 5 cm, in an area difficult to drain (e.g., face, hand, and genitalia), if there is lack of response to incision and drainage alone, if there are multiple localizations and in patients with immunosuppression."
+  },
+  {
+   "t": "p",
+   "pl": "**Empiryczne schematy antybiotykoterapii (prawidłowa czynność nerek).** Docelowe patogeny: _S. aureus_ i paciorkowce.",
+   "en": "Empiric antibiotic regimens. Normal renal function"
+  },
+  {
+   "t": "p",
+   "pl": "Jeden z antybiotyków doustnych:",
+   "en": "- One of the following oral antibiotics"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "amoksycylina z kwasem klawulanowym 1 g co 8 h",
+    "cefaleksyna 500 mg co 6 h"
+   ],
+   "en": [
+    "Amoxicillin-clavulanate 1 g every 8 h",
+    "Cephalexin 500 mg every 6 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Ponadto u pacjentów z ryzykiem CA-MRSA – w tym z obniżoną odpornością, z osobistym lub domowym kontaktem z zakażeniem albo kolonizacją MRSA w ostatnich 12 miesiącach, po antybiotykoterapii trwającej 5 dni w ostatnich 90 dniach – lub nieodpowiadających na leczenie pierwszego rzutu dodaj jeden z antybiotyków doustnych:",
+   "en": "- In patients at risk for CA-MRSA including immunocompromised status, personal or household contact with MRSA infection or colonization in the past 12 months, with prior antibiotic use for 5 days during the last 90 days or who do not respond to first-line therapy add one of the following oral antibiotics"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "minocyklina 100 mg co 12 h",
+    "doksycyklina 100 mg co 12 h",
+    "trimetoprim z sulfametoksazolem 160/800 mg co 12 h"
+   ],
+   "en": [
+    "Minocycline 100 mg every 12 h",
+    "Doxycycline 100 mg every 12 h",
+    "Trimethoprim and Sulfamethoxazole 160/800 mg every 12 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "albo u pacjentów z alergią na beta-laktamy:",
+   "en": "- In patients with beta-lactam allergy"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "klindamycyna 300 mg co 8 h"
+   ],
+   "en": [
+    "Clindamycin 300 mg every 8 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Przy nawracającym ropniu skóry trzeba szukać materiału obcego oraz rozpoznać i skorygować czynniki miejscowe, które mogą powodować nawroty zakażenia. W nawracającym ropniu należy wykonać posiew bakteriologiczny, by potwierdzić drobnoustrój i jego wrażliwość na antybiotyki i ustalić leczenie celowane.",
+   "en": "In cases of recurrent skin abscess, it is necessary to look for the presence of foreign materials and identify and correct local factors that may cause recurring infection. For recurrent skin abscess bacterial culture testing should be performed to verify the causative bacteria and antibiotics susceptibility to define a targeted therapy."
+  },
+  {
+   "t": "p",
+   "pl": "Jeśli ropień leczy się długo antybiotykami bez drenażu, może powstać jałowa ropa otoczona grubą tkanką włóknistą. Tworzy się twardy guzek, który czasem przypomina nowotwór złośliwy. Leczenie to drenaż chirurgiczny z wycięciem włóknistej ściany.",
+   "en": "If an abscess is treated with prolonged antibiotics without drainage, it can lead to formation of sterile pus surrounded by thick fibrous tissue. It makes a hard lump that sometimes mimics malignancy. The treatment is surgical drainage with excision of fibrous wall."
+  },
+  {
+   "t": "h",
+   "pl": "Róża",
+   "en": "Erysipelas"
+  },
+  {
+   "t": "p",
+   "pl": "Róża (ang. _erysipelas_) to ogniście czerwona, tkliwa, bolesna tarczka o wyraźnie odgraniczonych brzegach, wywoływana najczęściej przez paciorkowce, zwykle _S. pyogenes_. _S. aureus_ rzadko wywołuje różę.",
+   "en": "Erysipelas is a fiery red, tender, painful plaque with well-demarcated edges and is commonly caused by Streptococcus spp., usually S. pyogenes. S. aureus rarely causes erysipelas."
+  },
+  {
+   "t": "p",
+   "pl": "Różę odróżnia klinicznie od cellulitis dwie cechy:",
+   "en": "Erysipelas is distinguished clinically from cellulitis by the following two features:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "w róży zmiany są wyniesione ponad poziom otaczającej skóry, oraz",
+    "róża ma wyraźną linię odgraniczenia między tkanką zajętą a niezajętą."
+   ],
+   "en": [
+    "In erysipelas the lesions are raised above the level of the surrounding skin, and",
+    "Erysipelas is characterized by a clear line of demarcation between involved and uninvolved tissue."
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Główną przyczyną są paciorkowce. Rola _S. aureus_, a zwłaszcza MRSA, pozostaje dyskusyjna.",
+   "en": "Streptococci are the primary cause. The role of S. aureus, and specifically MRSA, remains controversial."
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie",
+   "en": "Treatment"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "antybiotykoterapia przez **5 dni**; można ją przedłużyć do 10 dni, jeśli po 5 dniach objawy nie ustępują",
+    "antybiotyki dożylne, jeśli są objawy uogólnionego stanu zapalnego"
+   ],
+   "en": [
+    "Antibiotic therapy for 5 days. You may extend therapy up to 10 days if lack of symptom resolution at 5 days",
+    "Use intravenous antibiotics if signs of systemic inflammation"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**Empiryczne schematy antybiotykoterapii (prawidłowa czynność nerek).**",
+   "en": "Empiric antibiotic regimens. Normal renal function"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Docelowe patogeny: _S. aureus_ i paciorkowce; CA-MRSA jest nietypowy."
+   ],
+   "en": [
+    "Target Pathogens: S. aureus and streptococci, CA-MRSA is unusual."
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**Leczenie ambulatoryjne lub kontynuacja doustna (ang. _step down_)** – jeden z antybiotyków doustnych:",
+   "en": "Outpatient therapy or step down"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "amoksycylina z kwasem klawulanowym 1 g co 8 h",
+    "cefaleksyna 500 mg co 6 h"
+   ],
+   "en": [
+    "Amoxicillin-clavulanate 1 g every 8 h",
+    "Cephalexin 500 mg every 6 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Ponadto u pacjentów z ryzykiem CA-MRSA – w tym z obniżoną odpornością, z osobistym lub domowym kontaktem z zakażeniem albo kolonizacją MRSA w ostatnich 12 miesiącach, po antybiotykoterapii trwającej 5 dni w ostatnich 90 dniach – lub nieodpowiadających na leczenie pierwszego rzutu dodaj jeden z antybiotyków doustnych:",
+   "en": "- In patients at risk for CA-MRSA including immunocompromised status, personal or household contact with MRSA infection or colonization in the past 12 months, with prior antibiotic use for 5 days during the last 90 days or who do not respond to first-line therapy add one of the following oral antibiotics"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "trimetoprim z sulfametoksazolem 160/800–320/1600 mg co 12 h",
+    "minocyklina 100 mg co 12 h",
+    "doksycyklina 100 mg co 12 h"
+   ],
+   "en": [
+    "Trimethoprim and sulfamethoxazole 160/800–320/1600 mg every 12 h",
+    "Minocycline 100 mg every 12 h",
+    "Doxycycline 100 mg every 12 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "albo u pacjentów z alergią na beta-laktamy:",
+   "en": "- In patients with beta-lactam allergy"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "klindamycyna 300 mg co 8 h"
+   ],
+   "en": [
+    "Clindamycin 300 mg every 8 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**Leczenie szpitalne** – jeden z antybiotyków dożylnych:",
+   "en": "Inpatient therapy"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "cefazolina 2 g co 8 h",
+    "amoksycylina z kwasem klawulanowym 1,2/2,2 g co 8 h"
+   ],
+   "en": [
+    "Cefazolin 2 g every 8 h",
+    "Amoxicillin-clavulanate 1.2/2.2 gr every 8 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Ponadto u pacjentów z ryzykiem CA-MRSA – w tym w stanie krytycznym, z obniżoną odpornością, z osobistym lub domowym kontaktem z zakażeniem albo kolonizacją MRSA w ostatnich 12 miesiącach, po antybiotykoterapii trwającej 5 dni w ostatnich 90 dniach – lub nieodpowiadających na leczenie pierwszego rzutu dodaj jeden z antybiotyków dożylnych:",
+   "en": "- In patients at risk for CA-MRSA including critically ill and immunocompromised status, personal or household contact with MRSA infection or colonization in the past 12 months, with prior antibiotic use for 5 days during the last 90 days or who do not respond to first-line therapy add one of following intravenous antibiotics"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "wankomycyna – dawka nasycająca 25–30 mg/kg, potem 15–20 mg/kg/dawkę co 12 h",
+    "linezolid 600 mg co 12 h"
+   ],
+   "en": [
+    "Vancomycin 25–30 mg/kg loading dose then 15–20 mg/kg/dose every 12 h",
+    "Linezolid 600 mg every 12 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Ze względu na bardzo małą wydajność posiewy krwi nie pomagają w leczeniu róży, chyba że przebieg jest szczególnie ciężki. Posiew z aspiratu lub biopsji sztancowej (ang. _punch biopsy_) nie jest zasadniczo zalecany do identyfikacji drobnoustroju u pacjentów z typową różą. Jednak w niektórych przypadkach, m.in. u pacjentów z immunosupresją lub neutropenią, przyczyną nie są paciorkowce ani _S. aureus_. Wtedy aspiracja ze zmiany lub biopsja sztancowa mogą pomóc zidentyfikować drobnoustrój i ustalić leczenie celowane.",
+   "en": "Because of their very low yield, blood cultures are not helpful in managing erysipelas, unless it is particularly severe. Culture by aspiration or punch biopsy is not recommended as principle for identifying the causative bacteria in typical erysipelas patients. However, in several cases including immunosuppressed patients or those with neutropenia, streptococci or S. aureus are not the causative bacteria. For these cases, lesion aspiration, or punch biopsy may be helpful to identify the causative bacteria and define a targeted therapy."
+  },
+  {
+   "t": "h",
+   "pl": "Zapalenie tkanki podskórnej (cellulitis)",
+   "en": "Cellulitis"
+  },
+  {
+   "t": "p",
+   "pl": "Cellulitis to ostre zakażenie bakteryjne dotyczące głównie naczyń chłonnych skóry właściwej i tkanki podskórnej, najczęściej kończyn dolnych, choć może dotyczyć też innych okolic. Powoduje miejscowe objawy zapalenia – ocieplenie, zaczerwienienie, ból, zapalenie naczyń chłonnych – i często objawy ogólne z gorączką i leukocytozą. Leczenie ambulatoryjne należy zalecać pacjentom, którzy będą przestrzegać zaleceń i nie mają uogólnionych objawów zapalenia ani niestabilności hemodynamicznej.",
+   "en": "Cellulitis is an acute bacterial infection primarily of the dermal lymphatics and the subcutaneous tissue that most commonly affects the lower extremities, although it can affect other areas. It causes local signs of inflammation, such as warmth, erythema, pain, lymphangitis, and frequently systemic upset impact with fever and raised white blood cell count. Outpatient therapy should be recommended for patients with adherence to therapy, who do not have general signs of inflammation or hemodynamic instability."
+  },
+  {
+   "t": "p",
+   "pl": "Pacjenci po wcześniejszym epizodzie cellulitis, zwłaszcza kończyn dolnych, mogą mieć nawroty. Zakażenie zwykle występuje w tej samej okolicy co poprzednio. Obrzęk, zwłaszcza obrzęk limfatyczny, niewydolność żylna, wcześniejszy uraz tej okolicy (w tym operacja) i grzybica stóp mogą zwiększać częstość nawrotów. Leczenie tych czynników może zmniejszyć częstość nawrotów.",
+   "en": "Patients with a previous attack of cellulitis, especially involving the legs, can present recurrences. The infection usually occurs in the same area as the previous episode. edema, especially lymphedema, venous insufficiency, prior trauma (including surgery) to the area, and tinea pedis can increase the frequency of recurrences. Addressing these factors may decrease the frequency of recurrences."
+  },
+  {
+   "t": "p",
+   "pl": "Drobnoustroje wywołujące to paciorkowce i _S. aureus_. Cellulitis związane z ropniami wywołuje zwykle _S. aureus_. Natomiast typowe (nieropne) cellulitis wywołują najczęściej zarówno paciorkowce, jak i _S. aureus_. MRSA jest nietypową przyczyną typowego cellulitis.",
+   "en": "The pathogens involved are streptococci and S. aureus. Cellulitis associated with abscesses is usually caused by S. aureus. In contrast, typical (non-purulent) cellulitis is most commonly caused by both streptococcal species and S. aureus. MRSA is an unusual cause of typical cellulitis."
+  },
+  {
+   "t": "p",
+   "pl": "U pacjentów z neutropenią i obniżoną odpornością trzeba uwzględnić bakterie Gram-ujemne.",
+   "en": "In neutropenic and immunocompromised patients, Gram-negative bacteria should be considered."
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie",
+   "en": "Treatment"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "antybiotykoterapia przez **5 dni**; można ją przedłużyć do 7–10 dni, jeśli po 5 dniach objawy nie ustępują",
+    "nacięcie i drenaż w ropnym cellulitis"
+   ],
+   "en": [
+    "Antibiotic therapy for 5 days. You may extend therapy up to 7-10 days if lack of symptom resolution at 5 days.",
+    "Incision and drainage in purulent cellulitis"
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Typowe (nieropne) cellulitis",
+   "en": "Typical (non-purulent) cellulitis"
+  },
+  {
+   "t": "p",
+   "pl": "**Empiryczne schematy antybiotykoterapii (prawidłowa czynność nerek).**",
+   "en": "Empiric antibiotic regimens. Normal renal function"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Docelowe patogeny: _S. aureus_ i paciorkowce; CA-MRSA jest nietypowy."
+   ],
+   "en": [
+    "Target Pathogens: S. aureus and streptococci, CA-MRSA is unusual."
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**Leczenie ambulatoryjne lub kontynuacja doustna** – jeden z antybiotyków doustnych:",
+   "en": "Outpatient therapy or step-down"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "amoksycylina z kwasem klawulanowym 1 g co 8 h",
+    "cefaleksyna 500 mg co 6 h"
+   ],
+   "en": [
+    "Amoxicillin-clavulanate 1 g every 8 h",
+    "Cephalexin 500 mg every 6 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Ponadto u pacjentów z ryzykiem CA-MRSA – w tym z obniżoną odpornością, z osobistym lub domowym kontaktem z zakażeniem albo kolonizacją MRSA w ostatnich 12 miesiącach, po antybiotykoterapii trwającej 5 dni w ostatnich 90 dniach, z cellulitis po urazie penetrującym, zwłaszcza przy przyjmowaniu narkotyków – lub nieodpowiadających na leczenie pierwszego rzutu dodaj jeden z antybiotyków doustnych:",
+   "en": "- In patients at risk for CA-MRSA including immunocompromised status, personal or household contact with MRSA infection or colonization in the past 12 months, with prior antibiotic use for 5 days during the last 90 days, with cellulitis associated with penetrating trauma especially from illicit drug use or who do not respond to first-line therapy add one of the following oral antibiotics"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "trimetoprim z sulfametoksazolem 160/800–320/1600 mg co 12 h",
+    "minocyklina 100 mg co 12 h",
+    "doksycyklina 100 mg co 12 h"
+   ],
+   "en": [
+    "Trimethoprim and sulfamethoxazole 160/800–320/1600 mg every 12 h",
+    "Minocycline 100 mg every 12 h",
+    "Doxycycline 100 mg every 12 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "albo u pacjentów z alergią na beta-laktamy:",
+   "en": "- In patients with beta-lactam allergy"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "klindamycyna 300 mg co 8 h"
+   ],
+   "en": [
+    "Clindamycin 300 mg every 8 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**Leczenie szpitalne** – jeden z antybiotyków dożylnych:",
+   "en": "Inpatient therapy"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "cefazolina 2 g co 8 h",
+    "amoksycylina z kwasem klawulanowym 1,2/2,2 g co 8 h"
+   ],
+   "en": [
+    "Cefazolin 2 g every 8 h",
+    "Amoxicillin-clavulanate 1.2/2.2 gr every 8 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Ponadto u pacjentów z ryzykiem CA-MRSA – w tym w stanie krytycznym, z obniżoną odpornością, z osobistym lub domowym kontaktem z zakażeniem albo kolonizacją MRSA w ostatnich 12 miesiącach, po antybiotykoterapii trwającej 5 dni w ostatnich 90 dniach, z cellulitis po urazie penetrującym, zwłaszcza przy przyjmowaniu narkotyków – lub nieodpowiadających na leczenie pierwszego rzutu – jeden z antybiotyków dożylnych:",
+   "en": "- In patients at risk for CA-MRSA including critically ill and immunocompromised status, personal or household contact with MRSA infection or colonization in the past 12 months, with prior antibiotic use for 5 days during the last 90 days, with cellulitis associated with penetrating trauma especially from illicit drug use or who do not respond to first-line therapy one of the following intravenous antibiotics"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "wankomycyna – dawka nasycająca 25–30 mg/kg, potem 15–20 mg/kg/dawkę co 12 h",
+    "linezolid 600 mg co 12 h"
+   ],
+   "en": [
+    "Vancomycin 25–30 mg/kg loading dose then 15–20 mg/kg/dose every 12 h",
+    "Linezolid 600 mg every 12 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "U pacjentów z ryzykiem zakażeń Gram-ujemnych lub z ciężkimi postaciami nieodpowiadającymi na leczenie pierwszego rzutu rozważ:",
+   "en": "In patients at risk for Gram-negative infections or severe forms who do not respond to first-line therapy consider."
+  },
+  {
+   "t": "p",
+   "pl": "piperacylinę z tazobaktamem 4,5 g co 6 h.",
+   "en": "Piperacillin/tazobactam 4,5 g every 6 h."
+  },
+  {
+   "t": "h3",
+   "pl": "Ropne cellulitis",
+   "en": "Purulent cellulitis"
+  },
+  {
+   "t": "p",
+   "pl": "W ropniach z towarzyszącym cellulitis jako podstawowe leczenie zaleca się nacięcie i drenaż. W tych przypadkach zwykle sugeruje się też antybiotyki.",
+   "en": "Incision and drainage are recommended as primary management for abscesses with associated cellulitis. In these cases, antibiotics is generally suggested."
+  },
+  {
+   "t": "p",
+   "pl": "**Empiryczne schematy antybiotykoterapii (prawidłowa czynność nerek).**",
+   "en": "Empiric antibiotic regimens. Normal renal function"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Docelowy patogen: _S. aureus_, w tym CA-MRSA."
+   ],
+   "en": [
+    "Target Pathogen: S. aureus including CA-MRSA."
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**Leczenie ambulatoryjne lub kontynuacja doustna** – jeden z antybiotyków doustnych:",
+   "en": "Outpatient therapy or step-down"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "amoksycylina z kwasem klawulanowym 1 g co 8 h",
+    "cefaleksyna 500 mg co 6 h"
+   ],
+   "en": [
+    "Amoxicillin-clavulanate 1 g every 8 h",
+    "Cephalexin 500 mg every 6 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "albo w regionie lub populacji z dużą częstością CA-MRSA – gdzie **> 10%** klinicznych izolatów _S. aureus_ to MRSA – lub u pacjentów z dużym ryzykiem CA-MRSA:",
+   "en": "- In a region or a population with a high prevalence of CA-MRSA, where > 10% of clinical S. aureus isolates are MRSA isolates or in patients at high risk for CA-MRSA"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "trimetoprim z sulfametoksazolem 160/800–320/1600 mg co 12 h",
+    "minocyklina 100 mg co 12 h",
+    "doksycyklina 100 mg co 12 h"
+   ],
+   "en": [
+    "Trimethoprim and sulfamethoxazole 160/800–320/1600 mg every 12 h",
+    "Minocycline 100 mg every 12 h",
+    "Doxycycline 100 mg every 12 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**Leczenie szpitalne** – jeden z antybiotyków dożylnych:",
+   "en": "Inpatient therapy"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "wankomycyna – dawka nasycająca 25–30 mg/kg, potem 15–20 mg/kg/dawkę co 12 h",
+    "linezolid 600 mg co 12 h"
+   ],
+   "en": [
+    "Vancomycin 25–30 mg/kg loading dose then 15–20 mg/kg/dose every 12 h",
+    "Linezolid 600 mg every 12 h"
+   ]
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "U pacjentów z ryzykiem zakażeń Gram-ujemnych lub z ciężkimi postaciami nieodpowiadającymi na leczenie pierwszego rzutu rozważ",
+    "piperacylinę z tazobaktamem 4,5 g co 6 h."
+   ],
+   "en": [
+    "In patients at risk for Gram-negative infections or severe forms who do not respond to first-line therapy consider",
+    "Piperacillin/tazobactam 4,5 g every 6 h."
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Posiew nie jest zasadniczo zalecany do identyfikacji drobnoustroju u pacjentów z cellulitis. Jednak u pacjentów z immunosupresją lub neutropenią, w ciężkich postaciach z uogólnionymi objawami zapalenia lub przy braku odpowiedzi na leczenie pierwszego rzutu posiew może pomóc zidentyfikować drobnoustrój i ustalić leczenie celowane.",
+   "en": "Culture is not recommended as principle for identifying the causative bacteria in cellulitis patients. However, in immunosuppressed patients or those with neutropenia or in severe forms associated with systemic signs of inflammation or that do not respond to first-line therapy, culture may be helpful to identify the causative bacteria and define a targeted therapy."
+  },
+  {
+   "t": "p",
+   "pl": "Cellulitis w poniższych sytuacjach może zagrażać życiu, dlatego wymaga wczesnego rozpoznania i szybkiej interwencji:",
+   "en": "Cellulitis in following situations can be life-threatening thus requiring early diagnosis and prompt intervention:"
+  },
+  {
+   "t": "p",
+   "pl": "**Cellulitis oczodołu.** Zakażenie szerzy się zwykle z zatok przynosowych; pacjent ma wytrzeszcz, obrzęk spojówek, porażenie mięśni gałki ocznej i pogorszenie widzenia z powodu ucisku na nerw wzrokowy. Niekontrolowane zakażenie może szerzyć się wewnątrzczaszkowo, prowadząc do zakrzepicy zatoki jamistej i zapalenia opon mózgowo-rdzeniowych. Potrzebna jest wczesna dożylna antybiotykoterapia empiryczna. W chorobie postępującej konieczny jest drenaż chirurgiczny, by zapobiec utracie wzroku.",
+   "en": "Orbital cellulitis The infection usually spreads from paranasal sinuses and the patient presents with proptosis, chemosis, ophthalmoplegia and diminished vision due to pressure on optic nerve. Uncontrolled infection may have intra-cranial extension leading to cavernous sinus thrombosis and meningitis. Early intravenous empirical antibiotic therapy is required. Surgical drainage is required in progressive disease to prevent loss of vision."
+  },
+  {
+   "t": "p",
+   "pl": "**Angina Ludwiga.** To cellulitis okolicy podżuchwowej, położone pod blaszką głęboką powięzi szyjnej, prowadzące do twardego, deskowatego nacieku tej okolicy z obrzękiem dna jamy ustnej. Nieleczone przypadki mogą prowadzić do obrzęku krtani i świstu krtaniowego. Przy braku odpowiedzi na antybiotyki konieczne jest szerokie nacięcie powięzi głębokiej szyi w okolicy podżuchwowej.",
+   "en": "Ludwigs angina It is cellulitis of submandibular region occurring deep to deep cervical fascia leading to brawny induration in this region with edema of floor of the mouth. Untreated cases may have laryngeal edema and stridor. In case of no response to antibiotics, liberal fasciotomy of deep cervical fascia in the submandibular region is required."
+  }
+ ],
+ "keyPoints": [
+  "Klasyfikacja Erona: klasa 1 – bez objawów ogólnych i chorób współistniejących; 2 – choroba współistniejąca lub zły stan ogólny przy stabilnych chorobach; 3 – „toksyczny” chory; 4 – sepsa (np. martwicze zapalenie powięzi).",
+  "Prosty ropień: **nacięcie i drenaż**; antybiotyk tylko przy ropniu > 5 cm, w trudnych miejscach (twarz, ręka, narządy płciowe), przy braku odpowiedzi, mnogich ropniach i immunosupresji – przez 5 dni.",
+  "Róża: tarczka **wyniesiona** z **ostrą granicą**, głównie _S. pyogenes_; cellulitis – głębiej, granice zatarte. Leczenie 5 dni (do 7–10 przy braku poprawy).",
+  "Ambulatoryjnie: amoksycylina z klawulanianem 1 g co 8 h lub cefaleksyna 500 mg co 6 h; w szpitalu cefazolina 2 g co 8 h lub amoksycylina z klawulanianem 1,2/2,2 g co 8 h.",
+  "Na MRSA doustnie: TMP-SMX, doksycyklina, minocyklina (nie działają na paciorkowce!), linezolid, tedyzolid; dożylnie: wankomycyna, linezolid, daptomycyna, ceftarolina i inne.",
+  "Kontrola źródła decyduje o wyniku w zakażeniach martwiczych: operacja w ciągu 6 h – śmiertelność 19% vs 32% później; rewizje co 12–24 h."
+ ],
+ "practice": [
+  "Ropień bez cellulitis wokół, < 5 cm, u zdrowej osoby: nacięcie, opróżnienie, rozdzielenie przegród, luźny opatrunek – bez antybiotyku.",
+  "Róża na podudziu bez objawów ogólnych: antybiotyk doustny 5 dni; oznacz granice zaczerwienienia długopisem i oceń po 48–72 h.",
+  "Nawracające cellulitis kończyny dolnej: lecz obrzęk, niewydolność żylną i **grzybicę stóp** – to zmniejsza nawroty.",
+  "Ropne cellulitis (z ropniem): nacięcie + antybiotyk; jeśli lokalnie > 10% _S. aureus_ to MRSA – TMP-SMX lub doksycyklina."
+ ],
+ "safety": [
+  "Cellulitis oczodołu (wytrzeszcz, porażenie mięśni gałki, pogorszenie widzenia) i angina Ludwiga (twardy naciek pod żuchwą, obrzęk dna jamy ustnej, stridor) – zagrażają życiu, wymagają i.v. antybiotyku i często drenażu.",
+  "Klindamycyna – częsta oporność gronkowców i duże ryzyko zakażenia _C. difficile_.",
+  "Ropień leczony długo samym antybiotykiem może dać twardy guz udający nowotwór – leczenie to drenaż z wycięciem ściany."
+ ],
+ "quiz": [
+  {
+   "q": "Mężczyzna, 40 lat, zdrowy, ropień na udzie średnicy 3 cm, bez zaczerwienienia wokół. Po nacięciu i drenażu – co z antybiotykiem wg ścieżek WSES?",
+   "options": [
+    "Cefaleksyna przez 5 dni",
+    "Antybiotyk nie jest potrzebny",
+    "Kotrimoksazol przez 7 dni",
+    "Klindamycyna przez 10 dni"
+   ],
+   "correct": 1,
+   "explain": "Antybiotyk przy prostym ropniu tylko u wybranych: ropień > 5 cm, trudne do drenażu miejsce, brak odpowiedzi na drenaż, mnogie ropnie, immunosupresja."
+  },
+  {
+   "q": "Które dwie cechy odróżniają klinicznie różę od cellulitis?",
+   "options": [
+    "Pęcherze krwotoczne i trzeszczenia",
+    "Gorączka i leukocytoza we krwi",
+    "Zajęcie twarzy i brak bólu zmiany",
+    "Wyniesienie zmiany i ostra granica"
+   ],
+   "correct": 3,
+   "explain": "W róży zmiana jest wyniesiona ponad otaczającą skórę i ma wyraźną linię odgraniczenia od zdrowej tkanki."
+  },
+  {
+   "q": "Chory z ropnym cellulitis i ryzykiem CA-MRSA ma dostać doustnie doksycyklinę. Czego ona nie pokrywa wg ścieżek?",
+   "options": [
+    "Gronkowca złocistego MRSA",
+    "Paciorkowców grupy A i B",
+    "Gronkowca wrażliwego na metycylinę",
+    "Szczepów z leukocydyną PVL"
+   ],
+   "correct": 1,
+   "explain": "TMP-SMX, doksycyklina i minocyklina działają na CA-MRSA, ale nie na paciorkowce grupy A i B – przy potrzebie pokrycia obu łączy się je z beta-laktamem."
+  },
+  {
+   "q": "Kobieta, 66 lat, typowe nieropne cellulitis podudzia, bez objawów ogólnych. Jak długo leczyć antybiotykiem wg ścieżek WSES?",
+   "options": [
+    "3 dni",
+    "10 dni",
+    "5 dni",
+    "14 dni"
+   ],
+   "correct": 2,
+   "explain": "Cellulitis: antybiotyk przez 5 dni; można przedłużyć do 7–10 dni, jeśli po 5 dniach objawy nie ustępują."
+  },
+  {
+   "q": "Jaką śmiertelność w zakażeniach martwiczych tkanek miękkich podała metaanaliza dla operacji w ciągu 6 h vs później?",
+   "options": [
+    "19% vs 32%",
+    "11% vs 21%",
+    "32% vs 44%",
+    "7% vs 19%"
+   ],
+   "correct": 0,
+   "explain": "Operacja w ciągu 6 h od zgłoszenia – śmiertelność 19%, przy opóźnieniu ponad 6 h – 32% (OR 0,43; 95% CI 0,26–0,70)."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Prosty ropień skóry – kiedy dodać antybiotyk?",
+   "back": "Ropień > 5 cm, trudne miejsce (twarz, ręka, narządy płciowe), brak odpowiedzi na drenaż, mnogie ropnie, immunosupresja. Leczenie 5 dni (do 7–10)."
+  },
+  {
+   "front": "Róża vs cellulitis?",
+   "back": "Róża: zmiana wyniesiona, ostra granica, głównie S. pyogenes. Cellulitis: skóra właściwa i tkanka podskórna, granice zatarte; paciorkowce i S. aureus."
+  },
+  {
+   "front": "Róża/cellulitis – antybiotyki ambulatoryjnie i w szpitalu (WSES 2022)?",
+   "back": "Doustnie: amoksycylina/klawulanian 1 g co 8 h lub cefaleksyna 500 mg co 6 h. I.v.: cefazolina 2 g co 8 h lub amoksycylina/klawulanian 1,2/2,2 g co 8 h. Ryzyko MRSA: + TMP-SMX/doksy/minocyklina lub wankomycyna/linezolid."
+  },
+  {
+   "front": "Czynniki ryzyka CA-MRSA wg ścieżek WSES?",
+   "back": "Obniżona odporność, kontakt (osobisty lub domowy) z zakażeniem/kolonizacją MRSA w ciągu 12 mies., antybiotyk przez 5 dni w ciągu 90 dni, uraz penetrujący (narkotyki i.v.), brak odpowiedzi na leczenie."
+  },
+  {
+   "front": "Doustne leki na MRSA – które nie działają na paciorkowce?",
+   "back": "TMP-SMX, doksycyklina, minocyklina. Na oba: klindamycyna, linezolid, tedyzolid albo TMP-SMX/doksycyklina + beta-laktam."
+  },
+  {
+   "front": "Klasyfikacja SSTI Erona – klasy?",
+   "back": "1: bez objawów ogólnych i chorób współistniejących; 2: zły stan przy stabilnych chorobach lub dobry stan + choroba utrudniająca leczenie; 3: toksyczny (gorączka, tachykardia, tachypnoe, hipotensja); 4: sepsa, zagrożenie życia."
+  },
+  {
+   "front": "ABSSSI – definicja FDA?",
+   "back": "Bakteryjne zakażenie skóry ze zmianą ≥ 75 cm² (zaczerwienienie, obrzęk lub stwardnienie): cellulitis/róża, zakażenia ran, duże ropnie."
+  }
+ ],
+ "gloss": {
+  "NSTI": "Martwicze zakażenie tkanek miękkich (ang. necrotizing soft-tissue infection).",
+  "ABSSSI": "Ostre bakteryjne zakażenie skóry i jej struktur (definicja FDA, zmiana ≥ 75 cm²).",
+  "CA-MRSA": "MRSA pozaszpitalny (ang. community-acquired).",
+  "HA-MRSA": "MRSA szpitalny (ang. hospital-associated).",
+  "PVL": "Leukocydyna Pantona-Valentine’a – cytotoksyna gronkowca.",
+  "GAS": "Paciorkowce grupy A (S. pyogenes).",
+  "VISA": "S. aureus średniowrażliwy na wankomycynę.",
+  "hVISA": "Heterogenny VISA – subpopulacja oporna przy MIC w zakresie wrażliwości.",
+  "VRSA": "S. aureus oporny na wankomycynę.",
+  "MIC": "Minimalne stężenie hamujące antybiotyku.",
+  "SSI": "Zakażenie miejsca operowanego (ang. surgical site infection).",
+  "TMP-SMX": "Trimetoprim z sulfametoksazolem (kotrimoksazol).",
+  "GAIS": "Global Alliance for Infections in Surgery.",
+  "WSIS": "World Surgical Infection Society.",
+  "PBP-2a": "Zmienione białko wiążące penicylinę – przyczyna oporności na metycylinę (gen mecA).",
+  "AAST": "American Association for the Surgery of Trauma."
+ }
+}

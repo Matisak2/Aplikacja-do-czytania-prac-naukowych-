@@ -1,0 +1,468 @@
+{
+ "id": "2026-12-24-odbyt-wses-5-wypadanie-odbytnicy",
+ "date": "2026-12-24",
+ "kind": "podstawy",
+ "domain": "chirurgia",
+ "extra": "odbyt-skora",
+ "minutes": 16,
+ "minutesFull": 16,
+ "long": false,
+ "lek": true,
+ "title": "Stany nagłe odbytu – wytyczne WSES-AAST 2021, cz. 5/7: powikłane wypadanie odbytnicy",
+ "titleOrig": "Anorectal emergencies: WSES-AAST guidelines (5) Complicated rectal prolapse)",
+ "why": "Nieodprowadzalne lub zadzierzgnięte wypadanie odbytnicy to rzadki, ale groźny stan, najczęściej u starszych kobiet. Ta część mówi, jak je odróżnić od wypadniętych hemoroidów, **jak odprowadzić** (cukier, ucisk, pozycja Trendelenburga), kiedy operować od razu i jaki dostęp wybrać – kroczowy czy brzuszny.",
+ "scope": {
+  "full": true,
+  "text": "Część 5 z 7 pełnego tłumaczenia wytycznych WSES-AAST 2021 (bez bibliografii): rozdział 5 – powikłane wypadanie odbytnicy: nieodprowadzalne lub zadzierzgnięte (5.A–5.F). Tabela 1 (zestawienie zaleceń) nie jest powtórzona – zawiera te same zalecenia co tekst."
+ },
+ "readerNotes": [
+  "**Jak czytać siłę zaleceń:** „zalecamy” = zalecenie silne (1), „sugerujemy” = słabe (2); litera to jakość danych – A wysoka, B umiarkowana, C niska, D bardzo niska.",
+  "**Zalecenie 1A (natychmiastowa operacja przy wstrząsie, zgorzeli lub perforacji)** jest oznaczone jako oparte na dowodach wysokiej jakości, choć w tekście autorzy piszą, że dane o trybie pilnym pochodzą z serii przypadków – to raczej oczywistość kliniczna niż wynik badań z randomizacją.",
+  "**Dane o technikach operacyjnych pochodzą z trybu planowego** (PROSPER, Cochrane 2015) – nie ma badań porównujących dostępy w stanach nagłych.",
+  "**Rak a wypadanie odbytnicy:** ryzyko względne 4,2 (95% CI 1,1–16,0) z jednego retrospektywnego badania (70 chorych) – szeroki przedział ufności. Autorzy proponują endoskopię u chorych z wypadaniem.",
+  "**Stosunek kobiet do mężczyzn 9 : 1** i częstość 1% po 65. r.ż. – dane epidemiologiczne z cytowanych prac, mogą się różnić w populacji polskiej."
+ ],
+ "source": {
+  "authors": "Antonio Tarasconi, Gennaro Perrone, Justin Davies, Raul Coimbra, Ernest Moore, Francesco Azzaroli, Hariscine Abongwa, Belinda De Simone, Gaetano Gallo, Giorgio Rossi, Fikri Abu-Zidan, Vanni Agnoletti, Gianluigi de’Angelis, Nicola de’Angelis, Luca Ansaloni, Gian Luca Baiocchi, Paolo Carcoforo, Marco Ceresoli, Alain Chichom-Mefire, Salomone Di Saverio, Federica Gaiani, Mario Giuffrida, Andreas Hecker, Kenji Inaba, Michael Kelly, Andrew Kirkpatrick, Yoram Kluger, Ari Leppäniemi, Andrey Litvin, Carlos Ordoñez, Vittoria Pattonieri, Andrew Peitzman, Manos Pikoulis, Boris Sakakushev, Massimo Sartelli, Vishal Shelat, Edward Tan, Mario Testini, George Velmahos, Imtiaz Wani, Dieter Weber, Walter Biffl, Federico Coccolini, Fausto Catena",
+  "journal": "World Journal of Emergency Surgery",
+  "year": 2021,
+  "doi": "10.1186/s13017-021-00384-x",
+  "pmid": "34530908",
+  "pmcid": "PMC8447593",
+  "citation": "Tarasconi A, Perrone G, Davies J, et al. Anorectal emergencies: WSES-AAST guidelines. World J Emerg Surg. 2021;16(1):48."
+ },
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Tłumaczenie na język polski (część 5 z 7); pominięte bibliografia, numery odnośników oraz Tabela 1 i lista pytań (powtarzają dosłownie zalecenia z tekstu – każde zalecenie podano raz, przy pytaniu); dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "5. Powikłane wypadanie odbytnicy (nieodprowadzalne lub zadzierzgnięte)",
+   "en": "5) Complicated rectal prolapse (irreducible or strangulated)"
+  },
+  {
+   "t": "h3",
+   "pl": "5.A – Jaka jest rola badania przedmiotowego i badań biochemicznych u pacjenta z podejrzeniem powikłanego wypadania odbytnicy?",
+   "en": "5.A - in patients with a suspected complicated rectal prolapse, what is the role of clinical examination and biochemical investigations?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z podejrzeniem powikłanego wypadania odbytnicy sugerujemy morfologię, oznaczenie kreatyniny w surowicy i markerów zapalnych (np. białka C-reaktywnego, prokalcytoniny i mleczanów), by ocenić stan pacjenta (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with suspected complicated rectal prolapse, we suggest to request complete blood count and the dosage of serum creatinine, and inflammatory markers (e.g., C-reactive protein, procalcitonin and lactates) to assess the status of the patient (weak recommendation based on low-quality evidence, 2C)"
+  },
+  {
+   "t": "p",
+   "pl": "Wypadanie odbytnicy (ang. _rectal prolapse_, RP) można zdefiniować jako okrężne wgłobienie/wypadanie pełnej grubości ściany odbytnicy przez odbyt. Wytyczne dotyczą tylko wypadania pełnościennego (prawdziwego, typu III), czyli całkowitego wypadnięcia odbytnicy (i/lub esicy) całą grubością ściany przez odbyt.",
+   "en": "Rectal prolapse (RP) can be defined as a circumferential, full-thickness intussusception/protrusion of the rectum through the anus. These guidelines will address only full-thickness prolapses (true or Type III) which is a complete protrusion of the rectum (and/or the sigmoid) with its entire wall through the anus."
+  },
+  {
+   "t": "p",
+   "pl": "Uwięźnięte wypadanie odbytnicy w badaniu klinicznym to zewnętrzne, całkowite wypadnięcie z dużą masą lub uwypukleniem odbytnicy, którego nie da się odprowadzić ręcznie (duża, bolesna, nieruchoma masa). Gdy ukrwienie wypadniętego jelita jest niewystarczające, wypadnięcie może ulec zadzierzgnięciu i szybko przejść w martwicę i perforację. Całkowite wypadanie odbytnicy to rzadki stan, występujący zwykle w skrajnych grupach wiekowych i częściej u kobiet. Zapadalność wynosi ok. 2,5 na 100 000 mieszkańców, a częstość u dorosłych po 65. roku życia – 1%, przy stosunku kobiet do mężczyzn 9 : 1. Uwięźnięcie i zadzierzgnięcie są rzadkie, ale poważne i zagrażają życiu – wymagają szybkiej konsultacji i leczenia chirurgicznego.",
+   "en": "An incarcerated RP corresponds at clinical examination to an external, complete RP associated with a large rectal mass or bulge that cannot be reduced manually (large, painful, immobile rectal mass). When the blood supply to the prolapsed bowel is not sufficient then the RP may become strangulated and can quickly progress to necrosis and perforation. A complete RP is a rare condition and is usually seen in extremes of life and more commonly in females. In fact, the incidence of RP is approximately 2.5 per 100000 inhabitants, with a prevalence of 1% in adults over 65 years, with a women:men ratio of 9:1. Incarceration and strangulation are rare but serious and life-threatening conditions requiring prompt surgical consultation and treatment."
+  },
+  {
+   "t": "p",
+   "pl": "Wypadanie odbytnicy rozpoznaje się zwykle na podstawie pełnego wywiadu, objawów i badania klinicznego. W praktyce kluczowe jest różnicowanie z wypadniętymi guzkami krwawniczymi: wypadanie odbytnicy to koncentryczne uwypuklenie (okrężne fałdy), a wypadnięte guzki krwawnicze to promieniste uwypuklenie i wypadanie odrębnych poduszek odbytu. Pacjenci przyjmowani na SOR z przewlekłym lub ostrym wypadaniem odbytnicy skarżą się zwykle na ból podbrzusza, zaparcia i świeżą krew w stolcu. U pacjenta z podejrzeniem wypadania odbytnicy wywiad i dokładne badanie przedmiotowe zwykle wystarczają do potwierdzenia rozpoznania. Decyzję o badaniach laboratoryjnych oceniających ciężkość choroby powinno kierować badanie przedmiotowe.",
+   "en": "Rectal prolapse is generally diagnosed on the basis of patient’s full history, symptoms, and clinical examination. In clinical practice, it is essential to make differential diagnosis with prolapsed haemorrhoids: RP involves a concentric protrusion whereas prolapsed hemorrhoids are radial bulging and prolapse of discrete anal cushions. Patients admitted to ED presenting chronic or acute rectal prolapse usually complain of lower abdominal pain, constipation, and hematochezia. When a patient is admitted with a suspected diagnosis of RP, the medical history followed by a careful physical examination are usually enough to confirm the diagnosis. The decision to perform laboratory tests to assess the severity of illness should be guided by the physical examination."
+  },
+  {
+   "t": "p",
+   "pl": "Leukocytoza występuje zwykle u pacjentów z niedokrwieniem jelita (z wyjątkiem osób z obniżoną odpornością lub przyjmujących steroidy) i może być potencjalnym czynnikiem predykcyjnym pełnościennej martwicy jelita oraz istotnym czynnikiem predykcyjnym zgonu w ostrym niedokrwieniu krezkowym. Biomarkery zapalne, takie jak białko C-reaktywne (CRP), prokalcytonina (PCT) i mleczany, to najczęściej zlecane na SOR badania oceniające ciężkość ostrego brzucha. Stężenie mleczanów jest markerem złej perfuzji tkanek – kluczowym w postępowaniu w ciężkiej sepsie, wstrząsie septycznym i niedokrwieniu jelita. Innym ważnym badaniem jest PCT: wiadomo, że jej wartości istotnie korelują z martwicą jelita, stopniem i rozległością uszkodzenia tkanek oraz śmiertelnością. Ponadto różne badania wskazują na możliwą rolę interleukiny 6 (IL-6) w diagnostyce ostrego brzucha: wydaje się, że w połączeniu z mleczanami może jednocześnie pomóc określić ciężkość sepsy i rokowanie. U kobiety w wieku rozrodczym z wypadaniem odbytnicy wskazane może być oznaczenie β-hCG w celu wykluczenia ciąży.",
+   "en": "Leukocytosis is usually present in patients with bowel ischemia, except in those who are immunocompromised or taking steroids, and it can be considered a potential predictor for transmural bowel necrosis, as well as a significant predictor of mortality in patients with acute mesenteric ischemia. Inflammatory biomarkers such as C-reactive protein (CRP), procalcitonin (PCT), and lactate are the most prescribed lab tests in the emergency department to evaluate the severity of the disease in case of Acute Abdomen (AA). Lactates level is a marker of poor tissue perfusion, a key element in the management of severe sepsis, septic shock, and bowel ischemia. Another important test is PCT: it is known that its values are significantly correlated with intestinal necrotic damage, degree and extension of tissue damage, and mortality. Furthermore, there are different studies highlighting a potential role for interleukin-6 (IL-6) in the diagnostic workup of AA: it seems that its use, in combination with serum lactate, could be useful in simultaneously establishing both the severity of sepsis and the prognosis of AA. In the case of a female patient of childbearing age presenting with rectal prolapse, it could be advisable to consider the dosage of β-HCG to exclude pregnancy."
+  },
+  {
+   "t": "h3",
+   "pl": "5.B – Jakie badania obrazowe są właściwe u pacjenta z podejrzeniem powikłanego wypadania odbytnicy?",
+   "en": "- 5.B - in patients with a suspected complicated rectal prolapse, which are the appropriate imaging investigations?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u stabilnych hemodynamicznie pacjentów z nieodprowadzalnym lub zadzierzgniętym wypadaniem odbytnicy sugerujemy pilną TK jamy brzusznej i miednicy z kontrastem, jeśli jest dostępna i nie opóźnia właściwego leczenia, by wykryć ewentualne powikłania i ocenić obecność raka jelita grubego (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In hemodynamically stable patients with irreducible or strangulated rectal prolapse, we suggest to perform an urgent contrast enhanced abdomino-pelvic CT-scan, whenever available and without delaying appropriate treatment, to detect possible associated complications and to assess the presence of a colorectal cancer (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u niestabilnych hemodynamicznie pacjentów z nieodprowadzalnym lub zadzierzgniętym wypadaniem odbytnicy sugerujemy, by nie opóźniać właściwego i szybkiego leczenia w celu wykonania badań obrazowych (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In hemodynamically unstable patients with irreducible or strangulated rectal prolapse, we suggest against delaying appropriate and timely management to perform imaging investigations (weak recommendation based on low quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "Po ocenie stanu hemodynamicznego należy wykonać TK jamy brzusznej i miednicy z kontrastem, by ocenić możliwe stany towarzyszące powikłanemu wypadaniu odbytnicy, takie jak ostra niedrożność jelit, cechy perforacji i zapalenia otrzewnej, wypadanie innych narządów miednicy (macicy, pochwy i/lub pęcherza, esicy, jelita cienkiego), oraz wykluczyć nowotwór jelita grubego. Nagłe wypadnięcie odbytnicy może być pierwszym objawem raka jelita grubego, co pokazuje kilka opisów przypadków; dlatego wielu autorów sugeruje, by u pacjentów z wypadaniem odbytnicy wykonać badanie endoskopowe okrężnicy i odbytnicy. Akyuz i wsp. postawili hipotezę, że grupa wiekowa, w której wypadanie odbytnicy występuje najczęściej, zmiana rytmu wypróżnień, przewlekłe zaparcia i podrażnienie błony śluzowej związane z tą chorobą mogą zwiększać częstość raka odbytnicy u tych pacjentów, i wnioskowali, że nie należy pomijać endoskopowych badań przesiewowych w tej grupie. Ciekawe retrospektywne badanie Rashida i wsp. porównało dane 70 kolejnych pacjentów leczonych z powodu wypadania odbytnicy i 350 pacjentów w podobnym wieku leczonych z innych powodów w szpitalu rejonowym przez 16 lat, ze średnią obserwacją 4,4 ± 2,7 roku. Częstość raka odbytnicy i esicy wynosiła 5,7% u pacjentów z wypadaniem odbytnicy wobec tylko 1,4% w grupie kontrolnej. Pacjenci z wypadaniem odbytnicy mieli więc 4,2-krotnie większe ryzyko względne raka jelita grubego (95% przedział ufności 1,1 do 16,0; p < 0,02), a autorzy wnioskowali, że rutynowe badanie przesiewowe pacjentów z objawowym wypadaniem odbytnicy sigmoidoskopią giętką może być właściwe.",
+   "en": "After assessing patient’s hemodynamic status, a contrast enhanced abdomino-pelvic CT scan should be performed to investigate potential conditions associated with complicated RP, such as acute bowel obstruction, signs of perforation and peritonitis, prolapse of other pelvic organs (uterus, vagina and/or bladder, sigmoid colon, small bowel), and to rule out the presence of colorectal malignancy. A sudden RP could be the first clinical manifestation of a colon cancer, as demonstrated by several case reports; therefore, multiple authors suggest that patients with rectal prolapse should have endoscopic examination of the colon and rectum. Akyuz et al. hypothesized that the age group in which RP is most commonly seen, the change in bowel habits, the chronic constipation, and mucosal irritation related to this disease, could be the factors that increase the incidence of rectum cancer in patients with RP and concluded that endoscopic screening should not be overlooked in this specific population. An interesting retrospective study from Rashid et al. compared data from 70 consecutive patients treated for RP and 350 patients of similar age treated for other conditions at a community hospital during a period of 16 years with an average follow-up of 4.4 ± 2.7 years. They reported a rectosigmoid cancer prevalence of 5.7% among patients with RP compared to a prevalence of only 1.4% in the control group. Thus, patients with RP exhibited a relative risk for colorectal cancer increased by 4.2-fold (95% confidence interval, 1.1 to 16.0, p < 0.02) and the authors concluded that a routinely screening of patients with symptomatic RP by use of flexible sigmoidoscopy may be appropriate."
+  },
+  {
+   "t": "p",
+   "pl": "Wynik TK może kierować wyborem między leczeniem zachowawczym a operacją oraz najlepszego dostępu operacyjnego (kroczowy vs brzuszny), zmniejszając ryzyko pozostawienia nierozpoznanego i nieleczonego powikłania. Z drugiej strony TK może nie być szybko dostępna w każdej placówce, a szybkie leczenie zadzierzgniętego wypadania odbytnicy jest niezwykle ważne. Dlatego decyzja o TK powinna zależeć od stanu klinicznego i dostępnych zasobów i nie powinna opóźniać właściwego leczenia powikłanego wypadania odbytnicy.",
+   "en": "The findings of the CT scan can guide the choice between NOM and surgery and of the best surgical approach (perineal vs. abdominal), thus reducing the risk of leaving a possible complication undetected and untreated. On the other hand, CT scan may not be promptly available in every facility, and a timely management of strangulated rectal prolapse is of utmost importance. For these reasons, the decision whether to perform a CT scan should be made based on patient clinical condition and on the available resources and should not delay the appropriate management of complicated rectal prolapse."
+  },
+  {
+   "t": "h3",
+   "pl": "5.C – Jaka jest rola leczenia zachowawczego powikłanego wypadania odbytnicy?",
+   "en": "- 5.C - in patients with complicated rectal prolapse, what which is the role of non-operative management?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z uwięźniętym wypadaniem odbytnicy bez cech niedokrwienia lub perforacji sugerujemy próbę leczenia zachowawczego i delikatnego ręcznego odprowadzenia w płytkiej sedacji lub znieczuleniu (zalecenie słabe, dowody umiarkowanej jakości, 2B).",
+   "en": "In patients with incarcerated rectal prolapse without signs of ischemia or perforation, we suggest to attempt conservative measures and gentle manual reduction under mild sedation or anesthesia (weak recommendation based on moderate quality evidence, 2B)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u niestabilnych hemodynamicznie pacjentów z powikłanym wypadaniem odbytnicy sugerujemy, by nie opóźniać leczenia operacyjnego próbą leczenia zachowawczego (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In hemodynamically unstable patients with complicated rectal prolapse, we suggest against delaying surgical management to attempt a conservative management (weak recommendation based on low quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "Leczenie zachowawcze (NOM) uwięźniętego wypadania odbytnicy ma na celu:",
+   "en": "Non-operative management (NOM) in incarcerated RP aims the following:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "zmniejszenie obrzęku;",
+    "umożliwienie ręcznego odprowadzenia;",
+    "zaplanowanie ostatecznej operacji w trybie planowym, w optymalnym stanie pacjenta."
+   ],
+   "en": [
+    "Reduce the edema;",
+    "Allow manual reduction;",
+    "Plan an elective definitive surgery in optimal patient’s conditions."
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "W nieodprowadzalnym wypadaniu bez cech niedokrwienia delikatne manipulacje i odprowadzenie w pozycji Trendelenburga, w dożylnej sedacji i analgezji, to próba odroczenia operacji do trybu planowego. Należy dołożyć wszelkich starań, by ręcznie odprowadzić uwięźnięte wypadnięcie, co pozwala uniknąć powikłań, takich jak zadzierzgnięcie, owrzodzenie, krwawienie i perforacja. Leczenie zachowawcze nie jest wskazane przy zadzierzgniętym wypadaniu z cechami zgorzeli lub perforacji ani u pacjenta niestabilnego hemodynamicznie.",
+   "en": "For irreducible RP without signs of ischemia, gentle manipulation and reduction with patient in Trendelenburg position and under intravenous sedation and analgesia is an attempt of deferring surgery to an elective setting. Every effort should be made to manually reduce an incarcerated RP in order to avoid complications such as strangulation, ulceration, bleeding, and perforation. NOM is not indicated in case of strangulated RP with signs of gangrene or perforation and in a hemodynamically unstable patient."
+  },
+  {
+   "t": "p",
+   "pl": "W piśmiennictwie opisano następujące techniki leczenia zachowawczego:",
+   "en": "The techniques for NOM described in literature are as follows:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "podśluzówkowe wstrzyknięcia adrenaliny;",
+    "miejscowe posypanie cukrem kryształem. To najczęściej stosowana technika, bo jest prosta i dostępna – zmniejsza obrzęk i ułatwia ręczne odprowadzenie; jej uzasadnieniem jest wytworzenie środowiska hiperosmolarnego, które przyciąga cząsteczki wody i zmniejsza obrzęk wypadniętego jelita. Niestety ogólna skuteczność tej techniki jest mała.",
+    "miejscowe przyłożenie hipertonicznych roztworów cukrów – 50% glukozy lub 70% mannitolu – bezpośrednio na błonę śluzową odbytnicy na gazikach; działa na tej samej zasadzie co cukier lub sól.",
+    "podśluzówkowe wstrzyknięcie hialuronidazy – endoglukozydazy depolimeryzującej kwas hialuronowy, co rozkłada macierz zewnątrzkomórkową. Pozwala to płynowi zgromadzonemu w trzeciej przestrzeni odpłynąć przez mikroskopijne przestrzenie powstałe w przedziale zewnątrzkomórkowym, zmniejszając obrzęk.",
+    "elastyczny opatrunek uciskowy – opaska elastyczna, która stałym zwiększonym uciskiem wyciska płyn obrzękowy z wypadniętego jelita. Takie opaski są często dostępne na blokach operacyjnych do zabiegów ortopedycznych."
+   ],
+   "en": [
+    "The submucosal adrenaline injections;",
+    "The topical application of granulated sugar [224]. Topical application of sugar is the most used technique because it is an easy and accessible technique to reduce edema and facilitate manual reduction of RP; the rationale behind this technique is the creation of ­ an hyperosmolar environment that attracts water molecules, thus reducing the edema of the prolapsed bowel. Unfortunately, the overall efficacy of this technique is low.",
+    "The topical application of hypertonic solutions of sugar consisting of 50% dextrose or 70% mannitol directly to the rectal mucosa by gauzes; it is based on the same mechanism of the application of sugar or salt.",
+    "The submucosal infiltration of hyaluronidase [225], which is an endoglucosidase that acts by depolymerizing hyaluronic acid causing a decomposition of the extracellular matrix. This mechanism allows the fluid collected in the third space to drain through the microscopic spaces created in the extracellular compartment thereby decreasing edema.",
+    "The elastic compression wrap [226]; this technique consists in an elastic compression band that uses increased continuous pressure to force the edema fluid out of the prolapse. This type of elastic band is often stored in operating rooms for use in orthopedic procedures and is easily accessible."
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Wszystkie techniki leczenia zachowawczego należy stosować w pozycji Trendelenburga, po podaniu leków przeciwbólowych lub w płytkiej sedacji i znieczuleniu.",
+   "en": "All the NOM technique should be performed with the patient in Trendelenburg position and after administration of analgesia or under mild sedation and anesthesia."
+  },
+  {
+   "t": "p",
+   "pl": "Odsetek niepowodzeń leczenia zachowawczego uwięźniętego wypadania odbytnicy opisywany w piśmiennictwie jest duży, dlatego leczenie zachowawcze nie powinno opóźniać operacji. Gdy leczenie zachowawcze zawiedzie, a ręczne odprowadzenie się nie uda, należy operować, by uniknąć niedokrwienia i perforacji.",
+   "en": "The failure rate of NOM reported in the literature for incarcerated RP is high, and therefore, NOM should not delay surgical treatment. Surgery should be performed when NOM fails and manual reduction is not successful, to avoid ischemia and perforation."
+  },
+  {
+   "t": "h3",
+   "pl": "5.D – Jakie są wskazania do leczenia operacyjnego powikłanego wypadania odbytnicy i kiedy operować?",
+   "en": "- 5.D - in patients with complicated rectal prolapse, what are the indications for surgical treatment and what is the appropriate timing for surgery?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z powikłanym wypadaniem odbytnicy i objawami wstrząsu lub zgorzelą/perforacją wypadniętego jelita zalecamy natychmiastowe leczenie operacyjne (zalecenie silne, dowody wysokiej jakości, 1A).",
+   "en": "In patients with complicated rectal prolapse and signs of shock or gangrene/perforation of prolapsed bowel, we recommend immediate surgical treatment (strong recommendation based on high quality evidence, 1A)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z powikłanym wypadaniem odbytnicy i krwawieniem, ostrą niedrożnością jelit lub niepowodzeniem leczenia zachowawczego sugerujemy pilne leczenie operacyjne (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with complicated rectal prolapse and bleeding, acute bowel obstruction or failure of non-operative management, we suggest urgent surgical treatment (weak recommendation based on low quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "Natychmiastową operację rezerwuje się dla pacjentów z uwięźniętym wypadaniem odbytnicy powikłanym zgorzelą, perforacją lub objawami wstrząsu. Pilna operacja jest wskazana u pacjentów z uwięźniętym wypadaniem z owrzodzeniem, krwawieniem lub ostrą niedrożnością jelit oraz po niepowodzeniu leczenia zachowawczego.",
+   "en": "Immediate surgical intervention is reserved for those patients who present with incarcerated RP complicated by gangrene, perforation, or signs of shock. An urgent surgical intervention is indicated for patients with incarcerated RP associated with ulceration, bleeding, or acute bowel obstruction and failure of NOM."
+  },
+  {
+   "t": "p",
+   "pl": "Brak w piśmiennictwie dowodów wysokiej jakości co do właściwego czasu operacji po niepowodzeniu leczenia zachowawczego. Liczne opisy przypadków pokazują istotny odsetek niepowodzeń leczenia zachowawczego, z opóźnieniem operacji od 4 h do 7 dni od początku objawów. Dowody nie wystarczają jednak do konkretnych zaleceń co do czasu operacji, z wyjątkiem przypadków jawnej zgorzeli/perforacji/wstrząsu, w których operacji nie należy opóźniać.",
+   "en": "There is no high-quality evidence in literature regarding the correct timing for surgical intervention after NOM failure. Again, multiple case reports highlight the relevant rate of NOM failure, delaying the surgical treatment from 4 h to 7 days from onset of symptoms. The evidence though is not sufficient to make specific recommendations on surgical timing, except for cases with overt gangrene/perforation/shock where surgery should not be delayed."
+  },
+  {
+   "t": "h3",
+   "pl": "5.E – Jakie postępowanie operacyjne jest właściwe w powikłanym wypadaniu odbytnicy?",
+   "en": "- 5.E - in patients with complicated rectal prolapse, what is the appropriate surgical approach?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z powikłanym wypadaniem odbytnicy bez objawów zapalenia otrzewnej lub niestabilności hemodynamicznej sugerujemy, by wybór między zabiegiem brzusznym a kroczowym zależał od cech konkretnego pacjenta oraz umiejętności i doświadczenia chirurga (zalecenie słabe, dowody umiarkowanej jakości, 2B).",
+   "en": "In patients with complicated rectal prolapse and no signs of peritonitis or hemodynamic instability, we suggest to base the decision between abdominal and perineal procedures on the specific patient’s characteristics and on surgeon’s skills and expertise (weak recommendation based on moderate quality evidence, 2B)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u stabilnych hemodynamicznie pacjentów z powikłanym wypadaniem odbytnicy, przy dostępie brzusznym, sugerujemy, by wybór między operacją otwartą a laparoskopową zależał od cech pacjenta oraz umiejętności i doświadczenia chirurga (zalecenie słabe, dowody bardzo niskiej jakości, 2D).",
+   "en": "In hemodynamically stable patients with complicated rectal prolapse, in case of abdominal approach, we suggest to base the decision between open or laparoscopic surgery on patient’s characteristics and on surgeon’s skills and expertise (weak recommendation based on very low-quality evidence, 2D)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z powikłanym wypadaniem odbytnicy i objawami zapalenia otrzewnej sugerujemy dostęp brzuszny (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with complicated rectal prolapse and signs of peritonitis, we suggest an abdominal approach (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z powikłanym wypadaniem odbytnicy i niestabilnością hemodynamiczną zalecamy otwarty dostęp brzuszny (zalecenie silne, dowody niskiej jakości, 1C).",
+   "en": "In patients with complicated rectal prolapse and hemodynamic instability, we recommend an abdominal open approach (strong recommendation based on low-quality evidence, 1C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z powikłanym wypadaniem odbytnicy poddawanych resekcji sugerujemy, by wybór między pierwotnym zespoleniem (z wyłonieniem stomii protekcyjnej lub bez) a kolostomią końcową zależał od stanu klinicznego i indywidualnego ryzyka nieszczelności zespolenia (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with complicated rectal prolapse undergoing resectional surgery, we suggest to base the decision between primary anastomosis, with or without diverting ostomy, and terminal colostomy on the patient’s clinical condition and on the individual risk of anastomotic leakage (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "Ostateczne leczenie wypadania odbytnicy jest operacyjne; w piśmiennictwie opisano wiele zabiegów, z których każdy ma zalety i wady. W trybie planowym naprawę można wykonać przez odbyt (dostęp kroczowy) albo przez jamę brzuszną; nasilenie objawów, sprawność i preferencje pacjenta to ważne czynniki przy wyborze dostępu. Dotychczas nie udowodniono przewagi żadnej techniki, a techniki dzieli się według dostępu na kroczowe i brzuszne. Techniki kroczowe:",
+   "en": "The definitive correction of RP is surgical and multiple operative procedures are described in literature, each with their own advantages and disadvantages. In the elective setting, rectal prolapse surgical repair can be performed either through the anus (perineal approach) or through the abdomen; severity of symptoms, patient’s fitness and preferences are important factors to take into account while choosing an approach for an individual patient. Up to now, there is no proven superior technique and the various techniques can be classified based on the approach in perineal or abdominal techniques. The perineal techniques are as follows:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "opasanie odbytu (operacja Thierscha)",
+    "resekcja błony śluzowej w postaci rękawa (operacja Delorme’a)",
+    "kroczowa resekcja odbytnicy i esicy (operacja Altemeiera)"
+   ],
+   "en": [
+    "Anal encirclement (Thiersch procedure)",
+    "Mucosal sleeve resection (Delorme’s procedure)",
+    "Perineal proctosigmoidectomy (Altemeier’s procedure)"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Zabiegi brzuszne można wykonać metodą otwartą lub laparoskopową/robotową; są to:",
+   "en": "The abdominal procedures can be performed via either an open or laparoscopic/robotic approach and are follows:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "rektopeksja szwami;",
+    "rektopeksja z siatką:",
+    "rektopeksja z tylnym umocowaniem i przednią pętlą z siatki (operacja Ripsteina)",
+    "rektopeksja z tylnym umocowaniem i tylną pętlą z siatki (operacja Wellsa)",
+    "rektopeksja z umocowaniem brzusznym (przednim) i podwójną przednio-boczną pętlą z siatki oraz zmodyfikowana rektopeksja brzuszna (operacja Orra-Loygue’a)",
+    "resekcja z rektopeksją, z siatką lub bez."
+   ],
+   "en": [
+    "Suture rectopexy;",
+    "Mesh rectopexy:",
+    "Rectopexy with posterior fixation and anterior mesh sling (Ripstein’s procedure)",
+    "Rectopexy with posterior fixation and posterior mesh sling (Wells’ procedure)",
+    "Rectopexy with ventral fixation and double anterolateral mesh sling and modified ventral rectopexy (Orr-Loygue’s procedure)",
+    "Resection rectopexy with or without mesh."
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Dyskusja o optymalnym dostępie trwa. Dotychczas w piśmiennictwie nie ma zgody, czy dostęp brzuszny jest lepszy od kroczowego, czy odwrotnie. W praktyce, w trybie planowym i pilnym, wybór techniki zależy od:",
+   "en": "The debate about the optimal approach continues. To date, there is no agreement in literature whether the abdominal approach is better than the perineal one, or vice-versa. In clinical practice, in elective or emergency setting, the choice of surgical technique depends on the following:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "wieku pacjenta i ryzyka operacyjnego;",
+    "współistniejących objawów czynnościowych (w tym nietrzymania stolca lub zaparć);",
+    "znajomości danej techniki przez chirurga."
+   ],
+   "en": [
+    "The patient's age and surgical risk;",
+    "Coexisting functional symptoms (including incontinence or constipation);",
+    "Surgeon’s familiarity with a particular surgical approach."
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Według naszej wiedzy brak dowodów wysokiej jakości co do najlepszego dostępu w trybie pilnym; dostępne dane pochodzą tylko z badań w trybie planowym.",
+   "en": "To our knowledge, there is no high-quality evidence regarding the best surgical approach in an emergency setting; the available data derives only from studies performed in the elective setting."
+  },
+  {
+   "t": "p",
+   "pl": "Badanie PROSPER Senapatiego i wsp. miało zakończyć tę dyskusję, porównując różne zabiegi w trybie planowym. Zrekrutowano 293 pacjentów i przydzielono ich losowo do dostępu brzusznego lub kroczowego. Odsetki nawrotów były duże, ale nie różniły się istotnie w żadnym porównaniu. Autorzy wnioskowali, że w żadnym z porównań randomizowanych nie stwierdzono istotnych różnic, choć po wszystkich zabiegach jakość życia znacznie się poprawiła w stosunku do stanu wyjściowego.",
+   "en": "The PROSPER study, carried out by Senapati et al., was aimed to put an end to the debate by comparing the different procedures in the elective setting. Two hundred ninety-three patients were recruited and randomized between abdominal and perineal surgical approaches. Recurrence rates were high, but not significantly different in any comparison. The authors concluded that no significant differences were seen in any of the randomized comparisons, although substantial improvements from baseline in quality of life were noted following all procedures."
+  },
+  {
+   "t": "p",
+   "pl": "Badanie PROSPER powstało po ankiecie internetowej. Po jego publikacji przeprowadzono kolejną ankietę („Life after PROSPER”), by ocenić, czy w praktyce coś się zmieniło w leczeniu pacjentów z wypadaniem odbytnicy. Co ciekawe, zmniejszyła się liczba chirurgów preferujących dostęp kroczowy (18,3% vs 36,5%), choć stosowanie zabiegu kroczowego u osób starszych lub w złym stanie się nie zmieniło (38,5% vs 37,9%). Ankieta pokazała, że leczenie operacyjne zewnętrznego wypadania odbytnicy się zmieniło i więcej chirurgów preferuje laparoskopowy dostęp brzuszny.",
+   "en": "The PROSPER study was conceived after an online survey. After its publication, a further online survey (“Life after PROSPER” study) was conducted to assess if in clinical practice something was changed in the management of patients affected by RP. Interestingly, the numbers of surgeons favoring a perineal approach decreased (18.3% vs 36.5%) although the use of a perineal procedure in elderly or unfit patients was unchanged (38.5% vs 37.9%). The survey showed that the surgical management of external RP had changed and more surgeons favored a laparoscopic abdominal approach."
+  },
+  {
+   "t": "p",
+   "pl": "Przegląd systematyczny Cochrane z 2015 r. przeanalizował 15 badań z randomizacją (łącznie 1007 pacjentów), by ocenić optymalne leczenie operacyjne pełnościennego wypadania odbytnicy: wykazał brak dowodów wysokiej jakości, małe liczebności badań i ich słabości metodologiczne. Autorzy wnioskowali, że nie da się wskazać klinicznie istotnych różnic między alternatywnymi operacjami, i podkreślili ograniczoną przydatność przeglądu do kierowania praktyką.",
+   "en": "A 2015 Cochrane systematic review analyzed 15 RCTs for a total of 1007 patients, to assess the optimum surgical treatment for full-thickness RP: this study showed a lack of high-quality evidences together with the small sample size of the included trials and their methodological weaknesses. The authors concluded declaring the impossibility to identify clinically important differences between the alternative surgical operations and highlighting the limit of their review for guiding practice."
+  },
+  {
+   "t": "p",
+   "pl": "W 2017 r. Emile i wsp. przeprowadzili przegląd systematyczny wyników kroczowych zabiegów resekcyjnych – operacji Altemeiera (AP), Delorme’a (DP) i kroczowej resekcji wypadnięcia staplerem (PSR) – w leczeniu całkowitego wypadania odbytnicy. Stwierdzili po nich stosunkowo dużą częstość nawrotów, ale akceptowalnie mały odsetek powikłań, a z powodu znacznej heterogeniczności badań nie można było wykazać przewagi żadnego zabiegu.",
+   "en": "In 2017, Emile et al. carried out a systematic review aimed to assess the outcomes of the perineal resectional procedures, including Altemeier procedure (AP), Delorme procedure (DP), and perineal stapled prolapse resection (PSR), for the treatment of complete RP. They found that perineal resectional procedures were followed by a relatively high incidence of recurrence, yet an acceptably low complication rate, and the authors conclude that the superiority of any procedure cannot be reached due to the significant heterogeneity of the studies."
+  },
+  {
+   "t": "p",
+   "pl": "Inną niedawno zaproponowaną opcją jest podejście łączone (kroczowa resekcja esicy wspomagana laparoskopowo z zespoleniem okrężniczo-odbytowym); Al-Ameen i wsp. opisali tę technikę w opisie przypadku i podkreślili rolę laparoskopii w operacji Altemeiera przy zadzierzgniętym wypadaniu: laparoskopia pozwala właściwie ocenić długość esicy, odpowiednio zmobilizować okrężnicę i zapewnić wycięcie całego nadmiarowego jelita. Wnioskowali, że podejście to może zmniejszyć odsetek nawrotów i potrzebę kolejnych operacji.",
+   "en": "Another recently proposed option is a combined approach (laparoscopic-assisted perineal sigmoid resection with colo-anal anastomosis); Al-Ameen et al. Described this technique in a case report and highlighted the role of laparoscopy in Altemeier’s procedure for strangulated prolapse: laparoscopy allows an appropriate assessment of sigmoid length, a proper colonic mobilization, and assures that all redundant bowel is excised. They concluded that this approach could therefore reduce recurrence rate and need of further surgical interventions."
+  },
+  {
+   "t": "p",
+   "pl": "Jedyne dane o leczeniu operacyjnym powikłanego całkowitego wypadania odbytnicy w trybie pilnym można wyciągnąć z serii przypadków. Każdy dostęp ma zalety i wady, które trzeba uwzględnić:",
+   "en": "The only data concerning the surgical management of complicated, complete RP in emergency setting can be extrapolated from case series. Every approach has advantages and disadvantages that should be taken into account:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "W trybie pilnym zabiegi kroczowe można wykonać w znieczuleniu podpajęczynówkowym; wiążą się z mniejszą chorobowością i śmiertelnością okołooperacyjną (w tym rzadszym uszkodzeniem splotów nerwowych i związanymi z tym zaburzeniami seksualnymi), ale z częstszymi nawrotami niż zabiegi brzuszne; wymagają też szczególnych umiejętności i doświadczenia. Dlatego dostęp kroczowy może być wykonalną opcją u osób starszych lub w złym stanie ogólnym, jeśli dostępne są odpowiednie umiejętności i doświadczenie.",
+    "Dostęp brzuszny ma tę zaletę, że pozwala wejść do jamy otrzewnej, dlatego jest najlepszym wyborem u pacjentów z towarzyszącym zapaleniem otrzewnej. Operacja Hartmanna może być opcją u pacjentów z nietrzymaniem stolca i objawami sepsy; ponadto mogą ją bezpiecznie wykonywać chirurdzy ogólni dyżurni."
+   ],
+   "en": [
+    "In emergency setting, perineal procedures can be performed under spinal anesthesia and are associated with lower operative morbidity and mortality (included a lower rate of damage to nerve plexus and of related sexual dysfunctions) but with higher recurrence rates than abdominal procedures; furthermore, perineal procedures require a specific set of skills and expertise. For these reasons, the perineal approach could be a feasible option for elderly or medically unfit patients when appropriate skills and expertise are available.",
+    "Abdominal approaches have the benefit of entering the abdominal cavity, thus are the best choice in case of patients with associated peritonitis [238, 242]. Hartmann’s procedure can be an option in case of patients with rectal incontinence and in patients with signs of sepsis; moreover, Hartmann’s procedure can be safely performed by emergency general surgeons."
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Trzeba pamiętać, że przy zespoleniu okrężniczo-odbytniczym lub okrężniczo-odbytowym wyłonienie pętlowej kolostomii lub ileostomii protekcyjnej może być opcją przy zwiększonym ryzyku nieszczelności zespolenia, zwłaszcza w trybie pilnym. W niektórych przypadkach alternatywą, potencjalnie bezpieczniejszą, może być kolostomia końcowa.",
+   "en": "It is important to remember that when a colo-rectal or colo-anal anastomosis is performed, the creation of a diverting loop colostomy or ileostomy can be an option in case of increased risk of anastomotic leakage, especially in the emergency setting. In some cases, an end colostomy could be an alternative, and potentially safer, option."
+  },
+  {
+   "t": "h3",
+   "pl": "5.F – Jakie leczenie farmakologiczne (antybiotyki, leczenie bólu, inne) jest właściwe w powikłanym wypadaniu odbytnicy?",
+   "en": "- 5.F - in patients with complicated anorectal prolapse, which is the appropriate pharmacological regimen (antibiotics, pain-control, others)?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z zadzierzgniętym wypadaniem odbytnicy sugerujemy empiryczną antybiotykoterapię z powodu ryzyka translokacji bakterii z jelita; schemat powinien zależeć od stanu klinicznego, indywidualnego ryzyka zakażenia drobnoustrojami wielolekoopornymi i lokalnej epidemiologii oporności (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with strangulated rectal prolapse, we suggest to administer empiric antimicrobial therapy because of the risk of intestinal bacterial translocation; the appropriate regimen should be based on the clinical condition of the patients, the individual risk for MDRO, and the local resistance epidemiology (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "Według wytycznych WSES dotyczących zakażeń wewnątrzbrzusznych rozważne stosowanie antybiotyków jest integralną częścią dobrej praktyki klinicznej. Takie podejście zmniejsza ryzyko selekcji patogenów opornych. U pacjentów w stanie krytycznym antybiotykoterapię należy rozpocząć jak najszybciej. Aby zapewnić u nich szybkie i skuteczne podanie antybiotyków, zawsze trzeba uwzględnić stan patofizjologiczny pacjenta i właściwości farmakokinetyczne stosowanych leków. W niepowikłanych zakażeniach wewnątrzbrzusznych, gdy źródło zakażenia usunięto ostatecznie, antybiotykoterapia pooperacyjna nie jest potrzebna. W powikłanych zakażeniach wewnątrzbrzusznych po właściwej kontroli źródła zawsze zaleca się krótki kurs antybiotyku (**3–5 dni**). Pacjenci z utrzymującymi się objawami zapalenia otrzewnej lub choroby ogólnoustrojowej (trwającym zakażeniem) po 5–7 dniach antybiotykoterapii wymagają diagnostyki. Wybór empirycznego schematu w zakażeniach wewnątrzbrzusznych powinien zależeć od stanu klinicznego, indywidualnego ryzyka zakażenia patogenami opornymi i lokalnej epidemiologii oporności. Schemat dostosowuje się do posiewów śródoperacyjnych, które pozwalają rozszerzyć leczenie, gdy początkowy wybór był zbyt wąski, lub przeprowadzić deeskalację, gdy schemat empiryczny był zbyt szeroki. Gdy w posiewach zidentyfikuje się drobnoustrój, zawsze należy wykonać i podać antybiogram, by kierować antybiotykoterapią.",
+   "en": "According to WSES guidelines for management of intra-abdominal infections (IAI), judicious use of antimicrobials is an integral part of good clinical practice. This approach minimizes the risks associated with the selection of resistant pathogens. In critically ill patients, antimicrobial therapy should be started as soon as possible. In these patients to ensure timely and effective administration of antibiotics, always consider the pathophysiological status of the patient as well as the pharmacokinetic properties of the employed antibiotics. In patients with uncomplicated IAI, where the source of infection is treated definitively, post-operative antibiotic therapy is not necessary. In patients with complicated IAI undergoing an adequate source-control procedure, a short course of antibiotic therapy (3–5 days) is always recommended. Patients who have ongoing signs of peritonitis or systemic illness (ongoing infection) beyond 5 to 7 days of antibiotic treatment, warrant a diagnostic investigation. The choice of empiric antibiotic regimens in patients with IAI should be based on the clinical condition of the patients, the individual risk for infection by resistant pathogens, and the local resistance epidemiology. The regimen will be adapted to intra-operative cultures that allow expansion of the antimicrobial regimen if the initial choice is too narrow and to perform a de-escalation if the empirical regimen is too broad. When a microorganism is identified in clinical cultures, antimicrobial susceptibility testing should always be performed and reported to guide antibiotic therapy."
+  },
+  {
+   "t": "p",
+   "pl": "W powikłanym wypadaniu odbytnicy zadzierzgnięcie lub niedrożność jelit zwiększają ryzyko translokacji bakterii, dlatego sugeruje się empiryczną antybiotykoterapię. Po skutecznym leczeniu zachowawczym uwięźniętego wypadania, bez objawów zakażenia uogólnionego, nie ma wskazań do antybiotykoterapii. Przy niepowodzeniu leczenia zachowawczego i operacji antybiotykoterapię należy ocenić ponownie po operacji, by na podstawie wyników śródoperacyjnych zdecydować o jej kontynuacji, zakończeniu, rozszerzeniu lub deeskalacji. Pacjenci mogą też zgłaszać się z wypadaniem odbytnicy i zapaleniem otrzewnej lub sepsą/wstrząsem septycznym: wtedy właściwa i szybka antybiotykoterapia jest niezwykle ważna. Pełne omówienie antybiotykoterapii w zakażeniach wewnątrzbrzusznych – zob. wytyczne WSES.",
+   "en": "In the specific setting of complicated RP, the presence of strangulation or intestinal obstruction increases the risk of bacterial translocation and therefore an empiric antimicrobial therapy is suggested. After proper conservative management of incarcerated RP, there is no indication for antibiotic therapy, in absence of signs of systemic infection. In case of NOM failure and surgical treatment of RP, the antimicrobial therapy should be re-evaluated after surgery to decide, based on the intra-operative findings, whether it should be continued, discontinued, implemented, or de-escalated. Patients can also present with RP and peritonitis or sepsis/septic shock: in these cases, a proper and timely antimicrobial therapy is of utmost importance. For a throughout discussion of antimicrobial therapy in patients with IAI, we refer to WSES guidelines for management of intra-abdominal infections."
+  }
+ ],
+ "keyPoints": [
+  "Wypadanie odbytnicy (pełnościenne, typ III): ok. 2,5/100 000, 1% osób > 65 lat, kobiety : mężczyźni 9 : 1. Okrężne fałdy – w odróżnieniu od promienistych guzków krwawniczych.",
+  "Badania: morfologia, kreatynina, CRP, PCT, mleczany (2C); u kobiet w wieku rozrodczym β-hCG. TK z kontrastem u stabilnych, jeśli nie opóźnia leczenia (2C).",
+  "Uwięźnięte bez niedokrwienia/perforacji → próba odprowadzenia w sedacji, w **pozycji Trendelenburga** (2B): cukier, 50% glukoza lub 70% mannitol, hialuronidaza, opaska elastyczna, adrenalina podśluzówkowo.",
+  "**Wstrząs, zgorzel lub perforacja → natychmiastowa operacja (1A)**; krwawienie, niedrożność lub nieudane odprowadzenie → pilna operacja (2C).",
+  "Dostęp kroczowy (Altemeier, Delorme, Thiersch) – mniej powikłań, więcej nawrotów, dobry u starszych; brzuszny – przy zapaleniu otrzewnej (2C); niestabilność → **otwarty brzuszny (1C)**.",
+  "Zadzierzgnięcie → empiryczny antybiotyk (translokacja bakterii, 2C); po skutecznym odprowadzeniu bez objawów zakażenia – bez antybiotyku."
+ ],
+ "practice": [
+  "Starsza pani z dużą, bolesną, „okrężną” masą wystającą z odbytu: oceń kolor błony śluzowej (sina/czarna = niedokrwienie) i stan hemodynamiczny.",
+  "Bez cech niedokrwienia: ułóż w pozycji Trendelenburga, podaj leki przeciwbólowe/sedację, posyp śluzówkę cukrem lub przyłóż gaziki z 50% glukozą, potem delikatnie odprowadzaj.",
+  "Po udanym odprowadzeniu zaplanuj planową operację i endoskopię jelita grubego (zwiększone ryzyko raka).",
+  "Nie trać czasu na kolejne próby odprowadzenia u chorego niestabilnego – sala operacyjna."
+ ],
+ "safety": [
+  "Leczenie zachowawcze jest przeciwwskazane przy zgorzeli, perforacji i niestabilności hemodynamicznej.",
+  "Odsetek niepowodzeń leczenia zachowawczego jest duży – nie może ono opóźniać operacji.",
+  "Przy pierwotnym zespoleniu w trybie pilnym rozważ stomię protekcyjną lub kolostomię końcową, jeśli ryzyko nieszczelności jest duże."
+ ],
+ "quiz": [
+  {
+   "q": "Kobieta, 81 lat, od 6 h nieodprowadzalne wypadanie odbytnicy; śluzówka różowa, obrzęknięta, stabilna krążeniowo. Co sugerują wytyczne jako pierwszy krok?",
+   "options": [
+    "Natychmiastową operację Altemeiera",
+    "Próbę odprowadzenia w sedacji i pozycji Trendelenburga",
+    "Laparoskopową rektopeksję w trybie pilnym",
+    "Operację Hartmanna w trybie pilnym"
+   ],
+   "correct": 1,
+   "explain": "Przy uwięźnięciu bez cech niedokrwienia lub perforacji sugeruje się leczenie zachowawcze i delikatne ręczne odprowadzenie w płytkiej sedacji/znieczuleniu (2B), w pozycji Trendelenburga."
+  },
+  {
+   "q": "Na czym polega działanie posypania wypadniętej odbytnicy cukrem?",
+   "options": [
+    "Rozkłada kwas hialuronowy w macierzy",
+    "Kurczy naczynia podśluzówkowe",
+    "Wytwarza środowisko hiperosmolarne",
+    "Działa przeciwbakteryjnie na beztlenowce"
+   ],
+   "correct": 2,
+   "explain": "Cukier tworzy środowisko hiperosmolarne, które przyciąga wodę i zmniejsza obrzęk; rozkład kwasu hialuronowego to mechanizm hialuronidazy."
+  },
+  {
+   "q": "Chory z zadzierzgniętym wypadaniem odbytnicy jest we wstrząsie, z cechami zapalenia otrzewnej. Jaki dostęp operacyjny zalecają wytyczne?",
+   "options": [
+    "Kroczowy – operacja Altemeiera",
+    "Kroczowy – operacja Delorme’a",
+    "Laparoskopowy brzuszny z rektopeksją",
+    "Otwarty dostęp brzuszny"
+   ],
+   "correct": 3,
+   "explain": "Przy niestabilności hemodynamicznej zaleca się otwarty dostęp brzuszny (1C); zapalenie otrzewnej również przemawia za dostępem brzusznym (2C)."
+  },
+  {
+   "q": "Jakie było ryzyko względne raka jelita grubego u chorych z wypadaniem odbytnicy w badaniu Rashida i wsp.?",
+   "options": [
+    "1,4-krotnie większe",
+    "2,25-krotnie większe",
+    "4,2-krotnie większe",
+    "9-krotnie większe"
+   ],
+   "correct": 2,
+   "explain": "Rak odbytnicy i esicy u 5,7% chorych z wypadaniem vs 1,4% w grupie kontrolnej; RR 4,2 (95% CI 1,1–16,0)."
+  },
+  {
+   "q": "Co wykazało badanie PROSPER (293 chorych) porównujące dostęp brzuszny i kroczowy w planowym leczeniu wypadania odbytnicy?",
+   "options": [
+    "Mniej nawrotów po dostępie kroczowym",
+    "Brak istotnych różnic w porównaniach",
+    "Mniej nawrotów po dostępie brzusznym",
+    "Większą śmiertelność po dostępie brzusznym"
+   ],
+   "correct": 1,
+   "explain": "Nawroty były częste, ale nie różniły się istotnie w żadnym porównaniu; jakość życia poprawiała się po wszystkich zabiegach."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Wypadanie odbytnicy vs wypadnięte guzki krwawnicze – różnica w wyglądzie?",
+   "back": "Wypadanie odbytnicy – koncentryczne (okrężne) fałdy pełnej grubości ściany; guzki – promieniste uwypuklenie odrębnych poduszek odbytu."
+  },
+  {
+   "front": "Metody zachowawczego odprowadzenia uwięźniętego wypadania odbytnicy?",
+   "back": "Pozycja Trendelenburga + analgezja/sedacja; cukier, 50% glukoza lub 70% mannitol, hialuronidaza podśluzówkowo, opaska elastyczna, adrenalina podśluzówkowo."
+  },
+  {
+   "front": "Powikłane wypadanie odbytnicy – kiedy natychmiastowa, a kiedy pilna operacja?",
+   "back": "Natychmiast: wstrząs, zgorzel, perforacja (1A). Pilnie: krwawienie, owrzodzenie, niedrożność, nieudane leczenie zachowawcze (2C)."
+  },
+  {
+   "front": "Techniki kroczowe leczenia wypadania odbytnicy?",
+   "back": "Thiersch (opasanie odbytu), Delorme (resekcja śluzówki jak rękaw), Altemeier (kroczowa resekcja odbytnicy i esicy). Mniej powikłań, więcej nawrotów."
+  },
+  {
+   "front": "Wypadanie odbytnicy – dostęp brzuszny czy kroczowy w stanie nagłym?",
+   "back": "Bez zapalenia otrzewnej i niestabilności – wg chorego i doświadczenia chirurga (2B). Zapalenie otrzewnej → brzuszny (2C). Niestabilność → otwarty brzuszny (1C)."
+  },
+  {
+   "front": "Wypadanie odbytnicy – epidemiologia?",
+   "back": "≈ 2,5/100 000; 1% osób > 65 lat; kobiety : mężczyźni 9 : 1."
+  }
+ ],
+ "gloss": {
+  "RP": "Wypadanie odbytnicy (ang. rectal prolapse).",
+  "PROSPER": "Badanie z randomizacją porównujące operacje wypadania odbytnicy (Senapati i wsp.).",
+  "IL-6": "Interleukina 6 – cytokina prozapalna.",
+  "hCG": "Gonadotropina kosmówkowa – test ciążowy.",
+  "AP": "Operacja Altemeiera (ang. Altemeier procedure).",
+  "DP": "Operacja Delorme’a (ang. Delorme procedure).",
+  "PSR": "Kroczowa resekcja wypadnięcia staplerem (ang. perineal stapled prolapse resection)."
+ }
+}

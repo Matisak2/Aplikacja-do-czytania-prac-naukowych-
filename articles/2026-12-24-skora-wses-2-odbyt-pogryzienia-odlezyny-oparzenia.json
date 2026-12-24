@@ -1,0 +1,622 @@
+{
+ "id": "2026-12-24-skora-wses-2-odbyt-pogryzienia-odlezyny-oparzenia",
+ "date": "2026-12-24",
+ "kind": "podstawy",
+ "domain": "zakazne",
+ "extra": "odbyt-skora",
+ "minutes": 11,
+ "minutesFull": 11,
+ "long": false,
+ "lek": true,
+ "title": "Zakażenia skóry i tkanek miękkich – ścieżki WSES 2022, cz. 2/4: ropnie przy odbycie, pogryzienia, odleżyny, oparzenia",
+ "titleOrig": "WSES/GAIS/WSIS/SIS-E/AAST global clinical pathways for patients with skin and soft tissue infections (Perianal and perirectal abscesses, Infections developing in damaged skin)",
+ "why": "Pogryzienie przez psa lub kota, zakażona odleżyna, oparzenie – to sytuacje z każdego dyżuru i POZ. Ta część mówi, **kiedy dać antybiotyk po pogryzieniu** (i jakich leków unikać przy _Pasteurella_), czy zszywać ranę, jak leczyć chorobę kociego pazura, a także jak leczyć ropnie okołoodbytowe i kiedy je obrazować.",
+ "scope": {
+  "full": true,
+  "text": "Część 2 z 4 pełnego tłumaczenia (bez bibliografii): ropnie okołoodbytowe i okołoodbytnicze (rozpoznanie, leczenie, antybiotyki) oraz zakażenia w uszkodzonej skórze: pogryzienia, odleżyny, oparzenia."
+ },
+ "readerNotes": [
+  "**To nie są wytyczne GRADE:** autorzy przeprowadzili przegląd **niesystematyczny** i podają „ścieżki kliniczne” bez siły zaleceń i jakości dowodów – to opinia ekspertów oparta na piśmiennictwie.",
+  "**Dawki** podano dokładnie jak w oryginale, dla dorosłych z prawidłową czynnością nerek. Wybór leku w Polsce warto sprawdzić z „Rekomendacjami postępowania w pozaszpitalnych zakażeniach” (NPOA) i lokalną epidemiologią – MRSA pozaszpitalny jest u nas rzadszy niż w USA.",
+  "**Wspólne schematy dla uszkodzonej skóry:** w oryginale lista antybiotyków stoi po części o oparzeniach, ale zawiera uwagę o _Pasteurella multocida_ – dotyczy więc wszystkich zakażeń uszkodzonej skóry (także pogryzień).",
+  "**Dawki cyprofloksacyny różnią się w oryginale:** doustnie 500 mg co 8 h (ropnie okołoodbytowe) albo co 12 h (uszkodzona skóra), dożylnie 400 mg co 8 h albo **200 mg co 8 h** – ta ostatnia dawka wygląda na błąd (typowo 400 mg co 8–12 h).",
+  "**Pogryzienie a wścieklizna:** artykuł nie omawia profilaktyki wścieklizny – w Polsce decyzję o szczepieniu podejmuje lekarz (często w porozumieniu z punktem szczepień/Sanepidem) zależnie od zwierzęcia i okoliczności.",
+  "**Tężec:** autorzy przypominają tylko o aktualnej dawce przypominającej; w Polsce postępowanie poekspozycyjne (szczepionka ± immunoglobulina) zależy od rany i historii szczepień."
+ ],
+ "source": {
+  "authors": "Massimo Sartelli, Federico Coccolini, Yoram Kluger, Ervis Agastra, Fikri M. Abu-Zidan, Ashraf El Sayed Abbas, Luca Ansaloni, Abdulrashid Kayode Adesunkanmi, Goran Augustin, Miklosh Bala, Oussama Baraket, Walter L. Biffl, Marco Ceresoli, Elisabetta Cerutti, Osvaldo Chiara, Enrico Cicuttin, Massimo Chiarugi, Raul Coimbra, Daniela Corsi, Francesco Cortese, Yunfeng Cui, Dimitris Damaskos, Nicola de’Angelis, Samir Delibegovic, Zaza Demetrashvili, Belinda De Simone, Stijn W. de Jonge, Stefano Di Bella, Salomone Di Saverio, Therese M. Duane, Paola Fugazzola, Joseph M. Galante, Wagih Ghnnam, George Gkiokas, Carlos Augusto Gomes, Ewen A. Griffiths, Timothy C. Hardcastle, Andreas Hecker, Torsten Herzog, Aleksandar Karamarkovic, Vladimir Khokha, Peter K. Kim, Jae Il Kim, Andrew W. Kirkpatrick, Victor Kong, Renol M. Koshy, Kenji Inaba, Arda Isik, Rao Ivatury, Francesco M. Labricciosa, Yeong Yeh Lee, Ari Leppäniemi, Andrey Litvin, Davide Luppi, Ronald V. Maier, Athanasios Marinis, Sanjay Marwah, Cristian Mesina, Ernest E. Moore, Frederick A. Moore, Ionut Negoi, Iyiade Olaoye, Carlos A. Ordoñez, Mouaqit Ouadii, Andrew B. Peitzman, Gennaro Perrone, Tadeja Pintar, Giuseppe Pipitone, Mauro Podda, Kemal Raşa, Julival Ribeiro, Gabriel Rodrigues, Ines Rubio-Perez, Ibrahima Sall, Norio Sato, Robert G. Sawyer, Vishal G. Shelat, Michael Sugrue, Antonio Tarasconi, Matti Tolonen, Bruno Viaggi, Andrea Celotti, Claudio Casella, Leonardo Pagani, Sameer Dhingra, Gian Luca Baiocchi, Fausto Catena",
+  "journal": "World Journal of Emergency Surgery",
+  "year": 2022,
+  "doi": "10.1186/s13017-022-00406-2",
+  "pmid": "35033131",
+  "pmcid": "PMC8761341",
+  "citation": "Sartelli M, Coccolini F, Kluger Y, et al. WSES/GAIS/WSIS/SIS-E/AAST global clinical pathways for patients with skin and soft tissue infections. World J Emerg Surg. 2022;17(1):3."
+ },
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Tłumaczenie na język polski (część 2 z 4); pominięte bibliografia i numery odnośników; schematy antybiotyków podano jako listy; dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Ropnie okołoodbytowe i okołoodbytnicze",
+   "en": "Perianal and perirectal abscesses"
+  },
+  {
+   "t": "p",
+   "pl": "Ropnie okołoodbytowe i okołoodbytnicze są zwykle dobrze odgraniczone i dobrze reagują na nacięcie i drenaż.",
+   "en": "Perianal and perirectal abscesses are typically well-circumscribed and respond to incision and drainage."
+  },
+  {
+   "t": "p",
+   "pl": "Złożone ropnie często wychodzą z okolicy krocza, okołoodbytowej lub okołoodbytniczej. Antybiotykoterapię należy stosować przy objawach zakażenia uogólnionego, u pacjentów z obniżoną odpornością, przy niepełnej kontroli źródła, przy dużym ropniu lub istotnym cellulitis. Należy rozważyć empiryczną antybiotykoterapię o szerokim spektrum, obejmującą bakterie Gram-dodatnie, Gram-ujemne i beztlenowe.",
+   "en": "Common sites of origin of complex abscesses may be perineal or perianal, perirectal. Antibiotic therapy should be used if systemic signs of infection are present, in immunocompromised patients, if source control is incomplete, or in cases of great abscess or with significant cellulitis. Empiric broad-spectrum antibiotic therapy with coverage of Gram-positive, Gram-negative, and anaerobic bacteria should be considered."
+  },
+  {
+   "t": "h3",
+   "pl": "Rozpoznanie",
+   "en": "Diagnosis"
+  },
+  {
+   "t": "p",
+   "pl": "U pacjentów z ropniami okołoodbytowymi i okołoodbytniczymi rozpoznanie opiera się często na ocenie klinicznej i badaniu w znieczuleniu. U niektórych pacjentów przydatne mogą być jednak badania obrazowe:",
+   "en": "In patients with perianal and perirectal abscesses, the diagnosis is often based on clinical assessment and examination under anaesthesia. However, in some patients several imaging techniques may be useful."
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "TK",
+    "EUS"
+   ],
+   "en": [
+    "CT",
+    "EUS"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Należy je dobierać do konkretnej sytuacji klinicznej oraz dostępnego sprzętu i zasobów.",
+   "en": "They should be evaluated according to the specific clinical scenario and the available technology and resources."
+  },
+  {
+   "t": "p",
+   "pl": "Badania radiologiczne zwykle nie są potrzebne do rozpoznania złożonego ropnia, ale bywają przydatne w szczególnych sytuacjach. Obrazowanie ropni okołoodbytowych i okołoodbytniczych może pomóc w przypadkach o nietypowym obrazie (np. ból w dolnej części pleców, silny ból odbytu bez szczeliny, zatrzymanie moczu), gdy badanie przedmiotowe sugeruje ropień nad dźwigaczem lub międzyzwieraczowy albo przy podejrzeniu okołoodbytowej choroby Leśniowskiego-Crohna lub źródła w okrężnicy.",
+   "en": "Radiological studies are not usually needed to diagnose a complex abscess but can be useful in some special situations. The use of imaging techniques in perianal and perirectal abscesses could be helpful in all those cases with an atypical presentation (e.g., lower back pain, severe anal pain in the absence of a fissure, urinary retention), when the physical examination suggests a supra-elevator or inter-sphincteric abscess or when there is suspicion of perianal Crohn’s disease or colonic source."
+  },
+  {
+   "t": "p",
+   "pl": "MR ma dużą wykrywalność ropni okolicy odbytu i odbytnicy, natomiast czułość i swoistość endosonografii odbytu (EUS) są przedmiotem dyskusji. Niektóre badania sugerują, że EUS jest dokładniejsza niż MR w wykrywaniu ropni i ocenie złożonych przetok, zwłaszcza przy podejrzeniu choroby Leśniowskiego-Crohna. Inne wskazują natomiast na bezsporną przewagę MR. Dostęp do pilnego MR jest jednak często ograniczony, a badanie trwa długo. Z kolei EUS wymaga szczególnych umiejętności, a jej wykonanie u przytomnego pacjenta w trybie pilnym prawie zawsze uniemożliwia silny ból odbytu. W tej sytuacji TK ma wiele zalet, np. krótki czas badania i powszechną dostępność. Głównym czynnikiem ograniczającym trafność TK jest trudność odróżnienia kanału przetoki od stanu zapalnego, bo tkanki mają bardzo podobne cechy.",
+   "en": "MRI has high detection rates for anorectal abscesses, while there is debate around the sensitivity and specificity of anal endosonography (EUS). Some studies suggest that EUS is more accurate than MRI in detecting abscesses and evaluating complex fistulas, especially when suspected of arising from underlying Crohn’s disease. In contrast, others report an undisputed superiority of MRI. However, access to emergency MRI is often limited, and it requires a long acquisition time. In contrast, EUS requires special skills, and its use in an awake patient in the emergency setting is almost always precluded by intense anal pain. In this scenario, CT scan offers multiple advantages, such as its short acquisition time and widespread availability. The main factor limiting CT’s accuracy is the difficulty to differentiate between a fistula tract and inflammation because the tissue characteristics are very similar."
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie",
+   "en": "Treatment"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "nacięcie i drenaż + u wybranych pacjentów antybiotykoterapia przez **5 dni**; można ją przedłużyć do 7–10 dni, jeśli po 5 dniach objawy nie ustępują.",
+    "w ropniach okołoodbytowych i okołoodbytniczych – identyfikacja ewentualnego kanału przetoki i albo pierwotna fistulotomia, by zapobiec nawrotowi (tylko przy niskiej przetoce nieobejmującej zwieracza), albo założenie setonu drenującego z myślą o dalszym leczeniu. Zbyt rozległa fistulotomia może zagrozić trzymaniu stolca, a seton należy zakładać tylko wtedy, gdy kanał i ujścia są bardzo wyraźne, bo istnieje ryzyko wytworzenia fałszywego ujścia wewnętrznego i powikłania choroby."
+   ],
+   "en": [
+    "Incision and drainage + antibiotic therapy for 5 days in selected patients. You may extend therapy up to 7–10 days if lack of symptom resolution at 5 days.",
+    "In perianal and perirectal abscesses identification of eventual fistula tract, and either proceed with primary fistulotomy to prevent recurrence (only in cases of low fistula not involving the sphincter muscle) or place a draining seton for future consideration. Fistulotomy can risk continence if too extensive and placement of seton should only be performed if the tract and openings are very clear, as there is risk of creating a false internal orifice and complicating the condition."
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**Empiryczne schematy antybiotykoterapii (prawidłowa czynność nerek).**",
+   "en": "Empiric antibiotic regimens. Normal renal function"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Docelowe patogeny: Gram-dodatnie i Gram-ujemne"
+   ],
+   "en": [
+    "Target Pathogen: Gram-positive and Gram-negative"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**Leczenie ambulatoryjne lub kontynuacja doustna:**",
+   "en": "Outpatient therapy or step-down"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "amoksycylina z kwasem klawulanowym 1 g co 8 h"
+   ],
+   "en": [
+    "Amoxicillin/clavulanate 1 g every 8 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "albo u pacjentów z alergią na beta-laktamy:",
+   "en": "- In patients with beta-lactam allergy"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "cyprofloksacyna 500 mg co 8 h + metronidazol 500 mg co 8 h"
+   ],
+   "en": [
+    "Ciprofloxacin 500 mg every 8 h + Metronidazole 500 mg every 8 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "U pacjentów z ryzykiem CA-MRSA lub nieodpowiadających na leczenie pierwszego rzutu dodaj jeden z antybiotyków doustnych:",
+   "en": "- In patients at risk for CA-MRSA or who do not respond to first-line therapy add one of following oral antibiotics"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "minocyklina 100 mg co 12 h",
+    "trimetoprim z sulfametoksazolem 160/800–320/1600 mg co 12 h",
+    "doksycyklina 100 mg co 12 h"
+   ],
+   "en": [
+    "Minocycline 100 mg every 12 h",
+    "Trimethoprim and sulfamethoxazole 160/800–320/1600 mg every 12 h",
+    "Doxycycline 100 mg every 12 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**Leczenie szpitalne** – jeden z antybiotyków dożylnych:",
+   "en": "Inpatient therapy"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "ceftriakson 2 g co 24 h + metronidazol 500 mg co 8 h",
+    "cefotaksym 2 g co 8 h + metronidazol 500 mg co 8 h",
+    "piperacylina z tazobaktamem 4,5 g co 6 h"
+   ],
+   "en": [
+    "Ceftriaxone 2 g every 24 h + Metronidazole 500 mg every 8 h",
+    "Cefotaxime 2 g every 8 h + Metronidazole 500 mg every 8 h",
+    "Piperacillin/tazobactam 4,5 g every 6 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "albo u pacjentów z alergią na beta-laktamy:",
+   "en": "- In patients with beta-lactam allergy"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "cyprofloksacyna 400 mg co 8 h + metronidazol 500 mg co 8 h"
+   ],
+   "en": [
+    "Ciprofloxacin 400 mg every 8 h + Metronidazole 500 mg every 8 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "U pacjentów z ryzykiem CA-MRSA lub nieodpowiadających na leczenie pierwszego rzutu dodaj jeden z antybiotyków dożylnych:",
+   "en": "- In patients at risk for CA-MRSA or who do not respond to first-line therapy add one of following intravenous antibiotics"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "wankomycyna – dawka nasycająca 25–30 mg/kg, potem 15–20 mg/kg/dawkę co 12 h",
+    "linezolid 600 mg co 12 h"
+   ],
+   "en": [
+    "Vancomycin 25–30 mg/kg loading dose then 15–20 mg/kg/dose every 12 h",
+    "Linezolid 600 mg every 12 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Posiew nie jest zasadniczo zalecany do identyfikacji drobnoustroju w ropniu okołoodbytowym lub okołoodbytniczym. Jednak u pacjentów z immunosupresją lub neutropenią, w ciężkich postaciach z uogólnionymi objawami zapalenia lub przy braku odpowiedzi na leczenie pierwszego rzutu może pomóc zidentyfikować drobnoustrój i ustalić leczenie celowane.",
+   "en": "Culture is not recommended as principle for identifying the causative bacteria in perianal or perirectal abscess. However, in immunosuppressed patients or those with neutropenia or in severe forms associated with systemic signs of inflammation or that do not respond to first-line therapy, it may be helpful to identify the causative bacteria and define a targeted therapy."
+  },
+  {
+   "t": "h",
+   "pl": "Zakażenia rozwijające się w uszkodzonej skórze",
+   "en": "Infections developing in damaged skin"
+  },
+  {
+   "t": "p",
+   "pl": "Zakażenia rozwijające się w uszkodzonej skórze to niejednorodna grupa obejmująca rany po pogryzieniu (przez zwierzęta i ludzi), odleżyny i rany oparzeniowe.",
+   "en": "Infections developing in damaged skin are a heterogeneous group including bite wounds (animal and human bites), pressure ulcers and burn wounds."
+  },
+  {
+   "t": "h3",
+   "pl": "Rany po pogryzieniu (przez zwierzęta i ludzi)",
+   "en": "Bite wounds (animal and human bites)"
+  },
+  {
+   "t": "p",
+   "pl": "Po ugryzieniu przez człowieka drobnoustroje to zwykle _Streptococcus_ spp., _S. aureus_, _Peptostreptococcus_ spp., _Fusobacterium_ spp. i _Eikenella_ spp.",
+   "en": "Human bite microbiology generally includes Streptococcus spp, S. aureus, Peptostreptococcus spp, Fusobacterium spp and Eikinella spp."
+  },
+  {
+   "t": "p",
+   "pl": "Po ugryzieniu przez psa drobnoustroje to zwykle _Pasteurella canis_, _Pasteurella multocida_, _Bacteroides_ spp., _Fusobacterium_ spp., _Capnocytophaga canimorsus_ i _S. aureus_.",
+   "en": "Dog bite microbiology generally includes Pasteurella canis, Pasteurella multocida, Bacteroides spp, Fusobacterium spp, Capnocytophaga canimorsus and S. aureus."
+  },
+  {
+   "t": "p",
+   "pl": "Po ugryzieniu przez kota drobnoustroje to zwykle _Pasteurella_ spp., _Capnocytophaga_ spp., _Bartonella henselae_ (chorobę kociego pazura należy leczyć azytromycyną **500 mg 1. dnia, potem 250 mg/d przez kolejne 4 dni**), _S. aureus_, _Bacteroides_ spp. i _Fusobacterium_ spp.",
+   "en": "Cat bite microbiology generally includes Pasteurella spp, Capnocytophaga spp, Bartonella henselae (Cat-scratch diseases should be treated with azithromycin 500 mg day 1, 250 mg/day for the next 4 days), S. aureus, Bacteroides spp and Fusobacterium spp."
+  },
+  {
+   "t": "p",
+   "pl": "Źle leczone zakażenia te mogą przejść w bardziej powikłane SSTI.",
+   "en": "If managed incorrectly, these infections can develop into more complicated SSTIs."
+  },
+  {
+   "t": "p",
+   "pl": "**Leczenie:**",
+   "en": "Treatment"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "przepłukanie rany i opracowanie tkanek martwiczych",
+    "zasadniczo nie zaleca się antybiotykowej profilaktyki – zaleca się ją u wybranych pacjentów",
+    "antybiotykoterapia u wybranych pacjentów przez **5 dni**; można ją przedłużyć do 7–10 dni, jeśli po 5 dniach objawy nie ustępują",
+    "profilaktyka tężca w ranach po pogryzieniu"
+   ],
+   "en": [
+    "Irrigation of the wound and debridement of necrotic tissue",
+    "Antibiotic prophylaxis as principle is not recommended. It is recommended in selected patients.",
+    "Antibiotic therapy in selected patients for 5 days. You may extend therapy up to 7–10 days if lack of symptom resolution at 5 days.",
+    "Tetanus prophylaxis in bite wounds"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Przepłukanie rany i opracowanie tkanek martwiczych to najważniejsze czynniki zapobiegania zakażeniu – mogą istotnie zmniejszyć częstość inwazyjnego zakażenia rany. Pierwotne zamknięcie rany nie jest zalecane, z wyjątkiem ran twarzy, które należy leczyć obfitym płukaniem, ostrożnym opracowaniem i wyprzedzającą antybiotykoterapią.",
+   "en": "Irrigation of the wound and debridement of necrotic tissue are the most important factors in preventing infection and can substantially decrease the incidence of invasive wound infection. Primary wound closure is not recommended for wounds, with the exception of those to the face, which should be managed with copious irrigation, cautious debridement, and pre-emptive antibiotics."
+  },
+  {
+   "t": "p",
+   "pl": "Obszerne metaanalizy Medeirosa i wsp. w bazie Cochrane nie wykazały podstaw do twierdzenia, że antybiotyki profilaktyczne zmniejszają częstość zakażeń, poza wybranymi przypadkami. Mimo słabych dowodów rany umiarkowane i ciężkie, ze zmiażdżeniem, z obrzękiem (wcześniejszym lub późniejszym), na dłoniach lub w pobliżu kości albo stawu oraz u osób z upośledzoną odpornością powinny otrzymać **3–5 dni** antybiotykoterapii.",
+   "en": "The comprehensive meta-analyses of Medeiros et al. in the Cochrane Database demonstrated no evidential basis for reducing the infection rate by prophylactic antibiotics, except for selected cases. Despite the poor state of the evidence wounds that are moderate to severe, have associated crush injury, have associated edema (either preexisting or subsequent), that are on the hands or in proximity to a bone or a joint, or that are in compromised hosts should receive 3–5 days of antibiotic therapy."
+  },
+  {
+   "t": "p",
+   "pl": "Gdy pojawią się objawy zakażenia uogólnionego lub ciężkie cellulitis, potrzebny jest antybiotyk o szerokim spektrum, działający na drobnoustroje tlenowe i beztlenowe.",
+   "en": "A broad-spectrum antibiotic effective against aerobic and anaerobic organisms is required, if systemic signs of infection or severe cellulitis arise."
+  },
+  {
+   "t": "p",
+   "pl": "Ugryzienia przez człowieka, które przerwały skórę i spowodowały krwawienie, mogą teoretycznie przenieść wirusowe zapalenie wątroby typu B, C i HIV. Pacjent po ugryzieniu zawsze powinien potwierdzić aktualne szczepienie przypominające przeciw tężcowi.",
+   "en": "Human bites that have broken the skin and drawn blood can theoretically transmit hepatitis B, C, and HIV. A patient who has sustained a bite should always confirm that their tetanus booster is up to date."
+  },
+  {
+   "t": "h3",
+   "pl": "Odleżyny",
+   "en": "Pressure ulcers"
+  },
+  {
+   "t": "p",
+   "pl": "Odleżyny, nazywane też owrzodzeniami odleżynowymi i urazami ciśnieniowymi, to ograniczone obszary martwicy tkanek, które powstają, gdy tkanki miękkie są długo uciskane między wyniosłością kostną a powierzchnią zewnętrzną. Stanowią ważny problem u ciężko chorych, osób starszych i osób z urazem rdzenia kręgowego i są jednym z najczęstszych rodzajów ran złożonych.",
+   "en": "Pressure ulcers, also known as bedsores, decubitus ulcers and pressure injuries, are localized areas of tissue necrosis developing when soft tissue is compressed between a bony prominence and an external surface for a prolonged period of time. They are an important problem in critically ill patients, older adults, and in persons with spinal cord injury and are one of the most common types of complex wound."
+  },
+  {
+   "t": "p",
+   "pl": "Odleżyny mogą stanowić idealne środowisko do kolonizacji drobnoustrojami. Dotyczy to zwłaszcza odleżyn szczególnie narażonych na skażenie bakteriami Gram-ujemnymi i Gram-dodatnimi z kału. Wszystkie rany mogą jednak być skolonizowane przez drobnoustroje bez działań niepożądanych.",
+   "en": "Pressure ulcers can offer an ideal environment for microbial colonization. This is especially true for those pressure ulcers that may be particularly exposed to Gram-negative and Gram-positive bacterial contamination from fecal material. However, all wounds can be colonized by micro‐organisms without leading to adverse events."
+  },
+  {
+   "t": "p",
+   "pl": "Standardowa opieka nad dorosłymi z odleżynami obejmuje właściwe zapobieganie i leczenie.",
+   "en": "Standard care for adults with pressure ulcers includes a correct prevention and management."
+  },
+  {
+   "t": "p",
+   "pl": "Zapobieganie odleżynom polega na ograniczaniu czynników ryzyka u danego pacjenta i skupia się przede wszystkim na skracaniu epizodów przedłużonego ucisku – przez odpowiednie podkładki w punktach ucisku lub częstą zmianę pozycji pacjenta.",
+   "en": "Prevention of pressure ulcer formation is directed at alleviating the risk factors for the individual patient, and is primarily focused on minimizing episodes of prolonged pressure either by placing appropriate padding at pressure points or by frequent patient repositioning."
+  },
+  {
+   "t": "p",
+   "pl": "W leczeniu odleżyn konieczne są opracowanie martwych tkanek i biofilmu oraz drenaż ropni. Gdy martwiczej tkanki jest dużo, pierwsze opracowanie na sali operacyjnej pozwala na bardziej ostateczny zabieg. Kolejne opracowania łatwiej wtedy wykonywać przy łóżku.",
+   "en": "Debridement of devitalized tissue and biofilm and abscess drainage are necessary in the treatment of pressure ulcers. In cases where there is a significant amount of necrotic tissue, performing the initial debridement in the operating room allows for a more definitive procedure. Subsequent debridements are then more easily managed at the bedside."
+  },
+  {
+   "t": "p",
+   "pl": "Opatrunki należy dobierać do rodzaju leczonej rany. Żaden opatrunek nie okazał się lepszy od innych, a wybór powinien zależeć od rodzaju rany.",
+   "en": "Dressings should be chosen depending on the wound being treated. None of the dressings has been shown to have any superiority, and the choice of dressing should depend on the type of wound being treated."
+  },
+  {
+   "t": "p",
+   "pl": "Każda otwarta odleżyna jest powierzchownie skażona florą środowiskową. Ważne jest jednak, by zapobiegać dodatkowemu skażeniu, jeśli rana leży w pobliżu strumienia kału, jak odleżyny okolicy kulszowej lub krzyżowej. Antybiotyki ogólnoustrojowe należy podawać tylko przy klinicznych objawach zakażenia.",
+   "en": "Any open pressure ulcer is superficially contaminated with environmental flora. However, it is important to prevent added contamination if the wound is near the fecal stream as in ischial or sacral pressure ulcers. Systemic antibiotics should be administered only when there is clinical evidence of infection."
+  },
+  {
+   "t": "p",
+   "pl": "**Leczenie:**",
+   "en": "Treatment"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "zapobieganie przez urządzenia redystrybuujące ucisk, np. materace lub poduszki z pianki wysokiej klasy (albo oba), oraz częstą zmianę pozycji pacjenta",
+    "opracowanie martwych tkanek i biofilmu oraz drenaż ropni",
+    "właściwy dobór opatrunków i leków miejscowych",
+    "rutynowe stosowanie antybiotyków ogólnoustrojowych nie jest obecnie zalecane w leczeniu niezakażonych odleżyn. Antybiotyki ogólnoustrojowe należy podawać tylko przy uogólnionych objawach zapalenia (ciężkie zakażenie), szerzącym się cellulitis (głębokie zakażenie skóry) lub zapaleniu kości pod odleżyną",
+    "optymalizacja stanu ogólnego i odżywienia pacjenta"
+   ],
+   "en": [
+    "Prevention by pressure redistribution devices such as high‐specification foam mattresses or cushions, or both and by frequent patient repositioning",
+    "Debridement of devitalized tissue and biofilm and abscess drainage",
+    "Appropriate selection of dressings and topical agents",
+    "Routine use of systemic antibiotics is not currently recommended for the treatment of uninfected pressure ulcers. Systemic antibiotics should be administered only when there are systemic signs of inflammation (serious infection), spreading cellulitis (deep skin infection) or underlying osteomyelitis.",
+    "Medical and nutritional patient optimization"
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Rany oparzeniowe",
+   "en": "Burn wounds"
+  },
+  {
+   "t": "p",
+   "pl": "Oparzenia to jeden z najczęstszych i najbardziej wyniszczających rodzajów urazów. Pacjenci z ciężkim urazem termicznym wymagają natychmiastowej specjalistycznej opieki, by zminimalizować chorobowość i śmiertelność.",
+   "en": "Burns are one of the most common and devastating forms of trauma. Patients with serious thermal injury require immediate specialized care in order to minimize morbidity and mortality."
+  },
+  {
+   "t": "p",
+   "pl": "Choć więcej pacjentów z oparzeniami umiera z powodu zapalenia płuc niż zakażenia rany oparzeniowej, zakażenie rany pozostaje ważnym powikłaniem infekcyjnym w tej populacji. Leczenie ran oparzeniowych zawsze było trudnym problemem medycznym, a do miejscowego leczenia stosowano wiele różnych metod. Wczesne wycięcie i przeszczep to najważniejsza operacja w czasie hospitalizacji pacjenta. Wczesne opracowanie oparzenia ma kluczowe znaczenie dla przeżycia i wyników leczenia. Strupy i pęcherze należy jak najszybciej wyciąć i/lub otworzyć, by przerwać kaskadę zapalną powodującą wtórne uszkodzenie. Ważnym krokiem w zapobieganiu i leczeniu zakażeń ran oparzeniowych jest stosowanie opatrunków i miejscowych środków przeciwdrobnoustrojowych, które działają na biofilm i zapobiegają zakażeniu rany. Dobór i stosowanie opatrunków i leków miejscowych zależy od charakteru i rozległości oparzenia. Miejscowe leczenie rany oparzeniowej ma chronić jej powierzchnię, utrzymywać wilgotne środowisko, wspierać gojenie i ograniczać pogłębianie się rany, przy jak najmniejszym dyskomforcie dla pacjenta. Miejscowe środki przeciwdrobnoustrojowe należy stosować razem z właściwą podstawową pielęgnacją rany.",
+   "en": "Although more patients with burns die of pneumonia than of burn wound infection, burn wound infection remains an important infectious complication in burn population. Treatment of burn wounds has always been a difficult medical problem and many different methods have been used to treat such injuries, locally. Early excision and grafting of the burn, is the most important operation during the patients' hospital course. Early burn debridement is vital to the overall survivability and outcome of burn patients. Eschars and blisters need to be excised and/or opened as soon as possible to cease the inflammatory cascade causing secondary damage. An important step of prevention and treatment of burn wound infections is application of dressings and topic antimicrobial agent, which act on biofilms and prevent the wound infection. The selection and application of burn wound dressings and topical agents depends on the nature and extent of the burn wound. Local burn wound care aims to protect the wound surface, maintain a moist environment, promote burn wound healing, limiting burn wound progression while minimizing discomfort for the patient. Topical antimicrobial agents should be used in conjunction with appropriate basic wound care."
+  },
+  {
+   "t": "p",
+   "pl": "Wyzwania kliniczne w leczeniu ostrych urazów termicznych obejmują równoważenie wielu czynników wpływających na gojenie, by zmniejszyć ryzyko zakażenia, czas do zamknięcia rany i całkowity czas do powrotu sprawności. Leczenie ran oparzeniowych rozwijało się przez dziesięciolecia dzięki badaniom klinicznym i przedklinicznym. Dokonano znacznego postępu w opiece – m.in. w monitorowaniu gojenia, opracowaniu nowych przeszczepów i sposobów pokrycia rany, kontroli zapalenia i optymalizacji żywienia.",
+   "en": "The various clinical challenges in treating acute thermal injuries include balancing the many factors that affect wound healing to reduce the risk of infection, the time to wound closure, and the overall time to functional recovery. The treatment of burn wounds has evolved over several decades through clinical and preclinical research. Significant advancements have been made in patient care, including tracking wound healing, developing novel graft and coverage options, controlling inflammation and optimizing dietary needs."
+  },
+  {
+   "t": "p",
+   "pl": "**Leczenie:**",
+   "en": "Treatment"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "wczesne rozpoczęcie opatrunków i skutecznego miejscowego leczenia przeciwdrobnoustrojowego",
+    "codzienna ocena ran przez wykwalifikowanego chirurga lub specjalistę leczenia ran",
+    "wczesne wycięcie wszystkich oparzeń pełnej grubości i głębokich oparzeń niepełnej grubości",
+    "antybiotyk ogólnoustrojowy przy zakażonych ranach",
+    "przeszczepy i inne sposoby pokrycia rany"
+   ],
+   "en": [
+    "Early initiation of dressings and effective topical antimicrobial therapy",
+    "Daily inspection of the wounds by a qualified surgeon or wound care expert",
+    "Early excision of all full thickness and deep partial thickness burns",
+    "Systemic antibiotic for infected wounds",
+    "Graft and coverage options"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**Empiryczne schematy antybiotykoterapii (prawidłowa czynność nerek)** – w oryginale podane po części o oparzeniach, dotyczą zakażeń uszkodzonej skóry (także pogryzień – zob. uwagę o _Pasteurella multocida_).",
+   "en": "Empiric antibiotic regimens. Normal renal function"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Docelowe patogeny: Gram-dodatnie i Gram-ujemne"
+   ],
+   "en": [
+    "Target Pathogen: Gram-positive and Gram-negative"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**Leczenie ambulatoryjne lub kontynuacja doustna:**",
+   "en": "Outpatient therapy or step-down"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "amoksycylina z kwasem klawulanowym 1 g co 8 h"
+   ],
+   "en": [
+    "Amoxicillin/clavulanate 1 g every 8 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "albo u pacjentów z alergią na beta-laktamy:",
+   "en": "- In patients with beta-lactam allergy"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "cyprofloksacyna 500 mg co 12 h + metronidazol 500 mg co 8 h",
+    "cefalosporyny I generacji (np. cefaleksyna), penicyliny oporne na penicylinazę, makrolidy (np. erytromycyna) i klindamycyna słabo działają in vitro na _Pasteurella multocida_ i należy ich unikać w pogryzieniach przez zwierzęta."
+   ],
+   "en": [
+    "Ciprofloxacin 500 mg every 12 h + Metronidazole 500 mg every 8 h",
+    "First-generation cephalosporins, such as cephalexin, penicillinase-resistant penicillins, macrolides such as erythromycin, and clindamycin, all have poor in vitro activity against Pasteurella multocida and should be avoided in animal bites."
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "U pacjentów z ryzykiem CA-MRSA lub nieodpowiadających na leczenie pierwszego rzutu dodaj jeden z antybiotyków doustnych:",
+   "en": "- In patients at risk for CA-MRSA or who do not respond to first-line therapy add"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "minocyklina 100 mg co 12 h",
+    "trimetoprim z sulfametoksazolem 160/800–320/1600 mg co 12 h",
+    "doksycyklina 100 mg co 12 h"
+   ],
+   "en": [
+    "Minocycline 100 mg every 12 h",
+    "Trimethoprim and sulfamethoxazole 160/800–320/1600 mg every 12 h",
+    "Doxycycline 100 mg every 12 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**Leczenie szpitalne** – jeden z antybiotyków dożylnych:",
+   "en": "Inpatient therapy"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "ceftriakson 2 g co 24 h + metronidazol 500 mg co 8 h",
+    "cefotaksym 2 g co 8 h + metronidazol 500 mg co 8 h",
+    "piperacylina z tazobaktamem 4,5 g co 6 h"
+   ],
+   "en": [
+    "Ceftriaxone 2 g every 24 h + Metronidazole 500 mg every 8 h",
+    "Cefotaxime 2 g every 8 h + Metronidazole 500 mg every 8 h",
+    "Piperacillin/tazobactam 4,5 g every 6 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "albo u pacjentów z alergią na beta-laktamy:",
+   "en": "- In patients with beta-lactam allergy"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "cyprofloksacyna 200 mg co 8 h + metronidazol 500 mg co 8 h"
+   ],
+   "en": [
+    "Ciprofloxacin 200 mg every 8 h + Metronidazole 500 mg every 8 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "U pacjentów z ryzykiem CA-MRSA lub nieodpowiadających na leczenie pierwszego rzutu dodaj:",
+   "en": "- In patients at risk for CA-MRSA or who do not respond to first-line therapy add"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "wankomycyna – dawka nasycająca 25–30 mg/kg, potem 15–20 mg/kg/dawkę co 12 h",
+    "linezolid 600 mg co 12 h"
+   ],
+   "en": [
+    "Vancomycin 25–30 mg/kg loading dose then 15–20 mg/kg/dose every 12 h",
+    "Linezolid 600 mg every 12 h"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Ropnie okołoodbytowe: nacięcie i drenaż; antybiotyk przy objawach ogólnych, obniżonej odporności, niepełnej kontroli źródła, dużym ropniu lub cellulitis – spektrum Gram(+), Gram(−) i beztlenowce.",
+  "Obrazowanie (TK, EUS, MR) tylko przy nietypowym obrazie, podejrzeniu ropnia nad dźwigaczem/międzyzwieraczowego, choroby Leśniowskiego-Crohna; fistulotomia tylko przy niskiej przetoce bez zwieracza, inaczej seton.",
+  "Pogryzienia: **płukanie i opracowanie** to podstawa; rany nie zszywa się pierwotnie (wyjątek – twarz); profilaktyka antybiotykowa tylko u wybranych – **3–5 dni** przy ranach umiarkowanych/ciężkich, zmiażdżeniu, obrzęku, ręce, bliskości kości/stawu, upośledzonej odporności.",
+  "Pies: _Pasteurella_, _Capnocytophaga canimorsus_; kot: _Pasteurella_, _Bartonella henselae_ (choroba kociego pazura – azytromycyna 500 mg, potem 250 mg/d przez 4 dni).",
+  "Przy pogryzieniach przez zwierzęta **unikać** cefalosporyn I generacji (cefaleksyna), penicylin opornych na penicylinazę, erytromycyny i klindamycyny – słabo działają na _P. multocida_. Pierwszy wybór: amoksycylina z klawulanianem.",
+  "Odleżyny: odciążenie, opracowanie, opatrunki; antybiotyk ogólnie tylko przy objawach ogólnych, szerzącym się cellulitis lub zapaleniu kości. Oparzenia: wczesne wycięcie i przeszczep, miejscowe środki przeciwdrobnoustrojowe."
+ ],
+ "practice": [
+  "Ugryzienie psa w dłoń: obfite płukanie, opracowanie, bez szycia, amoksycylina z klawulanianem 3–5 dni, sprawdź szczepienie przeciw tężcowi.",
+  "Alergia na penicyliny po pogryzieniu przez zwierzę – nie wybieraj klindamycyny ani erytromycyny w monoterapii; ścieżka proponuje cyprofloksacynę z metronidazolem.",
+  "Ugryzienie człowieka z krwawieniem – pamiętaj o możliwym przeniesieniu HBV, HCV i HIV.",
+  "Zakażona odleżyna krzyżowa: duża martwica → pierwsze opracowanie na sali operacyjnej, potem przy łóżku; zabezpiecz ranę przed skażeniem kałem."
+ ],
+ "safety": [
+  "Rana po pogryzieniu na twarzy – można zszyć pierwotnie, ale po obfitym płukaniu, ostrożnym opracowaniu i z antybiotykiem.",
+  "U chorego z oparzeniem częściej przyczyną zgonu jest zapalenie płuc niż zakażenie rany – nie zapominaj o płucach.",
+  "EUS ropnia okołoodbytowego u przytomnego chorego jest zwykle niewykonalne z powodu bólu – w trybie pilnym praktyczniejsza jest TK."
+ ],
+ "quiz": [
+  {
+   "q": "Kobieta, 30 lat, ugryziona przez kota w grzbiet dłoni 3 h temu, rana kłuta, obrzęk. Co sugerują ścieżki WSES?",
+   "options": [
+    "Szycie rany i obserwacja bez antybiotyku",
+    "Płukanie, bez szycia, antybiotyk 3–5 dni",
+    "Cefaleksyna 500 mg co 6 h przez 10 dni",
+    "Klindamycyna doustnie i szycie pierwotne"
+   ],
+   "correct": 1,
+   "explain": "Płukanie i opracowanie to podstawa; ran poza twarzą nie zamyka się pierwotnie; rany na dłoni lub z obrzękiem powinny otrzymać 3–5 dni antybiotyku; cefaleksyna i klindamycyna słabo działają na Pasteurella."
+  },
+  {
+   "q": "Które antybiotyki słabo działają na _Pasteurella multocida_ i należy ich unikać w pogryzieniach przez zwierzęta?",
+   "options": [
+    "Amoksycylina z klawulanianem",
+    "Cefaleksyna i klindamycyna",
+    "Doksycyklina i kotrimoksazol",
+    "Ceftriakson z metronidazolem"
+   ],
+   "correct": 1,
+   "explain": "Cefalosporyny I generacji (cefaleksyna), penicyliny oporne na penicylinazę, makrolidy (erytromycyna) i klindamycyna słabo działają in vitro na P. multocida."
+  },
+  {
+   "q": "Jak leczyć chorobę kociego pazura wg ścieżek?",
+   "options": [
+    "Azytromycyna 500 mg 1. dnia, potem 250 mg przez 4 dni",
+    "Doksycyklina 100 mg co 12 h przez 14 dni",
+    "Amoksycylina 1 g co 8 h przez 7 dni",
+    "Ciprofloksacyna 500 mg co 12 h przez 5 dni"
+   ],
+   "correct": 0,
+   "explain": "Bartonella henselae – azytromycyna 500 mg pierwszego dnia, następnie 250 mg/d przez kolejne 4 dni."
+  },
+  {
+   "q": "Mężczyzna, 78 lat, odleżyna krzyżowa bez gorączki, bez szerzącego się zaczerwienienia, bez cech zapalenia kości. Co z antybiotykiem ogólnym?",
+   "options": [
+    "Amoksycylina z klawulanianem przez 7 dni",
+    "Ceftriakson z metronidazolem i.v.",
+    "Nie jest zalecany rutynowo",
+    "Wankomycyna i.v. do wygojenia"
+   ],
+   "correct": 2,
+   "explain": "Rutynowe antybiotyki ogólne nie są zalecane w niezakażonych odleżynach – tylko przy objawach ogólnych, szerzącym się cellulitis lub zapaleniu kości."
+  },
+  {
+   "q": "Kiedy wg ścieżek obrazowanie jest przydatne w ropniu okołoodbytowym?",
+   "options": [
+    "U każdego chorego przed nacięciem",
+    "Przy nietypowym obrazie, np. zatrzymaniu moczu",
+    "Tylko u chorych powyżej 65. roku życia",
+    "Tylko przy gorączce powyżej 39 °C"
+   ],
+   "correct": 1,
+   "explain": "Obrazowanie pomaga przy nietypowym obrazie (ból dolnej części pleców, silny ból odbytu bez szczeliny, zatrzymanie moczu), podejrzeniu ropnia nad dźwigaczem/międzyzwieraczowego, Crohna lub źródła w okrężnicy."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Pogryzienie – kiedy profilaktyka antybiotykowa (3–5 dni)?",
+   "back": "Rany umiarkowane/ciężkie, ze zmiażdżeniem, obrzękiem, na dłoniach, przy kości lub stawie, u osób z upośledzoną odpornością. Rutynowo – nie."
+  },
+  {
+   "front": "Drobnoustroje po ugryzieniu przez psa?",
+   "back": "Pasteurella canis, P. multocida, Bacteroides, Fusobacterium, Capnocytophaga canimorsus, S. aureus."
+  },
+  {
+   "front": "Drobnoustroje po ugryzieniu przez człowieka?",
+   "back": "Streptococcus, S. aureus, Peptostreptococcus, Fusobacterium, Eikenella; teoretycznie także HBV, HCV, HIV."
+  },
+  {
+   "front": "Pogryzienie przez zwierzę – których antybiotyków unikać?",
+   "back": "Cefalosporyny I generacji (cefaleksyna), penicyliny oporne na penicylinazę, erytromycyna, klindamycyna – słabe działanie na Pasteurella multocida."
+  },
+  {
+   "front": "Rana po pogryzieniu – szyć czy nie?",
+   "back": "Nie zamykać pierwotnie; wyjątek – twarz (obfite płukanie, ostrożne opracowanie, antybiotyk wyprzedzający)."
+  },
+  {
+   "front": "Ropień okołoodbytowy – schemat ambulatoryjny wg WSES 2022?",
+   "back": "Amoksycylina/klawulanian 1 g co 8 h; alergia: cyprofloksacyna 500 mg + metronidazol 500 mg co 8 h; ryzyko MRSA: + minocyklina/TMP-SMX/doksycyklina."
+  },
+  {
+   "front": "Odleżyna – kiedy antybiotyk ogólnie?",
+   "back": "Uogólnione objawy zapalenia, szerzące się cellulitis lub zapalenie kości pod odleżyną. Podstawa: odciążenie, opracowanie, opatrunki, odżywienie."
+  }
+ ],
+ "gloss": {
+  "EUS": "Endosonografia – tu USG przez odbyt.",
+  "TMP-SMX": "Trimetoprim z sulfametoksazolem (kotrimoksazol).",
+  "CA-MRSA": "MRSA pozaszpitalny (ang. community-acquired)."
+ }
+}

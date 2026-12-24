@@ -1,0 +1,364 @@
+{
+ "id": "2026-12-24-odbyt-wses-1-ropien",
+ "date": "2026-12-24",
+ "kind": "podstawy",
+ "domain": "chirurgia",
+ "extra": "odbyt-skora",
+ "minutes": 19,
+ "minutesFull": 19,
+ "long": false,
+ "lek": true,
+ "title": "Stany nagłe odbytu – wytyczne WSES-AAST 2021, cz. 1/7: ropień okołoodbytniczy",
+ "titleOrig": "Anorectal emergencies: WSES-AAST guidelines (Introduction, Methods, 1) Anorectal abscess)",
+ "why": "Ropień okołoodbytniczy to jeden z najczęstszych powodów, dla których dzwoni się po chirurga dyżurnego. Ta część mówi, **kiedy obrazować**, dlaczego zawsze sprawdzić **cukrzycę**, kiedy wystarczy drenaż ambulatoryjny, co zrobić z widoczną przetoką (fistulotomia czy seton) i **kiedy dać antybiotyk**. Plus wstęp i metody całych wytycznych – jak powstały i jak czytać siłę zaleceń.",
+ "scope": {
+  "full": true,
+  "text": "Część 1 z 7 pełnego tłumaczenia wytycznych WSES-AAST 2021 (bez bibliografii): wprowadzenie, uwagi o stosowaniu, metody i rozdział 1 – ropień okołoodbytniczy (1.A–1.F). Kolejne rozdziały – w częściach 2–7. Tabela 1 (zestawienie zaleceń) nie jest powtórzona – zawiera te same zalecenia co tekst."
+ },
+ "readerNotes": [
+  "**Jak czytać siłę zaleceń:** „zalecamy” = zalecenie silne (1), „sugerujemy” = słabe (2); litera to jakość danych – A wysoka, B umiarkowana, C niska, D bardzo niska.",
+  "**Wytyczne z 2021 r., dowody głównie niskiej jakości:** prawie wszystkie zalecenia to 2C – opinia ekspertów oparta na małych, często retrospektywnych badaniach. Traktuj je jako rozsądny standard, nie twardy dowód.",
+  "**Cukrzyca – zalecenie silne mimo niskiej jakości danych (1C):** autorzy kładą nacisk na wykrycie nierozpoznanej cukrzycy (glukoza, HbA1c, ketony w moczu). W Polsce w izbie przyjęć zwykle wystarczy glikemia; HbA1c można zlecić w trakcie pobytu lub przez POZ.",
+  "**Antybiotyk po drenażu:** metaanaliza pokazała mniej przetok (16% vs 24%), ale autorzy podkreślają, że dowody są słabe i nie określają leku ani czasu – stąd tylko słabe zalecenie (sepsa, cellulitis, obniżona odporność). Profilaktyka zapalenia wsierdzia – wg wytycznych AHA/ESC, nie rutynowo.",
+  "**Tamponowanie rany:** brak zalecenia – badania (w tym Cochrane, 64 osoby) były za małe; sprawę ma rozstrzygnąć brytyjskie badanie PPAC2 (wyniki po publikacji wytycznych)."
+ ],
+ "source": {
+  "authors": "Antonio Tarasconi, Gennaro Perrone, Justin Davies, Raul Coimbra, Ernest Moore, Francesco Azzaroli, Hariscine Abongwa, Belinda De Simone, Gaetano Gallo, Giorgio Rossi, Fikri Abu-Zidan, Vanni Agnoletti, Gianluigi de’Angelis, Nicola de’Angelis, Luca Ansaloni, Gian Luca Baiocchi, Paolo Carcoforo, Marco Ceresoli, Alain Chichom-Mefire, Salomone Di Saverio, Federica Gaiani, Mario Giuffrida, Andreas Hecker, Kenji Inaba, Michael Kelly, Andrew Kirkpatrick, Yoram Kluger, Ari Leppäniemi, Andrey Litvin, Carlos Ordoñez, Vittoria Pattonieri, Andrew Peitzman, Manos Pikoulis, Boris Sakakushev, Massimo Sartelli, Vishal Shelat, Edward Tan, Mario Testini, George Velmahos, Imtiaz Wani, Dieter Weber, Walter Biffl, Federico Coccolini, Fausto Catena",
+  "journal": "World Journal of Emergency Surgery",
+  "year": 2021,
+  "doi": "10.1186/s13017-021-00384-x",
+  "pmid": "34530908",
+  "pmcid": "PMC8447593",
+  "citation": "Tarasconi A, Perrone G, Davies J, et al. Anorectal emergencies: WSES-AAST guidelines. World J Emerg Surg. 2021;16(1):48."
+ },
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Tłumaczenie na język polski (część 1 z 7); pominięte bibliografia, numery odnośników oraz Tabela 1 i lista pytań (powtarzają dosłownie zalecenia z tekstu – każde zalecenie podano raz, przy pytaniu); dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Wprowadzenie",
+   "en": "Introduction"
+  },
+  {
+   "t": "p",
+   "pl": "Stany nagłe odbytu i odbytnicy (ang. _anorectal emergencies_) obejmują wiele chorób o wspólnych objawach – bólu lub krwawieniu z okolicy odbytu – które mogą wymagać natychmiastowego postępowania. Choć większość z nich nie wymaga leczenia szpitalnego, niektóre mogą zagrażać życiu i wymagają szybkiego rozpoznania i leczenia. Postawienie prawidłowego wstępnego rozpoznania jest tu prawdopodobnie głównym problemem, bo ostry ból może uniemożliwiać pełne i dokładne badanie, a wstyd związany z tą okolicą ciała w wielu przypadkach opóźnia zgłoszenie się pacjenta. Wykazano, że nieprawidłowe rozpoznanie chorób odbytu i odbytnicy jest częste, a opóźnione rozpoznanie wiąże się z gorszym wynikiem. Ponadto choroby odbytu i odbytnicy pozostają istotnym problemem zdrowotnym, który może pochłaniać znaczne środki – zarówno koszty bezpośrednie leczenia, jak i pośrednie, takie jak utracone dni pracy i gorsza jakość życia. W tym świetle jasne staje się, jak ważne jest szerzenie wiedzy w tej dziedzinie, by poprawić rozpoznawanie, leczenie i wyniki tak częstych schorzeń. Każdy lekarz pracujący w warunkach ostrej opieki zetknie się z tymi chorobami. Praca ma poszerzyć wiedzę i świadomość w tym temacie i dać użyteczne narzędzie każdemu lekarzowi zajmującemu się stanami nagłymi odbytu i odbytnicy.",
+   "en": "The definition of anorectal emergencies comprises a wide variety of diseases that share presenting symptoms, i.e., anorectal pain or bleeding, which may require immediate management. While most of the underlying conditions do not need inpatient management, some can be life-threatening, requiring prompt recognition and treatment. Making the correct initial diagnosis is probably the main issue in these cases, because the acute pain could preclude a complete and accurate clinical examination and the embarrassment related to the affected anatomical region delays the presentation of the patient in many cases. It is demonstrated that an incorrect recognition is frequent for anorectal diseases and that a delayed diagnosis is related to an adverse outcome. Furthermore, anorectal disease remains a relevant healthcare problem that can consume a considerable amount of financial resource, both as direct costs related to medical treatments and as indirect expenses, such as loss of work days and impaired quality of life. In the light of the above, it becomes clear how important it is to spread knowledge in this field, improving diagnosis, treatment, and outcomes of such a common condition. Every physician working in an acute care setting will face this set of pathologies. This paper aims to improve the knowledge and the awareness on this specific topic and to provide a useful tool for every physician dealing with anorectal emergencies."
+  },
+  {
+   "t": "h3",
+   "pl": "Uwagi o stosowaniu wytycznych: cele, adresaci i ograniczenia",
+   "en": "Notes on the use of the guidelines: aims, targets, and limitations"
+  },
+  {
+   "t": "p",
+   "pl": "Wytyczne mają przedstawić aktualny stan wiedzy o rozpoznawaniu i możliwościach leczenia, by optymalnie postępować w stanach nagłych odbytu i odbytnicy. Celem jest poszerzenie wiedzy i świadomości lekarzy na całym świecie w tym temacie i dostarczenie aktualnego narzędzia pomocnego w podejmowaniu decyzji. Dlatego wytyczne oparto na dowodach i podano siłę zaleceń, by podsumować dostępne w piśmiennictwie dowody. Populację objętą wytycznymi stanowią dorośli z podejrzeniem stanu nagłego odbytu i odbytnicy. Przedstawione wytyczne praktyki nie stanowią standardu postępowania. Są proponowanymi planami opieki, opartymi na najlepszych dostępnych dowodach i konsensusie ekspertów, ale nie wykluczają innych podejść mieszczących się w standardzie. Na przykład nie należy ich używać do wymuszania określonej metody leczenia, którą trzeba ustalić po uwzględnieniu warunków pracy danej placówki (obsada, doświadczenie, sprzęt itp.) i cech konkretnego pacjenta. Odpowiedzialność za wyniki leczenia spoczywa na osobach bezpośrednio w nie zaangażowanych, a nie na grupie konsensusu.",
+   "en": "These guidelines aim to present state of the art on diagnosis and therapeutic options for optimal management of anorectal emergencies. The intent is to improve the knowledge and the awareness of physicians around the world on this specific topic, providing an up-to-date tool that can help during the decision-making process. For this reason, the guidelines are evidence-based and the grade of recommendation is provided to summarize the evidence available in the literature. The population considered in these guidelines consists of adult patients with suspected anorectal emergencies. The practice guidelines promulgated in this work do not represent a standard of practice. They are suggested plans of care, based on the best available evidence and consensus of experts, but they do not exclude other approaches within the standard of practice. For example, they should not be used to compel adherence to a given method of medical management, which should be determined after taking into account the working conditions of each single medical institution (staff levels, experience, equipment, etc.) and the characteristics of the individual patient. However, the responsibility for the results of treatment rests with those who are directly engaged therein and not with the consensus group."
+  },
+  {
+   "t": "h3",
+   "pl": "Metody",
+   "en": "Methods"
+  },
+  {
+   "t": "p",
+   "pl": "Aby opracować wytyczne, zarządy Światowego Towarzystwa Chirurgii Ratunkowej (ang. _World Society of Emergency Surgery_, WSES) i Amerykańskiego Stowarzyszenia Chirurgii Urazowej (ang. _American Association for the Surgery of Trauma_, AAST) powołały panel ekspertów i zleciły mu opracowanie pytań w siedmiu głównych tematach, które w pełni obejmują tę dziedzinę (ciała obce w odbycie i odbytnicy, martwicze zapalenie powięzi krocza, powikłane guzki krwawnicze, ostra szczelina odbytu, ropień okołoodbytniczy, krwawiące żylaki odbytu i odbytnicy, powikłane wypadanie odbytnicy). Następnie czołowych specjalistów poproszono o dokładne przeszukanie w każdym z tych tematów różnych baz danych (MEDLINE, SCOPUS, EMBASE) pod kątem prac z lat 1985 – listopad 2019 oraz o systematyczny przegląd dostępnego piśmiennictwa. Mieli skupić się na udzieleniu opartych na dowodach odpowiedzi na każde pytanie, o bezpośrednim zastosowaniu praktycznym, i podsumować je w stwierdzeniach. Piśmiennictwo było na bieżąco aktualizowane, a ostatnie wyszukiwanie przeprowadzono w styczniu 2021 r. Wszystkie stwierdzenia przedstawiono i omówiono podczas konferencji uzgodnieniowej WSES – AAST – WJES o stanach nagłych odbytu i odbytnicy w Parmie (Włochy) 12 grudnia 2019 r. i dla każdego stwierdzenia osiągnięto konsensus panelistów WSES – AAST. Międzynarodowy panel ekspertów omawiał różne kwestie w kolejnych rundach. W każdej rundzie rękopis poprawiano i ulepszano. Ostateczna wersja, co do której osiągnięto porozumienie, stała się niniejszą pracą. Wszyscy członkowie przyczynili się do powstania rękopisu.",
+   "en": "To create these guidelines, a panel of experts was designed and charged by the boards of the World Society of Emergency Surgery (WSES) and of the American Association for the Surgery of Trauma (AAST), to develop questions on seven main topics that thoroughly cover the field of this pathology (retained anorectal bodies, perineal necrotizing fasciitis, complicated hemorrhoids, acute anal fissure, anorectal abscess, bleeding anorectal varices, complicated anorectal prolapse). Leading specialists in the field then were asked to perform a thorough search on each of these topics in different databanks (MEDLINE, SCOPUS, EMBASE) for relevant papers between 1985 and November 2019 and a systematic review of the available literature. They were asked to focus their search to provide evidence-based answers to every question with immediate practical application and to summarize them in statements. Furthermore, the references were kept up to date and the last literature search was performed in January 2021. All the statements were presented and discussed during the WSES - AAST - WJES Consensus Conference on Anorectal Emergencies held in Parma, Italy, on December 12, 2019, and for each statement, a consensus among the WSES - AAST panelists was reached. An international expert panel discussed the different issues in subsequent rounds. At each round, the manuscript was revised and improved. The final version about which agreement was reached resulted in the present manuscript. All the members contributed to the development of the manuscript."
+  },
+  {
+   "t": "p",
+   "pl": "Pytania sformułowano według kryteriów PICO, a wytyczne stosują metodologię GRADE.",
+   "en": "The questions were created according to the PICO criteria, and the following guidelines adopt the GRADE methodology."
+  },
+  {
+   "t": "p",
+   "pl": "Dla przejrzystości autorzy podają siedem tematów wraz z pytaniami, a stwierdzenia zebrano w tabeli 1. (W tym tłumaczeniu tabelę 1 i listę pytań pominięto, bo powtarzają dosłownie zalecenia podane niżej przy każdym pytaniu – każde zalecenie podajemy raz, w treści.)",
+   "en": "For clarity, we report the seven topics together with the relative questions. The statements are summarized in Table 1."
+  },
+  {
+   "t": "h",
+   "pl": "1. Ropień okołoodbytniczy",
+   "en": "1. Anorectal abscess"
+  },
+  {
+   "t": "h3",
+   "pl": "1.A – Jaka jest rola badania przedmiotowego i badań biochemicznych u pacjenta z podejrzeniem ropnia okołoodbytniczego?",
+   "en": "1.A - In patients with a suspected anorectal abscess, what is the role of clinical examination and biochemical investigations?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z podejrzeniem ropnia okołoodbytniczego sugerujemy zebranie ukierunkowanego wywiadu i pełne badanie przedmiotowe, w tym badanie per rectum (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with suspected anorectal abscess, we suggest to collect a focused medical history and to perform a complete physical examination, including a digital rectal examination (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z podejrzeniem ropnia okołoodbytniczego sugerujemy oznaczenie glukozy w surowicy, hemoglobiny glikowanej (HbA1c) i ciał ketonowych w moczu, by wykryć nierozpoznaną cukrzycę (zalecenie silne, dowody niskiej jakości, 1C).",
+   "en": "In patients with suspected anorectal abscess, we suggest to check serum glucose, hemoglobin a1c, and urine ketones in order to identify an undetected diabetes mellitus (strong recommendation based on low-quality evidence, 1C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z podejrzeniem ropnia okołoodbytniczego i objawami zakażenia uogólnionego lub sepsy sugerujemy morfologię, kreatyninę w surowicy i markery zapalne (np. białko C-reaktywne, prokalcytoninę i mleczany), by ocenić stan pacjenta (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with suspected anorectal abscess and signs of systemic infection or sepsis, we suggest to request a complete blood count, serum creatinine, and inflammatory markers (e.g., C-reactive protein, procalcitonin, and lactates), to assess the status of the patient (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "Ropień okołoodbytniczy to zakażenie tkanek miękkich wokół odbytu. Zależnie od umiejscowienia procesu zapalnego objawy i leczenie bardzo się jednak różnią. Ważne jest pamiętanie o podziale anatomicznym na ropnie międzyzwieraczowe, okołoodbytowe (podskórne), kulszowo-odbytnicze i nad mięśniem dźwigaczem odbytu. Ropnie okołoodbytnicze współistnieją z przetoką odbytu u ok. jednej trzeciej pacjentów, a podział przetok również zależy od ich umiejscowienia. Typowy obraz kliniczny to ból okolicy odbytu, obrzęk i gorączka, ale ropnie głębsze mogą też dawać ból promieniujący do krocza, dolnej części pleców i pośladków albo objawy naśladujące chorobę wewnątrzbrzuszną; może występować wyciek ropy, a niekiedy pacjent zgłasza się z zatrzymaniem moczu. To częsta choroba i częsty powód zgłoszeń do chirurga dyżurnego; najczęstszy wiek zachorowania to 20–40 lat, a mężczyźni chorują częściej niż kobiety. Większość ropni jest idiopatyczna – najczęściej przyjmuje się hipotezę kryptogruczołową (zakażenie gruczołów odbytowych) – ale część może być objawem innej choroby, najczęściej choroby Leśniowskiego-Crohna. Rozpoznanie różnicowe ropni okołoodbytniczych jest szerokie i obejmuje inne poważne choroby, takie jak rak odbytu i stany przedrakowe, chorobę Leśniowskiego-Crohna i gruźlicę. Ropień okołoodbytniczy rozwija się u ok. jednej trzeciej pacjentów z chorobą Leśniowskiego-Crohna. Ważne jest też wczesne odróżnienie od zgorzeli Fourniera / martwiczego zapalenia powięzi. Najczęstsze umiejscowienie to okołoodbytowe i kulszowo-odbytnicze, rzadsze – międzyzwieraczowe i nad dźwigaczem. Postępowanie u pacjentów ze znaną chorobą Leśniowskiego-Crohna wykracza poza zakres tych wytycznych, ale u każdego pacjenta z ropniem okołoodbytniczym – zwłaszcza nawrotowym – trzeba wykluczyć nierozpoznaną chorobę Leśniowskiego-Crohna. Dlatego ukierunkowany i szczegółowy wywiad jest niezwykle ważny, a pełne badanie przedmiotowe powinno obejmować dokładne oglądanie krocza pod kątem blizn pooperacyjnych, deformacji odbytu, innych objawów okołoodbytniczej choroby Leśniowskiego-Crohna, wtórnego zapalenia tkanki podskórnej lub zewnętrznego ujścia przetoki. Pełne badanie odbytu, w tym per rectum, jest zwykle możliwe, ale czasem z powodu silnego bólu potrzebna jest sedacja lub znieczulenie. Wywiad i badanie przedmiotowe zwykle wystarczają do rozpoznania małych i powierzchownych ropni, a ropnie głębsze bywają trudne do rozpoznania; wtedy w badaniu per rectum zwykle stwierdza się bolesny, stwardniały obszar powyżej pierścienia odbytowo-odbytniczego.",
+   "en": "An anorectal abscess is characterized by an infection in the soft tissue around the anus. However, depending on the different anatomical locations of the infectious process, the manifestations, and the treatment of anorectal abscesses vary widely. It is important to remember the anatomical classification of intersphincteric, perianal, ischiorectal, or supralevator abscesses. Anorectal abscesses are associated with anal fistulas in approximately a third of patients, and the classification of fistulae depends on their anatomical location as well. The clinical presentation is typically characterized by perianal pain, swelling, and fever, but deeper abscesses may also present with pain referred to the perineum, low back, and buttocks or with symptoms that mimic an intra-abdominal condition; discharge of pus could also be present and occasionally patients with anorectal abscesses will present with urinary retention. It is a common disease and constitutes a common presentation to emergency general surgeons; the most common age for presentation is 20–40 years, with men more commonly affected than women. The majority are idiopathic in nature, with the cryptoglandular hypothesis being most commonly accepted, but a proportion may present as part of another disease process, most commonly Crohn’s disease. The differential diagnosis of anorectal abscesses is wide and comprises other significant diseases such as anal cancer and precancerous conditions, Crohn’s disease, and tuberculosis. In fact, an anorectal abscess will develop in approximately one third of patients with Crohn’s disease. Furthermore, it is important to make an early distinction from Fournier’s gangrene/necrotizing fasciitis. The most common anatomical locations are perianal and ischio-rectal, with intersphincteric and supralevator being less common. The management of patients with known Crohn’s disease goes beyond the aims of these guidelines, but it is mandatory to exclude the presence of undiagnosed underlying Crohn’s disease in every patient presenting with an anorectal abscess, especially if recurrent. For this reason, a focused and detailed medical history is of utmost importance and complete physical examination should include a careful inspection of the perineum checking for surgical scars, anorectal deformities, other signs of perianal Crohn’s disease, the presence of secondary cellulitis, or the presence of external opening of an anal fistula. A complete anorectal examination, including digital rectal examination, is usually feasible, but in some cases, sedation or anesthesia may be needed due to the intense pain. The patient’s history and physical examination are usually enough to diagnose small and superficial abscesses, while deeper abscesses can be challenging to diagnose; in these cases, rectal examination usually reveals a tender, indurated area above the anorectal ring."
+  },
+  {
+   "t": "p",
+   "pl": "Badania laboratoryjne i obrazowe nie są zwykle potrzebne do rozpoznania ropnia okołoodbytniczego, ale bywają przydatne w szczególnych sytuacjach. Decyzję o badaniach laboratoryjnych oceniających ciężkość choroby powinien kierować obraz kliniczny. Rutynowe badania laboratoryjne dają wgląd w ogólny stan zdrowia pacjenta i pomagają ocenić powagę sytuacji, zwłaszcza u kandydatów do pilnej operacji lub z objawami niestabilności hemodynamicznej.",
+   "en": "Laboratory and radiological studies are not usually needed for the diagnosis of an anorectal abscess but can be useful in specific situations. The decision to perform laboratory tests to assess the severity of illness should be guided by the clinical findings. Routine laboratory tests can provide an insight on the general health status of the patient and can help physicians understand the severity of the situation, especially in case of potential candidates for emergency surgery or with signs of hemodynamic instability."
+  },
+  {
+   "t": "p",
+   "pl": "Trzeba pamiętać, że objawy często są nieobecne lub słabsze u osób starszych i wyniszczonych, u chorych na cukrzycę lub z innymi postaciami immunosupresji oraz w niektórych przypadkach towarzyszącego martwiczego zakażenia tkanek miękkich – dlatego leczenie tych grup wymaga dużej czujności i agresywnego postępowania.",
+   "en": "It is important to remember that symptoms are frequently absent or diminished in older and debilitated patients, in patients with diabetes or other forms of immunosuppression, and in some cases of associated necrotizing soft-tissue infection: for this reason, the treatment of these subsets of patients requires a great degree of suspicion and an aggressive approach."
+  },
+  {
+   "t": "h3",
+   "pl": "1.B – Jakie badania obrazowe są właściwe u pacjenta z podejrzeniem ropnia okołoodbytniczego?",
+   "en": "- 1.B - In patients with a suspected anorectal abscess, what are the appropriate imaging investigations?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z podejrzeniem ropnia okołoodbytniczego sugerujemy badania obrazowe przy nietypowym obrazie klinicznym oraz przy podejrzeniu ukrytego ropnia nad dźwigaczem, złożonej przetoki odbytu lub okołoodbytniczej choroby Leśniowskiego-Crohna. Sugerowane metody to rezonans magnetyczny (MR), tomografia komputerowa (TK) lub endosonografia – zależnie od sytuacji klinicznej oraz dostępnych umiejętności i zasobów (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with suspected anorectal abscess, we suggest the use of imaging investigations in case of atypical presentation and in case of suspicion of occult supralevator abscesses, complex anal fistula, or perianal Crohn’s disease. Suggested techniques are MRI, CT scan, or endosonography according to the specific clinical scenario and the available skills and resources (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "Badania obrazowe nie są zwykle potrzebne do rozpoznania ropnia okołoodbytniczego, ale bywają przydatne w szczególnych sytuacjach: przy nietypowym obrazie (np. ból dolnej części pleców, silny ból odbytu bez szczeliny, zatrzymanie moczu), gdy badanie sugeruje ropień nad dźwigaczem lub międzyzwieraczowy albo przy podejrzeniu okołoodbytniczej choroby Leśniowskiego-Crohna. Fistulografia była kiedyś metodą z wyboru w ocenie radiologicznej przetoki odbytu, ale jej trafność może wynosić zaledwie 16% i obecnie zastąpiły ją dokładniejsze metody obrazowe.",
+   "en": "Radiological studies are not usually needed for the diagnosis of an anorectal abscess but can be useful in some special situations. The use of imaging techniques could be helpful in all those cases with an atypical presentation (e.g., lower back pain, severe anal pain in the absence of a fissure, urinary retention), when the physical examination suggests a supralevator or intersphincteric abscess or when there is suspicion of perianal Crohn’s disease. Fistulography used to be the method of choice for the radiological assessment of fistula-in-ano, but its accuracy rate could be as low as 16% and nowadays has been replaced by more accurate imaging techniques."
+  },
+  {
+   "t": "p",
+   "pl": "MR ma wysoką wykrywalność ropni okołoodbytniczych, a czułość i swoistość endosonografii odbytu (EUS) budzą dyskusję. Niektóre badania sugerują, że EUS jest dokładniejsza niż MR w wykrywaniu ropni i ocenie złożonych przetok, zwłaszcza przy podejrzeniu choroby Leśniowskiego-Crohna, inne wskazują na bezsporną przewagę MR. Metody te mają jednak wady: dostęp do pilnego MR jest często ograniczony, a badanie trwa długo, natomiast EUS wymaga specjalnych umiejętności, a jej wykonanie u przytomnego pacjenta w trybie pilnym niemal zawsze uniemożliwia silny ból odbytu. W tej sytuacji TK ma wiele zalet, takich jak krótki czas badania i powszechna dostępność. Główne ograniczenie dokładności TK to słaba rozdzielczość przestrzenna w miednicy i trudność w odróżnieniu kanału przetoki od zapalenia, bo cechy tkanek są bardzo podobne. Stare, małe badanie prospektywne wykazało, że TK jest znacznie mniej dokładna niż EUS w wykrywaniu przetok, natomiast obie metody były równoważne w rozpoznawaniu ropni okołoodbytniczych. Badanie retrospektywne 113 pacjentów z ropniami okołoodbytniczymi wykazało ogólną czułość TK w wykrywaniu ropnia okołoodbytniczego 77%, a u chorych z obniżoną odpornością czułość była jeszcze mniejsza. Niektórzy autorzy sugerują, że fistulografia TK, o trafności 81,1%, może pomagać w wyborze właściwego leczenia operacyjnego, ale populacja tego badania prospektywnego jest zbyt mała, by formułować zalecenia, i nie dotyczy stanów nagłych. Przyłóżkowe (ang. _point-of-care_) USG przezkroczowe wyłania się jako wartościowe narzędzie rozpoznawania ropni krocza i okołoodbytniczych na SOR. Ma wiele zalet, ale wyniki bardzo zależą od badającego z powodu złożonej anatomii tej okolicy i dużej zmienności obrazu i umiejscowienia ropni. W niedawnym przeglądzie USG wykazało dużą trafność w wykrywaniu ropni okołoodbytowych, ale dowody są zbyt skąpe, by sformułować zalecenie.",
+   "en": "MRI has high detection rates for anorectal abscesses, while there is debate around the sensitivity and specificity of anal endosonography (EUS). Some studies suggest that EUS is more accurate than MRI in detecting abscesses and in the evaluation of complex fistulas, especially when an underlying Crohn’s disease is suspected, while others report an undisputed superiority of MRI. However, these imaging techniques have some downsides: access to emergency MRI is often limited and it requires a long acquisition time, while EUS requires special skills and its use in an awake patient in the emergency setting is almost always precluded by intense anal pain. In this scenario, the use of CT scan offers multiple advantages, such as its short acquisition time and widespread availability. The main factor limiting CT’s accuracy is its poor spatial resolution in the pelvis and the difficulty to differentiate between a fistula tract and inflammation, because the tissue characteristics are very similar. An old, small prospective trial found that CT scan was far less accurate than EUS in detecting fistulae, while the two methods were equivalent in the diagnosis of anorectal abscesses. A retrospective study on 113 patients with anorectal abscesses found a 77% overall sensitivity of CT in detecting perirectal abscess, and this lack of sensitivity reduced further in immunocompromised patients. Furthermore, some authors suggest that CT fistulography, with its accuracy rate of 81.1%, could be a helpful tool in selecting the most appropriate surgical treatment, but the population included in this prospective study is too small to make recommendations and does not relate to emergency presentations. The use of point-of-care trans-perineal ultrasound is emerging as a valid tool to diagnose perineal and perirectal abscesses in the emergency department. The advantages of this technique are multiple, but the results are highly operator sensitive due to the complex anatomy of the involved region and the substantial variability in patient presentation and location of rectal abscesses. In recent review, sonography demonstrated high accuracy in the identification of perianal abscesses, but the available evidence is too scarce to make a recommendation."
+  },
+  {
+   "t": "p",
+   "pl": "Podsumowując, TK, MR i EUS mogą mieć rolę w rozpoznawaniu ropni okołoodbytowych, głównie by wykluczyć choroby towarzyszące i prawidłowo określić anatomię i rozległość choroby; wybór badania powinien uwzględniać wiele czynników, takich jak wywiad, obraz kliniczny, lokalna dostępność zasobów i umiejętności. Po ustąpieniu fazy ostrej rutynowe obrazowanie po nacięciu i drenażu ropnia zwykle nie jest potrzebne. Kontrolne obrazowanie sugeruje się natomiast przy nawrocie, podejrzeniu nieswoistej choroby zapalnej jelit (NChZJ) oraz przy cechach przetoki i/lub niegojącej się rany.",
+   "en": "In conclusion, CT, MRI, and EUS could have a role in the diagnosis of perianal abscesses, with the principal aims of excluding related conditions and correctly determining the regional anatomy and extent of the disease; the choice of the appropriate imaging investigation should take into account multiple factors, such as patient’s past medical history, clinical presentation, local availability of resources, and skills. After the resolution of the acute phase, routine imaging after incision and drainage of the anorectal abscess is usually not required. An imaging follow-up is otherwise suggested in cases of recurrence, in the presence of suspected IBD and when there is evidence of a fistula and/or non-healing wound."
+  },
+  {
+   "t": "h3",
+   "pl": "1.C – Jakie są wskazania do leczenia operacyjnego ropnia okołoodbytniczego i kiedy operować?",
+   "en": "- 1.C - In patients with an anorectal abscess, what are the indications for surgical treatment and what is the appropriate timing for surgery?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ropniem okołoodbytniczym zalecamy leczenie operacyjne – nacięcie i drenaż (zalecenie silne, dowody niskiej jakości, 1C).",
+   "en": "In patients with anorectal abscess, we recommend a surgical approach with incision and drainage (strong recommendation based on low-quality evidence, 1C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ropniem okołoodbytniczym sugerujemy ustalenie czasu operacji na podstawie obecności i ciężkości sepsy (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with anorectal abscess, we suggest to base the timing of surgery on the presence and severity of sepsis (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u sprawnych pacjentów z prawidłową odpornością, z małym ropniem okołoodbytowym i bez objawów sepsy sugerujemy rozważenie leczenia ambulatoryjnego (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In fit, immunocompetent patients with a small perianal abscess and without systemic signs of sepsis we suggest considering an outpatient management (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "Podstawowym leczeniem ropni okołoodbytniczych pozostaje drenaż chirurgiczny, a jego czas zależy od ciężkości i charakteru sepsy. Zasadniczo nacięcie należy wykonać jak najbliżej brzegu odbytu, by zminimalizować długość ewentualnej przetoki, przy zapewnieniu odpowiedniego drenażu i uniknięciu uszkodzenia zwieraczy. Trzeba podkreślić duży odsetek nawrotów po drenażu – nawet do 44%. Czynniki ryzyka nawrotu to niedostateczny drenaż, wielokomorowość, ropień podkowiasty i czas od początku choroby do nacięcia. Duży odsetek nawrotów i te czynniki ryzyka podkreślają potrzebę pełnego i dokładnego drenażu ropnia. Niedawne prospektywne badanie z randomizacją porównujące aspirację igłową z nacięciem i drenażem ostrego prostego ropnia okołoodbytowego potwierdziło znaczenie pełnego drenażu: nawroty wynosiły 41% po aspiracji igłowej wobec 15% po nacięciu i drenażu.",
+   "en": "The primary treatment of anorectal abscesses remains surgical drainage, with the timing being dictated by the severity and nature of any sepsis. In general, the incision should be kept as close as possible to the anal verge to minimize the length of a potential fistula, while still providing adequate drainage and avoiding sphincteral damage. It is important to stress the high rate of recurrence after drainage, which can be as high as 44%. The risk factors associated with recurrence are inadequate drainage, loculations, horseshoe-type abscess, and time from disease onset to incision. The high recurrence rate and the associated risk factors emphasize the need for a complete and accurate drainage of the abscess. A recent randomized prospective study on needle aspiration treatment vs. incision and drainage of acute simple perianal abscess emphasized the importance of a complete drainage of the perianal abscess, with recurrence rates of 41% following needle aspiration compared to 15% after incision and drainage."
+  },
+  {
+   "t": "p",
+   "pl": "U młodych, sprawnych pacjentów bez objawów sepsy zabieg można wykonać w trybie ambulatoryjnym, a małe, proste ropnie okołoodbytowe można leczyć w znieczuleniu miejscowym. Ropnie okołoodbytowe i kulszowo-odbytnicze należy leczyć przez nacięcie i drenaż przez skórę nad nimi, natomiast ropień międzyzwieraczowy należy drenować do światła odbytnicy i może być potrzebna ograniczona sfinkterotomia wewnętrzna. Ropień nad dźwigaczem może wymagać drenażu przez światło odbytnicy (jeśli jest przedłużeniem ropnia międzyzwieraczowego) albo od zewnątrz przez skórę (jeśli jest przedłużeniem ropnia kulszowo-odbytniczego).",
+   "en": "Young, fit patients without any signs of sepsis may have their surgery undertaken in an ambulatory setting, and small simple perianal abscesses may be treated under local anesthesia. While perianal and ischioanal abscesses should be treated via incision and drainage of the overlying skin, intersphincteric abscess should be drained into the rectal lumen and a limited internal sphincterotomy may be required. Supralevator abscess may require drainage via the rectal lumen (if extension of an intersphincteric abscess) or externally via the skin (if extension of ischioanal abscess)."
+  },
+  {
+   "t": "p",
+   "pl": "Czas operacji zależy od stanu klinicznego i chorób współistniejących: sepsa, ciężka sepsa lub wstrząs septyczny, immunosupresja, cukrzyca i rozlane zapalenie tkanki podskórnej powinny skłonić do pilnego drenażu. Bez tych czynników drenaż chirurgiczny najlepiej wykonać w ciągu **24 h**.",
+   "en": "The timing for surgery is dictated by the patient’s clinical condition and comorbidities: the presence of sepsis, severe sepsis or septic shock, immunosuppression, diabetes mellitus, and diffuse cellulitis should prompt an emergent drainage. In the absence of these factors, the surgical drainage should ideally be performed within 24 h."
+  },
+  {
+   "t": "h3",
+   "pl": "1.D – Jaka jest rola tamponowania rany po drenażu ropnia okołoodbytniczego?",
+   "en": "- 1.D - in patients with an anorectal abscess, what is the role of wound packing after surgical drainage?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** na podstawie dostępnego piśmiennictwa nie można sformułować zalecenia co do tamponowania rany po drenażu ropnia okołoodbytniczego.",
+   "en": "No recommendation can be made regarding the use of packing after drainage of an anorectal abscess, based on the available literature."
+  },
+  {
+   "t": "p",
+   "pl": "Powszechną praktyką jest umieszczenie w jamie po nacięciu i drenażu ropnia opatrunku wewnętrznego (tamponu) – zarówno dla hemostazy, jak i by zapobiec przedwczesnemu zamknięciu skóry; tampon zmienia się regularnie do wygojenia jamy. Niektórzy autorzy proponują założenie do jamy ropnia cewnika lub drenu odprowadzającego treść do opatrunku zewnętrznego, przez małe nakłucie w znieczuleniu miejscowym, i pozostawienie go, aż przestanie drenować.",
+   "en": "Common practice is to place an internal dressing (pack) into the cavity following incision and drainage of an anorectal abscess, both for hemostasis and to prevent the premature closure of the skin; the pack is then changed regularly until the cavity heals. Some authors suggest placing a catheter or drain into the abscess cavity, which drains into an external dressing, with a small stab incision under local anesthetic and to leave it in place until it stops draining."
+  },
+  {
+   "t": "p",
+   "pl": "Choć tamponowanie rany po drenażu ropnia jest powszechne, jego rola pozostaje nieudowodniona. Zwolennicy wskazują na krótszy czas gojenia i mniej nawrotów, ale pacjenci mogą odczuwać ból przy zmianach, a długie stosowanie generuje dodatkowe koszty. Niedawny przegląd Cochrane objął dwa badania, łącznie 64 uczestników poddanych randomizacji, oba z wysokim ryzykiem błędu systematycznego. Dlatego autorzy stwierdzili, że „nie jest jasne, czy stosowanie opatrunków wewnętrznych (tamponowania) przy gojeniu jam ropni okołoodbytowych wpływa na czas gojenia, ból rany, powstawanie przetok, nawroty ropnia lub inne wyniki”, a o jego stosowaniu powinny decydować zasady oddziału i rozmowa z pacjentem. Następnie przeprowadzono wieloośrodkowe badanie obserwacyjne 141 pacjentów po nacięciu pierwotnego ropnia okołoodbytniczego z tamponowaniem. Autorzy wnioskowali, że tamponowanie jest kosztowne i bolesne i nie poprawia gojenia. Trwające badanie z randomizacją w Wielkiej Brytanii (PPAC2) może z czasem wyjaśnić tę kwestię.",
+   "en": "Despite being commonly performed, the role of wound packing after anorectal abscess drainage remains unproven. Those supporting its use suggest a reduced time to healing and a reduced incidence of recurrence, but patients may experience pain during the process, and there is additional healthcare expense with its prolonged use. A recent Cochrane review included two studies for a total of 64 randomized participants, and both included studies were at high risk for bias. For these reasons, the authors stated that it “is unclear whether using internal dressings (packing) for the healing of perianal abscess cavities influences time to healing, wound pain, development of fistulae, abscess recurrence, or other outcomes” and, as such, its use should be left to individual unit policy and patient discussion. A subsequent multi-center observational study was performed, enrolling 141 patients undergoing incision of primary anorectal abscess and subsequent packing. The conclusions of the authors were that packing is costly and painful and does not add benefit to the healing process. Hopefully, an on-going randomized trial in the UK (PPAC2) may shed light on this in due course."
+  },
+  {
+   "t": "h3",
+   "pl": "1.E – Jakie są wskazania do leczenia przetoki w ostrej fazie u pacjenta z ropniem okołoodbytniczym i współistniejącą przetoką?",
+   "en": "- 1.E - in patients with an anorectal abscess with a concomitant fistula, what are the indications for fistula treatment in the acute setting?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ropniem okołoodbytniczym i ewidentną przetoką sugerujemy fistulotomię w czasie drenażu ropnia tylko w przypadku niskiej przetoki nieobejmującej mięśni zwieraczy (tj. przetoki podskórnej) (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with anorectal abscess and an obvious fistula, we suggest to perform a fistulotomy at the time of abscess drainage only in cases of low fistula not involving sphincter muscle (i.e., subcutaneous fistula) (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ropniem okołoodbytniczym i ewidentną przetoką obejmującą jakikolwiek mięsień zwieracz sugerujemy założenie luźnego setonu drenującego (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with anorectal abscess and an obvious fistula involving any sphincter muscle, we suggest to place a loose draining seton (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ropniem okołoodbytniczym bez ewidentnej przetoki sugerujemy rezygnację z sondowania w poszukiwaniu ewentualnej przetoki, by uniknąć powikłań jatrogennych (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with anorectal abscess and no obvious fistula, we suggest against probing to search for a possible fistula, to avoid iatrogenic complications (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "U jednej trzeciej ropni okołoodbytowych może ujawnić się przetoka odbytu, która zwiększa ryzyko nawrotu ropnia wymagającego ponownego drenażu. Obrzęk i zniekształcenie anatomii przy ostrym zakażeniu sprawiają, że chirurg powinien bardzo ostrożnie podchodzić do towarzyszącej przetoki. Jeśli w czasie drenażu ropnia stwierdzi się ewidentną przetokę, można ją rozciąć tylko wtedy, gdy doświadczony chirurg uzna ją za podskórną, bo leczenie przetoki w czasie drenażu ropnia wiąże się z mniejszym odsetkiem nawrotu ropnia/przetoki i rzadszą potrzebą dalszych operacji. Potwierdziło to prospektywne badanie Schoutena i wsp., w którym pierwotne wycięcie przetoki z częściową sfinkterektomią wewnętrzną w czasie drenażu ropnia znacznie zmniejszało odsetek nawrotów, ale wiązało się też z częstszymi zaburzeniami czynności odbytu; autorzy wnioskowali, że wycięcie przetoki należy zostawić jako zabieg drugiego etapu, jeśli będzie potrzebny. Przegląd Cochrane z 2010 r. objął sześć badań porównujących samo nacięcie i drenaż ropnia okołoodbytowego z nacięciem i drenażem połączonym z leczeniem przetoki, łącznie 479 pacjentów. Metaanaliza wykazała istotne zmniejszenie nawrotów, przetrwałego ropnia/przetoki lub ponownej operacji na korzyść leczenia przetoki w czasie nacięcia i drenażu, ale wynik ten obciąża większa, choć nieistotna statystycznie, częstość zaburzeń trzymania stolca po roku obserwacji. Zgodnie z tymi wynikami nie należy sondować ani używać nadtlenku wodoru w poszukiwaniu ewentualnej przetoki, by uniknąć powikłań jatrogennych. Przy podejrzeniu zajęcia jakiegokolwiek mięśnia zwieracza należy założyć luźny seton drenujący, a dalsze możliwości leczenia omówić z pacjentem, by uniknąć ryzyka nietrzymania stolca.",
+   "en": "A third of perianal abscesses may manifest a fistula-in-ano which increases the risk of abscess recurrence requiring repeat surgical drainage. The edema and anatomical distortion that may be present with acute infection imply that the treating surgeon should be very cautious approaching an associated anal fistula. If an obvious fistula is found at the time of anorectal abscess drainage, this may only be laid open if deemed to be subcutaneous by an experienced surgeon, as treatment of an anal fistula at the time of abscess drainage is associated with a lower rate of recurrent abscess/fistula and need for further surgery. This has been confirmed by a prospective study by Schouten et al., which found that primary fistulectomy with partial internal sphincterectomy performed at the time of abscess drainage highly reduced the recurrence rate, but was also associated with increased anal function disturbances; the authors concluded that fistulectomy should thus be reserved as a second stage procedure, if necessary. A 2010 Cochrane review included six trials comparing incision and drainage of perianal abscess alone versus incision and drainage with fistula treatment, for a total of 479 patients. Their meta-analysis showed a significant reduction in recurrence, persistent abscess/fistula, or repeat surgery in favor of fistula surgery at the time of abscess incision and drainage, but this result is burdened by an increased, albeit statistically insignificant, incidence of continence disturbances at 1-year follow-up. According to these results, no attempt should be made to probe or use hydrogen peroxide to search for a possible fistula, in order to avoid iatrogenic complications. If there is suspicion of any sphincteric muscle involvement, then a loose draining seton should be placed and subsequent management options should be discussed with the patient to avoid the risk of incontinence."
+  },
+  {
+   "t": "h3",
+   "pl": "1.F – Czy u pacjenta z ropniem okołoodbytniczym jest miejsce na antybiotykoterapię i jaki schemat jest właściwy?",
+   "en": "- 1.F - in patients with an anorectal abscess, is there a role for antibiotic therapy and what is the appropriate antibiotic regimen?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów po drenażu ropnia okołoodbytniczego sugerujemy antybiotyki przy sepsie i/lub zakażeniu otaczających tkanek miękkich albo przy zaburzeniach odporności (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with drained anorectal abscess, we suggest antibiotics administration in the presence of sepsis and/or surrounding soft tissue infection or in case of disturbances of the immune response (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ropniem okołoodbytniczym sugerujemy pobranie ropy na posiew u pacjentów wysokiego ryzyka i/lub z czynnikami ryzyka zakażenia drobnoustrojami wielolekoopornymi (zalecenie słabe, dowody bardzo niskiej jakości, 2D).",
+   "en": "In patients with anorectal abscess, we suggest sampling of drained pus in high-risk patients and/or in the presence of risk factors for multidrug-resistant organism infection (weak recommendation based on very low-quality evidence, 2D)."
+  },
+  {
+   "t": "p",
+   "pl": "Niedawna metaanaliza próbowała wyjaśnić rolę antybiotyków po drenażu ropnia okołoodbytniczego. Objęła sześć badań, łącznie 817 pacjentów, z których 358 (43,8%) leczono bez antybiotyków, a 459 (56,2%) z antybiotykami: przetoka powstała u 16% otrzymujących antybiotyki wobec 24% nieotrzymujących antybiotyków po operacji, co oznaczało o 36% mniejszą szansę powstania przetoki. Autorzy wnioskowali, że empiryczny 5–10-dniowy kurs antybiotyku po drenażu operacyjnym może zmniejszać częstość przetok pooperacyjnych, ale dowody są słabe i nie określają czasu ani rodzaju antybiotyku. Jedno z włączonych badań retrospektywnie przeanalizowało 172 pacjentów z niepowikłanym ropniem okołoodbytniczym, porównując samo nacięcie i drenaż z nacięciem i drenażem oraz 5–7 dniami doustnego antybiotyku: co ciekawe, u pacjentów z ropniem powikłanym zapaleniem otaczającej tkanki podskórnej, stwardnieniem lub sepsą leczonych samym drenażem nawroty ropnia były dwukrotnie częstsze. Rola antybiotyków jest natomiast kluczowa u pacjentów z neutropenią lub w inny sposób z obniżoną odpornością. Ponadto wytyczne American Heart Association z 2007 r. zalecają podanie antybiotyku przed nacięciem i drenażem zakażonych tkanek u pacjentów ze sztucznymi zastawkami, przebytym bakteryjnym zapaleniem wsierdzia, wrodzoną wadą serca oraz po przeszczepieniu serca z wadą zastawkową, a rola profilaktyki u pacjentów z dwupłatkową zastawką aortalną i wypadaniem płatka zastawki mitralnej pozostaje dyskusyjna.",
+   "en": "A recent meta-analysis tried to shed light on the role of antibiotics after drainage of anorectal abscess. The meta-analysis included six studies for a total of 817 patients, of which 358 (43.8%) underwent management without antibiotics while 459 (56.2%) patients were treated with antibiotics: the fistula rate in subjects receiving antibiotics was 16% versus 24% in those not receiving postoperative antibiotics, with a 36% lower odds of fistula formation. The authors concluded that an empiric 5–10 day course of antibiotics following operative drainage may reduce the incidence of post-operative fistula, but the evidence is low and they do not specify duration and type of antibiotics. One of the included studies retrospectively analyzed 172 patients with uncomplicated anorectal abscess and compared the outcomes of incision and drainage alone with incision and drainage plus 5 to 7 days of oral antibiotic therapy: they interestingly found that among patients with anorectal abscess complicated by surrounding cellulitis, induration, or systemic sepsis and treated with drainage alone, there was a 2-fold increase in recurrent abscess. Conversely, the role of antibiotics is pivotal in neutropenic or otherwise immunosuppressed patients. Furthermore, 2007 guidelines from the American Heart Association recommend administration of antibiotics before incision and drainage of the infected tissue in patients with prosthetic valves, previous bacterial endocarditis, congenital heart disease, and heart transplant recipients with valve pathology, while the role of prophylaxis in patients with bicuspid aortic valves and mitral valve prolapse remains debated."
+  },
+  {
+   "t": "p",
+   "pl": "Choć rutynowe posiewy ropy uważa się zwykle za niepotrzebne, niektóre badania pokazują, że częstość gronkowca złocistego opornego na metycylinę (MRSA) w zwykłych ropniach okołoodbytniczych może sięgać 35%. Dlatego sugerujemy rozważenie posiewu ropy przy czynnikach ryzyka zakażenia drobnoustrojami wielolekoopornymi (MDRO), przy zakażeniach nawrotowych lub niegojących się ranach oraz u pacjentów wysokiego ryzyka (np. HIV, obniżona odporność itp.).",
+   "en": "Although routine cultures of drained pus are usually considered unnecessary, there are studies that highlight how the prevalence of methicillin-resistant Staphylococcus aureus (MRSA) in routine anorectal abscesses can be as high as 35%. For this reason, we suggest to consider sampling of drained pus in cases with risk factors for multidrug-resistant organism (MDRO) infection, in case of recurrent infections or non-healing wounds and in high-risk patients (e.g., HIV, immunocompromised patients, etc.)."
+  },
+  {
+   "t": "p",
+   "pl": "W kwestii właściwych schematów antybiotykoterapii odsyłamy do wytycznych WSES dotyczących zakażeń tkanek miękkich i zakażeń wewnątrzbrzusznych.",
+   "en": "We refer to the WSES guidelines for soft-tissue and intra-abdominal infections for a discussion of the appropriate antibiotics regimens."
+  }
+ ],
+ "keyPoints": [
+  "Rozpoznanie ropnia jest kliniczne: wywiad i badanie per rectum (2C); obrazowanie (MR, TK lub EUS) tylko przy nietypowym obrazie, podejrzeniu ropnia nad dźwigaczem, złożonej przetoki lub choroby Leśniowskiego-Crohna.",
+  "Zawsze szukaj nierozpoznanej **cukrzycy** – glukoza, HbA1c, ketony w moczu (1C).",
+  "Leczenie to **nacięcie i drenaż** (1C); bez sepsy najlepiej w ciągu 24 h, z sepsą – pilnie. Mały ropień u sprawnego chorego bez sepsy – można ambulatoryjnie (2C).",
+  "Aspiracja igłą daje więcej nawrotów niż nacięcie (41% vs 15%); nawroty po drenażu sięgają 44%.",
+  "Widoczna przetoka: fistulotomia tylko przy przetoce podskórnej (bez zwieraczy); obejmująca zwieracz → **luźny seton drenujący**; bez widocznej przetoki – nie sondować (2C).",
+  "Antybiotyk po drenażu tylko przy sepsie, zakażeniu tkanek wokół lub obniżonej odporności; posiew ropy u chorych z ryzykiem MDRO (MRSA nawet do 35%)."
+ ],
+ "practice": [
+  "Pacjent z bolesnym, chełbiącym guzem przy odbycie: zbadaj per rectum, zmierz glikemię i zaplanuj nacięcie – nie czekaj na TK, jeśli obraz jest typowy.",
+  "Nietypowy obraz (ból głęboko w odbytnicy, gorączka bez widocznego ropnia) → myśl o ropniu nad dźwigaczem i zleć MR/TK.",
+  "Przy drenażu nie szukaj na siłę przetoki sondą – to ryzyko uszkodzenia zwieracza.",
+  "Antybiotyk wypisuj tylko, gdy jest sepsa, cellulitis wokół albo chory ma obniżoną odporność (np. cukrzyca źle kontrolowana, immunosupresja)."
+ ],
+ "safety": [
+  "Sepsa lub wstrząs przy ropniu okołoodbytniczym = drenaż w trybie pilnym, nie „na jutro”.",
+  "Obniżona odporność (neutropenia, immunosupresja) może dawać skąpe objawy miejscowe i mniejszą czułość TK.",
+  "Fistulotomia przetoki obejmującej zwieracz w ostrej fazie grozi nietrzymaniem stolca – wtedy tylko seton."
+ ],
+ "quiz": [
+  {
+   "q": "Mężczyzna, 34 lata, bez chorób przewlekłych, ma bolesny ropień przy odbycie. Które badanie wytyczne WSES-AAST zalecają (1C), by nie przeoczyć choroby sprzyjającej ropniom?",
+   "options": [
+    "Badanie w kierunku HIV i kiły",
+    "Kalprotektyna w kale",
+    "Glukoza, HbA1c i ketony w moczu",
+    "Kolonoskopia w ciągu 6 tygodni"
+   ],
+   "correct": 2,
+   "explain": "Wytyczne zalecają oznaczenie glukozy, HbA1c i ciał ketonowych w moczu, by wykryć nierozpoznaną cukrzycę (zalecenie silne, dowody niskiej jakości, 1C)."
+  },
+  {
+   "q": "Podczas drenażu ropnia okołoodbytniczego widać przetokę, która przechodzi przez część zwieracza zewnętrznego. Co sugerują wytyczne?",
+   "options": [
+    "Fistulotomię w tym samym zabiegu",
+    "Założenie luźnego setonu drenującego",
+    "Sondowanie i wycięcie kanału przetoki",
+    "Zaopatrzenie przetoki płatem śluzówkowym"
+   ],
+   "correct": 1,
+   "explain": "Fistulotomia w ostrej fazie tylko przy niskiej przetoce podskórnej; przetoka obejmująca jakikolwiek mięsień zwieracz – luźny seton drenujący (2C)."
+  },
+  {
+   "q": "Kiedy wytyczne sugerują obrazowanie (MR, TK lub EUS) u chorego z podejrzeniem ropnia okołoodbytniczego?",
+   "options": [
+    "U każdego chorego przed nacięciem ropnia",
+    "Tylko u chorych powyżej 50. roku życia",
+    "Gdy CRP przekracza 100 mg/l w badaniu",
+    "Przy podejrzeniu ropnia nad dźwigaczem"
+   ],
+   "correct": 3,
+   "explain": "Obrazowanie sugeruje się przy nietypowym obrazie i podejrzeniu ukrytego ropnia nad dźwigaczem, złożonej przetoki lub okołoodbytowej choroby Leśniowskiego-Crohna."
+  },
+  {
+   "q": "Jak w badaniu z randomizacją wypadła aspiracja igłowa prostego ropnia okołoodbytowego w porównaniu z nacięciem i drenażem?",
+   "options": [
+    "Więcej nawrotów: 41% vs 15%",
+    "Mniej nawrotów: 15% vs 41%",
+    "Podobne nawroty, mniej bólu",
+    "Więcej przetok: 24% vs 16%"
+   ],
+   "correct": 0,
+   "explain": "Nawroty wynosiły 41% po aspiracji igłowej wobec 15% po nacięciu i drenażu – co potwierdza znaczenie pełnego drenażu."
+  },
+  {
+   "q": "Kobieta, 45 lat, po prostym drenażu ropnia, bez gorączki, bez zaczerwienienia wokół, bez chorób osłabiających odporność. Co z antybiotykiem wg WSES-AAST?",
+   "options": [
+    "Amoksycylina z kwasem klawulanowym 7 dni",
+    "Metronidazol z cyprofloksacyną 5–10 dni",
+    "Antybiotyk nie jest potrzebny",
+    "Jednorazowa dawka cefazoliny"
+   ],
+   "correct": 2,
+   "explain": "Antybiotyki po drenażu sugeruje się tylko przy sepsie, zakażeniu otaczających tkanek miękkich lub zaburzeniach odporności (2C)."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Ropień okołoodbytniczy – jakie badania krwi/moczu zawsze (wg WSES-AAST)?",
+   "back": "Glukoza, HbA1c, ketony w moczu – szukamy nierozpoznanej cukrzycy (1C). Morfologia, kreatynina, CRP, PCT, mleczany – przy objawach sepsy (2C)."
+  },
+  {
+   "front": "Kiedy obrazować ropień okołoodbytniczy i czym?",
+   "back": "Przy nietypowym obrazie, podejrzeniu ropnia nad dźwigaczem, złożonej przetoki lub choroby Leśniowskiego-Crohna: MR, TK lub EUS (2C)."
+  },
+  {
+   "front": "Leczenie ropnia okołoodbytniczego – podstawa i czas?",
+   "back": "Nacięcie i drenaż (1C). Z sepsą – pilnie; bez sepsy najlepiej w ciągu 24 h. Mały ropień u sprawnego chorego bez sepsy – można ambulatoryjnie."
+  },
+  {
+   "front": "Ropień + widoczna przetoka: kiedy fistulotomia, kiedy seton?",
+   "back": "Fistulotomia tylko przy przetoce podskórnej (bez zwieraczy). Przetoka obejmująca zwieracz → luźny seton drenujący. Bez widocznej przetoki – nie sondować."
+  },
+  {
+   "front": "Antybiotyk po drenażu ropnia okołoodbytniczego – wskazania?",
+   "back": "Sepsa, zakażenie otaczających tkanek miękkich, zaburzenia odporności (2C). Posiew ropy u chorych wysokiego ryzyka / z ryzykiem MDRO (2D)."
+  },
+  {
+   "front": "Nawroty ropnia: aspiracja igłą vs nacięcie?",
+   "back": "41% vs 15% (RCT). Ogólnie nawroty po drenażu sięgają 44%."
+  }
+ ],
+ "gloss": {
+  "EUS": "Endosonografia – tu USG endoanalne/endorektalne (głowica w odbycie).",
+  "MDRO": "Drobnoustroje wielolekooporne (ang. multidrug-resistant organisms).",
+  "AAST": "American Association for the Surgery of Trauma – amerykańskie towarzystwo chirurgii urazowej i ostrej.",
+  "PICO": "Schemat pytania badawczego: pacjent, interwencja, porównanie, wynik (ang. Patient, Intervention, Comparison, Outcome)."
+ }
+}

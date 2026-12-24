@@ -1,0 +1,337 @@
+{
+ "id": "2026-12-24-odbyt-wses-7-szczelina-odbytu",
+ "date": "2026-12-24",
+ "kind": "podstawy",
+ "domain": "chirurgia",
+ "extra": "odbyt-skora",
+ "minutes": 13,
+ "minutesFull": 13,
+ "long": false,
+ "lek": true,
+ "title": "Stany nagłe odbytu – wytyczne WSES-AAST 2021, cz. 7/7: ostra szczelina odbytu i wnioski",
+ "titleOrig": "Anorectal emergencies: WSES-AAST guidelines (7) Acute anal fissure, Conclusions)",
+ "why": "Szczelina odbytu to jeden z najczęstszych powodów bólu odbytu – „jak potłuczone szkło”. Ta część mówi, kiedy szczelina jest **nietypowa** (i trzeba szukać NChZJ, kiły, HIV, raka), jak leczyć zachowawczo (błonnik, **diltiazem/nifedypina**, lidokaina), dlaczego **nie rozszerzać ręcznie** i kiedy myśleć o sfinkterotomii.",
+ "scope": {
+  "full": true,
+  "text": "Część 7 z 7 pełnego tłumaczenia wytycznych WSES-AAST 2021 (bez bibliografii): rozdział 7 – ostra szczelina odbytu (7.A–7.F) i wnioski całych wytycznych. Tabela 1 (zestawienie zaleceń) nie jest powtórzona – zawiera te same zalecenia co tekst."
+ },
+ "readerNotes": [
+  "**Jak czytać siłę zaleceń:** „zalecamy” = zalecenie silne (1), „sugerujemy” = słabe (2); litera to jakość danych – A wysoka, B umiarkowana, C niska, D bardzo niska.",
+  "**Niespójność w oryginale:** zalecenie o operacji w fazie przewlekłej (po 8 tygodniach) brzmi „sugerujemy”, ale oznaczono je jako silne (1B). W tekście autorzy piszą o niepowodzeniu „6–8 tygodni” leczenia zachowawczego.",
+  "**Dane z przewlekłych szczelin:** badanie Perrottiego z maścią nifedypinową (95% vs 16% po 6 tygodniach) i metaanaliza CCB dotyczyły głównie szczelin **przewlekłych** – autorzy przenoszą je na ostre.",
+  "**Literówka „metrodinazole”** w oryginale – chodzi o metronidazol. Zalecenie o antybiotyku miejscowym wspomina „złą higienę narządów płciowych” – prawdopodobnie chodzi o higienę okolicy krocza/odbytu.",
+  "**Leki w Polsce:** maść z diltiazemem 2% lub nifedypiną i maść z nitrogliceryną (np. 0,4%) wykonuje się zwykle jako leki recepturowe; toksyna botulinowa w szczelinie jest stosowana poza rejestracją."
+ ],
+ "source": {
+  "authors": "Antonio Tarasconi, Gennaro Perrone, Justin Davies, Raul Coimbra, Ernest Moore, Francesco Azzaroli, Hariscine Abongwa, Belinda De Simone, Gaetano Gallo, Giorgio Rossi, Fikri Abu-Zidan, Vanni Agnoletti, Gianluigi de’Angelis, Nicola de’Angelis, Luca Ansaloni, Gian Luca Baiocchi, Paolo Carcoforo, Marco Ceresoli, Alain Chichom-Mefire, Salomone Di Saverio, Federica Gaiani, Mario Giuffrida, Andreas Hecker, Kenji Inaba, Michael Kelly, Andrew Kirkpatrick, Yoram Kluger, Ari Leppäniemi, Andrey Litvin, Carlos Ordoñez, Vittoria Pattonieri, Andrew Peitzman, Manos Pikoulis, Boris Sakakushev, Massimo Sartelli, Vishal Shelat, Edward Tan, Mario Testini, George Velmahos, Imtiaz Wani, Dieter Weber, Walter Biffl, Federico Coccolini, Fausto Catena",
+  "journal": "World Journal of Emergency Surgery",
+  "year": 2021,
+  "doi": "10.1186/s13017-021-00384-x",
+  "pmid": "34530908",
+  "pmcid": "PMC8447593",
+  "citation": "Tarasconi A, Perrone G, Davies J, et al. Anorectal emergencies: WSES-AAST guidelines. World J Emerg Surg. 2021;16(1):48."
+ },
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Tłumaczenie na język polski (część 7 z 7); pominięte bibliografia, numery odnośników oraz Tabela 1 i lista pytań (powtarzają dosłownie zalecenia z tekstu – każde zalecenie podano raz, przy pytaniu); dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "7. Ostra szczelina odbytu",
+   "en": "7) Acute anal fissure"
+  },
+  {
+   "t": "h3",
+   "pl": "7.A – Jaka jest rola badania przedmiotowego i badań biochemicznych u pacjenta z podejrzeniem ostrej szczeliny odbytu?",
+   "en": "7.A - in patients with suspected acute anal fissure, what is the role of clinical examination and biochemical investigations?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** na podstawie dostępnego piśmiennictwa nie można sformułować zalecenia co do roli badań biochemicznych u pacjentów z typową ostrą szczeliną odbytu.",
+   "en": "No recommendation can be made regarding the role of biochemical investigations in patients with typical acute anal fissure, based on the available literature."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z nietypową ostrą szczeliną odbytu sugerujemy zebranie ukierunkowanego wywiadu, pełne badanie przedmiotowe i badania laboratoryjne zależne od podejrzewanej choroby towarzyszącej, by wykluczyć inne przyczyny (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with atypical acute anal fissure, we suggest to collect a focused medical history and perform a complete physical examination and laboratory tests based on the suspected associated illness, to rule out other causes (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "Szczelina odbytu (ang. _anal fissure_, AF) to podłużne pęknięcie w kanale odbytu, które może sięgać od linii zębatej do brzegu odbytu. Szczelinę rozpoznaje się najczęściej w trzeciej dekadzie życia, bez różnic między płciami. Ok. **90%** szczelin leży w linii pośrodkowej z tyłu, a szczeliny przednie występują u 10% kobiet wobec 1% mężczyzn. Szczeliny rzadko leżą bocznie w kanale odbytu lub są mnogie. W tych nietypowych przypadkach trzeba wykluczyć choroby towarzyszące, takie jak nieswoiste zapalenie jelit (NChZJ), choroby przenoszone drogą płciową (HIV, kiła lub opryszczka), rak odbytu i odbytnicy lub gruźlica. Dokładna etiologia szczeliny odbytu nadal nie jest znana. Uraz mechaniczny twardym stolcem nie wystarcza do wyjaśnienia jej powstania, a na zaparcia skarży się mniej niż 25% pacjentów ze szczeliną. Ponadto badania manometryczne poparły teorię owrzodzenia niedokrwiennego, wykazując silną zależność między wzmożonym napięciem zwieracza wewnętrznego odbytu (ang. _internal anal sphincter_, IAS) a zmniejszonym przepływem krwi w anodermie.",
+   "en": "Anal fissure (AF) is a longitudinal tear within the anal canal that can extend from the dentate line to the anal verge. The diagnosis of AF commonly occurs in the third decade of life without any difference among sex. Approximately 90% of anal fissures are located posteriorly in the midline, while anterior fissures occur in 10% of women versus 1% of men. AF are rarely located laterally in the anal canal or multiple in number. In these atypical cases, associated diseases such as inflammatory bowel disease (IBD), sexually transmitted diseases (HIV, syphilis, or herpes), anorectal cancer, or tuberculosis should be ruled out. The exact etiology of AF is still unknown. Mechanical rauma caused by the passage of hard stools is not enough to explain their onset and less than 25% of patients with AF complains of constipation. Moreover, manometric studies have supported the ischemic ulcer theory, with a strong correlation between internal anal sphincter (IAS) hypertonia and decreased anodermal vascular blood flow."
+  },
+  {
+   "t": "p",
+   "pl": "Szczeliny odbytu dzieli się pod względem czasu trwania i morfologii na ostre i przewlekłe: ostre są powierzchowne, o wyraźnie odgraniczonych brzegach i trwają **krócej niż 6 tygodni**; przewlekłe cechują się dystalnym fałdem wartowniczym (ang. _sentinel tag_) i proksymalną przerośniętą brodawką odbytu, odsłonięciem włókien IAS w dnie szczeliny oraz objawami trwającymi ponad 6 tygodni.",
+   "en": "AF can be divided, temporally and morphologically, into acute and chronic: acute fissures are superficial, with well-demarcated edges and last less than 6 weeks; chronic fissures are characterized by a distal sentinel tag and a proximal hypertrophied anal papilla with the exposure of the IAS fibers at the base of the AF and symptoms for over 6 weeks."
+  },
+  {
+   "t": "p",
+   "pl": "Rozpoznanie szczeliny odbytu jest głównie kliniczne i opiera się na wywiadzie obecnym i przeszłym, w tym rodzinnym, oraz pełnym badaniu przedmiotowym. Pacjenci ze szczeliną często skarżą się na silny i długotrwały ból odbytu w trakcie i po defekacji, opisywany jako oddawanie „potłuczonego szkła”. Inne objawy to skurcz i/lub okresowe krwawienie przy defekacji. Gdy napięcie IAS jest bardzo duże, badanie per rectum może być bolesne, a badanie w znieczuleniu jest niezbędne, by wykluczyć inne choroby współistniejące, takie jak ropień lub przetoka odbytu. Na podstawie dostępnego piśmiennictwa nie można sformułować zalecenia co do badań biochemicznych u pacjentów z typową ostrą szczeliną odbytu lub podobnymi objawami. Gdy badanie przedmiotowe budzi podejrzenia, ale nie jest rozstrzygające, a podejrzewa się choroby współistniejące, badania laboratoryjne powinny zależeć od podejrzewanej choroby towarzyszącej, by wykluczyć inne przyczyny.",
+   "en": "The diagnosis of AF is mainly clinical and is based on recent and past medical history, including family history and complete physical examination. Patients with AF often complain of severe and prolonged anal pain, referred as passing a “broken glass”, during and after defecation. Other associated symptoms include spasm and/or intermittent bleeding with defecation. When the tone of the IAS is too high, digital rectal examination can be painful and an examination under anesthesia is indispensable to rule out other concomitant diseases such as anal abscess or fistula. No recommendation can be made regarding the role of biochemical investigations among patients presenting typical acute anal fissure or referring similar symptomatology, based on the available literature. In case of a suspicion but non-conclusive physical examination, when concomitant diseases are suspected, laboratory tests should be based on the supposed associated diseases to rule out other causes."
+  },
+  {
+   "t": "h3",
+   "pl": "7.B – Jakie badania obrazowe są właściwe u pacjenta z podejrzeniem ostrej szczeliny odbytu?",
+   "en": "- 7.B - in patients with suspected acute anal fissure, which are the appropriate imaging investigations?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** na podstawie dostępnego piśmiennictwa nie można sformułować zalecenia co do badań obrazowych u pacjentów z typową ostrą szczeliną odbytu.",
+   "en": "No recommendation can be made regarding the use of imaging investigations in patients with typical acute anal fissure, based on the available literature."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z nietypową ostrą szczeliną odbytu sugerujemy badania (endoskopię, TK, MR lub USG endoanalne) tylko przy podejrzeniu współistniejącego nieswoistego zapalenia jelit, raka odbytu lub jelita grubego albo utajonej sepsy okołoodbytowej (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with atypical acute anal fissure, we suggest to perform investigations (endoscopy, CT scan, MRI, or endoanal ultrasound) only in case of suspected concomitant inflammatory bowel disease, anal or colorectal cancer or occult perianal sepsis (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "Zwykle przy pierwszym zgłoszeniu ostrej szczeliny odbytu badania obrazowe nie są potrzebne. Gdy badanie przedmiotowe budzi podejrzenia, ale nie jest rozstrzygające – nie widać szczeliny, rozpoznanie jest niejasne, występuje istotne krwawienie jasnoczerwoną krwią u pacjenta ze zwiększonym ryzykiem raka jelita grubego lub po 50. roku życia albo są cechy wskazujące na wtórną szczelinę – mogą być potrzebne badania, takie jak USG endoanalne, endoskopia, TK lub MR. Wybór badania powinien zależeć od podejrzewanej choroby podstawowej. Manometria anorektalna może być wskazana u pacjentów po wcześniejszych operacjach, ale w trybie pilnym jest często zbyt bolesna, by ją wykonać.",
+   "en": "Usually, no imaging investigations are necessary at initial presentation of acute AF. In case of a suspicion but non-conclusive physical examination, if the fissure cannot be seen, the diagnosis is unclear, or if there is significant bright red bleeding in a patient with an increased risk for colorectal cancer or in patients above 50 years of age or if there are features suggesting a secondary anal fissure, imaging such as endo-anal ultrasound, endoscopy, CT scan, or MRI, may be required. The choice of the appropriate imaging technique should be driven by the suspected underling disease. Anorectal manometry could be indicated in patients who have undergone previous surgery, but it is frequently too painful to be performed with in the emergency setting."
+  },
+  {
+   "t": "h3",
+   "pl": "7.C – Jaka jest rola leczenia zachowawczego ostrej szczeliny odbytu?",
+   "en": "- 7.C - in patients with an acute anal fissure, what is the role of non-operative management?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ostrą szczeliną odbytu zalecamy leczenie zachowawcze jako leczenie pierwszego rzutu (zalecenie silne, dowody umiarkowanej jakości, 1B).",
+   "en": "In patients with acute anal fissure, we recommend non-operative management as the first-line treatment (strong recommendation based on moderate-quality evidence, 1B)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ostrą szczeliną odbytu zalecamy zmianę diety i stylu życia, ze zwiększeniem spożycia błonnika i wody (zalecenie silne, dowody umiarkowanej jakości, 1B).",
+   "en": "In patients with acute anal fissure, we recommend dietary and lifestyle changes, with increased fiber and water intake (strong recommendation based on moderate quality evidences, 1B)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ostrą szczeliną odbytu zalecamy niestosowanie ręcznego rozszerzania odbytu (zalecenie silne, dowody umiarkowanej jakości, 1B).",
+   "en": "In patients with acute anal fissure, we recommend against the use of manual dilatation (strong recommendation based on moderate quality evidences, 1B)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** na podstawie dostępnego piśmiennictwa nie można sformułować zalecenia co do kontrolowanego rozszerzania odbytu u pacjentów z ostrą szczeliną odbytu.",
+   "en": "No recommendation can be made regarding the use of controlled anal dilatation in patients with acute anal fissure, based on the available literature."
+  },
+  {
+   "t": "p",
+   "pl": "Początkowe leczenie szczelin odbytu jest farmakologiczne lub zachowawcze. Badań o leczeniu zachowawczym ostrej szczeliny jest niewiele: **50%** pacjentów nie będzie wymagać dalszego leczenia – problem ustępuje w ciągu **10–14 dni** dzięki środkom zachowawczym, takim jak nasiadówki, błonnik i leki miejscowe. Aby jednak zapobiec nawrotowi szczeliny, zaleca się łączenie zmian diety i stylu życia z leczeniem farmakologicznym.",
+   "en": "Initial treatment of anal fissures is medical or non-operative. There are only few studies concerning non-operative management in the treatment of acute AF: 50% of patients will not require further therapy solving the problem, in 10–14 days, with non-operative measures such as sitz baths, fiber, and topical agents. However, to prevent a recurrence of AF, the combined use of dietary and lifestyle changes and medical therapy are recommended."
+  },
+  {
+   "t": "p",
+   "pl": "Główne cele leczenia szczeliny to rozluźnienie IAS – co zmniejsza ból i ułatwia gojenie – ograniczenie urazu odbytu, zwiększenie przepływu krwi i leczenie bólu. Filary leczenia zachowawczego służące tym celom to:",
+   "en": "The primary goals of AF therapy are to achieve IAS relaxation, thus reducing pain and facilitating the healing process; minimize anal trauma; increase blood flow; and treat pain. To obtain these results the cornerstones of NOM are as follows:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "środki zmiękczające stolec (zwiększenie podaży płynów doustnie, dieta bogatoresztkowa lub suplementy błonnika i środki przeczyszczające zwiększające objętość stolca);",
+    "leki rozluźniające zwieracz (ciepłe nasiadówki, miejscowo antagoniści kanału wapniowego, np. diltiazem lub nifedypina, miejscowo azotany, np. nitrogliceryna, i wstrzyknięcie toksyny botulinowej, która powoduje przejściowe porażenie zwieracza odbytu na **2–3 miesiące**). Jak wspomniano, piśmiennictwo o ostrej szczelinie jest skąpe, a dostępne dane często mieszają się z danymi o szczelinie przewlekłej – dotyczy to zwłaszcza leków rozluźniających. W celu tzw. chemicznej sfinkterotomii stosowano kilka leków: zgodnie z patofizjologią choroby donory NO (triazotan glicerolu) rozszerzają naczynia i mogą wspierać gojenie szczeliny – zwiększają miejscowy przepływ krwi i zmniejszają napięcie IAS. Z kolei antagoniści kanału wapniowego (ang. _calcium channel blockers_, CCB) blokują wolne kanały wapniowe typu L w komórkach mięśni gładkich naczyń, zmniejszając napięcie IAS i zwiększając miejscowy przepływ krwi. W jednym prospektywnym badaniu z randomizacją i podwójnie ślepą próbą u 110 pacjentów z przewlekłą szczeliną Perrotti i wsp. wykazali skuteczność produkowanej przemysłowo maści (**0,3% nifedypina; 1,5% lidokaina**). Autorzy podali odsetek wygojenia **95% po 6 tygodniach** wobec 16% w grupie kontrolnej (1% hydrokortyzon i 1,5% lidokaina). Według niedawnego przeglądu systematycznego z metaanalizą, obejmującego 148 badań i 29 różnych metod leczenia nieoperacyjnego, CCB (diltiazem lub nifedypina) były skuteczniejsze od triazotanu glicerolu, z mniejszym ryzykiem bólu głowy i hipotensji. CCB wiążą się z odsetkiem wygojenia 65–95% i z wyraźnie korzystną efektywnością kosztową w porównaniu z innymi metodami zachowawczymi. Ponadto wobec możliwych działań ogólnoustrojowych i podobnych odsetków wygojenia i ustąpienia bólu sugeruje się miejscowe stosowanie CCB.",
+    "leczenie bólu (zob. pytanie 7.D)."
+   ],
+   "en": [
+    "Stool softeners (increased intake of oral fluids, high-fiber diet or fiber supplements, and bulk forming laxatives);",
+    "Sphincter muscle relaxers (warm sitz baths, local application of calcium channel blockers like Diltiazem or Nifedipine, local application of Nitrates like Nitroglycerin and Botulinum injection that determines a temporal paralysis of the anal sphincter muscle for 2–3 months). As already mentioned above, the literature regarding acute AF is scarce and the available data are often mixed with those regarding chronic AF, and this is especially true regarding muscle relaxers. Several pharmacological agents have been used with the purpose of inducing the so-called chemical sphincterotomy: based on the pathophysiology of the disease, NO donors (glyceryl trinitrate) are vasodilator and may support AF healing; they promote an increase in local blood flow and reduce IAS tone. On the other hand, calcium channel blockers (CCB) block slow L-type calcium channels of vascular smooth muscle cells, thus reducing the IAS tone and promoting an increase in local blood flow. In a single double-blind, randomized, prospective trial on 110 patients with chronic AF, Perrotti et al. [296] demonstrated the effectiveness of an industrially manufactured ointment (0.3% nifedipine; 1.5% lidocaine). The authors reported a healing rate of 95% after 6 weeks compared to 16% of control group (1% hydrocortisone and 1.5% lidocaine). According to a recent systematic review and meta-analysis, including 148 trials and 29 different non-surgical treatments, CCBs (diltiazem or nifedipine) were more effective than glyceryl trinitrate and with less risk of headache and hypotension [295]. In particular, CCBs are associated with a healing rate ranging from 65 to 95% [297, 298] and with a remarkable cost-effectiveness compared to other non-operative treatments [299]. Furthermore, considering the possibility of systemic side-effects and the similar rates of healing and pain relief [300], the topical use of CCBs is suggested.",
+    "Pain control (see question 7.D)."
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Nie ma ustalonego czasu trwania leczenia, ale sugeruje się stosowanie przez **co najmniej 6 tygodni**; ulga w bólu następuje zwykle po 14 dniach.",
+   "en": "There is no standard duration of therapy but administration for at least 6 weeks is suggested, with pain relief occurring usually after 14 days."
+  },
+  {
+   "t": "p",
+   "pl": "Wzmożone napięcie zwieracza wewnętrznego odbytu leczono dawniej ręcznym rozszerzaniem. Od tej praktyki odstąpiono z powodu dużego ryzyka nietrzymania stolca (przejściowe nietrzymanie może sięgać 30%, a trwałe 10%) oraz przewagi sfinkterotomii wewnętrznej. Boczna sfinkterotomia wewnętrzna ma jednak własne powikłania rany – przetokę, krwawienie, ropień lub niegojącą się ranę – u nawet 3% pacjentów. Dlatego ostatnio opracowano i wprowadzono mniej urazowe, precyzyjne, mierzalne i powtarzalne techniki rozszerzania odbytu: rozszerzanie balonem i rozszerzanie etapowe dawały odsetki wygojenia porównywalne ze sfinkterotomią wewnętrzną, przy odsetkach powikłań i nietrzymania bliskich zeru. Wyniki te potwierdziło niedawno badanie z długą obserwacją. Niestety wszystkie te badania dotyczą głównie szczelin przewlekłych. Dlatego kontrolowane rozszerzanie odbytu można włączyć do leczenia zachowawczego i rozważyć przed leczeniem operacyjnym przewlekłej szczeliny, ale dostępne dane nie wystarczają do zalecenia w ostrej sytuacji.",
+   "en": "The hypertonicity of internal anal sphincter was historically treated with manual dilatation. This practice was abandoned, due to the high risk of incontinence (temporary and permanent incontinence rates can reach 30% and 10%, respectively) and the superiority of internal sphincterotomy. Nevertheless, lateral internal sphincterotomy has its own wound-related complications including fistula, bleeding, abscess, or non-healing wound in up to 3% of patients. For these reasons, less traumatic, precise, measurable, and reproducible techniques of anal dilatation were recently designed and introduced into practice: balloon dilatation and staged dilatation showed healing rates superimposable to those obtained after internal sphincterotomy, with complication and incontinence rates near zero. These results were recently confirmed in a long-term follow-up study. Unfortunately, all the studies cited above are mainly focused on chronic anal fissures. For these reasons, controlled anal dilatation could be included in the non-operative management and could be taken into account before surgical treatment of chronic anal fissure, but the available data are not enough to make recommendation in the acute setting."
+  },
+  {
+   "t": "h3",
+   "pl": "7.D – Jakie leczenie bólu jest właściwe w ostrej szczelinie odbytu?",
+   "en": "- 7.D - in patients with an acute anal fissure, what is the appropriate approach for pain control?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ostrą szczeliną odbytu przy niewystarczającej kontroli bólu sugerujemy dołączenie leków miejscowo znieczulających i zwykłych leków przeciwbólowych (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with acute anal fissure, we suggest the integration of topical anesthetics and common pain killers in case of inadequate pain control (weak recommendation based on low-quality evidences, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** na podstawie dostępnego piśmiennictwa nie można sformułować zalecenia co do wstrzyknięć toksyny botulinowej u pacjentów z ostrą szczeliną odbytu.",
+   "en": "No recommendation can be made regarding the use of botulinum injections in patients with acute anal fissure, based on the available literature."
+  },
+  {
+   "t": "p",
+   "pl": "Odpowiednie leczenie bólu jest filarem postępowania w ostrej szczelinie odbytu; brak bólu pomaga zmniejszyć napięcie IAS i sprzyja prawidłowym nawykom wypróżniania, zapobiegając rozdzierającemu bólowi przy defekacji. Leki przeciwbólowe znoszą bowiem stały odruchowy skurcz zwieracza odbytu, zmniejszając miejscowe niedokrwienie i wspomagając gojenie szczeliny. Lidokaina to najczęściej przepisywany lek miejscowo znieczulający w szczelinie odbytu, a leki przeciwbólowe, takie jak paracetamol lub ibuprofen (doustnie lub pozajelitowo), i/lub nastrzyknięcie okolicy okołoodbytowej lekiem znieczulającym są wskazane u pacjentów z silnym ostrym bólem.",
+   "en": "Adequate pain control is a cornerstone of acute AF management; the absence of pain helps reducing the tone of IAS and promotes correct bowel habits, preventing the excruciating pain associated with defecation. In fact, analgesics relief the constant reflex spasm of the anal sphincter and thus reducing local ischemia and enhancing fissure healing. Lidocaine is the most commonly prescribed topical anesthetic for anal fissures, while administration of pain killers like paracetamol or ibuprofen (either oral or parenteral) and/or perianal infiltration of anesthetics are indicated for patients with severe acute pain."
+  },
+  {
+   "t": "p",
+   "pl": "Mechanizm działania toksyny botulinowej w mięśniach poprzecznie prążkowanych jest dobrze znany: działa na presynaptyczne zakończenie nerwowe złącza nerwowo-mięśniowego, zmniejszając uwalnianie acetylocholiny. Kilka badań oceniało toksynę botulinową w szczelinie odbytu i wykazało jej skuteczność we wspomaganiu gojenia szczelin opornych na leczenie pierwszego rzutu CCB lub triazotanem glicerolu. Nadal jednak brak zgody co do dawki, preparatu i miejsca wstrzyknięcia. Tylko jedno badanie, Othmana i wsp., dotyczyło leczenia ostrej szczeliny. Autorzy porównali wstrzyknięcie obustronne (grupa 1) i tylne (grupa 2) toksyny botulinowej u pacjentów ze szczeliną. W obu grupach szczelina wygoiła się odpowiednio po 5,20 i 5,40 tygodnia, a ulga w bólu nastąpiła wcześniej w grupie 2 (8,45 vs 7,2 dnia). Autorzy wnioskowali, że pojedyncze wstrzyknięcie tylne jest lepiej tolerowane i mniej bolesne niż obustronne. Kilka innych badań oceniało toksynę botulinową w szczelinie przewlekłej. Ich wyniki co do dawki, preparatu i miejsca wstrzyknięcia są ciekawe, ale nie można ich przenieść na leczenie ostrej szczeliny.",
+   "en": "The mechanism of Botulinum toxin in striated muscle is well known: it acts on the presynaptic nerve terminal of the neuromuscular junction reducing the release of acetylcholine. Several studies investigated the role of Botulinum toxin on AF, demonstrating the effectiveness in promoting healing of AF refractory to the first-line treatment with CCB or glyceryl trinitrate. However, there are still controversies regarding the dose, preparation, and the site of injection. Only one study by Othman et al. focused on the treatment of acute AF. The authors compared the bilateral (group 1) or posterior (group 2) use of Botulinum toxin in patients with AF. In both groups healing of the AF has been reached in 5.20 and 5.40 weeks, respectively, whereas pain relief occurred earlier in group 2 (8.45 vs 7.2 days). The authors concluded that the use of a single posterior injection is more tolerable and less painful than bilateral injection. Few other studies analyzed the role of Botulinum toxin for the treatment of chronic AF. The results of these studies regarding the dose, preparation, and the site of injection are interesting but cannot be extended to the treatment of acute anal fissures."
+  },
+  {
+   "t": "h3",
+   "pl": "7.E – Czy antybiotykoterapia ma rolę w ostrej szczelinie odbytu?",
+   "en": "- 7.E - in patients with an acute anal fissure, is there a role for antibiotic therapy?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ostrą szczeliną odbytu sugerujemy antybiotyki miejscowe przy możliwej gorszej współpracy w leczeniu lub złej higienie okolicy narządów płciowych (zalecenie słabe, dowody bardzo niskiej jakości, 2D).",
+   "en": "In patients with acute anal fissure, we suggest the use of topical antibiotics in case of potential reduced therapeutic compliance or poor genital hygiene (weak recommendation based on very low-quality evidences, 2D)."
+  },
+  {
+   "t": "p",
+   "pl": "Według Garga antybiotyki należy zostawić dla przewlekłej lub ostrej na tle przewlekłej szczeliny, w której może występować zakażenie o małym nasileniu. W niedawnym prospektywnym, kontrolowanym badaniu z randomizacją 100 pacjentów z ostrą szczeliną przydzielono losowo do dwóch grup (grupa 1: 5% lidokaina; grupa 2: 5% lidokaina z kremem z metronidazolem). Wszyscy stosowali leczenie **3 razy dziennie przez 4 tygodnie**. Ból oceniano w wizualnej skali analogowej. Pod koniec 2. i 4. tygodnia stwierdzono istotną statystycznie różnicę między grupami, w obu przypadkach na korzyść grupy 2 (2 tygodnie: 3,3 vs 2,6, p = 0,004; 4 tygodnie: 2,47 vs 1,36, p < 0,001). Końcowy odsetek wygojenia wynosił 56% w grupie 1 i 86% w grupie 2. Autorzy sugerowali dodanie metronidazolu do tradycyjnego leczenia.",
+   "en": "According to Garg, the use of antibiotics should be reserved for chronic or acute-on-chronic AF in which there can be a low-grade infection. In a recent prospective controlled randomized study, 100 patients with acute AF were randomly divided into two groups (group 1: 5% lidocaine; group 2: 5% lidocaine plus metronidazole cream). All patients applied the therapy 3 times per day for 4 weeks. Pain was assessed using a visual analog scale. At the end of 2nd and 4th week, there was a statistically significant difference between the two groups and in both cases in favor of group 2 (2 weeks 3.3 vs 2.6, p = 0.004;4 weeks 2.47 vs 1.36, p < 0.001). The final healing rate was 56% in group 1 and 86% in group 2. The authors suggested the use of metrodinazole in addition to the traditional therapies."
+  },
+  {
+   "t": "p",
+   "pl": "Biorąc jednak pod uwagę ograniczenia metodologiczne badania i brak dodatkowych dowodów, zalecenia co do antybiotyków w leczeniu ostrej szczeliny odbytu są słabe.",
+   "en": "However, considering the methodological limitations of the study and the absence of additional evidence, the recommendations on the use of antibiotics in the treatment of acute AF is weak."
+  },
+  {
+   "t": "h3",
+   "pl": "7.F – Jakie są wskazania do leczenia operacyjnego ostrej szczeliny odbytu, kiedy operować i jaka technika jest najwłaściwsza?",
+   "en": "- 7.F - in patients with an acute anal fissure, what are the indications for surgical treatment and what is the appropriate timing for surgery? If indicated, what is the most appropriate surgical approach?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ostrą szczeliną odbytu sugerujemy niestosowanie leczenia operacyjnego (zalecenie słabe, dowody umiarkowanej jakości, 2B).",
+   "en": "In patients with acute anal fissure, we suggest against surgical treatment (weak recommendation based on moderate quality evidences, 2B)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów ze szczeliną odbytu sugerujemy leczenie operacyjne w fazie przewlekłej, gdy brak odpowiedzi po **8 tygodniach** leczenia zachowawczego (zalecenie silne, dowody umiarkowanej jakości, 1B).",
+   "en": "In patients with anal fissure, we suggest surgical treatment in the chronic phase, if non-responsive after 8 weeks non-operative management (strong recommendation based on moderate quality evidences, 1B)."
+  },
+  {
+   "t": "p",
+   "pl": "Pacjentów z ostrą szczeliną odbytu należy leczyć połączeniem zmian diety i stylu życia oraz leczenia farmakologicznego. Leczenie operacyjne sugeruje się tylko w fazie przewlekłej, po niepowodzeniu 6–8 tygodni leczenia zachowawczego. W tej sytuacji preferowaną techniką jest boczna sfinkterotomia wewnętrzna – z mniejszym odsetkiem nawrotów, większym zadowoleniem pacjentów i odsetkiem wygojenia powyżej 90%. Otwarta i zamknięta boczna sfinkterotomia wewnętrzna dają podobne wyniki, choć w prospektywnym badaniu z randomizacją otwarta wiązała się z większym bólem pooperacyjnym i opóźnionym gojeniem rany po roku. Obie techniki przewyższają fissurektomię i sfinkterotomię tylną pod względem odsetka wygojenia, bólu pooperacyjnego i nietrzymania stolca.",
+   "en": "Patients with an acute AF should be managed with a combination of dietary and lifestyle modification and medical therapy. A surgical approach is suggested only in the chronic phase, after the failure of 6–8 weeks of NOM. In this context, lateral internal sphincterotomy is the preferred technique with a lower recurrence rate, a higher patient satisfaction, and a healing rate of over 90%. Open and closed lateral internal sphincterotomy have similar results although in a prospective randomized study, open lateral internal sphincterotomy was associated with higher post-operative pain and a delayed wound healing at 1 year. Both techniques are superior with respect to fissurectomy and posterior sphincterotomy in terms of healing rate, post-operative pain, and fecal incontinence."
+  },
+  {
+   "t": "h",
+   "pl": "Wnioski",
+   "en": "Conclusions"
+  },
+  {
+   "t": "p",
+   "pl": "Stany nagłe odbytu i odbytnicy to częsta przyczyna zgłoszeń na SOR; obejmują wiele chorób – od łagodnych po zagrażające życiu. Obecnie w piśmiennictwie brak wytycznych dotyczących szczególnej sytuacji ostrej chirurgii chorób odbytu i odbytnicy. Dlatego te wytyczne przedstawiają oparte na dowodach międzynarodowe stanowiska konsensusu dotyczące postępowania w stanach nagłych odbytu i odbytnicy, wypracowane przez panel ekspertów, i mają poprawić wiedzę i świadomość lekarzy na całym świecie w tym temacie. Struktura wytycznych – siedem głównych tematów obejmujących cały proces postępowania z pacjentem w stanie nagłym odbytu i odbytnicy – daje aktualne, łatwe w użyciu narzędzie, które może pomóc lekarzom i chirurgom w podejmowaniu decyzji.",
+   "en": "Anorectal emergencies are common causes of ED referral and comprise a great variety of diseases, ranging from benign to life-threatening. Currently, there are no guidelines available in the literature addressing the specific setting of acute care surgery for anorectal disease. For these reasons, these guidelines present evidence-based international consensus statements on the management of anorectal emergencies from collaboration of a panel of experts and are intended to improve the knowledge and the awareness of physicians around the world on this specific topic. The structure of the guidelines, divided into seven main topics that cover the entire management process of patients with anorectal emergencies, provides an up-to-date, easy-to-use tool that can help physicians and surgeons during the decision-making process."
+  }
+ ],
+ "keyPoints": [
+  "Szczelina: podłużne pęknięcie od linii zębatej do brzegu odbytu; **90% w linii pośrodkowej z tyłu**; przednie u 10% kobiet i 1% mężczyzn. Ostra < 6 tygodni; przewlekła – fałd wartowniczy, przerośnięta brodawka, widoczne włókna IAS.",
+  "**Nietypowa** (boczna, mnoga) → szukaj NChZJ, chorób przenoszonych drogą płciową (HIV, kiła, opryszczka), raka, gruźlicy; wtedy badania lab./obrazowe celowane (2C).",
+  "Leczenie zachowawcze pierwszego rzutu (1B) + błonnik i woda (1B): 50% chorych zdrowieje w 10–14 dni. Leczenie co najmniej 6 tygodni; ból mija zwykle po 14 dniach.",
+  "CCB miejscowo (diltiazem, nifedypina) – skuteczniejsze od nitrogliceryny i z mniejszym ryzykiem bólu głowy; gojenie 65–95%.",
+  "**Nie rozszerzać ręcznie** (1B): nietrzymanie przejściowe do 30%, trwałe do 10%. Kontrolowane rozszerzanie (balon) – brak zalecenia w ostrej szczelinie.",
+  "Ostra szczelina – bez operacji (2B); operacja w fazie przewlekłej po 8 tygodniach bez poprawy – boczna sfinkterotomia wewnętrzna (gojenie > 90%)."
+ ],
+ "practice": [
+  "Ból „jak tłuczone szkło” przy defekacji i krew na papierze → rozchyl pośladki i obejrzyj; gdy per rectum jest zbyt bolesne, a trzeba wykluczyć ropień lub przetokę – badanie w znieczuleniu.",
+  "Szczelina w linii pośrodkowej z tyłu: błonnik, płyny, ciepłe nasiadówki, maść z diltiazemem lub nifedypiną (z lidokainą) przez co najmniej 6 tygodni, paracetamol/ibuprofen przy silnym bólu.",
+  "Szczelina boczna lub mnoga: szukaj choroby Leśniowskiego-Crohna, kiły, HIV, raka – zleć odpowiednie badania.",
+  "Brak poprawy po 6–8 tygodniach → skieruj do chirurga (sfinkterotomia boczna)."
+ ],
+ "safety": [
+  "Ręczne rozszerzanie odbytu grozi nietrzymaniem stolca – nie wykonuj.",
+  "Sfinkterotomia boczna ma powikłania rany (przetoka, krwawienie, ropień, niegojąca się rana) do 3%.",
+  "Krwawienie jasnoczerwone u chorego po 50. roku życia lub z ryzykiem raka jelita grubego – nie poprzestawaj na rozpoznaniu szczeliny."
+ ],
+ "quiz": [
+  {
+   "q": "Kobieta, 29 lat, ból „jak potłuczone szkło” przy defekacji od 10 dni. W badaniu szczelina w linii pośrodkowej z tyłu. Jakie leczenie pierwszego rzutu?",
+   "options": [
+    "Boczna sfinkterotomia wewnętrzna",
+    "Ręczne rozszerzenie odbytu w znieczuleniu",
+    "Błonnik, płyny i miejscowy antagonista wapnia",
+    "Wstrzyknięcie toksyny botulinowej w zwieracz"
+   ],
+   "correct": 2,
+   "explain": "W ostrej szczelinie zaleca się leczenie zachowawcze (1B) ze zmianą diety (błonnik, woda, 1B); miejscowo sugeruje się antagonistów wapnia (diltiazem, nifedypina)."
+  },
+  {
+   "q": "Szczelina odbytu położona bocznie u 35-letniego mężczyzny. Na co wskazuje takie położenie?",
+   "options": [
+    "Na typową szczelinę po zaparciach",
+    "Na możliwą chorobę towarzyszącą",
+    "Na szczelinę przewlekłą z fałdem",
+    "Na wzmożone napięcie zwieracza"
+   ],
+   "correct": 1,
+   "explain": "Szczeliny boczne lub mnogie są nietypowe – trzeba wykluczyć NChZJ, choroby przenoszone drogą płciową (HIV, kiła, opryszczka), raka lub gruźlicę."
+  },
+  {
+   "q": "Dlaczego odstąpiono od ręcznego rozszerzania odbytu w leczeniu szczeliny?",
+   "options": [
+    "Z powodu ryzyka nietrzymania stolca",
+    "Z powodu częstych ropni okołoodbytowych",
+    "Z powodu konieczności znieczulenia",
+    "Z powodu dużego ryzyka krwotoku"
+   ],
+   "correct": 0,
+   "explain": "Ręczne rozszerzanie wiąże się z dużym ryzykiem nietrzymania stolca (przejściowe do 30%, trwałe do 10%), a sfinkterotomia wewnętrzna jest skuteczniejsza."
+  },
+  {
+   "q": "Jak długo co najmniej wytyczne sugerują stosować leczenie zachowawcze szczeliny odbytu?",
+   "options": [
+    "2 tygodnie",
+    "4 tygodnie",
+    "6 tygodni",
+    "12 tygodni"
+   ],
+   "correct": 2,
+   "explain": "Brak ustalonego czasu, ale sugeruje się co najmniej 6 tygodni; ulga w bólu następuje zwykle po 14 dniach."
+  },
+  {
+   "q": "Co wykazało badanie z randomizacją (100 chorych z ostrą szczeliną) porównujące 5% lidokainę z lidokainą i kremem z metronidazolem?",
+   "options": [
+    "Podobne gojenie, ale mniej bólu z metronidazolem",
+    "Gojenie 86% vs 56% na korzyść metronidazolu",
+    "Gojenie 56% vs 86% na korzyść samej lidokainy",
+    "Więcej działań niepożądanych z metronidazolem"
+   ],
+   "correct": 1,
+   "explain": "Końcowy odsetek wygojenia: 56% (sama lidokaina) vs 86% (lidokaina + metronidazol); mniejszy ból po 2 i 4 tygodniach. Ograniczenia metodologiczne – zalecenie słabe (2D)."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Szczelina odbytu – typowe położenie?",
+   "back": "90% w linii pośrodkowej z tyłu; przednie u 10% kobiet i 1% mężczyzn. Boczne lub mnogie = nietypowe → szukaj NChZJ, STI (HIV, kiła, opryszczka), raka, gruźlicy."
+  },
+  {
+   "front": "Ostra vs przewlekła szczelina odbytu?",
+   "back": "Ostra: powierzchowna, ostre brzegi, < 6 tygodni. Przewlekła: > 6 tygodni, fałd wartowniczy, przerośnięta brodawka, widoczne włókna zwieracza wewnętrznego."
+  },
+  {
+   "front": "Szczelina odbytu – leczenie zachowawcze?",
+   "back": "Błonnik, płyny, środki zwiększające objętość stolca; ciepłe nasiadówki; miejscowo CCB (diltiazem/nifedypina) lub azotany; lidokaina, paracetamol/ibuprofen. Co najmniej 6 tygodni."
+  },
+  {
+   "front": "Maść 0,3% nifedypina + 1,5% lidokaina w przewlekłej szczelinie (Perrotti)?",
+   "back": "Wygojenie 95% po 6 tygodniach vs 16% (1% hydrokortyzon + 1,5% lidokaina)."
+  },
+  {
+   "front": "Dlaczego nie ręczne rozszerzanie odbytu?",
+   "back": "Nietrzymanie przejściowe do 30%, trwałe do 10%; sfinkterotomia skuteczniejsza (1B – zalecenie przeciw)."
+  },
+  {
+   "front": "Szczelina odbytu – kiedy operacja i jaka?",
+   "back": "Nie w ostrej (2B). W przewlekłej po 8 tygodniach bez poprawy (1B): boczna sfinkterotomia wewnętrzna – gojenie > 90%, powikłania rany do 3%."
+  }
+ ],
+ "gloss": {
+  "AF": "Szczelina odbytu (ang. anal fissure) – w tym artykule nie migotanie przedsionków.",
+  "IAS": "Zwieracz wewnętrzny odbytu (ang. internal anal sphincter).",
+  "CCB": "Antagoniści kanału wapniowego (ang. calcium channel blockers), np. diltiazem, nifedypina.",
+  "NO": "Tlenek azotu – donorem jest np. nitrogliceryna."
+ }
+}

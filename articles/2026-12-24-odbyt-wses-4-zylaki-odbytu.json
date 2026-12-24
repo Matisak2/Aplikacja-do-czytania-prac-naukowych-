@@ -1,0 +1,389 @@
+{
+ "id": "2026-12-24-odbyt-wses-4-zylaki-odbytu",
+ "date": "2026-12-24",
+ "kind": "podstawy",
+ "domain": "chirurgia",
+ "extra": "odbyt-skora",
+ "minutes": 22,
+ "minutesFull": 22,
+ "long": false,
+ "lek": true,
+ "title": "Stany nagłe odbytu – wytyczne WSES-AAST 2021, cz. 4/7: krwawiące żylaki odbytu i odbytnicy",
+ "titleOrig": "Anorectal emergencies: WSES-AAST guidelines (4) Bleeding anorectal varices)",
+ "why": "Żylaki odbytnicy w nadciśnieniu wrotnym łatwo pomylić z hemoroidami, a krwawienie z nich bywa śmiertelne. To świetna powtórka **postępowania w krwawieniu u chorego z marskością**: restrykcyjne przetaczanie (Hb 7–9 g/dl), terlipresyna/oktreotyd, **antybiotyk profilaktyczny**, β-blokery, TIPS i podejście „step-up”.",
+ "scope": {
+  "full": true,
+  "text": "Część 4 z 7 pełnego tłumaczenia wytycznych WSES-AAST 2021 (bez bibliografii): rozdział 4 – krwawiące żylaki odbytu i odbytnicy (4.A–4.G). Tabela 1 (zestawienie zaleceń) nie jest powtórzona – zawiera te same zalecenia co tekst."
+ },
+ "readerNotes": [
+  "**Jak czytać siłę zaleceń:** „zalecamy” = zalecenie silne (1), „sugerujemy” = słabe (2); litera to jakość danych – A wysoka, B umiarkowana, C niska, D bardzo niska.",
+  "**Dane przeniesione z żylaków przełyku:** brak badań leków naczynioaktywnych i β-blokerów w żylakach odbytnicy – zalecenia (2D) wynikają z analogii do krwawienia z żylaków przełyku i żołądka. Szczegóły – w wytycznych hepatologicznych (np. Baveno VII, EASL).",
+  "**Progi przetoczeń AGA** (hematokryt > 25%, płytki > 50 000/µl, fibrynogen > 120 mg/dl) podano wprost za wytycznymi amerykańskimi; w Polsce fibrynogen zwykle w g/l (120 mg/dl = 1,2 g/l).",
+  "**Propranolol / karwedilol:** zdanie „50 to 75% of patients with propranolol or carvedilol, respectively” rozumiemy jako ok. 50% przy propranololu i 75% przy karwedilolu.",
+  "**Liczby rokownicze z małych serii:** 80% zgonów w ciągu 2 miesięcy (Bittinger) dotyczy niewielkiej retrospektywnej grupy; zgony wynikały z niewydolności wątroby, nie z samego krwotoku."
+ ],
+ "source": {
+  "authors": "Antonio Tarasconi, Gennaro Perrone, Justin Davies, Raul Coimbra, Ernest Moore, Francesco Azzaroli, Hariscine Abongwa, Belinda De Simone, Gaetano Gallo, Giorgio Rossi, Fikri Abu-Zidan, Vanni Agnoletti, Gianluigi de’Angelis, Nicola de’Angelis, Luca Ansaloni, Gian Luca Baiocchi, Paolo Carcoforo, Marco Ceresoli, Alain Chichom-Mefire, Salomone Di Saverio, Federica Gaiani, Mario Giuffrida, Andreas Hecker, Kenji Inaba, Michael Kelly, Andrew Kirkpatrick, Yoram Kluger, Ari Leppäniemi, Andrey Litvin, Carlos Ordoñez, Vittoria Pattonieri, Andrew Peitzman, Manos Pikoulis, Boris Sakakushev, Massimo Sartelli, Vishal Shelat, Edward Tan, Mario Testini, George Velmahos, Imtiaz Wani, Dieter Weber, Walter Biffl, Federico Coccolini, Fausto Catena",
+  "journal": "World Journal of Emergency Surgery",
+  "year": 2021,
+  "doi": "10.1186/s13017-021-00384-x",
+  "pmid": "34530908",
+  "pmcid": "PMC8447593",
+  "citation": "Tarasconi A, Perrone G, Davies J, et al. Anorectal emergencies: WSES-AAST guidelines. World J Emerg Surg. 2021;16(1):48."
+ },
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Tłumaczenie na język polski (część 4 z 7); pominięte bibliografia, numery odnośników oraz Tabela 1 i lista pytań (powtarzają dosłownie zalecenia z tekstu – każde zalecenie podano raz, przy pytaniu); dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "4. Krwawiące żylaki odbytu i odbytnicy",
+   "en": "4) Bleeding anorectal varices"
+  },
+  {
+   "t": "h3",
+   "pl": "4.A – Jaka jest rola badania przedmiotowego i badań biochemicznych u pacjenta z podejrzeniem krwawiących żylaków odbytu i odbytnicy?",
+   "en": "4.A - in patients with suspected bleeding anorectal varices, what is the role of clinical examination and biochemical investigations?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z podejrzeniem krwawiących żylaków odbytu i odbytnicy sugerujemy zebranie ukierunkowanego wywiadu i pełne badanie przedmiotowe, w tym per rectum, by wykluczyć inne przyczyny krwawienia z dolnego odcinka przewodu pokarmowego (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with suspected bleeding anorectal varices, we suggest to collect a focused medical history and to perform a complete physical examination, including a digital rectal examination, to rule out other causes of lower gastrointestinal bleeding (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z podejrzeniem żylaków odbytu i odbytnicy sugerujemy ocenę parametrów życiowych, oznaczenie hemoglobiny i hematokrytu oraz ocenę krzepnięcia, by określić ciężkość krwawienia (zalecenie słabe, dowody niskiej jakości, 2C). Przy ciężkim krwawieniu sugerujemy oznaczenie grupy krwi i próbę krzyżową (zalecenie słabe, dowody bardzo niskiej jakości, 2D).",
+   "en": "In patients with suspected anorectal varices, we suggest to check vital signs, to determine hemoglobin and hematocrit, and to assess coagulation, to evaluate the severity of the bleeding (weak recommendation based on low-quality evidence, 2C). In case of severe bleeding, we suggest blood typing and cross-matching (weak recommendation based on very low-quality evidence, 2D)."
+  },
+  {
+   "t": "p",
+   "pl": "Żylaki odbytu i odbytnicy (ang. _anorectal varices_, ARV) zdefiniowano jako odrębne, poszerzone żyły podśluzówkowe, sięgające powyżej linii zębatej do odbytnicy. Są znanym powikłaniem nadciśnienia wrotnego i mogą występować u nawet 89% pacjentów z ciśnieniem wrotnym powyżej 10 mm Hg, choć ogólna częstość w populacji jest mała. Mimo tak dużej częstości poważny krwotok z ARV jest rzadki – istotne krwawienie opisuje się u mniej niż 5% takich pacjentów – ale może być śmiertelny. Obecność ARV nie zależy bezpośrednio od konkretnej przyczyny nadciśnienia wrotnego ani od stopnia czy rozległości innych żylaków (przełyku lub żołądka); jedyną wskazówką do podejrzenia tej choroby jest krwawienie z odbytu u pacjenta z długotrwałym lub niekontrolowanym nadciśnieniem wrotnym.",
+   "en": "Anorectal varices (ARV) have been defined as discrete, dilated, and submucosal veins, extending proximal to the dentate line and into the rectum. They are a known complication of portal hypertension and can occur in up to 89% of patients with the portal pressure above 10 mmhg, although the overall incidence in the general population is low. Despite this high prevalence, serious hemorrhage from ARV is uncommon, with significant bleeding reported in less than 5% of such patients, but can be fatal. The presence of ARV is not directly related to a specific cause of portal hypertension, nor to the grade or extension of other varices (esophageal or gastric); the only clue to suspect this disease is the presence of anorectal bleeding in patients with a history of long-standing or uncontrolled portal hypertension."
+  },
+  {
+   "t": "p",
+   "pl": "Jak już wspomniano przy krwawiących guzkach krwawniczych, wstępna ocena pacjenta ze świeżą krwią w stolcu powinna przebiegać według zasad postępowania w ostrym krwawieniu z dolnego odcinka przewodu pokarmowego. W przypadku ARV prawidłowy i dokładny wywiad jest kluczowy, by podejrzewać tę chorobę, i może kierować dalszą diagnostyką. Trzeba określić ciężkość krwawienia i prawidłowo stratyfikować ryzyko każdego pacjenta. Badania krwi powinny obejmować morfologię, elektrolity, azot mocznika, kreatyninę i ocenę krzepnięcia. U pacjentów z objawami ciężkiego krwawienia już przy pierwszej ocenie należy zlecić oznaczenie grupy krwi i próbę krzyżową do ewentualnego przetoczenia. Ponadto wskazane jest wykonanie testu ciążowego za zgodą kobiety, jeśli są wątpliwości co do ciąży. Strategia stratyfikacji ryzyka jest taka sama jak omówiona przy krwawiących guzkach krwawniczych.",
+   "en": "As already mentioned in relation to bleeding hemorrhoids, the first assessment of patients with haematochezia should follow the indications for the management of acute LIGB. In the case of ARV, a correct and thorough medical history is crucial to suspect this specific disease and can guide the subsequent diagnostic process. It is necessary to define the severity of bleeding and to correctly stratify the risk for every patient. Blood test should include a CBC, serum electrolytes, blood urea nitrogen, creatinine, and the coagulation assessment. Blood type and crossmatch for possible transfusion of blood components should also be ordered at the time of initial assessment for patients with signs of severe bleeding. Furthermore, it is advisable to carry out a pregnancy test with the woman’s consent if there is any doubt about pregnancy. The risk stratification strategy is superimposable to what has already been discussed in the bleeding hemorrhoids section."
+  },
+  {
+   "t": "h3",
+   "pl": "4.B – Jakie badania obrazowe są właściwe u pacjenta z podejrzeniem krwawiących żylaków odbytu i odbytnicy?",
+   "en": "- 4.B - in patients with suspected bleeding anorectal varices, which are the appropriate imaging investigations?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z krwawiącymi żylakami odbytu i odbytnicy sugerujemy endosonografię (EUS) ± badanie dopplerowskie z kolorowym kodowaniem przepływu jako narzędzie diagnostyczne drugiego rzutu, zwłaszcza przy głębokich żylakach odbytnicy lub w razie wątpliwości (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with bleeding anorectal varices, we suggest EUS +/- color Doppler evaluation as a second line diagnostic tool, especially for deep rectal varices or when in doubt (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z krwawiącymi żylakami odbytu i odbytnicy, u których endoskopia i EUS nie wykazały miejsca krwawienia, lub gdy EUS jest niedostępna, sugerujemy TK z kontrastem (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with bleeding anorectal varices and failed detection of bleeding site at endoscopy and EUS, or whenever EUS is not available, we suggest to perform contrast-enhanced CT-scan (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u kobiet w ciąży z krwawiącymi żylakami odbytu i odbytnicy, gdy USG nie wykazało miejsca krwawienia, sugerujemy angiografię MR, jeśli jest dostępna i pozwala na to sytuacja kliniczna (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In pregnant patients with bleeding anorectal varices and failed US detection of bleeding site, we suggest to perform MRI angiography, if available and if allowed by the clinical scenario (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "Rozpoznanie krwawienia z ARV bywa trudne, zwłaszcza przy masywnym krwawieniu. Jeśli rozpoznanie pozostaje wątpliwe nawet po endoskopii, można rozważyć dodatkowe badania, a dużą pomocą może być endosonografia (EUS): wiele badań wykazało, że EUS wykrywa głębokie żylaki odbytnicy u dużej części pacjentów, u których rutynowa endoskopia ich nie uwidoczniła, oraz że EUS lepiej niż endoskopia wykrywa żylaki odbytnicy (85% vs 45%) i określa ich liczbę. Ponadto seria badań Sato i wsp. wykazała dużą korzyść z połączenia EUS z badaniem dopplerowskim z kolorowym kodowaniem: obrazy przepływu w kolorze dokładnie pokazują anatomię całego splotu żylnego odbytnicy (śródścienne żylaki odbytnicy, żyły oboczne okołoodbytnicze i żyły łączące żylaki śródścienne), a badanie pozwala ocenić hemodynamikę żylaków przez pomiar prędkości przepływu krwi; ta ostatnia ocena pomaga wyodrębnić grupę dużego ryzyka pęknięcia żylaków odbytnicy (im szybszy przepływ, tym większe prawdopodobieństwo krwawienia z ARV).",
+   "en": "The diagnosis of ARV bleeding can be difficult, especially when bleeding is massive. Should the diagnosis remain open to doubt, even after endoscopy, supplementary diagnostic procedures can be considered and endoscopic ultrasound (EUS) can be of great help: multiple studies showed that EUS can detect deep rectal varices in a large proportion of patients who do not have identified varices on routine endoscopy and that EUS is better than endoscopy in detecting rectal varices (85% vs 45%) and in determining their number. Furthermore, a series of studies from Sato and colleagues showed a great benefit with the implementation of EUS with color Doppler evaluation: in fact, the color doppler examination shows precisely the anatomy of the entire rectal venous plexus (intramural rectal varices, perirectal collateral veins, and communicating veins between intramural rectal varices) through color flow images and allows the evaluation of the hemodynamics of varices calculating the velocity of blood flow in rectal varices; this latter evaluation helpful in identifying high-risk group for rectal variceal rupture (the fastest the blood flow is, the more likely the ARV will bleed)."
+  },
+  {
+   "t": "p",
+   "pl": "Gdy ani endoskopia, ani EUS nie wykażą źródła krwawienia, przydatne mogą być inne badania obrazowe. Wlew kontrastowy z barytem ma dziś znaczenie wyłącznie historyczne. Wenografia MR pomaga w ocenie pacjentów przed i po przezszyjnym wewnątrzwątrobowym zespoleniu wrotno-systemowym (ang. _transjugular intrahepatic portosystemic shunt_, TIPS) i w rozpoznawaniu nieprawidłowych żylaków w innych miejscach. MR ma jednak wiele wad, które co najmniej utrudniają jego wykonanie w trybie pilnym: nie jest dostępny w każdej placówce i o każdej porze, a badanie trwa długo. Dlatego w ostrej opiece lepszą opcją jest TK. W 2012 r. Moubarak i wsp. szczegółowo opisali wszystkie możliwe naczynia oboczne wrotno-systemowe, które można stwierdzić u pacjentów z marskością wątroby w trójwymiarowej TK z kontrastem. Choć danych w piśmiennictwie wciąż jest mało, uważa się, że TK może wykrywać krwawienie o szybkości zaledwie 0,35 ml/min. Ogólna czułość TK w ostrym krwotoku może sięgać 92%, a w odróżnieniu od innych metod, nawet gdy nie uwidoczni się miejsca aktywnego wynaczynienia, TK może wskazać inne zmiany sugerujące przyczynę lub miejsce krwawienia. TK ma zaletę bardzo szybkiego badania, ale ponieważ krwawienie z żylaków odbytnicy nie ma charakteru tętniczego, aktywne wynaczynienie prawie nigdy nie jest widoczne. Mimo to uwidocznienie dużych krętych żył zarówno wokół odbytnicy (żylaki okołoodbytnicze), jak i w samej ścianie odbytnicy (żylaki odbytnicy) w fazie wrotnej może być bardzo sugestywne; TK pozwala też wykluczyć inne źródła krwawienia i dostarczyć informacji o przyczynach chorób naczyniowych i nienaczyniowych, takich jak zmiany zapalne lub nowotworowe. Retrospektywne badanie Nagaty i wsp. objęło 223 pacjentów pilnie hospitalizowanych z powodu krwawienia z dolnego odcinka przewodu pokarmowego, u których wykonano wczesną kolonoskopię w ciągu 24 h od przyjęcia, i porównało wykrywalność źródła krwawienia w dwóch strategiach: wczesna kolonoskopia po pilnej TK lub sama wczesna kolonoskopia. Co ciekawe, wykrywalność zmian naczyniowych była większa przy kolonoskopii po TK, co prowadziło do częstszego leczenia endoskopowego; autorzy wnioskowali, że pilna TK przed kolonoskopią daje ok. 15% dodatkowej wartości w wykrywaniu zmian naczyniowych w porównaniu z samą kolonoskopią.",
+   "en": "In case both endoscopy and EUS fail to identify the bleeding, other imaging investigation could be useful. Barium enema is now only historical. MRI-venography is also helpful in assessing patients both pre- and post-transjugular intrahepatic portosystemic shunt (TIPS) and in diagnosing other sites of abnormal varices. MRI has multiple downsides, making it at least problematic to perform in an emergency setting: it is not available in every facility and at every hour and it is a lengthy investigation in terms of time. For these reasons, CT scan is a better option in an acute care setting. In 2012, Moubarak et al. provided a detailed description of all the possible portosystemic collateral vessels that can be found in patients with liver cirrhosis using a three-dimensional contrast-enhanced CT-scan. Although there are still limited data in the literature, it is thought that CT may be able to detect bleeding rates as low as 0.35 ml/min. The overall sensitivity of CT for acute hemorrhage may be as high as 92% and, unlike other diagnostic modalities, even in cases where a site of active extravasation is not identified, CT can potentially identify other findings to suggest a cause or site of origin for the bleeding. CT has the advantage of a very quick acquisition but, given that bleeding from rectal varices is not truly arterial in nature, active extravasation is almost never visualized. Nevertheless, the visualization of large serpiginous veins both surrounding the rectum (pararectal varices) and within the rectal wall itself (rectal varices) on portal venous phase images can be highly suggestive; CT has also the ability to rule out other sources of bleeding and may provide information on the underlying etiologies of vascular and nonvascular diseases, such as inflammatory or neoplastic lesions. A retrospective study from Nagata et al. comprised 223 patients emergently hospitalized for LGIB who underwent early colonoscopy within 24 h from arrival at the hospital and compared the bleeding source rate detection between two strategies: early colonoscopy following urgent CT or early colonoscopy alone. They interestingly found that the detection rate was higher with colonoscopy following CT for vascular lesions leading to more endoscopic therapies and concluded that urgent CT before colonoscopy had about 15% additional value for detecting vascular lesions compared to colonoscopy alone."
+  },
+  {
+   "t": "h3",
+   "pl": "4.C – Jaka jest rola endoskopii u pacjenta z podejrzeniem krwawiących żylaków odbytu i odbytnicy?",
+   "en": "- 4.C - in patients with suspected bleeding anorectal varices, what is the role of endoscopy?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z podejrzeniem krwawiących żylaków odbytu i odbytnicy sugerujemy anoskopię/proktoskopię lub sigmoidoskopię giętką jako narzędzie diagnostyczne pierwszego rzutu (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with suspected bleeding anorectal varices, we suggest the use of ano-proctoscopy or flexible sigmoidoscopy as the first-line diagnostic tool (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z podejrzeniem krwawiących żylaków odbytu i odbytnicy z cechami dużego ryzyka lub objawami trwającego krwawienia sugerujemy pilną kolonoskopię (oraz endoskopię górnego odcinka) w ciągu 24 h od zgłoszenia (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with suspected bleeding anorectal varices and high-risk features or evidence of ongoing bleeding, we suggest to perform an urgent colonoscopy (plus upper endoscopy) within 24 h of presentation (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z podejrzeniem krwawiących żylaków odbytu i odbytnicy oraz czynnikami ryzyka raka jelita grubego lub podejrzeniem współistniejącego wyżej położonego źródła krwawienia sugerujemy pełną kolonoskopię (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with suspected bleeding anorectal varices and risk factors for colorectal cancer or suspicion of a concomitant more proximal source of bleeding, we suggest to perform a full colonoscopy (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z krwawiącymi żylakami odbytu i odbytnicy sugerujemy w pierwszej kolejności, jeśli to wykonalne, zabiegi miejscowe, takie jak endoskopowe podwiązanie żylaków, endoskopowe opaskowanie, skleroterapia lub wstrzyknięcie kleju pod kontrolą EUS, by zatrzymać krwawienie (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with bleeding anorectal varices, we suggest to use local procedures, such as endoscopic variceal ligation, endoscopic band ligation, sclerotherapy or EUS-guided glue injection, to arrest bleeding in first instance where feasible (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "Niezwykle ważne jest prawidłowe różnicowanie guzków krwawniczych i ARV, ale bywa ono trudne, zwłaszcza przy masywnym krwawieniu. Czasem pacjenci mają inne przyczyny masywnego krwawienia, np. zespół samotnego wrzodu odbytnicy lub uchyłkowatość jelita grubego. Dlatego prawidłowe rozpoznanie jest niezbędne. W badaniu proktoskopem lub anoskopem ARV to zwykle odrębne, uciskalne, kręte żylaki podśluzówkowe, które przekraczają linię zębatą i biegną ku górze do odbytnicy, natomiast guzki krwawnicze to nieprawidłowe poduszki odbytu z poszerzeniem splotu żylnego, ograniczone do kanału odbytu. Proste badanie proktoskopem lub anoskopem jest więc wartościową metodą dokładnego rozpoznania ARV, a niektóre badania wykazały, że sigmoidoskopia giętka i kolonoskopia są równie skuteczne jak anoskopia w rozpoznawaniu ARV. Trzeba pamiętać, że pacjenci z ARV mogą mieć inne, wyżej położone źródła krwawienia, a krwawienie z odbytu stanowi dylemat kliniczny z uwagi na ryzyko raka jelita grubego. Szacowane ryzyko raka jelita grubego u pacjentów z krwawieniem z odbytnicy wynosi 2,4–11%, dlatego pełna kolonoskopia może być potrzebna do wykrycia takiego źródła. Ponadto badanie z randomizacją Laine’a i wsp. wykazało, że u nawet 15% pacjentów z poważnym krwawieniem świeżą krwią z odbytu (zdefiniowanym jako zaburzenia hemodynamiczne, spadek hemoglobiny ≥ 1,5 g/dl lub konieczność przetoczenia krwi) źródło krwawienia znajduje się w górnym odcinku przewodu pokarmowego w gastroskopii. Inne ciekawe badanie, Jensena i wsp., wykazało, że nawet w wybranej grupie pacjentów z uchyłkowatością i świeżą krwią w stolcu do 8% krwawień ma źródło w górnym odcinku. Sugerujemy endoskopię górnego odcinka przewodu pokarmowego we wszystkich przypadkach, w których nie można jednoznacznie rozpoznać krwawienia z ARV.",
+   "en": "It is extremely important to make a correct differential diagnosis between hemorrhoids and ARV, but this distinction can be difficult, especially in case of massive bleeding. Occasionally, patients may have other causes of massive bleeding, e.g., solitary rectal ulcer syndrome or diverticulosis of colon. Thus, a correct diagnosis is essential. At clinical examination with proctoscope or anoscope usually ARV are discrete, compressible and serpiginous submucosal varicose veins that cross the dentate line and extend cranially into the rectum, while hemorrhoids are abnormal anal cushions with dilatation of hemorrhoidal venous plexus that are confined within the anal canal. Thus, simple clinical examination using a proctoscope or an anoscope is a valuable method for accurately identifying ARV and some studies have shown that flexible sigmoidoscopy and colonoscopy are as effective as anoscopy in diagnosing ARV. It is important to remember that patients with ARV might have other, more proximal, sources of bleeding and anorectal bleeding presents a clinical dilemma in terms of associated risk of colorectal cancer (CRC). The estimated risk of CRC in patients with rectal bleeding has been reported to range from 2.4 to 11%, hence a full colonoscopy may be necessary to identify such a source. Furthermore, a randomized trial from Laine et al. showed that up to 15% of patients presenting with serious hematochezia (defined as alteration of hemodynamic status, hemoglobin drop ≥1.5g/dl, or necessity of blood transfusion) have an upper gastrointestinal source of bleeding identified at upper endoscopy. Another interesting study by Jensen et al. found that even in a selected cohort of patients with diverticulosis and hematochezia, up to 8% of bleedings have an upper source. We suggest to perform an upper endoscopy in all cases where a clear diagnosis of bleeding ARV is not possible."
+  },
+  {
+   "t": "p",
+   "pl": "Endoskopia ma też rolę leczniczą: pacjenci z cechami dużego ryzyka lub objawami trwającego krwawienia powinni mieć pilną kolonoskopię w ciągu 24 h od zgłoszenia. W piśmiennictwie opisano leczenie miejscowe zarówno do opanowania ostrego krwawienia z ARV, jak i w profilaktyce wtórnej krwawienia, ale brak dowodów na korzyść profilaktycznego leczenia bezobjawowych ARV. Opisano wiele technik, ale szczegółowe omówienie postępowania endoskopowego wykracza poza zakres tych wytycznych.",
+   "en": "Endoscopy also has a therapeutic role in these patients and those with high-risk features or who have evidence of ongoing bleeding should undergo an urgent colonoscopy within 24 h of presentation. The use of local treatment is described in the literature for both controlling acute bleeding from ARV and in the secondary prevention of bleeding, but there is no evidence supporting a prophylactic treatment of asymptomatic ARV. Multiple techniques have been reported, but a thorough discussion of the endoscopic approach goes beyond the aims of this guidelines."
+  },
+  {
+   "t": "h3",
+   "pl": "4.D – Jaka jest rola leczenia zachowawczego krwawiących żylaków odbytu i odbytnicy?",
+   "en": "- 4.D - in patients with bleeding anorectal varices, what is the role of non-operative management?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z krwawiącymi żylakami odbytu i odbytnicy sugerujemy postępowanie wielodyscyplinarne, z wczesnym udziałem zespołu hepatologicznego i naciskiem na optymalne leczenie chorób współistniejących (zalecenie słabe, dowody bardzo niskiej jakości, 2D).",
+   "en": "In patients with bleeding anorectal varices, we suggest multidisciplinary management, early involving the hepatology specialist team and focusing on optimal control of comorbid conditions (weak recommendation based on very low-quality evidence, 2D)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z żylakami odbytu i odbytnicy i łagodnym krwawieniem sugerujemy dożylne uzupełnianie płynów, w razie potrzeby przetoczenie krwi, wyrównanie koagulopatii i optymalne leczenie nadciśnienia wrotnego (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with anorectal varices and mild bleeding, we suggest intravenous fluid replacement, blood transfusion if necessary, correction of coagulopathy, and optimal medication for portal hypertension (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z żylakami odbytu i odbytnicy i ciężkim krwawieniem zalecamy utrzymywanie stężenia Hb co najmniej **> 7 g/dl (4,5 mmol/l)** w fazie resuscytacji i średniego ciśnienia tętniczego **> 65 mm Hg**, unikając przewodnienia (zalecenie silne, dowody umiarkowanej jakości, 1B).",
+   "en": "In patients with anorectal varices and severe bleeding, we recommend to maintain an Hb level of at least > 7 g/dl (4.5 mmol/l) during the resuscitation phase and a mean arterial pressure > 65 mmhg, but avoiding fluid overload (strong recommendation based on moderate-quality evidence, 1B)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z krwawiącymi żylakami odbytu i odbytnicy sugerujemy założenie do odbytnicy zgłębnika uciskowego jako postępowania pomostowego – pomocnego w stabilizacji pacjenta lub umożliwiającego przekazanie do ośrodka referencyjnego (zalecenie słabe, dowody bardzo niskiej jakości, 2D).",
+   "en": "In patients with bleeding anorectal varices, we suggest the endorectal placement of a compression tube as a bridging maneuver, to help stabilization of the patient or to allow the transfer to a tertiary hospital (weak recommendation based on very low-quality evidence, 2D)."
+  },
+  {
+   "t": "p",
+   "pl": "Leczenie krwawiących ARV bywa bardzo trudne i obejmuje zasadniczo szybką resuscytację i wyrównanie koagulopatii, natychmiastową diagnostykę w celu ustalenia miejsca/źródła krwawienia, a następnie zastosowanie odpowiedniej metody leczenia albo natychmiastowe przekazanie do ośrodka referencyjnego. Możliwości leczenia obejmują połączenie metod miejscowych/endoskopowych, farmakologicznych, radiologicznych i chirurgicznych. W łagodnych przypadkach zwykle skuteczne są dożylne uzupełnianie płynów, przetoczenie krwi, wyrównanie koagulopatii i optymalne leczenie nadciśnienia wrotnego.",
+   "en": "The management of bleeding ARV can be very challenging and essentially includes prompt resuscitation and correction of coagulopathy, immediate workup to localize the site/source of bleeding and then the application of a suitable treatment modality or immediate transfer to a tertiary referral center. Management options may vary with a combination of local/endoscopic, medical, radiological, and surgical methods available. In mild cases, intravenous fluid replacement, blood transfusion, correction of coagulopathy, and optimal medication for portal hypertension are usually effective."
+  },
+  {
+   "t": "p",
+   "pl": "Wstępna resuscytacja i stabilizacja hemodynamiczna są kluczowe, a stan pacjenta należy zoptymalizować przed zabiegiem endoskopowym. Leczenie chorób współistniejących, w tym właściwe postępowanie z lekami przeciwpłytkowymi i przeciwkrzepliwymi, wymaga podejścia wielodyscyplinarnego i indywidualnego.",
+   "en": "Initial resuscitation and hemodynamic stabilization are critical and patients’ conditions should be optimized before endoscopic intervention. The management of comorbid conditions, including the appropriate management of anti-platelet agents and anticoagulants, requires a multidisciplinary and individualized approach."
+  },
+  {
+   "t": "p",
+   "pl": "Objętość wewnątrznaczyniową uzupełnia się krystaloidami i koncentratem krwinek czerwonych. Celem resuscytacji jest przywrócenie wydolności hemodynamicznej, ale bez nadmiernego wypełnienia łożyska, które może nasilić nadciśnienie wrotne, upośledzić tworzenie skrzepu i zwiększyć ryzyko ponownego krwawienia. Pewien stopień hipowolemii i hipotensji pobudza bowiem endogenne układy naczynioaktywne, co prowadzi do skurczu naczyń trzewnych, a tym samym zmniejsza przepływ i ciśnienie w żyle wrotnej. Niedawne badanie z randomizacją wykazało, że restrykcyjna strategia przetaczania koncentratu krwinek czerwonych poprawia przeżycie pacjentów w klasie A i B wg Childa-Pugha. Wyniki tego badania wskazują, że pacjentom z marskością i ostrym krwawieniem z żylaków należy przetaczać krew, gdy hemoglobina spadnie poniżej **7 g/dl**, z docelowym stężeniem **7–9 g/dl**. Inne ryzyka związane z przetaczaniem składników krwi mają charakter immunologiczny (ostre poprzetoczeniowe uszkodzenie płuc i powstawanie przeciwciał anty-HLA) i mogą wpływać na późniejszy przeszczep lub utrudniać kolejne przetoczenia. Niedawne wytyczne komitetu ds. aktualizacji praktyki klinicznej Instytutu Amerykańskiego Towarzystwa Gastroenterologicznego (AGA) sugerują następujące progi przetoczeń w leczeniu czynnego krwawienia w zaawansowanej chorobie wątroby: hematokryt > 25%, płytki krwi > 50 000 i fibrynogen > 120 mg/dl. Wyjątki od tej restrykcyjnej strategii to masywne krwawienie, które powinno uruchomić odpowiedni protokół przetoczeń, choroby sercowo-naczyniowe i inne stany uniemożliwiające właściwą odpowiedź fizjologiczną na ostrą niedokrwistość. Trzeba pamiętać, że ostra hipotensja może zmniejszyć perfuzję wątroby, co przy przewlekłej chorobie wątroby może nasilić jej uszkodzenie. Pomocnym manewrem spowalniającym krwawienie może być założenie do odbytnicy zgłębnika uciskowego (np. Sengstakena-Blakemore’a lub balonowego zgłębnika Lintona-Nachlasa) utrzymywanego przy umiarkowanym pociąganiu: należy go pozostawić do wystarczającej stabilizacji pacjenta albo do przekazania do ośrodka z odpowiednim doświadczeniem. Tamponada balonowa daje też dodatkowy czas na prawidłową diagnostykę TK lub innymi metodami obrazowymi, co pozwala dostosować strategię leczenia do anatomii krwawiącego naczynia. Bez wdrożenia innej metody leczenia ponowne krwawienie występuje jednak niemal zawsze.",
+   "en": "The intravascular volume repletion is done with crystalloids and packed red blood cells. The targets of resuscitation are the restoration of hemodynamic status but avoiding over-expansion, which may exacerbate portal pressure, impair clot formation, and increase the risk of further bleeding. In fact, a certain degree of hypovolemia and hypotension promotes activation of endogenous vasoactive systems, leading to splanchnic vasoconstriction and, therefore, reducing portal blood flow and pressure. A recent randomized controlled trial showed that a restrictive packed red blood cell transfusion strategy improves survival in Child–Pugh A and B patients. The results of this study showed that patients with cirrhosis and acute variceal bleeding should be transfused when hemoglobin drops below 7 g/dl, aiming at a target level of 7–9 g/dl. Other risks related to blood product utilization are immunologic (transfusion-related lung injury and development of HLA antibodies) and can impact subsequent transplantation or impair the ability to receive further transfusions. A recent guideline from the American Gastroenterology Association (AGA) Institute Clinical Practice Updates Committee suggests the following transfusion thresholds for management of active bleeding in advanced liver disease: hematocrit >25%, platelet count >50,000, and fibrinogen >120 mg/dl. Exceptions to this restrictive strategy are massive bleeding, which should prompt the activation of a dedicated transfusional protocol, cardiovascular comorbidities, and any other condition that precludes adequate physiological response to acute anemia. It is important to keep in mind that an acute hypotension may decrease hepatic perfusion, which in the setting of underlying chronic liver disease can exacerbate liver injury. A helpful maneuver to slow down the bleeding rate could be the endorectal placement of a compression tube (i.e., Sengstaken-Blakemore Tube or a Linton-Nachlas balloon compression tube) held under moderate traction: this device should be left in place until the patient is sufficiently stabilized or until the patient is transferred to a center with available expertise. The placement of balloon tamponade can also give additional time to correctly study the patients with CT scans or other imaging techniques, thus enabling to tailor the management strategy to the anatomy of the bleeding vessel. Eventually, rebleeding is almost universal if another modality of treatment is not instituted."
+  },
+  {
+   "t": "h3",
+   "pl": "4.E – Jakie leczenie farmakologiczne (w tym antybiotyki) jest właściwe w krwawiących żylakach odbytu i odbytnicy?",
+   "en": "- 4.E - in patients with bleeding anorectal varices, which is the appropriate pharmacological regimen (including antibiotics)?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z żylakami odbytu i odbytnicy sugerujemy nieselektywne β-adrenolityki w zapobieganiu pierwszemu i/lub nawrotowemu krwawieniu z żylaków (zalecenie słabe, dowody bardzo niskiej jakości, 2D). Przy ostrym krwawieniu sugerujemy czasowe odstawienie β-adrenolityków (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with anorectal varices, we suggest the use of non-selective beta-adrenergic blockers for prevention/prophylaxis of first and/or recurrent variceal bleeding (weak recommendation based on very low quality evidence, 2D). In case of acute bleeding, we suggest to temporarily suspended beta blockers (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z krwawiącymi żylakami odbytu i odbytnicy sugerujemy rozważenie leków naczynioaktywnych, takich jak terlipresyna lub oktreotyd, by zmniejszyć przepływ trzewny i ciśnienie wrotne (zalecenie słabe, dowody bardzo niskiej jakości, 2D).",
+   "en": "In patients with bleeding anorectal varices, we suggest to consider the use of vasoactive drugs, such as terlipressin or octreotide, to reduce splanchnic blood flow and portal pressure (weak recommendation based on very low-quality evidence, 2D)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z krwawiącymi żylakami odbytu i odbytnicy zalecamy krótki kurs profilaktycznej antybiotykoterapii (zalecenie silne, dowody umiarkowanej jakości, 1B).",
+   "en": "In patients with bleeding anorectal varices, we recommend a short course of prophylactic antibiotic (strong recommendation based on moderate quality evidence, 1B)."
+  },
+  {
+   "t": "p",
+   "pl": "Celem leczenia farmakologicznego jest zmniejszenie przepływu trzewnego i ciśnienia wrotnego. Obecnie stosuje się wazopresynę, somatostatynę i terlipresynę. Równoczesne podanie leków naczynioaktywnych obniża ciśnienie wrotne i potencjalnie daje endoskopiście czystsze pole pracy; jest też jedynym nieinwazyjnym leczeniem krwawienia z żylaków poza przełykiem i żołądkiem związanych z nadciśnieniem wrotnym. Brak badań o stosowaniu tych leków w krwawieniu z ARV, ale są one wyraźnie korzystne w ostrym krwawieniu z żylaków żołądka i przełyku, dlatego można je rozważyć w krwawiących ARV. Wazopresyna ma krótki okres półtrwania i trzeba ją podawać we wlewie ciągłym; ma też istotne działania niepożądane związane z silnym skurczem naczyń obwodowych, który może prowadzić do niedokrwienia krezki lub mięśnia sercowego. Dlatego wazopresynę stosuje się rzadko, także dlatego, że terlipresyna – syntetyczny analog wazopresyny o dłuższym okresie półtrwania i mniejszej liczbie działań niepożądanych – skutecznie opanowuje krwawienie i korzystnie wpływa na przeżycie. Zarówno somatostatyna, jak i oktreotyd (syntetyczny analog somatostatyny o dłuższym okresie półtrwania) mają dobry profil bezpieczeństwa, a somatostatyna jest równie skuteczna jak wazopresyna w opanowaniu krwawienia z żylaków. Przegląd piśmiennictwa Bieckera przeanalizował wszystkie badania tych leków w leczeniu ostrego krwawienia z żylaków przełyku i wnioskował, że dane są najbardziej przekonujące dla terlipresyny; bezpośrednie porównanie terlipresyny z oktreotydem nie wykazało jednak przewagi terlipresyny. Wszystkie wymienione badania dotyczą krwawienia z żylaków przełyku; można próbować przenieść te wskazania na żylaki w innych okolicach ciała, ale siła zaleceń jest z konieczności słaba i potrzebne są dalsze badania, by określić najlepsze leczenie farmakologiczne krwawiących ARV.",
+   "en": "The aim of medical therapy is to reduce splanchnic blood flow and portal pressure. Drugs currently in use are vasopressin, somatostatin, and terlipressin. Concomitant use of vasoactive drugs lowers portal pressure and potentially offers the endoscopist a clearer field to work in and it is the only non-invasive treatment for non-esophagogastric variceal sites of bleeding related to portal hypertension. There are no trials available regarding the use of these vasoactive drugs for the treatment of bleeding ARV, but these drugs are clearly beneficial when used for acute bleeding from gastro-esophageal varices and therefore can be considered for use in bleeding ARV. Vasopressin has a short half-life and should be given as a continuous iv infusion; furthermore, vasopressin has relevant side effects related to the important systemic vasoconstriction that could lead to mesenteric or myocardial ischemia. Therefore, vasopressin is not often used also because Terlipressin, a synthetic vasopressin analog with a longer half-life and less adverse effects, is effective in bleeding control and has a positive impact on survival. Both somatostatin and octreotide (a synthetic analog of somatostatin with longer half-life) have a good safety profile, and somatostatin is as effective as vasopressin in control of variceal bleeding. A literature review by Biecker analyzed all the studies regarding the use of these drugs for the medical treatment of acute bleeding from esophageal varices and concluded that the available data is most convincing for terlipressin; however, the direct comparison of terlipressin and octreotide revealed no superiority of terlipressin. All the studies mentioned so far regard bleeding from esophageal varices, we can try to extend these indications to the varices of other districts of the body, but the grade of recommendations is necessarily weak and further studies are needed to define the best medical approach to bleeding ARV."
+  },
+  {
+   "t": "p",
+   "pl": "Brak badań o roli nieselektywnych β-adrenolityków i/lub azotanów w leczeniu krwawienia z żylaków poza przełykiem i żołądkiem, ale nieselektywne β-adrenolityki powodują skurcz naczyń krążenia trzewnego przez blokadę receptorów β2 i zmniejszają rzut serca przez blokadę receptorów β1, co może zmniejszać napływ do żyły wrotnej i w ten sposób obniżać ciśnienie wrotne. Pożądane zmniejszenie gradientu ciśnienia wrotnego o 20% osiąga się u ok. 50% pacjentów przy propranololu i 75% przy karwedilolu. β-adrenolityki mają też inne działania poza zmniejszeniem gradientu ciśnienia w żyłach wątrobowych, takie jak zmniejszenie przepływu w żyle nieparzystej, dlatego można je stosować w zapobieganiu krwawieniu z ARV. Trzeba jednak pamiętać, że hipotensja (ciśnienie skurczowe poniżej 90 mm Hg lub średnie ciśnienie tętnicze poniżej 65 mm Hg) jest przeciwwskazaniem do β-adrenolityków. Dlatego mimo ich roli profilaktycznej w ostrej sytuacji u pacjenta z hipotensją i krwawiącymi żylakami odbytu i odbytnicy β-adrenolityki należy czasowo odstawić.",
+   "en": "No trials are available regarding the role of non-selective beta-blockers and/or nitrates for the treatment of bleeding from varices other than esophageal or gastric, but non-selective beta-blockers cause vasoconstriction of the splanchnic circulation by β2-receptor inhibition and decrease cardiac output by β1-receptor blockade, and this could lead to a decrease in portal venous inflow and thereby lowers portal pressure. The desired reduction of 20% in the portal pressure gradient is achieved in about 50 to 75% of patients with propranolol or carvedilol, respectively. Beta-blockers have other effects besides the reduction of hepatic venous pressure gradient, such as the reduction of azygos blood flow and could therefore be used for the prevention of ARV bleeding. However, it should be kept in mind that hypotension (systolic blood pressure below 90 mmhg or mean arterial pressure below 65 mmhg) is a contraindication to the use of beta-blockers. Therefore, despite their prophylactic role, in the acute setting of a hypotensive patient with bleeding anorectal varices beta blockers should be temporarily suspended."
+  },
+  {
+   "t": "p",
+   "pl": "Wspomniane wytyczne AGA sugerują też rozważenie leczenia antyfibrynolitycznego u pacjentów z utrzymującym się krwawieniem wskazującym na upośledzoną trwałość skrzepu. Zarówno kwas ε-aminokapronowy, jak i kwas traneksamowy hamują rozpuszczanie skrzepu, ograniczając hiperfibrynolizę, i można je stosować jako leczenie ratunkowe.",
+   "en": "The abovementioned AGA guideline also suggests to consider anti-fibrinolytic therapy in patients with persistent bleeding consistent with impaired clot integrity. Both ε-amino-caproic acid and tranexamic acid inhibit clot dissolution reducing hyperfibrinolysis and can be used as a rescue therapy."
+  },
+  {
+   "t": "p",
+   "pl": "Co do antybiotykoterapii – wiele metaanaliz wykazało wyraźną korzyść w zakresie przeżycia i mniejsze ryzyko samoistnego bakteryjnego zapalenia otrzewnej, gdy wszystkim pacjentom z marskością i krwawieniem z przewodu pokarmowego, w tym z odbytnicy, podaje się krótki kurs profilaktycznego antybiotyku.",
+   "en": "Regarding antimicrobial therapy, multiple meta-analysis showed a clear benefit in terms of survival and decrease the risk of spontaneous bacterial peritonitis when a short course of prophylactic treatment is given in all patients presenting with cirrhosis and gastrointestinal bleeding including rectal bleeding."
+  },
+  {
+   "t": "h3",
+   "pl": "4.F – Jaka jest rola angiografii w krwawiących żylakach odbytu i odbytnicy?",
+   "en": "- 4.F - in patients with bleeding anorectal varices, what is the role for angiography?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z krwawiącymi żylakami odbytu i odbytnicy i niepowodzeniem leczenia farmakologicznego i zabiegów miejscowych sugerujemy podejście stopniowane (ang. _step up_) – najpierw zabiegi radiologiczne, potem chirurgiczne (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with bleeding anorectal varices and failure of medical treatment and local procedures, we suggest a “step up” approach with radiological and then surgical procedures (weak recommendation based on low quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z krwawiącymi żylakami odbytu i odbytnicy sugerujemy embolizację metodami radiologii interwencyjnej do krótkoterminowego opanowania krwawienia (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with bleeding anorectal varices, we suggest to use embolization via interventional radiological techniques for the short-term control of bleeding (weak recommendation based on low quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z krwawiącymi żylakami odbytu i odbytnicy i ciężkim nadciśnieniem wrotnym sugerujemy przezskórne TIPS, jeśli nie ma przeciwwskazań, by odbarczyć układ wrotny i zmniejszyć ryzyko ponownego krwawienia (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with bleeding anorectal varices and severe portal hypertension, we suggest to use percutaneous TIPS, if not contraindicated, to decompress the portal venous system and to reduce the risk for rebleeding (weak recommendation based on low quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** na podstawie dostępnego piśmiennictwa nie można sformułować zalecenia co do przewagi jednej techniki embolizacji nad innymi w krwawieniu z ARV.",
+   "en": "No recommendation can be made regarding the superiority of one embolization technique over the others in case of bleeding ARV, based on the available literature."
+  },
+  {
+   "t": "p",
+   "pl": "Embolizację wykonuje się metodami radiologii interwencyjnej – samodzielnie lub w połączeniu z TIPS. Celem embolizacji jest przerwanie połączenia między krążeniem wrotnym a systemowym, co zatrzymuje ostre krwawienie; sam ten zabieg nie odbarcza jednak układu wrotnego, co prowadzi do częstych ponownych krwawień. Połączenie z TIPS zmniejsza ich częstość, odbarczając układ wrotny. TIPS ma zalety: jest skuteczne i małoinwazyjne, można je wykonać w jednej sesji i nie wyklucza późniejszego przeszczepienia wątroby; dlatego można je stosować w ostrej sytuacji zarówno jako pomost do przeszczepienia, jak i jako leczenie ostateczne u pacjentów niekwalifikujących się do operacji. Wady TIPS to możliwe nasilenie encefalopatii (20–30%), nawrót krwawienia (10%), powikłania zabiegu i śmiertelność 30-dniowa ok. 3–15%. Nowym i ciekawym podejściem przezskórnym jest BRTO (ang. _balloon-occluded retrograde transvenous obliteration_ – wsteczna przezżylna obliteracja z okluzją balonem). Opracowana przez Kanagawę i wsp. w 1996 r. do leczenia żylaków żołądka, BRTO to technika wewnątrznaczyniowa, w której balonem zamyka się odpływ zespolenia wrotno-systemowego, a następnie wstrzykuje się wewnątrznaczyniowo środek obliterujący bezpośrednio do układu żylaków. Zabieg jest mniej inwazyjny niż TIPS i nie wpływa na encefalopatię, ale może nasilić nadciśnienie wrotne. Nieliczne serie przypadków opisują zastosowanie tej techniki w odbytnicy z dobrymi wynikami opanowania krwotoku. W 2019 r. opis przypadku przedstawił połączenie BRTO i TIPS z zadowalającym wynikiem. Ostatnio niektórzy autorzy opisali skleroterapię przezżylną z okluzją balonem w kierunku zgodnym z przepływem (ang. _balloon-occluded anterograde transvenous sclerotherapy_) przez bezpośrednie nakłucie żyły odbytniczej górnej przez otwór kulszowy większy pod kontrolą TK. Wszystkie te badania bezpośrednio pokazują, że radiologia interwencyjna ma obecnie kluczową rolę w leczeniu krwawiących ARV, a chirurgia pełni rolę zapasową przy niepowodzeniu zabiegów radiologicznych.",
+   "en": "Embolization is performed via an interventional radiological approach and could be performed alone or in association with a TIPS procedure. The aim of embolization is to interrupt the communication between portal and systemic circulation, thus stopping the acute bleeding; however, this maneuver alone does not decompress the portal venous system and this situation lead to high rebleeding rates. The association with TIPS reduces the rates of rebleeding, decompressing the portal venous system. TIPS has the advantages of being effective and minimally invasive, it can be performed in one session and does not preclude subsequent liver transplantation; therefore it may be used during the acute situation both as a bridge to liver transplantation and as the definitive therapy in patients unfit for surgery. The downsides of TIPS are the potential for increased encephalopathy (20–30%), recurrent bleeding (10%), procedure-related morbidity and a 30-day mortality of around 3–15%. A novel and interesting percutaneous approach is the BRTO (balloon-occluded retrograde transvenous obliteration). Developed by Kanagawa et al. In 1996 for the management of gastric varices, the BRTO procedure is an endovascular technique that causes occlusion of outflow portosystemic shunt using an occlusion balloon followed by the endovascular injection of a sclerosing agent directly into the variceal system. This procedure is less invasive than TIPS and does not affect encephalopathy, but it can worsen the portal hypertension. Few case series report the application of this technique to the rectum with good results in terms of hemorrhage control. In 2019, a case report described the combination of BRTO and TIPS, with satisfactory results. Recently, some authors described a balloon-occluded anterograde transvenous sclerotherapy via direct puncture of the superior rectal vein through the greater sciatic foramen under CT guidance. All the studies aforementioned are the direct demonstration that the role of intervention radiological approach is now crucial for the management of bleeding ARV, relegating surgery to a backup role in case of radiological failure."
+  },
+  {
+   "t": "h3",
+   "pl": "4.G – Jakie są wskazania do leczenia operacyjnego krwawiących żylaków odbytu i odbytnicy i kiedy operować?",
+   "en": "- 4.G - in patients with bleeding anorectal varices, what are the indications for surgical treatment and what is the appropriate timing for surgery?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z krwawiącymi żylakami odbytu i odbytnicy i niepowodzeniem leczenia farmakologicznego, zabiegów miejscowych i radiologicznych sugerujemy stopniowane przejście do zabiegów chirurgicznych (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with bleeding anorectal varices and failure of medical treatment, local and radiological procedures, we suggest a “step up” approach with surgical procedures (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z krwawiącymi żylakami odbytu i odbytnicy i niepowodzeniem leczenia farmakologicznego, zabiegów miejscowych i radiologicznych sugerujemy rezygnację z podkłuwania przezodbytowego (ang. _per anal suture ligation_) (zalecenie słabe, dowody bardzo niskiej jakości, 2D).",
+   "en": "In patients with bleeding anorectal varices and failure of medical treatment, local and radiological procedures, we suggest against the use of “per anal” suture ligation (weak recommendation based on very low-quality evidence, 2D)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** na podstawie dostępnego piśmiennictwa nie można sformułować zalecenia co do roli podwiązania tętnic guzków krwawniczych pod kontrolą dopplera ani anopeksji staplerowej u pacjentów z krwawiącymi żylakami odbytu i odbytnicy po niepowodzeniu leczenia farmakologicznego, zabiegów miejscowych i radiologicznych.",
+   "en": "No recommendation can be made regarding the role of doppler-guided hemorrhoidal artery ligation and stapled anopexy in patients with bleeding anorectal varices and failure of medical treatment, local and radiological procedures, based on the available literature."
+  },
+  {
+   "t": "p",
+   "pl": "Obecne dowody przemawiają za zabiegami miejscowymi w celu zatrzymania krwawienia, jeśli to wykonalne, a w razie niepowodzenia – za zabiegami radiologicznymi lub chirurgicznymi. Metody chirurgiczne obejmują proste podkłucie, zamknięcie żyły krezkowej dolnej i zespolenie wrotno-czcze, ale większość tych pacjentów jest w złym stanie ogólnym i nie zniesie leczenia inwazyjnego. Mała retrospektywna seria przypadków Bittingera i wsp., analizująca pacjentów z marskością wątroby przyjętych z krwawieniem z dolnego odcinka przewodu pokarmowego, wykazała **80% śmiertelność w ciągu 2 miesięcy** od krwawienia w grupie z krwawiącymi ARV wobec 13% u pacjentów z innymi źródłami krwawienia. Większa śmiertelność wynikała z niewydolności wątroby, a nie z samego krwotoku. Yoshino i wsp. wnioskują, że u chorych z marskością i krwawiącymi żylakami odbytnicy nie można oczekiwać dobrego rokowania nawet po uzyskaniu wstępnej hemostazy (skumulowane przeżycie 63,6% po 6 i 32,7% po 12 miesiącach), i postawili hipotezę, że krwotok może występować u chorych z marskością w końcowym stadium progresji nadciśnienia wrotnego. Dlatego zamknięcie żyły krezkowej dolnej i zespolenie wrotno-czcze mają znaczenie historyczne, zwłaszcza od czasu wprowadzenia zabiegów przezskórnych i radiologicznych.",
+   "en": "The current evidence supports the use of local procedures to arrest bleeding where feasible, with radiological or surgical procedures used in the event of failure. Surgical methods include simple suture ligation, inferior mesenteric vein occlusion, and porto-caval shunt surgery, but most of these patients have poor general condition and will not tolerate an invasive approach. A small retrospective case series by Bittinger et al., analyzing patients with liver cirrhosis admitted for LGIB, found an 80% mortality within 2 months from bleeding for the cohort of patients with bleeding ARV, compared to a 13% mortality for patients with other sources of LGIB. The increase in mortality rate was related to hepatic failure and was not related to the hemorrhage itself. Yoshino et al. conclude that a favorable prognosis may not be expected in cirrhotic patients with bleeding rectal varices, even when initial hemostasis is achieved (cumulative survival rates were 63.6% and 32.7% at 6 and 12 months, respectively) and hypothesized that hemorrhage may occur in patients with liver cirrhosis at the final stage during progression of portal hypertension. For these reasons, inferior mesenteric vein occlusion and porto-caval shunt surgery are historical, especially with the advent of percutaneous and radiological procedures."
+  },
+  {
+   "t": "p",
+   "pl": "Bezpośrednie podkłucie jest technicznie trudne i często nieskuteczne. Kilku autorów z powodzeniem stosowało szwy ciągłe z syntetycznych nici wchłanialnych, ale obecnie podkłucia nie zaleca się rutynowo w ARV z powodu częstych ponownych krwawień i trudności wykonania zabiegu w czasie czynnego krwawienia. Zabieg ten zostawia się dla pacjentów niekwalifikujących się do żadnych innych zabiegów i dla sytuacji, gdy żadne inne leczenie nie jest dostępne. Bezpośrednie szycie w wielu przypadkach zastąpiła anopeksja staplerowa: jej uzasadnieniem jest przerwanie okołoodbytniczych zespoleń wrotno-systemowych. Technika ta jest łatwa do wykonania i stosowana przez większość chirurgów kolorektalnych w innych wskazaniach, co czyni ją dostępną opcją wstępnego leczenia opornego krwawienia z ARV. Według nielicznych opisów przypadków i małej serii wyniki są zachęcające, a odsetek ponownych krwawień – bardzo mały. Anopeksja staplerowa przy ciężkim krwawieniu jest jednak trudno wykonalna i dlatego nie można jej zalecić jako opcji pierwszego rzutu. Opis przypadku przedstawił podwiązanie tętnic guzków krwawniczych pod kontrolą dopplera w leczeniu krwawiących ARV, określając technikę jako wykonalną i bezpieczną; niestety na podstawie jednego opisu przypadku nie można sformułować zalecenia. Podsumowując, sugerujemy podejście stopniowane – od miejscowych zabiegów endoskopowych aż po TIPS, a w bardzo wybranych przypadkach nawet przeszczepienie wątroby.",
+   "en": "Direct suture ligation is a technically challenging option and often not successful. Several authors have successfully used running sutures of synthetic absorbable sutures, but currently, suture ligation is not routinely advised for ARV because of the high rate of rebleeding and the difficulty in performing the procedure during active bleeding. This procedure is reserved for patients who are unfit for any other procedures and in situations where no other treatment is available. The direct suture approach has been replaced in many cases by a stapled anopexy: the rationale behind this technique is the interruption of the perirectal porto-systemic anastomosis. This technique as the advantages of being easy to perform and used most colorectal surgeons for other indications, making it an available option for the initial treatment of refractory bleeding ARV. As reported by few case-reports and a small case-series, the results are encouraging and the rebleeding rate is very low. However, stapled anopexy in cases of severe bleeding is hardly feasible and thus cannot be recommended as first-line option. A case report described the use of Doppler-guided hemorrhoidal artery ligation for the treatment of bleeding ARV, defining the technique as feasible and safe; unfortunately, no recommendation can be made on the base of a single-case report. In conclusion, our suggestion is to proceed with a step-up approach, starting from local endoscopic maneuvers up to TIPS or even liver transplantation in very selected cases."
+  }
+ ],
+ "keyPoints": [
+  "Żylaki odbytu i odbytnicy (ARV) – poszerzone żyły podśluzówkowe powyżej linii zębatej; nawet u 89% chorych z ciśnieniem wrotnym > 10 mm Hg, istotne krwawienie u < 5%.",
+  "ARV przekraczają linię zębatą i są uciskalne, kręte; guzki krwawnicze leżą w kanale odbytu. Pierwsze badanie: anoskopia/proktoskopia lub sigmoidoskopia (2C); EUS z dopplerem – drugi rzut.",
+  "U chorych z ciężkim krwawieniem gastroskopia, jeśli rozpoznanie niepewne (do 15% poważnych krwawień ma źródło w górnym odcinku); pilna kolonoskopia w ciągu 24 h przy cechach dużego ryzyka.",
+  "Resuscytacja: **Hb > 7 g/dl (cel 7–9), MAP > 65 mm Hg, bez przewodnienia (1B)**; wczesny hepatolog; zgłębnik uciskowy jako pomost (2D).",
+  "Leki: terlipresyna lub oktreotyd (2D); **krótki kurs antybiotyku profilaktycznego (1B)**; β-blokery nieselektywne w profilaktyce, odstawić przy ostrym krwawieniu/hipotensji.",
+  "Podejście step-up: zabiegi endoskopowe → embolizacja / **TIPS** (± BRTO) → chirurgia; nie podkłuwać przez odbyt (2D)."
+ ],
+ "practice": [
+  "Chory z marskością i krwawieniem z odbytu: myśl o żylakach odbytnicy, nie tylko o hemoroidach – zbadaj anoskopem i sprawdź, czy żyły przechodzą przez linię zębatą.",
+  "Przetaczaj restrykcyjnie: koncentrat krwinek czerwonych, gdy Hb < 7 g/dl, cel 7–9 g/dl; nie przelewaj płynami (wzrost ciśnienia wrotnego).",
+  "Od razu: lek naczynioaktywny (terlipresyna lub oktreotyd) i antybiotyk profilaktyczny (zmniejsza ryzyko SBP i zgonu); β-bloker wstrzymaj przy hipotensji.",
+  "Masywne krwawienie, a ośrodek bez radiologii interwencyjnej → tamponada balonowa (np. zgłębnik Sengstakena-Blakemore’a) i przekazanie do ośrodka referencyjnego."
+ ],
+ "safety": [
+  "Przeciwwskazanie do β-blokera: ciśnienie skurczowe < 90 mm Hg lub MAP < 65 mm Hg.",
+  "Wazopresyna może wywołać niedokrwienie krezki lub mięśnia sercowego – dlatego wybiera się terlipresynę.",
+  "Sama embolizacja bez odbarczenia układu wrotnego daje częste ponowne krwawienia; TIPS niesie ryzyko encefalopatii (20–30%)."
+ ],
+ "quiz": [
+  {
+   "q": "Mężczyzna, 56 lat, marskość alkoholowa (Child-Pugh B), krwawienie z żylaków odbytnicy, Hb 7,6 g/dl, MAP 70 mm Hg. Jak postąpić z przetoczeniem wg wytycznych?",
+   "options": [
+    "Przetoczyć KKCz, aby uzyskać Hb ≥ 10 g/dl",
+    "Na razie bez KKCz; przetaczać, gdy Hb < 7 g/dl",
+    "Przetoczyć 2 j. KKCz i osocze profilaktycznie",
+    "Podać 2 l krystaloidów, aby uzyskać MAP > 80"
+   ],
+   "correct": 1,
+   "explain": "Strategia restrykcyjna: przetaczać, gdy Hb spadnie poniżej 7 g/dl, z celem 7–9 g/dl; utrzymywać MAP > 65 mm Hg, unikając przewodnienia (1B)."
+  },
+  {
+   "q": "Które leczenie wytyczne zalecają (zalecenie silne, 1B) u każdego chorego z krwawiącymi żylakami odbytnicy w przebiegu marskości?",
+   "options": [
+    "Kwas traneksamowy dożylnie przez 3 dni",
+    "Krótki kurs profilaktycznego antybiotyku",
+    "Propranolol w dawce maksymalnej tolerowanej",
+    "Wlew ciągły wazopresyny przez 5 dni"
+   ],
+   "correct": 1,
+   "explain": "Krótki kurs profilaktycznego antybiotyku (1B) – metaanalizy wykazały lepsze przeżycie i mniej samoistnego bakteryjnego zapalenia otrzewnej."
+  },
+  {
+   "q": "Co odróżnia żylaki odbytnicy od guzków krwawniczych w anoskopii?",
+   "options": [
+    "Leżą tylko poniżej linii zębatej",
+    "Są twarde i nieuciskalne",
+    "Przekraczają linię zębatą ku górze",
+    "Zawsze są promieniste i pojedyncze"
+   ],
+   "correct": 2,
+   "explain": "Żylaki odbytnicy to uciskalne, kręte żyły podśluzówkowe, które przekraczają linię zębatą i biegną do odbytnicy; guzki krwawnicze są ograniczone do kanału odbytu."
+  },
+  {
+   "q": "Chory z krwawiącymi żylakami odbytnicy przyjmuje propranolol; ciśnienie 84/50 mm Hg. Co z β-blokerem?",
+   "options": [
+    "Kontynuować w tej samej dawce",
+    "Zamienić na karwedilol",
+    "Czasowo odstawić",
+    "Zwiększyć dawkę o połowę"
+   ],
+   "correct": 2,
+   "explain": "Hipotensja (skurczowe < 90 mm Hg lub MAP < 65 mm Hg) to przeciwwskazanie – przy ostrym krwawieniu β-bloker należy czasowo odstawić (2C)."
+  },
+  {
+   "q": "Leczenie miejscowe i leki zawiodły; chory ma ciężkie nadciśnienie wrotne. Który zabieg wytyczne sugerują, by odbarczyć układ wrotny i zmniejszyć ryzyko ponownego krwawienia?",
+   "options": [
+    "Przezszyjne zespolenie wrotno-systemowe (TIPS)",
+    "Podkłucie żylaków szwem ciągłym przez odbyt",
+    "Podwiązanie tętnic guzków pod kontrolą dopplera",
+    "Zamknięcie żyły krezkowej dolnej z laparotomii"
+   ],
+   "correct": 0,
+   "explain": "TIPS (2C) odbarcza układ wrotny; podkłuwania przez odbyt się nie zaleca (2D), a zamknięcie żyły krezkowej dolnej i zespolenia chirurgiczne mają znaczenie historyczne."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Żylaki odbytnicy (ARV) – częstość i krwawienie?",
+   "back": "Nawet 89% chorych z ciśnieniem wrotnym > 10 mm Hg; istotne krwawienie < 5%, ale może być śmiertelne."
+  },
+  {
+   "front": "Krwawiące ARV – cele resuscytacji?",
+   "back": "Hb > 7 g/dl (4,5 mmol/l), cel 7–9 g/dl; MAP > 65 mm Hg; unikać przewodnienia (1B)."
+  },
+  {
+   "front": "Krwawiące ARV – leczenie farmakologiczne?",
+   "back": "Terlipresyna lub oktreotyd (2D); krótki kurs antybiotyku profilaktycznego (1B); β-bloker nieselektywny w profilaktyce, odstawić przy ostrym krwawieniu/hipotensji."
+  },
+  {
+   "front": "Progi przetoczeń w czynnym krwawieniu w zaawansowanej chorobie wątroby (AGA)?",
+   "back": "Hematokryt > 25%, płytki > 50 000, fibrynogen > 120 mg/dl."
+  },
+  {
+   "front": "Krwawiące ARV – kolejność zabiegów (step-up)?",
+   "back": "Endoskopowo (opaskowanie, skleroterapia, klej pod EUS) → embolizacja / TIPS (± BRTO) → chirurgia; nie podkłuwać przez odbyt."
+  },
+  {
+   "front": "Wady TIPS?",
+   "back": "Encefalopatia 20–30%, nawrót krwawienia 10%, śmiertelność 30-dniowa ok. 3–15%."
+  },
+  {
+   "front": "Czułość TK w ostrym krwotoku z przewodu pokarmowego?",
+   "back": "Do 92%; wykrywa krwawienie już od 0,35 ml/min. W żylakach odbytnicy wynaczynienie rzadko widoczne, ale widać kręte żyły w fazie wrotnej."
+  }
+ ],
+ "gloss": {
+  "ARV": "Żylaki odbytu i odbytnicy (ang. anorectal varices).",
+  "TIPS": "Przezszyjne wewnątrzwątrobowe zespolenie wrotno-systemowe (ang. transjugular intrahepatic portosystemic shunt).",
+  "BRTO": "Wsteczna przezżylna obliteracja żylaków z okluzją balonem (ang. balloon-occluded retrograde transvenous obliteration).",
+  "AGA": "American Gastroenterological Association – amerykańskie towarzystwo gastroenterologiczne.",
+  "HLA": "Ludzkie antygeny leukocytarne (zgodność tkankowa)."
+ }
+}

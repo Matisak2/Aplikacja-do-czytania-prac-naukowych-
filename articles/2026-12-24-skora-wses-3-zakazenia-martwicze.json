@@ -1,0 +1,765 @@
+{
+ "id": "2026-12-24-skora-wses-3-zakazenia-martwicze",
+ "date": "2026-12-24",
+ "kind": "podstawy",
+ "domain": "chirurgia",
+ "extra": "odbyt-skora",
+ "minutes": 22,
+ "minutesFull": 22,
+ "long": false,
+ "lek": true,
+ "title": "Zakażenia skóry i tkanek miękkich – ścieżki WSES 2022, cz. 3/4: zakażenia martwicze (NSTI)",
+ "titleOrig": "WSES/GAIS/WSIS/SIS-E/AAST global clinical pathways for patients with skin and soft tissue infections (Necrotizing infections)",
+ "why": "Martwicze zapalenie powięzi zaczyna się jak „zwykłe cellulitis”, a o przeżyciu decydują godziny. Ta część uczy **rozpoznawać** (ból niewspółmierny do zmian, LRINEC, TK, test palcowy), pokazuje, dlaczego operacja w **6 h** ratuje życie, jakie antybiotyki dać (z **klindamycyną lub linezolidem** przeciw toksynom) i jak resuscytować wg Surviving Sepsis Campaign.",
+ "scope": {
+  "full": true,
+  "text": "Część 3 z 4 pełnego tłumaczenia (bez bibliografii): zakażenia martwicze tkanek miękkich – rozpoznanie (objawy, skala LRINEC, obrazowanie, diagnostyka inwazyjna), leczenie chirurgiczne, antybiotykoterapia i PK/PD, HBO, IVIG, resuscytacja, nowe leki, leczenie rany, schematy antybiotyków."
+ },
+ "readerNotes": [
+  "**To nie są wytyczne GRADE:** autorzy przeprowadzili przegląd **niesystematyczny** i podają „ścieżki kliniczne” bez siły zaleceń i jakości dowodów – to opinia ekspertów oparta na piśmiennictwie.",
+  "**Dawki** podano dokładnie jak w oryginale, dla dorosłych z prawidłową czynnością nerek. Wybór leku w Polsce warto sprawdzić z „Rekomendacjami postępowania w pozaszpitalnych zakażeniach” (NPOA) i lokalną epidemiologią – MRSA pozaszpitalny jest u nas rzadszy niż w USA.",
+  "**Błędy w oryginale:** noradrenalina „≥ 15 mg/min” – chodzi o μg/min; kreatynina „142 mmol/l” – poprawnie 142 μmol/l. Oznaczono w tekście.",
+  "**Tabela LRINEC z lukami:** progi hemoglobiny (> 13,6 / 11–13,5 / < 10,9) mają luki; w pierwotnej skali Wonga: > 13,5 – 0, 11–13,5 – 1, < 11 – 2 pkt. Ważniejsze: **niski wynik nie wyklucza NSTI** (czułość LRINEC ≥ 6 tylko 68,2%).",
+  "**Wiek < 65 lat** jako czynnik związany z NSTI – tak w oryginale; to raczej obserwacja z cytowanych prac (młodsi, np. przyjmujący narkotyki) niż dobrze ustalony czynnik ryzyka.",
+  "**Typ II NSTI:** w oryginale „paciorkowce beztlenowe”; w większości źródeł typ II to głównie **paciorkowce beta-hemolizujące grupy A** (± _S. aureus_)."
+ ],
+ "source": {
+  "authors": "Massimo Sartelli, Federico Coccolini, Yoram Kluger, Ervis Agastra, Fikri M. Abu-Zidan, Ashraf El Sayed Abbas, Luca Ansaloni, Abdulrashid Kayode Adesunkanmi, Goran Augustin, Miklosh Bala, Oussama Baraket, Walter L. Biffl, Marco Ceresoli, Elisabetta Cerutti, Osvaldo Chiara, Enrico Cicuttin, Massimo Chiarugi, Raul Coimbra, Daniela Corsi, Francesco Cortese, Yunfeng Cui, Dimitris Damaskos, Nicola de’Angelis, Samir Delibegovic, Zaza Demetrashvili, Belinda De Simone, Stijn W. de Jonge, Stefano Di Bella, Salomone Di Saverio, Therese M. Duane, Paola Fugazzola, Joseph M. Galante, Wagih Ghnnam, George Gkiokas, Carlos Augusto Gomes, Ewen A. Griffiths, Timothy C. Hardcastle, Andreas Hecker, Torsten Herzog, Aleksandar Karamarkovic, Vladimir Khokha, Peter K. Kim, Jae Il Kim, Andrew W. Kirkpatrick, Victor Kong, Renol M. Koshy, Kenji Inaba, Arda Isik, Rao Ivatury, Francesco M. Labricciosa, Yeong Yeh Lee, Ari Leppäniemi, Andrey Litvin, Davide Luppi, Ronald V. Maier, Athanasios Marinis, Sanjay Marwah, Cristian Mesina, Ernest E. Moore, Frederick A. Moore, Ionut Negoi, Iyiade Olaoye, Carlos A. Ordoñez, Mouaqit Ouadii, Andrew B. Peitzman, Gennaro Perrone, Tadeja Pintar, Giuseppe Pipitone, Mauro Podda, Kemal Raşa, Julival Ribeiro, Gabriel Rodrigues, Ines Rubio-Perez, Ibrahima Sall, Norio Sato, Robert G. Sawyer, Vishal G. Shelat, Michael Sugrue, Antonio Tarasconi, Matti Tolonen, Bruno Viaggi, Andrea Celotti, Claudio Casella, Leonardo Pagani, Sameer Dhingra, Gian Luca Baiocchi, Fausto Catena",
+  "journal": "World Journal of Emergency Surgery",
+  "year": 2022,
+  "doi": "10.1186/s13017-022-00406-2",
+  "pmid": "35033131",
+  "pmcid": "PMC8761341",
+  "citation": "Sartelli M, Coccolini F, Kluger Y, et al. WSES/GAIS/WSIS/SIS-E/AAST global clinical pathways for patients with skin and soft tissue infections. World J Emerg Surg. 2022;17(1):3."
+ },
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Tłumaczenie na język polski (część 3 z 4); pominięte bibliografia i numery odnośników; schematy antybiotyków podano jako listy; dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Zakażenia martwicze",
+   "en": "Necrotizing infections"
+  },
+  {
+   "t": "p",
+   "pl": "NSTI to zagrażające życiu, inwazyjne zakażenia tkanek miękkich z komponentą martwiczą, obejmującą dowolne lub wszystkie warstwy przedziału tkanek miękkich – od powierzchownej skóry właściwej i tkanki podskórnej po głębszą powięź i mięśnie.",
+   "en": "NSTIs are life-threatening, invasive, soft-tissue infections with a necrotizing component involving any or all layers of the soft-tissue compartment, from the superficial dermis and subcutaneous tissue to the deeper fascia and muscle."
+  },
+  {
+   "t": "p",
+   "pl": "Błędne koło piorunującego zakażenia, wytwarzania toksyn, aktywacji cytokin, mikrozakrzepów i niedokrwienia, dysfunkcji i obumierania tkanek, a w efekcie dalszego szerzenia się zakażenia leży u podstaw szybko postępującej martwicy w NSTI i odróżnia je od innych SSTI.",
+   "en": "The vicious cycle of fulminant infection, toxin production, cytokine activation, micro thrombosis and ischemia, tissue dysfunction and death, and in turn, greater dissemination of infection is central to the rapidly progressive necrosis seen in NSTIs and differentiates it from that of the other SSTIs."
+  },
+  {
+   "t": "p",
+   "pl": "NSTI opisywano według umiejscowienia anatomicznego (np. zgorzel Fourniera) i głębokości zakażenia: komponenta skórna i podskórna (martwicze zapalenie tkanki podskórnej), powięziowa (martwicze zapalenie powięzi) i mięśniowa (martwicze zapalenie mięśni). Uporządkowanie nazewnictwa wymaga jednak konsensusu międzynarodowych specjalistów chorób zakaźnych, chirurgów i intensywistów, a te różne klasyfikacje prawdopodobnie nie są przydatne klinicznie.",
+   "en": "NSTIs have been described according to their anatomical locations (i.e., Fournier’s gangrene) and the depth of infections: dermal and subcutaneous components (necrotizing cellulitis), fascial component (necrotizing fasciitis), and muscular components (necrotizing myositis). However, resolution of these nomenclature issues requires a consensus among international infectious disease physicians, surgeons, and intensivists, and probably, these various methods of classification are not clinically useful."
+  },
+  {
+   "t": "p",
+   "pl": "Choć opisano wiele odmian NSTI, początkowe postępowanie diagnostyczne, antybiotykoterapia i interwencja chirurgiczna są podobne we wszystkich postaciach. Ważniejsze niż ustalenie konkretnej odmiany jest rozpoznanie zakażeń wymagających natychmiastowego agresywnego leczenia.",
+   "en": "Although many specific variations of NSTIs have been described, the initial approach to diagnosis, antibiotic treatment, and surgical intervention is similar for all forms. Identifying those infections needing immediate aggressive management is more important than determining the specific variant."
+  },
+  {
+   "t": "h3",
+   "pl": "Rozpoznanie",
+   "en": "Diagnosis"
+  },
+  {
+   "t": "p",
+   "pl": "Stany związane z NSTI to cukrzyca, niewydolność nerek, choroba tętnic obwodowych, dożylne przyjmowanie narkotyków, wskaźnik masy ciała (BMI) > 30 kg/m², wiek < 65 lat, choroby wątroby, immunosupresja – także u chorych na gruźlicę i zakażenia wirusowe – niedawna operacja oraz rany urazowe lub przerwanie ciągłości skóry, w tym drobne zmiany, jak ukąszenia owadów i miejsca wstrzyknięć.",
+   "en": "Conditions associated with NSTIs include diabetes mellitus, renal insufficiency, arterial occlusive disease, intravenous drug abuse, body mass index (BMI) > 30 kg/m^2^, age < 65 years, liver disease, immunosuppression also in patients having tuberculosis and viral infections, recent surgery and traumatic wounds or incision of the skin, including minor lesions like insect bites and injections sites."
+  },
+  {
+   "t": "p",
+   "pl": "Chorzy na cukrzycę mają upośledzone gojenie ran i większą podatność na zakażenia, co może wpływać na przebieg SSTI. Rozsądne jest więc przypuszczenie, że ta przewlekła, wyniszczająca choroba przyczynia się do cięższego przebiegu NSTI. Cukrzyca jest najczęstszą chorobą współistniejącą w NSTI – choruje na nią **do 44,5%** pacjentów.",
+   "en": "Diabetic patients exhibit impaired wound healing and increased susceptibility to infection, which may affect the course of SSTIs. It is thus reasonable to speculate that this chronic, debilitating disease contributes to a more serious nature of NSTIs. Diabetes mellitus is the most common co-morbidity associated with NSTIs. Up to 44.5% of patients with this condition are diabetic."
+  },
+  {
+   "t": "p",
+   "pl": "Chorzy na cukrzycę mają zwykle zakażenia wielobakteryjne i gorsze wyniki leczenia.",
+   "en": "Patients with diabetes generally present with polymicrobial and have poorer outcomes."
+  },
+  {
+   "t": "p",
+   "pl": "Opóźnienie rozpoznania i leczenia tych zakażeń zwiększa ryzyko zgonu.",
+   "en": "Delay in diagnosis and delay in treatment of these infections increase the risk of mortality."
+  },
+  {
+   "t": "p",
+   "pl": "Wstępne różnicowanie między cellulitis a NSTI, które wymaga szybkiej operacji, bywa trudne. Większość przypadków NSTI rozpoznaje się początkowo jako cellulitis. Szybkie rozpoznanie jest jednak kluczowe, bo czas do opracowania chirurgicznego istotnie decyduje o wyniku leczenia NSTI.",
+   "en": "The initial differential diagnosis between cellulitis and NSTI that requires prompt operative intervention may be difficult. Most cases of NSTI are initially diagnosed as cellulitis. However, timely diagnosis is critical since time to operative debridement is an important determinant of outcome in NSTIs."
+  },
+  {
+   "t": "p",
+   "pl": "Pacjenci z NSTI zgłaszają się zwykle z silnym bólem, **niewspółmiernym do zmian w badaniu przedmiotowym**:",
+   "en": "Patients with NSTI usually present with severe pain, which is out of proportion to the physical findings:"
+  },
+  {
+   "t": "p",
+   "pl": "**Objawy miejscowe:**",
+   "en": "Local signs"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "obrzęk",
+    "zaczerwienienie",
+    "silny i narastający ból, niewspółmierny do zmian",
+    "pęcherze lub martwica skóry (w późniejszym stadium)",
+    "obrzmienie lub tkliwość",
+    "trzeszczenia"
+   ],
+   "en": [
+    "Edema",
+    "Erythema",
+    "Severe and crescendo pain out of proportion",
+    "Skin bullae or necrosis (at a later stage)",
+    "Swelling or tenderness",
+    "Crepitus"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Triada obrzęku, zaczerwienienia i niewspółmiernie silnego bólu powinna nasuwać podejrzenie NSTI.",
+   "en": "The triad of swelling, erythema, and disproportionately severe pain should raise the suspicion of NSTI."
+  },
+  {
+   "t": "p",
+   "pl": "**Objawy ogólne:**",
+   "en": "Systemic signs"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "gorączka",
+    "tachykardia",
+    "hipotensja",
+    "wstrząs"
+   ],
+   "en": [
+    "Fever",
+    "Tachycardia",
+    "Hypotension",
+    "Shock"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Szybko postępujące SSTI należy od początku leczyć jak NSTI. Obraz kliniczny może się pogorszyć bardzo szybko, czasem w ciągu kilku godzin. Objawy kliniczne przeanalizowali Goh i wsp. w systematycznym przeglądzie piśmiennictwa, wskazując jako najczęstsze: obrzęk (u 81% chorych z NSTI), ból/tkliwość (79%), zaczerwienienie (71%), ocieplenie (44%), pęcherze (26%), martwicę skóry (24%) i trzeszczenia (20%). Gorączka występowała u 40% chorych, a hipotensja u 21%, choć częstość niewydolności narządów bardzo różniła się między badaniami.",
+   "en": "A rapidly progressive SSTI should be treated as an NSTI, from the beginning. The clinical picture may worsen very quickly, sometimes during a few hours. Clinical findings were reviewed by Goh et al. after a systematic literature search that identified swelling (present in 81% of NSTI cases), pain/tenderness (79%), erythema (71%), warmth (44%), bullae (26%), skin necrosis (24%), and crepitus (20%) as the most frequently encountered signs. Fever was present in 40% of patients and hypotension in 21%, although the frequency of associated organ failures varies widely between studies."
+  },
+  {
+   "t": "p",
+   "pl": "Badania laboratoryjne nie są wysoce czułe ani swoiste dla NSTI. Szybko postępujące zakażenie tkanek miękkich należy od początku leczyć jak zakażenie martwicze. Obraz kliniczny może się pogorszyć bardzo szybko, czasem w ciągu kilku godzin.",
+   "en": "Laboratory tests are not highly sensitive or specific for NSTIs. A rapidly progressive soft-tissue infection should be treated as a necrotizing infection from the beginning. The clinical picture may worsen very quickly, sometimes during a few hours."
+  },
+  {
+   "t": "p",
+   "pl": "Do przewidywania NSTI zaproponowano skalę LRINEC (ang. _Laboratory Risk Indicator for Necrotizing infection_) (tabela 1). Przyznaje ona punkty za nieprawidłowości sześciu niezależnych zmiennych: CRP w surowicy (> 150 mg/l), liczba leukocytów (> 15 000/μl), hemoglobina (< 13,5 g/dl), sód w surowicy (< 135 mmol/l), kreatynina w surowicy (> 1,6 mg/dl [142 mmol/l – w oryginale; poprawnie 142 μmol/l]) i glukoza w surowicy (> 180 mg/dl [10 mmol/l]). Przy wyniku **8 lub więcej** ryzyko NSTI wynosi 75%.",
+   "en": "To predict the presence of NSTI, the Laboratory Risk Indicator for Necrotizing infection (LRINEC) score was proposed (Table 1). LRINEC score assigns points for abnormalities in six independent variables: serum C-reactive protein level (> 150 mg/L), white blood cell (WBC) count (> 15,000/μL), hemoglobin level (< 13.5 g/dL), serum sodium level (< 135 mmol/L), serum creatinine level (> 1.6 mg/dL [142 mmol/l]), and serum glucose level (> 180 mg/dL [10 mmol/l]). With a score of 8 or higher, there is a 75% risk of an NSTI."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 1. Skala LRINEC",
+   "head": [
+    "Zmienna (jednostki)",
+    "Punkty"
+   ],
+   "rows": [
+    [
+     "CRP (mg/l): < 150",
+     "0"
+    ],
+    [
+     "CRP (mg/l): ≥ 150",
+     "4"
+    ],
+    [
+     "Leukocyty (tys./mm³): < 15",
+     "0"
+    ],
+    [
+     "Leukocyty (tys./mm³): 15–25",
+     "1"
+    ],
+    [
+     "Leukocyty (tys./mm³): > 25",
+     "2"
+    ],
+    [
+     "Hemoglobina (g/dl): > 13,6",
+     "0"
+    ],
+    [
+     "Hemoglobina (g/dl): 11–13,5",
+     "1"
+    ],
+    [
+     "Hemoglobina (g/dl): < 10,9",
+     "2"
+    ],
+    [
+     "Sód (mmol/l): ≥ 135",
+     "0"
+    ],
+    [
+     "Sód (mmol/l): < 135",
+     "2"
+    ],
+    [
+     "Kreatynina (mg/dl): ≤ 1,6",
+     "0"
+    ],
+    [
+     "Kreatynina (mg/dl): > 1,6",
+     "2"
+    ],
+    [
+     "Glukoza (mg/dl): ≤ 180",
+     "0"
+    ],
+    [
+     "Glukoza (mg/dl): > 180",
+     "1"
+    ]
+   ],
+   "note": "Wartości progowe hemoglobiny podano jak w oryginale (z lukami między przedziałami; w pierwotnej skali: > 13,5 – 0 pkt, 11–13,5 – 1 pkt, < 11 – 2 pkt). Wynik ≥ 8 – ryzyko NSTI ok. 75%; ≥ 6 – podejrzenie. Leukocyty w tys./mm³ (oryginał: „per mm³”)."
+  },
+  {
+   "t": "p",
+   "pl": "Późniejsze oceny skali LRINEC dały sprzeczne wyniki. Kilka badań oceniało jej przydatność we wczesnym rozpoznawaniu zakażeń martwiczych.",
+   "en": "Subsequent evaluation of the LRINEC score has demonstrated conflicting results. Several studies have assessed the utility of LRINEC for the early diagnosis of necrotizing infections."
+  },
+  {
+   "t": "p",
+   "pl": "Nowe dane wykazały, że skala nie ma wystarczającej czułości, by być przydatnym narzędziem pomocniczym w rozpoznawaniu NSTI. Skala LRINEC ma małą trafność diagnostyczną w NSTI, a **niski wynik nie wyklucza rozpoznania**.",
+   "en": "Recent evidence has demonstrated that it lacks the sensitivity to be a useful adjunct for diagnosing NSTIs. The LRINEC score has poor diagnostic accuracy for NSTI, and a low score does not rule out the diagnosis."
+  },
+  {
+   "t": "h3",
+   "pl": "Obrazowanie",
+   "en": "Imaging"
+  },
+  {
+   "t": "p",
+   "pl": "Rozpoznanie NSTI jest przede wszystkim kliniczne. Badania obrazowe mogą jednak dostarczyć przydatnych informacji, gdy rozpoznanie jest niepewne. Zdjęcia RTG nie należy używać do wykluczania NSTI. Ważne jest, by przy dużym klinicznym podejrzeniu NSTI obrazowanie ani nie opóźniało operacji, ani od niej nie odwodziło, bo w tej sytuacji wczesne opracowanie chirurgiczne jest niezbędne do zmniejszenia śmiertelności.",
+   "en": "The diagnosis of NSTIs is primarily clinical. However, radiologic imaging may be able to provide useful information when the diagnosis is uncertain. A plain X-ray should not be used to rule out NSTI. However, it is important that if clinical suspicion of NSTI is high, radiologic imaging must neither delay nor deter surgery, because in this setting an early surgical debridement is essential to decrease mortality."
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "TK",
+    "MR",
+    "USG"
+   ],
+   "en": [
+    "CT",
+    "MRI",
+    "US"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "TK ma większą czułość niż zdjęcie RTG w wykrywaniu wczesnych NSTI. Obrazy odpowiadające zakażeniom martwiczym to pasmowate zagęszczenia tkanki tłuszczowej, zbiorniki płynu i gazu szerzące się wzdłuż płaszczyzn powięziowych oraz gaz w zajętych tkankach miękkich. Ponadto pogrubienie powięzi i brak jej wzmocnienia w TK z kontrastem sugerują martwicę powięzi.",
+   "en": "CT has a higher sensitivity than plain radiography in identifying early NSTIs. Findings consistent with necrotizing infections are fat stranding, fluid and gas collections that dissect along fascial planes, and gas in the involved soft tissues. Additionally, fascial thickening and non-enhancing fascia on contrast CT suggests fascial necrosis"
+  },
+  {
+   "t": "p",
+   "pl": "MR uważano za metodę obrazowania z wyboru w martwiczym zapaleniu powięzi. W warunkach pilnych MR bywa jednak trudny do wykonania i nie jest zalecany jako badanie pierwszego wyboru.",
+   "en": "MRI has been considered the imaging modality of choice for necrotizing fasciitis. However, MRI may be difficult to perform under emergency conditions and is not recommended as the first-choice imaging technique."
+  },
+  {
+   "t": "p",
+   "pl": "USG ma tę zaletę, że można je szybko wykonać przy łóżku, i może pomóc odróżnić proste cellulitis od NSTI, ale również ono w większości sytuacji nie jest uważane za wysoce dokładne ani rozstrzygające. USG przyłóżkowe (ang. _point-of-care ultrasound_, POCUS) może zwiększyć trafność rozpoznania NSTI w połączeniu z oceną kliniczną, bo jest coraz bardziej dostępne, szybkie i wykonywane przy łóżku. Główne cechy w USG to utrata prawidłowej architektury tkanek z obrazem „bruku” (ang. _cobblestone_), nieregularność i pogrubienie powięzi, nieprawidłowe zbiorniki płynu wzdłuż powięzi widoczne jako obszary hipoechogeniczne, a w bardziej zaawansowanych przypadkach powietrze podskórne – hiperechogeniczne ogniska z tylnym „brudnym” cieniem akustycznym.",
+   "en": "US has the advantage of being rapidly performed at the bedside and may help differentiate simple cellulitis from NSTIs, but again is not considered highly accurate nor definitive in most settings. Point-of-care US (POCUS) can improve diagnose accuracy for NSTI when used in combination with clinical evaluation as it is increasingly available, fast and can be performed at the bedside. The main ultrasound findings are summarized in loss of the normal tissue architecture to a “cobblestone” appearance, with irregularity and thickening of the fascia, abnormal fluid collections along the fascia, seen as hypoechogenic zones, and, in more advanced cases, the presence subcutaneous air, defined by hyperechogenic foci with a posterior dirty acoustic shadowing."
+  },
+  {
+   "t": "p",
+   "pl": "Ponadto POCUS może wykazać gaz w tkankach miękkich, wskazujący na zaawansowaną chorobę i będący markerem gorszego rokowania. Pogrubiała powięź może utrudniać odróżnienie głębszych struktur. Zawsze można jednak porównać z podobną, niezajętą strukturą – zwykle drugą kończyną. USG może też pomóc w drenażu zbiornika płynu i wykluczyć zakrzepicę żył głębokich.",
+   "en": "Moreover, POCUS can show evidence of gas in the soft tissue, indicative of advanced disease and a marker of worse prognosis. The presence of a thickened fascia can make it difficult to differentiate the underlying structures. Yet, there is always the possibility of comparing with another similar unaffected structure, usually the other limb. Ultrasound can also be helpful to guide fluid drainage if a collection is present and rule out deep vein thrombosis."
+  },
+  {
+   "t": "p",
+   "pl": "Przegląd systematyczny piśmiennictwa z metaanalizą 23 badań porównał trafność badania przedmiotowego, obrazowania i skali LRINEC w rozpoznawaniu NSTI. Do analizy włączono 23 badania, łącznie 5982 pacjentów. Spośród objawów w badaniu przedmiotowym łączna czułość i swoistość wynosiły odpowiednio: gorączka 46,0% i 77,0%, pęcherze krwotoczne 25,2% i 95,8%, hipotensja 21,0% i 97,7%. TK miała czułość **88,5%** i swoistość **93,3%**, a zdjęcie RTG – czułość 48,9% i swoistość 94,0%. Wreszcie LRINEC ≥ 6 miała czułość 68,2% i swoistość 84,8%, a LRINEC ≥ 8 – czułość 40,8% i swoistość 94,9%.",
+   "en": "A systematic review of the literature and meta-analysis including 23 studies was carried out to establish and compare the accuracy of physical examination, imaging, and LRINEC score in diagnosis of NSTIs. Twenty-three studies were included in the analysis with a total of 5982 patients. Of physical examination signs, pooled sensitivity and specificity for fever was 46.0% and 77.0% respectively, for hemorrhagic bullae 25.2% and 95.8%, and for hypotension 21.0% and 97.7%. CT had sensitivity of 88.5% and specificity of 93.3%, while plain radiography had sensitivity of 48.9% and specificity of 94.0%. Finally, LRINEC ≥ 6 had sensitivity of 68.2% and specificity of 84.8%, while LRINEC ≥ 8 had sensitivity of 40.8% and specificity of 94.9%."
+  },
+  {
+   "t": "h3",
+   "pl": "Diagnostyka inwazyjna",
+   "en": "Invasive diagnosis"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "biopsja powięzi z badaniem śródoperacyjnym (zamrożeniowym)",
+    "test palcowy (ang. _finger test_)"
+   ],
+   "en": [
+    "Fascial biopsy with frozen section",
+    "Finger test"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Sugerowano, że biopsja powięzi z badaniem zamrożeniowym pozwala szybciej rozpoznać NSTI. Badanie to nie jest jednak zbyt praktyczne, wymaga dostępności i doświadczenia patomorfologów, a czas potrzebny na pobranie i ocenę próbki można wykorzystać na opracowanie. Test palcowy to inna pomocnicza metoda rozpoznawania NSTI. Wykonuje się go w znieczuleniu miejscowym: nacięcie długości **2 cm** do powięzi głębokiej. Minimalny opór tkanek przy preparowaniu palcem (dodatni test palcowy), brak krwawienia, obecność tkanki martwiczej i/lub mętny, szarawy płyn („jak pomyje”, ang. _dishwater_) po nacięciu – wszystko to wskazuje na NSTI.",
+   "en": "Fascial biopsy with frozen section has been suggested to achieve earlier diagnosis of NSTIs. However, a frozen-section biopsy is not very practical and requires the availability and experience of pathologists, and the time taken to carry out and analyze the sample could be used for debridement. The Finger test is another adjunct method described for diagnosing NSTIs. It is performed under local anesthesia. A 2-cm incision is made down to the deep fascia. Minimal tissue resistance to finger dissection (positive Finger test), the absence of bleeding, the presence of necrotic tissue, and/or murky and grayish (“dishwater”) fluid following incision all suggests the diagnosis of NSTI."
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie",
+   "en": "Treatment"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "chirurgiczna kontrola źródła jak najszybciej – **w ciągu 6 h od przyjęcia**. Opóźnienie wczesnej operacji zwiększa śmiertelność.",
+    "właściwe i skuteczne techniki opracowania; techniki oszczędzające skórę, skupione na tkankach bezpośrednio zajętych martwicą.",
+    "rewizje należy powtarzać do czasu, gdy potrzebne jest bardzo niewielkie opracowanie lub nie jest potrzebne wcale.",
+    "empiryczna antybiotykoterapia z optymalizacją celów farmakokinetycznych (PK) i farmakodynamicznych (PD).",
+    "głębokie próbki pobrane na granicy tkanek zdrowych i martwiczych podczas pierwszego opracowania oraz posiewy krwi pozwalają w większości przypadków zidentyfikować drobnoustroje.",
+    "deeskalacja antybiotykoterapii na podstawie poprawy klinicznej, wyhodowanych drobnoustrojów i wyników szybkich testów diagnostycznych, jeśli są dostępne.",
+    "leczenie podtrzymujące (narządowe).",
+    "tlenoterapia hiperbaryczna, jeśli jest dostępna.",
+    "immunoglobuliny dożylne (IVIG) u pacjentów z paciorkowcowym NSTI."
+   ],
+   "en": [
+    "Surgical source control as soon as possible within 6 h after admission. Delay in early surgical increases mortality.",
+    "Appropriate and effective debridement techniques. Skin-sparing debridement techniques focusing on tissue directly involved in necrosis.",
+    "Re-explorations should be repeated until the time when very little or no debridement is required.",
+    "Empiric antibiotic therapy optimizing Pharmacokinetics (PK) and Pharmacodynamics (PD) targets.",
+    "Deep samples collected at the interface between healthy and necrotized tissues during initial debridement and blood cultures allow the identification of causative pathogens in most cases.",
+    "De-escalation of antibiotic therapy be based on clinical improvement, cultured pathogens, and results of rapid diagnostic tests where available",
+    "(Organ) supportive measures",
+    "Hyperbaric oxygen therapy where it is available",
+    "Intravenous immunoglobulin (IVIG) in patients with streptococcal NSTIs"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Wczesna kontrola źródła, antybiotykoterapia i leczenie podtrzymujące (narządowe) to podstawa leczenia pacjentów z sepsą lub wstrząsem septycznym w przebiegu NSTI.",
+   "en": "Early source control, antibiotic therapy, and (organ) supportive measures are the cornerstone of treatment in patients with sepsis or septic shock caused by NSTIs."
+  },
+  {
+   "t": "p",
+   "pl": "Wczesne opracowanie chirurgiczne z całkowitym usunięciem tkanki martwiczej – łącznie z ewentualną dużą amputacją – jest niezbędne do zmniejszenia śmiertelności i innych powikłań u pacjentów z NSTI.",
+   "en": "Early surgical debridement with complete removal of necrotic tissue, including potential major amputation is essential to decrease mortality and other complications in patients with NSTIs."
+  },
+  {
+   "t": "p",
+   "pl": "Choć antybiotykoterapia, resuscytacja i ocena przez intensywistę są niezbędne w leczeniu pacjentów z NSTI, podstawą leczenia pozostaje operacja. Po podejrzeniu NSTI zawsze wskazana jest wczesna konsultacja chirurgiczna. Opóźnienie rozpoznania lub wczesnego leczenia chirurgicznego tych zakażeń wyraźnie zwiększa śmiertelność. Opracowania należy zawsze wykonywać na sali operacyjnej, gdzie możliwe jest najlepsze odsłonięcie i ocena rany w warunkach bez bólu. Typowe śródoperacyjne objawy postępującego NSTI to martwica skrzepowa tkanek i warstwy podskórnej z mętnym płynem przypominającym pomyje.",
+   "en": "While antibiotic therapy, resuscitation and critical care evaluation are necessary in the treatment of patients presenting with NSTIs, the mainstay of therapy remains surgical treatment. Once the diagnosis of NSTI is suspected, early consultation with a surgeon is always warranted. Delay in the identification or early surgical management of these infections clearly increases mortality. Debridements should be always performed in operating room where the best exposure and examination of the wound in a pain-free environment can be performed. Typical intraoperative findings in progressive NSTI are coagulative necrosis of the tissues and the subcutaneous layer with muddy, dishwater-like fluid."
+  },
+  {
+   "t": "p",
+   "pl": "Głębokie próbki pobrane na granicy tkanek zdrowych i martwiczych podczas pierwszego opracowania oraz posiewy krwi są kluczowe – pozwalają w większości przypadków zidentyfikować drobnoustroje.",
+   "en": "Deep samples collected at the interface between healthy and necrotized tissues during initial debridement and blood cultures are crucial, allowing for the identification of causative pathogens in most cases."
+  },
+  {
+   "t": "p",
+   "pl": "Niedawno opublikowano systematyczny przegląd z metaanalizą piśmiennictwa o czasie operacji w odniesieniu do śmiertelności i amputacji u pacjentów z NSTI. Włączono 109 badań, łącznie 6051 pacjentów z NSTI. Spośród nich zmarło 1277 (21,1%). Do analizy ilościowej włączono 33 badania, łącznie 2123 pacjentów. Śmiertelność była istotnie mniejsza u operowanych w ciągu 6 h od zgłoszenia niż przy opóźnieniu ponad 6 h. Operacja w ciągu 6 h wiązała się ze śmiertelnością **19%** wobec **32%** przy opóźnieniu ponad 6 h. Średnie podawane śmiertelności były stałe (ok. 20%) przez ostatnie 20 lat. Wczesne opracowanie chirurgiczne zmniejsza śmiertelność w NSTI niemal o 50%. Dlatego w leczeniu NSTI niezbędne jest poczucie pilności.",
+   "en": "In order to review the literature concerning the timing of surgery in relation to mortality and amputation in patients with NSTIs a systematic search and meta-analysis was recently published. A total of 109 studies, with combined 6051 NSTI patients, were included. Of these 6051 NSTI patients, 1277 patients died (21.1%). A total of 33 studies, with combined 2123 NSTI patients, were included for quantitative analysis. Mortality was significantly lower for patients with surgery within 6 h after presentation compared to when treatment was delayed more than 6 h. Surgical treatment within 6 h resulted in a 19% mortality rate compared to 32% when surgical treatment was delayed over 6 h. Average mortality rates reported remained constant (around 20%) over the past 20 years. Early surgical debridement lowers the mortality rate for NSTI with almost 50%. Thus, a sense of urgency is essential in the treatment of patients with NSTIs."
+  },
+  {
+   "t": "p",
+   "pl": "Wczesne opracowanie chirurgiczne z całkowitym usunięciem tkanki martwiczej jest niezbędne do zmniejszenia śmiertelności i innych powikłań u pacjentów z NSTI. Jest najważniejszym czynnikiem decydującym o wyniku leczenia i należy je wykonać jak najszybciej, ale co najmniej w ciągu pierwszych 6 h od przyjęcia.",
+   "en": "Early surgical debridement with complete removal of necrotic tissue is essential to decrease mortality and other complications in patients with NSTIs. It is the most important determinant of outcome in patients with NSTIs and should be performed as soon as possible, but at least within the first 6 h after admission."
+  },
+  {
+   "t": "p",
+   "pl": "Przeszczepy skóry i intensywna rehabilitacja są potrzebne, by ograniczyć oszpecenie po rozległych opracowaniach, ograniczenie ruchomości stawów i przewlekły ból. Gdy opracowanie obejmuje tylko tkanki bezpośrednio zajęte martwicą, żywotną skórę i tkankę podskórną można zachować mimo szerokiego opracowania głębszych warstw.",
+   "en": "Skin grafting and extensive rehabilitation are necessary to mitigate disfigurement after invasive debridements, limited joint mobility, and chronic pain. When debridement focuses only on tissue directly involved in necrosis, viable skin and subcutaneous tissue can remain in place despite wide debridement of deeper tissue planes."
+  },
+  {
+   "t": "p",
+   "pl": "W piśmiennictwie opisano techniki opracowania oszczędzające skórę. W porównaniu z tradycyjnym opracowaniem opracowanie oszczędzające skórę w kontroli źródła NSTI daje istotnie więcej ran całkowicie zamkniętych odroczonym szwem pierwotnym istniejących płatów skóry i istotnie mniejszy ogólny odsetek powierzchni ran zamykanych przeszczepem skóry, przy równoważnej skuteczności kontroli źródła i podobnie małej śmiertelności.",
+   "en": "Skin-sparing debridement techniques have been described in the literature. Relative to traditional debridement, skin-sparing debridement for source control of NSTI results in significantly more wounds closed completely by delayed primary suture of existing skin flaps and a significantly lower overall wound percentage closed by skin graft, while demonstrating equivalent efficacy of source control and a similar low mortality rate."
+  },
+  {
+   "t": "p",
+   "pl": "Planowe rewizje należy wykonywać co najmniej co **12–24 h** od pierwszej operacji lub wcześniej, gdy pojawią się miejscowe lub ogólne objawy nasilenia zakażenia albo pogorszą się wyniki badań laboratoryjnych (liczba leukocytów, białko C-reaktywne i prokalcytonina). Rewizje należy powtarzać do czasu, gdy potrzebne jest bardzo niewielkie opracowanie lub nie jest potrzebne wcale.",
+   "en": "Scheduled re-explorations should be done at least every 12–24 h after the initial operation or sooner if clinical local or systemic signs of worsening infection become evident, as well as with worsening laboratory parameters (WBC count, C Reactive Protein and Procalcitonin). Re-explorations should be repeated until the time when very little or no debridement is required."
+  },
+  {
+   "t": "p",
+   "pl": "Po opracowaniu, gdy rana jest stabilna, leczenie podciśnieniem pozwala zmniejszyć powierzchnię rany, usunąć wysięk i resztki komórkowe oraz pobudzić ziarninowanie.",
+   "en": "After debridement and once the wound is stable, the subsequent use of negative pressure therapy allows reduction of the wound surface, extraction of wound exudate and cell residues, as well as induction of granulation."
+  },
+  {
+   "t": "p",
+   "pl": "Mikrobiologicznie NSTI dzieli się na typ 1 (wielobakteryjne), typ 2 (jednobakteryjne) i typ 3 (zgorzel gazowa). Czasem u pacjentów z obniżoną odpornością NSTI mogą wywoływać też grzyby.",
+   "en": "Microbiologically, NSTIs have been classified as either type 1 (polymicrobial) or type 2 (mono-microbial) or type 3 (gas gangrene). Occasionally in immunocompromised patients, NSTIs may be also caused by mycotic species."
+  },
+  {
+   "t": "p",
+   "pl": "NSTI typu I to zakażenie wielobakteryjne obejmujące drobnoustroje tlenowe i beztlenowe. Wiąże się z zabiegami na jelitach lub penetrującym urazem brzucha, z zakażeniami w uszkodzonej skórze (np. odleżyny lub pogryzienia przez zwierzęta), z zakażeniami w miejscu wstrzyknięcia u osób przyjmujących narkotyki dożylnie albo z ropniem okołoodbytowym, gruczołu krokowego lub sromu i pochwy.",
+   "en": "Type I NSTIs is a polymicrobial infection involving aerobic and anaerobic organisms. It is associated with surgical procedures involving the bowel or penetrating abdominal trauma, with infections developed in damaged skin, such as decubitus ulcer or animal bites, with infections at the site of injection in injection drug users, or with a perianal, prostate or vulvovaginal abscess."
+  },
+  {
+   "t": "p",
+   "pl": "Zakażeniu typu I często towarzyszy gaz w tkankach, dlatego trudno je odróżnić od zgorzeli gazowej.",
+   "en": "Type I infection may be often associated with gas in the tissue and thus is difficult to distinguish from gas gangrene."
+  },
+  {
+   "t": "p",
+   "pl": "NSTI typu II to zakażenie jednobakteryjne. W postaci jednobakteryjnej najczęstsze patogeny to paciorkowce beztlenowe i _S. aureus_. Gronkowce i paciorkowce mogą występować jednocześnie. Większość zakażeń jest pozaszpitalna i dotyczy kończyn – ok. dwie trzecie przypadków to kończyny dolne. _Vibrio vulnificus_ i _Aeromonas hydrophila_ to najczęstsze bakterie Gram-ujemne wywołujące NSTI typu II.",
+   "en": "Type II NSTI is a mono-microbial infection. In the monomicrobial form, the most common pathogens are anaerobic streptococci and S. aureus. Staphylococci and streptococci can occur simultaneously. Most infections are community-acquired and present in the limbs, with approximately two-thirds of cases in the lower extremities. Vibrio vulnificus and Aeromonas hydrophila are the most common Gram-negative bacteria causing type II NSTIs."
+  },
+  {
+   "t": "p",
+   "pl": "Zgorzel gazowa (martwica mięśni wywołana przez laseczki z rodzaju _Clostridium_), czyli NSTI typu III, to ostre zakażenie zdrowych, żywych tkanek laseczkami _Clostridium_ lub _Bacillus_, występujące samoistnie lub po urazie.",
+   "en": "Gas gangrene (clostridial myonecrosis), or type III NSTI, is an acute infection by clostridium or bacillus of healthy living tissue that occurs spontaneously or as a result of traumatic injury."
+  },
+  {
+   "t": "p",
+   "pl": "Czasem u pacjentów z obniżoną odpornością NSTI mogą wywoływać też grzyby. U pacjentów dużego ryzyka należy rozpocząć empiryczne leczenie przeciwgrzybicze.",
+   "en": "Occasionally in immunocompromised patients, NSTIs may also be caused by mycotic species. Empiric coverage against fungi should be started in high-risk patients."
+  },
+  {
+   "t": "p",
+   "pl": "Ponieważ nie da się z pewnością wykluczyć wielobakteryjnego NSTI, początkowo należy wybrać agresywną empiryczną antybiotykoterapię o szerokim spektrum, obejmującą bakterie Gram-dodatnie, Gram-ujemne i beztlenowe, do czasu uzyskania wyników posiewów i wrażliwości. Akceptowalny schemat empiryczny powinien zawsze obejmować antybiotyki działające na MRSA, z dodatkową korzyścią hamowania białek zjadliwości inwazyjnych paciorkowców hemolizujących.",
+   "en": "Since it is impossible to exclude with certainty a polymicrobial NSTI, an aggressive broad-spectrum empiric antimicrobial therapy should initially be selected to cover Gram-positive, Gram-negative, and anaerobic organisms until culture-specific results and sensitivities are available. An acceptable empiric antibiotic regimen should always include antibiotics, which cover MRSA with the additional benefit of inhibiting invasive hamolytic streptococci virulence proteins."
+  },
+  {
+   "t": "p",
+   "pl": "Pomocny może być wybór antybiotyków hamujących wytwarzanie toksyn, zwłaszcza u pacjentów z objawami zespołu wstrząsu toksycznego (ang. _toxic shock syndrome_, TSS), który może występować w zakażeniach paciorkowcowych i gronkowcowych. Cytotoksyny białkowe, takie jak superantygeny, odgrywają ważną rolę w patogenezie różnych zakażeń gronkowcowych i paciorkowcowych, a wytwarzanie toksyn trzeba uwzględnić przy wyborze leku na bakterie Gram-dodatnie. Ważną rolę odgrywają **linezolid i klindamycyna**, bo mogą istotnie hamować wytwarzanie egzotoksyn przez bakterie Gram-dodatnie. Wyniki posiewów i wrażliwości pozwalają zarówno rozszerzyć zbyt wąski schemat, jak i przeprowadzić deeskalację zbyt szerokiego – zwłaszcza u ciężko chorych, u których deeskalacja jest jednym z filarów programów racjonalnej antybiotykoterapii.",
+   "en": "Selection of antibiotics that inhibit toxin production may be helpful, particularly in those patients who have evidence of toxic shock syndrome (TSS), potentially present in patients who have streptococcal and staphylococcal infections. Protein cytotoxins, such as superantigens, play an important role in the pathogenesis of various staphylococcal and streptococcal infections, and toxin production should be considered when selecting an antimicrobial agent for Gram-positive pathogens. Linezolid and clindamycin play an important role because they may significantly inhibit exotoxin production from Gram-positive pathogens. Culture-specific results and sensitivities can direct both broadening of antibiotic regimen if it is too narrow and a de-escalation if it is too broad particularly in critically ill patients where de-escalation strategy is one of the cornerstones of antimicrobial stewardship programs."
+  },
+  {
+   "t": "p",
+   "pl": "Wobec braku rozstrzygających badań klinicznych antybiotykoterapię należy prowadzić, dopóki dalsze opracowania nie przestaną być potrzebne.",
+   "en": "In the absence of definitive clinical trials, antibiotic therapy should be administered until further debridement is no longer necessary."
+  },
+  {
+   "t": "p",
+   "pl": "U pacjentów z NSTI dawkowanie antybiotyków należy ustalać zależnie od czynników ze strony chorego i właściwości leków. Uzyskanie właściwych stężeń antybiotyku w miejscu docelowym jest niezbędne do eradykacji drobnoustrojów. Suboptymalne stężenia w miejscu docelowym mogą mieć ważne skutki kliniczne i mogą tłumaczyć niepowodzenia leczenia, zwłaszcza w przypadku bakterii o dużym MIC in vitro. Jedną z głównych konsekwencji wstrząsu septycznego, dotyczącego połowy pacjentów z NSTI, jest silne rozszerzenie naczyń i przechodzenie płynu do przestrzeni śródmiąższowej z powodu uszkodzenia śródbłonka i przecieku włośniczkowego. Zjawisko to określa się zwykle jako „trzecią przestrzeń”. Ponadto, by przeciwdziałać hipotensji, podaje się duże objętości płynów, które rozchodzą się do przestrzeni śródmiąższowej, znacznie zwiększając objętość śródmiąższową.",
+   "en": "In patients with NSTIs the antibiotic dosing regimen should be established depending on host factors and properties of antibiotic agents. The achievement of appropriate target site concentrations of antibiotics is essential to eradicate the pathogens. Suboptimal target site concentrations may have important clinical implications, and may explain therapeutic failures, in particular, for bacteria for which in vitro MICs are high. One major consequence of septic shock, affecting half of patients with NSTIs, is the intense vasodilation and extravasation of fluid into the interstitial space from endothelial damage and capillary leakage. This phenomenon is commonly described as ‘third spacing’. Moreover, to contrast hypotension, large volumes of resuscitation fluids are administered distributing into interstitial space, thereby significantly increasing interstitial volume."
+  },
+  {
+   "t": "p",
+   "pl": "„Efekt rozcieńczenia”, zwany też zjawiskiem „trzeciej przestrzeni”, trzeba uwzględnić przy podawaniu leków hydrofilnych, takich jak β-laktamy, aminoglikozydy i glikopeptydy, które rozmieszczają się wybiórczo w przestrzeni pozakomórkowej. Małe stężenia antybiotyku w osoczu mogą prowadzić do mniejszych niż oczekiwane stężeń w tkankach miękkich, potencjalnie ograniczając dostarczanie leku do tkanek docelowych. Ponadto hipoalbuminemia jest częsta u pacjentów z NSTI. Przy małym stężeniu albumin może wzrosnąć frakcja wolna antybiotyków. Frakcja wolna jest dostępna nie tylko do eliminacji, lecz także do dystrybucji do tkanki docelowej.",
+   "en": "The “dilution effect”, also called the ‘third spacing’ phenomenon, must be considered when administering hydrophilic agents such as β-lactams, aminoglycosides, and glycopeptides, which selectively distribute to the extracellular space. Low plasma antibiotic levels can contribute to lower-than-expected antibiotic concentrations in soft tissue with potentially reducing antibiotic delivery to the target tissues. In addition, hypoalbuminaemia is a common condition in patients with NSTIs. With low albumin concentrations, an increase in the unbound fraction of antibiotics can occur. The unbound fraction of antibiotics is not only available for elimination, but also for distribution to the target tissue."
+  },
+  {
+   "t": "p",
+   "pl": "Znajomość właściwości farmakokinetycznych i farmakodynamicznych antybiotyków pozwala racjonalniej ustalić optymalne dawkowanie, w tym odstępy między dawkami. Optymalne wykorzystanie zależności PK/PD jest ważne dla uzyskania optymalnego stężenia w miejscu docelowym. Wiąże się to z pojęciem działania zależnego od czasu i zależnego od stężenia. β-laktamy działają w sposób zależny od czasu i wykazują optymalne działanie bakteriobójcze, gdy stężenia leku utrzymują się powyżej MIC. Dlatego ważne jest, by stężenie β-laktamu w surowicy przekraczało MIC przez odpowiednią część odstępu między dawkami. Aby to osiągnąć, stosuje się częstsze dawkowanie, przedłużone i ciągłe wlewy.",
+   "en": "Knowledge of the pharmacokinetic and pharmacodynamic antibiotic properties may provide a more rational determination of optimal dosing regimens in terms of the dosing interval. Optimal use of the pharmacokinetic/pharmacodynamic relationship of antibiotics is important to obtain an optimal target site concentration. It is related to the concept of time-dependent versus concentration-dependent killing. Beta-lactams exhibit time-dependent activity and exert optimal bactericidal activity when drug concentrations are maintained above the MIC. Therefore, it is important that the serum concentration of beta-lactam agents exceeds the MIC for appropriate duration of the dosing interval. Higher frequency dosing, prolonged infusions and continuous infusions have been utilized to achieve this effect."
+  },
+  {
+   "t": "p",
+   "pl": "Wreszcie ważna jest penetracja do tkanek, bo duże stężenia w miejscu zakażenia mogą zoptymalizować działanie antybiotyków. Jedno niedawne badanie objęło 11 otyłych pacjentów z ciężkim SSTI, w tym 9 z NSTI, i oceniało farmakokinetykę linezolidu. Choć linezolid ma doskonałą dystrybucję w tkankach miękkich, prawdopodobieństwo osiągnięcia celu terapeutycznego przy standardowym dawkowaniu 600 mg co 12 h było małe.",
+   "en": "Finally, tissue penetration is also an important aspect because high concentrations at the site of infection can optimize the effect of antibiotics. One recent study included 11 obese patients with severe SSTI, of whom 9 had NSTI, and evaluated the pharmacokinetics of linezolid. Although linezolid has an excellent soft tissue distribution, the probability of target attainment for this antibiotic was low using the standard dosing of 600 mg every 12 h."
+  },
+  {
+   "t": "p",
+   "pl": "Mimo znacznego postępu intensywnej terapii i lepszej wiedzy o NSTI śmiertelność pozostaje uparcie duża. Badano leczenie wspomagające i mniej konwencjonalne metody, by poprawić wyniki w tej grupie. Jedną z nich jest tlenoterapia hiperbaryczna (HBO). Rola HBO jako leczenia wspomagającego jest dyskusyjna; nie opublikowano prospektywnych badań z randomizacją ani wiarygodnych dowodów co do wpływu HBO na gojenie ran.",
+   "en": "Despite significant advancements in critical care management and improved knowledge regarding NSTIs, mortality remains elusively high. Adjunctive and less conventional treatment options have been explored to improve outcomes in this group of patients. Hyperbaric oxygen (HBO) is one of these modalities. The role of HBO as an adjunctive treatment has been debated, and no prospective randomized clinical trials have been published nor valid research evidence produced regarding the effects of HBO therapy on wound healing."
+  },
+  {
+   "t": "p",
+   "pl": "HBO można rozważyć, jeśli jest dostępna, ale nie może kolidować ze standardowym leczeniem ani go opóźniać, w tym z intensywnym wsparciem na OIT, jeśli jest potrzebne. Ponadto nie należy przenosić pacjenta w celu HBO, jeśli opóźni to intensywne leczenie.",
+   "en": "HBO could be considered, if available, but it should not interfere with nor delay the standard treatment, including aggressive ICU support if required. Furthermore, the patient should not be transferred to carry out HBO therapy, thereby delaying critical care."
+  },
+  {
+   "t": "p",
+   "pl": "Przypuszcza się, że dożylne immunoglobuliny poprawiają wyniki w wybranej grupie pacjentów z NSTI. Większość badań oceniała je w inwazyjnych zakażeniach GAS, w tym NSTI wywołanych przez GAS z paciorkowcowym zespołem wstrząsu toksycznego (STSS), ze zmiennymi wynikami.",
+   "en": "Intravenous immunoglobulin therapy has been postulated to improve outcomes in a selected population of patients with NSTIs. Most reported studies evaluated its use for invasive GAS infections, including GAS-related NSTIs with streptococcal toxic shock syndrome (STSS) with variable results."
+  },
+  {
+   "t": "p",
+   "pl": "Wreszcie jak najszybciej należy zapewnić intensywną opiekę ze wsparciem hemodynamicznym i metabolicznym. Ciężkość choroby, odzwierciedlona w skalach takich jak APACHE II albo w hipotensji i/lub potrzebie leków wazopresyjnych, to czynniki ryzyka zgonu.",
+   "en": "Finally, intensive care for hemodynamic and metabolic support should be performed as soon as possible. Disease severity, reflected by the severity of illness scores such as the APACHE II or hypotension and/or vasopressor need, are risk factors for mortality."
+  },
+  {
+   "t": "p",
+   "pl": "Pacjenci z NSTI są bardzo złożeni i mogą tracić płyny, białko i elektrolity przez dużą ranę operacyjną. Ponadto hipotensję powoduje rozszerzenie naczyń wywołane zespołem ogólnoustrojowej odpowiedzi zapalnej na zakażenie i cytotoksyny. Resuscytacja płynowa i analgezja to podstawa wsparcia pacjentów z zaawansowaną sepsą, zwykle w połączeniu z aminami naczynioaktywnymi, wentylacją mechaniczną i innym wsparciem narządów w razie potrzeby. Nie udowodniono, który płyn jest idealny, ale resuscytacja musi być szybka i natychmiastowa, jak w każdym rodzaju wstrząsu.",
+   "en": "Patients with NSTIs are very complex and may lose fluids, proteins, and electrolytes through a large surgical wound. In addition, hypotension is caused by vasodilation induced by the systemic inflammatory response syndrome to infection and cytotoxins. Fluid resuscitation and analgesia are the mainstays of support for patients with advanced sepsis, usually combined with vasoactive amines associated with mechanical ventilation and other organ function support, if needed. No ideal fluid has been proven: however, resuscitation therapy must be prompt and immediate as in any type of shock."
+  },
+  {
+   "t": "p",
+   "pl": "Niedawno opublikowano nowe wytyczne Surviving Sepsis Campaign. Poniżej krótkie podsumowanie tego, co dotyczy NSTI.",
+   "en": "Recently the new guidelines of Surviving Sepsis Campaign have been published. Below a brief summary of what is pertinent to NSTIs is reported."
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Jak najszybciej po rozpoznaniu sepsy (dysfunkcji narządów) związanej z NSTI podaj **1 l zbilansowanego krystaloidu w bolusie przez 30 min**. U pacjentów z hipotensją lub zwiększonym stężeniem mleczanów podaj dodatkowe płyny, by uzyskać **30 ml/kg** wstępnej resuscytacji płynowej. Należy to podać w ciągu 3 h.",
+    "U pacjentów, którzy nie osiągają MAP ≥ 65 mm Hg po wstępnej resuscytacji płynowej w ciągu godziny, rozpocznij wlew **noradrenaliny** i dostosowuj dawkę. Początkowo można ją podawać przez wkłucie obwodowe, w czasie zakładania dostępu centralnego.",
+    "Jednocześnie, **w ciągu 1 h**, podaj antybiotyk(i) o szerokim spektrum obejmujące możliwe drobnoustroje.",
+    "Jeśli wlew noradrenaliny wzrośnie do ≥ 15 mg/min [w oryginale; chodzi o μg/min], dodaj małą dawkę wazopresyny we wlewie 0,03 j./min. Nie zwiększaj tej dawki wazopresyny.",
+    "Rozpocznij małe dawki steroidów (hydrokortyzon 50 mg co 6 h) u pacjentów wymagających stale dużych dawek noradrenaliny i wazopresyny, by utrzymać MAP ≥ 65 mm Hg.",
+    "Dodatkowa resuscytacja płynowa (ponad wstępne 30 ml/kg) będzie prawdopodobnie potrzebna, ale powinna opierać się na ocenie, czy pacjent odpowie na płyny.",
+    "U pacjentów z upośledzoną czynnością serca należy włączyć lek inotropowy. Preferowana jest dobutamina, ale u pacjentów z hipowolemią wywoła hipotensję."
+   ],
+   "en": [
+    "As soon as possible after diagnosing sepsis (organ dysfunctions) associated with a NSTI, administer a 1-L bolus of a balanced crystalloid solution over 30 min. In hypotensive patients or those with an elevated serum lactate level additional fluid should be administered to achieve 30 ml/kg of initial volume resuscitation. This should be administered within 3 h.",
+    "In patients who do not achieve a MAP ≥ 65 mmHg with initial volume resuscitation within one hour, start a norepinephrine infusion and titrate as needed. This can initially be administered through a peripheral IV while central venous access is being obtained.",
+    "Simultaneously, administer within 1-h broad spectrum antimicrobial agent(s) to cover potential pathogens.",
+    "If the norepinephrine infusion increases to ≥ 15 mg/min, add low dose vasopressin at infusion rate of 0.03 U/min. Do not increase this dose of vasopressin.",
+    "Start low dose steroids (hydrocortisone 50 mg q 6 h) in patients requiring ongoing high doses of norepinephrine and vasopressin to achieve MAP ≥ 65 mmHg.",
+    "Additional fluid resuscitation (beyond the initial 30 ml/kg) will likely be needed but should be based on the assessment that the patient will be fluid responsive.",
+    "Patients with impaired cardiac function should inotropic agent started. Dobutamine is the preferred agent but will cause hypotension in hypovolemic patients."
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Nowe leki w leczeniu NSTI",
+   "en": "New agents to treat NSTIs"
+  },
+  {
+   "t": "p",
+   "pl": "Reltecymod (wcześniej AB103 lub p2TA), peptyd pochodzący z receptora CD28 limfocytów T, moduluje odpowiedź immunologiczną gospodarza, działając na szlak kostymulacji niezbędny do indukcji wielu cytokin prozapalnych. W efekcie reltecymod wykazał korzystne działanie w różnych zakażeniach bakteryjnych, takich jak NSTI.",
+   "en": "Reltecimod (previously known as AB103 or p2TA), a peptide derived from the T-cell receptor CD28, modulates the host immune response by targeting the co-stimulatory pathway, which is essential for the induction of multiple pro-inflammatory cytokines. Consequently, reltecimod has demonstrated beneficial effects against different bacterial infections such as NSTIs."
+  },
+  {
+   "t": "p",
+   "pl": "Niedawno opublikowano badanie z randomizacją, podwójnie ślepą próbą i placebo pojedynczej dawki reltecymodu (0,5 mg/kg) podanej w ciągu 6 h od rozpoznania NSTI. Reltecymod wiązał się z lepszym ustępowaniem dysfunkcji narządów i stanem przy wypisie. Potrzebne są dalsze badania, by ustalić rzeczywistą skuteczność w praktyce klinicznej.",
+   "en": "A randomized, double-blind, placebo-controlled trial of single dose reltecimod (0.5 mg/kg) administered within 6 h of NSTI diagnosis was recently published. Reltecimod was associated with improved resolution of organ dysfunction and hospital discharge status. Further studies are warranted to establish the real efficacy in clinical practice."
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie rany po kontroli źródła",
+   "en": "Wound management after source control"
+  },
+  {
+   "t": "p",
+   "pl": "Szybko szerzące się zakażenie, a następnie agresywna interwencja chirurgiczna i wielokrotne opracowania stwarzają trudności w leczeniu rany.",
+   "en": "The rapidly spreading infection followed by aggressive surgical intervention and repeated debridements creates challenges for wound management."
+  },
+  {
+   "t": "p",
+   "pl": "Leczenie ran podciśnieniem (ang. _negative pressure wound therapy_, NPWT) to systemy opatrunkowe, które w sposób ciągły lub przerywany wytwarzają podciśnienie na powierzchni rany. NPWT stało się popularną metodą leczenia wielu ran ostrych i przewlekłych. W zakażeniach martwiczych, po usunięciu martwicy, NPWT może fizjologicznie wspomagać gojenie. Podciśnienie zwiększa ukrwienie i perfuzję tkanek, zmniejsza obrzęk, wchłania płyny i wysięk, hamuje zakażenie, a w końcu osusza ranę i ogranicza napływ komórek zapalnych. Ponadto pobudza i przyspiesza tworzenie ziarniny przez usuwanie skażenia bakteryjnego i wysięku. W modyfikacji pierwotnego systemu do tradycyjnego NPWT dodano przerywane, automatyczne wkraplanie roztworów do płukania rany. Metoda ta, nazwana NPWTi, okazała się skuteczna w leczeniu różnych ran złożonych. Wykazano, że NPWTi zmniejsza biofilm w ranach, pomagając goić rany zakażone klinicznie.",
+   "en": "Negative pressure wound therapy (NPWT) refers to wound dressing systems that continuously or intermittently apply sub-atmospheric pressure to the surface of a wound. NPWT has become a popular treatment modality for the management of many acute and chronic wounds. In the setting of necrotizing infections once the necrosis is removed, NPWT can help wound healing physiologically. The negative pressure leads to an increased blood supply, increasing tissue perfusion, reducing edema, absorbing fluids and exudates, inhibiting infection, and finally drying the wound and thus the migration of inflammatory cells into the wound. Additionally, it promotes and accelerates the formation of granulation tissue by the removal of bacterial contamination and exudates. A modification of the original system added intermittent automated instillation of topical wound irrigation solutions to traditional NPWT. It, named NPWTi, has been shown to be effective in the treatment of a variety of complex wounds. NPWTi has been shown to reduce biofilms present in wounds helping heal clinically infected wounds."
+  },
+  {
+   "t": "p",
+   "pl": "Alternatywą jest chirurgiczne zamknięcie i rekonstrukcja plastyczna – opcja optymalna, ale wymagająca ścisłej współpracy z chirurgami plastycznymi. Choć rolę tę może pełnić przeszczep skóry, czasem stosuje się techniki wyżej na „drabinie rekonstrukcyjnej”, w tym płaty miejscowe, regionalne i wolne.",
+   "en": "As alternative the plastic surgical closure and reconstruction an optimal option. However, it needs a strict collaboration with the plastic surgeons. Although skin grafting may fulfill this role, techniques higher on the reconstructive ladder, including local, regional and free flaps, are sometimes undertaken."
+  },
+  {
+   "t": "p",
+   "pl": "**Empiryczne schematy antybiotykoterapii (prawidłowa czynność nerek).**",
+   "en": "Empiric antibiotic regimens. Normal renal function"
+  },
+  {
+   "t": "p",
+   "pl": "Wstępny empiryczny schemat powinien obejmować leki o szerokim spektrum, w tym działające na MRSA i na bakterie Gram-ujemne. W empirycznym leczeniu NSTI należy uwzględnić antybiotyki działające przeciwtoksycznie, takie jak klindamycyna lub linezolid.",
+   "en": "The initial empirical antibiotic regimen should comprise broad-spectrum drugs, including anti-MRSA and anti-Gram-negative coverage. Antitoxin active antibiotics such as clindamycin or linezolid should be included in the empirical antibiotic regimen to treat NSTIs."
+  },
+  {
+   "t": "p",
+   "pl": "**U pacjentów stabilnych** – jeden z antybiotyków:",
+   "en": "In stable patients"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "amoksycylina z kwasem klawulanowym 1,2/2,2 g co 8 h",
+    "ceftriakson 2 g co 24 h + metronidazol 500 mg co 8 h",
+    "cefotaksym 2 g co 8 h + metronidazol 500 mg co 8 h"
+   ],
+   "en": [
+    "Amoxicillin/clavulanate 1.2/2.2 g every 8 h",
+    "Ceftriaxone 2 g every 24 h + Metronidazole 500 mg every 8 h",
+    "Cefotaxime 2 g every 8 h + Metronidazole 500 mg every 8 h"
+   ]
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "+ klindamycyna 600–900 mg co 8 h"
+   ],
+   "en": [
+    "Clindamycin 600–900 mg every 8 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**U pacjentów niestabilnych** – jeden z antybiotyków:",
+   "en": "In unstable patients"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "piperacylina z tazobaktamem 4,5 g co 6 h",
+    "meropenem 1 g co 8 h",
+    "imipenem z cylastatyną 500 mg co 6 h"
+   ],
+   "en": [
+    "Piperacillin/tazobactam 4.5 g every 6 h",
+    "Meropenem 1 g every 8 h",
+    "Imipenem/Cilastatin 500 mg every 6 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "+ jeden z antybiotyków:",
+   "en": "- One of the following antibiotics"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "linezolid 600 mg co 12 h",
+    "tedyzolid 200 mg co 24 h"
+   ],
+   "en": [
+    "Linezolid 600 mg every 12 h",
+    "Tedizolid 200 mg every 24 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "albo inny antybiotyk działający na MRSA, np.:",
+   "en": "- Another anti-MRSA-antibiotic as"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "wankomycyna – dawka nasycająca 25–30 mg/kg, potem 15–20 mg/kg/dawkę co 8 h",
+    "daptomycyna 6–8 mg/kg co 24 h*",
+    "telawancyna 10 mg/kg co 24 h"
+   ],
+   "en": [
+    "Vancomycin 25–30 mg/kg loading dose then 15–20 mg/kg/dose every 8 h",
+    "Daptomycin 6–8 mg/kg every 24 h *",
+    "Telavancin 10 mg/kg every 24 h"
+   ]
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "+ klindamycyna 600–900 mg co 8 h",
+    "*Zarejestrowana w dawce 4–6 mg/kg/24 h, obecnie stosowana w większych dawkach."
+   ],
+   "en": [
+    "Clindamycin 600–900 mg every 8 h",
+    "*Approved at the dosage of 4–6 mg/kg/24 h, it is currently used at higher dosages."
+   ]
+  }
+ ],
+ "keyPoints": [
+  "NSTI: śmiertelność 20–30%; cukrzyca u do 44,5% chorych. Większość NSTI rozpoznaje się początkowo jako cellulitis.",
+  "Triada: **obrzęk, zaczerwienienie i ból niewspółmierny do zmian**; później pęcherze, martwica, trzeszczenia. Szybko postępujące SSTI leczyć od początku jak NSTI.",
+  "LRINEC ≥ 8 → ok. 75% ryzyko NSTI, ale czułość słaba (≥ 6: 68,2%, ≥ 8: 40,8%). TK: czułość 88,5%, swoistość 93,3%; RTG nie wyklucza NSTI; obrazowanie nie może opóźniać operacji.",
+  "Test palcowy: nacięcie 2 cm do powięzi – brak oporu, brak krwawienia, martwica, płyn „jak pomyje”.",
+  "Operacja **w ciągu 6 h** (śmiertelność 19% vs 32%), rewizje co 12–24 h do czystej rany; posiewy z granicy zdrowe/martwe tkanki i krwi; potem deeskalacja.",
+  "Empirycznie szerokie spektrum + **MRSA** + lek przeciwtoksyczny (**klindamycyna lub linezolid**); typy NSTI: I – wielobakteryjne, II – jednobakteryjne, III – zgorzel gazowa."
+ ],
+ "practice": [
+  "Chory z „cellulitis”, który ma ból większy niż wygląd skóry, tachykardię i szybko narastający obrzęk – wzywaj chirurga od razu, nie czekaj na wyniki.",
+  "Sepsa w NSTI: 1 l zbilansowanego krystaloidu w 30 min, do 30 ml/kg w 3 h; MAP ≥ 65 mm Hg – noradrenalina (może być przez wkłucie obwodowe); antybiotyk w ciągu 1 h.",
+  "Przykładowy schemat dla niestabilnego: piperacylina z tazobaktamem 4,5 g co 6 h (lub meropenem 1 g co 8 h) + linezolid 600 mg co 12 h (lub wankomycyna) + klindamycyna 600–900 mg co 8 h.",
+  "W NSTI z wstrząsem pamiętaj o „trzeciej przestrzeni”: β-laktamy częściej lub we wlewie przedłużonym, dawki dostosowane do PK/PD."
+ ],
+ "safety": [
+  "Niski LRINEC i brak gazu na RTG nie wykluczają NSTI – decyduje obraz kliniczny.",
+  "HBO nie może opóźniać operacji ani intensywnej terapii; nie przenoś chorego do komory hiperbarycznej kosztem leczenia.",
+  "Dobutamina u chorego z hipowolemią wywoła hipotensję."
+ ],
+ "quiz": [
+  {
+   "q": "Mężczyzna, 52 lata, cukrzyca, od wczoraj obrzęk i zaczerwienienie uda, ból bardzo silny, tętno 120/min. LRINEC 4 pkt. Co dalej wg ścieżek WSES?",
+   "options": [
+    "Niski LRINEC wyklucza NSTI – leczyć jak cellulitis",
+    "Pilna konsultacja chirurgiczna mimo niskiego LRINEC",
+    "Powtórzyć LRINEC po 24 h antybiotykoterapii",
+    "Zlecić MR uda jako badanie pierwszego wyboru"
+   ],
+   "correct": 1,
+   "explain": "LRINEC ma małą trafność i niski wynik nie wyklucza NSTI; ból niewspółmierny do zmian z obrzękiem i zaczerwienieniem powinien nasunąć podejrzenie NSTI – decyduje klinika i chirurg."
+  },
+  {
+   "q": "Jakie wyniki daje dodatni test palcowy (ang. _finger test_) w podejrzeniu NSTI?",
+   "options": [
+    "Opór tkanek i obfite krwawienie z rany",
+    "Brak oporu, brak krwawienia, płyn „jak pomyje”",
+    "Wyciek gęstej żółtej ropy pod ciśnieniem",
+    "Trzeszczenia przy ucisku palcem przez skórę"
+   ],
+   "correct": 1,
+   "explain": "Minimalny opór przy preparowaniu palcem, brak krwawienia, tkanka martwicza i/lub mętny szarawy płyn po nacięciu 2 cm do powięzi wskazują na NSTI."
+  },
+  {
+   "q": "Które antybiotyki ścieżki WSES zalecają włączyć do empirycznego leczenia NSTI ze względu na działanie przeciwtoksyczne?",
+   "options": [
+    "Klindamycyna lub linezolid",
+    "Wankomycyna lub teikoplanina",
+    "Meropenem lub imipenem",
+    "Ceftriakson lub cefotaksym"
+   ],
+   "correct": 0,
+   "explain": "Linezolid i klindamycyna mogą istotnie hamować wytwarzanie egzotoksyn przez bakterie Gram-dodatnie – należy je uwzględnić w empirycznym schemacie."
+  },
+  {
+   "q": "Jaką czułość i swoistość miała TK w rozpoznawaniu NSTI w metaanalizie 23 badań (5982 chorych)?",
+   "options": [
+    "48,9% i 94,0%",
+    "68,2% i 84,8%",
+    "88,5% i 93,3%",
+    "40,8% i 94,9%"
+   ],
+   "correct": 2,
+   "explain": "TK: czułość 88,5%, swoistość 93,3%; RTG 48,9% i 94,0%; LRINEC ≥ 6 – 68,2% i 84,8%; LRINEC ≥ 8 – 40,8% i 94,9%."
+  },
+  {
+   "q": "Chory z NSTI w sepsie, MAP 58 mm Hg mimo płynów w ciągu godziny. Co zrobić wg podsumowania Surviving Sepsis Campaign w ścieżkach?",
+   "options": [
+    "Podać dobutaminę jako lek pierwszego wyboru",
+    "Rozpocząć noradrenalinę, także przez wkłucie obwodowe",
+    "Podać hydrokortyzon 50 mg co 6 h jako pierwszy lek",
+    "Rozpocząć wazopresynę 0,03 j./min bez noradrenaliny"
+   ],
+   "correct": 1,
+   "explain": "Gdy MAP ≥ 65 mm Hg nie udaje się osiągnąć w ciągu godziny resuscytacji płynowej – wlew noradrenaliny, początkowo może być przez wkłucie obwodowe."
+  }
+ ],
+ "cards": [
+  {
+   "front": "NSTI – objawy miejscowe i ogólne?",
+   "back": "Miejscowo: obrzęk, zaczerwienienie, ból narastający i niewspółmierny, później pęcherze/martwica, tkliwość, trzeszczenia. Ogólnie: gorączka, tachykardia, hipotensja, wstrząs."
+  },
+  {
+   "front": "Skala LRINEC – składowe i progi?",
+   "back": "CRP ≥ 150 mg/l (4 pkt), leukocyty > 15 tys. (1–2), Hb < 13,5 g/dl (1–2), Na < 135 (2), kreatynina > 1,6 mg/dl (2), glukoza > 180 mg/dl (1). ≥ 8 → ok. 75% ryzyko; niski wynik nie wyklucza."
+  },
+  {
+   "front": "NSTI – czas operacji i rewizji?",
+   "back": "Kontrola źródła jak najszybciej, w ciągu 6 h (śmiertelność 19% vs 32%). Rewizje co 12–24 h lub wcześniej przy pogorszeniu, aż opracowanie nie będzie potrzebne."
+  },
+  {
+   "front": "Typy NSTI (mikrobiologicznie)?",
+   "back": "I – wielobakteryjne (tlenowce + beztlenowce; jelito, odleżyny, ugryzienia, narkotyki i.v., ropnie krocza). II – jednobakteryjne (paciorkowce, S. aureus; Vibrio, Aeromonas). III – zgorzel gazowa (Clostridium)."
+  },
+  {
+   "front": "NSTI – empiryczne antybiotyki u chorego niestabilnego?",
+   "back": "Piperacylina/tazobaktam 4,5 g co 6 h lub meropenem 1 g co 8 h lub imipenem 500 mg co 6 h + linezolid 600 mg co 12 h / tedyzolid / wankomycyna (co 8 h) / daptomycyna 6–8 mg/kg + klindamycyna 600–900 mg co 8 h."
+  },
+  {
+   "front": "Sepsa w NSTI – pierwsze kroki (SSC)?",
+   "back": "1 l zbilansowanego krystaloidu w 30 min, do 30 ml/kg w 3 h; antybiotyk w ciągu 1 h; MAP < 65 → noradrenalina; duża dawka → + wazopresyna 0,03 j./min; dalej hydrokortyzon 50 mg co 6 h."
+  },
+  {
+   "front": "Obrazowanie w NSTI – co i kiedy?",
+   "back": "Rozpoznanie kliniczne; TK najlepsza (gaz, płyn wzdłuż powięzi, brak wzmocnienia powięzi); MR – nie jako pierwsze w trybie pilnym; POCUS – „bruk”, płyn wzdłuż powięzi, gaz. RTG nie wyklucza."
+  }
+ ],
+ "gloss": {
+  "NSTI": "Martwicze zakażenie tkanek miękkich (ang. necrotizing soft-tissue infection).",
+  "LRINEC": "Laboratory Risk Indicator for Necrotizing Infection – skala laboratoryjna (CRP, leukocyty, Hb, Na, kreatynina, glukoza).",
+  "HBO": "Tlenoterapia hiperbaryczna.",
+  "IVIG": "Immunoglobuliny podawane dożylnie.",
+  "STSS": "Paciorkowcowy zespół wstrząsu toksycznego.",
+  "TSS": "Zespół wstrząsu toksycznego (ang. toxic shock syndrome).",
+  "GAS": "Paciorkowce grupy A (S. pyogenes).",
+  "APACHE": "Skala ciężkości stanu chorych na OIT (APACHE II).",
+  "PK": "Farmakokinetyka.",
+  "PD": "Farmakodynamika.",
+  "MIC": "Minimalne stężenie hamujące antybiotyku.",
+  "NPWT": "Leczenie ran podciśnieniem (ang. negative pressure wound therapy).",
+  "NPWTi": "Leczenie podciśnieniem z wkraplaniem płynu do płukania rany.",
+  "SSTI": "Zakażenia skóry i tkanek miękkich."
+ }
+}

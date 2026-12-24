@@ -1,0 +1,342 @@
+{
+ "id": "2026-12-24-odbyt-wses-6-ciala-obce",
+ "date": "2026-12-24",
+ "kind": "podstawy",
+ "domain": "chirurgia",
+ "extra": "odbyt-skora",
+ "minutes": 16,
+ "minutesFull": 16,
+ "long": false,
+ "lek": true,
+ "title": "Stany nagłe odbytu – wytyczne WSES-AAST 2021, cz. 6/7: ciała obce w odbycie i odbytnicy",
+ "titleOrig": "Anorectal emergencies: WSES-AAST guidelines (6) Retained anorectal foreign bodies)",
+ "why": "Ciało obce w odbytnicy zdarza się na każdym SOR-ze – i łatwo tu o błąd (skaleczenie się przy badaniu, perforacja przy usuwaniu, rozerwana paczka narkotyku). Ta część uczy **kolejności**: RTG przed palcem, usuwanie przy łóżku, endoskopia, operacja step-up, a do tego kiedy antybiotyk.",
+ "scope": {
+  "full": true,
+  "text": "Część 6 z 7 pełnego tłumaczenia wytycznych WSES-AAST 2021 (bez bibliografii): rozdział 6 – ciała obce pozostawione w odbycie i odbytnicy (6.A–6.E). Tabela 1 (zestawienie zaleceń) nie jest powtórzona – zawiera te same zalecenia co tekst."
+ },
+ "readerNotes": [
+  "**Jak czytać siłę zaleceń:** „zalecamy” = zalecenie silne (1), „sugerujemy” = słabe (2); litera to jakość danych – A wysoka, B umiarkowana, C niska, D bardzo niska.",
+  "**Niejasne zdanie w oryginale:** o USG przyłóżkowym napisano „could also detect free intra-peritoneal” (brakuje rzeczownika) – w tłumaczeniu oznaczono, że chodzi prawdopodobnie o wolne powietrze lub płyn.",
+  "**Projekcje RTG:** zalecenie mówi o RTG klatki, brzucha i miednicy w dwóch projekcjach; w praktyce w Polsce wykonuje się zwykle zdjęcie przeglądowe jamy brzusznej na stojąco i klatki piersiowej – ważne, by szukać też odmy podprzeponowej.",
+  "**Dziecko z ciałem obcym w odbycie:** autorzy podkreślają możliwość wykorzystywania – w Polsce obowiązuje procedura „Niebieskiej Karty” i zawiadomienie odpowiednich organów.",
+  "**Dokumentacja:** opis okolicy odbytu (otarcia, siniaki, napięcie zwieracza) ma znaczenie medyczno-prawne przy podejrzeniu napaści seksualnej."
+ ],
+ "source": {
+  "authors": "Antonio Tarasconi, Gennaro Perrone, Justin Davies, Raul Coimbra, Ernest Moore, Francesco Azzaroli, Hariscine Abongwa, Belinda De Simone, Gaetano Gallo, Giorgio Rossi, Fikri Abu-Zidan, Vanni Agnoletti, Gianluigi de’Angelis, Nicola de’Angelis, Luca Ansaloni, Gian Luca Baiocchi, Paolo Carcoforo, Marco Ceresoli, Alain Chichom-Mefire, Salomone Di Saverio, Federica Gaiani, Mario Giuffrida, Andreas Hecker, Kenji Inaba, Michael Kelly, Andrew Kirkpatrick, Yoram Kluger, Ari Leppäniemi, Andrey Litvin, Carlos Ordoñez, Vittoria Pattonieri, Andrew Peitzman, Manos Pikoulis, Boris Sakakushev, Massimo Sartelli, Vishal Shelat, Edward Tan, Mario Testini, George Velmahos, Imtiaz Wani, Dieter Weber, Walter Biffl, Federico Coccolini, Fausto Catena",
+  "journal": "World Journal of Emergency Surgery",
+  "year": 2021,
+  "doi": "10.1186/s13017-021-00384-x",
+  "pmid": "34530908",
+  "pmcid": "PMC8447593",
+  "citation": "Tarasconi A, Perrone G, Davies J, et al. Anorectal emergencies: WSES-AAST guidelines. World J Emerg Surg. 2021;16(1):48."
+ },
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Tłumaczenie na język polski (część 6 z 7); pominięte bibliografia, numery odnośników oraz Tabela 1 i lista pytań (powtarzają dosłownie zalecenia z tekstu – każde zalecenie podano raz, przy pytaniu); dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "6. Ciała obce pozostawione w odbycie i odbytnicy",
+   "en": "6) Retained anorectal foreign bodies"
+  },
+  {
+   "t": "h3",
+   "pl": "6.A – Jaka jest rola badania przedmiotowego i badań biochemicznych u pacjenta z podejrzeniem ciała obcego w odbycie i odbytnicy?",
+   "en": "6.A - in patients with suspected retained anorectal foreign body, what is the role of clinical examination and biochemical investigations?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z podejrzeniem ciała obcego w odbycie i odbytnicy sugerujemy zebranie ukierunkowanego wywiadu i pełne badanie przedmiotowe (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with suspected retained anorectal foreign body, we suggest to collect a focused medical history and to perform a complete physical examination (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z podejrzeniem ciała obcego w odbycie i odbytnicy sugerujemy wykonanie badania per rectum – jeśli to możliwe – **po zdjęciu RTG jamy brzusznej**, by zapobiec przypadkowemu skaleczeniu chirurga ostrym przedmiotem (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with suspected retained anorectal foreign body, we suggest to perform digital rectal examination after the acquisition of an abdomen X-ray, whenever possible, to prevent accidental injury to the surgeon from sharp objects (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z podejrzeniem ciała obcego w odbycie i odbytnicy bez objawów perforacji jelita sugerujemy niezlecanie rutynowo badań laboratoryjnych (zalecenie słabe, dowody bardzo niskiej jakości, 2D).",
+   "en": "In patients with suspected retained anorectal foreign body and no signs of bowel perforation, we suggest against routinely requesting of laboratory tests (weak recommendation based on very low-quality evidence, 2D)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z podejrzeniem ciała obcego w odbycie i odbytnicy bez objawów perforacji jelita sugerujemy zlecenie rutynowych badań przedoperacyjnych tylko wtedy, gdy ręczne usunięcie się nie powiodło lub jest niewykonalne (zalecenie słabe, dowody bardzo niskiej jakości, 2D).",
+   "en": "In patients with suspected retained anorectal foreign body and no signs of bowel perforation, we suggest to request the routine preoperative blood tests only in case manual extraction fails/is not feasible (weak recommendation based on very low-quality evidence, 2D)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z podejrzeniem ciała obcego w odbycie i odbytnicy i podejrzeniem współistniejącej perforacji jelita sugerujemy morfologię, oznaczenie kreatyniny w surowicy i markerów zapalnych (np. białka C-reaktywnego, prokalcytoniny i mleczanów), by ocenić stan pacjenta przed operacją (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with suspected retained anorectal foreign body and coexisting suspected bowel perforation, we suggest to request complete blood count, the dosage of serum creatinine, and inflammatory markers (e.g., C-reactive protein, procalcitonin, and lactates) to assess the status of the patient prior to surgery (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "Ciała obce w odbycie i odbytnicy (ang. _anorectal foreign bodies_, AFB) widuje się regularnie w większości dużych szpitali, ale dokładnych danych epidemiologicznych brak, bo zwykle nie są zgłaszane. Zdecydowanie najczęstszą przyczyną pozostawionego AFB jest stymulacja erotyczna odbytu; dalej napaść, zdarzenia przypadkowe lub jatrogenne, połknięcie kości zwierzęcych i ciał obcych, choroby psychiczne, przemyt narkotyków oraz samodzielne usuwanie zalegających mas kałowych przez osoby starsze lub masaż prostaty. Uderza przewaga mężczyzn – stosunek mężczyzn do kobiet sięga 37 : 1. Większość pacjentów jest po trzydziestce; u dzieci AFB są bardzo rzadkie i zwykle są skutkiem napaści lub wykorzystywania dziecka, co trzeba starannie i w pełni wyjaśnić. Różnorodność przedmiotów znajdowanych w odbytnicy jest nieograniczona: pałka/pałka policyjna, żarówki, butelki, puszki dezodorantu, gadżety erotyczne, szczoteczki do zębów, narkotyki, telefony komórkowe, owoce, warzywa itd.; ta różnorodność prowadzi do różnych obrazów klinicznych, zależnych od stopnia uszkodzenia tkanek odbytnicy i dystalnej okrężnicy.",
+   "en": "Anorectal foreign bodies (AFB) are seen regularly in most large hospitals but precise epidemiological data are not available, because most of the time they are underreported. Anal erotic stimulation is by far the most common cause of retained AFB, followed by assault, accidental or iatrogenic events, ingestion of animal bones and foreign bodies, psychiatric diseases, drug trafficking, and self-treatment of fecal impaction in elderly people or prostate massage. The male prevalence of retained AFB is striking, with a male to female ratio up to 37:1. The majority of patients are in their thirties, and AFB are very uncommon in children and are usually the result of assault or child abuse, which must be carefully and fully investigated. There is no limitation to the variety of objects found retained into the rectum: truncheon/baton, light bulbs, bottles, body spray cans, sex toys, toothbrushes, drugs, cell phones, fruits, vegetables, etc.; the wide variety of objects leads to different clinical presentations related to different degrees of damage to local tissues of the rectum and distal colon."
+  },
+  {
+   "t": "p",
+   "pl": "Zwykle zgłoszenie do szpitala jest opóźnione z powodu wstydu i prób samodzielnego usunięcia przedmiotu w domu; ponadto w nawet 20% przypadków pacjenci początkowo nie podają pozostawionego AFB jako głównej dolegliwości. Częste dolegliwości to ból odbytnicy lub brzucha, zaparcie lub zatrzymanie stolca i gazów, jasnoczerwona krew z odbytu lub nietrzymanie stolca. Dlatego trafne rozpoznanie wymaga dużej czujności i najwyższego profesjonalizmu. Wstępna ocena powinna opierać się na wywiadzie i badaniu przedmiotowym; badanie przedmiotowe powinno najpierw ocenić obecność zapalenia otrzewnej i objawów takich jak tachykardia, gorączka i hipotensja, których nie wolno lekceważyć. Badanie per rectum jest kluczową częścią badania i daje przydatne informacje o położeniu przedmiotu i rozległości miejscowego urazu; należy je jednak wykonać ostrożnie i najlepiej po zdjęciu RTG jamy brzusznej, by zapobiec przypadkowemu skaleczeniu chirurga ostrym przedmiotem. Wszystkie stwierdzone zmiany trzeba dokładnie opisać (wygląd okolicy okołoodbytowej, otarcia lub siniaki, stan zwieracza odbytu), bo są niezbędne do wyjaśnienia ewentualnej napaści seksualnej. Gdy te pierwsze kroki nie wskazują na perforację, rutynowe badania laboratoryjne są niepotrzebne, z wyjątkiem przypadków wymagających usunięcia w znieczuleniu podpajęczynówkowym lub ogólnym.",
+   "en": "Typically, the hospital admission is delayed, due to the embarrassment of these patients and their effort to remove the object at home; furthermore, in up to 20% of cases, patients will not initially refer to the retained AFB as the chief complaint. Common complaints include rectal or abdominal pain, constipation or obstipation, bright red blood per rectum, or incontinence. Given these issues, a high index of suspicion is required to accurately diagnose this condition, as well as the utmost degree of professionalism. Initial evaluation should be based on the patient’s history and physical examination; physical examination should firstly assess for the presence of peritonitis and clinical signs such as tachycardia, fever, and hypotension that should not be underestimated. Digital rectal examination is a crucial part of physical examination and provides useful information on the position of the object and the extent of local injury; however, digital rectal examination should be performed carefully and possibly after the acquisition of an abdomen X-ray, to prevent accidental injury to the surgeon from sharp objects. All findings collected during physical examination should be accurately reported (external aspect of the perianal area, presence of abrasions or bruising, status of the anal sphincter) because are necessary to investigate an alleged sexual assault. When these first steps do not suggest the presence of a perforation, routine laboratory exams are unnecessary, except in those cases requiring extraction under spinal or general anesthesia."
+  },
+  {
+   "t": "p",
+   "pl": "Jak omówiono w części o powikłanym wypadaniu odbytnicy, przy podejrzeniu perforacji jelita morfologia, kreatynina i markery zapalne (np. białko C-reaktywne, prokalcytonina i mleczany) pomagają ocenić ogólny stan pacjenta. Ponadto badanie toksykologiczne krwi jest obowiązkowe przy używaniu lub ukrywaniu nielegalnych substancji.",
+   "en": "As covered in the complicated RP section, in case of suspected bowel perforation, the request of CBC and the dosage of serum creatinine, and inflammatory markers (e.g., C-reactive protein, procalcitonin and lactates) is useful to assess the general status of the patient. Furthermore, serum toxicology is mandatory in cases of use or concealment of illicit drugs."
+  },
+  {
+   "t": "h3",
+   "pl": "6.B – Jakie badania obrazowe są właściwe u pacjenta z podejrzeniem ciała obcego w odbycie i odbytnicy?",
+   "en": "- 6.B - In patients with a suspected retained anorectal foreign body, which are the appropriate imaging investigations?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z podejrzeniem ciała obcego w odbycie i odbytnicy zalecamy zdjęcia RTG klatki piersiowej, jamy brzusznej i miednicy w projekcji bocznej i przednio-tylnej, by ustalić położenie, kształt i wielkość ciała obcego oraz ewentualną odmę otrzewnową (zalecenie silne, dowody umiarkowanej jakości, 1B).",
+   "en": "In patients with suspected retained anorectal foreign body, we recommend lateral and anteroposterior plain X-ray film of the chest, abdomen, and pelvis to identify the foreign body position and determine its shape, size, and location and the possible presence of pneumoperitoneum (strong recommendation based on moderate quality evidence, 1B)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u stabilnych hemodynamicznie pacjentów z podejrzeniem ciała obcego w odbycie i odbytnicy i podejrzeniem perforacji zalecamy TK jamy brzusznej z kontrastem (zalecenie silne, dowody umiarkowanej jakości, 1B).",
+   "en": "In hemodynamically stable patients with suspected retained anorectal foreign body and a suspected perforation, we recommend a contrast-enhanced CT scan of the abdomen (strong recommendation based on moderate quality evidence, 1B)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ciałem obcym w odbycie i odbytnicy i niestabilnością hemodynamiczną sugerujemy, by nie opóźniać leczenia operacyjnego w celu wykonania badań obrazowych (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with retained anorectal foreign body and hemodynamic instability, we suggest against delaying surgical treatment to perform imaging investigations (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "Radiografia jest główną metodą wstępnego i kontrolnego obrazowania ciał obcych. Oceniając ciała obce na zdjęciach, trzeba pamiętać, że mają różny stopień cieniowania i widoczności radiologicznej, zależny od pochłaniania promieniowania przez sam przedmiot, otaczające go struktury oraz struktury leżące nad nim i pod nim. Zdjęcia RTG klatki piersiowej, jamy brzusznej i miednicy w dwóch projekcjach wykrywają większość pozostawionych AFB i dają przydatne informacje o liczbie, wielkości, kształcie, położeniu i ułożeniu ciał obcych oraz o ewentualnej odmie otrzewnowej. Zdjęcie przeglądowe może pomóc przewidzieć przypadki, w których usunięcie przezodbytowe prawdopodobnie się nie uda: rozróżnienie między przedmiotami położonymi wysoko i nisko (te drugie zwykle można usunąć ręcznie na SOR) zwykle udaje się na zdjęciach jamy brzusznej. Niewidoczność przedmiotu na zdjęciach nie wyklucza jednak AFB, bo niektóre ciała obce bardzo słabo cieniują. Kolejnym krokiem jest zwykle TK z kontrastem, pomocna w lokalizacji przedmiotów niecieniujących, przy podejrzeniu wolnej perforacji jelita lub ropnia albo w rozpoznaniu niedrożności; TK pozwala ocenić nie tylko ciało obce, lecz także jego powikłania. Gdy TK jest niedostępna, można wykonać zdjęcie klatki piersiowej na stojąco lub w pozycji bocznej, by ocenić odmę otrzewnową. Zdjęcia na stojąco i w pozycji na lewym boku mają podobną trafność, a to drugie jest lepiej tolerowane przez pacjentów z zapaleniem otrzewnej. Wlew kontrastowy z kontrastem rozpuszczalnym w wodzie to inna wartościowa opcja przy niedostępności TK; pozwala ocenić powikłania, takie jak perforacja odbytnicy lub przetoka. USG przyłóżkowe (ang. _point-of-care_) może też wykryć wolny płyn [w oryginale: „free intra-peritoneal” – prawdopodobnie wolne powietrze/płyn] w jamie otrzewnej, jeśli wykonuje je przeszkolony operator, ale silnie zależy od operatora, a niektóre aparaty dają obrazy niskiej jakości; ponadto USG jest mało wiarygodne u osób otyłych i przy rozedmie podskórnej. Dlatego jego rola w diagnostyce AFB nie jest jeszcze ustalona. Niektórzy autorzy zalecają też powtórne zdjęcie przeglądowe jamy brzusznej po usunięciu przedmiotu, by upewnić się, że nie doszło do perforacji. Wobec małej czułości zdjęcia przeglądowego w wykrywaniu odmy otrzewnowej takie rutynowe powtarzanie zdjęć może być nawet szkodliwe przy wynikach fałszywie ujemnych.",
+   "en": "Radiography is the major modality used in initial and follow-up imaging of foreign bodies. When foreign bodies are evaluated on radiographs, it is important to remember that they have different radiopacity and radiographic visibility, related to the X-ray attenuation characteristics of the object, its surrounding structures, and the overlying and underlying structures. A biplanar plain X-ray of the chest, abdomen, and pelvis can detect the majority of retained AFB and gives useful information regarding the number, size, shape, location, and orientation of the foreign bodies and possible presence of pneumoperitoneum. The plain X-ray could help predict the cases in whom transanal extraction is likely to be unsuccessful: in fact, the distinction between high- or low-lying retained objects, the latter being usually amenable of manual extraction in the ED, can be usually achieved with abdominal X-rays. However, non-visualization of any object on X-rays does not rule out the presence of retained AFB, because some foreign bodies have very low radiopacity and radiographic visibility. A contrast-enhanced CT scan is usually the next step and is helpful in locating non-radiopaque objects, in case of suspected bowel-free perforation or abscess or in the diagnosis of bowel obstruction; in fact, CT scan allows to evaluate not only the foreign body but also its related complications. In case a CT scan is not available, erect or lateral decubitus chest radiographs can be performed to evaluate the presence of pneumoperitoneum. Erect and left lateral decubitus X-rays have similar diagnostic accuracy, the latter being better tolerated by patients presenting with peritonitis. Water-soluble contrast enema is another valuable option in case of unavailability of CT scan and can be used to evaluate complications such as rectal perforation or fistula. “Point-of-care” ultrasound could also detect free intra-peritoneal, when performed by a trained operator, but it is highly operator dependent and some ultrasound machines have low-quality images; furthermore, sonography has low reliability in obese patients and in case of subcutaneous emphysema. For these reasons, its role in the diagnostic workup of AFB still needs to be defined. Some authors also advocate the execution of a repeated plain film of the abdomen after the extraction process, to ensure that no perforation took place. Given the low sensitivity of the plain X-ray for the detection of pneumoperitoneum, this routine use of repeated radiograph can even be deleterious in case of false negative findings."
+  },
+  {
+   "t": "h3",
+   "pl": "6.C – Jakie postępowanie zabiegowe jest najwłaściwsze przy ciele obcym w odbycie i odbytnicy (usunięcie ręczne vs endoskopia vs operacja)?",
+   "en": "- 6.C - in patients with retained anorectal foreign body, what is the most appropriate interventional approach (manual extraction vs endoscopy vs surgery)?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z nisko położonym ciałem obcym w odbycie i odbytnicy bez objawów perforacji sugerujemy jako leczenie pierwszego rzutu próbę usunięcia przy łóżku pacjenta (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with low-lying retained anorectal foreign body without sign of perforation, we suggest an attempt of bedside extraction as the first-line therapy (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** na podstawie dostępnego piśmiennictwa nie można sformułować zalecenia co do przewagi jednej techniki usuwania przezodbytowego nad innymi.",
+   "en": "No recommendation can be made regarding the superiority of one trans-anal extraction technique over the others in case of retained anorectal foreign body, based on the available literature."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ciałem obcym w odbycie i odbytnicy i nieudanym usunięciem przy łóżku sugerujemy blokadę nerwu sromowego, znieczulenie podpajęczynówkowe, dożylną sedację przytomną lub znieczulenie ogólne, by zwiększyć szanse usunięcia przezodbytowego (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with retained anorectal foreign body and failure of bedside extraction, we suggest pudendal nerve block, spinal anesthesia, intravenous conscious sedation, or general anesthesia to improve chances of transanal retrieval (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z wysoko położonym ciałem obcym (powyżej zgięcia odbytniczo-esiczego) sugerujemy jako leczenie pierwszego rzutu próbę usunięcia endoskopowego (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with retained high-lying anorectal foreign body (above rectosigmoid junction), we suggest an attempt of endoscopic extraction as the first-line therapy (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ciałem obcym w odbycie i odbytnicy i podejrzeniem ukrywania narkotyków sugerujemy unikanie wszelkich manewrów, które mogą uszkodzić opakowanie z narkotykiem, w tym usuwania endoskopowego (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with retained anorectal foreign body and suspect of drug concealment, we suggest against any maneuver that can disrupt the drug package, including endoscopic retrieval (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ciałem obcym w odbycie i odbytnicy sugerujemy proktoskopię lub sigmoidoskopię giętką po usunięciu ciała obcego, by ocenić stan ściany jelita (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with retained anorectal foreign body, we suggest to perform a proctoscopy or flexible sigmoidoscopy after foreign body removal, to evaluate bowel wall status (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ciałem obcym w odbycie i odbytnicy i objawami niestabilności hemodynamicznej lub perforacji zalecamy, by nie podejmować usuwania przezodbytowego (zalecenie silne, dowody niskiej jakości, 1C).",
+   "en": "In patients with retained anorectal foreign body and signs and hemodynamic instability or perforation, we recommend against transanal extraction (strong recommendation based on low-quality evidence, 1C)."
+  },
+  {
+   "t": "p",
+   "pl": "Leczenie pozostawionego AFB zależy przede wszystkim od stanu klinicznego: przy zapaleniu otrzewnej lub cechach odmy otrzewnowej każda próba usunięcia przy łóżku jest przeciwwskazana, a pacjent powinien przejść pilną eksplorację chirurgiczną po wstępnej resuscytacji płynami dożylnymi i podaniu dożylnych antybiotyków; u pacjenta niestabilnego należy wykonać natychmiastową laparotomię. Inne czynniki wpływające na leczenie to położenie AFB (przedmioty w esicy częściej wymagają usunięcia operacyjnego niż te w odbytnicy), rodzaj przedmiotu (kształt i wielkość) i liczba przedmiotów. Małe, nieostre i nisko położone AFB można bezpiecznie usunąć na SOR, natomiast większe, ostre lub wysoko położone wymagają szybkiego skierowania do zespołu chirurgicznego, by bezpiecznie usunąć je na sali operacyjnej. Dostępne przeglądy podają, że usunięcie przezodbytowe udaje się w **60–75%** przypadków. Znieczulenie (w tym blokada nerwu sromowego, znieczulenie podpajęczynówkowe lub dożylna sedacja przytomna) pomaga rozluźnić pacjenta, zmniejsza skurcz zwieracza odbytu, poprawia widoczność i zwiększa szanse udanego usunięcia przezodbytowego. Do usuwania przezodbytowego można używać wielu narzędzi przeznaczonych do innych celów – działają przez chwycenie ciała obcego albo „wygarnięcie” go z odbytnicy – ale na podstawie dostępnego piśmiennictwa nie można zalecić żadnego narzędzia/techniki jako lepszego od innych.",
+   "en": "The treatment of a retained AFB depends firstly on the patient’s clinical situation: if peritonitis or signs of pneumoperitoneum are present any attempt of bedside extraction is contraindicated and the patient should undergo urgent surgical exploration, after an initial resuscitation with intravenous fluids and administration of intravenous antibiotics; if the patient is unstable, emergent laparotomy should be performed. Other factors that affect the treatment are the location of the AFB (objects in the sigmoid colon are more likely to require operative extraction compared with those in the rectum), the type of object (shape and size), and the number of objects. The removal of small, non-sharp, and low-lying AFBs can be performed safely in the ED, while bigger, sharp, or high-lying AFBs requires a prompt referral to the specialist surgical team to warrant a safe extraction in the OR. The reviews currently available in literature report that transanal extraction is successful in 60 to 75% of cases. The use of anesthesia (including pudendal nerve block, spinal anesthesia, or intravenous conscious sedation) helps to relax the patient, reduces anal sphincter spasm, improves visualization, and increases the chances of successful transanal retrieval. Multiple instruments designed for other purposes can be used for transanal retrieval of AFB, and they can act either by grasping the foreign body or by scooping it out from the rectum, but based on the available literature, no recommendation can be made regarding the superiority of one instrument/technique over the others."
+  },
+  {
+   "t": "p",
+   "pl": "Rola proktosigmoidoskopii po usunięciu jest dyskusyjna; jej uzasadnieniem jest sprawdzenie stanu ściany jelita po manewrach usuwania oraz wykrycie dodatkowych AFB lub fragmentów usuniętego przedmiotu. Niektóre badania twierdzą, że obserwacja kliniczna wystarcza we wszystkich przypadkach, w których przed usunięciem nie podejrzewano perforacji, natomiast inni autorzy opisali istotny odsetek perforacji po usunięciu i zalecają rutynową endoskopię po usunięciu AFB. Wobec skąpych danych dobrej jakości i względnego bezpieczeństwa endoskopii nie możemy sformułować silnego zalecenia, ale sugerujemy endoskopię po usunięciu.",
+   "en": "The use of post-extraction procto-sigmoidoscopy is debated; the rationale behind this further examination is to check the condition of the bowel wall after the retrieval maneuvers and to identify supernumerary AFB or fragments of the removed AFB. While some studies advocate that clinical observation is enough in all those cases where a perforation was not suspected before extraction, other authors reported a significant rate of post-extraction perforations and recommend a routinely use of endoscopy after AFB extraction. Given the paucity of good quality data and the relative safety of the endoscopic examination, we cannot make a strong recommendation, but we suggest the use of post-extraction endoscopy."
+  },
+  {
+   "t": "p",
+   "pl": "Sigmoidoskopię sztywną lub giętką należy wykonać, by uwidocznić i spróbować usunąć wszystkie wysoko położone AFB, których nie da się dosięgnąć ani zobaczyć przy ręcznym dostępie przezodbytowym. W piśmiennictwie opisano wiele technik (pętla do polipektomii, chwytak lub siatka endoskopowa, kleszczyki biopsyjne, prowadnica i balon rozszerzający), a fluoroskopia może pomóc w usunięciu przedmiotu. Endoskopię można więc uznać za „kolejny krok” po nieudanym usunięciu przezodbytowym nisko położonego przedmiotu oraz dla wszystkich wysoko położonych AFB poza zasięgiem ręcznego usunięcia. Szczególna grupa pacjentów ukrywających narkotyki jako AFB – tzw. „body packerzy” (przemytnicy w ciele) – wymaga zmodyfikowania tych wskazań i bardzo ostrożnego postępowania, bo w razie perforacji lub uszkodzenia opakowania z narkotykiem może dojść do zagrażających życiu powikłań przedawkowania. Dlatego usuwanie endoskopowe jest przeciwwskazane według różnych autorów i towarzystw naukowych. Trzeba więc pamiętać o możliwości znalezienia paczki z narkotykiem w odbytnicy i w takiej sytuacji unikać każdego manewru, który może uszkodzić opakowanie. Ponadto po wykryciu paczek z narkotykami w okolicy odbytu i odbytnicy konieczna jest ocena całego przewodu pokarmowego, bo wiele z nich jest połykanych, a nie wprowadzanych przez odbyt.",
+   "en": "Rigid or flexible sigmoidoscopy should be performed to visualize and attempt extraction of all the high-lying AFBs that are out of reach and sight with a manual transanal approach. Multiple techniques are described in literature (polypectomy snare, endoscopic grasper or net, biopsy forceps, guidewire, and balloon dilator), and the addition of fluoroscopy can be helpful to assist in the removal of the object. Thus, endoscopy could be considered “the next-step” after unsuccessful transanal extraction of low-lying object and for all the high-lying AFB that are out of reach for manual transanal extraction. A specific subset of patients who conceal drugs as retained AFB, the “body packers”, require modified application of these indications and should be managed with great caution, because in the event of perforation or damage to the drug package the patient can experience the life-threatening complications of drug overdose. For this reason, endoscopic retrieval is contraindicated by different authors and specialist societies. It is thus important to keep in mind the possibility of encountering a drug pack inside the rectum and should this be the case, every maneuver that can cause the disruption of the drug package should be avoided. Furthermore, when drug packages are detected in the anorectal region, a complete survey of the GI tract is required as many of these are swallowed rather than inserted retrograde."
+  },
+  {
+   "t": "h3",
+   "pl": "6.D – Jakie są wskazania do leczenia operacyjnego i kiedy operować pacjenta z ciałem obcym w odbycie i odbytnicy?",
+   "en": "- 6.D - in patients with retained anorectal foreign body, what are the indications for surgical treatment and what is the appropriate timing for surgery?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ciałem obcym w odbycie i odbytnicy bez objawów perforacji sugerujemy leczenie operacyjne przy niepowodzeniu usunięcia przezodbytowego (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with retained anorectal foreign body and no signs of perforation, we suggest a surgical approach in case of failure of transanal extraction (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ciałem obcym w odbycie i odbytnicy bez objawów perforacji sugerujemy stopniowane postępowanie chirurgiczne – od przesuwania przedmiotu w dół (ang. _milking_) i dopiero przy niepowodzeniu przesuwania/usunięcia przezodbytowego – kolotomię (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with retained anorectal foreign body and no signs of perforation, we suggest a “step-up” surgical approach, starting with downward milking and proceeding to colotomy only when milking/transanal extraction fails (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ciałem obcym w odbycie i odbytnicy bez objawów perforacji sugerujemy dostęp laparoskopowy, jeśli są dostępne umiejętności i sprzęt (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with retained anorectal foreign body and no signs of perforation, we suggest a laparoscopic approach if skills and instrumentation are available (weak recommendation based on low quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ciałem obcym w odbycie i odbytnicy i perforacją jelita z ograniczonym skażeniem otrzewnej sugerujemy szew pierwotny tylko przy małej i świeżej perforacji, gdy tkanki okrężnicy wyglądają na zdrowe i dobrze ukrwione, a brzegi perforacji można zbliżyć bez napięcia (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with retained anorectal foreign body and bowel perforation with limited peritoneal contamination, we suggest primary suture only in case of small and recent perforation and if the colonic tissues appear healthy and well vascularized, and an approximation of perforation edges could be performed without tension (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ciałem obcym w odbycie i odbytnicy i perforacją jelita, stabilnych klinicznie i bez czynników ryzyka nieszczelności zespolenia, gdy szew pierwotny jest niewykonalny, sugerujemy resekcję z pierwotnym zespoleniem, z wyłonieniem stomii protekcyjnej lub bez (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with retained anorectal foreign body and bowel perforation, clinically stable and without risk factors for anastomotic leakage, when primary suture is not feasible, we suggest resection with primary anastomosis with or without a diverting stoma (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów w stanie krytycznym z ciałem obcym w odbycie i odbytnicy i perforacją jelita lub u wybranych pacjentów z rozległym skażeniem otrzewnej i czynnikami ryzyka nieszczelności zespolenia sugerujemy operację Hartmanna (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In critically ill patients with retained anorectal foreign body and bowel perforation, or in selected patients with extensive peritoneal contamination and risk factors for anastomotic leakage, we suggest to perform a Hartmann’s procedure (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ciałem obcym w odbycie i odbytnicy i niestabilnością hemodynamiczną zalecamy natychmiastową laparotomię i postępowanie według zasad chirurgii ograniczenia uszkodzeń (ang. _damage control surgery_) (zalecenie silne, dowody umiarkowanej jakości, 1B).",
+   "en": "In patients with retained anorectal foreign body and hemodynamic instability, we recommend an emergent laparotomy and a damage control surgery approach (strong recommendation based on moderate quality evidence, 1B)."
+  },
+  {
+   "t": "p",
+   "pl": "Lake i wsp. przeanalizowali czynniki predykcyjne interwencji operacyjnej przy pozostawionym AFB i stwierdzili, że jedynym czynnikiem statystycznie związanym z niepowodzeniem usunięcia przezodbytowego jest przemieszczenie AFB do esicy, co zwiększa ryzyko operacji **2,25-krotnie**. Po nieudanym usunięciu przezodbytowym pacjent powinien otrzymać znieczulenie ogólne i należy ponowić badanie odbytnicy w znieczuleniu, bo całkowite rozluźnienie po zwiotczeniu mięśni może pozwolić na usunięcie przezodbytowe. Jeśli ta próba się nie powiedzie, następnym krokiem jest operacja. Niektórzy autorzy uważają jednak, że przy przedmiotach wysoko położonych, twardych lub o ostrych krawędziach operację należy rozważyć jako leczenie pierwszego rzutu. U pacjentów stabilnych operacja przebiega według podejścia stopniowanego. Na początek należy wykonać laparoskopię, bo pozwala ocenić skażenie jamy otrzewnej, a przy braku perforacji można zastosować technikę wspomaganą laparoskopowo – delikatnie przesuwając AFB w dół, by umożliwić usunięcie przez odbyt. Przesuwanie wykonuje się, przemieszczając przedmiot dystalnie uciskiem przez ścianę jelita; tam, gdzie to wykonalne, jest ono lepsze od kolotomii. Kolotomię należy bowiem zostawić dla przypadków, w których wszystkie powyższe zabiegi zawiodą. Wszystkie te manewry można też wykonać z minilaparotomii pośrodkowej, jeśli brak umiejętności lub sprzętu laparoskopowego. Odsetek perforacji przy pozostawionym AFB wynosi ok. **15%**. Przy perforacji możliwości chirurgiczne zależą od stanu pacjenta, stopnia skażenia otrzewnej, czasu trwania perforacji i stanu ściany jelita. Małą, świeżą perforację z ograniczonym skażeniem otrzewnej można leczyć jak perforację jatrogenną – szwem pierwotnym po usunięciu przedmiotu – jeśli tkanki okrężnicy wyglądają na zdrowe i dobrze ukrwione, a brzegi perforacji można zbliżyć bez napięcia. Operację Hartmanna uważano za zabieg z wyboru u pacjentów z uogólnionym zapaleniem otrzewnej; pozostaje bezpieczną techniką pilnej kolektomii przy rozlanym zapaleniu otrzewnej i jest szczególnie przydatna u pacjentów w stanie krytycznym i z wieloma chorobami współistniejącymi. Odtworzenie ciągłości przewodu pokarmowego po operacji Hartmanna wiąże się jednak z istotną chorobowością i zużyciem zasobów, a wielu pacjentów nie przechodzi operacji odtwórczej i zostaje z trwałą stomią. Wobec braku dowodów wysokiej jakości w populacji z AFB odwołujemy się do piśmiennictwa urazowego oraz do wytycznych WSES dotyczących ostrego zapalenia uchyłków jelita grubego i jatrogennej perforacji podczas kolonoskopii: sugerujemy, że resekcję z pierwotnym zespoleniem, z wyłonieniem stomii protekcyjnej lub bez, można wykonać u pacjentów poza tym zdrowych, z dobrą jakością tkanek i bez czynników ryzyka nieszczelności zespolenia, gdy szew pierwotny jest niewykonalny. Z kolei operację Hartmanna sugeruje się w leczeniu rozlanego zapalenia otrzewnej u pacjentów w stanie krytycznym i u wybranych pacjentów z wieloma chorobami współistniejącymi i czynnikami ryzyka nieszczelności zespolenia (tj. koniecznością leków wazoaktywnych, niestabilnością hemodynamiczną, leczeniem kortykosteroidami). U pacjentów niestabilnych natychmiastowa laparotomia jest obowiązkowa i powinna przebiegać według zasad chirurgii ograniczenia uszkodzeń.",
+   "en": "Lake et al. analyzed the predicting factors for operative intervention in case of retained AFB and found that the only factor that is statistically related to transanal extraction failure is migration of AFB into the sigmoid colon, that increases the risk of undergoing to operative intervention by 2.25 fold. After failure of transanal retrieval, the patient should undergo general anesthesia and a repeated rectal examination under anesthesia should be attempted, as the complete relaxation subsequent to muscular paralysis may allow transanal extraction. If this attempt fails, then surgery is the following step. However, some authors state that surgery should be considered as the first-line treatment in case of high-lying, hard, or sharp-edged objects. Surgery in stable patients is guided by a step-up approach. Laparoscopy should be performed to begin with, as it allows to evaluate the contamination of the peritoneal cavity and, in the absence of a perforation, a laparoscopic-assisted technique can be performed, gently milking downward the AFB to allow a transanal extraction. Milking can be performed manipulating the object distally using transmural pressure and, wherever feasible, is preferred to colotomy. In fact, colotomy should be reserved to those cases where all the abovementioned procedures fail. All these maneuvers can also be accomplished via a midline minilaparotomy, in case the laparoscopic skills and instrumentation are not available. The rate of perforation in case of retained AFB is around 15%. In case of perforation, the surgical options vary depending on patient’s status, degree of peritoneal contamination, duration of the perforation, and status of the bowel walls. A small, fresh perforation with limited peritoneal contamination can be treated as a iatrogenic perforation and can undergo primary repair after retrieval of the foreign object, if the colonic tissues appear healthy and well vascularized, and an approximation of perforation edges could be done without tension. Hartmann’s procedure has been considered the procedure of choice in patients with generalized peritonitis; it remains a safe technique for emergency colectomy in case of diffuse peritonitis, and it is especially useful in critically ill patients and in patients with multiple comorbidities. However, restoration of bowel continuity after a Hartmann’s procedure is associated with significant morbidity and resource utilization and many of these patients do not undergo reversal surgery, remaining with a permanent stoma. Given the absence of high-quality evidence in the specific population of AFB, we refer to the trauma literature and to the WSES guidelines for the management of acute colonic diverticulitis and for the management of iatrogenic colonoscopy perforation: we suggest that a resection with primary anastomosis, with or without a diverting stoma, may be performed in otherwise healthy patients, with good tissue quality and without risk factors for anastomotic leakage, in case a primary suture is not feasible. On the other hand, Hartmann’s procedure is suggested for the management diffuse peritonitis in critically ill patients and in selected patients with multiple comorbidities and risk factors for anastomotic leakage (i.e., requirement of vasoactive drugs, hemodynamic instability, corticosteroid therapy). In case of unstable patients, an emergent laparotomy is mandatory and should be guided by the damage control surgery principles."
+  },
+  {
+   "t": "h3",
+   "pl": "6.E – Czy antybiotykoterapia ma rolę u pacjenta z ciałem obcym w odbycie i odbytnicy?",
+   "en": "- 6.E - in patients with retained anorectal foreign body is there a role for antibiotic therapy?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ciałem obcym w odbycie i odbytnicy sugerujemy niestosowanie rutynowo antybiotykoterapii (zalecenie słabe, dowody niskiej jakości, 2C).",
+   "en": "In patients with retained anorectal foreign body, we suggest against the routine use of antimicrobial therapy (weak recommendation based on low-quality evidence, 2C)."
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie:** u pacjentów z ciałem obcym w odbycie i odbytnicy i objawami niestabilności hemodynamicznej lub perforacji zalecamy antybiotykoterapię o szerokim spektrum według wytycznych WSES dotyczących zakażeń wewnątrzbrzusznych (zalecenie silne, dowody umiarkowanej jakości, 1B).",
+   "en": "In patients with retained anorectal foreign body and signs of hemodynamic instability or perforation, we recommend broad spectrum antibiotic therapy according to the WSES guidelines on intra-abdominal infections (strong recommendation based on moderate quality evidence, 1B)."
+  },
+  {
+   "t": "p",
+   "pl": "W dostępnym piśmiennictwie brak danych o roli antybiotyków u pacjentów z pozostawionym AFB. Wobec stałego wzrostu oporności na antybiotyki na świecie sugerujemy niestosowanie antybiotykoterapii u pacjentów bez objawów zakażenia lub perforacji. W przypadku pacjentów z AFB i perforacją, zapaleniem otrzewnej lub innymi powikłaniami septycznymi odsyłamy do wytycznych WSES dotyczących zakażeń wewnątrzbrzusznych.",
+   "en": "Based on the available literature, no data regarding the role of antibiotics in patients with retained AFB are available. In the light of the steady increase of antibiotic resistances globally, we suggest against the use of antimicrobial therapy for patients without sign of infection or perforation. For patients with AFB and perforation, peritonitis, or other septic complications, we refer to WSES guidelines for management of intra-abdominal infections for further information."
+  }
+ ],
+ "keyPoints": [
+  "Ciała obce (AFB): najczęściej stymulacja erotyczna, mężczyźni : kobiety do 37 : 1, wiek ok. 30–40 lat; u dzieci – myśl o przemocy.",
+  "Wywiad i badanie (2C); **per rectum dopiero po RTG**, jeśli możliwe – ryzyko skaleczenia ostrym przedmiotem (2C). Bez perforacji – bez rutynowych badań laboratoryjnych (2D).",
+  "RTG klatki, brzucha i miednicy w 2 projekcjach (1B); przy podejrzeniu perforacji u stabilnego – **TK z kontrastem (1B)**; niestabilny – bez obrazowania, na salę.",
+  "Nisko położone, bez perforacji → próba usunięcia przy łóżku (2C), udaje się w 60–75%; potem znieczulenie (blokada sromowa, podpajęczynówkowe, sedacja, ogólne); wysoko → endoskopia.",
+  "**Paczki z narkotykiem** – żadnych manewrów, które mogą je rozerwać, także endoskopii (2C). Po usunięciu – proktoskopia/sigmoidoskopia (2C).",
+  "Operacja step-up: laparoskopia → przesuwanie w dół (milking) → kolotomia; perforacja (ok. 15%): szew / resekcja z zespoleniem / Hartmann; niestabilny – damage control (1B). Antybiotyk tylko przy perforacji lub zakażeniu."
+ ],
+ "practice": [
+  "Zanim wsadzisz palec – zleć RTG: szkło, żarówka lub ostre krawędzie mogą zranić badającego.",
+  "Mały, gładki przedmiot nisko w odbytnicy: spróbuj usunąć na SOR w znieczuleniu (np. blokada nerwu sromowego lub sedacja); duży, ostry lub wysoko – zespół chirurgiczny i blok operacyjny.",
+  "Po usunięciu obejrzyj ścianę odbytnicy w proktoskopii/sigmoidoskopii i poszukaj kolejnych przedmiotów lub fragmentów.",
+  "Przemytnik („body packer”) – nie próbuj chwytać paczki endoskopowo; zbadaj cały przewód pokarmowy, bo wiele paczek jest połykanych."
+ ],
+ "safety": [
+  "Zapalenie otrzewnej lub odma otrzewnowa = przeciwwskazanie do usuwania przy łóżku → resuscytacja, antybiotyk i.v., operacja.",
+  "Brak cienia na RTG nie wyklucza ciała obcego – niektóre przedmioty słabo cieniują.",
+  "Rutynowe powtarzanie RTG po usunięciu może uśpić czujność (mała czułość dla odmy) – kieruj się kliniką i endoskopią."
+ ],
+ "quiz": [
+  {
+   "q": "Mężczyzna, 34 lata, zgłasza się z ciałem obcym w odbytnicy (szklany przedmiot). Brzuch miękki, parametry prawidłowe. Co należy zrobić przed badaniem per rectum?",
+   "options": [
+    "TK jamy brzusznej z kontrastem",
+    "RTG jamy brzusznej i miednicy",
+    "Morfologię, CRP i mleczany",
+    "Proktoskopię w sedacji dożylnej"
+   ],
+   "correct": 1,
+   "explain": "Per rectum sugeruje się wykonać po RTG jamy brzusznej, by uniknąć skaleczenia chirurga ostrym przedmiotem (2C); RTG w dwóch projekcjach jest zalecane u wszystkich (1B)."
+  },
+  {
+   "q": "Kiedy wytyczne zalecają TK jamy brzusznej z kontrastem u chorego z ciałem obcym w odbytnicy?",
+   "options": [
+    "U każdego chorego przed próbą usunięcia",
+    "Gdy przedmiot jest widoczny na RTG",
+    "U stabilnego chorego z podejrzeniem perforacji",
+    "U niestabilnego chorego przed laparotomią"
+   ],
+   "correct": 2,
+   "explain": "TK z kontrastem zaleca się u stabilnych hemodynamicznie chorych z podejrzeniem perforacji (1B); u niestabilnych nie opóźnia się operacji badaniami."
+  },
+  {
+   "q": "W odbytnicy podejrzewa się paczki z kokainą (przemyt). Czego należy unikać wg WSES-AAST?",
+   "options": [
+    "Manewrów grożących rozerwaniem paczki, także endoskopii",
+    "Oceny całego przewodu pokarmowego w TK",
+    "Badania toksykologicznego krwi przy przyjęciu",
+    "Obserwacji na oddziale z dostępem do sali operacyjnej"
+   ],
+   "correct": 0,
+   "explain": "Sugeruje się unikanie wszelkich manewrów, które mogą uszkodzić opakowanie, w tym usuwania endoskopowego (2C); konieczna jest ocena całego przewodu pokarmowego."
+  },
+  {
+   "q": "Jaki jedyny czynnik był statystycznie związany z niepowodzeniem usunięcia ciała obcego przez odbyt w badaniu Lake’a i wsp.?",
+   "options": [
+    "Wiek chorego powyżej 50 lat",
+    "Ostre krawędzie przedmiotu",
+    "Przemieszczenie przedmiotu do esicy",
+    "Czas od wprowadzenia ponad 24 h"
+   ],
+   "correct": 2,
+   "explain": "Jedynym czynnikiem było przemieszczenie ciała obcego do esicy – ryzyko operacji 2,25-krotnie większe."
+  },
+  {
+   "q": "Chory bez perforacji, nieudane usunięcie w znieczuleniu ogólnym. Jaka kolejność postępowania operacyjnego jest sugerowana?",
+   "options": [
+    "Kolotomia od razu, potem szew pierwotny",
+    "Laparoskopia i przesuwanie w dół, potem kolotomia",
+    "Operacja Hartmanna z wyłonieniem kolostomii",
+    "Laparotomia z resekcją esicy i zespoleniem"
+   ],
+   "correct": 1,
+   "explain": "Podejście step-up: laparoskopia, przesuwanie przedmiotu w dół (milking) do usunięcia przez odbyt; kolotomia dopiero przy niepowodzeniu (2C)."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Ciało obce w odbytnicy – kolejność badań?",
+   "back": "Wywiad, badanie (zapalenie otrzewnej? tachykardia, gorączka, hipotensja) → RTG klatki, brzucha i miednicy w 2 projekcjach (1B) → per rectum po RTG → TK z kontrastem przy podejrzeniu perforacji (1B)."
+  },
+  {
+   "front": "Ciało obce w odbytnicy – skuteczność usuwania przez odbyt?",
+   "back": "60–75%. Pomaga znieczulenie: blokada nerwu sromowego, podpajęczynówkowe, sedacja dożylna lub ogólne."
+  },
+  {
+   "front": "Ciało obce powyżej zgięcia odbytniczo-esiczego – pierwszy wybór?",
+   "back": "Próba usunięcia endoskopowego (2C) – pętla, chwytak, siatka, kleszczyki, balon; ewentualnie fluoroskopia."
+  },
+  {
+   "front": "Ciało obce w odbytnicy – operacja step-up?",
+   "back": "Laparoskopia → przesuwanie w dół (milking) i usunięcie przez odbyt → kolotomia. Brak laparoskopii – minilaparotomia pośrodkowa."
+  },
+  {
+   "front": "Perforacja przez ciało obce – jaki zabieg?",
+   "back": "Mała, świeża, zdrowe tkanki → szew pierwotny. Szew niemożliwy, chory stabilny → resekcja z zespoleniem ± stomia. Stan krytyczny/rozległe skażenie → Hartmann. Niestabilny → laparotomia damage control (1B)."
+  },
+  {
+   "front": "Ciało obce w odbytnicy – kiedy antybiotyk?",
+   "back": "Nie rutynowo (2C). Przy perforacji, zapaleniu otrzewnej lub niestabilności – szerokie spektrum wg wytycznych WSES dla zakażeń wewnątrzbrzusznych (1B)."
+  }
+ ],
+ "gloss": {
+  "AFB": "Ciało obce w odbycie i odbytnicy (ang. anorectal foreign body).",
+  "RTG": "Zdjęcie rentgenowskie."
+ }
+}

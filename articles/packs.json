@@ -29,6 +29,35 @@
       ]
     },
     {
+      "id": "odbyt-skora",
+      "icon": "🚑",
+      "title": "Stany nagłe: odbyt i zakażenia skóry",
+      "intro": "Dwie prace WSES w pełnym tłumaczeniu: **stany nagłe odbytu i odbytnicy** (ropień, zgorzel Fourniera, hemoroidy, żylaki, wypadanie, ciała obce, szczelina) oraz **zakażenia skóry i tkanek miękkich** – od ropnia i róży po zakażenia martwicze, z gotowymi schematami antybiotyków.",
+      "groups": [
+        {
+          "title": "Stany nagłe odbytu i odbytnicy (WSES-AAST 2021)",
+          "items": [
+            "2026-12-24-odbyt-wses-1-ropien",
+            "2026-12-24-odbyt-wses-2-zgorzel-fourniera",
+            "2026-12-24-odbyt-wses-3-guzki-krwawnicze",
+            "2026-12-24-odbyt-wses-4-zylaki-odbytu",
+            "2026-12-24-odbyt-wses-5-wypadanie-odbytnicy",
+            "2026-12-24-odbyt-wses-6-ciala-obce",
+            "2026-12-24-odbyt-wses-7-szczelina-odbytu"
+          ]
+        },
+        {
+          "title": "Zakażenia skóry i tkanek miękkich (WSES 2022)",
+          "items": [
+            "2026-12-24-skora-wses-1-ropien-roza-cellulitis",
+            "2026-12-24-skora-wses-2-odbyt-pogryzienia-odlezyny-oparzenia",
+            "2026-12-24-skora-wses-3-zakazenia-martwicze",
+            "2026-12-24-skora-wses-4-fournier-zgorzel-gazowa-siatka"
+          ]
+        }
+      ]
+    },
+    {
       "id": "szczepienia",
       "icon": "💉",
       "title": "Kalendarz szczepień (PSO 2027)",

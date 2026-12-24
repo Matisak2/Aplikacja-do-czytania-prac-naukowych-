@@ -1,0 +1,641 @@
+{
+ "id": "2026-12-24-skora-wses-4-fournier-zgorzel-gazowa-siatka",
+ "date": "2026-12-24",
+ "kind": "podstawy",
+ "domain": "chirurgia",
+ "extra": "odbyt-skora",
+ "minutes": 13,
+ "minutesFull": 13,
+ "long": false,
+ "lek": true,
+ "title": "Zakażenia skóry i tkanek miękkich – ścieżki WSES 2022, cz. 4/4: zgorzel Fourniera, Vibrio, zgorzel gazowa, zakażenie siatki",
+ "titleOrig": "WSES/GAIS/WSIS/SIS-E/AAST global clinical pathways for patients with skin and soft tissue infections (Fournier’s gangrene, Water and soil-borne necrotizing infections, Gas gangrene, Mesh infection, Conclusions)",
+ "why": "Część uzupełnia wytyczne o zgorzeli Fourniera (z pełną **tabelą FGSI** i zasadami kolostomii), uczy myśleć o _Vibrio_ i _Aeromonas_ po kontakcie z wodą, opisuje **zgorzel gazową** (_C. perfringens_, toksyna alfa) i trudny problem **zakażonej siatki** po plastyce przepukliny.",
+ "scope": {
+  "full": true,
+  "text": "Część 4 z 4 pełnego tłumaczenia (bez bibliografii): zgorzel Fourniera (z tabelą FGSI i schematami antybiotyków), zakażenia martwicze przenoszone przez wodę i glebę, zgorzel gazowa, zakażenie siatki i wnioski."
+ },
+ "readerNotes": [
+  "**To nie są wytyczne GRADE:** autorzy przeprowadzili przegląd **niesystematyczny** i podają „ścieżki kliniczne” bez siły zaleceń i jakości dowodów – to opinia ekspertów oparta na piśmiennictwie.",
+  "**Dawki** podano dokładnie jak w oryginale, dla dorosłych z prawidłową czynnością nerek. Wybór leku w Polsce warto sprawdzić z „Rekomendacjami postępowania w pozaszpitalnych zakażeniach” (NPOA) i lokalną epidemiologią – MRSA pozaszpitalny jest u nas rzadszy niż w USA.",
+  "**Tabela FGSI z niedokładnościami oryginału:** kreatynina „mg/1000 ml” (w pierwotnej skali mg/dl), brak części przedziału hematokrytu, literówka „1.2.9” w leukocytach – opisano pod tabelą.",
+  "**_V. vulnificus_ – niejasne zdanie:** „przewlekłe choroby wątroby, takie jak cukrzyca, schyłkowa niewydolność nerek…” – w oryginale lista łączy choroby wątroby z innymi chorobami przewlekłymi; najważniejszym czynnikiem ryzyka ciężkiego zakażenia jest marskość/choroba wątroby i hemochromatoza.",
+  "**Kolostomia w zgorzeli Fourniera:** dane o korzyści pochodzą ze słabo kontrolowanych badań; autorzy wolą jej unikać, jeśli można ranę chronić inaczej (np. rurka do odprowadzania stolca + NPWT)."
+ ],
+ "source": {
+  "authors": "Massimo Sartelli, Federico Coccolini, Yoram Kluger, Ervis Agastra, Fikri M. Abu-Zidan, Ashraf El Sayed Abbas, Luca Ansaloni, Abdulrashid Kayode Adesunkanmi, Goran Augustin, Miklosh Bala, Oussama Baraket, Walter L. Biffl, Marco Ceresoli, Elisabetta Cerutti, Osvaldo Chiara, Enrico Cicuttin, Massimo Chiarugi, Raul Coimbra, Daniela Corsi, Francesco Cortese, Yunfeng Cui, Dimitris Damaskos, Nicola de’Angelis, Samir Delibegovic, Zaza Demetrashvili, Belinda De Simone, Stijn W. de Jonge, Stefano Di Bella, Salomone Di Saverio, Therese M. Duane, Paola Fugazzola, Joseph M. Galante, Wagih Ghnnam, George Gkiokas, Carlos Augusto Gomes, Ewen A. Griffiths, Timothy C. Hardcastle, Andreas Hecker, Torsten Herzog, Aleksandar Karamarkovic, Vladimir Khokha, Peter K. Kim, Jae Il Kim, Andrew W. Kirkpatrick, Victor Kong, Renol M. Koshy, Kenji Inaba, Arda Isik, Rao Ivatury, Francesco M. Labricciosa, Yeong Yeh Lee, Ari Leppäniemi, Andrey Litvin, Davide Luppi, Ronald V. Maier, Athanasios Marinis, Sanjay Marwah, Cristian Mesina, Ernest E. Moore, Frederick A. Moore, Ionut Negoi, Iyiade Olaoye, Carlos A. Ordoñez, Mouaqit Ouadii, Andrew B. Peitzman, Gennaro Perrone, Tadeja Pintar, Giuseppe Pipitone, Mauro Podda, Kemal Raşa, Julival Ribeiro, Gabriel Rodrigues, Ines Rubio-Perez, Ibrahima Sall, Norio Sato, Robert G. Sawyer, Vishal G. Shelat, Michael Sugrue, Antonio Tarasconi, Matti Tolonen, Bruno Viaggi, Andrea Celotti, Claudio Casella, Leonardo Pagani, Sameer Dhingra, Gian Luca Baiocchi, Fausto Catena",
+  "journal": "World Journal of Emergency Surgery",
+  "year": 2022,
+  "doi": "10.1186/s13017-022-00406-2",
+  "pmid": "35033131",
+  "pmcid": "PMC8761341",
+  "citation": "Sartelli M, Coccolini F, Kluger Y, et al. WSES/GAIS/WSIS/SIS-E/AAST global clinical pathways for patients with skin and soft tissue infections. World J Emerg Surg. 2022;17(1):3."
+ },
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Tłumaczenie na język polski (część 4 z 4); pominięte bibliografia i numery odnośników; schematy antybiotyków podano jako listy; dodano „Dlaczego warto”, „Czytaj krytycznie”, wnioski, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Zgorzel Fourniera",
+   "en": "Fournier’s gangrene"
+  },
+  {
+   "t": "p",
+   "pl": "Zgorzel Fourniera (ang. _Fournier’s gangrene_, FG) to ciężka postać NSTI obejmująca okolicę narządów płciowych i/lub krocze.",
+   "en": "Fournier’s gangrene (FG) is a severe type of NSTI involving the genital area and or perineum."
+  },
+  {
+   "t": "p",
+   "pl": "Źródło zakażenia udaje się ustalić w większości przypadków; pochodzi ono głównie z odbytu i odbytnicy, układu moczowo-płciowego lub skóry tej okolicy. Agresywny charakter zakażenia wymaga wczesnego rozpoznania i natychmiastowej interwencji chirurgicznej.",
+   "en": "The origin of the infection is identifiable in the majority of cases and is predominantly from anorectal, genito-urinary or local cutaneous sources. The aggressive nature of the infection requires early recognition and immediate surgical intervention."
+  },
+  {
+   "t": "p",
+   "pl": "Pacjenci ze zgorzelą Fourniera zgłaszają się zwykle z silnym bólem, niewspółmiernym do zmian w badaniu przedmiotowym.",
+   "en": "Patients with FG usually present with severe pain, which is out of proportion to the physical findings."
+  },
+  {
+   "t": "h3",
+   "pl": "Rozpoznanie",
+   "en": "Diagnosis"
+  },
+  {
+   "t": "p",
+   "pl": "**Objawy miejscowe:**",
+   "en": "Local signs:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "obrzęk",
+    "zaczerwienienie",
+    "silny i narastający ból, niewspółmierny do zmian",
+    "pęcherze lub martwica skóry (w późniejszym stadium)",
+    "obrzmienie lub tkliwość",
+    "trzeszczenia"
+   ],
+   "en": [
+    "edema.",
+    "Erythema.",
+    "Severe and crescendo pain out of proportion.",
+    "Skin bullae or necrosis (at a later stage).",
+    "Swelling or tenderness.",
+    "Crepitus."
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**Objawy ogólne:**",
+   "en": "Systemic signs:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "gorączka",
+    "tachykardia",
+    "hipotensja",
+    "wstrząs"
+   ],
+   "en": [
+    "Fever.",
+    "Tachycardia.",
+    "Hypotension.",
+    "Shock."
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Wskaźnik ciężkości zgorzeli Fourniera (FGSI) to standardowa skala przewidywania wyniku leczenia, obliczana z parametrów fizjologicznych przy przyjęciu: temperatury, częstości akcji serca, częstości oddechów, sodu, potasu, kreatyniny, leukocytów, hematokrytu i wodorowęglanów. Wykazano, że wynik FGSI **powyżej 9** jest czułym i swoistym czynnikiem predykcyjnym zgonu w zgorzeli Fourniera (tabela 2).",
+   "en": "Fournier’s Gangrene severity index (FGSI) is a standard score for predicting outcome in patients with FG and is obtained from a combination of physiological parameters at admission, including temperature, heart rate, respiration rate, sodium, potassium, creatinine, leukocytes, haematocrit, and bicarbonate. An FGSI score above 9 has been demonstrated to be sensitive and specific as a mortality predictor in patients with Fournier’s gangrene (Table 2)."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 2. Wskaźnik ciężkości zgorzeli Fourniera (FGSI)",
+   "head": [
+    "Zmienna",
+    "+4",
+    "+3",
+    "+2",
+    "+1",
+    "0",
+    "+1",
+    "+2",
+    "+3",
+    "+4"
+   ],
+   "rows": [
+    [
+     "Temperatura (°C)",
+     "> 41",
+     "39–40",
+     "–",
+     "38–39",
+     "36–38,4",
+     "34–35,9",
+     "32–33,9",
+     "30–31,9",
+     "< 29,9"
+    ],
+    [
+     "Częstość akcji serca (/min)",
+     "> 180",
+     "140–179",
+     "110–139",
+     "–",
+     "70–109",
+     "–",
+     "55–69",
+     "40–54",
+     "< 39"
+    ],
+    [
+     "Częstość oddechów (/min)",
+     "> 50",
+     "35–49",
+     "–",
+     "25–34",
+     "12–24",
+     "10–11",
+     "6–9",
+     "–",
+     "< 5"
+    ],
+    [
+     "Potas (mmol/l)",
+     "> 7",
+     "6–6,9",
+     "–",
+     "5,5–5,9",
+     "3,5–5,4",
+     "3–3,4",
+     "2,5–2,9",
+     "–",
+     "< 2,5"
+    ],
+    [
+     "Sód (mmol/l)",
+     "> 180",
+     "160–179",
+     "155–159",
+     "150–154",
+     "130–149",
+     "–",
+     "120–129",
+     "110–119",
+     "< 110"
+    ],
+    [
+     "Kreatynina (mg/100 ml; × 2 przy ostrej niewydolności nerek)",
+     "> 3,5",
+     "2–3,4",
+     "1,5–1,9",
+     "–",
+     "0,6–1,4",
+     "–",
+     "< 0,6",
+     "–",
+     "–"
+    ],
+    [
+     "Hematokryt (%)",
+     "> 60",
+     "–",
+     "50–59",
+     "46–49",
+     "30–35",
+     "–",
+     "20–29",
+     "< 20",
+     "–"
+    ],
+    [
+     "Leukocyty (tys./mm³)",
+     "> 40",
+     "–",
+     "20–39,9",
+     "15–19",
+     "3–14,9",
+     "–",
+     "1–2,9",
+     "–",
+     "< 1"
+    ],
+    [
+     "Wodorowęglany w krwi żylnej (mmol/l)",
+     "> 52",
+     "41–51",
+     "–",
+     "32–40",
+     "22–31",
+     "–",
+     "18–21",
+     "15–17",
+     "< 15"
+    ]
+   ],
+   "note": "Kolumny po lewej stronie „0” – wartości zbyt duże, po prawej – zbyt małe; punkty sumuje się (FGSI > 9 – duże ryzyko zgonu). Tabelę przepisano z oryginału z jego niedokładnościami: kreatynina podana jako „mg/1000 ml” (w pierwotnej skali mg/100 ml, tj. mg/dl); w hematokrycie brakuje przedziału 36–45% (0 pkt w pierwotnej skali, gdzie 30–45,9% = 0); leukocyty „1.2.9” poprawiono na 1–2,9."
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie",
+   "en": "Treatment"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "chirurgiczna kontrola źródła jak najszybciej; rewizje należy powtarzać do czasu, gdy potrzebne jest bardzo niewielkie opracowanie lub nie jest potrzebne wcale",
+    "kolostomia odbarczająca lub urządzenia do odprowadzania stolca z odbytnicy",
+    "antybiotykoterapia",
+    "leczenie podtrzymujące (narządowe)"
+   ],
+   "en": [
+    "Surgical source control as soon as possible. Re-explorations should be repeated until the time when very little or no debridement is required.",
+    "Diverting colostomy or rectal diversion devices",
+    "Antibiotic therapy",
+    "(Organ) supportive measures"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Opracowanie chirurgiczne musi być wczesne i agresywne, by zatrzymać postęp zakażenia. Podczas pierwszego opracowania należy pobrać na posiew zakażony płyn i tkanki, a wyniki wykorzystać do dostosowania antybiotykoterapii. Należy wykonać radykalne opracowanie całego zajętego obszaru, kontynuując je aż do tkanek wyglądających na zdrowe.",
+   "en": "Surgical debridement must be early and aggressive to halt the progression of infection. Cultures of infected fluid and tissues should be obtained during the initial surgical debridement, and the results used to tailor specific antibiotic management. Radical surgical debridement of the entire affected area should be performed, continuing the debridement into the healthy-looking tissue."
+  },
+  {
+   "t": "p",
+   "pl": "W zgorzeli Fourniera wykazano, że kolostomia odbarczająca poprawia wyniki, ale są to słabo kontrolowane badania, które nie uwzględniają chorobowości związanej z kolostomią ani jej ewentualnego zamknięcia.",
+   "en": "In the setting of FG, diverting colostomy has been demonstrated to improve outcomes but are poorly controlled studies that do not consider the morbidity and impact of the colostomy and its potential reversal."
+  },
+  {
+   "t": "p",
+   "pl": "Preferowana jest pętlowa kolostomia na okrężnicy poprzecznej, bo daje stały, uformowany stolec i niewielkie skażenie otaczającej skóry. Idealne miejsce to brzuch powyżej pępka, bo zgorzel Fourniera często szerzy się na dolną część ściany brzucha.",
+   "en": "A transverse loop colostomy is preferred because it yields solid and formed stools with little contamination of the surrounding skin. The abdomen above the umbilicus is ideal because FG often extends into the lower abdominal wall."
+  },
+  {
+   "t": "p",
+   "pl": "Kolostomia może pomóc zmniejszyć obciążenie bakteryjne rany krocza, a tym samym kontrolować zakażenie. Nie zwalnia z konieczności wielokrotnych opracowań ani nie zmniejsza ich liczby. Kolostomii odbarczającej należy w miarę możliwości unikać, zwłaszcza gdy są inne sposoby zapobiegania skażeniu rany. Niedawno wprowadzono na rynek urządzenia do odprowadzania stolca z odbytnicy. To silikonowe rurki do odprowadzania stolca u pacjentów z biegunką, miejscowymi oparzeniami lub owrzodzeniami skóry. Chronią rany przed skażeniem kałem i – podobnie jak kolostomia – zmniejszają ryzyko uszkodzenia skóry i powtarzanego zakażenia florą jelita grubego. Rurki do odprowadzania stolca można łączyć z leczeniem ran podciśnieniem, by skutecznie odizolować ranę od skażenia kałem. Większość zakażeń w zgorzeli Fourniera jest wielobakteryjna, a ponieważ nie da się z pewnością wykluczyć wielobakteryjnego zakażenia martwiczego, początkowo należy wybrać agresywną empiryczną antybiotykoterapię o szerokim spektrum, obejmującą bakterie Gram-dodatnie, Gram-ujemne i beztlenowe, do czasu uzyskania wyników posiewów i wrażliwości. Akceptowalny schemat empiryczny powinien zawsze obejmować antybiotyki działające na MRSA, z dodatkową korzyścią hamowania białek zjadliwości inwazyjnych GAS. Leczenie MRSA – zob. wcześniejsze akapity.",
+   "en": "It may help in minimizing bacterial load in the perineal wound, thus controlling infection. Diverting colostomy does not eliminate the necessity of multiple debridements nor reduces the number of these procedures. Diverting colostomy should be avoided as much as possible, mainly when there are other methods to avoid wound contamination. Recently, rectal diversion devices have been marketed. They are silicone tubes designed to divert fecal matter in patients with diarrhoea, local burns, or skin ulcers. The devices protect the wounds from fecal contamination and reduce, in the same way a colostomy does, the risk of skin breakdown and repeated inoculation with colonic microbial flora. fecal diversion tubes can be used in combination with negative pressure wound therapy to effectively isolate the wound from fecal contamination. Most FG infections are polymicrobial, and since it is impossible to exclude with certainty a polymicrobial necrotizing infection, an aggressive broad-spectrum empiric antimicrobial therapy should initially be selected to cover Gram-positive, Gram-negative, and anaerobic organisms until culture-specific results and sensitivities are available. An acceptable empiric antibiotic regimen should always include antibiotics, which cover MRSA with the additional benefit of inhibiting invasive GAS virulence proteins. For the treatment of MRSA, we refer to the previous paragraphs."
+  },
+  {
+   "t": "p",
+   "pl": "W leczeniu zakażeń Gram-ujemnych właściwa jest piperacylina z tazobaktamem z optymalizacją parametrów farmakokinetycznych/farmakodynamicznych – tam, gdzie lokalna częstość pałeczek _Enterobacteriaceae_ wytwarzających ESBL nie jest duża. Karbapenemy w odpowiednich dawkach, w tym meropenem, imipenem z cylastatyną lub doripenem, można stosować tam, gdzie lokalna częstość _Enterobacteriaceae_ wytwarzających ESBL jest duża. Wyniki posiewów i wrażliwości pozwalają zarówno rozszerzyć zbyt wąski schemat, jak i przeprowadzić deeskalację zbyt szerokiego – zwłaszcza u ciężko chorych, u których deeskalacja jest jednym z filarów programów racjonalnej antybiotykoterapii.",
+   "en": "To treat Gram-negative bacteria, the use of piperacillin-tazobactam in the setting without the high local prevalence of ESBL-producing Enterobacteriaceae optimizing pharmacokinetic / pharmacodynamic parameters is appropriate. Carbapenems, administered in adequate dosage, including meropenem, imipenem-cilastatin, or doripenem, may be used in the settings with a high local prevalence of ESBL-producing Enterobacteriaceae. Culture-specific results and sensitivities can direct both broadenings of antibiotic regimen if it is too narrow and the de-escalation if it is too broad, particularly in critically ill patients where de-escalation strategy is one of the cornerstones of antimicrobial stewardship programs."
+  },
+  {
+   "t": "p",
+   "pl": "**Empiryczne schematy antybiotykoterapii (prawidłowa czynność nerek).**",
+   "en": "Empiric antibiotic regimens. Normal renal function"
+  },
+  {
+   "t": "p",
+   "pl": "Wstępny empiryczny schemat powinien obejmować leki o szerokim spektrum, w tym działające na MRSA i na bakterie Gram-ujemne. W empirycznym leczeniu NSTI należy uwzględnić antybiotyki działające przeciwtoksycznie, takie jak klindamycyna lub linezolid.",
+   "en": "The initial empirical antibiotic regimen should comprise broad-spectrum drugs, including anti-MRSA and anti-Gram-negative coverage. Antitoxin active antibiotics such as clindamycin or linezolid should be included in the empirical antibiotic regimen to treat NSTIs."
+  },
+  {
+   "t": "p",
+   "pl": "**U pacjentów stabilnych** – jeden z antybiotyków:",
+   "en": "In stable patients"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "amoksycylina z kwasem klawulanowym 1,2/2,2 g co 8 h",
+    "ceftriakson 2 g co 24 h + metronidazol 500 mg co 8 h",
+    "cefotaksym 2 g co 8 h + metronidazol 500 mg co 8 h"
+   ],
+   "en": [
+    "Amoxicillin/clavulanate 1.2/2.2 g every 8 h",
+    "Ceftriaxone 2 g every 24 h + Metronidazole 500 mg every 8 h",
+    "Cefotaxime 2 g every 8 h + Metronidazole 500 mg every 8 h"
+   ]
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "+ klindamycyna 600–900 mg co 8 h"
+   ],
+   "en": [
+    "Clindamycin 600–900 mg every 8 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "**U pacjentów niestabilnych** – jeden z antybiotyków:",
+   "en": "In unstable patients"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "piperacylina z tazobaktamem 4,5 g co 6 h",
+    "meropenem 1 g co 8 h",
+    "imipenem z cylastatyną 500 mg co 6 h"
+   ],
+   "en": [
+    "Piperacillin/tazobactam 4.5 g every 6 h",
+    "Meropenem 1 g every 8 h",
+    "Imipenem/Cilastatin 500 mg every 6 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "+ jeden z antybiotyków:",
+   "en": "- One of the following antibiotics"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "linezolid 600 mg co 12 h",
+    "tedyzolid 200 mg co 24 h"
+   ],
+   "en": [
+    "Linezolid 600 mg every 12 h",
+    "Tedizolid 200 mg every 24 h"
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "albo inny antybiotyk działający na MRSA, np.:",
+   "en": "- Another anti-MRSA-antibiotic as"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "wankomycyna – dawka nasycająca 25–30 mg/kg, potem 15–20 mg/kg/dawkę co 8 h",
+    "teikoplanina – dawka nasycająca 12 mg/kg co 12 h przez 3 dawki, potem 6 mg/kg co 12 h",
+    "daptomycyna 6–8 mg/kg co 24 h*",
+    "telawancyna 10 mg/kg co 24 h"
+   ],
+   "en": [
+    "Vancomycin 25–30 mg/kg loading dose then 15–20 mg/kg/dose every 8 h",
+    "Teicoplanin LD 12 mg/kg 12-hourly for 3 doses, then 6 mg/kg every 12 h",
+    "Daptomycin 6–8 mg/kg every 24 h *",
+    "Telavancin 10 mg/kg every 24 h"
+   ]
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "+ klindamycyna 600–900 mg co 8 h",
+    "*Zarejestrowana w dawce 4 mg/kg/24 h, obecnie stosowana w większych dawkach."
+   ],
+   "en": [
+    "Clindamycin 600–900 mg every 8 h",
+    "*Approved at the dosage of 4 mg/kg/24 h, it is currently used at higher dosages."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Zakażenia martwicze przenoszone przez wodę i glebę",
+   "en": "Water and soil-borne necrotizing infections"
+  },
+  {
+   "t": "p",
+   "pl": "_Aeromonas hydrophila_ to ruchliwa pałeczka Gram-ujemna. Występuje w ściekach, kanalizacji i żywności. Zakażenie rany _A. hydrophila_ jest u ludzi drugą co do częstości postacią zakażenia po zakażeniu drogą pokarmową i wiąże się z urazami i ranami narażonymi na wodę i glebę. Większość przypadków zakażenia rany _A. hydrophila_ dotyczy osób zdrowych. Opisywano je zwłaszcza po klęskach żywiołowych, takich jak tsunami i huragany. Zakażenia ran _A. hydrophila_ mogą szybko przejść w NSTI.",
+   "en": "Aeromonas hydrophila is a rod-shaped, motile, and Gram-negative bacterium. It is found in wastewater, sewage, and food. Wound infection of A. hydrophila in humans is the second most frequent after oral infection and is associated with traumatic events and wounds exposed to water and soil. Most cases of A. hydrophila wound infection occur in healthy people. In particular, A. hydrophila wound infection is reported following natural disasters, such as the tsunami and hurricane. The wound infections due to A. hydrophila can progress rapidly to NSTIs."
+  },
+  {
+   "t": "p",
+   "pl": "_Vibrio vulnificus_ to halofilna (lubiąca sól) bakteria Gram-ujemna z rodzaju _Vibrio_ i rodziny _Vibrionaceae_.",
+   "en": "Vibrio vulnificus is a halophilic, Gram-negative bacterium belonging to the Vibrio genus and Vibrionaceae family."
+  },
+  {
+   "t": "p",
+   "pl": "_V. vulnificus_ może przenosić się przez spożycie skażonych ryb i owoców morza oraz przez kontakt skóry ze skażoną wodą morską. Kluczowa jest podatność gospodarza – zakażenie występuje zwykle u pacjentów z przewlekłymi chorobami [w oryginale: „chronic liver diseases, such as…”], takimi jak cukrzyca, schyłkowa niewydolność nerek, reumatoidalne zapalenie stawów i hemochromatoza. Zakażenia ran _V. vulnificus_ mogą przejść w NSTI.",
+   "en": "V. vulnificus can be transmitted through the consumption of contaminated fish and shellfish, and skin exposure to contaminated seawater. The sensitivity of the host is crucial for the development of V. vulnificus infection, which commonly occurs in patients with chronic liver diseases, such as diabetes mellitus, end-stage renal disease, rheumatoid arthritis, and hemochromatosis. The wound infections due to V. vulnificus can progress to NSTIs."
+  },
+  {
+   "t": "p",
+   "pl": "Wykazano, że śmiertelność w ciężkich zakażeniach ran _V. vulnificus_ rośnie wraz z opóźnieniem między początkiem choroby a rozpoczęciem antybiotykoterapii i agresywnego opracowania. Dlatego pacjentów z przypuszczalnym rozpoznaniem zakażenia _V. vulnificus_ należy natychmiast leczyć antybiotykami, szybko opracować chirurgicznie i resuscytować na OIT, by zminimalizować skutki hipotensji, wstrząsu septycznego i ryzyko niewydolności wielonarządowej.",
+   "en": "Mortality for V. vulnificus serious wound infections have been shown to increase with greater delays between onset of illness and initiation of antibiotic treatment and aggressive debridement. Thus, patients with a presumptive diagnosis of V. vulnificus should be treated immediately by antibiotics and managed aggressively by a prompt debridement and resuscitation in an intensive care unit to minimize the possible consequences of hypotension, septic shock, and the risk of multiorgan system failure."
+  },
+  {
+   "t": "p",
+   "pl": "Wywiad dotyczący kontaktów u pacjentów z szybko rozwijającym się cellulitis może skierować uwagę lekarza na zakażenie tkanek miękkich _V. vulnificus_ (kontakt z wodą morską) lub _A. hydrophila_ (kontakt z wodą słodką lub słonawą, glebą lub drewnem).",
+   "en": "The contact history of patients with a rapid onset of cellulitis can alert clinicians to a differential diagnosis of soft-tissue infection with V vulnificus (contact with seawater) or A. hydrophila (contact with fresh or brackish water, soil, or wood)."
+  },
+  {
+   "t": "h",
+   "pl": "Zgorzel gazowa",
+   "en": "Gas gangrene"
+  },
+  {
+   "t": "p",
+   "pl": "Zgorzel gazowa, nazywana też klostridialną martwicą mięśni, to kolejne wysoce śmiertelne NSTI, wywoływane przez laseczki z rodzaju _Clostridium_, najczęściej _Clostridium perfringens_.",
+   "en": "Gas gangrene also named clostridial myonecrosis and is another highly lethal NSTIs, caused by Clostridium species, with Clostridium perfringens being the most common."
+  },
+  {
+   "t": "p",
+   "pl": "Zakażenia klostridialne powstają zwykle w tkankach urazowo uszkodzonych, ale mogą też powstać samoistnie. Zakażenie obejmuje głębsze tkanki, np. mięśnie, co może prowadzić do szybkiego szerzenia się wzdłuż płaszczyzn tkankowych; pacjenci często zgłaszają się z sepsą.",
+   "en": "Clostridial infections usually arise in traumatized tissues. However, it can also arise spontaneously. The infection involves deeper tissue such as a muscle which can lead to a rapidly spreading infection along tissue planes, and patients often present with sepsis."
+  },
+  {
+   "t": "p",
+   "pl": "_C. perfringens_ wywołuje **80–90%** przypadków zgorzeli gazowej, ale zakażenie mogą wywołać też inne gatunki, w tym _C. novyi_, _C. septicum_, _C. histolyticum_, _C. bifermentans_, _C. fallax_ i _C. sordellii_.",
+   "en": "C. perfringens causes 80–90%, of gas gangrene cases, but other species can cause infection, including C. novyi, C. septicum, C. histolyticum, C. bifermentans, C. fallax, and C. sordellii."
+  },
+  {
+   "t": "p",
+   "pl": "Piorunujące cechy kliniczne i histologiczne zakażenia laseczkami _Clostridium_ wynikają z silnych egzotoksyn bakteryjnych, przez co klostridialna martwica mięśni jest najszybciej szerzącym się i najbardziej śmiertelnym zakażeniem u ludzi.",
+   "en": "The fulminant clinical and histological features of an infection with clostridia are mediated by potent bacterial exotoxins, making clostridial myonecrosis the most rapidly spreading and lethal infection in humans."
+  },
+  {
+   "t": "p",
+   "pl": "_Clostridium_ spp. mogą wytwarzać toksyny alfa i theta, które powodują rozległe uszkodzenie tkanek.",
+   "en": "Clostridium spp. can produce alpha and theta toxins that cause extensive tissue damage."
+  },
+  {
+   "t": "p",
+   "pl": "Główną toksyną odpowiedzialną za działanie _C. perfringens_ jest toksyna alfa – metalofosfolipaza cynkowa o aktywności fosfolipazy C i sfingomielinazy. Uważa się ją za główny czynnik zmian tkankowych prowadzących do martwicy mięśni i hemolizy. Druga główna toksyna to toksyna theta, tworząca pory.",
+   "en": "The primary toxin to mediate the effect of C. perfringens is alpha-toxin, a zinc metallophospholipase with phospholipase C and sphingomyelinase activity. Alpha-toxin is thought to be the major factor for tissue pathology leading to muscle necrosis and hemolysis. The second major toxin is theta-toxin, a pore-forming toxin."
+  },
+  {
+   "t": "p",
+   "pl": "Zakażenie może szerzyć się szybko – w ciągu kilku godzin może dojść do ciężkiego wstrząsu, sepsy i zgonu. Zakażenie może rozwijać się powoli przez tygodnie lub szybko przez godziny, zależnie od prężności tlenu w tkance i liczby wprowadzonych drobnoustrojów.",
+   "en": "The infection can spread quickly, and within a matter of several hours, the patient may develop overwhelming shock, sepsis, and death. The infection can develop slowly over weeks or rapidly over hours depending on the oxygen tension of the tissue and the amount of organism inoculated."
+  },
+  {
+   "t": "p",
+   "pl": "Pierwszym wiarygodnym objawem klinicznym jest **narastający ból w miejscu urazu, zaczynający się w ciągu 24 h**. Skóra może początkowo być blada, ale szybko staje się brązowa (spiżowa), a potem purpurowoczerwona. Zajęta okolica staje się napięta i tkliwa, pojawiają się pęcherze z czerwononiebieskim płynem. Na tym późnym etapie zwykle obecny jest gaz w tkankach – wyczuwalny jako trzeszczenia lub widoczny w badaniach obrazowych. Szybko rozwijają się objawy toksyczności ogólnoustrojowej – tachykardia, gorączka i potliwość – a następnie wstrząs i niewydolność wielonarządowa.",
+   "en": "Increasingly severe pain beginning within 24 h at the injury site is the first reliable clinical symptom. The skin may initially appear pale, but quickly changes to bronze, then purplish-red. The infected region becomes tense and tender, and bullae filled with reddish-blue fluid appear. Gas in the tissue, detected as crepitus or by imaging, is usually present by this late stage. Signs of systemic toxicity, including tachycardia, fever, and diaphoresis, develop rapidly, followed by shock and multiple organ failure."
+  },
+  {
+   "t": "p",
+   "pl": "Ponieważ zakażenie postępuje szybko, ważne jest agresywne leczenie: wczesne opracowanie chirurgiczne, antybiotyki i dożylna resuscytacja płynowa.",
+   "en": "Because the infection is rapidly progressive, it is important to treat patients aggressively, by early surgical debridement, antibiotics and intravenous fluid resuscitation."
+  },
+  {
+   "t": "h",
+   "pl": "Zakażenie siatki",
+   "en": "Mesh infection"
+  },
+  {
+   "t": "p",
+   "pl": "Naprawa przepukliny to jeden z najczęstszych zabiegów chirurgicznych na świecie. Zakażenie siatki, choć rzadkie, jest groźnym powikłaniem plastyki przepukliny z użyciem siatki. Obecnie powszechnie stosuje się kilka rodzajów siatek protetycznych do naprawy ubytków ściany brzucha; nie ma jednak jednej uniwersalnej idealnej siatki. Siatki syntetyczne są łatwe w użyciu i dobrze tolerowane, ale mogą się wiązać z zakażeniem, gdy bakterie przylegają do materiału syntetycznego, prowadząc do przewlekłego zakażenia. Zakażenie siatki to trudne powikłanie naprawy ubytków ściany brzucha.",
+   "en": "Hernia repair is one of the most common surgical procedures performed globally. Mesh infection, although infrequent, is a devastating complication of mesh hernioplasties. Currently, several types of prosthetic mesh are widely used for repairing abdominal wall defects; however, there is no single universal ideal mesh. Synthetic meshes are easy to handle and well-tolerated; however, they can be potentially associated with infection when bacteria adhere to the synthetic material leading to chronic infection. Mesh infection is a challenging complication of abdominal wall defect repairs."
+  },
+  {
+   "t": "p",
+   "pl": "Chirurdzy powinni pamiętać, że każda siatka może ulec zakażeniu, i znać ryzyko oraz sposoby postępowania w zakażeniu siatki.",
+   "en": "Surgeons should recognize the potential for any mesh to become infected and understand the risks and management strategies for mesh infection."
+  },
+  {
+   "t": "p",
+   "pl": "Zakażenia siatki należy odróżniać od powierzchownych zakażeń miejsca operowanego w obrębie rany. Te ostatnie występują we wczesnym okresie pooperacyjnym i nie zależą od wszczepienia siatki, ale mogą doprowadzić do jej zakażenia. Pacjenci z głębokim zakażeniem siatki mogą mieć objawy miejscowego zapalenia. Częściej jednak głębokie zakażenia siatki mają przebieg powolny, z przewlekłymi objawami. Początkowo mogą być niedoceniane.",
+   "en": "Mesh infections should be distinguished from superficial incisional SSIs. They occur in the early postoperative period and are not influenced by mesh implantation but can cause the infection of the mesh. Patients with deep mesh infections may present with signs of local inflammation. However, more frequently, deep mesh infections tend to be indolent and present chronic signs and symptoms. They may be initially underestimated."
+  },
+  {
+   "t": "p",
+   "pl": "Typowe drobnoustroje wywołujące zakażenie siatki to _S. aureus_, w tym MRSA, _S. epidermidis_, paciorkowce oraz bakterie Gram-ujemne, w tym _Enterobacteriaceae_. Celem strategii zapobiegania zakażeniom, w tym okołooperacyjnej profilaktyki antybiotykowej, jest zmniejszenie liczby bakterii w ranie i ograniczenie ich przylegania do siatki, co zapobiega wytwarzaniu biofilmu i blokuje kluczowy etap zakażenia siatki.",
+   "en": "The usual causative micro-organisms associated mesh infection are S. aureus including MRSA, S. epidermidis and streptococci and Gram-negative bacteria including Enterobacteriaceae. The aim of the infection prevention and control strategies including surgical antibiotic prophylaxis is to minimize bacterial count in the wound and decrease adherence to the mesh preventing biofilm production; thereby blocking the key step for mesh infection."
+  },
+  {
+   "t": "p",
+   "pl": "Przyleganie bakterii i tworzenie biofilmu na powierzchni materiałów syntetycznych to niezbędne etapy prowadzące do zakażenia siatki. Pierwszym etapem jest przyleganie bakterii do protezy – wynik interakcji bakterii z siatką, którego efektem jest tworzenie biofilmu bakteryjnego. Biofilm, zatopiony w samodzielnie wydzielanych pozakomórkowych substancjach polimerowych, stanowi dla bakterii skuteczną barierę przed komórkami odpornościowymi gospodarza i antybiotykami. Budowa biofilmu utrudnia eradykację bakterii i nadaje im wrodzoną oporność na antybiotyki.",
+   "en": "Bacterial adherence and biofilm formation on the surface of synthetic materials are essential steps in the sequence leading to mesh infections. The first stage of mesh infection is bacterial adherence to the prosthesis. Bacterial adhesion is the result of the interaction between the bacteria and the mesh. The result of this interaction is the formation of the bacterial biofilm. Embedded in self-secreted extracellular polymeric substances, biofilm can provide bacteria an effective barrier against host immune cells and antibiotics. The nature of biofilm structure makes bacteria difficult to eradicate and confer an inherent resistance to antibiotics."
+  },
+  {
+   "t": "p",
+   "pl": "Leczenie zakażeń siatki jest trudne i zawsze wymaga indywidualnego podejścia, łączącego leczenie farmakologiczne i chirurgiczne. Choć kilka badań wykazało, że w niektórych przypadkach strategie zachowawcze (nieoperacyjne) pozwoliły uratować siatkę, w wielu przypadkach sugeruje się całkowite chirurgiczne usunięcie siatki, by zmniejszyć ryzyko nawrotu zakażenia lub ciężkich powikłań, takich jak zrosty z narządami i przetoki.",
+   "en": "The management of mesh infections is challenging and always requires an individualized approach combining medical and surgical approaches. Although, several studies have demonstrated that in certain instances, non-operative strategies with conservative (non-surgical) management have been successful for salvaging a mesh in many cases complete surgical removal of the mesh is suggested to reduce the risk of infection recurrence or severe complications, such as visceral adhesions and fistulae."
+  },
+  {
+   "t": "p",
+   "pl": "Po usunięciu zakażonej siatki śródoperacyjne możliwości to: (a) niewszczepianie nowej siatki, (b) wszczepienie nowej syntetycznej, lekkiej, wielkoporowej siatki i (c) zastąpienie zakażonej siatki syntetycznej siatką biologiczną.",
+   "en": "After removing the infected mesh, the intra-operative options are (a) no implant of a new mesh, (b) re-implantation of a new synthetic light-weight, macroporous mesh, and (c) replacement of the infected synthetic by a biological mesh."
+  },
+  {
+   "t": "p",
+   "pl": "W 2016 r. Atema i wsp. opublikowali systematyczny przegląd z metaanalizą naprawy potencjalnie skażonych i skażonych ubytków ściany brzucha. W przepuklinach potencjalnie skażonych (klasa rany CDC 2) nie stwierdzono korzyści siatki biologicznej nad syntetyczną – odsetki powikłań w miejscu operowanym były porównywalne, a odsetek nawrotów przepukliny wynosił 9% po naprawie biologicznej i 9% po syntetycznej. W przepuklinach skażonych (klasa rany CDC 3 i 4) większość doniesień dotyczyła siatek biologicznych i wykazywała dużą częstość powikłań w miejscu operowanym oraz nawroty przepukliny w 30%. Odsetki nawrotów w przepuklinach skażonych zależały od tego, czy udało się pierwotnie zamknąć powięź, czy siatka biologiczna jedynie mostkowała ubytek. Naprawa siatką biologiczną w pozycji sublay z pierwotnym zamknięciem powięzi dawała mniej nawrotów niż naprawa mostkująca.",
+   "en": "In 2016, Atema et al. published a systematic review and meta-analysis of the repair of potentially contaminated and contaminated abdominal wall defects. In potentially contaminated hernias (CDC wound class 2), no benefit of biologic over synthetic mesh was found with comparable surgical site complication rates and a hernia recurrence rate of 9% for biologic and 9% for synthetic repair. In contaminated hernias (CDC wound class 3 and 4), most reports were on biologic mesh repair, showing high rates of surgical site complications and a hernia recurrence rate of 30%. Recurrence rates in contaminated hernias depended on whether primary fascial closure was achieved, or the repair with biologic mesh was bridging. Biologic mesh sublay repair with primary fascial closure showed lower recurrence rates than bridging repairs."
+  },
+  {
+   "t": "h",
+   "pl": "Wnioski",
+   "en": "Conclusions"
+  },
+  {
+   "t": "p",
+   "pl": "SSTI obejmują różne stany chorobowe – od prostych zakażeń powierzchownych po ciężkie zakażenia martwicze. Wielopłaszczyznowy charakter tych zakażeń doprowadził do współpracy chirurgów ogólnych i ratunkowych, intensywistów i specjalistów chorób zakaźnych, którzy wspólnie opracowali te oparte na dowodach ścieżki postępowania.",
+   "en": "SSTIs encompass a variety of pathological conditions ranging from simple superficial infections to severe necrotizing infections. The multifaceted nature of these infections has led to a collaboration among general and emergency surgeons, intensivists, and infectious diseases specialists, who have shared these evidence-based pathways."
+  }
+ ],
+ "keyPoints": [
+  "Zgorzel Fourniera – NSTI krocza/narządów płciowych; źródło zwykle w odbycie i odbytnicy, układzie moczowo-płciowym lub skórze. FGSI (9 parametrów) > 9 = czuły i swoisty wskaźnik ryzyka zgonu.",
+  "Leczenie: wczesne, radykalne opracowanie do zdrowych tkanek, posiewy z pierwszej operacji, rewizje; kolostomia – **pętlowa na poprzecznicy, powyżej pępka**, ale lepiej jej unikać, jeśli są inne sposoby (rurki rektalne + NPWT).",
+  "Gram(−): piperacylina z tazobaktamem przy małej częstości ESBL, karbapenem przy dużej; zawsze lek na MRSA i przeciwtoksyczny (klindamycyna/linezolid).",
+  "_Vibrio vulnificus_ – woda morska, owoce morza, chorzy z chorobami przewlekłymi (wątroba, hemochromatoza); _Aeromonas hydrophila_ – woda słodka/słonawa, gleba, drewno, często zdrowi. Opóźnienie leczenia zwiększa śmiertelność.",
+  "Zgorzel gazowa: _C. perfringens_ 80–90%; toksyna alfa (fosfolipaza C) i theta; pierwszy objaw – **narastający ból w miejscu urazu w ciągu 24 h**, skóra blada → spiżowa → purpurowa, pęcherze, gaz.",
+  "Zakażenie siatki: _S. aureus_ (MRSA), _S. epidermidis_, paciorkowce, Gram(−); biofilm → często konieczne usunięcie siatki. Przepukliny potencjalnie skażone: nawroty 9% (biologiczna) vs 9% (syntetyczna)."
+ ],
+ "practice": [
+  "Wędkarz z raną na dłoni po kontakcie z wodą morską i szybko szerzącym się cellulitis, z chorobą wątroby – myśl o _Vibrio vulnificus_: antybiotyk od razu, chirurg, OIT.",
+  "Rana po urazie z narastającym bólem w ciągu doby, brązowym zabarwieniem skóry i trzeszczeniami – zgorzel gazowa: natychmiast opracowanie, antybiotyki, płyny.",
+  "Zgorzel Fourniera z dużą raną krocza: rozważ rurkę rektalną z NPWT zamiast kolostomii; jeśli kolostomia – pętlowa na poprzecznicy powyżej pępka.",
+  "Chory po plastyce przepukliny z siatką, z przewlekłą przetoką lub wyciekiem po miesiącach – myśl o zakażeniu siatki (przebieg bywa powolny)."
+ ],
+ "safety": [
+  "Kolostomia nie zmniejsza liczby potrzebnych opracowań w zgorzeli Fourniera.",
+  "Zgorzel gazowa może w ciągu kilku godzin prowadzić do wstrząsu i zgonu – nie odkładaj operacji.",
+  "Płytkie zakażenie rany po przepuklinie (SSI) to nie to samo co zakażenie siatki, ale może do niego doprowadzić."
+ ],
+ "quiz": [
+  {
+   "q": "Mężczyzna, 61 lat, marskość, po skaleczeniu podczas czyszczenia ostryg w ciepłej wodzie morskiej – w ciągu 12 h szybko szerzące się cellulitis z pęcherzami i hipotensją. Jaki drobnoustrój podejrzewać?",
+   "options": [
+    "_Aeromonas hydrophila_",
+    "_Vibrio vulnificus_",
+    "_Pasteurella multocida_",
+    "_Clostridium perfringens_"
+   ],
+   "correct": 1,
+   "explain": "V. vulnificus – kontakt z wodą morską i owocami morza, ciężki przebieg u chorych z chorobami przewlekłymi (m.in. wątroby); Aeromonas – woda słodka lub słonawa, gleba, drewno."
+  },
+  {
+   "q": "Jaki jest pierwszy wiarygodny objaw kliniczny zgorzeli gazowej wg ścieżek?",
+   "options": [
+    "Narastający ból w miejscu urazu w ciągu 24 h",
+    "Trzeszczenia wyczuwalne w okolicy rany",
+    "Spiżowe zabarwienie skóry wokół rany",
+    "Pęcherze z czerwononiebieskim płynem"
+   ],
+   "correct": 0,
+   "explain": "Pierwszym wiarygodnym objawem jest narastający ból w miejscu urazu, zaczynający się w ciągu 24 h; zmiana koloru skóry, pęcherze i gaz pojawiają się później."
+  },
+  {
+   "q": "Którą kolostomię preferują ścieżki WSES w zgorzeli Fourniera, jeśli trzeba ją wyłonić?",
+   "options": [
+    "Końcową na esicy w lewym podbrzuszu",
+    "Ileostomię pętlową w prawym podbrzuszu",
+    "Kolostomię dwulufową na esicy po lewej",
+    "Pętlową na poprzecznicy powyżej pępka"
+   ],
+   "correct": 3,
+   "explain": "Preferowana jest pętlowa kolostomia na okrężnicy poprzecznej – stolec stały, mało skażenia skóry; nad pępkiem, bo zgorzel często szerzy się na dolną część ściany brzucha."
+  },
+  {
+   "q": "Który gatunek wywołuje 80–90% przypadków zgorzeli gazowej?",
+   "options": [
+    "_Clostridium septicum_",
+    "_Clostridium novyi_",
+    "_Clostridium perfringens_",
+    "_Clostridium sordellii_"
+   ],
+   "correct": 2,
+   "explain": "C. perfringens wywołuje 80–90% przypadków; inne gatunki to m.in. C. novyi, C. septicum, C. histolyticum, C. bifermentans, C. fallax, C. sordellii."
+  },
+  {
+   "q": "Kiedy w zgorzeli Fourniera ścieżki proponują karbapenem zamiast piperacyliny z tazobaktamem w leczeniu zakażeń Gram-ujemnych?",
+   "options": [
+    "Przy dużej lokalnej częstości ESBL",
+    "Przy alergii na wankomycynę u chorego",
+    "Przy zajęciu moszny i prącia chorego",
+    "Przy FGSI poniżej 9 pkt u chorego"
+   ],
+   "correct": 0,
+   "explain": "Piperacylina z tazobaktamem – gdzie częstość Enterobacteriaceae ESBL(+) nie jest duża; karbapenemy (meropenem, imipenem, doripenem) – przy dużej lokalnej częstości ESBL."
+  }
+ ],
+ "cards": [
+  {
+   "front": "FGSI – parametry?",
+   "back": "Temperatura, tętno, oddechy, sód, potas, kreatynina, hematokryt, leukocyty, wodorowęglany. Wynik > 9 – czuły i swoisty wskaźnik ryzyka zgonu."
+  },
+  {
+   "front": "Zgorzel Fourniera – kolostomia?",
+   "back": "Pętlowa na poprzecznicy, powyżej pępka. Nie zmniejsza liczby opracowań; unikać, gdy można chronić ranę inaczej (rurka rektalna + NPWT)."
+  },
+  {
+   "front": "Vibrio vulnificus vs Aeromonas hydrophila – kontakt?",
+   "back": "Vibrio – woda morska, ryby i owoce morza; chorzy z chorobami przewlekłymi. Aeromonas – woda słodka lub słonawa, gleba, drewno; często osoby zdrowe (np. po kataklizmach)."
+  },
+  {
+   "front": "Zgorzel gazowa – patogen i toksyny?",
+   "back": "C. perfringens (80–90%); toksyna alfa (metalofosfolipaza cynkowa: fosfolipaza C + sfingomielinaza → martwica mięśni, hemoliza) i theta (tworzy pory)."
+  },
+  {
+   "front": "Zgorzel gazowa – przebieg kliniczny?",
+   "back": "Narastający ból w miejscu urazu w ciągu 24 h → skóra blada, spiżowa, purpurowoczerwona → napięcie, pęcherze z czerwononiebieskim płynem, gaz → tachykardia, gorączka, poty, wstrząs, MODS."
+  },
+  {
+   "front": "Zakażona siatka – leczenie?",
+   "back": "Indywidualne, leczenie farmakologiczne + chirurgiczne; często całkowite usunięcie siatki. Potem: bez nowej siatki, nowa lekka wielkoporowa syntetyczna lub biologiczna."
+  },
+  {
+   "front": "Siatka biologiczna vs syntetyczna (Atema 2016)?",
+   "back": "Przepukliny potencjalnie skażone (CDC 2): bez korzyści biologicznej, nawroty 9% vs 9%. Skażone (CDC 3–4): głównie biologiczne, nawroty 30%; mniej nawrotów przy sublay z zamknięciem powięzi niż przy mostkowaniu."
+  }
+ ],
+ "gloss": {
+  "FGSI": "Fournier’s Gangrene Severity Index – wskaźnik ciężkości zgorzeli Fourniera (9 parametrów); > 9 – duże ryzyko zgonu.",
+  "FG": "Zgorzel Fourniera (ang. Fournier’s gangrene).",
+  "NSTI": "Martwicze zakażenie tkanek miękkich.",
+  "GAS": "Paciorkowce grupy A (S. pyogenes).",
+  "CDC": "Centers for Disease Control and Prevention – tu klasyfikacja czystości rany (klasy 1–4).",
+  "NPWT": "Leczenie ran podciśnieniem.",
+  "SSTI": "Zakażenia skóry i tkanek miękkich.",
+  "SSI": "Zakażenie miejsca operowanego.",
+  "MODS": "Zespół niewydolności wielonarządowej."
+ }
+}
