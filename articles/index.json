@@ -110,6 +110,58 @@
    "why": "Szycie krocza po porodzie to codzienność stażu na położnictwie, a powikłania gojenia ma co **czwarta** kobieta. Duńskie badanie z placebo pokazuje, że **3 tabletki amoksycyliny z klawulanianem** w pierwszej dobie zmniejszają klinicznie istotne powikłania gojenia z **17% do 9%** (NNT 12) – choć główny punkt końcowy nie osiągnął istotności. Dobra lekcja czytania badań: punkt pierwszo- vs drugorzędowy."
   },
   {
+   "id": "2026-12-24-jelitowka-botulizm-1-rozpoznanie",
+   "date": "2026-12-24",
+   "kind": "podstawy",
+   "domain": "zakazne",
+   "minutes": 17,
+   "long": false,
+   "lek": true,
+   "title": "Botulizm – wytyczne CDC 2021 (1/4): patofizjologia i rozpoznanie kliniczne",
+   "titleOrig": "Clinical Guidelines for Diagnosis and Treatment of Botulism, 2021",
+   "why": "Botulizm jest rzadki, ale w Polsce wciąż zdarza się po **domowych konserwach** – a od szybkiego rozpoznania zależy życie chorego. Pierwsza część wytycznych CDC 2021 tłumaczy, jak działa toksyna, które serotypy chorują ciężej i **jak wygląda typowy obraz**: porażenia nerwów czaszkowych, potem zstępujące, symetryczne porażenie wiotkie – przy zachowanej świadomości i bez gorączki.",
+   "extra": "jelitowka"
+  },
+  {
+   "id": "2026-12-24-jelitowka-botulizm-2-badania",
+   "date": "2026-12-24",
+   "kind": "podstawy",
+   "domain": "zakazne",
+   "minutes": 23,
+   "long": false,
+   "lek": true,
+   "title": "Botulizm – wytyczne CDC 2021 (2/4): badania dodatkowe, narzędzie kryteriów klinicznych i laboratorium",
+   "titleOrig": "Clinical Guidelines for Diagnosis and Treatment of Botulism, 2021",
+   "why": "Jak odróżnić botulizm od miastenii i zespołu Guillaina-Barrégo? Ta część omawia **EMG i próbę męczliwości**, prosty **trzypunktowy test kliniczny** (bez gorączki + objaw podmiotowy + objaw przedmiotowy), tabele częstości objawów oraz to, **jakie próbki pobrać i jak je przechować** – zanim poda się antytoksynę.",
+   "extra": "jelitowka"
+  },
+  {
+   "id": "2026-12-24-jelitowka-botulizm-3-monitorowanie-antytoksyna",
+   "date": "2026-12-24",
+   "kind": "podstawy",
+   "domain": "zakazne",
+   "minutes": 21,
+   "long": false,
+   "lek": true,
+   "title": "Botulizm – wytyczne CDC 2021 (3/4): monitorowanie oddychania i leczenie antytoksyną",
+   "titleOrig": "Clinical Guidelines for Diagnosis and Treatment of Botulism, 2021",
+   "why": "Większość chorych na botulizm umiera z powodu **niewydolności oddechowej** – a 87% intubacji przypada na pierwsze 2 doby. Ta część mówi, **jak monitorować** (FVC < 20 ml/kg, liczenie na jednym oddechu, EtCO2 – nie pulsoksymetria!), kiedy i jak podać **antytoksynę** (jedna fiolka, jak najwcześniej, bez testu skórnego) i kiedy myśleć o innym rozpoznaniu.",
+   "extra": "jelitowka"
+  },
+  {
+   "id": "2026-12-24-jelitowka-botulizm-4-dzieci-ciaza-leki",
+   "date": "2026-12-24",
+   "kind": "podstawy",
+   "domain": "zakazne",
+   "minutes": 23,
+   "long": false,
+   "lek": true,
+   "title": "Botulizm – wytyczne CDC 2021 (4/4): dzieci, ciąża, karmienie piersią, niedobory i leki przeciwwskazane",
+   "titleOrig": "Clinical Guidelines for Diagnosis and Treatment of Botulism, 2021",
+   "why": "Ostatnia część: jak dawkować antytoksynę u dzieci (i dlaczego masa ciała to nie wszystko), co z ciężarną i karmiącą, jak dzielić antytoksynę przy niedoborze – i **których leków unikać** (aminoglikozydy, magnez, klindamycyna, zwiotczające). Na koniec opieka nad przytomnym, porażonym chorym.",
+   "extra": "jelitowka"
+  },
+  {
    "id": "2026-12-24-jelitowka-dzieci-konsensus",
    "date": "2026-12-24",
    "kind": "podstawy",

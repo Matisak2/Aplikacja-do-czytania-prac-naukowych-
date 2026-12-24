@@ -1,0 +1,441 @@
+{
+ "id": "2026-12-24-jelitowka-botulizm-1-rozpoznanie",
+ "date": "2026-12-24",
+ "kind": "podstawy",
+ "domain": "zakazne",
+ "extra": "jelitowka",
+ "minutes": 17,
+ "minutesFull": 31,
+ "long": false,
+ "lek": true,
+ "title": "Botulizm – wytyczne CDC 2021 (1/4): patofizjologia i rozpoznanie kliniczne",
+ "titleOrig": "Clinical Guidelines for Diagnosis and Treatment of Botulism, 2021",
+ "why": "Botulizm jest rzadki, ale w Polsce wciąż zdarza się po **domowych konserwach** – a od szybkiego rozpoznania zależy życie chorego. Pierwsza część wytycznych CDC 2021 tłumaczy, jak działa toksyna, które serotypy chorują ciężej i **jak wygląda typowy obraz**: porażenia nerwów czaszkowych, potem zstępujące, symetryczne porażenie wiotkie – przy zachowanej świadomości i bez gorączki.",
+ "scope": {
+  "full": true,
+  "text": "Część 1 z 4 pełnego tłumaczenia (bez bibliografii): wprowadzenie, patofizjologia, rozpoznanie i jego trudności, objawy, zalecenia. Metodyka (przeglądy systematyczne, fora ekspertów) i definicje standardów opieki (z tabelami 1–2) – w omówieniu z pełnym tekstem pod przyciskiem."
+ },
+ "readerNotes": [
+  "**Kontekst:** wytyczne amerykańskie (CDC) – opisują organizację w USA (CDC, stanowe wydziały zdrowia, BAT z rezerwy narodowej). Zasady kliniczne są uniwersalne. Większość danych to opisy przypadków i serie przypadków (botulizm jest rzadki), więc siła dowodów jest ograniczona – autorzy sami to podkreślają.",
+  "**Epidemiologia w Polsce (💬 komentarz):** w Polsce rocznie zgłasza się zwykle kilkanaście–kilkadziesiąt przypadków botulizmu, prawie wyłącznie **pokarmowego**, najczęściej po domowych konserwach (mięsnych, rybnych, warzywnych w słoikach) i wędlinach, głównie toksyna typu B – stąd często łagodniejszy przebieg niż w typie A.",
+  "**Polska:** botulizm jest chorobą zakaźną podlegającą obowiązkowemu zgłoszeniu (już przy podejrzeniu) do **państwowej inspekcji sanitarnej (sanepid)**. Rolę konsultacji CDC pełni u nas sanepid i oddziały chorób zakaźnych; antytoksynę (w Polsce zwykle trójwalentną ABE lub inną dostępną z rezerw) organizuje się przez sanepid / GIS i ośrodki toksykologii – sprawdź aktualną procedurę w swoim województwie (💬 komentarz, nie z wytycznych). Badania potwierdzające (biotest na myszach) wykonuje m.in. NIZP PZH-PIB.",
+  "**Jednostki:** oryginał podaje temperatury w °F z przeliczeniem na °C i masy w funtach z kg – w tłumaczeniu zostawiono oba zapisy.",
+  "**Botulizm niemowlęcy** (kolonizacja jelita, np. po miodzie) nie jest objęty tymi wytycznymi – leczy się go ludzką antytoksyną BabyBIG (część 4)."
+ ],
+ "source": {
+  "authors": "Agam K. Rao, Jeremy Sobel, Kevin Chatham-Stephens, Carolina Luquez",
+  "journal": "MMWR Recommendations and Reports",
+  "year": 2021,
+  "doi": "10.15585/mmwr.rr7002a1",
+  "pmid": "33956777",
+  "pmcid": "PMC8112830",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8112830/",
+  "citation": "Rao AK, Sobel J, Chatham-Stephens K, Luquez C. Clinical Guidelines for Diagnosis and Treatment of Botulism, 2021. MMWR Recomm Rep. 2021;70(2):1-30."
+ },
+ "license": {
+  "name": "Dokument urzędowy – domena publiczna (praca rządu USA, CDC; „All material in the MMWR Series is in the public domain”)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8112830/",
+  "changes": "Pełne tłumaczenie na język polski (bez bibliografii i numerów odnośników), podzielone na 4 części; ryciny 1–2 (algorytmy) opisano słownie; przypisy tabel oznaczono symbolami; dodano „Dlaczego warto”, „Czytaj krytycznie” (komentarze dotyczące Polski), wnioski, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Wprowadzenie",
+   "en": "Background"
+  },
+  {
+   "t": "p",
+   "pl": "Te oparte na dowodach wytyczne podają personelowi medycznemu zalecane najlepsze praktyki rozpoznawania, monitorowania i leczenia botulizmu w warunkach konwencjonalnego, awaryjnego (ang. _contingency_) i kryzysowego standardu opieki. Opisano następujące zespoły: botulizm pokarmowy (narażenie na neurotoksynę botulinową w żywności), botulizm przyranny (narażenie na neurotoksynę z rany skolonizowanej bakteriami), botulizm inhalacyjny (narażenie na neurotoksynę w aerozolu, co mogłoby być wywołane celowo) i botulizm jatrogenny (narażenie na neurotoksynę przez wstrzyknięcie toksyny botulinowej o dużym stężeniu w celach kosmetycznych lub leczniczych). Wytyczne nie dotyczą botulizmu wywołanego kolonizacją jelit przez laseczki _Clostridium_ wytwarzające toksynę botulinową (tj. botulizmu niemowlęcego i botulizmu z kolonizacji jelit u dorosłych), który z natury występuje sporadycznie i nie dawał ognisk. Dlatego w całym tekście określenia takie jak „botulizm” i „pacjent z podejrzeniem botulizmu” odnoszą się do zespołów innych niż kolonizacja jelit.",
+   "en": "These evidence-based guidelines provide health care personnel with recommended best practices for diagnosing, monitoring, and treating botulism in the settings of conventional, contingency, and crisis standards of care. The following syndromes are described: foodborne botulism (exposure to botulinum neurotoxin in food), wound botulism (exposure to botulinum neurotoxin from a wound colonized with the bacteria), inhalational botulism (exposure to aerosolized botulinum neurotoxin, which could be caused intentionally), and iatrogenic botulism (exposure to botulinum neurotoxin by injection of high-concentration botulinum toxin for cosmetic or therapeutic purposes). These guidelines do not address syndromes of botulism caused by intestinal colonization by botulinum-toxin–producing Clostridia species (i.e., infant botulism and adult colonization botulism), which are inherently sporadic and have not occurred in outbreaks. Therefore, throughout the text, terms such as “botulism” and “patient with suspected botulism” refer to syndromes other than intestinal colonization."
+  },
+  {
+   "t": "p",
+   "pl": "Żywność może zostać skażona neurotoksyną botulinową przypadkowo – gdy przetrwalniki kiełkują w sprzyjających warunkach i wytwarzają toksynę – albo celowo, gdy toksynę dodaje się bezpośrednio do żywności. Ogniska botulizmu pokarmowego obejmują zwykle niewiele osób. Ponieważ jednak możliwe są duże ogniska („potencjał epidemiczny”), botulizm pokarmowy jest stanem zagrożenia zdrowia publicznego. Skażenie ran _Clostridium botulinum_ i wytwarzanie toksyny w miejscu zakażenia wynika zwykle (w Stanach Zjednoczonych) z niehigienicznego wstrzykiwania podskórnie lub śródskórnie szczególnego rodzaju heroiny (tzw. _black tar heroin_); choć heroina z jednego źródła zawierająca przetrwalniki laseczek może dotknąć grupy osób wstrzykujących, botulizm przyranny nie ma potencjału epidemicznego botulizmu pokarmowego. Oczyszczona toksyna botulinowa, wytwarzana i przetwarzana na broń w wojskowych programach broni biologicznej różnych państw, mogłaby zostać rozpylona w aerozolu i wywołać botulizm inhalacyjny. Ta postać botulizmu nie występuje naturalnie, opisano ją raz u pracownika laboratorium, ale mogłaby dotknąć wiele osób.",
+   "en": "Contamination of foods with botulinum neurotoxin can occur unintentionally when botulinum spores germinate under appropriate conditions and produce toxin, or intentionally, when toxin is added directly to foods. Foodborne botulism outbreaks usually affect few persons. However, because large outbreaks are possible (“epidemic potential”), foodborne botulism is a public health emergency. Contamination of wounds with Clostridium botulinum and subsequent in situ botulinum toxin production is typically (in the United States) caused by unsanitary injection of a particular type of heroin (black tar heroin) subcutaneously or subdermally; although common-source heroin containing clostridial spores might affect groups of injectors, wound botulism does not have the epidemic potential of foodborne botulism. Purified botulinum toxin, produced and weaponized by military biological warfare programs of various countries, could be dispersed as an aerosol and cause inhalational botulism. This form of botulism, which does not occur naturally and has been reported once in a laboratory worker, could affect many persons."
+  },
+  {
+   "t": "p",
+   "pl": "Rozpoznanie botulizmu zależy od dużej czujności klinicznej i dokładnego badania neurologicznego. Szybkość rozpoznania ma kluczowe znaczenie dla skutecznego leczenia, bo antytoksynę botulinową – jedyne swoiste leczenie botulizmu – trzeba podać jak najszybciej. W Stanach Zjednoczonych antytoksyna botulinowa (do leczenia podejrzewanego botulizmu innego niż niemowlęcy) jest dostępna w trybie pilnym i bezpłatnie od rządu federalnego. Wydziały zdrowia i CDC całodobowo zapewniają pilne konsultacje kliniczne i ułatwiają szybkie dostarczenie antytoksyny w podejrzeniu botulizmu innego niż niemowlęcy. W podejrzeniu botulizmu niemowlęcego konsultacji klinicznej i dostępu do swoistej antytoksyny zarejestrowanej do leczenia botulizmu niemowlęcego udziela Program Leczenia i Zapobiegania Botulizmowi Niemowlęcemu Departamentu Zdrowia Publicznego Kalifornii.",
+   "en": "Diagnosis of botulism depends on high clinical suspicion and a thorough neurologic examination. The timeliness of diagnosis is crucial to successful treatment because botulinum antitoxin, the only specific therapy for botulism, must be administered to patients as quickly as possible. In the United States, botulinum antitoxin (to treat suspected botulism, other than infant botulism) is available emergently and free of charge from the federal government. Health departments and CDC provide emergency clinical consultations 24 hours per day and facilitate rapid antitoxin delivery for treatment of suspected botulism, other than infant botulism. For suspected cases of infant botulism, the California Department of Public Health Infant Botulism Treatment and Prevention Program provides clinical consultation and access to the specific antitoxin licensed for treatment of infant botulism."
+  },
+  {
+   "t": "p",
+   "pl": "Zalecenia dotyczą konwencjonalnego standardu opieki, w którym zasoby medyczne nie są ograniczone, oraz awaryjnego i kryzysowego standardu opieki przy ograniczonych zasobach. Wytyczne skupiają się na leczeniu w ostrej fazie choroby i nie dotyczą opieki długoterminowej, dochodzeń epidemiologicznych, antytoksyny w profilaktyce poekspozycyjnej ani postępowania w rutynowych problemach medycznych niezwiązanych swoiście z botulizmem. Klinicyści, kierownicy szpitali, urzędnicy zdrowia publicznego i planiści mogą korzystać z tych zaleceń, opracowując protokoły kryzysowe na potrzeby krajowej gotowości na zdarzenia związane z botulizmem – od pojedynczych przypadków po duże ogniska.",
+   "en": "The recommendations in these guidelines address the conventional standard of care, in which medical resources are not limited, as well as settings of contingency and crisis standards of care, with limited medical resources. These guidelines focus on clinical management in the acute phase of illness and do not address long-term care, epidemiologic investigations, antitoxin for postexposure prophylaxis, and management of routine medical issues that are not specific to botulism. Clinicians, hospital administrators, state and local health officials, and planners can use the recommendations in these guidelines to assist in developing crisis protocols for national preparedness for botulism events ranging from sporadic (single) cases to large outbreaks."
+  },
+  {
+   "t": "h",
+   "pl": "Patofizjologia botulizmu",
+   "en": "Pathophysiology of Botulism"
+  },
+  {
+   "t": "p",
+   "pl": "Botulizm wywołują toksyny wytwarzane przez beztlenową, Gram-dodatnią laseczkę _C. botulinum_, a rzadko przez szczepy blisko spokrewnionych gatunków (_C. baratii_ i _C. butyricum_). Bakterie te tworzą przetrwalniki, które są wszechobecne w środowisku i mogą przetrwać bezterminowo w większości warunków naturalnych, a także gotowanie i inne zwykłe metody przyrządzania żywności. Ludzie rutynowo połykają przetrwalniki, ale zwykle nie kiełkują one w jelicie. Toksyna powstaje tylko wtedy, gdy przetrwalniki kiełkują, a do tego dochodzi przy rzadkim zbiegu okoliczności: warunkach beztlenowych, małej kwasowości (pH > 4,5), małej zawartości soli i cukru oraz temperaturze 37°F–99°F (3°C–37°C), zależnie od serotypu. Toksyny botulinowe to najsilniejsze znane toksyny biologiczne. Choć dokładna dawka śmiertelna dla człowieka nie jest znana, oszacowano ją na podstawie badań na naczelnych. Dawki śmiertelne oczyszczonej krystalicznej toksyny botulinowej typu A dla mężczyzny o masie 154 funtów (70 kg) szacuje się na **70 μg doustnie** i **0,80–0,90 μg wziewnie**. Starsze badania sugerowały mniejsze dawki.",
+   "en": "Botulism is caused by toxins formed by the anaerobic, gram-positive bacterium C. botulinum and, rarely, by strains of closely related species (C. baratii and C. butyricum). These organisms form spores that are ubiquitous in the environment and capable of indefinitely surviving most naturally occurring conditions as well as boiling and other routine cooking practices. Spores are routinely ingested by humans but do not normally germinate in the intestine. Toxin is produced only when the spores germinate; this occurs under a rare confluence of circumstances that include anaerobic conditions, low acidity (pH >4.5), low salt and sugar content, and temperatures of 37°F–99°F (3°C–37°C), depending on the serotype. Botulinum toxins are the most potent biologic toxins known. Although the precise lethal dose for humans is unknown, extrapolations have been made from primate studies. The lethal doses for purified crystalline botulinum toxin type A for a 154-lb (70-kg) man are estimated to be 70 μg when introduced orally and 0.80–0.90 μg when inhaled. Lower doses were proposed in older studies."
+  },
+  {
+   "t": "p",
+   "pl": "Zidentyfikowano siedem antygenowo odrębnych toksyn botulinowych (A, B, C, D, E, F i G) – wszystkie w latach 1919–1970; większość szczepów _C. botulinum_ wytwarza tylko jedną toksynę, choć zidentyfikowano szczepy wytwarzające dwa typy toksyny. Ponadto na podstawie sekwencji genów zidentyfikowano i złożono dwa nowe białka podobne do toksyny botulinowej: jedno z izolatu _C. botulinum_ i jedno z izolatu _Enterococcus faecium_. Wszystkie typy toksyny botulinowej mają podobną budowę: są białkiem o aktywności endopeptydazy cynkowej, złożonym z łańcucha ciężkiego o masie ok. 100 000 daltonów i łańcucha lekkiego o masie ok. 50 000 daltonów. Neurotoksyna botulinowa dostaje się do krążenia (po połknięciu, przez wchłonięcie ze skolonizowanej rany lub jelita, drogą wziewną lub we wstrzyknięciu) i jest transportowana do obwodowych zakończeń nerwów cholinergicznych, w tym złączy nerwowo-mięśniowych, zazwojowych zakończeń przywspółczulnych i zwojów obwodowych. Wszystkie typy toksyny dają podobny zespół kliniczny – porażenia nerwów czaszkowych, a następnie zstępujące, symetryczne, wiotkie porażenie o różnym nasileniu i zasięgu – przez podobne mechanizmy farmakologiczne w złączu nerwowo-mięśniowym.",
+   "en": "Seven antigenically distinct botulinum toxins have been identified (A, B, C, D, E, F, and G), all during 1919–1970 (3); most strains of C. botulinum produce only a single toxin, although strains producing two toxin types have been identified. In addition, two novel botulinum-toxin–like proteins have been identified from gene sequences and assembled: one from a C. botulinum isolate and one from an Enterococcus faecium isolate. All botulinum toxin types share a similar structure, consisting of a zinc-endopeptidase protein formed by a heavy chain of approximately 100,000 daltons and a light chain of approximately 50,000 daltons. Botulinum neurotoxin enters the vascular circulation (through ingestion, absorption from colonized wound or intestine, inhalation, or injection) and is transported to peripheral cholinergic nerve terminals, including neuromuscular junctions, postganglionic parasympathetic nerve endings, and peripheral ganglia. All toxin types produce a similar clinical syndrome of cranial nerve palsies followed by descending symmetric flaccid paralysis of variable severity and extent through similar pharmacological mechanisms at the neuromuscular junction."
+  },
+  {
+   "t": "p",
+   "pl": "Działanie neurotoksyny botulinowej w złączu nerwowo-mięśniowym przebiega kolejno: wiązanie łańcucha ciężkiego z komórką nerwową, internalizacja na drodze endocytozy zależnej od receptora, przemieszczenie do cytozolu i rozszczepienie białek (swoistych dla każdego serotypu) uczestniczących w uwalnianiu neuroprzekaźnika – acetylocholiny. Charakterystyczne porażenie wiotkie wynika z zablokowania przekaźnictwa acetylocholiny w złączu nerwowo-mięśniowym przez **zahamowanie uwalniania acetylocholiny z presynaptycznego zakończenia neuronu ruchowego**. Duża cząsteczka toksyny botulinowej prawdopodobnie nie przechodzi przez barierę krew–mózg do ośrodkowego układu nerwowego. Toksyna botulinowa może być transportowana do ośrodkowego układu nerwowego aksonalnie – podobnie jak toksyna tężcowa, którą przypomina – choć bezpośredniego działania na ośrodkowy układ nerwowy u ludzi nie udokumentowano. Powrót sprawności trwa tygodnie do miesięcy i następuje po wyrośnięciu nowych zakończeń nerwowych.",
+   "en": "The sequence of botulinum neurotoxin activity at the neuromuscular junction includes heavy-chain binding to a neuronal cell followed by internalization by means of receptor-mediated endocytosis, translocation to the cytosol, and cleavage of the proteins (specific for each serotype) involved in the release of the neurotransmitter acetylcholine. The characteristic flaccid paralysis results from blocking acetylcholine transmission across the neuromuscular junction by inhibition of acetylcholine release from the presynaptic motor neuron terminal. The large molecular size of the botulinum toxin likely precludes its crossing the blood-brain barrier to the central nervous system. Botulinum toxin might be transported to the central nervous system axonally, similar to tetanus toxin, which it resembles, although direct effects on the central nervous system have not been documented in humans. Recovery, which takes weeks to months, occurs after sprouting of new nerve terminals."
+  },
+  {
+   "t": "p",
+   "pl": "Choroby u ludzi wywołują toksyny serotypów A, B, E i (rzadziej) F. Toksyna typu A daje najcięższy zespół, z największym odsetkiem chorych wymagających wentylacji mechanicznej. Toksyna typu B zwykle wywołuje łagodniejszą chorobę niż typ A. Opisano tylko dwa zachorowania ludzi wywołane toksyną typu C i jedno ognisko wywołane toksyną typu D – wszystkie w latach 50. XX wieku. Choć toksyna typu C w doświadczeniach laboratoryjnych blokuje przewodnictwo nerwowo-mięśniowe w tkankach ludzkich, może się nie wchłaniać z przewodu pokarmowego człowieka. W badaniach na tkankach ludzkich toksyna typu D nie blokowała przewodnictwa nerwowo-mięśniowego. Nie opisano zachorowań ludzi wywołanych toksyną typu G. Toksyna typu E, związana zwykle ze spożyciem żywności pochodzenia wodnego (ryby, owoce morza), daje zespół o różnym nasileniu, często z objawami żołądkowo-jelitowymi. Przypadki typu F są rzadkie; cechuje je szybki postęp, rozległe porażenia i niewydolność oddechowa, ale wcześniejszy powrót do zdrowia. Wszystkie typy toksyny łatwo wywołują botulizm w zwierzęcych modelach doświadczalnych.",
+   "en": "Toxin serotypes A, B, E, and (more rarely) F cause human disease. Toxin type A produces the most severe syndrome, with the highest proportion of patients requiring mechanical ventilation. Toxin type B usually causes milder disease than type A. Only two cases of illness in humans from toxin type C and one outbreak caused by toxin type D have been reported, all in the 1950s. Although toxin type C blocks neuromuscular transmission in human tissue in laboratory experiments, this toxin type might not be absorbed in the human gastrointestinal tract. In studies of human tissue, toxin type D has been reported not to block neuromuscular transmission. No cases in humans have been reported from toxin type G. Toxin type E, usually associated with consumption of foods of aquatic origin, produces a syndrome of variable severity, which frequently includes gastrointestinal symptoms. Type F cases are rare and characterized by rapid progression, extensive paralysis, and respiratory failure but with earlier recovery. All toxin types readily produce botulism in experimental animal models."
+  },
+  {
+   "t": "more",
+   "title": "Metodyka i standardy opieki (konwencjonalny, awaryjny, kryzysowy)",
+   "sum": "W 2015 r. CDC powołało grupę roboczą ekspertów (kliniczne, epidemiologiczne i laboratoryjne aspekty botulizmu) i wewnętrzny komitet sterujący. Przeprowadzono **sześć przeglądów systematycznych** (PRISMA): cechy kliniczne, botulizm u dzieci, w ciąży, epidemiologia ognisk, skuteczność antytoksyny i reakcje alergiczne (tabela 1) – z przeszukaniem wielu baz do maja/listopada 2015 r., danymi z dwóch badań u 56 zdrowych dorosłych i danymi 249 chorych leczonych BAT; dodatkowo analiza dokumentacji 99 hospitalizowanych chorych. W 2016 r. odbyły się dwa fora ekspertów (10 telekonferencji z 16 ekspertami i 11 z 21) i dwudniowe warsztaty z udziałem 72 ekspertów. Piśmiennictwo kliniczne o botulizmie to głównie serie i opisy przypadków. Dwoje ekspertów zgłosiło możliwe konflikty interesów – uznano, że nie wykluczają udziału.\n\n**Standardy opieki:** nagły napływ ciężko chorych na botulizm może przeciążyć szpital, dlatego plany na wypadek katastrofy powinny przewidywać trzy poziomy: **konwencjonalny** (zwykłe zasoby, zwykły poziom opieki), **awaryjny** (zamienniki miejsc, personelu i zaopatrzenia, bez pogorszenia opieki, np. leczenie w sali wybudzeń) i **kryzysowy** (zasoby niewystarczające, priorytet wyników populacji, np. leczenie w salach wykładowych – jak najkrócej). Plany zawierają wskaźniki (np. czas oczekiwania na SOR) i progi uruchamiające działania.\n\n**Tabela 2** w skrócie: we wszystkich standardach – natychmiastowa konsultacja ze służbami zdrowia publicznego i zamówienie antytoksyny, segregacja według ciężkości i stanu oddechowego, podanie antytoksyny przed transportem do innego szpitala, obserwacja anafilaksji. Konwencjonalnie – przyjęcie wszystkich podejrzanych na oddział z monitorowaniem, pełna diagnostyka (obrazowanie, nakłucie lędźwiowe, EMG, przewodnictwo), antytoksynę rozważa się u każdego (łagodnie chorzy bez postępu mogą jej nie wymagać). Awaryjnie i kryzysowo – narzędzie kryteriów klinicznych zamiast pełnej diagnostyki, przyjmowanie tylko wymagających hospitalizacji (np. z objawami oddechowymi lub dysfagią), łagodnie chorzy do domu z kontrolą telefoniczną, antytoksyna przede wszystkim dla chorych z postępującymi porażeniami, którzy jeszcze nie wymagają intubacji – by zapobiec wentylacji mechanicznej. Przy doskonałym rokowaniu z właściwą wentylacją należy w miarę możliwości przenosić chorych do placówek z zasobami.",
+   "min": 16,
+   "blocks": [
+    {
+     "t": "h3",
+     "pl": "Metodyka",
+     "en": "Methods"
+    },
+    {
+     "t": "p",
+     "pl": "W 2015 r. CDC powołało grupę roboczą z ekspertami w dziedzinie klinicznych, epidemiologicznych i laboratoryjnych aspektów botulizmu i dziedzin pokrewnych. Aby nadzorować i kierować opracowaniem wytycznych, CDC powołało też wewnętrzny komitet sterujący złożony z ekspertów klinicznych, ds. gotowości i reagowania. Grupa robocza i komitet sterujący wspólnie ustaliły priorytetowe obszary tematyczne i zakres wytycznych. Priorytetami były: opis cech klinicznych botulizmu, ustalenie optymalnego monitorowania pacjentów z podejrzeniem botulizmu oraz skuteczności i bezpieczeństwa antytoksyny botulinowej. Szczególnie uwzględniono dzieci i kobiety w ciąży. Przez cały proces rozważano, jak botulizm może swoiście dotykać te grupy, m.in. w przeglądach systematycznych dotyczących botulizmu u dzieci i u kobiet w ciąży oraz w prezentacjach na dwóch forach i warsztatach. Przez cały proces informowano komitet przedstawicieli agencji federalnych, w tym Zastępcy Sekretarza ds. Gotowości i Reagowania, Agencji Zaawansowanych Badań i Rozwoju Biomedycznego (BARDA), Departamentu Bezpieczeństwa Krajowego, Departamentu Obrony, Agencji Żywności i Leków (FDA) i Narodowych Instytutów Zdrowia.",
+     "en": "In 2015, CDC established a technical development group with experts in the clinical, epidemiologic, and laboratory aspects of botulism and related fields. To oversee and guide development of the guidelines, CDC also established an internal agency guideline steering committee comprising clinical, preparedness, and response experts. Together, the technical development group and the guidelines steering committee prioritized topic areas and determined the scope of the guidelines. Priorities included characterizing the clinical features of botulism, determining optimal monitoring of patients with suspected botulism, and establishing the efficacy and safety of botulinum antitoxin. Children and pregnant women were considered specifically. How botulism might uniquely affect these populations was considered throughout the process, including through systematic reviews on pediatric botulism and botulism in pregnant women, as well as presentations during two forums and a workshop. A committee comprising representatives from federal agencies, including the Assistant Secretary for Preparedness and Response, the Biomedical Advanced Research and Development Agency, the U.S. Department of Homeland Security, the U.S. Department of Defense, the Food and Drug Administration (FDA), and the National Institutes of Health, was briefed throughout the process of developing the guidelines."
+    },
+    {
+     "t": "p",
+     "pl": "Lekarze z CDC i ośrodków akademickich przeprowadzili sześć przeglądów systematycznych dotyczących: cech klinicznych botulizmu, botulizmu u dzieci, botulizmu w ciąży, epidemiologii ognisk botulizmu, skuteczności antytoksyny botulinowej i reakcji alergicznych na antytoksynę. Przeglądy przeprowadzono zgodnie z zaleceniami PRISMA (http://www.prisma-statement.org) i zarejestrowano w Międzynarodowym Prospektywnym Rejestrze Przeglądów Systematycznych (tabela 1). Bibliotekarze CDC opracowali strategię wyszukiwania dla każdego przeglądu, z terminami wybranymi w porozumieniu z autorami przeglądów. Przeszukali następujące bazy od ich początku do maja lub listopada 2015 r.: ClinicalTrials.gov (wszystkie badania zindeksowane do maja lub listopada 2015 r.), Cochrane Library (1800–obecnie), Cumulative Index to Nursing and Allied Health Literature EBSCO (1981–obecnie), Embase Dialog (1947–1988), Embase Ovid (1988–obecnie), Global Health Ovid (1910–obecnie), Medline Ovid (1946–obecnie) i Scopus (1960–obecnie). W przeglądach cech klinicznych, botulizmu u dzieci i skuteczności antytoksyny przeszukano też National Technical Information Service, Defense Technical Information Center (DTIC) oraz dokumenty rządowe przez WorldCat i dokumenty DTIC przez Google Scholar. Dwoje autorów przeglądu cech klinicznych przeszukało też ręcznie numery _Morbidity and Mortality Weekly Report_ (MMWR) sprzed 1980 r. Przegląd dotyczący alergii obejmował niepublikowane dane firmy Cangene Corporation z dwóch badań klinicznych z udziałem 56 zdrowych dorosłych oraz dane z konsultacyjnego serwisu CDC ds. botulizmu dotyczące 249 chorych leczonych heptawalentną antytoksyną botulinową (ang. _botulinum antitoxin heptavalent_, BAT). Przegląd skuteczności antytoksyny obejmował badania na zwierzętach z kontrolowanym narażeniem na toksynę i leczeniem antytoksyną. Przeglądy dotyczące dzieci i ciąży obejmowały prace w językach innych niż angielski, przetłumaczone profesjonalnie; pozostałe przeglądy obejmowały tylko prace w języku angielskim. Sześć przeglądów systematycznych opublikowano razem z dziewięcioma innymi pracami o różnych aspektach botulizmu – m.in. o cechach klinicznych i wynikach badań dodatkowych u chorych na botulizm oraz o kryteriach klinicznych, które powinny nasuwać podejrzenie botulizmu – które również posłużyły do opracowania wytycznych. Ponadto dane o występowaniu i postępie objawów dostarczyła analiza szczegółowych wyciągów z dokumentacji medycznej 99 hospitalizowanych chorych z potwierdzonym laboratoryjnie botulizmem (CDC, dane niepublikowane, 2016).",
+     "en": "Physicians from CDC and academia conducted six systematic reviews on the clinical features of botulism, pediatric botulism, botulism in pregnancy, epidemiology of botulism outbreaks, botulinum antitoxin efficacy, and allergic reactions to botulinum antitoxin. The systematic reviews were conducted in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) statement (http://www.prisma-statement.org) and registered with the International Prospective Register of Systematic Reviews (Table 1). CDC librarians developed the search strategy for each review, using search terms selected in consultation with the review authors. The librarians searched the following databases from inception through May or November 2015: ClinicalTrials.gov (all trials indexed through May or November 2015), Cochrane Library (1800–present), Cumulative Index to Nursing and Allied Health Literature EBSCO (1981–present), Embase Dialog (1947–1988), Embase Ovid (1988–present), Global Health Ovid (1910–present), Medline Ovid (1946–present), and Scopus (1960–present). For the clinical features, pediatric, and antitoxin efficacy systematic reviews, librarians also searched the National Technical Information Service, Defense Technical Information Center (DTIC), and government documents via WorldCat and DTIC documents via Google Scholar. Two authors of the clinical features systematic review also manually searched Morbidity and Mortality Weekly Reports (MMWRs) published before 1980. The allergy systematic review included unpublished data from Cangene Corporation from two clinical trials involving 56 healthy adults and from CDC’s botulism consultation service for 249 patients with botulism treated with botulinum antitoxin heptavalent (BAT). The antitoxin efficacy systematic review included animal studies that reported controlled toxin exposure and antitoxin treatment. The pediatric and pregnancy systematic reviews included non–English-language articles that were professionally translated; the other systematic reviews included only English-language articles. The six systematic reviews were published, along with nine other manuscripts on various botulism topics, including clinical characteristics and ancillary test results among patients with botulism and clinical criteria to trigger suspicion for botulism, that also informed these guidelines. In addition, an analysis of detailed abstractions of medical records from 99 hospitalized patients with laboratory-confirmed botulism provided data on presence and progression of signs and symptoms (CDC, unpublished data, 2016)."
+    },
+    {
+     "t": "table",
+     "cap": "Tabela 1. Obszary tematyczne wytycznych klinicznych dotyczących botulizmu i pytania przeglądów systematycznych",
+     "head": [
+      "Obszar tematyczny",
+      "Pytania"
+     ],
+     "rows": [
+      [
+       "Skutki botulizmu dla matki i płodu",
+       "1. Czy kobiety w ciąży i w połogu są bardziej podatne na botulizm niż kobiety niebędące w ciąży? 2. Czy kobiety w ciąży mają inne objawy lub cięższą chorobę niż pacjentki niebędące w ciąży? 3. Czy botulizm zwiększa ryzyko niekorzystnych skutków u matki, płodu lub noworodka? 4. Jak działa antytoksyna u kobiet w ciąży?"
+      ],
+      [
+       "Reakcje alergiczne na antytoksynę botulinową",
+       "1. Jakie jest ryzyko anafilaksji po antytoksynie botulinowej? 2. Jaka jest przydatność testów skórnych w ocenie ryzyka reakcji alergicznych na antytoksynę?"
+      ],
+      [
+       "Skuteczność antytoksyny w botulizmie pokarmowym",
+       "1. Jakie są korzyści z antytoksyny botulinowej? 2. Czy istnieje czas, po którym antytoksyna przestaje przynosić korzyść? 3. Czy jakieś cechy demograficzne lub kliniczne pacjenta przewidują większą korzyść z antytoksyny?"
+      ],
+      [
+       "Botulizm u dzieci i stosowanie u nich antytoksyny",
+       "1. Jakie objawy mają wartość diagnostyczną u dzieci z botulizmem? 2. Jak działa antytoksyna botulinowa u dzieci?"
+      ],
+      [
+       "Epidemiologia ognisk botulizmu pokarmowego",
+       "1. Jakie są cechy demograficzne? 2. Jakie są rodzaje źródeł pokarmowych i typy toksyn? 3. Jakie są cechy kliniczne, w tym niekorzystne skutki? 4. Ile czasu mija od narażenia do początku objawów i do niekorzystnych skutków? 5. Jak długo trwają ogniska?"
+      ],
+      [
+       "Cechy kliniczne botulizmu pokarmowego i przyrannego",
+       "1. Jakie objawy stwierdza się przy przyjęciu do szpitala? 2. Jaki jest okres wylęgania i czas trwania choroby przed przyjęciem? 3. Jakie czynniki związane z pacjentem wiążą się z niewydolnością oddechową i zgonem?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "pl": "We współpracy z Krajowym Stowarzyszeniem Urzędników Zdrowia Hrabstw i Miast CDC zorganizowało w okresie styczeń–maj 2016 r. dwa fora, by zebrać indywidualne opinie ekspertów w dziedzinie botulizmu, kryzysowych standardów opieki i medycyny klinicznej. Jedno forum dotyczyło rozpoznawania i postępowania w botulizmie (10 telekonferencji z 16 ekspertami), drugie – leczenia botulizmu (11 telekonferencji z 21 ekspertami). Ekspertom na każdym forum przedstawiono dane z przeglądów systematycznych i innych, z pojedynczych publikowanych i niepublikowanych badań, dochodzeń CDC oraz odpowiednie piśmiennictwo dotyczące botulizmu, farmakologii, oddychania, neurologii i intensywnej terapii. Eksperci reprezentowali samych siebie i przedstawiali własne opinie w różnych tematach, m.in. patofizjologii botulizmu, chorób zakaźnych, stosowania antytoksyny, medycyny ratunkowej i intensywnej terapii, kryzysowych standardów opieki, badań elektrodiagnostycznych, zdrowia publicznego, położnictwa i ginekologii oraz pediatrii.",
+     "en": "In partnership with the National Association of County and City Health Officials, CDC organized two forums conducted during January–May 2016 to elicit the individual input of experts in botulism, crisis standards of care, and clinical medicine. One forum focused on the diagnosis and management of botulism (10 teleconferences with 16 experts) and the other on the treatment of botulism (11 teleconferences with 21 experts). Data from the systematic and other reviews, individual published and unpublished studies, CDC investigations, and the relevant botulism, pharmacologic, respiratory, neurologic, and critical care literature were presented to the experts in each of the forums. Experts represented themselves and provided their own input on various topics, including botulism pathophysiology, infectious diseases, antitoxin use, emergency and critical care medicine, crisis standards of care, electrodiagnostic testing, public health, obstetrics and gynecology, and pediatrics."
+    },
+    {
+     "t": "p",
+     "pl": "Na podstawie opinii z obu forów CDC przygotowało wstępne zalecenia na dwudniowe warsztaty dotyczące botulizmu w czerwcu 2016 r. Łącznie 72 ekspertów – w tym grupa robocza, komitet sterujący, większość uczestników forów i inni zaproszeni – przedstawiło własne opinie na postawione przez CDC pytania dotyczące rozpoznawania i postępowania w botulizmie. Uczestnikami byli lekarze, którzy leczyli chorych na botulizm, przedstawiciele towarzystw naukowych (np. Amerykańskiego Kolegium Lekarzy Medycyny Ratunkowej), urzędnicy zdrowia publicznego szczebla stanowego i federalnego oraz eksperci w dziedzinie botulizmu. Uczestnicy przedstawiali własne opinie na prośbę CDC przez cały proces. Pracownicy CDC i inni uczestnicy przedstawili dane zebrane w przeglądach systematycznych i na forach oraz wygłosili prezentacje m.in. o kryzysowych standardach opieki, patofizjologii botulizmu, opiece nad chorymi na botulizm w czasie ogniska, kwestiach etycznych w postępowaniu w botulizmie, bezpieczeństwie i skuteczności antytoksyny oraz o grupach szczególnie wrażliwych. Warto zauważyć, że recenzowane piśmiennictwo naukowe dotyczące klinicznych aspektów botulizmu to głównie serie przypadków i opisy przypadków.",
+     "en": "CDC used input from the two forums to generate preliminary recommendations for a 2-day botulism workshop in June 2016. A total of 72 experts, including the technical development group, steering committee, most of the expert forum participants, and other invited participants, provided their own input on targeted questions posed by CDC about the diagnosis and management of botulism. Participants included physicians who have treated patients with botulism, representatives from professional societies (e.g., the American College of Emergency Physicians), state and federal public health officials, and botulism subject matter experts. Participants provided their own input in response to CDC solicitation throughout the process. CDC staff and other participants presented the evidence compiled from the systematic reviews and forums and gave presentations on various topics, including crisis standards of care, pathophysiology of botulism, caring for patients with botulism during an outbreak, ethical considerations in the management of botulism, antitoxin safety and effectiveness, and considerations for vulnerable populations. Of note, the peer-reviewed scientific literature on clinical aspects of botulism consists largely of case series and case reports."
+    },
+    {
+     "t": "p",
+     "pl": "CDC poprosiło uczestników o zgłoszenie ewentualnych konfliktów interesów. Dwoje ekspertów zgłosiło możliwe konflikty. CDC je oceniło i uznało, że nie wykluczają one udziału tych osób. Autorzy wytycznych nie mają interesów finansowych ani innych konkurencyjnych interesów związanych z producentami produktów lub dostawcami usług związanych z botulizmem. Po warsztatach autorzy napisali projekt wytycznych na podstawie przeglądów systematycznych i dyskusji na forach i warsztatach. Projekt zrecenzowali wybrani członkowie grupy roboczej i komitetu sterującego, a następnie przesłano go uczestnikom warsztatów do indywidualnej oceny. Przedstawione zalecenia są syntezą i analizą danych z przeglądów systematycznych przeprowadzonych przez naukowców CDC oraz opinii ekspertów. Wytyczne zostaną zaktualizowane, gdy pojawią się istotne nowe dane dotyczące rozpoznawania, monitorowania i leczenia botulizmu pokarmowego, przyrannego, inhalacyjnego lub jatrogennego.",
+     "en": "CDC asked participants to declare any potential conflict of interest. Two experts reported such potential conflicts. CDC reviewed these potential conflicts of interest and determined that they did not preclude these persons from participating. The authors of the guidelines have no financial interests in or other competing interests with the manufacturers of commercial products or suppliers of commercial services related to botulism. After the workshop, the authors wrote a draft of the guidelines based on the systematic reviews and forum and workshop discussions. The draft was reviewed by selected members of the technical development group and steering committee and then sent to workshop participants for their individual review. The recommendations presented in this report reflect the synthesis and analysis of evidence obtained from systematic reviews conducted by CDC scientists and input from subject matter experts. These guidelines will be updated when substantive new evidence is available regarding the diagnosis, monitoring, and treatment of foodborne, wound, inhalational, or iatrogenic botulism."
+    },
+    {
+     "t": "h3",
+     "pl": "Standardy opieki: konwencjonalny, awaryjny i kryzysowy",
+     "en": "Standards of Care: Conventional, Contingency, and Crisis"
+    },
+    {
+     "t": "p",
+     "pl": "Ostry początek osłabienia nerwowo-mięśniowego w botulizmie, często postępujący do niewydolności oddechowej, zwykle wymaga intensywnej opieki ratunkowej i szpitalnej. Dlatego nagły napływ ciężko chorych na botulizm może przeciążyć możliwości pojedynczego szpitala lub sieci szpitali. Aby przygotować się na potencjalnie katastrofalne zdarzenia, takie jak ogniska botulizmu, Institute of Medicine (National Academies of Medicine) zaleca, by władze stanowe i lokalne (np. zdrowia publicznego i zarządzania kryzysowego), służby ratownictwa medycznego i placówki opieki zdrowotnej przygotowały plany reagowania na katastrofy. Plany te powinny obejmować kryzysowe standardy opieki, by zoptymalizować zdolność przyjęcia zwiększonej liczby chorych i kierować opieką medyczną w czasie katastrofy.",
+     "en": "The acute onset of neuromuscular weakness in patients with botulism, frequently progressing to respiratory failure, typically requires high acuity emergency and inpatient care. Therefore, a sudden influx of severely ill patients with botulism might stress the ability of a single hospital or a hospital network to provide appropriate care. To prepare for potentially catastrophic events such as botulism outbreaks, the Institute of Medicine (National Academies of Medicine) recommends that officials from state and local governments (e.g., public health and emergency management), emergency medical services, and health care organizations establish disaster response plans. These plans should incorporate crisis standards of care to optimize medical surge capacity and guide the process of medical care during a catastrophic event."
+    },
+    {
+     "t": "p",
+     "pl": "Kontinuum zdolności przyjęcia zwiększonej liczby chorych zależy od równowagi między podażą świadczeń a zapotrzebowaniem. Standardy opieki w tym kontinuum dzieli się na konwencjonalne, awaryjne i kryzysowe.",
+     "en": "The medical surge capacity continuum is determined by the balance between health care supply and demand. The standards of care within this continuum are categorized as conventional, contingency, or crisis."
+    },
+    {
+     "t": "p",
+     "pl": "Na podaż świadczeń składają się: miejsce (np. sale lub obszary, w których można leczyć chorych), personel (np. pracownicy medyczni), zaopatrzenie (np. leki i materiały medyczne, takie jak szpatułki) i sprzęt (np. respiratory i kardiomonitory). W warunkach konwencjonalnych (tj. standardowych) korzysta się ze zwykłych miejsc opieki, personelu i zaopatrzenia, co daje zwykły poziom opieki. W warunkach awaryjnych, choć wraz ze wzrostem zapotrzebowania potrzebne są zamienniki miejsc, personelu lub zaopatrzenia, poziom opieki nie ulega pogorszeniu. W warunkach kryzysowych zapotrzebowanie na miejsca, personel lub zaopatrzenie przekracza dostępne zasoby, co wpływa na poziom możliwej opieki. Na przykład w szpitalu działającym w konwencjonalnym standardzie opieki leczenie rosnącej liczby chorych może polegać na dostawianiu łóżek w salach. W standardzie awaryjnym działania mogą obejmować leczenie chorych w miejscach zwykle nieprzeznaczonych do opieki szpitalnej (np. sala wybudzeń i pracownia endoskopii), a w standardzie kryzysowym – w miejscach nigdy nieużywanych do opieki nad chorymi (np. sale wykładowe). W kryzysowym standardzie opieki punkt ciężkości przesuwa się z działań nastawionych na wyniki pojedynczego pacjenta na działania nastawione na wyniki populacji. Kryzysowe standardy opieki w danej placówce powinny obowiązywać jak najkrócej i należy dołożyć wszelkich starań, by pozyskać odpowiednie zasoby lub przenieść chorych do placówek z odpowiednimi zasobami, by można było wrócić do konwencjonalnych standardów.",
+     "en": "Components of the health care supply are space (e.g., rooms or areas in which to care for patients), staff (e.g., health care providers), supplies (e.g., medications and medical supplies such as tongue blades), and equipment (e.g., ventilators and monitors). In the conventional (i.e., standard) care setting, standard clinical care spaces, staff, and supplies are used, resulting in a usual level of patient care. In the contingency care setting, although substitutions of space, staff, or supplies are required as demand increases, the level of patient care is not affected. In the crisis care setting, the demand for space, staff, or supplies exceeds that which is available, affecting the level of patient care that can be provided. For example, in a hospital that is providing a conventional standard of care, managing an increasing number of patients might include adding beds to patient rooms to treat more patients. In contingency standard of care settings, measures might include caring for patients in areas not typically used for inpatient care (e.g., postanesthesia care unit and endoscopy suite), and measures in crisis standard of care settings might include caring for patients in areas that are never used for patient care (e.g., classrooms). In a crisis standard of care setting, the focus transitions from actions that prioritize individual patient outcomes to actions that prioritize population-based outcomes. Implementation of crisis standards of care in a given facility should be as brief as possible, and every effort should be made to either obtain appropriate resources or transfer patients to appropriately resourced facilities so conventional standards of care can be resumed."
+    },
+    {
+     "t": "p",
+     "pl": "Plany reagowania na katastrofy powinny zawierać wskaźniki pozwalające mierzyć lub przewidywać zapotrzebowanie na świadczenia lub zasoby (np. czas oczekiwania na SOR) i progi uruchamiające decyzje o zapewnieniu tych świadczeń lub zasobów. Na przykład czas oczekiwania na SOR dłuższy niż określony może skutkować zwiększeniem obsady. Wskaźniki te mogą wyznaczać przejście ze standardu konwencjonalnego do awaryjnego i z awaryjnego do kryzysowego, a progi opisują, jakie działania należy podjąć w odpowiedzi. Wskaźniki i progi w czasie ogniska botulizmu będą się zapewne różnić między szpitalami. Na przykład w niektórych szpitalach konwencjonalny standard opieki może wystarczać na SOR z pięcioma pacjentami z niewydolnością oddechową w przebiegu możliwego botulizmu, a w innych może być potrzebny standard awaryjny lub kryzysowy. Kryteria swoiste dla zdarzenia, które trzeba wziąć pod uwagę w ognisku botulizmu, to liczba chorych, ciężkość ich stanu (np. chorzy wymagający intubacji i wentylacji mechanicznej) oraz dostępność antytoksyny botulinowej i respiratorów. Niektóre elementy reagowania na ognisko botulizmu – w tym rozpoznawanie, monitorowanie i leczenie – mogą się różnić w zależności od miejsca w kontinuum (standard konwencjonalny, awaryjny i kryzysowy) (tabela 2).",
+     "en": "Disaster response plans should incorporate indicators to measure or predict demand for health care services or resources (e.g., emergency department wait time) and triggers that guide decisions about delivering those health care services or resources. For example, an emergency department wait time of greater than a specified period might result in increased staffing. These indicators can mark the transition from conventional to contingency and from contingency to crisis, and the triggers describe which actions should be taken in response to the indicators. Indicators and triggers during a botulism outbreak likely will vary across hospitals. For example, in some hospitals, a conventional standard of care might be appropriate in the emergency department that has five patients in respiratory distress with possible botulism; however, a contingency or crisis standard of care might be needed for other hospitals. Event-specific criteria that might need to be considered in a botulism outbreak include the number of patients affected, the severity of their illness (e.g., patients requiring intubation and mechanical ventilation), and availability of botulinum antitoxin and mechanical ventilators. Certain aspects of a botulism outbreak response, including diagnosis, monitoring, and treatment, might vary across the medical surge capacity continuum (conventional, contingency, and crisis standards of care) (Table 2)."
+    },
+    {
+     "t": "table",
+     "cap": "Tabela 2. Konwencjonalny, awaryjny i kryzysowy standard opieki w rozpoznawaniu, monitorowaniu i leczeniu botulizmu",
+     "head": [
+      "",
+      "Konwencjonalny",
+      "Awaryjny",
+      "Kryzysowy"
+     ],
+     "rows": [
+      [
+       "Definicja",
+       "Zwykły standard opieki; miejsca, personel, zaopatrzenie i sprzęt są dostępne.",
+       "Opieka taka jak w warunkach konwencjonalnych, ale może wymagać innych metod, leków lub miejsc; wpływ na zwykły standard opieki jest minimalny.",
+       "Krytyczne miejsca, personel, zaopatrzenie lub sprzęt są ograniczone, co wpływa na zwykły standard opieki i wymaga ustalania priorytetów. Opieki można nie rozpocząć lub ją wycofać, by przydzielić zasoby osobom z największą szansą przeżycia lub korzyści. • Ponieważ rokowanie w botulizmie przy właściwym wsparciu oddechowym, zabezpieczeniu dróg oddechowych i wentylacji jest doskonałe, w miarę możliwości należy próbować przenieść chorego do placówki z odpowiednimi zasobami."
+      ],
+      [
+       "Szpitale",
+       "Korzysta się ze zwykłych miejsc opieki. • Lekarze i inni samodzielni pracownicy medyczni rozpoznają botulizm na podstawie wywiadu, badania i badań laboratoryjnych. • Przy podejrzeniu botulizmu natychmiast skonsultuj się ze służbami zdrowia publicznego i zamów antytoksynę. • Segregacja według ciężkości choroby i stanu oddechowego. • Przyjmij wszystkich chorych z podejrzeniem botulizmu na oddział zapewniający ścisłe monitorowanie neurologiczne i oddechowe. • Jeśli antytoksyna jest dostępna, a chorego trzeba przenieść do szpitala o wyższym poziomie referencyjności, rozważ podanie antytoksyny przed transportem i zapewnij powtarzane monitorowanie w czasie transportu. • Przeprowadź pełną diagnostykę, w tym badanie neurologiczne, obrazowanie mózgu, nakłucie lędźwiowe, elektromiografię i badanie przewodnictwa nerwowego – w razie potrzeby. • Prowadź powtarzane monitorowanie z pełnym badaniem neurologicznym (nerwy czaszkowe, siła kończyn, stan oddechowy) przed podaniem antytoksyny i po nim. • Obserwuj działania niepożądane (np. anafilaksję) w trakcie i po podaniu antytoksyny.",
+       "Wdraża się plany zwiększenia zdolności intensywnej terapii; korzysta się z obszarów pomocniczych (np. sal zabiegowych). • Lekarze i inni samodzielni pracownicy medyczni rozpoznają botulizm na podstawie wywiadu, badania i badań laboratoryjnych. • Przy podejrzeniu botulizmu natychmiast skonsultuj się ze służbami zdrowia publicznego i zamów antytoksynę. • Segregacja według ciężkości choroby i stanu oddechowego. • Przyjmij chorych z podejrzeniem botulizmu wymagających hospitalizacji (np. z objawami oddechowymi lub trudnościami w połykaniu). • Jeśli antytoksyna jest dostępna, a chorego trzeba przenieść do szpitala o wyższym poziomie referencyjności, rozważ podanie antytoksyny przed transportem i zapewnij powtarzane monitorowanie w czasie transportu. • Przeprowadź węższą diagnostykę i ocenę z użyciem narzędzia kryteriów klinicznych wczesnego rozpoznania botulizmu. • Prowadź powtarzane monitorowanie narzędziem kryteriów klinicznych wczesnego rozpoznania botulizmu, by wykryć postęp choroby. • Obserwuj działania niepożądane (np. anafilaksję) w trakcie i po podaniu antytoksyny.",
+       "Wdraża się maksymalny plan zwiększenia zdolności intensywnej terapii; korzysta się ze wszystkich dostępnych obszarów (np. sal zabiegowych). • Cały personel medyczny (np. lekarze i pielęgniarki) rozpoznaje botulizm narzędziem kryteriów klinicznych wczesnego rozpoznania botulizmu. • Przy podejrzeniu botulizmu natychmiast skonsultuj się ze służbami zdrowia publicznego i zamów antytoksynę. • Segregacja według ciężkości choroby i stanu oddechowego. • Przyjmuj chorych z podejrzeniem botulizmu wymagających hospitalizacji zależnie od bieżących możliwości (np. z objawami oddechowymi lub trudnościami w połykaniu). • Jeśli antytoksyna jest dostępna, a chorego trzeba przenieść do szpitala o wyższym poziomie referencyjności, rozważ podanie antytoksyny przed transportem i zapewnij powtarzane monitorowanie w czasie transportu. • Chorych niewymagających hospitalizacji: stabilnych, umiarkowanie chorych kieruj do alternatywnych miejsc opieki, a stabilnych, łagodnie chorych wysyłaj do domu (zapewnij kontakt telefoniczny ze służbami zdrowia publicznego i daj listę objawów do samoobserwacji). • Dalej ograniczaj diagnostykę zależnie od dostępnych zasobów (np. ogranicz nakłucia lędźwiowe, badania elektrodiagnostyczne i neuroobrazowanie). • U chorych niewymagających intubacji prowadź powtarzane monitorowanie skupione na postępie choroby, zdolności połykania i stanie oddechowym. • Obserwuj działania niepożądane (np. anafilaksję) w trakcie i po podaniu antytoksyny."
+      ],
+      [
+       "Placówki medyczne niebędące szpitalami",
+       "Kieruj chorych z podejrzeniem botulizmu do szpitala.",
+       "Kieruj chorych z podejrzeniem botulizmu do szpitala. • Osoby narażone bez objawów botulizmu rozważ obserwować na miejscu lub poproś o samoobserwację w domu i zgłoszenie się do szpitala, gdy pojawią się objawy. • Osoby bez objawów z nieznanym narażeniem wypisz do domu z zaleceniem samoobserwacji.",
+       "Kieruj ciężko chorych z podejrzeniem botulizmu do szpitala. • Łagodnie chorych niewymagających hospitalizacji wysyłaj do domu z zaleceniem samoobserwacji i kontrolą telefoniczną. • Rozważ lokalnie zorganizowane alternatywne miejsca opieki (np. federalne stacje medyczne) jako odciążenie i opiekę w okresie zdrowienia, uzupełniające szpitale. • Zaniepokojone osoby bez objawów z nieznanym narażeniem wypisz do domu z zaleceniem samoobserwacji."
+      ],
+      [
+       "Leczenie antytoksyną",
+       "Rozważ leczenie antytoksyną każdego chorego z podejrzeniem botulizmu. • Chorzy z łagodnymi objawami, u których wiarygodnie stwierdzono brak postępu porażeń w czasie obserwacji, mogą nie wymagać leczenia.",
+       "Priorytetowo lecz chorych z cechami najsilniej przemawiającymi za botulizmem. • Stosuj antytoksynę w celu zapobieżenia niewydolności oddechowej wymagającej wentylacji mechanicznej; pierwszeństwo mają chorzy z postępującymi porażeniami, którzy prawdopodobnie nie będą wymagać intubacji przed podaniem antytoksyny.",
+       "Priorytetowo lecz chorych z cechami najsilniej przemawiającymi za botulizmem. • Stosuj antytoksynę w celu zapobieżenia niewydolności oddechowej wymagającej wentylacji mechanicznej; pierwszeństwo mają chorzy z postępującymi porażeniami, którzy prawdopodobnie nie będą wymagać intubacji przed podaniem antytoksyny."
+      ]
+     ],
+     "note": "Źródła: Institute of Medicine. Crisis standards of care: a systems framework for catastrophic disaster response. Washington, DC: The National Academies Press; 2012; oraz Hick JL, Barbera JA, Kelen GD. Refining surge capacity: conventional, contingency, and crisis capacity. Disaster Med Public Health Prep 2009;3(Suppl 2):S59–67."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Rozpoznanie botulizmu",
+   "en": "Diagnosis of Botulism"
+  },
+  {
+   "t": "p",
+   "pl": "Każdy z kolejnych rozdziałów zaczyna się od podsumowania danych. Po danych podano zalecenia CDC dotyczące rozpoznawania, monitorowania i leczenia podejrzewanego botulizmu oraz (w niektórych rozdziałach) najważniejsze wskazówki dla klinicystów. Podsumowanie zaleceń i wskazówek zawiera ponadto ramka uzupełniająca (Supplementary Box; https://stacks.cdc.gov/view/cdc/105129).",
+   "en": "Each of the following sections begins with a summary of evidence. Following the evidence are the CDC recommendations for diagnosing, monitoring, and treating suspected botulism as well as (in certain sections) key points for clinicians. In addition, a summary of the recommendations and key points is provided (Supplementary Box; https://stacks.cdc.gov/view/cdc/105129)."
+  },
+  {
+   "t": "p",
+   "pl": "Botulizm daje zwykle charakterystyczny zespół **porażeń nerwów czaszkowych**, po których może wystąpić **obustronne, symetryczne, zstępujące porażenie wiotkie**, obejmujące mięśnie proksymalne kończyn przed dystalnymi, które może postępować do niewydolności oddechowej i zgonu. Zasięg i nasilenie porażeń są proporcjonalne do dawki toksyny. Chorzy na botulizm są opisywani jako przytomni i zorientowani, choć opadanie powiek, porażenie mięśni gałek ocznych, zmiana głosu z powodu porażenia strun głosowych i zaburzenia chodu z powodu porażenia mięśni szkieletowych mogą zostać wzięte za objawy zatrucia lekami lub alkoholem albo zaburzenia świadomości innego pochodzenia; chorzy rzadko mają zaburzenia czucia i rzadko zgłaszają ból. Mimo to rozpoznanie botulizmu jest często opóźnione, a nawet przeoczone.",
+   "en": "Botulism typically produces a distinctive syndrome of cranial nerve palsies that can be followed by bilateral, symmetric, descending flaccid paralysis, affecting proximal before distal limb musculature, that might progress to respiratory failure and death. The extent and severity of paralysis is proportional to the dose of toxin. Patients with botulism are described as alert and oriented, although ptosis, ocular muscle paralysis, voice changes from vocal cord paralysis, and gait disturbance from skeletal muscle paralysis can be mistaken as manifestations of drug or alcohol intoxication or mental status changes of other origin; patients rarely have sensory deficits and rarely report pain. However, the diagnosis of botulism is frequently delayed or even missed."
+  },
+  {
+   "t": "h3",
+   "pl": "Trudności w rozpoznaniu botulizmu",
+   "en": "Challenges in the Diagnosis of Botulism"
+  },
+  {
+   "t": "p",
+   "pl": "Choć postęp porażeń w botulizmie opisuje się jako wyjątkowy i rozpoznawalny, w praktyce przy pierwszym kontakcie z lekarzem zarówno objawy neurologiczne, jak i kolejność ich narastania bywają błędnie interpretowane. Przyczyny początkowego nierozpoznania botulizmu w przypadkach później potwierdzonych najowocniej badano w ogniskach, w których przypadki początkowo błędnie rozpoznane zostały ostatecznie wykryte przez osoby prowadzące dochodzenie epidemiologiczne. Dochodzenia w ogniskach, w których część przypadków botulizmu wykryto dopiero po wypisaniu chorych z innym rozpoznaniem, pokazują możliwość opóźnionych lub przeoczonych rozpoznań (CDC, dane niepublikowane, 2016). Kluczowe początkowe decyzje o leczeniu i postępowaniu u chorych z podejrzeniem botulizmu trzeba podejmować na podstawie objawów klinicznych. Antytoksynę botulinową, jedyne swoiste leczenie botulizmu, należy podać jak najszybciej. Potwierdzenie laboratoryjne może trwać kilka dni, a **opóźnianie podania antytoksyny** choremu z dużym lub średnim prawdopodobieństwem botulizmu w oczekiwaniu na wyniki **może pogorszyć jego rokowanie**. Trudności diagnostyczne wynikające ze zmienności objawów botulizmu uwidoczniło opóźnione rozpoznanie dużego ogniska botulizmu pokarmowego, w którym część chorych początkowo rozpoznano jako miastenię, udar lub zaburzenia psychiczne. Większość chorych miała podobno klasyczne objawy botulizmu. W najnowszych przeglądach piśmiennictwa i klasycznej serii przypadków botulizm najczęściej mylono z **miastenią** i **zespołem Guillaina-Barrégo**. W różnicowaniu pojedynczych przypadków uwzględniano wiele częstych i rzadkich przyczyn (np. udar mózgu, zespół Lamberta-Eatona, zapalenie opon mózgowo-rdzeniowych, zapalenie mózgu i porażenie kleszczowe). W przeglądzie 332 chorych z możliwym botulizmem, w sprawie których CDC udzielało konsultacji w latach 1980–2016, lekarz prowadzący podał inne możliwe rozpoznania w 274 przypadkach (83%); lekarze wymieniali od zera do sześciu chorób innych niż botulizm jako możliwe rozpoznania w chwili pilnej konsultacji. Najczęstszymi rozpoznaniami różnicowymi były zespół Guillaina-Barrégo (99 przypadków) i miastenia (76 przypadków). Spośród 160 przypadków botulizmu z lat 2009–2015 lekarze konsultujący się z serwisem konsultacyjnym CDC wymieniali botulizm na pierwszym miejscu w 90% (144) przypadków, na drugim w 6% (10), na trzecim w 3% (pięć) i na czwartym w < 1% (jeden).",
+   "en": "Although the progression of paralysis in patients with botulism is described as unique and recognizable, in practice, when a patient is first seen by the health care provider, the neurologic symptoms and the sequence of progression both are sometimes misdiagnosed. The reasons for initial failure to diagnose botulism in subsequently confirmed cases has been investigated most productively in outbreaks, in which cases initially misdiagnosed were eventually identified by outbreak investigators. Outbreak investigations in which some botulism cases were only identified after the patients had been discharged with alternative diagnoses highlight the potential for delayed or missed diagnoses (CDC, unpublished data, 2016). The critical initial treatment and management decisions for patients with suspected botulism must be made based on clinical findings. Botulinum antitoxin, the only specific therapy for botulism, should be administered as quickly as possible. Laboratory confirmation can take several days, and delaying administration of antitoxin to a patient with a high or medium likelihood of botulism while awaiting laboratory results can worsen the patient’s outcome. The diagnostic challenges resulting from the variations in the spectrum of signs and symptoms of botulism were highlighted in the delayed recognition of a large foodborne botulism outbreak, in which some patients initially received diagnoses of myasthenia gravis, stroke, or psychiatric disorders. Most of the affected patients were reported to have had the classic signs and symptoms of botulism. In recent literature reviews and a classical case series, botulism was most commonly misdiagnosed as myasthenia gravis and Guillain-Barré syndrome. A wide variety of common and unusual etiologies have been included in differential diagnoses of individual cases (e.g., cerebrovascular accident, Lambert-Eaton syndrome, meningitis, encephalitis, and tick paralysis). In a review of 332 patients with possible botulism for which CDC consulted during 1980–2016, the treating physician provided alternate diagnostic considerations for 274 cases (83%); for these, treating physicians reported a range of zero to six illnesses other than botulism as possible diagnoses at the time of emergency public health consultation. The most common differential diagnoses were Guillain-Barré syndrome (99 cases) and myasthenia gravis (76 cases). For 160 botulism cases that occurred during 2009–2015, treating physicians who consulted with the CDC botulism clinical consultation service listed botulism first for 90% (144) of cases, second for 6% (10), third for 3% (five), and fourth for <1% (one)."
+  },
+  {
+   "t": "p",
+   "pl": "U dzieci i młodzieży rozpoznanie różnicowe podano w 79 (22%) przypadkach; najczęściej wymieniano miastenię (22 przypadki; 28%), zatrucia (20 przypadków; 25%), zespół Guillaina-Barrégo (11 przypadków; 14%) i poliomyelitis (dziewięć przypadków; 11%). Błędne rozpoznanie botulizmu, także w ogniskach, może wynikać z tego, że botulizm jest znacznie rzadszy niż inne choroby o podobnych objawach, takie jak miastenia i zespół Guillaina-Barrégo. Ponadto brak dokładnego badania neurologicznego i niewykrycie typowych objawów neurologicznych może zmniejszać szansę, że lekarz pomyśli o botulizmie. Trudności diagnostyczne mogą też tłumaczyć nietypowe objawy lub przebieg, choć opisywane rzadko – np. asymetria deficytów.",
+   "en": "In children and adolescents, a differential diagnosis was reported in 79 (22%) cases; the most commonly listed alternate diagnoses were myasthenia gravis (22 cases; 28%), poisonings and intoxications (20 cases; 25%), Guillain-Barré syndrome (11 cases; 14%), and poliomyelitis (nine cases; 11%). Misdiagnosis of botulism, including in outbreak settings, might occur because botulism is much less common than other diseases with similar signs and symptoms, such as myasthenia gravis and Guillain-Barré syndrome. In addition, failure to perform a thorough neurologic examination and identify the typical neurologic findings might decrease the likelihood of considering botulism. Although rarely reported, atypical findings or progression, such as reported asymmetry of deficits, might explain diagnostic difficulties."
+  },
+  {
+   "t": "h3",
+   "pl": "Objawy podmiotowe i przedmiotowe",
+   "en": "Signs and Symptoms"
+  },
+  {
+   "t": "p",
+   "pl": "W przeglądach i analizach przeprowadzonych przy zbieraniu danych do tych wytycznych najczęściej zgłaszanymi objawami podmiotowymi u chorych na botulizm były: zaburzenia połykania (dysfagia); niewyraźne widzenie; bełkotliwa mowa, trudności w mówieniu i chrypka; objawy żołądkowo-jelitowe; suchość w ustach; duszność i podwójne widzenie. Najczęstszymi objawami przedmiotowymi były zstępujące porażenie, opadanie powiek i porażenie mięśni gałek ocznych (oftalmoplegia).",
+   "en": "In reviews and analyses conducted while gathering evidence for these guidelines, the most commonly reported symptoms among patients with botulism were dysphagia; blurred vision; slurred speech, difficulty speaking, and hoarse voice; gastrointestinal symptoms; dry mouth; shortness of breath; and diplopia. The most common signs were descending paralysis, ptosis, and ophthalmoplegia."
+  },
+  {
+   "t": "p",
+   "pl": "Objawy botulizmu narastają w ciągu kilku godzin do kilku dni. Początkowo mogą wystąpić subiektywne niewielkie zaburzenia widzenia lub (w botulizmie pokarmowym) dyskomfort w jamie brzusznej, potem postępujące porażenia nerwów czaszkowych, po których może nastąpić zstępujące, wiotkie, obustronne porażenie. U różnych chorych maksymalny zasięg objawów neurologicznych może sięgać od samego opadania powiek lub niewielkich objawów ze strony nerwów czaszkowych po zstępujące, obustronne porażenie wiotkie obejmujące mięśnie unerwione przez nerwy czaszkowe, mięśnie oddechowe, kończyn i osiowe. Wczesne objawy żołądkowo-jelitowe (np. nudności i wymioty) są częstsze w botulizmie pokarmowym niż w innych postaciach. Na przykład wymioty zgłaszało 172 (50%) chorych z botulizmem pokarmowym wobec trzech (5%) z botulizmem przyrannym. Nie wiadomo, czy objawy żołądkowo-jelitowe wywołuje neurotoksyna botulinowa, inne produkty laseczek czy niezwiązane z laseczkami substancje pochodzące z psucia się żywności. Nie wiadomo, czy botulizm pokarmowy po celowym skażeniu żywności oczyszczoną toksyną botulinową dawałby objawy żołądkowo-jelitowe. U dzieci często zgłasza się zaparcie jako wczesny objaw. Niemowlęta i małe dzieci mogą nie umieć opisać objawów takich jak podwójne widzenie; u dzieci częściej odnotowywano objawy przedmiotowe niż podmiotowe. Terminologia opisu objawów neurologicznych botulizmu u niemowląt różni się od stosowanej u dzieci i młodzieży; na przykład w jednej analizie hipotonię, słaby płacz i słabe ssanie opisano u trojga niemowląt z botulizmem pokarmowym, ale nie u innych dzieci.",
+   "en": "Signs and symptoms of botulism evolve over a period of hours to a few days. Initially, subjective symptoms of minor visual changes or (in patients with foodborne botulism) abdominal discomfort might occur, followed by progressive cranial palsies, which might then be followed by descending flaccid bilateral paralysis. In different patients, the maximum extent of neurologic signs might range from only ptosis or mild cranial nerve findings to descending bilateral flaccid paralysis, encompassing cranial nerve–innervated respiratory, extremity, and axial muscles. Early gastrointestinal symptoms (e.g., nausea and vomiting) are more common among persons with foodborne botulism than with other types of botulism. For example, vomiting was reported by 172 (50%) patients with foodborne botulism compared with three (5%) with wound botulism. Whether gastrointestinal signs and symptoms are caused by botulinum neurotoxin, other clostridial products, or nonclostridial substances related to food spoilage is unknown. Whether foodborne botulism from intentional contamination of food with purified botulinum toxin would cause gastrointestinal signs and symptoms is unknown. Constipation is often reported as an early symptom among children. Infants and young children might not be able to describe symptoms such as double vision; signs were more commonly reported than symptoms among children. The terminology used to describe the neurologic manifestations of botulism in infants differs from that used for children and adolescents; for example, in one analysis, hypotonia, weak cry, and poor feeding were reported among the three infants with foodborne botulism but not in other children."
+  },
+  {
+   "t": "p",
+   "pl": "Botulizm opisuje się zwykle jako dający symetryczne deficyty neurologiczne, co jest zgodne z mechanizmem choroby (rozprowadzeniem toksyny przez krążenie do złączy nerwowo-mięśniowych). Niektóre szczegółowe opisy przypadków przedstawiają chorych z asymetrycznymi deficytami. Większe serie przypadków podawały asymetrię lub jednostronne deficyty u 6%–15% chorych. Dane te trudno interpretować, bo wiele serii przypadków przedstawia wyniki wyciągów z dokumentacji medycznej; dane w dokumentacji mogą być niepełne, a zapisują je zwykle różni lekarze o różnym doświadczeniu i nawykach dokumentowania. W botulizmie spodziewane są źrenice niereagujące na światło, ale w dużej serii potwierdzonych przypadków (tj. z dodatnią próbką albo z epidemiologicznym związkiem klinicznie zgodnego przypadku z przypadkiem z dodatnią próbką) opisano je tylko u 25%. Choć rzadko, opisywano też objawy takie jak gorączka, porażenie niezstępujące i zaburzenia świadomości. Botulizm zwykle obejmuje mięśnie proksymalne przed dystalnymi, ale opisywano też równą siłę mięśni albo nawet mięśnie dystalne słabsze od proksymalnych. Przyczyną tych rzadkich doniesień może być niewłaściwie przeprowadzone lub udokumentowane badanie neurologiczne, wcześniejszy ogniskowy deficyt, współistniejący proces, np. zakażenie, albo rzadkie odstępstwo od klasycznego zespołu.",
+   "en": "Botulism is typically described as producing symmetric neurologic deficits, and the pathophysiological mechanism of the disease (i.e., circulatory distribution of the toxin to neuromuscular junctions) is consistent with this description. Certain detailed case studies describe individual patients with asymmetric neurologic deficits. Larger case series have reported asymmetry or unilateral neurologic deficits in the range of 6%–15% of patients. These data are difficult to interpret because many case series present the findings from clinical chart abstractions; data in charts might be missing or incomplete and are typically reported by multiple providers with varying levels of expertise and charting habits. Unreactive pupils are expected in patients with botulism but were reported in only 25% in a large series of confirmed cases (i.e., cases with a positive specimen or epidemiologic association of a clinically compatible case with a case with a positive specimen). Although rare, symptoms such as fever, nondescending paralysis, and altered mental status have been reported. Botulism typically affects proximal before distal muscles; however, equal muscle strengths or even distal muscles weaker than proximal have been reported. The reasons for these rarely reported findings might include an inadequately performed or recorded neurologic examination, a preexisting focal deficit, coincident processes such as infection, or a rare variance from the classical syndrome."
+  },
+  {
+   "t": "p",
+   "pl": "Niewydolność oddechową bez poprzedzających deficytów neurologicznych jako pierwszy objaw opisywano rzadko. Taki obraz jest wysoce nieprawdopodobny i zapewne wynika z niemożności przeprowadzenia na czas dokładnego badania neurologicznego, które ujawniłoby porażenia nerwów czaszkowych poprzedzające niewydolność gardła i porażenie mięśni oddechowych.",
+   "en": "Respiratory failure without preceding neurologic deficits has rarely been reported as the presenting symptom. Such a presentation is highly improbable and likely represents an inability to perform a timely, thorough neurologic examination, which would have revealed the cranial nerve palsies that precede pharyngeal compromise and respiratory muscle paralysis."
+  },
+  {
+   "t": "p",
+   "pl": "W serii 72 chorych ze sporadycznymi (tj. pojedynczymi) przypadkami botulizmu większość miała główną dolegliwość obejmującą objawy klasycznych deficytów neurologicznych botulizmu (tj. bełkotliwa mowa, osłabienie i trudności w połykaniu). Część głównych objawów mniej jednak wskazywała na botulizm (np. tylko objawy żołądkowo-jelitowe, ból pleców i trudności z chodzeniem przy balkoniku, zaburzenia świadomości oraz drętwienie warg i języka) (CDC, dane niepublikowane, 2016). Chorzy, których główne objawy nie odpowiadały klasycznym deficytom neurologicznym botulizmu, częściej mieli opóźnione rozpoznanie (CDC, dane niepublikowane, 2016).",
+   "en": "In a series of 72 patients with sporadic (i.e., single) cases of botulism, most had a chief complaint that included symptoms reflecting the classical neurologic deficits of botulism (i.e., slurred speech, weakness, and difficulty swallowing). However, some of the primary signs and symptoms were less indicative of botulism (e.g., gastrointestinal symptoms only, back pain and difficulty using a walker, altered consciousness, and lip and tongue numbness) (CDC, unpublished data, 2016). Patients whose primary signs and symptoms did not reflect classical neurologic deficits of botulism were more likely to have a delayed diagnosis of botulism (CDC, unpublished data, 2016)."
+  },
+  {
+   "t": "h3",
+   "pl": "Najważniejsze wskazówki dla klinicystów",
+   "en": "Key Points for Clinicians"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Pamiętaj o szerokim spektrum objawów botulizmu – od ograniczonych porażeń nerwów czaszkowych (np. opadanie powiek) po niewydolność oddechową i całkowite porażenie kończyn.",
+    "Pamiętaj, że układ oddechowy może być zagrożony już na początku choroby, gdy mięśnie oddechowe (np. przepona) nie są jeszcze zajęte, ale górne drogi oddechowe są niewydolne z powodu niedowładu mięśni unerwionych przez nerwy czaszkowe – co prowadzi do zapadania się gardła lub zalegania wydzieliny."
+   ],
+   "en": [
+    "Be aware of the spectrum of signs and symptoms of botulism, ranging from limited cranial nerve palsies (e.g., ptosis) to respiratory failure and complete extremity paralysis",
+    "Be aware that the respiratory system might be compromised early in the illness, when respiratory muscles (e.g., diaphragm) are unaffected but the upper airway is compromised from paresis of cranial nerve muscles, resulting in pharyngeal collapse or pooling of secretions"
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Zalecenia",
+   "en": "Recommendations"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Bierz pod uwagę botulizm, gdy podejrzewasz miastenię lub zespół Guillaina-Barrégo, oraz u chorego z niewyjaśnionymi symetrycznymi porażeniami nerwów czaszkowych – z niedowładem innych mięśni lub bez niego.",
+    "Przeprowadzaj dokładne, powtarzane badania neurologiczne, by wykryć deficyty neurologiczne botulizmu i ich postęp.",
+    "W razie podejrzenia botulizmu natychmiast skontaktuj się z dyżurem lokalnego lub stanowego wydziału zdrowia, by zorganizować pilną konsultację eksperta, a gdy wskazane – zamówić antytoksynę botulinową z CDC."
+   ],
+   "en": [
+    "Consider botulism when myasthenia gravis or Guillain-Barré syndrome are suspected and in a patient with unexplained symmetric cranial nerve palsies, with or without paresis of other muscles",
+    "Conduct thorough, serial neurologic examinations to detect the neurologic deficits of botulism and their progression",
+    "If botulism is suspected, immediately contact the local or state health department’s emergency on-call staff to arrange an emergency expert clinical consultation and, when indicated, request botulinum antitoxin from CDC"
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Toksyna hamuje uwalnianie acetylocholiny z zakończeń presynaptycznych (złącze nerwowo-mięśniowe, zakończenia przywspółczulne); powrót sprawności – tygodnie do miesięcy (nowe zakończenia).",
+  "Chorują ludzie po toksynach A, B, E i rzadziej F; typ A najcięższy, B łagodniejszy, E – ryby i owoce morza, często z objawami żołądkowo-jelitowymi, F – szybki przebieg, ale szybszy powrót.",
+  "Kiełkowanie przetrwalników: warunki beztlenowe, pH > 4,5, mało soli i cukru, 3–37°C – czyli np. źle przygotowane domowe konserwy.",
+  "Obraz: porażenia nerwów czaszkowych → obustronne, symetryczne, zstępujące porażenie wiotkie (proksymalne przed dystalnymi) → niewydolność oddechowa; chory przytomny, bez zaburzeń czucia.",
+  "Najczęstsze objawy: dysfagia, niewyraźne widzenie, zaburzenia mowy/chrypka, objawy żołądkowo-jelitowe, suchość w ustach, duszność, podwójne widzenie; przedmiotowo – porażenie zstępujące, opadanie powiek, oftalmoplegia.",
+  "Mylony z miastenią, zespołem Guillaina-Barrégo, udarem, zatruciem; źrenice niereagujące tylko u ok. 25% potwierdzonych przypadków."
+ ],
+ "practice": [
+  "Pomyśl o botulizmie u każdego chorego z niewyjaśnionymi, symetrycznymi porażeniami nerwów czaszkowych – i zawsze, gdy rozważasz miastenię lub zespół Guillaina-Barrégo.",
+  "Pytaj o domowe konserwy, słoiki, wędliny, ryby, inne osoby z podobnymi objawami i narkotyki w iniekcji.",
+  "Badaj neurologicznie wielokrotnie – postęp porażenia to kluczowa informacja.",
+  "Przy podejrzeniu – od razu zgłoś do sanepidu i organizuj antytoksynę; nie czekaj na wynik badań."
+ ],
+ "safety": [
+  "Górne drogi oddechowe mogą zawieść wcześnie (porażenie mięśni gardła, zaleganie wydzieliny), zanim osłabnie przepona.",
+  "Chory porażony i „bez mimiki” jest zwykle w pełni przytomny – mów do niego i wyjaśniaj procedury.",
+  "Gorączka i zaburzenia świadomości przemawiają przeciw botulizmowi – szukaj innej przyczyny lub powikłania."
+ ],
+ "quiz": [
+  {
+   "q": "Który mechanizm odpowiada za porażenie w botulizmie?",
+   "options": [
+    "Blokowanie postsynaptycznych receptorów nikotynowych płytki",
+    "Hamowanie uwalniania acetylocholiny z zakończenia presynaptycznego",
+    "Hamowanie acetylocholinesterazy w szczelinie synaptycznej",
+    "Hamowanie uwalniania glicyny w rdzeniu kręgowym"
+   ],
+   "correct": 1,
+   "explain": "Toksyna rozszczepia białka potrzebne do uwolnienia acetylocholiny z presynaptycznego zakończenia neuronu ruchowego. Blokada receptorów postsynaptycznych to miastenia, hamowanie esterazy – zatrucie fosforoorganiczne, a hamowanie uwalniania glicyny – tężec."
+  },
+  {
+   "q": "Który serotyp toksyny botulinowej daje najcięższy przebieg z największym odsetkiem chorych wentylowanych mechanicznie?",
+   "options": [
+    "Typ B",
+    "Typ E",
+    "Typ A",
+    "Typ F"
+   ],
+   "correct": 2,
+   "explain": "Według wytycznych typ A daje najcięższy zespół; typ B jest zwykle łagodniejszy, typ E wiąże się z rybami i owocami morza, a typ F, choć szybko postępuje, ma wcześniejszy powrót do zdrowia."
+  },
+  {
+   "q": "Jaki obraz porażenia jest typowy dla botulizmu?",
+   "options": [
+    "Wstępujące, symetryczne porażenie z arefleksją od stóp",
+    "Asymetryczne porażenie kończyn z zaburzeniami czucia",
+    "Męczliwość narastająca w ciągu dnia z zachowanymi źrenicami",
+    "Porażenia nerwów czaszkowych, potem zstępujące porażenie wiotkie"
+   ],
+   "correct": 3,
+   "explain": "Botulizm zaczyna się od porażeń nerwów czaszkowych, po których może nastąpić obustronne, symetryczne, zstępujące porażenie wiotkie (proksymalne przed dystalnymi). Porażenie wstępujące sugeruje zespół Guillaina-Barrégo."
+  },
+  {
+   "q": "W jakich warunkach przetrwalniki _C. botulinum_ kiełkują i wytwarzają toksynę?",
+   "options": [
+    "Beztlenowo, pH > 4,5, mało soli i cukru, 3–37°C",
+    "Tlenowo, pH < 4,5, dużo soli, 3–37°C",
+    "Beztlenowo, pH < 4,5, dużo cukru, 40–60°C",
+    "Tlenowo, pH > 4,5, mało soli, powyżej 60°C"
+   ],
+   "correct": 0,
+   "explain": "Toksyna powstaje przy rzadkim zbiegu okoliczności: brak tlenu, mała kwasowość (pH > 4,5), mało soli i cukru oraz temperatura 37°F–99°F (3°C–37°C) – dlatego groźne są źle przygotowane domowe konserwy o niskiej kwasowości."
+  },
+  {
+   "q": "U jakiego odsetka chorych z potwierdzonym botulizmem w dużej serii opisano źrenice niereagujące na światło?",
+   "options": [
+    "Ok. 5%",
+    "Ok. 50%",
+    "Ok. 75%",
+    "Ok. 25%"
+   ],
+   "correct": 3,
+   "explain": "Choć źrenice niereagujące na światło są „podręcznikowe”, w dużej serii potwierdzonych przypadków stwierdzono je tylko u 25% chorych – ich brak nie wyklucza botulizmu."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Mechanizm działania toksyny botulinowej",
+   "back": "Wiązanie z neuronem → endocytoza → rozszczepienie białek uwalniania → brak uwolnienia acetylocholiny z zakończenia presynaptycznego → porażenie wiotkie."
+  },
+  {
+   "front": "Serotypy botulizmu u ludzi",
+   "back": "A (najcięższy), B (łagodniejszy), E (ryby, owoce morza, objawy GI), rzadko F (szybki postęp, szybszy powrót)."
+  },
+  {
+   "front": "Warunki wytwarzania toksyny",
+   "back": "Beztlenowo, pH > 4,5, mało soli i cukru, 3–37°C (np. domowe konserwy)."
+  },
+  {
+   "front": "Klasyczny obraz botulizmu",
+   "back": "Porażenia nerwów czaszkowych → obustronne, symetryczne, zstępujące porażenie wiotkie; przytomny, bez zaburzeń czucia, bez gorączki."
+  },
+  {
+   "front": "Najczęstsze objawy botulizmu",
+   "back": "Dysfagia, niewyraźne/podwójne widzenie, zaburzenia mowy, chrypka, suchość w ustach, duszność, opadanie powiek, oftalmoplegia."
+  },
+  {
+   "front": "Z czym najczęściej mylony jest botulizm?",
+   "back": "Miastenia, zespół Guillaina-Barrégo, udar, zatrucie lekami/alkoholem, zaburzenia psychiczne."
+  },
+  {
+   "front": "Dawka śmiertelna toksyny typu A (70 kg)",
+   "back": "Szacunkowo ok. 70 μg doustnie i 0,80–0,90 μg wziewnie."
+  }
+ ],
+ "gloss": {
+  "BAT": "Heptawalentna (A–G) końska antytoksyna botulinowa (ang. botulism antitoxin heptavalent) – w USA z rezerw CDC.",
+  "BoNT": "Neurotoksyna botulinowa (ang. botulinum neurotoxin).",
+  "EMG": "Elektromiografia.",
+  "RNS": "Powtarzana stymulacja nerwu – próba męczliwości (ang. repetitive nerve stimulation).",
+  "NCS": "Badanie przewodnictwa nerwowego (ang. nerve conduction study).",
+  "MIPLD50": "Dawka toksyny zabijająca 50% myszy po podaniu dootrzewnowym – jednostka siły toksyny botulinowej.",
+  "EtCO2": "Końcowowydechowe stężenie dwutlenku węgla (kapnometria).",
+  "FVC": "Natężona pojemność życiowa (ang. forced vital capacity).",
+  "NMBA": "Leki blokujące przewodnictwo nerwowo-mięśniowe (zwiotczające; ang. neuromuscular blocking agents).",
+  "GBS": "Zespół Guillaina-Barrégo (ang. Guillain-Barré syndrome).",
+  "BabyBIG": "Ludzka immunoglobulina botulinowa anty-A/anty-B do leczenia botulizmu niemowlęcego.",
+  "ZŻG": "Zakrzepica żył głębokich.",
+  "GIS": "Główny Inspektorat Sanitarny."
+ }
+}

@@ -1,0 +1,513 @@
+{
+ "id": "2026-12-24-jelitowka-botulizm-3-monitorowanie-antytoksyna",
+ "date": "2026-12-24",
+ "kind": "podstawy",
+ "domain": "zakazne",
+ "extra": "jelitowka",
+ "minutes": 21,
+ "minutesFull": 21,
+ "long": false,
+ "lek": true,
+ "title": "Botulizm – wytyczne CDC 2021 (3/4): monitorowanie oddychania i leczenie antytoksyną",
+ "titleOrig": "Clinical Guidelines for Diagnosis and Treatment of Botulism, 2021",
+ "why": "Większość chorych na botulizm umiera z powodu **niewydolności oddechowej** – a 87% intubacji przypada na pierwsze 2 doby. Ta część mówi, **jak monitorować** (FVC < 20 ml/kg, liczenie na jednym oddechu, EtCO2 – nie pulsoksymetria!), kiedy i jak podać **antytoksynę** (jedna fiolka, jak najwcześniej, bez testu skórnego) i kiedy myśleć o innym rozpoznaniu.",
+ "scope": {
+  "full": true,
+  "text": "Część 3 z 4 pełnego tłumaczenia: monitorowanie neurologiczne, oddechowe i autonomiczne, zasady leczenia, antytoksyna (dawka, tabela 6 i przypis o jednostkach), reakcje alergiczne, czas podania, cechy chorych i ponowne leczenie."
+ },
+ "readerNotes": [
+  "**Kontekst:** wytyczne amerykańskie (CDC) – opisują organizację w USA (CDC, stanowe wydziały zdrowia, BAT z rezerwy narodowej). Zasady kliniczne są uniwersalne. Większość danych to opisy przypadków i serie przypadków (botulizm jest rzadki), więc siła dowodów jest ograniczona – autorzy sami to podkreślają.",
+  "**Polska:** botulizm jest chorobą zakaźną podlegającą obowiązkowemu zgłoszeniu (już przy podejrzeniu) do **państwowej inspekcji sanitarnej (sanepid)**. Rolę konsultacji CDC pełni u nas sanepid i oddziały chorób zakaźnych; antytoksynę (w Polsce zwykle trójwalentną ABE lub inną dostępną z rezerw) organizuje się przez sanepid / GIS i ośrodki toksykologii – sprawdź aktualną procedurę w swoim województwie (💬 komentarz, nie z wytycznych). Badania potwierdzające (biotest na myszach) wykonuje m.in. NIZP PZH-PIB.",
+  "**Antytoksyna w Polsce:** BAT (heptawalentna) to preparat amerykański; w Europie częściej stosowana jest trójwalentna antytoksyna ABE – zasady (wcześnie, jedna dawka, gotowość na anafilaksję) są te same, ale dawkowanie sprawdź w ChPL dostępnego preparatu.",
+  "**Progi oddechowe** (FVC < 20 ml/kg, MIP < 30 cm H2O, MEP < 40 cm H2O – „reguła 20/30/40”) pochodzą z badań w zespole Guillaina-Barrégo, nie z botulizmu – autorzy to zaznaczają."
+ ],
+ "source": {
+  "authors": "Agam K. Rao, Jeremy Sobel, Kevin Chatham-Stephens, Carolina Luquez",
+  "journal": "MMWR Recommendations and Reports",
+  "year": 2021,
+  "doi": "10.15585/mmwr.rr7002a1",
+  "pmid": "33956777",
+  "pmcid": "PMC8112830",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8112830/",
+  "citation": "Rao AK, Sobel J, Chatham-Stephens K, Luquez C. Clinical Guidelines for Diagnosis and Treatment of Botulism, 2021. MMWR Recomm Rep. 2021;70(2):1-30."
+ },
+ "license": {
+  "name": "Dokument urzędowy – domena publiczna (praca rządu USA, CDC; „All material in the MMWR Series is in the public domain”)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8112830/",
+  "changes": "Pełne tłumaczenie na język polski (bez bibliografii i numerów odnośników), podzielone na 4 części; ryciny 1–2 (algorytmy) opisano słownie; przypisy tabel oznaczono symbolami; dodano „Dlaczego warto”, „Czytaj krytycznie” (komentarze dotyczące Polski), wnioski, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Monitorowanie postępu choroby u chorych na botulizm",
+   "en": "Monitoring Illness Progression in Patients with Botulism"
+  },
+  {
+   "t": "p",
+   "pl": "Botulizm powoduje postępujące wiotkie porażenie zstępujące, które może doprowadzić do niewydolności oddechowej z powodu zapadania się górnych dróg oddechowych lub osłabienia mięśni oddechowych. Chorych na botulizm należy ściśle monitorować pod kątem objawów neurologicznych, oddechowych i autonomicznych. Ponieważ stan może się szybko pogorszyć, trzeba często badać chorego i stosować inne metody monitorowania, by w porę wdrożyć interwencje ratujące życie.",
+   "en": "Botulism causes progressive flaccid, descending paralysis that might result in respiratory compromise from upper airway collapse or respiratory muscle impairment. Patients with botulism should be monitored closely for neurologic, respiratory, and autonomic manifestations. Because of the potential for rapid clinical deterioration, frequent examination and other monitoring measures should be performed to allow prompt life-saving interventions."
+  },
+  {
+   "t": "h3",
+   "pl": "Monitorowanie neurologiczne",
+   "en": "Neurologic Monitoring"
+  },
+  {
+   "t": "p",
+   "pl": "Objawy botulizmu pojawiają się w typowej kolejności. U części chorych najpierw występują nudności i wymioty, potem prawie u wszystkich rozwijają się porażenia nerwów czaszkowych (mogące obejmować zaburzenia oddychania z powodu niedrożności górnych dróg oddechowych); u części dochodzi do niewydolności oddechowej i porażenia kończyn. W przeglądzie systematycznym 375 chorych opisanych w piśmiennictwie liczba porażonych nerwów czaszkowych przy przyjęciu do szpitala była różna: 126 (34%) chorych miało porażenie jednego lub dwóch nerwów, 119 (32%) – trzech lub czterech, a 130 (35%) – pięciu lub więcej; u 27 (7%) nie odnotowano porażenia nerwów czaszkowych. Porażenie może postępować szybko.",
+   "en": "Botulism signs and symptoms occur in a typical order. Some patients initially have nausea and vomiting, then nearly all patients develop cranial nerve palsies (which might include respiratory compromise from upper airway compromise); some develop respiratory failure and paralysis of the extremities. A systematic review of 375 patients in the literature documented a range in the number of cranial nerve palsies recorded at hospital admission: 126 (34%) patients had one or two cranial nerve palsies, 119 (32%) patients had three or four, and 130 (35%) patients had five or more; 27 (7%) had no cranial nerve palsies noted. Paralysis can progress rapidly."
+  },
+  {
+   "t": "h3",
+   "pl": "Monitorowanie oddechowe",
+   "en": "Respiratory Monitoring"
+  },
+  {
+   "t": "p",
+   "pl": "Porażenie nerwowo-mięśniowe w botulizmie może prowadzić do niewydolności oddechowej, bo obejmuje mięśnie chroniące przed aspiracją i utrzymujące drożność górnych dróg oddechowych, a także mięśnie oddechowe (np. przeponę). W przeglądzie systematycznym 402 dorosłych chorych na botulizm 169 (42%) miało przy przyjęciu do szpitala zaburzenia oddychania – duszność (50 [12%]) albo niewydolność lub niewydolność oddechową z dusznością (ang. _respiratory distress or failure_; 119 [30%]). Prawie połowa (184 [46%]) wymagała później intubacji i wentylacji mechanicznej. Około dwie trzecie chorych z zajęciem układu oddechowego przy przyjęciu chorowało < 48 godzin. Spośród chorych wymagających intubacji (z danymi o dniu hospitalizacji, w którym ją wykonano) **87% wymagało intubacji w pierwszych 2 dniach** pobytu w szpitalu. W przeglądzie dokumentacji 99 chorych z potwierdzonym botulizmem duszność odnotowano u 67 (68%) w pierwszym lub drugim dniu hospitalizacji (CDC, dane niepublikowane, 2016). W przeglądzie systematycznym 17 ciężarnych chorych na botulizm u 11 (69%) wystąpiła niewydolność oddechowa wymagająca intubacji i wentylacji mechanicznej. Ciężarne mogą mieć większe ryzyko niewydolności oddechowej z powodu zmniejszonej czynnościowej pojemności zalegającej, uniesienia przepony, większego zużycia tlenu i zwiększonego ciśnienia w jamie brzusznej. W przeglądzie systematycznym 360 dzieci z botulizmem 91 (25%) wymagało wentylacji mechanicznej. Dorośli niebędący w ciąży mogą wymagać wentylacji mechanicznej częściej niż dzieci z powodu chorób współistniejących, takich jak przewlekła obturacyjna choroba płuc i otyłość.",
+   "en": "Neuromuscular paralysis in patients with botulism can result in respiratory failure by affecting the muscles that prevent aspiration and maintain a patent upper airway, as well as those involved in respiration (e.g., the diaphragm). In a systematic review of 402 adults with botulism, 169 (42%) patients had respiratory compromise when admitted to the hospital, with either shortness of breath or dyspnea (50 [12%]) or respiratory distress or failure (119 [30%]). Almost half (184 [46%]) later required intubation and mechanical ventilation. Approximately two thirds of patients who had respiratory involvement when admitted to the hospital had been ill for <48 hours. Among patients who required intubation (with data on hospital day of intubation), 87% required intubation in the first 2 hospital days. In a review of medical charts from 99 patients with confirmed botulism, shortness of breath was reported in 67 (68%) patients on the first or second day of hospitalization (CDC, unpublished data, 2016). In a systematic review of 17 pregnant patients with botulism, 11 (69%) patients experienced respiratory failure requiring intubation and mechanical ventilation. Pregnant patients might be at increased risk for respiratory failure because of decreased functional residual lung capacity, diaphragmatic rise, increased oxygen consumption, and increased intra-abdominal pressure. In a systematic review of 360 children with botulism, 91 (25%) required mechanical ventilation. Adult, nonpregnant patients with botulism might require mechanical ventilation more frequently than children with botulism because of comorbid conditions such as chronic obstructive pulmonary disease and obesity."
+  },
+  {
+   "t": "p",
+   "pl": "Nie ma danych wskazujących, czy określone cechy kliniczne chorych na botulizm wiążą się z późniejszą intubacją i wentylacją mechaniczną. Analiza 20 chorych z botulizmem przyrannym nie wykazała istotnych statystycznie różnic w początkowych objawach między chorymi, u których rozwinęła się niewydolność oddechowa, a pozostałymi. W analizie 137 chorych z ogniska botulizmu pokarmowego w Tajlandii najlepiej przewidywały niewydolność oddechową nudności, wymioty oraz jakiekolwiek porażenie nerwu czaszkowego z zatrzymaniem moczu lub zaburzeniami połykania.",
+   "en": "No data are available to indicate whether certain clinical features among patients with botulism are associated with eventual intubation and mechanical ventilation. An analysis of 20 patients with wound botulism found no statistically significant differences in the initial signs and symptoms of patients who developed respiratory failure and patients who did not. Nausea, vomiting, and any cranial nerve palsy with urinary retention or dysphagia were the signs and symptoms most predictive of respiratory failure in an analysis of 137 patients from a foodborne botulism outbreak in Thailand."
+  },
+  {
+   "t": "p",
+   "pl": "Ponieważ danych o monitorowaniu oddychania i klinicznych czynnikach prognostycznych niewydolności oddechowej w botulizmie jest mało, do monitorowania oddechowego chorych na botulizm można przenieść praktykę z innych chorób nerwowo-mięśniowych prowadzących do niewydolności oddechowej (np. miastenii i zespołu Guillaina-Barrégo). Spirometria jest obiektywną miarą czynności mięśni oddechowych, która – razem z badaniem przedmiotowym – może pomóc ocenić, czy chory wymaga intubacji. Na przykład w zespole Guillaina-Barrégo z koniecznością wentylacji mechanicznej wiązały się: **natężona pojemność życiowa (FVC) < 20 ml/kg**, maksymalne ciśnienie wdechowe (tj. ujemna siła wdechowa) < 30 cm H2O i maksymalne ciśnienie wydechowe < 40 cm H2O – każde z osobna.",
+   "en": "Because of the paucity of data regarding respiratory monitoring and clinical predictors of respiratory failure in patients with botulism, clinical practices from other neuromuscular disorders that can cause respiratory failure (e.g., myasthenia gravis and Guillain-Barré syndrome) might be used for respiratory monitoring of patients with botulism. Spirometry is an objective measure of respiratory muscle function that, along with physical examination, can help clinicians determine whether a patient needs intubation. For example, forced vital capacity (FVC) <20 mL/kg, maximum inspiratory pressure (i.e., negative inspiratory force) <30 cm H2O, and maximum expiratory pressure <40 cm H2O were each associated with the need for mechanical ventilation in Guillain-Barré syndrome patients."
+  },
+  {
+   "t": "p",
+   "pl": "Czynność oddechową można też monitorować za pomocą nosowego ciśnienia wdechowego przy wąchaniu (ang. _sniff nasal inspiratory pressure_) i testu liczenia na jednym oddechu (ang. _single breath count test_). Badanie nosowego ciśnienia wdechowego przy wąchaniu, oceniające siłę przepony i czynność mięśni wdechowych, polega na zamknięciu jednego nozdrza urządzeniem mierzącym ciśnienie i gwałtownym wdechu przez drugie nozdrze. Wartości większe niż −70 cm H2O (mężczyźni) lub −60 cm H2O (kobiety) mogą świadczyć o braku istotnego klinicznie osłabienia mięśni wdechowych; silny obrzęk błony śluzowej nosa może dawać fałszywie niskie wartości. Test liczenia na jednym oddechu polega na głębokim wdechu, a potem liczeniu w tempie dwóch liczb na sekundę jak najdłużej podczas wydechu. Badanie 31 chorych na miastenię wykazało, że wynik testu korelował z FVC – każda policzona liczba odpowiadała 116 ml FVC; zaproponowano, że **doliczenie do ≥ 25** odpowiada prawidłowej czynności mięśni oddechowych. Monitorowanie końcowowydechowego stężenia dwutlenku węgla (EtCO2) – nieinwazyjne i dostępne w wielu szpitalach – jest opcjonalną metodą wykrywania wczesnej niewydolności oddechowej. Rosnące ciśnienie parcjalne CO2 (pCO2) lub EtCO2 silnie przewiduje potrzebę wentylacji mechanicznej. Zaburzenia opuszkowe są często wyraźną cechą botulizmu i w zespole Guillaina-Barrégo wiązały się z koniecznością intubacji i wentylacji mechanicznej. **Pulsoksymetria i gazometria krwi tętniczej mogą nie być wiarygodnymi wczesnymi wskaźnikami** narastającej niewydolności oddechowej w botulizmie, bo hipoksja i hiperkapnia mogą się pojawić dopiero w późnych etapach niewydolności oddechowej – co udokumentowano w innych chorobach nerwowo-mięśniowych z niezaburzoną dyfuzją gazów, np. w zespole Guillaina-Barrégo.",
+   "en": "Respiratory function also might be monitored using sniff nasal inspiratory pressure and the single breath count test. Sniff nasal inspiratory pressure testing, which evaluates diaphragm strength and inspiratory muscle function, involves occluding one nostril with a pressure-measuring device and inhaling sharply through the other nostril.Values greater than −70 cm H2O (males) or −60 cm H2O (females) might reflect the absence of clinically significant inspiratory muscle weakness; severe nasal congestion might cause falsely low values.The single breath count test involves taking a deep breath and then counting at a rate of two numbers per second for as long as possible while exhaling. A study of 31 patients with myasthenia gravis documented that the single breath count correlated with FVC, with each counted number equal to 116 mL of FVC; counting to ≥25 was proposed to correlate with normal respiratory muscle function. End-tidal carbon dioxide (EtCO2) monitoring, which is noninvasive and available in many hospitals, is an optional modality for monitoring early respiratory failure. Rising partial pressure of CO2 (pCO2) or EtCO2 strongly predicts the need for mechanical ventilation. Bulbar dysfunction is often a prominent feature of botulism and has been associated with the need for intubation and mechanical ventilation in patients with Guillain-Barré syndrome. Monitoring pulse oximetry and arterial blood gases might not be reliable early indicators of emerging respiratory failure in patients with botulism because hypoxia and hypercapnia might not develop until the later stages of respiratory failure, as documented in patients with other neuromuscular disorders in which gas diffusion is unimpaired, such as Guillain-Barré syndrome."
+  },
+  {
+   "t": "h3",
+   "pl": "Monitorowanie czynności autonomicznych",
+   "en": "Autonomic Function Monitoring"
+  },
+  {
+   "t": "p",
+   "pl": "Neurotoksyny botulinowe mogą upośledzać zazwojowe uwalnianie acetylocholiny w układzie przywspółczulnym, co prowadzi do niezrównoważonego pobudzenia układu współczulnego. W opisach przypadków i seriach przypadków u chorych na botulizm odnotowywano cechy dysautonomii (np. suchość w ustach, zatrzymanie moczu, zaparcie i hipotonię ortostatyczną), zwykle w przypadkach wywołanych toksyną typu B. Podobnie zaburzenia autonomiczne często opisuje się w zespole Guillaina-Barrégo, z sercowymi objawami dysautonomii, w tym tachykardią lub bradykardią zatokową, zaburzeniami rytmu serca, chwiejnością ciśnienia tętniczego, nieprawidłowymi reakcjami hemodynamicznymi na leki i nieswoistymi zmianami w EKG. Te objawy skłoniły część ekspertów do zalecania ścisłego monitorowania tętna i ciśnienia tętniczego w zespole Guillaina-Barrégo. Podobne monitorowanie byłoby więc rozsądne u chorych na botulizm.",
+   "en": "Botulinum neurotoxins can impair the postganglionic release of acetylcholine in the parasympathetic nervous system, causing unopposed stimulation of the sympathetic system. Case reports and series have noted features of dysautonomia (e.g., dry mouth, urinary retention, constipation, and orthostatic hypotension) in patients with botulism, usually in cases caused by toxin type B. Similarly, autonomic dysfunction is commonly reported in Guillain-Barré syndrome patients, with cardiac manifestations of dysautonomia, including sinus tachycardia or bradycardia, cardiac dysrhythmias, blood pressure lability, abnormal hemodynamic responses to medications, and nonspecific electrocardiogram changes. These manifestations have prompted some experts to recommend close monitoring of pulse and blood pressure in patients with Guillain-Barré syndrome. Similar monitoring would therefore be reasonable for patients with botulism."
+  },
+  {
+   "t": "h3",
+   "pl": "Zalecenia",
+   "en": "Recommendations"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Wykonuj częste, seryjne badania neurologiczne, ze szczególnym uwzględnieniem porażeń nerwów czaszkowych, zdolności połykania, stanu oddechowego i siły kończyn.",
+    "W awaryjnym i kryzysowym standardzie opieki, gdy czasu jest mało, skup badanie na objawach wczesnego okresu (ramka 1). Rozważ krótkie, ukierunkowane szkolenie z badania neurologicznego w warunkach nagłych.",
+    "Gdy to możliwe, niech seryjne badania neurologiczne i inne wykonuje ta sama osoba.",
+    "Dostosuj częstość badań neurologicznych i innych do objawów – bardzo częste badania u chorych z szybkim postępem oraz u chorych z objawami oddechowymi lub opuszkowymi, którzy nie wymagali jeszcze intubacji.",
+    "Wprowadź częste, seryjne monitorowanie czynności oddechowej i opuszkowej. Seryjne pomiary mogą być bardziej pomocne niż pojedynczy pomiar.",
+    "W badaniu układu oddechowego skup się na częstości oddechów, osłuchiwaniu pól płucnych i wysiłku oddechowym, w tym użyciu dodatkowych mięśni oddechowych, poruszaniu skrzydełkami nosa i oddechu paradoksalnym.",
+    "1. Zbieraj seryjne dane obiektywne za pomocą spirometrii, monitorowania EtCO2, gazometrii lub innych badań. Chorzy z osłabieniem mięśni twarzy mogą nie objąć szczelnie ustnika spirometru i wymagać maski. Jeśli spirometria jest niedostępna, rozważ badanie nosowego ciśnienia wdechowego przy wąchaniu lub test liczenia na jednym oddechu.",
+    "2. Oceniaj stan oddechowy w kontekście stanu neurologicznego, bo porażenie może zmieniać objawy typowe dla niewydolności oddechowej. Np. porażenie mięśni twarzy może dawać spokojny wyraz twarzy maskujący duszność z niewydolności oddechowej i uniemożliwiać poruszanie skrzydełkami nosa, a porażenie przepony może powodować paradoksalne ruchy brzucha – brzuch zapada się podczas wdechu.",
+    "Badanie zaburzeń opuszkowych skup na dysfagii, dyzartrii, mowie nosowej, ślinieniu się i osłabionym odruchu wymiotnym (gardłowym). Gdy to możliwe, rozważ ocenę połykania, by ustalić, czy chory może bezpiecznie przyjmować płyny lub pokarmy stałe.",
+    "Monitoruj w sposób ciągły rytm serca i często mierz ciśnienie tętnicze.",
+    "Często sprawdzaj, czy nie występuje zatrzymanie moczu, zaparcie lub niedrożność porażenna, suchość w ustach i suchość oczu."
+   ],
+   "en": [
+    "Conduct frequent, serial neurologic examinations, with an emphasis on cranial nerve palsies, swallowing ability, respiratory status, and extremity strength.",
+    "In settings of contingency and crisis standards of care, in which time is limited, focus examinations on signs and symptoms of early onset (Box 1). Consider brief, focused training in the emergency setting on the neurologic examination.",
+    "When possible, have the same health care provider conduct the serial neurologic and other examinations.",
+    "Adjust the frequency of neurologic and other examinations on the basis of signs and symptoms, with very frequent examinations for patients with rapid progression and for patients who have respiratory or bulbar symptoms but have not required intubation.",
+    "Institute frequent, serial monitoring of respiratory and bulbar function. Serial measurements might be more helpful than a single measurement.",
+    "Focus the respiratory examination on respiratory rate, lung field auscultation, and work of breathing, including use of accessory muscles of respiration, nasal flaring, and paradoxical breathing.",
+    "1. Obtain serial objective data through spirometry, EtCO2 monitoring, blood gas analysis, or other tests. Patients with facial weakness might not achieve an adequate seal around the spirometer mouthpiece and so might require a mask device. If spirometry is not available, consider using the sniff nasal inspiratory pressure or the single breath count test.",
+    "2. Consider respiratory status in the context of neurologic status because paralysis can alter signs typically associated with respiratory distress. For example, facial paralysis can produce a placid expression that can obscure distress from respiratory insufficiency and also prevent nasal flaring, and diaphragmatic paralysis can result in paradoxical abdominal movement in which the abdomen moves inward during inspiration.",
+    "Focus bulbar dysfunction examination on dysphagia, dysarthria, nasal voice, drooling, and impaired gag reflex. When feasible, consider assessing the patient’s swallowing ability to help determine whether the patient can safely consume liquids or solids.",
+    "Continuously monitor cardiac rhythm and frequently measure blood pressure.",
+    "Frequently monitor for urinary retention, constipation or ileus, dry mouth, and dry eyes."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Zasady leczenia",
+   "en": "Treatment Considerations"
+  },
+  {
+   "t": "p",
+   "pl": "Leczenie obejmuje leczenie podtrzymujące, w razie potrzeby intubację i wentylację mechaniczną oraz podanie antytoksyny botulinowej pochodzenia końskiego. Botulizm powoduje przedłużające się porażenie wiotkie trwające tygodnie do miesięcy. Zgon w ostrej fazie wynika zwykle z wczesnej niewydolności oddechowej; później w przebiegu choroby przyczyną zgonu są zwykle powikłania długiego leczenia na intensywnej terapii, takie jak respiratorowe zapalenie płuc i zakrzepica żył głębokich (ZŻG). Podanie antytoksyny botulinowej w odpowiednim czasie ogranicza rozległość i nasilenie porażenia – w niektórych przypadkach zapobiega przejściu do niewydolności oddechowej, w innych skraca czas wentylacji mechanicznej i intensywnej terapii.",
+   "en": "Treatment involves supportive care, intubation and mechanical ventilation when necessary, and administration of equine-derived botulinum antitoxin. Botulism produces a protracted flaccid paralysis that lasts for weeks to months. Death in the acute state is typically the result of early respiratory failure; later in the course of illness, death is usually caused by complications from protracted intensive care, such as ventilator-associated pneumonia and deep vein thrombosis (DVT). Timely administration of botulinum antitoxin mitigates the extent and severity of paralysis, including, in certain instances, prevention of progression to respiratory compromise, and in other instances, reduction of the duration of mechanical ventilation and intensive care."
+  },
+  {
+   "t": "p",
+   "pl": "Prawie wszyscy chorzy na botulizm mogą przeżyć, nawet bez antytoksyny, jeśli otrzymają leczenie podtrzymujące, w tym w razie potrzeby wentylację mechaniczną. Odzwierciedla to trend śmiertelności w botulizmie. W pierwszej połowie XX wieku śmiertelność zbliżała się do 70%, mimo że antytoksyna botulinowa była już wtedy dostępna. Śmiertelność zaczęła spadać w latach 40. i 50. XX wieku do obecnego poziomu < 5%, co odpowiadało rozwojowi nowoczesnej intensywnej terapii, zwłaszcza wentylacji mechanicznej. Przeżycie i powrót do zdrowia wymagają jednak długiego korzystania z zasobów intensywnej terapii, które mogą być ograniczone w zdarzeniach z wieloma chorymi na botulizm.",
+   "en": "Almost all patients with botulism can survive, even without antitoxin, if they receive supportive care, including mechanical ventilation, when required. This is reflected in the mortality trend for botulism. The case-fatality ratio approached 70% in the first half of the twentieth century, despite the availability of botulinum antitoxin then. Mortality rates decreased beginning in the 1940s and 1950s to their current rate of <5%, with improvement corresponding to the development of modern intensive care techniques, particularly mechanical ventilation. However, survival and recovery require prolonged use of intensive care resources, which might be limited in events with many patients with botulism."
+  },
+  {
+   "t": "h",
+   "pl": "Leczenie antytoksyną botulinową",
+   "en": "Botulinum Antitoxin Treatment"
+  },
+  {
+   "t": "p",
+   "pl": "Jedynym swoistym leczeniem botulizmu jest antytoksyna botulinowa. **Podana wcześnie** (w ciągu 48 godzin od początku objawów, a najlepiej w ciągu 24 godzin) może zatrzymać postęp porażenia i u części chorych zapobiec niewydolności oddechowej. **Antytoksyna nie cofa istniejącego porażenia.** Jest to preparat przeciwciał pochodzenia końskiego, które wiążą i neutralizują toksynę botulinową krążącą we krwi, jeszcze niezwiązaną nieodwracalnie z receptorami synaptycznymi; powstały kompleks antytoksyna–toksyna jest usuwany z krążenia. Antytoksyna botulinowa jest swoista dla typu toksyny (np. antytoksyna przeciw toksynie typu A neutralizuje tylko toksynę typu A). BAT – jedyny preparat antytoksyny dostępny w Stanach Zjednoczonych do leczenia botulizmu innego niż niemowlęcy – jest mieszaniną przeciwciał przeciw toksynom botulinowym typów A, B, C, D, E, F i G, zarejestrowaną do leczenia objawowego botulizmu u dorosłych i dzieci. Antytoksynę przechowuje CDC, a pracownicy ochrony zdrowia, którzy podejrzewają botulizm, mogą skontaktować się z całodobową konsultacyjną służbą CDC ds. botulizmu i w razie wskazań zamówić antytoksynę (https://www.cdc.gov/botulism/health-professional.html).",
+   "en": "The only specific therapy for botulism is botulinum antitoxin. When administered early in the course of illness (within 48 hours of symptom onset and ideally within 24 hours), botulinum antitoxin can stop the progression of paralysis and prevent respiratory compromise in certain patients. The antitoxin cannot reverse existing paralysis. The antitoxin is an equine-derived preparation of antibodies that bind and neutralize botulinum toxin in the bloodstream that has not yet irreversibly bound to synaptic receptors; the resulting antitoxin-toxin complex is cleared from circulation. Botulinum antitoxin is toxin type–specific (e.g., antitoxin to toxin type A neutralizes only toxin type A). BAT, the only botulinum antitoxin preparation available for treatment of noninfant botulism in the United States, is a mixture of antibodies to botulinum toxin types A, B, C, D, E, F, and G, licensed for the treatment of symptomatic botulism in adults and children. Antitoxin is stocked by CDC, and health care providers who identify an illness they suspect is botulism can contact the 24-hour CDC botulism consult service and request antitoxin if indicated (https://www.cdc.gov/botulism/health-professional.html)."
+  },
+  {
+   "t": "h3",
+   "pl": "Zalecenie",
+   "en": "Recommendation"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Pracownicy ochrony zdrowia, którzy podejrzewają botulizm na podstawie objawów klinicznych, powinni natychmiast zadzwonić pod numer alarmowy lokalnego lub stanowego wydziału zdrowia, by zorganizować pilną konsultację kliniczną i – w razie wskazań – wysyłkę antytoksyny (https://www.cdc.gov/botulism/health-professional.html)."
+   ],
+   "en": [
+    "Health care providers who suspect botulism on the basis of clinical symptoms should immediately call the emergency contact number of their local or state health department to arrange for an emergency clinical consultation and, when indicated, shipment of antitoxin (https://www.cdc.gov/botulism/health-professional.html)."
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Dawka",
+   "en": "Dose"
+  },
+  {
+   "t": "p",
+   "pl": "Standardowa dawka dla dorosłego* to **jedna fiolka** we wlewie dożylnym. Dawka u dzieci zależy od masy ciała.",
+   "en": "The standard adult dose* is one vial, administered by intravenous infusion. The pediatric dose is based on weight."
+  },
+  {
+   "t": "p",
+   "pl": "Standardowa dawka BAT dla dorosłego zawiera ok. 10⁷ j.m. antytoksyn A, B, C i F; 10⁶ j.m. antytoksyn D i E oraz 600 jednostek antytoksyny G (tabela 6). Ilości te przekraczają o jeden do dwóch rzędów wielkości (tj. 10- do 100-krotnie) ilość toksyny typu A, B lub E stwierdzaną w surowicy praktycznie każdego chorego na botulizm, u którego oznaczono stężenie toksyny. Teoretycznie możliwe jest, że zdolność neutralizacyjną BAT przekroczy stężenie krążącej toksyny u chorego narażonego na skrajnie dużą dawkę toksyny w chorobie naturalnej; nie wiadomo, jakie stężenie krążącej toksyny mogłoby wystąpić przy celowym skażeniu.",
+   "en": "The standard adult dose of BAT contains approximately 107 IU of antitoxins A, B, C, and F; 106 IU of antitoxins D and E; and 600 units of antitoxin G (Table 6). These amounts exceed by one to two orders of magnitude (i.e., tenfold to 100-fold greater) the amount of toxin types A, B, or E documented in the serum of virtually every botulism patient in whom the toxin level has been quantified. A theoretical possibility exists that the neutralizing capacity of BAT could be exceeded by circulating toxin levels in a patient exposed to an extremely high toxin load in naturally occurring disease; the circulating toxin level that might be attained in an intentional contamination event is not known."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 6. Jednostki międzynarodowe antytoksyny i zdolność neutralizacyjna jednej fiolki antytoksyny botulinowej według serotypu*",
+   "head": [
+    "Serotyp",
+    "Antytoksyna – j.m. na fiolkę",
+    "Zdolność neutralizacyjna – MIPLD50 na fiolkę"
+   ],
+   "rows": [
+    [
+     "A",
+     "4500",
+     "4,5 × 10⁷"
+    ],
+    [
+     "B",
+     "3300",
+     "3,3 × 10⁷"
+    ],
+    [
+     "C",
+     "3000",
+     "3,0 × 10⁷"
+    ],
+    [
+     "D",
+     "600",
+     "6 × 10⁶"
+    ],
+    [
+     "E",
+     "5100",
+     "5,1 × 10⁶"
+    ],
+    [
+     "F",
+     "3000",
+     "3,0 × 10⁷"
+    ],
+    [
+     "G",
+     "— (b)",
+     "6 × 10⁶"
+    ]
+   ],
+   "note": "Skróty: j.m. (IU) – jednostki międzynarodowe; MIPLD50 – dawka śmiertelna dla 50% myszy po podaniu dootrzewnowym. * Standardowa dawka dla dorosłego to jedna fiolka (źródło: ulotka produktu Botulism antitoxin heptavalent [A, B, C, D, E, F, G—equine], Cangene Corporation [Emergent Biosolutions], 2017; https://www.fda.gov/media/85514/download). (b) Sześćset jednostek nieuznawanych międzynarodowo."
+  },
+  {
+   "t": "p",
+   "pl": "* Siłę antytoksyny botulinowej wyraża się zdolnością neutralizacyjną, czyli ilością toksyny, którą dawka antytoksyny może unieczynnić. Siłę działania toksyny botulinowej wyraża się w jednostkach zwanych dawką śmiertelną dla 50% myszy po podaniu dootrzewnowym (MIPLD50) – jest to swoista dla każdego serotypu ilość toksyny potrzebna do zabicia połowy grupy myszy po wstrzyknięciu dootrzewnowym. Zdolność neutralizacyjna antytoksyny dla każdego typu toksyny to liczba MIPLD50, jaką może zneutralizować dana ilość antytoksyny (tego typu); wyraża się ją w jednostkach międzynarodowych (j.m.). Jedna j.m. antytoksyny typu A, B, C, D lub F neutralizuje 10 000 MIPLD50 odpowiedniej toksyny; jedna j.m. antytoksyny typu E neutralizuje 1000 MIPLD50 toksyny typu E. Jednostki neutralizacyjne dla toksyny typu G nie zostały wystandaryzowane.",
+   "en": "* The strength of botulinum antitoxin is quantified in terms of neutralization capacity, which reflects the amount of toxin that a dose of antitoxin can render inactive. The potency of botulinum toxin is quantified in units called the mouse intraperitoneal lethal dose50 (MIPLD50), the amount of toxin, specific for each serotype, required to kill one half of a group of mice injected intraperitoneally. The antitoxin’s neutralization capacity for each toxin type is the number of MIPLD50 that an amount of antitoxin (of that toxin type) can neutralize and is expressed in international units (IUs). One IU of antitoxin type A, B, C, D, or F neutralizes 10,000 MIPLD50 of the corresponding toxin; one IU of antitoxin type E neutralizes 1,000 MIPLD50 of toxin type E. The neutralizing IU for toxin type G has not been standardized."
+  },
+  {
+   "t": "h",
+   "pl": "Reakcje alergiczne i inne działania niepożądane antytoksyny botulinowej",
+   "en": "Allergic Reactions and Other Side Effects of Botulinum Antitoxin"
+  },
+  {
+   "t": "p",
+   "pl": "BAT zawiera oczyszczone przeciwciała z surowicy koni immunizowanych toksoidami i toksynami botulinowymi. Jako stężone preparaty obcych białek mogą wywoływać u ludzi reakcje immunologiczne, w tym anafilaksję. Despecjacja i inne procesy stosowane w produkcji nowoczesnej antytoksyny końskiej mogą zmniejszać, ale nie eliminują ryzyka reakcji alergicznych. Dane dotyczące BAT wskazują **częstość anafilaksji < 2%**; podobną częstość obliczono dla wcześniej stosowanych preparatów. W jednej analizie 249 chorych leczonych BAT jedyne ciężkie zdarzenie niepożądane wystąpiło u dziecka z niestabilnością hemodynamiczną, w tym asystolią, które wyzdrowiało; inne reakcje alergiczne, zwykle wysypkę, odnotowano u sześciu chorych – bez następstw. **Testów skórnych przed podaniem antytoksyny**, niegdyś zalecanych powszechnie, **już się nie zaleca**. Testy skórne wymagają specjalistycznego szkolenia, są uciążliwe i czasochłonne i prawdopodobnie mają małą wartość predykcyjną dodatnią. U biorców antytoksyny opisywano chorobę posurowiczą; jej częstość nie jest dobrze ustalona.",
+   "en": "BAT contains purified antibodies from the serum of horses immunized with botulinum toxoids and toxins. As concentrated preparations of foreign proteins, they can elicit immune reactions, including anaphylaxis, in human recipients. Despeciation and other processes used in producing modern equine antitoxin might reduce but do not eliminate the risk for allergic reactions. Data on BAT indicate an anaphylaxis rate of <2%; a similar frequency was calculated for previously used formulations. Among 249 patients treated with BAT in one analysis, the only serious adverse event occurred in a child who experienced hemodynamic instability, including asystole, and recovered; other allergic reactions, typically rash, were noted in six patients and were without sequelae. Skin testing before antitoxin administration, once universally recommended, is no longer recommended. Skin testing requires specialized training, is cumbersome and time consuming, and is likely to have a low positive predictive value. Serum sickness has been reported among antitoxin recipients; the frequency is not well established."
+  },
+  {
+   "t": "h3",
+   "pl": "Zalecenia",
+   "en": "Recommendations"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Nie wykonuj rutynowo testów skórnych na nadwrażliwość przed podaniem BAT.",
+    "Zapewnij dostępność adrenaliny i leków przeciwhistaminowych u wszystkich chorych otrzymujących BAT. W czasie podawania antytoksyny chorych powinien obserwować personel umiejący rozpoznać anafilaksję i na nią zareagować."
+   ],
+   "en": [
+    "Do not routinely perform skin testing for sensitivity before BAT administration.",
+    "Ensure that epinephrine and antihistamine treatments are available for all patients receiving BAT. Caregivers capable of identifying and responding to anaphylaxis should observe patients during antitoxin administration."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Podstawowe zasady leczenia antytoksyną",
+   "en": "Guiding Principles of Antitoxin Treatment"
+  },
+  {
+   "t": "p",
+   "pl": "Podanie antytoksyny botulinowej wcześnie w przebiegu choroby zmniejsza śmiertelność, czas leczenia na oddziale intensywnej terapii i czas hospitalizacji. Przegląd systematyczny i metaanaliza danych z lat 1923–2016 wykazały, że ogółem antytoksyna zmniejszała śmiertelność (iloraz szans [OR] = 0,22; 95% przedział ufności [CI] = 0,17–0,29), najbardziej w botulizmie typu E (OR = 0,13; 95% CI = 0,06–0,30), a następnie typu A (OR = 0,57; 95% CI = 0,39–0,84). Zmniejszenie śmiertelności nie było istotne statystycznie w botulizmie typu B (OR = 0,74; 95% CI = 0,27–1,97), być może dlatego, że ten typ toksyny wywołuje łagodniejszą chorobę. Wyniki te wynikają głównie z danych chorych leczonych trójwalentną antytoksyną anty-ABE, która podana w botulizmie typu A, B lub E istotnie zmniejszała śmiertelność ogółem (OR = 0,13; 95% CI = 0,04–0,38).",
+   "en": "Administration of botulinum antitoxin early in the course of illness decreases mortality, duration of treatment in the intensive care unit, and duration of hospitalization. A systematic review and meta-analysis of data during 1923–2016 indicated that overall, antitoxin reduced mortality (odds ratio [OR] = 0.22; 95% confidence interval [CI] = 0.17–0.29), with the greatest reduction associated with treatment of botulism type E (OR = 0.13; 95% CI = 0.06–0.30), followed by botulism type A (OR = 0.57; 95% CI = 0.39–0.84). Reduction in mortality was not statistically significant for type B botulism (OR = 0.74; 95% CI = 0.27–1.97), possibly because this toxin type causes milder disease. These findings are driven by data from patients treated with anti-ABE trivalent antitoxin, which, when administered for botulism types A, B or E, significantly reduced overall mortality (OR = 0.13; 95% CI = 0.04–0.38)."
+  },
+  {
+   "t": "p",
+   "pl": "Przegląd systematyczny botulizmu u dzieci wykazał, że podanie antytoksyny (różnych preparatów na przestrzeni wielu dekad) istotnie zmniejszało śmiertelność (ryzyko względne [RR] = 0,65; 95% CI = 0,53–0,80; p < 0,001). W analizie według wieku dzieci w wieku od 1 do < 5 lat (RR = 0,43; 95% CI = 0,20–0,93; p = 0,007) i od 5 do < 9 lat (RR = 0,52; 95% CI = 0,33–0,82; p < 0,001), które otrzymały antytoksynę, miały istotnie mniejsze ryzyko względne zgonu. Ryzyko względne w pozostałych grupach wieku wykazywało podobny trend. Choć przegląd systematyczny 17 przypadków botulizmu u kobiet w ciąży nie wykazał istotnego związku między podaniem antytoksyny (lub wczesnym jej podaniem) a lepszym wynikiem leczenia, obserwowany trend sugerował taki związek.",
+   "en": "A systematic review of botulism in children found that antitoxin administration (multiple formulations over many decades) significantly reduced mortality (relative risk [RR] = 0.65; 95% CI = 0.53–0.80; p<0.001). When evaluated by age group, patients aged 1 to <5 years (RR = 0.43; 95% CI = 0.20–0.93; p = 0.007) and aged 5 to <9 years (RR = 0.52; 95% CI = 0.33–0.82; p<0.001) who received antitoxin had significantly decreased relative risk for death. The relative risk of the remaining age groups followed a similar trend. Although a systematic review of 17 cases of botulism in pregnant women did not find a significant association between antitoxin administration or early antitoxin administration and improved outcome, the trend observed suggested such a relation."
+  },
+  {
+   "t": "h",
+   "pl": "Czas podania antytoksyny botulinowej",
+   "en": "Timing of Botulinum Antitoxin Administration"
+  },
+  {
+   "t": "h3",
+   "pl": "Podanie antytoksyny wcześnie w przebiegu choroby",
+   "en": "Administration of Antitoxin Early in the Course of Illness"
+  },
+  {
+   "t": "p",
+   "pl": "Spośród 104 chorych z potwierdzonym botulizmem leczonych BAT chorzy leczeni w ciągu 2 dni od początku choroby krócej przebywali w szpitalu (mediana: 15 wobec 25 dni; p < 0,01) i na oddziale intensywnej terapii (10 wobec 17 dni; p = 0,04) niż leczeni później. Przegląd systematyczny i metaanaliza wykazały podobne wyniki w pracach publikowanych przez prawie sto lat, z użyciem różnych preparatów antytoksyny. W badaniu z 1984 roku wśród 132 chorych z botulizmem typu A ci, którzy otrzymali trójwalentną końską antytoksynę anty-ABE, mieli mniejszą śmiertelność i krótszy przebieg choroby niż chorzy bez antytoksyny, po uwzględnieniu wieku i okresu wylęgania. Chorzy, którzy otrzymali antytoksynę w ciągu 24 godzin od początku objawów, mieli krótszy przebieg, ale podobną śmiertelność jak ci, którzy otrzymali ją później. Inne badanie z 2006 roku dotyczyło podgrupy 18 ciężko chorych z dużego ogniska botulizmu typu A w Tajlandii. W tej podgrupie chorzy, którzy otrzymali antytoksynę w 4. dniu choroby, istotnie krócej wymagali respiratora niż ci, którzy otrzymali ją w 6. dniu.",
+   "en": "Among 104 patients with confirmed botulism treated with BAT, those treated within 2 days after illness onset spent fewer days in the hospital (median: 15 versus 25 days; p<0.01) and in the intensive care unit (10 versus 17 days; p = 0.04) than those treated later. A systematic review and meta-analysis reported similar findings from reports published over nearly a century and entailing the use of various antitoxin formulations. One study from 1984 reported that among 132 patients with type A botulism, those who had received trivalent anti-ABE equine antitoxin had a lower fatality rate and a shorter course of illness than those who did not receive antitoxin, controlling for age and incubation period. Patients who received antitoxin within 24 hours after symptom onset had a shorter course but similar fatality rate as those who received antitoxin later. Another study from 2006 reported on a subset of 18 severely ill patients from a large botulism type A outbreak in Thailand. In this subset, patients who received antitoxin on day 4 of illness onset had significantly shorter duration of ventilator dependence than those receiving it on day 6."
+  },
+  {
+   "t": "h3",
+   "pl": "Zalecenie",
+   "en": "Recommendation"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Podawaj antytoksynę botulinową chorym z podejrzeniem botulizmu jak najwcześniej w przebiegu choroby. Największą korzyść odnoszą ci, którzy otrzymają ją w pierwszych 2 dniach od początku choroby."
+   ],
+   "en": [
+    "Administer botulinum antitoxin to patients with suspected botulism as early as possible in the course of illness. The greatest benefit accrues to those who receive it within the first 2 days of illness onset."
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Podanie antytoksyny później w przebiegu choroby",
+   "en": "Administration of Antitoxin Later in the Course of Illness"
+  },
+  {
+   "t": "p",
+   "pl": "Neutralizacja każdej krążącej toksyny powinna być korzystna. Dostępne dane nie wskazują momentu choroby, po którym podanie antytoksyny nie daje już korzyści. W jednym badaniu 309 przypadków botulizmu pokarmowego toksynę wykryto w ok. 20% próbek surowicy pobranych po szóstym dniu choroby. U jednego chorego z botulizmem pokarmowym toksynę wykryto jednak w krążeniu 12 dni, a u innego 25 dni od początku objawów. Ponieważ **wciąż postępujące porażenie oznacza, że toksyna nadal krąży**, tacy chorzy powinni otrzymać antytoksynę, by chronić niezajęte mięśnie – niezależnie od liczby dni od początku choroby. Ponieważ obecne testy wykrywające toksynę w surowicy trwają kilka dni, nie należy opóźniać decyzji terapeutycznych w oczekiwaniu na wyniki. Antytoksyna nie cofa porażenia. Ustępowanie porażenia trwa tygodnie do miesięcy, nawet po podaniu antytoksyny.",
+   "en": "Neutralizing any circulating toxin should be beneficial. Available evidence does not indicate a point in the course of illness beyond which antitoxin administration provides no benefit. One study found that for 309 foodborne botulism cases, toxin was detected in approximately 20% of serum specimens collected beyond the sixth day of illness. However, toxin was detected in the circulation of one foodborne botulism patient 12 days after and in another 25 days after symptom onset. Because paralysis that continues to progress indicates that toxin is still circulating, such patients should receive antitoxin to protect unaffected muscles, regardless of the number of days after illness onset. Because current tests to identify toxin in patient serum take several days, treatment decisions should not be delayed in anticipation of test results. Antitoxin does not reverse paralysis. Recovery from paralysis takes weeks to months, even after antitoxin administration."
+  },
+  {
+   "t": "h3",
+   "pl": "Zalecenia",
+   "en": "Recommendations"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Chorych z podejrzeniem botulizmu, u których objawy (np. porażenie) postępują, należy leczyć BAT niezależnie od czasu, jaki upłynął od początku objawów.",
+    "Chorzy z podejrzeniem botulizmu, u których objawy nie postępują i którzy nie mają już żadnej zachowanej czynności mięśni zależnych od woli, rzadziej odniosą korzyść z antytoksyny, zwłaszcza jeśli od początku objawów minęło > 7 dni, bo po tym czasie toksynę wykrywa się rzadko."
+   ],
+   "en": [
+    "Patients with suspected botulism whose symptoms or signs (e.g., paralysis) are progressing should be treated with BAT regardless of the time that has elapsed since symptom onset.",
+    "Patients with suspected botulism whose symptoms and signs are not progressing and who have no remaining voluntary muscle function are less likely to benefit from antitoxin treatment, especially if >7 days have passed since symptom onset, because toxin is infrequently detected beyond this point of illness."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Cechy chorych a skuteczność antytoksyny",
+   "en": "Characteristics of Patients and Success of Antitoxin Administration"
+  },
+  {
+   "t": "p",
+   "pl": "Żadne dostępne dane nie wskazują, by jakakolwiek cecha chorego (np. wiek, płeć lub choroby współistniejące) przewidywała lepszy wynik leczenia antytoksyną. W jednym doniesieniu wśród 132 chorych z botulizmem typu A zmniejszenie śmiertelności i czasu choroby związane z podaniem antytoksyny utrzymywało się po uwzględnieniu wieku. Ogólne zasady opieki oddechowej sugerują, że chorzy z istniejącymi chorobami układu oddechowego (np. obturacyjnymi lub restrykcyjnymi chorobami płuc) albo stanami fizjologicznymi lub anatomicznymi (np. ciążą, otyłością i wadami ściany klatki piersiowej) mogą mieć większe ryzyko niewydolności oddechowej niż populacja ogólna. Wcześniejsze podanie antytoksyny takim chorym teoretycznie mogłoby skuteczniej zapobiegać niewydolności oddechowej.",
+   "en": "No available evidence indicates that any particular patient characteristic (e.g., age, sex, or preexisting health conditions) predicts better outcome from antitoxin administration. One report found that among 132 patients with botulism type A, the reduction in fatality rate and duration of illness associated with antitoxin administration persisted after controlling for age. General principles of respiratory care suggest that patients with preexisting respiratory conditions (e.g., obstructive or restrictive lung disease) or physiologic or anatomic conditions (e.g., pregnancy, obesity, and chest wall malformation) might have a higher risk for respiratory compromise than the general population. Earlier administration of antitoxin to such patients theoretically might have more impact in preventing respiratory failure."
+  },
+  {
+   "t": "h3",
+   "pl": "Zalecenie",
+   "en": "Recommendation"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Chorych z podejrzeniem botulizmu należy leczyć BAT niezależnie od chorób współistniejących, wieku, płci i innych cech demograficznych."
+   ],
+   "en": [
+    "Patients with suspected botulism should be treated with BAT regardless of underlying medical conditions or age, sex, or other demographic characteristics."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Ponowne leczenie dorosłych",
+   "en": "Retreatment of Adults"
+  },
+  {
+   "t": "p",
+   "pl": "Ponowne leczenie po jednorazowym narażeniu na toksynę botulinową – co oznaczałoby stężenie krążącej toksyny przekraczające zdolność neutralizacyjną antytoksyny – nie jest opisane we współczesnym piśmiennictwie. U chorych nieleczonych opisywano krążenie toksyny 12 i 25 dni po narażeniu. Takie utrzymywanie się toksyny po jednorazowym narażeniu sugeruje skrajnie dużą dawkę i duże początkowe stężenie we krwi, bardzo powolne wchłanianie połkniętej toksyny albo rozwój kolonii _C. botulinum_ wytwarzającej toksynę w jelicie chorego po spożyciu żywności skażonej zarówno przetrwalnikami, jak i toksyną. Takie przypadki są skrajnie rzadkie.",
+   "en": "Retreatment for a single exposure to botulinum toxin, which would imply circulating toxin levels exceeding the antitoxin’s neutralizing capacity, is not described in the modern published literature. Toxin circulation has been reported in untreated patients 12 days and 25 days after exposure. Such persistent presence of toxin from a single exposure suggests an extremely high exposure dose and initial circulating level, very slow absorption of ingested toxin, or development of a botulinum toxin–producing colony of C. botulinum in the patient’s intestine after ingestion of a food contaminated both with spores and toxin. Cases such as this are exceedingly rare."
+  },
+  {
+   "t": "p",
+   "pl": "Antytoksyna zapobiega postępowi porażenia; po jej podaniu porażenie obecne w chwili podania nie cofa się od razu. W ognisku lub innej sytuacji, w której kliniczne rozpoznanie botulizmu jest pewne, postęp objawów neurologicznych > 24 godziny po leczeniu sugeruje stężenie krążącej toksyny przekraczające zdolność neutralizacyjną podanej antytoksyny. U osoby z podejrzeniem przypadku sporadycznego (pojedynczego), zwłaszcza z cechami nietypowymi lub w innych okolicznościach zmniejszających pewność rozpoznania, postęp porażenia mimo leczenia antytoksyną powinien skłonić do rozważenia innych rozpoznań. W nietypowych okolicznościach, takich jak udokumentowane narażenie na duże ilości toksyny (np. wyjątkowo duża zawartość toksyny w żywności lub nietypowo duże stężenie toksyny we krwi chorych), władze zdrowia publicznego mogą zalecić zwiększenie lub powtórzenie dawki antytoksyny. Ponieważ jednak ilości toksyny nie oznacza się rutynowo, takie informacje prawdopodobnie nie będą dostępne.",
+   "en": "Antitoxin prevents progression of paralysis; antitoxin administration is not followed immediately by reversal of paralysis already present at the time of administration. In an outbreak or another situation in which the clinical diagnosis of botulism is certain, progressive neurologic illness >24 hours after treatment suggests a circulating toxin level exceeding the neutralization capacity of administered antitoxin. In a person with a suspected sporadic (single) case, especially with atypical features or other circumstances associated with less diagnostic confidence, progression of paralysis despite antitoxin treatment should increase consideration of alternative diagnoses. Under unusual circumstances, such as documented exposure to high levels of toxin (e.g., unusually high toxin content in food or atypically high toxin levels in patients’ circulation), public health officials could recommend increasing or repeating the antitoxin treatment. However, because toxin quantification is not routinely performed, such information is unlikely to be available."
+  },
+  {
+   "t": "p",
+   "pl": "Okres półtrwania (t1/2) w krążeniu chorego siedmiu typów antytoksyny z jednej fiolki wynosi od 7,5 do 34 godzin. Teoretycznie krótszy okres półtrwania mógłby zmniejszać neutralizację toksyny stopniowo wchłanianej z jelita do krwi. W bardzo rzadkich sytuacjach, gdy jest to klinicznie wskazane, druga dawka BAT podana w ciągu 2 tygodni raczej nie wywoła reakcji nadwrażliwości związanej z uczuleniem po pierwszej dawce, bo odpowiedź immunologiczna na nowy antygen zwykle trwa dłużej. Starsze preparaty antytoksyn botulinowych miały dłuższe okresy półtrwania niż BAT.",
+   "en": "The half-life (t1/2) in patients’ circulation of the seven antitoxin types in one vial ranges from 7.5 to 34 hours. Theoretically, a shorter half-life might result in reduced neutralization of toxin that is being absorbed from the gut into the circulation over time. In the highly rare instance in which it is clinically indicated, a second dose of BAT given within 2 weeks is unlikely to result in a hypersensitivity reaction related to sensitization caused by the first dose because it usually takes longer for the immune system to respond to a new antigen. Older formulations of botulinum antitoxins had longer half-lives than BAT."
+  },
+  {
+   "t": "h3",
+   "pl": "Zalecenia",
+   "en": "Recommendations"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Nie podawaj chorym z podejrzeniem botulizmu drugiej dawki BAT, chyba że porażenie wyraźnie postępuje po czasie, w którym pierwsza dawka powinna już zadziałać, a podejrzenie botulizmu jest duże.",
+    "Jeśli objawy neurologiczne postępują > 1 dzień po podaniu jednej fiolki BAT, rozważ inne rozpoznania niż botulizm."
+   ],
+   "en": [
+    "Do not give patients with suspected botulism a second dose of BAT unless progression of paralysis clearly continues after the initial dose should have taken effect and suspicion for botulism is high.",
+    "If neurologic signs progress for >1 day after administration of one vial of BAT, consider diagnoses other than botulism."
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Monitoruj często: nerwy czaszkowe, połykanie, oddech, siłę kończyn; najlepiej ta sama osoba.",
+  "Oddech: 42% dorosłych ma zaburzenia oddychania przy przyjęciu, 46% wymaga intubacji, 87% intubacji w pierwszych 2 dobach; ciężarne 69%, dzieci 25%.",
+  "Spirometria (FVC < 20 ml/kg, MIP < 30, MEP < 40 cm H2O wg GBS), test liczenia na jednym oddechu (≥ 25 = norma; 1 liczba ≈ 116 ml FVC), EtCO2; pulsoksymetria i gazometria – późne wskaźniki.",
+  "Antytoksyna: jedna fiolka i.v. u dorosłego, jak najwcześniej (najlepiej < 24–48 h); nie cofa porażenia, zatrzymuje postęp; podawać przy postępie niezależnie od czasu od początku objawów.",
+  "Anafilaksja < 2%; testów skórnych się nie zaleca; przygotuj adrenalinę i leki przeciwhistaminowe.",
+  "Antytoksyna zmniejsza śmiertelność (OR 0,22); śmiertelność spadła z ok. 70% do < 5% dzięki intensywnej terapii i wentylacji."
+ ],
+ "practice": [
+  "Chory z podejrzeniem botulizmu – OIT lub stały nadzór; seryjna FVC lub liczenie na jednym oddechu co kilka godzin.",
+  "Przy osłabieniu twarzy spirometria przez maskę.",
+  "Postęp objawów > 24 h po antytoksynie – myśl o innym rozpoznaniu (miastenia, GBS) zanim podasz drugą dawkę.",
+  "Monitoruj rytm serca, ciśnienie, zatrzymanie moczu, zaparcie, suchość oczu i ust."
+ ],
+ "safety": [
+  "Prawidłowa saturacja nie wyklucza zbliżającej się niewydolności oddechowej – hipoksja i hiperkapnia pojawiają się późno.",
+  "Porażenie mięśni twarzy maskuje duszność (brak poruszania skrzydełkami nosa); porażenie przepony – paradoksalny ruch brzucha.",
+  "Antytoksyna końska – zawsze w gotowości do leczenia anafilaksji."
+ ],
+ "quiz": [
+  {
+   "q": "Który parametr jest najmniej wiarygodnym wczesnym wskaźnikiem narastającej niewydolności oddechowej w botulizmie?",
+   "options": [
+    "Natężona pojemność życiowa (FVC)",
+    "Test liczenia na jednym oddechu",
+    "Saturacja w pulsoksymetrii",
+    "Końcowowydechowe stężenie CO2"
+   ],
+   "correct": 2,
+   "explain": "Hipoksja i hiperkapnia w chorobach nerwowo-mięśniowych z prawidłową dyfuzją gazów pojawiają się dopiero w późnych etapach niewydolności, więc pulsoksymetria i gazometria mogą długo być prawidłowe. FVC, liczenie na jednym oddechu i rosnące EtCO2 wychwytują problem wcześniej."
+  },
+  {
+   "q": "Jaka wartość FVC wiązała się z koniecznością wentylacji mechanicznej (dane z zespołu Guillaina-Barrégo, przeniesione na botulizm)?",
+   "options": [
+    "< 30 ml/kg",
+    "< 40 ml/kg",
+    "< 10 ml/kg",
+    "< 20 ml/kg"
+   ],
+   "correct": 3,
+   "explain": "W zespole Guillaina-Barrégo z koniecznością wentylacji wiązały się FVC < 20 ml/kg, maksymalne ciśnienie wdechowe < 30 cm H2O i wydechowe < 40 cm H2O; wytyczne proponują stosować te progi także w botulizmie."
+  },
+  {
+   "q": "Co należy zrobić przed podaniem heptawalentnej antytoksyny botulinowej (BAT)?",
+   "options": [
+    "Wykonać test skórny i podać antytoksynę dopiero przy ujemnym wyniku",
+    "Przygotować adrenalinę i leki przeciwhistaminowe, bez testu skórnego",
+    "Podać profilaktycznie glikokortykosteroid i odczekać 24 godziny",
+    "Odczekać na wynik biotestu na myszach z surowicy chorego"
+   ],
+   "correct": 1,
+   "explain": "Testów skórnych już się nie zaleca (uciążliwe, mała wartość predykcyjna dodatnia). Zaleca się dostępność adrenaliny i leków przeciwhistaminowych oraz obserwację przez personel umiejący leczyć anafilaksję; ryzyko anafilaksji wynosi < 2%."
+  },
+  {
+   "q": "Chory z podejrzeniem botulizmu zgłasza się 9. dnia choroby, a porażenie nadal postępuje. Co zalecają wytyczne?",
+   "options": [
+    "Podać antytoksynę – postęp oznacza, że toksyna wciąż krąży",
+    "Nie podawać antytoksyny – po 7 dniach toksyny już nie ma",
+    "Podać antytoksynę tylko po dodatnim wyniku z surowicy",
+    "Zastosować plazmaferezę zamiast antytoksyny"
+   ],
+   "correct": 0,
+   "explain": "Postępujące porażenie świadczy o krążącej toksynie, dlatego antytoksynę podaje się niezależnie od czasu od początku objawów. Mniejszej korzyści spodziewa się dopiero u chorych bez postępu i bez zachowanej czynności mięśni, zwłaszcza > 7 dni od początku."
+  },
+  {
+   "q": "Jaka jest standardowa dawka BAT u dorosłego?",
+   "options": [
+    "Dwie fiolki we wlewie dożylnym",
+    "Jedna fiolka domięśniowo",
+    "Jedna fiolka we wlewie dożylnym",
+    "Dawka zależna od masy ciała"
+   ],
+   "correct": 2,
+   "explain": "Standardowa dawka dla dorosłego to jedna fiolka we wlewie dożylnym; zawiera 10- do 100-krotny nadmiar antytoksyny względem stężeń toksyny mierzonych u chorych. Dawkę według masy ciała stosuje się u dzieci."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Monitorowanie oddechowe w botulizmie",
+   "back": "Seryjnie: FVC, MIP/MEP, test liczenia na jednym oddechu, EtCO2, częstość oddechów, mięśnie dodatkowe, oddech paradoksalny; pulsoksymetria i gazometria – późne."
+  },
+  {
+   "front": "„Reguła 20/30/40”",
+   "back": "FVC < 20 ml/kg, MIP < 30 cm H2O, MEP < 40 cm H2O – wiązały się z koniecznością wentylacji (dane z GBS)."
+  },
+  {
+   "front": "Test liczenia na jednym oddechu",
+   "back": "Głęboki wdech, liczenie 2 liczby/s; 1 liczba ≈ 116 ml FVC; ≥ 25 – prawidłowa czynność mięśni oddechowych."
+  },
+  {
+   "front": "Kiedy intubacje w botulizmie?",
+   "back": "46% dorosłych wymaga intubacji; 87% z nich w pierwszych 2 dniach hospitalizacji."
+  },
+  {
+   "front": "Antytoksyna botulinowa – zasady",
+   "back": "Jak najwcześniej (najlepiej < 24–48 h), 1 fiolka i.v. u dorosłego, bez testu skórnego, z adrenaliną w gotowości; zatrzymuje postęp, nie cofa porażenia."
+  },
+  {
+   "front": "Kiedy antytoksyna później w chorobie?",
+   "back": "Zawsze, gdy porażenie postępuje – niezależnie od dnia choroby; mniejsza korzyść bez postępu i > 7 dni."
+  },
+  {
+   "front": "Postęp > 24 h po antytoksynie",
+   "back": "Przy pewnym rozpoznaniu – możliwy nadmiar toksyny; w przypadku sporadycznym – rozważ inne rozpoznania (miastenia, GBS). Druga dawka tylko przy wyraźnym postępie i dużym podejrzeniu."
+  }
+ ],
+ "gloss": {
+  "BAT": "Heptawalentna (A–G) końska antytoksyna botulinowa (ang. botulism antitoxin heptavalent) – w USA z rezerw CDC.",
+  "BoNT": "Neurotoksyna botulinowa (ang. botulinum neurotoxin).",
+  "EMG": "Elektromiografia.",
+  "RNS": "Powtarzana stymulacja nerwu – próba męczliwości (ang. repetitive nerve stimulation).",
+  "NCS": "Badanie przewodnictwa nerwowego (ang. nerve conduction study).",
+  "MIPLD50": "Dawka toksyny zabijająca 50% myszy po podaniu dootrzewnowym – jednostka siły toksyny botulinowej.",
+  "EtCO2": "Końcowowydechowe stężenie dwutlenku węgla (kapnometria).",
+  "FVC": "Natężona pojemność życiowa (ang. forced vital capacity).",
+  "NMBA": "Leki blokujące przewodnictwo nerwowo-mięśniowe (zwiotczające; ang. neuromuscular blocking agents).",
+  "GBS": "Zespół Guillaina-Barrégo (ang. Guillain-Barré syndrome).",
+  "BabyBIG": "Ludzka immunoglobulina botulinowa anty-A/anty-B do leczenia botulizmu niemowlęcego.",
+  "ZŻG": "Zakrzepica żył głębokich.",
+  "GIS": "Główny Inspektorat Sanitarny."
+ }
+}

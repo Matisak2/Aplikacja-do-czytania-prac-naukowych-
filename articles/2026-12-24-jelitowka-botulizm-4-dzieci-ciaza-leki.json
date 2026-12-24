@@ -1,0 +1,549 @@
+{
+ "id": "2026-12-24-jelitowka-botulizm-4-dzieci-ciaza-leki",
+ "date": "2026-12-24",
+ "kind": "podstawy",
+ "domain": "zakazne",
+ "extra": "jelitowka",
+ "minutes": 23,
+ "minutesFull": 23,
+ "long": false,
+ "lek": true,
+ "title": "Botulizm – wytyczne CDC 2021 (4/4): dzieci, ciąża, karmienie piersią, niedobory i leki przeciwwskazane",
+ "titleOrig": "Clinical Guidelines for Diagnosis and Treatment of Botulism, 2021",
+ "why": "Ostatnia część: jak dawkować antytoksynę u dzieci (i dlaczego masa ciała to nie wszystko), co z ciężarną i karmiącą, jak dzielić antytoksynę przy niedoborze – i **których leków unikać** (aminoglikozydy, magnez, klindamycyna, zwiotczające). Na koniec opieka nad przytomnym, porażonym chorym.",
+ "scope": {
+  "full": true,
+  "text": "Część 4 z 4 pełnego tłumaczenia: niemowlęta i dzieci, kobiety w ciąży, niedobory antytoksyny, inne leczenie, leki stosowane ostrożnie, mleko kobiece, intensywna terapia i leczenie podtrzymujące, podsumowanie."
+ },
+ "readerNotes": [
+  "**Kontekst:** wytyczne amerykańskie (CDC) – opisują organizację w USA (CDC, stanowe wydziały zdrowia, BAT z rezerwy narodowej). Zasady kliniczne są uniwersalne. Większość danych to opisy przypadków i serie przypadków (botulizm jest rzadki), więc siła dowodów jest ograniczona – autorzy sami to podkreślają.",
+  "**Polska:** botulizm jest chorobą zakaźną podlegającą obowiązkowemu zgłoszeniu (już przy podejrzeniu) do **państwowej inspekcji sanitarnej (sanepid)**. Rolę konsultacji CDC pełni u nas sanepid i oddziały chorób zakaźnych; antytoksynę (w Polsce zwykle trójwalentną ABE lub inną dostępną z rezerw) organizuje się przez sanepid / GIS i ośrodki toksykologii – sprawdź aktualną procedurę w swoim województwie (💬 komentarz, nie z wytycznych). Badania potwierdzające (biotest na myszach) wykonuje m.in. NIZP PZH-PIB.",
+  "**Literówka w oryginale:** „3,4-diaminopuridine” – chodzi o 3,4-diaminopirydynę (amifamprydynę).",
+  "**Antybiotyki:** botulizm pokarmowy nie wymaga antybiotyku; w botulizmie przyrannym podstawą jest opracowanie chirurgiczne rany – jeśli potrzebny antybiotyk, w innych wytycznych zwykle penicylina lub metronidazol (💬 komentarz), z unikaniem aminoglikozydów i klindamycyny.",
+  "**Miód a niemowlęta (💬 komentarz):** botulizm niemowlęcy jest tu tylko wspomniany; w Polsce nie podaje się miodu dzieciom < 12. miesiąca życia."
+ ],
+ "source": {
+  "authors": "Agam K. Rao, Jeremy Sobel, Kevin Chatham-Stephens, Carolina Luquez",
+  "journal": "MMWR Recommendations and Reports",
+  "year": 2021,
+  "doi": "10.15585/mmwr.rr7002a1",
+  "pmid": "33956777",
+  "pmcid": "PMC8112830",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8112830/",
+  "citation": "Rao AK, Sobel J, Chatham-Stephens K, Luquez C. Clinical Guidelines for Diagnosis and Treatment of Botulism, 2021. MMWR Recomm Rep. 2021;70(2):1-30."
+ },
+ "license": {
+  "name": "Dokument urzędowy – domena publiczna (praca rządu USA, CDC; „All material in the MMWR Series is in the public domain”)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8112830/",
+  "changes": "Pełne tłumaczenie na język polski (bez bibliografii i numerów odnośników), podzielone na 4 części; ryciny 1–2 (algorytmy) opisano słownie; przypisy tabel oznaczono symbolami; dodano „Dlaczego warto”, „Czytaj krytycznie” (komentarze dotyczące Polski), wnioski, quiz i fiszki."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Niemowlęta i dzieci",
+   "en": "Infants and Children"
+  },
+  {
+   "t": "h3",
+   "pl": "Zespół botulizmu niemowlęcego",
+   "en": "Infant Botulism Syndrome"
+  },
+  {
+   "t": "p",
+   "pl": "Zespół zwany botulizmem niemowlęcym to skrajnie rzadka, sporadyczna choroba wywołana kolonizacją jelita przez laseczki _Clostridium_ i wytwarzaniem toksyny _in situ_. Pojedynczy przypadek podejrzewanego botulizmu u niemowlęcia zwykle uznaje się za botulizm niemowlęcy. Niniejsze wytyczne nie dotyczą zespołu botulizmu niemowlęcego, w którym wskazanym leczeniem jest ludzka antytoksyna botulinowa anty-A, anty-B (BabyBIG), dostępna po konsultacji w Programie Leczenia i Zapobiegania Botulizmowi Niemowlęcemu Departamentu Zdrowia Publicznego Kalifornii. Zespół botulizmu niemowlęcego wywołany innymi typami toksyny można leczyć BAT. Niemowlęta mogą jednak zachorować także po połknięciu gotowej toksyny. Jeśli niemowlę choruje w ramach grupy przypadków botulizmu, prawdopodobnie zostało narażone na toksynę z żywności lub środowiska, a choroba to raczej botulizm u niemowlęcia niż zespół botulizmu niemowlęcego. W takich okolicznościach niemowlę powinno otrzymać BAT i być leczone według niniejszych wytycznych.",
+   "en": "The syndrome known as infant botulism is an exceedingly rare and sporadic disease caused by colonization of the intestine by Clostridia and in situ toxin production. A single case of suspected botulism in an infant is usually presumed to be infant botulism. These guidelines do not address the syndrome of infant botulism, for which the indicated treatment is human-origin anti-A, anti-B botulinum antitoxin (BabyBIG), available after consultation from the California Department of Public Health Infant Botulism Treatment and Prevention Program. Infant botulism syndrome caused by other toxin types may be treated with BAT. However, infants can be affected by toxin that they ingest. If an infant is affected as part of a group of botulism cases, the infant has likely been exposed to a toxin from food or the environment, and the illness is likely to be botulism in an infant rather than the syndrome of infant botulism. In such circumstances, the infant should receive BAT and be treated using these guidelines."
+  },
+  {
+   "t": "h3",
+   "pl": "Dawka",
+   "en": "Dose"
+  },
+  {
+   "t": "p",
+   "pl": "Zatwierdzona przez FDA dawka BAT u niemowląt (< 1. roku życia) to **10% dawki dla dorosłego**, niezależnie od masy ciała. Dawka BAT u dzieci (1–16 lat) wynosi 20–100% dawki dla dorosłego, według 10 kategorii masy ciała. Dawki te wyprowadzono z reguły Salisbury’ego – metody wyznaczania przedziałów dawkowania u dzieci według masy ciała: u dzieci ważących < 66 funtów (30 kg) podwaja się masę ciała (w kg), by uzyskać odsetek dawki dla dorosłego; u dzieci ważących ≥ 66 funtów (30 kg) do masy ciała dodaje się 66 funtów (30 kg), by uzyskać odsetek dawki dla dorosłego. Dawkowanie według masy ciała może jednak nie zapewnić dziecku dawki o wystarczającej zdolności neutralizacyjnej.",
+   "en": "The FDA-approved BAT dose for infants (persons aged <1 year) is 10% of the adult dose, regardless of weight. The BAT dose for children (persons aged 1–16 years) is 20%–100% of the adult dose, according to 10 weight-based categories. These doses were derived using the Salisbury rule, which is a method of calculating weight-based brackets for dosing in children: for children who weigh <66 lb (30 kg), double the body weight to determine the percentage of the adult dose to use; for children who weigh ≥66 lb (30 kg), add 66 lb (30 kg) to the body weight to determine the percentage of the adult dose to use. However, weight-based dosing might not provide a dose of sufficient neutralizing capacity in a child."
+  },
+  {
+   "t": "p",
+   "pl": "Antytoksyna botulinowa działa przez neutralizację toksyny krążącej we krwi, jeszcze niezwiązanej z synaptycznymi zakończeniami nerwowymi. Ilość krążącej toksyny nie jest więc proporcjonalna do masy ciała chorego, lecz odzwierciedla połkniętą dawkę toksyny. Połknięta dawka może nie być proporcjonalna do ilości zjedzonego pokarmu, bo rozmieszczenie toksyny w żywności bywa bardzo nierównomierne. Bezwzględna ilość toksyny botulinowej u dziecka może być taka sama jak u dorosłego, który zjadł tę samą skażoną żywność, ale może też być większa. Dlatego ilość potrzebnej antytoksyny neutralizującej musi być proporcjonalna do ilości obecnej toksyny i może oznaczać taką samą (lub większą) dawkę jak u dorosłego.",
+   "en": "Botulinum antitoxin acts by neutralizing toxin in the circulation not yet bound to synaptic nerve endings. Therefore, the amount of toxin in circulation is not proportional to the patient’s weight and instead reflects the dose of toxin ingested. The dose ingested might not be proportional to the volume of food consumed because the distribution of toxin in a food can vary widely. The absolute amount of botulinum toxin in a child might be no different from, but could also be greater than, the amount in an adult who ate the same contaminated food. Therefore, the amount of neutralizing antitoxin required needs to be proportional to the amount of toxin present and could result in the same (or greater) dose than for an adult."
+  },
+  {
+   "t": "p",
+   "pl": "Leczenie botulizmu u dzieci bez względu na masę ciała opisano w jednej publikacji: 12 chorych w wieku 4–61 lat w prowincji Syczuan w Chinach otrzymało po 100 000 jednostek antytoksyny, bez dostosowania dawki do wieku ani masy ciała. Choć nie podano danych o ciężkości choroby ani wynikach leczenia według wieku, czas hospitalizacji wynosił 5–19 dni (mediana: 8 dni), bez zgonów. Opublikowano kilka innych opisów przypadków u dzieci, ale bez szczegółowych danych o schemacie dawkowania.",
+   "en": "Treatment of pediatric botulism without regard to body weight has been reported in one publication, which documented that 12 patients aged 4–61 years in Sichuan Province, China, all received 100,000 units of antitoxin, with no adjustment of dose for age or weight. Although no data were reported on severity of morbidity or outcome by age, the length of stay in the hospital ranged from 5 to 19 days (median: 8 days), with no deaths. Several other case reports involving children have been published but without specific data on dosing regimen."
+  },
+  {
+   "t": "p",
+   "pl": "Jak opisano w rozdziałach o leczeniu dorosłych antytoksyną botulinową, jeśli dziecko wymaga drugiej dawki BAT (sytuacja bardzo nietypowa, wskazana klinicznie, gdy porażenie postępuje > 24 godziny po pierwszej dawce antytoksyny, a rozpoznanie botulizmu jest bardzo pewne), dawka ta raczej nie wywoła reakcji nadwrażliwości z powodu uczulenia po pierwszej dawce. Układ odpornościowy potrzebuje tygodni na pełną odpowiedź humoralną po wprowadzeniu antygenu; reakcja alergiczna na drugą dawkę w ciągu do 2 tygodni byłaby więc mało prawdopodobna.",
+   "en": "As noted in the sections pertaining to botulinum antitoxin treatment of adults, if a child needs a second dose of BAT (a situation that is highly unusual and is clinically indicated by progression of paralysis >24 hours after administration of a first dose of antitoxin, with high confidence in the diagnosis of botulism), the dose is unlikely to result in a hypersensitivity reaction because of sensitization caused by the first dose. The immune system takes weeks to complete the humoral immune response after introduction of antigen; therefore, an allergic reaction to a second dose within a period of up to 2 weeks would be unlikely."
+  },
+  {
+   "t": "h3",
+   "pl": "Najważniejsze dla klinicystów",
+   "en": "Key Point for Clinicians"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Choć ulotka BAT zaleca dawkowanie według masy ciała, brak danych, by ta metoda była skuteczniejsza niż dawkowanie według ilości toksyny ani by działania niepożądane zależały od dawki. Dzieci, które połknęły dużą ilość toksyny, mogą wymagać więcej antytoksyny, niż wynika z dawki według masy ciała podanej w ulotce BAT."
+   ],
+   "en": [
+    "Although weight-based dosing of BAT is advised in the package insert, evidence is lacking to suggest this method is more effective than dosing based on toxin load or that adverse reactions are dose related. Children who have ingested a large amount of toxin might require more antitoxin than is indicated by the weight-based dose described in the BAT package insert."
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Zalecenie",
+   "en": "Recommendation"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Dzieci z podejrzeniem botulizmu pokarmowego leczone BAT w dawce według masy ciała (zgodnie z ulotką) należy ściśle monitorować pod kątem nasilania się porażenia. Gdy rozpoznanie botulizmu jest dość pewne, brak odpowiedzi na leczenie może wskazywać na zbyt małą dawkę – należy wtedy rozważyć ponowne leczenie."
+   ],
+   "en": [
+    "Children suspected of having foodborne botulism and treated with BAT according to the weight-based dose described in the package insert should be monitored closely for worsening paralysis. When confidence in the diagnosis of botulism is substantial, a lack of response to the treatment might indicate that the dose was insufficient, and retreatment should be considered."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Kobiety w ciąży",
+   "en": "Pregnant Women"
+  },
+  {
+   "t": "p",
+   "pl": "Przegląd systematyczny objął 17 przypadków botulizmu u kobiet w ciąży leczonych antytoksyną. Nie opisano powikłań związanych z antytoksyną ani u chorych, ani u ich płodów. Choć z powodu małej liczby przypadków nie wykonano testów statystycznych efektu leczniczego antytoksyny, opisowe wyniki sugerowały, że – jak u kobiet niebędących w ciąży – antytoksyna poprawiała wyniki leczenia, gdy podano ją wcześnie.",
+   "en": "A systematic review assessed 17 cases of botulism among pregnant women treated with antitoxin. No antitoxin-related complications were reported in the patients or their fetuses. Although statistical testing of the therapeutic effects of antitoxin administration was not performed because of the small number of cases, descriptive findings suggested that, as in nonpregnant patients, antitoxin improved outcomes when administered early."
+  },
+  {
+   "t": "p",
+   "pl": "Ogólne zasady opieki oddechowej sugerują, że istniejące choroby układu oddechowego (np. obturacyjne lub restrykcyjne choroby płuc) albo stany fizjologiczne lub anatomiczne (np. ciąża, otyłość i wady ściany klatki piersiowej) mogą zwiększać ryzyko niewydolności oddechowej u chorych na botulizm w porównaniu z populacją ogólną. Wcześniejsze podanie antytoksyny może pomóc zapobiec niewydolności oddechowej u tych chorych.",
+   "en": "General principles of respiratory care suggest that preexisting respiratory diseases (e.g., obstructive or restrictive lung disease) or physiologic or anatomic conditions (e.g., pregnancy, obesity, and chest wall malformation) might increase the risk for respiratory compromise in patients with botulism compared with those in the general population. Earlier antitoxin administration might help prevent respiratory failure in these patients."
+  },
+  {
+   "t": "h3",
+   "pl": "Zalecenie",
+   "en": "Recommendation"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Kobiety w ciąży z podejrzeniem botulizmu pokarmowego należy leczyć BAT tak samo jak chore niebędące w ciąży."
+   ],
+   "en": [
+    "Pregnant women with suspected foodborne botulism should be treated with BAT in the same manner as nonpregnant patients."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Niedobory antytoksyny",
+   "en": "Antitoxin Shortages"
+  },
+  {
+   "t": "p",
+   "pl": "Rząd USA ma duży zapas BAT. Fiolki przechowuje się w magazynach Strategicznej Rezerwy Narodowej (ang. _Strategic National Stockpile_) w gotowości do natychmiastowej wysyłki. W placówce leczącej chorych może wystąpić przejściowy niedobór z powodu czasu potrzebnego na wysyłkę i dystrybucję. Teoretycznie niedobór mógłby wystąpić w bardzo dużym ognisku, w którym liczba przypadków przekroczyłaby liczbę dawek w rezerwie narodowej. Zależnie od nasilenia niedoboru do zasobów antytoksyny mogą mieć zastosowanie awaryjne lub kryzysowe standardy opieki.",
+   "en": "The U.S. government has a large stock of BAT. Vials are stored in facilities of the Strategic National Stockpile in readiness for immediate shipment. A temporary shortage might occur at a clinical facility treating patients because of the time required for shipment and distribution. Theoretically, a shortage could occur during a very large outbreak in which cases exceed the doses in the national stockpile. Depending on the severity of shortage, contingency or crisis standards of care might apply to the antitoxin supply."
+  },
+  {
+   "t": "p",
+   "pl": "Bez ograniczeń zasobów BAT podaje się zwykle chorym z postępującymi objawami botulizmu; ryzyko podania BAT w warunkach starannego monitorowania i łatwego dostępu do intensywnej terapii jest dość małe, a korzyści z zapobiegania postępowi porażenia – duże. **Antytoksyny nie należy podawać osobom bez objawów.** W warunkach wymagających awaryjnego lub kryzysowego standardu opieki z powodu niedoboru BAT stosuje się coraz bardziej restrykcyjne kryteria, by wybrać chorych, którzy z większym prawdopodobieństwem odniosą korzyść z antytoksyny. Dostępne dane nie wskazują jednoznacznie cech klinicznych pozwalających wybrać takich chorych. Pewne przesłanki mogą jednak pomóc lekarzom w decyzjach o podaniu antytoksyny w czasie jej niedoboru.",
+   "en": "Under conditions without resource restrictions, BAT is typically administered to patients with progressing signs of botulism; the risks from BAT administration in a carefully monitored setting with readily available intensive care are quite low, and the benefits of preventing progression of paralysis are substantial. Antitoxin should not be administered to asymptomatic patients. In settings requiring contingency or crisis standards of care because of a BAT shortage, increasingly restrictive criteria are applied to identify the patients more likely to benefit from antitoxin administration. Available data do not provide unequivocal clinical characteristics or features that identify patients more likely to benefit from antitoxin treatment. However, certain considerations might assist physicians in making antitoxin administration decisions during an antitoxin shortage."
+  },
+  {
+   "t": "p",
+   "pl": "Nadrzędnym celem leczenia antytoksyną jest zapobieganie niewydolności oddechowej – głównej przyczynie zgonów we wczesnych etapach botulizmu. Leczenie niewydolności oddechowej wymaga intubacji i wentylacji mechanicznej, z ich ryzykiem i powikłaniami, oraz zasobów na długą intensywną terapię i hospitalizację. To z kolei może wywołać lub pogłębić niedobory respiratorów i innych zasobów. Dlatego przy niedoborze respiratorów antytoksynę należy stosować tak, by jak najbardziej ograniczyć występowanie niewydolności oddechowej (tj. podawać ją chorym, którzy jeszcze nie wymagają intubacji, ale u których choroba może nadal postępować).",
+   "en": "The overarching objective of antitoxin treatment is to prevent respiratory failure, the principal cause of death in the early stages of botulism. Treating respiratory failure requires intubation and mechanical ventilation, with its attendant risks and complications, as well as resources for protracted intensive care and hospitalization. These steps might in turn create or exacerbate shortages of ventilators and other resources. Thus, when there is a shortage of ventilators, antitoxin should be used in a way that minimizes the occurrence of respiratory failure (i.e., administration of antitoxin to patients who do not yet require intubation but whose illness might still be progressing)."
+  },
+  {
+   "t": "p",
+   "pl": "Wczesne podanie antytoksyny botulinowej (≤ 2 dni od początku objawów) zmniejsza śmiertelność ogółem i czas hospitalizacji. Wśród chorych bez niewydolności oddechowej dane nie pozwalają z pewnością wskazać tych, którzy najbardziej skorzystają z antytoksyny. U części chorych z łagodnymi objawami niewydolność oddechowa nie rozwinie się nawet bez leczenia, a część chorych z szybko postępującym botulizmem mimo antytoksyny podanej w pierwszym dniu objawów wymaga intubacji i wentylacji mechanicznej.",
+   "en": "Early administration of botulinum antitoxin (≤2 days from symptom onset) reduces overall death and duration of hospitalization. Among patients who have not experienced respiratory failure, data are insufficient to indicate with certainty those who will benefit most from antitoxin treatment. Some patients with mild symptoms will not progress to experiencing respiratory compromise even without treatment, and some patients with rapidly progressing botulism, even when treated with antitoxin on the first day of symptoms, nevertheless require intubation and mechanical ventilation."
+  },
+  {
+   "t": "p",
+   "pl": "Personel powinien często wykonywać ukierunkowane badania neurologiczne chorych niewymagających intubacji, by wychwycić tych, u których objawy postępują i którzy mają większe ryzyko niewydolności oddechowej (zob. rozdział o monitorowaniu postępu choroby w części 3). Największe ryzyko mają prawdopodobnie chorzy, u których objawy postępują szybko (w ciągu godzin). Nie wiadomo jednak, jakie czynniki wiążą się z niewydolnością oddechową u chorych szybko leczonych antytoksyną, ani którzy chorzy wymagaliby intubacji, gdyby nie otrzymali antytoksyny. Nie wiadomo też, czy antytoksyna podana chorym z postępującymi objawami neurologicznymi skraca czas wentylacji mechanicznej.",
+   "en": "Staff should conduct frequent, focused neurologic examinations of patients who do not need intubation to identify those whose signs and symptoms are progressing and who are at greater risk for respiratory failure (see Monitoring Illness Progression in Patients with Botulism). Patients whose signs and symptoms progress rapidly (over hours) are likely at highest risk. However, factors associated with respiratory failure among patients who received prompt treatment with antitoxin are not known, nor is which patients would have required intubation had they not received antitoxin. Also unknown is whether antitoxin administered to patients whose neurologic findings are progressing decreases the duration of mechanical ventilation."
+  },
+  {
+   "t": "p",
+   "pl": "Standardowa dawka BAT dla dorosłego (jedna fiolka) zawiera tyle antytoksyny typów A, B, C, E i F, by zneutralizować ok. 100-krotność zmierzonego stężenia toksyny w surowicy praktycznie wszystkich chorych na botulizm typu A, B lub E, u których oznaczono stężenie krążącej toksyny, oraz tyle antytoksyny typów D i G, by zneutralizować ok. 10-krotność zmierzonego stężenia toksyny. Dane te sugerują, że w czasie niedoboru standardową dawkę BAT dla dorosłego można rozsądnie **podzielić między dwóch lub więcej chorych**, zachowując akceptowalny nadmiar zdolności neutralizacyjnej. Nie jest jednak znana górna granica dawki toksyny botulinowej, którą można połknąć, ani maksymalne stężenie w surowicy możliwe u osób z botulizmem po przypadkowym narażeniu lub po celowym skażeniu.",
+   "en": "The standard adult dose of BAT (one vial) contains sufficient amounts of antitoxin types A, B, C, E, and F to neutralize approximately 100-fold the measured serum toxin level for virtually all patients with botulism type A, B, or E in whom circulating botulinum toxin levels have been quantified and sufficient antitoxin of types D and G to neutralize approximately tenfold the measured serum toxin level. These figures suggest that the standard adult dose of BAT could reasonably be divided among two or more patients during a shortage while maintaining an acceptable excess of neutralization capacity. However, there is no known limit to the dose of botulinum toxin that can be ingested, nor is there a known maximum serum level that can be attained in persons who have botulism from unintentional exposure or from a deliberate contamination event."
+  },
+  {
+   "t": "p",
+   "pl": "Etyczne decyzje o przydziale ograniczonych zasobów w czasie niedoboru nie ograniczają się do wykorzystania zasobów w sposób najwłaściwszy klinicznie. Wymagają uwzględnienia zasad sprawiedliwości i równości – wszystkie osoby z jednakowym prawdopodobieństwem korzyści z leczenia powinny mieć podobną szansę na jego otrzymanie. Schematy przydziału powinny uwzględniać preferencje społeczności. Na przykład w niektórych społecznościach lub kulturach dzieci uważa się za grupę uprzywilejowaną (priorytetową). W czasie nagłego niedoboru nie da się zadowalająco ustalić nowych procedur przydziału antytoksyny, łączących kryteria kliniczne, sprawiedliwość, równość i preferencje społeczności. Sposoby i kryteria przydziału należy opracować w ramach planowania na wypadek sytuacji nadzwyczajnych, w przemyślanym, przejrzystym procesie z udziałem pełnego grona interesariuszy, w tym osób, które potrafią wyrazić preferencje społeczności.",
+   "en": "Ethical decision-making on the allocation of scarce resources during a shortage is not limited to using resources in the manner that is most clinically appropriate. This type of decision-making requires incorporating principles of fairness and equity, meaning that all persons equally likely to benefit from therapy have a similar chance of receiving treatment. Allocation schemes should take into account community preferences. For example, in some communities or cultures, children are considered a privileged, or priority, group. During a shortage emergency, new procedures that incorporate clinical criteria, standards of fairness, equity, and community preferences for allocation of antitoxin cannot be satisfactorily established. Allocation approaches and criteria should be developed as part of emergency planning, using a deliberate, transparent process that incorporates the full range of stakeholders, including those who can articulate the preferences of the community."
+  },
+  {
+   "t": "h3",
+   "pl": "Najważniejsze dla klinicystów",
+   "en": "Key Points for Clinicians"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "W podejmowaniu decyzji może pomóc staranna ocena przebiegu choroby i monitorowanie chorych, by wskazać tych z największym ryzykiem zatrzymania oddechu.",
+    "Największe ryzyko niewydolności oddechowej mają chorzy, którzy nie wymagają intubacji, ale ich objawy postępują.",
+    "Chorych, którzy nie wymagają intubacji, nie mają zaburzeń oddychania i u których wiarygodnie stwierdzono stabilne (niepostępujące) objawy, można uznać za mniej zagrożonych niewydolnością oddechową.",
+    "Chorzy, którzy nie wymagają intubacji, ale ich objawy postępują, prawdopodobnie odniosą pewną korzyść z antytoksyny.",
+    "Ograniczone dane wskazują, że u chorych zgłaszających się > 7 dni od początku choroby rzadziej występuje krążąca toksyna botulinowa.",
+    "Żadne kryteria demograficzne nie pozwalają jednoznacznie wskazać chorych na botulizm, którzy z większym prawdopodobieństwem skorzystają z antytoksyny."
+   ],
+   "en": [
+    "Carefully assessing history of illness and monitoring patients to identify those at greatest risk for progress to respiratory arrest might help in decision-making.",
+    "Patients who do not require intubation but have progressing signs and symptoms are at highest risk for developing respiratory compromise.",
+    "Patients who do not require intubation, do not have respiratory compromise, and are reliably observed to have stable (nonprogressing) signs or symptoms might be considered to be at less risk for developing respiratory compromise.",
+    "Patients who do not require intubation but have progressing signs or symptoms are likely to receive some benefit from antitoxin administration.",
+    "Limited data indicate that patients who seek care >7 days after illness onset are less likely to have botulinum toxin in circulation.",
+    "No demographic criteria can be used to definitely identify patients with botulism who are more likely to benefit from antitoxin treatment."
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Zalecenie",
+   "en": "Recommendation"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Z wyprzedzeniem opracuj sposób postępowania w razie niedoboru BAT w ramach planowania na wypadek sytuacji nadzwyczajnych, z udziałem pełnego grona interesariuszy, w tym społeczności lokalnych."
+   ],
+   "en": [
+    "Proactively develop an approach to handle BAT shortages as part of an emergency planning process that incorporates the full range of stakeholders, including local communities."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Leczenie inne niż antytoksyna botulinowa",
+   "en": "Treatments Other than Botulinum Antitoxin"
+  },
+  {
+   "t": "p",
+   "pl": "Metaanaliza nie wykazała dotąd skuteczności żadnego swoistego leczenia poza antytoksyną botulinową. Niektóre metody omówione w tym rozdziale są nadal badane.",
+   "en": "A meta-analysis found no evidence for effectiveness of any specific treatment other than botulinum antitoxin to date. Research is ongoing for certain modalities addressed in this section."
+  },
+  {
+   "t": "h3",
+   "pl": "Węgiel aktywowany, glikol polietylenowy, agoniści cholinergiczni i plazmafereza",
+   "en": "Activated Charcoal, Polyethylene Glycol, Cholinergic Agonists, and Plasmapheresis"
+  },
+  {
+   "t": "p",
+   "pl": "Nie ma danych o skuteczności węgla aktywowanego w leczeniu botulizmu u ludzi. W badaniu na myszach dodanie węgla aktywowanego do toksyny botulinowej wstrzykiwanej dootrzewnowo w pełni chroniło przed objawami i zgonem. Doustne podanie węgla aktywowanego u ludzi może się jednak wiązać z powikłaniami. Na przykład u chorych z osłabionym odruchem wymiotnym lub połykania może dojść do aspiracji i zachłystowego zapalenia płuc, a węgiel aktywowany w jelicie może utrudniać leczenie niedrożności porażennej. Choć proponowano preparaty glikolu polietylenowego, by przyspieszyć usuwanie toksyny z jelita, nie ma dowodów na ich korzyść. Agonistów cholinergicznych, takich jak guanidyna i 3,4-diaminopirydyna, stosowano, próbując pobudzić uwalnianie acetylocholiny, bo używa się ich w leczeniu innych chorób nerwowo-mięśniowych – z pozornie przemijającym efektem. Chorych leczono też plazmaferezą – bez wyraźnej korzyści.",
+   "en": "No data exist on the effectiveness of activated charcoal in the treatment of humans with botulism. A study in mice showed that adding activated charcoal to botulinum toxin injected intraperitoneally provided full protection from signs and death. However, oral administration of activated charcoal in humans might be associated with complications. For example, aspiration and resultant pneumonitis could occur among patients with decreased gag or swallow reflexes, and activated charcoal in the gut might complicate the management of ileus. Although polyethylene glycol preparations have been proposed to speed efflux of toxin from the gut, no evidence of benefit exists. Cholinergic agonists such as guanidine and 3,4-diaminopuridine have been used in attempts to stimulate acetylcholine release because they have been used in the treatment of other neuromuscular illnesses, with apparently transient effects. Patients have also been treated with plasmapheresis, with no clear benefit."
+  },
+  {
+   "t": "h3",
+   "pl": "Leki przeciwdrobnoustrojowe",
+   "en": "Antimicrobials"
+  },
+  {
+   "t": "p",
+   "pl": "**Leki przeciwdrobnoustrojowe nie przynoszą korzyści w leczeniu botulizmu.** Zgłaszano teoretyczne obawy, że po leczeniu przeciwdrobnoustrojowym z rozpadających się laseczek _Clostridium_ może się uwalniać więcej toksyny botulinowej. Botulizm przyranny wywołuje kolonizacja beztlenowej rany przez laseczki; leczenie polega przede wszystkim na opracowaniu chirurgicznym rany i powinno uwzględniać sytuację kliniczną każdego chorego.",
+   "en": "Antimicrobials do not provide any benefit in treatment of botulism. Theoretical concerns have been raised concerning increased botulinum toxin release from lysed Clostridia organisms after antimicrobial treatment. Wound botulism is caused by clostridial colonization of an anaerobic wound, treatment of which is generally centered on debridement; treatment should address each patient’s clinical situation."
+  },
+  {
+   "t": "p",
+   "pl": "**Aminoglikozydy** działają _in vitro_ jak leki blokujące przewodnictwo nerwowo-mięśniowe (ang. _neuromuscular blocking agents_, NMBA) i według pojedynczych doniesień nasilają botulizm u kilku gatunków zwierząt i u ludzi z botulizmem niemowlęcym. Ponadto opisywano wykorzystanie aminoglikozydów jako pomocy w rozpoznawaniu botulizmu w modelach mysich. Siła blokady nerwowo-mięśniowej jest największa dla neomycyny i maleje kolejno dla gentamycyny, streptomycyny, kanamycyny, amikacyny i tobramycyny. Efekt występuje częściej przy podaniu na błony surowicze (np. dootrzewnowo), ale opisywano go przy wszystkich drogach podania, częściej u chorych otrzymujących też leki znieczulające, NMBA lub jedne i drugie oraz przy masywnych przetoczeniach krwi cytrynianowej. Proponowany mechanizm to zmniejszenie presynaptycznego wychwytu wapnia i uwalniania acetylocholiny, podobne do działania magnezu, a także wiązanie postsynaptyczne. Postulowano, że efekt można odwrócić solami wapnia, choć obawy budzi możliwa toksyczność wapnia przy takim leczeniu.",
+   "en": "Aminoglycosides act in vitro as neuromuscular blocking agents (NMBAs) and aggravate botulism anecdotally in several animal species and in humans with infant botulism. In addition, aminoglycosides have been reported as an aid for diagnosing botulism in mouse models. The neuromuscular blocking potency is highest with neomycin and decreases sequentially with gentamicin, streptomycin, kanamycin, amikacin, and tobramycin. The effect is more likely to occur with serosal administration (e.g., intraperitoneal) but has been reported by all routes and with a higher incidence in patients also receiving anesthetics, NMBAs, or both, and with massive transfusions of citrated blood. The suggested mechanism of action is a reduction in presynaptic calcium uptake and acetylcholine release similar to that caused by magnesium, as well as postsynaptic binding. This has been postulated to be reversible with calcium salts, although possible calcium toxicity from such treatment is a concern."
+  },
+  {
+   "t": "h",
+   "pl": "Leki, które należy stosować ostrożnie",
+   "en": "Medications that Should Be Used with Caution"
+  },
+  {
+   "t": "p",
+   "pl": "Większość poniższych leków uważa się za teoretycznie ryzykowne u chorych na botulizm. (Istotne dowody ryzyka dotyczą aminoglikozydów).",
+   "en": "Most of the following agents are thought to pose theoretical risks to patients with botulism. (Substantive evidence exists for the risk associated with aminoglycosides.)"
+  },
+  {
+   "t": "h3",
+   "pl": "Leki przeciwdrobnoustrojowe",
+   "en": "Antimicrobials"
+  },
+  {
+   "t": "p",
+   "pl": "Istnieją obawy, że **klindamycyna** może blokować uwalnianie acetylocholiny, a jej działanie może sumować się z działaniem aminoglikozydów. Teoretyczne obawy dotyczą penicylin – zwiększania ilości toksyny przez lizę komórek – oraz tetracykliny – przez chelatowanie wapnia. Unikanie tych leków u chorego z zakażeniem współistniejącym trzeba jednak zestawić z korzyściami z leczenia tego zakażenia. Chorych na botulizm leczonych lekami przeciwdrobnoustrojowymi należy obserwować pod kątem pogorszenia klinicznego, które może mieć związek z antybiotykiem.",
+   "en": "Concerns exist about the ability of clindamycin to block acetylcholine release, and its action might work together with that of aminoglycosides. Theoretical concerns exist regarding penicillins increasing toxin load through cell lysis and with tetracycline through chelation of calcium. However, avoiding the use of these agents in a patient with a comorbid infection must be weighed against the benefits of treating the comorbid condition. Patients with botulism who are being treated with antimicrobial agents should be observed for clinical deterioration that could be related to receiving the antibiotic."
+  },
+  {
+   "t": "h3",
+   "pl": "Magnez, wapń i inhibitory monoaminooksydazy",
+   "en": "Magnesium, Calcium, and Monoamine Oxidase Inhibitors"
+  },
+  {
+   "t": "p",
+   "pl": "**Magnez**, kompetycyjny inhibitor presynaptycznego, zależnego od wapnia uwalniania acetylocholiny, wywołuje zależne od dawki porażenie mięśni szkieletowych i wydłuża porażenie wywołane przez NMBA i choroby takie jak miastenia. W badaniu na bydle wlewy wapnia nasilały porażenie i rozprzestrzenianie się toksyny botulinowej. **Antagoniści wapnia** (np. werapamil, nifedypina i diltiazem) mogą w interakcji z aminoglikozydami wywołać całkowitą blokadę nerwowo-mięśniową u osób bez botulizmu i teoretycznie należy ich unikać z powodu tej interakcji. Opublikowano jedno doniesienie, w którym wstępne podanie myszom inhibitora monoaminooksydazy pargyliny prowadziło do szybkiego zgonu z powodu botulizmu.",
+   "en": "Magnesium, a competitive inhibitor of presynaptic calcium-dependent acetylcholine release, produces dose-dependent skeletal muscle paralysis and prolongs paralysis from NMBAs and diseases such as myasthenia gravis. In a cattle study, calcium infusions were reported to increase paralysis and dissemination of botulinum toxin. Calcium-channel blockers (e.g., verapamil, nifedipine, and diltiazem) can interact with aminoglycosides to produce complete neuromuscular blockade among patients who do not have botulism and theoretically should be avoided on the basis of this interaction. A single report has been published of pretreatment of mice with the monoamine oxidase inhibitor pargyline resulting in rapid botulism-induced death."
+  },
+  {
+   "t": "h3",
+   "pl": "Leki blokujące przewodnictwo nerwowo-mięśniowe",
+   "en": "Neuromuscular Blocking Agents"
+  },
+  {
+   "t": "p",
+   "pl": "Każdego leku, który może wywołać porażenie, w tym NMBA, należy unikać albo stosować go po starannym rozważeniu i z odpowiednim monitorowaniem. Sukcynylocholina wywołuje utrzymującą się depolaryzację płytki ruchowej w złączu nerwowo-mięśniowym. Niedepolaryzujące NMBA, takie jak rokuronium, wekuronium i pankuronium, blokują wiązanie acetylocholiny z receptorami płytki ruchowej.",
+   "en": "Any agent that can cause paralysis, including NMBAs, should either be avoided or be used after careful consideration and with appropriate monitoring. The NMBA succinylcholine induces sustained depolarization of motor endplate at the myoneuronal junction. The nondepolarizing NMBAs, such as rocuronium, vecuronium, and pancuronium, block acetylcholine from binding to motor endplate receptors."
+  },
+  {
+   "t": "h3",
+   "pl": "Najważniejsze dla klinicystów",
+   "en": "Key Points for Clinicians"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Chorych z podejrzeniem objawowego botulizmu należy leczyć BAT i zapewnić im leczenie podtrzymujące (np. intensywną terapię, w razie potrzeby z intubacją i wentylacją mechaniczną).",
+    "Dane nie wskazują na korzyść z jakiegokolwiek leczenia poza antytoksyną, choć są ograniczone."
+   ],
+   "en": [
+    "Patients with suspected, symptomatic botulism should be treated with BAT and receive supportive care (e.g., intensive care including intubation and mechanical ventilation when necessary).",
+    "Evidence does not indicate benefit from any treatment modalities other than antitoxin, although data are limited."
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Zalecenie",
+   "en": "Recommendation"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Aminoglikozydy, magnez, klindamycynę, tetracyklinę lub wapń należy podawać chorym na botulizm tylko po starannym rozważeniu i z odpowiednim monitorowaniem."
+   ],
+   "en": [
+    "Aminoglycosides, magnesium, clindamycin, tetracycline, or calcium should only be administered to patients with botulism after careful consideration and with appropriate monitoring."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Botulizm, antytoksyna a mleko kobiece",
+   "en": "Botulism, Antitoxin, and Breast Milk"
+  },
+  {
+   "t": "p",
+   "pl": "Opisano trzy przypadki botulizmu u kobiet karmiących piersią, co nasunęło pytanie, czy ich mleko można bezpiecznie podawać niemowlętom. Nie wiadomo, czy toksyna botulinowa przenika do mleka kobiecego; nie badano tego systematycznie. Na przechodzenie związku z surowicy do mleka wpływa wiele czynników (np. masa cząsteczkowa i rozpuszczalność w tłuszczach). Leki o masie cząsteczkowej > 800 daltonów rzadziej osiągają w mleku stężenia istotne klinicznie niż mniejsze związki. Masa cząsteczkowa toksyny botulinowej (150 000 daltonów) może uniemożliwiać jej przenikanie do mleka.",
+   "en": "Three botulism cases have been reported in breastfeeding women, prompting questions about whether such breast milk can be safely fed to infants. Whether botulinum toxin enters breast milk is not known; this issue has not been systematically researched. Many factors influence whether a compound is transferred from serum to breast milk (e.g., molecular weight and lipid solubility). Medications with a molecular weight >800 daltons are less likely to achieve clinically relevant levels in breast milk than smaller compounds. The molecular weight of botulinum toxin (150,000 daltons) might prevent its passage into breast milk."
+  },
+  {
+   "t": "p",
+   "pl": "Trzy kobiety, które karmiły piersią w czasie choroby, są krótko opisane w piśmiennictwie. Jedna matka z ciężkim botulizmem pokarmowym typu A karmiła 8-miesięczne niemowlę w ostrej fazie choroby z porażeniami nerwów czaszkowych, osłabieniem i dusznością, która wymagała intubacji i wspomagania oddychania przez 2 tygodnie. W jej mleku, pobranym do badań w trzecim dniu choroby, 4 godziny po podaniu trójwalentnej antytoksyny ABE, nie wykryto ani _C. botulinum_, ani toksyny botulinowej. Niemowlę było podobno karmione piersią przez cały czas choroby matki, także przed podaniem jej antytoksyny, i nie wystąpiły u niego żadne objawy botulizmu. Niemowlę nie otrzymało antytoksyny; w jego kale nie wykryto _C. botulinum_, a w kale ani surowicy pobranych w trzecim dniu choroby matki – toksyny botulinowej. Inne doniesienie dotyczyło 2-miesięcznego niemowlęcia karmionego piersią w ostrej fazie botulizmu matki. Matka zmarła z powodu botulizmu typu A, ale nie podano jej objawów. U niemowlęcia nie wystąpiły objawy botulizmu. Nie podano, czy niemowlę badano. Kolejne 2-miesięczne niemowlę było karmione piersią w ostrej fazie botulizmu typu B u matki i nie miało objawów. Matka miała porażenia nerwów czaszkowych i uogólnione osłabienie i wymagała tracheostomii. Niemowlę otrzymało antytoksynę (nie podano kiedy) i pozostało bez objawów. Nie podano, czy niemowlę badano.",
+   "en": "The three breastfeeding women who breastfed their children while ill with botulism are briefly described in the literature. One mother with severe type A foodborne botulism breastfed her infant aged 8 months while acutely ill with cranial nerve palsies, weakness, and shortness of breath that required intubation and respiratory support for 2 weeks. Neither C. botulinum nor botulinum toxin were identified in her breastmilk, which was obtained for testing on the third day of her illness, 4 hours after she received trivalent ABE botulinum antitoxin. The infant was reportedly breastfed throughout the mother’s illness, including before the mother received antitoxin, and did not develop any signs or symptoms of botulism. The infant did not receive antitoxin, C. botulinum was not identified in the infant’s stool, and botulinum toxin was not identified in the infant’s stool or serum collected on the third day of the mother’s illness. Another study involved an infant aged 2 months who breastfed while the mother was acutely ill with botulism. The mother was reported to have died from type A botulism; however, the signs and symptoms she experienced were not specified. The infant did not develop any signs or symptoms of botulism. The study did not specify whether the infant received testing. Another infant aged 2 months breastfed without becoming symptomatic while the mother was acutely ill with type B botulism. The mother had cranial nerve palsies and generalized weakness and required a tracheostomy. The infant received antitoxin (timing of antitoxin not specified) and remained asymptomatic. The study did not specify whether the infant received testing."
+  },
+  {
+   "t": "p",
+   "pl": "Ulotka BAT podaje, że brak danych o obecności BAT w mleku kobiecym, o wpływie na karmione dzieci oraz na wytwarzanie lub wydzielanie mleka. Masa cząsteczkowa BAT (150 000 daltonów) może uniemożliwiać jej przenikanie do mleka. Niewiele niemowląt otrzymało BAT. W jednym doniesieniu 10-dniowe niemowlę leczono BAT bez znanych działań niepożądanych, a w innym u noworodka w ciągu 1 godziny od podania BAT wystąpił stan podgorączkowy, utrzymujący się z przerwami przez 72 godziny.",
+   "en": "The BAT package insert states that no data are available to assess the presence or absence of BAT in human milk, the effects on breastfed children, or the effects on milk production or excretion. BAT’s molecular weight (150,000 daltons) might prevent BAT from entering breast milk. Few infants have received BAT. One study found that an infant aged 10 days was treated with BAT without any known adverse events, and another study found that a neonate developed a low-grade fever within 1 hour of receiving BAT that continued intermittently for 72 hours."
+  },
+  {
+   "t": "h3",
+   "pl": "Zalecenia",
+   "en": "Recommendations"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Kobiety karmiące piersią leczy się zgodnie z zaleceniami z rozdziału o leczeniu w niniejszych wytycznych (zob. „Zasady leczenia” w części 3).",
+    "Jeśli matka nadal karmi piersią, ściśle obserwuj niemowlę pod kątem objawów botulizmu i działań niepożądanych BAT.",
+    "Choć ryzyko zachorowania na botulizm przez mleko matki chorej na botulizm i nieleczonej antytoksyną nie jest znane, lekarze i rodzina powinni pamiętać, że botulizm zagraża życiu, a czas od zamówienia antytoksyny do jej podania wynosi zwykle 1–2 dni. Przerwa w karmieniu piersią na ten czas miałaby dla dziecka niewielkie lub żadne konsekwencje, ale mogłaby wpłynąć na laktację matki i prowadzić do poważnego zakażenia piersi. Jeśli zdecyduje się na czasowe przerwanie karmienia piersią, matka powinna odciągać pokarm i wylewać go do czasu podania antytoksyny. Należy to robić ze wsparciem doradcy laktacyjnego."
+   ],
+   "en": [
+    "Treat breastfeeding women in accordance with recommendations in the treatment section of these guidelines (see Treatment Considerations).",
+    "If the mother continues to breastfeed, monitor the infant closely for signs and symptoms of botulism and for adverse events from BAT.",
+    "Although the risk for acquiring botulism from the breast milk of mothers who have botulism and do not receive antitoxin treatment is unknown, clinicians and family members should be aware that botulism is a life-threatening illness and that the delay between a request for antitoxin to administration of the antitoxin is typically 1–2 days. Interruption of breastfeeding for this period would have minor to no consequences for the child but could affect maternal milk supply and lead to a serious breast infection. If the decision is made to temporarily stop breastfeeding, the mother should express her milk and throw it away until administration of the antitoxin. This should be done with support from a lactation specialist."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Intensywna terapia: postępowanie przy niedoborach",
+   "en": "Critical Care: Considerations During Shortages"
+  },
+  {
+   "t": "p",
+   "pl": "Przy właściwej intensywnej terapii, zwłaszcza intubacji i wentylacji mechanicznej w razie potrzeby, prawie wszyscy chorzy na botulizm przeżywają i ostatecznie w pełni wracają do zdrowia, nawet bez antytoksyny. Lekarze powinni z wyprzedzeniem zarządzać intensywną terapią i ustalać jej priorytety, by uniknąć niedoborów. Staranne planowanie pozwala przewidzieć szereg działań, które szybko wdrożone w czasie ogniska mogą zapobiec niedoborom intensywnej terapii lub je ograniczyć. Po rozpoznaniu ogniska botulizmu jego rozmiar powinien wyznaczać jak najszybszą mobilizację zasobów lokalnych, regionalnych i federalnych w odpowiedniej skali. Może to obejmować wczesne przekazanie sprzętu i materiałów (np. do intubacji, worków samorozprężalnych z maską, respiratorów, leków sedacyjnych, aparatów do znieczulenia i respiratorów transportowych) ze źródeł regionalnych lub federalnych do placówek leczących. Ponieważ **botulizm nie jest zaraźliwy**, a chorzy są zwykle stabilni hemodynamicznie, przenoszenie chorych do placówek z odpowiednimi zasobami może być kluczowe w dużym ognisku; ważna jest wtedy wyprzedzająca mobilizacja środków transportu.",
+   "en": "With adequate critical care, especially intubation and mechanical ventilation when needed, almost all patients with botulism survive and eventually fully recover, even without receiving antitoxin. Clinicians should proactively manage and prioritize critical care to avoid shortages. Thorough planning can be used to anticipate several measures that, when implemented promptly during an outbreak, can help prevent or reduce critical care shortages. When a botulism outbreak is recognized, the extent of the outbreak should guide the mobilization of local, regional, and federal assets as quickly as possible on an appropriate scale. This might include early transfer of supplies and equipment (e.g., intubation supplies, bag-mask combinations, ventilators, sedatives, anesthesia machines, and transport ventilators) from regional or federal sources to the treating medical facilities. Because botulism is not contagious and patients are usually hemodynamically stable, moving patients to facilities with adequate resources might be critical during a large outbreak; proactive mobilization of transportation resources in such circumstances is important."
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie podtrzymujące",
+   "en": "Supportive Care"
+  },
+  {
+   "t": "p",
+   "pl": "Ponieważ uogólnione porażenie może wymagać długotrwałej intubacji i wentylacji mechanicznej, wielu chorych przebywa w szpitalu tygodnie do miesięcy i może być narażonych na zdarzenia niepożądane komplikujące opiekę. Dostępne są różne zalecenia i wytyczne pomagające zapobiegać poważnym powikłaniom, takim jak zakażenia układu moczowego związane z cewnikiem, odleżyny, ZŻG i respiratorowe zapalenie płuc. Z powodu podobieństw między zespołem Guillaina-Barrégo a botulizmem pomocne może być doświadczenie w opiece nad chorymi z tą częstszą chorobą. Kilka doniesień opisuje główne problemy komplikujące zespół Guillaina-Barrégo i wielodyscyplinarne sposoby zapobiegania im.",
+   "en": "Because generalized paralysis can require prolonged intubation and mechanical ventilation, many patients are hospitalized for weeks to months and might be at risk for adverse events that complicate their care. Various recommendations and guidelines are available to help prevent serious complications such as catheter-associated urinary tract infections, pressure ulcers, DVT, and ventilator-associated pneumonias. Because of the similarities between Guillain-Barré syndrome and botulism, experience with caring for patients who have this more common disease might be helpful. Several reports highlight major issues that can complicate Guillain-Barré syndrome and multidisciplinary approaches to prevent them."
+  },
+  {
+   "t": "p",
+   "pl": "Ponieważ powikłania długotrwałego porażenia są klinicystom dobrze znane, a ogólne wytyczne pomagają im zapobiegać, niniejsze wytyczne skupiają się na zagadnieniach swoistych dla botulizmu lub wymagających szczególnej uwagi. Toksyna botulinowa u ludzi raczej nie przekracza bariery krew–mózg, więc nie działa bezpośrednio na ośrodkowy układ nerwowy. **Chorzy na botulizm są zwykle przytomni i nie mają zaburzeń poznawczych**, chyba że są niedotlenieni, odurzeni alkoholem lub narkotykami (np. heroiną typu _black tar_), otrzymują leki sedacyjne albo mają inny proces upośledzający funkcje poznawcze. Porażenie mięśni twarzy, oftalmoplegia, mowa bełkotliwa i niemożność reagowania na polecenia z powodu osłabienia mięśni mogą sugerować otoczeniu, że chory ma zaburzenia świadomości lub jest w śpiączce, choć w rzeczywistości jest przytomny, świadomy, słyszy i rozumie. Znaczenie tego, że chorzy na botulizm są zwykle przytomni mimo swojego wyglądu, podkreśla relacja jednej chorej, która początkowo nie mogła porozumieć się z personelem i przechodziła bolesne procedury (np. EMG i NCS) bez żadnych wyjaśnień. W jednym badaniu przeglądowym systematycznie oceniono metody komunikacji z przytomnymi, ciężko chorymi, wentylowanymi mechanicznie pacjentami i zaproponowano algorytm, który może pomóc usprawnić komunikację.",
+   "en": "Because the complications of prolonged paralysis are well known to clinicians and general guidelines are available to help prevent complications, these guidelines focus on issues that might be unique to patients with botulism or that require additional attention. Because botulinum toxin is unlikely to cross the blood-brain barrier in humans, the toxin does not exert any direct effect on the central nervous system. Patients with botulism are typically alert and have no cognitive deficits unless they are hypoxic, are intoxicated from alcohol or illicit drugs (e.g., black tar heroin), are receiving sedatives, or have a secondary process resulting in decreased cognition. Facial paralysis, ophthalmoplegia, slurred speech, and inability to respond to requests because of muscle weakness might lead persons to think the patient has altered mental status or is comatose, although they actually are alert, aware, and listening and comprehending. The importance of understanding that patients with botulism are typically awake and alert despite their appearance is highlighted by one patient’s description of being unable to communicate with her health care providers initially and undergoing painful procedures (e.g., EMG and NCS) with no explanation from clinicians. One study systematically reviewed communication methods among conscious, critically ill patients who were receiving mechanical ventilation and provided an algorithm that might be used to optimize communication."
+  },
+  {
+   "t": "p",
+   "pl": "Chorzy na botulizm i ich rodziny przeżywają stres emocjonalny z powodu zagrożenia życia, nieprzewidywalnego rokowania, wielu procedur medycznych i trudności w komunikacji. Wsparcie psychospołeczne wiązało się ze zmniejszeniem poczucia bezradności i lęku u chorych i członków rodzin do drugiego tygodnia hospitalizacji. Klinicyści, którzy opiekowali się chorymi na botulizm, podawali, że muzyka, masaż i głośne czytanie często pomagały chorym (CDC, dane niepublikowane, 2016). Chorzy na botulizm często mają zaburzenia autonomiczne z powodu upośledzenia układu przywspółczulnego – suchość oczu, suchość w ustach, zatrzymanie moczu i niedrożność porażenną. Jednak według nieformalnych doniesień z ogniska botulizmu w Ohio w 2015 roku, związanego z sałatką ziemniaczaną, chorzy zgłaszali obfitą wydzielinę w jamie ustnej – być może z powodu dysfagii i zmniejszonej zdolności połykania śliny (CDC, dane niepublikowane, 2016).",
+   "en": "Patients with botulism and their families experience emotional distress because of the life-threatening nature of botulism, the unpredictable prognosis of the condition, the need for multiple medical procedures, and communication difficulties. Psychosocial support services have been associated with a reduction in feelings of helplessness and anxiety among patients and family members by the second week of hospitalization. Clinicians who have cared for patients with botulism have reported that music, massage therapy, and reading aloud were often beneficial to their patients (CDC, unpublished data, 2016). Patients with botulism often have autonomic dysfunction because of impairments in the parasympathetic nervous system, resulting in dry eyes, dry mouth, urinary retention, and ileus. However, anecdotal reports from a 2015 Ohio botulism outbreak linked to potato salad indicated that patients reported copious oral secretions, perhaps because of dysphagia and the decreased ability to swallow oral secretions (CDC, unpublished data, 2016)."
+  },
+  {
+   "t": "h3",
+   "pl": "Zalecenia",
+   "en": "Recommendations"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "Poinformuj personel, że chorzy na botulizm mają zwykle zachowane funkcje poznawcze.",
+    "Zorganizuj sposób komunikacji między chorym a personelem. Wyjaśniaj procedury przed ich wykonaniem.",
+    "Zwracaj szczególną uwagę na opiekę nad pęcherzem i jelitami oraz zapobieganie powikłaniom, takim jak zakażenia układu moczowego, ZŻG i odleżyny.",
+    "Oceniaj chorych pod kątem lęku i depresji i w razie potrzeby zapewnij wsparcie psychologiczne.",
+    "Jak najszybciej wdróż terapię logopedyczną, fizjoterapię i terapię zajęciową.",
+    "Rozważ muzykę, masaż i poproś członków rodziny lub personel o głośne czytanie choremu.",
+    "Szukaj suchości oczu i suchości w ustach i lecz je; licz się z możliwością obfitej wydzieliny w jamie ustnej.",
+    "Edukuj rodzinę o botulizmie, informuj o leczeniu podtrzymującym, leczeniu i rokowaniu. Omów dostępne formy wsparcia psychospołecznego dla rodziny i rozważ grupy wsparcia, jeśli w tej samej lub pobliskich placówkach hospitalizowanych jest wielu chorych."
+   ],
+   "en": [
+    "Inform staff members that patients with botulism are typically cognitively intact.",
+    "Establish a system to enable communication between the patient and health care providers. Explain procedures before performing them.",
+    "Provide meticulous attention to bladder and bowel care and the prevention of complications, such as urinary tract infections, DVT, and pressure ulcers.",
+    "Assess patients for anxiety and depression and provide psychological support as needed.",
+    "Institute speech, physical, and occupational therapy as soon as possible.",
+    "Consider music and massage therapy and asking family members or staff members to read aloud to the patient.",
+    "Evaluate for and treat dry eyes and dry mouth; anticipate the possibility of copious oral secretions.",
+    "Educate family members about botulism, and provide information about supportive care, treatment, and prognosis. Discuss psychosocial support resources that might be available to family members, and consider instituting support groups if multiple patients are hospitalized in the same facility or in nearby facilities."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Podsumowanie",
+   "en": "Conclusion"
+  },
+  {
+   "t": "p",
+   "pl": "Przeglądy systematyczne i dyskusje na forach i warsztatach wskazały luki w danych dotyczących rozpoznawania, monitorowania i leczenia chorych na botulizm. W rozpoznaniu klinicznym ustalenie cech zwiększających czułość i swoistość rozpoznania klinicznego mogłoby ułatwić decyzje terapeutyczne i postępowanie. W diagnostyce laboratoryjnej nie ustalono dobrze, przez ile dni neurotoksyna botulinowa utrzymuje się w surowicy przeciętnego chorego. Lepsze dane o utrzymywaniu się toksyny w surowicy pomogłyby wykonywać badania laboratoryjne wtedy, gdy są uzasadnione. W monitorowaniu stanu neurologicznego i oddechowego niejasne są też optymalne metody i częstość ocen. Ich ustalenie zapewniłoby właściwe wykorzystanie zasobów, co jest szczególnie ważne w awaryjnym lub kryzysowym standardzie opieki. W leczeniu nie ustalono jeszcze, od którego momentu choroby antytoksyna botulinowa nie daje już korzyści. Ustalenie go mogłoby pomóc w opracowaniu zasad podawania antytoksyny w czasie jej niedoboru. Luki te wynikają z rzadkości botulizmu i braku dowodów mocniejszych niż opisy przypadków i serie przypadków. Badania prospektywne chorych na botulizm mogłyby pomóc je wypełnić, dając klinicystom i specjalistom zdrowia publicznego dodatkowe dane o leczeniu chorych oraz o przygotowaniu do ognisk botulizmu i reagowaniu na nie.",
+   "en": "The systematic reviews and discussions during the forums and workshop identified evidence gaps in the diagnosis, monitoring, and treatment of patients with botulism. For clinical diagnosis, identification of clinical features that increase the sensitivity and specificity of clinical diagnosis could facilitate treatment decisions and clinical management. For laboratory diagnosis, the number of days that botulinum neurotoxin persists in the serum of the average patient with botulism is not well established. Better data on the persistence of toxin in serum would help ensure laboratory testing is conducted when warranted. Regarding monitoring neurologic and respiratory status, the optimal methods and frequency of assessment also are unclear. Identifying the optimal methods and frequency would ensure resources are used appropriately, which is especially important in contingency or crisis standards of care. From the treatment standpoint, the point in the course of illness at which botulinum antitoxin offers no further benefit has not yet been identified. Identifying this point might help determine a process for administering antitoxin during an antitoxin shortage. These evidence gaps remain because of the rarity of botulism and a lack of evidence that is more robust than case reports and case series. Prospective studies of patients with botulism might help address these gaps, providing clinicians and public health professionals with additional data on how to treat patients and prepare for and respond to botulism outbreaks."
+  }
+ ],
+ "keyPoints": [
+  "Botulizm niemowlęcy (kolonizacja jelita) – leczenie BabyBIG; niemowlę chore w grupie przypadków (toksyna z żywności) – BAT według tych wytycznych.",
+  "Dawka BAT: niemowlęta 10% dawki dorosłej, dzieci 1–16 lat 20–100% według masy (reguła Salisbury’ego); dziecko po dużej dawce toksyny może potrzebować więcej.",
+  "Ciąża: leczenie BAT jak u nieciężarnych; brak powikłań u matek i płodów (17 przypadków); ciężarne częściej wymagają intubacji.",
+  "Przy niedoborze antytoksyny: priorytet dla chorych z postępującymi objawami, jeszcze bez intubacji; jedną fiolkę można rozsądnie podzielić między 2+ chorych.",
+  "Brak skuteczności innych metod (węgiel, PEG, agoniści cholinergiczni, plazmafereza); antybiotyki nie leczą botulizmu.",
+  "Ostrożnie: aminoglikozydy (najmocniej neomycyna), klindamycyna, tetracyklina, magnez, wapń, antagoniści wapnia, NMBA."
+ ],
+ "practice": [
+  "Botulizm nie jest zaraźliwy – chorych można przenosić do ośrodków z wolnymi respiratorami.",
+  "Karmienie piersią można kontynuować z obserwacją niemowlęcia; jeśli matka przerywa (1–2 dni do antytoksyny) – odciąga i wylewa pokarm, ze wsparciem doradcy laktacyjnego.",
+  "Opieka: komunikacja z przytomnym chorym, profilaktyka ZŻG, odleżyn i ZUM, rehabilitacja, wsparcie psychologiczne, nawilżanie oczu i ust.",
+  "Rodzinie wyjaśnij przebieg: powrót do zdrowia trwa tygodnie do miesięcy."
+ ],
+ "safety": [
+  "Aminoglikozyd u chorego na botulizm może nasilić porażenie – wybierz inny antybiotyk, jeśli to możliwe.",
+  "Siarczan magnezu (np. w stanie przedrzucawkowym, hipomagnezemii) nasila blokadę nerwowo-mięśniową.",
+  "Węgiel aktywowany przy osłabionym odruchu połykania – ryzyko aspiracji."
+ ],
+ "quiz": [
+  {
+   "q": "Która grupa leków ma najsilniejsze dowody nasilania porażenia w botulizmie?",
+   "options": [
+    "Penicyliny",
+    "Aminoglikozydy",
+    "Cefalosporyny",
+    "Makrolidy"
+   ],
+   "correct": 1,
+   "explain": "Wytyczne podają, że istotne dowody ryzyka dotyczą aminoglikozydów, które działają jak leki blokujące przewodnictwo nerwowo-mięśniowe; obawy co do penicylin (liza komórek) i klindamycyny są teoretyczne."
+  },
+  {
+   "q": "Jaka jest zatwierdzona przez FDA dawka BAT u niemowlęcia (< 1. roku życia)?",
+   "options": [
+    "20% dawki dorosłej",
+    "50% dawki dorosłej",
+    "10% dawki dorosłej",
+    "Pełna dawka dorosła"
+   ],
+   "correct": 2,
+   "explain": "U niemowląt dawka wynosi 10% dawki dorosłej niezależnie od masy ciała; u dzieci w wieku 1–16 lat – 20–100% według 10 kategorii masy ciała."
+  },
+  {
+   "q": "Którego z leków należy unikać lub stosować go bardzo ostrożnie u chorego na botulizm?",
+   "options": [
+    "Paracetamolu",
+    "Heparyny drobnocząsteczkowej",
+    "Omeprazolu",
+    "Siarczanu magnezu"
+   ],
+   "correct": 3,
+   "explain": "Magnez hamuje zależne od wapnia uwalnianie acetylocholiny i wydłuża porażenie; wytyczne zalecają podawać go tylko po starannym rozważeniu i z monitorowaniem. Heparyna drobnocząsteczkowa jest wręcz potrzebna w profilaktyce ZŻG."
+  },
+  {
+   "q": "Którzy chorzy powinni mieć pierwszeństwo do antytoksyny przy jej niedoborze?",
+   "options": [
+    "Bez intubacji, z postępującymi objawami",
+    "Już zaintubowani, ze stabilnymi objawami",
+    "Bez objawów, ale narażeni na tę samą żywność",
+    "Zgłaszający się > 7 dni od początku choroby"
+   ],
+   "correct": 0,
+   "explain": "Największe ryzyko niewydolności oddechowej i prawdopodobną korzyść z antytoksyny mają chorzy niewymagający jeszcze intubacji, u których objawy postępują. Osobom bez objawów antytoksyny się nie podaje."
+  },
+  {
+   "q": "Jak wytyczne odnoszą się do antybiotyków w leczeniu botulizmu pokarmowego?",
+   "options": [
+    "Zalecają penicylinę u wszystkich chorych",
+    "Zalecają metronidazol przez 10 dni",
+    "Nie przynoszą korzyści w leczeniu botulizmu",
+    "Zalecają je tylko u dzieci i kobiet w ciąży"
+   ],
+   "correct": 2,
+   "explain": "Leki przeciwdrobnoustrojowe nie przynoszą korzyści w leczeniu botulizmu, a teoretycznie liza laseczek mogłaby uwalniać więcej toksyny. W botulizmie przyrannym podstawą jest opracowanie chirurgiczne rany."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Botulizm niemowlęcy – leczenie",
+   "back": "Ludzka antytoksyna anty-A/anty-B (BabyBIG). Niemowlę chore w ognisku (toksyna z żywności) – BAT."
+  },
+  {
+   "front": "Dawka BAT u dzieci",
+   "back": "Niemowlęta 10% dawki dorosłej; 1–16 lat 20–100% wg masy (reguła Salisbury’ego); przy dużej dawce toksyny może być potrzeba więcej."
+  },
+  {
+   "front": "Botulizm w ciąży",
+   "back": "Leczyć BAT jak u nieciężarnych; brak powikłań u matek i płodów; większe ryzyko niewydolności oddechowej (69% intubowanych)."
+  },
+  {
+   "front": "Leki ostrożnie w botulizmie",
+   "back": "Aminoglikozydy (najsilniej neomycyna), klindamycyna, tetracyklina, magnez, wapń, antagoniści wapnia, NMBA (sukcynylocholina, rokuronium, wekuronium)."
+  },
+  {
+   "front": "Niedobór antytoksyny – priorytet",
+   "back": "Chorzy bez intubacji z postępującymi objawami; 1 fiolkę można podzielić między 2+ chorych (nadmiar 10–100×)."
+  },
+  {
+   "front": "Botulizm a karmienie piersią",
+   "back": "Toksyna (150 kDa) prawdopodobnie nie przenika do mleka; można karmić z obserwacją niemowlęcia; przy przerwie – odciągać i wylewać."
+  },
+  {
+   "front": "Opieka nad chorym z botulizmem",
+   "back": "Chory przytomny – komunikacja i wyjaśnianie; profilaktyka ZŻG, odleżyn, ZUM; rehabilitacja; wsparcie psychologiczne; nawilżanie oczu i ust."
+  }
+ ],
+ "gloss": {
+  "BAT": "Heptawalentna (A–G) końska antytoksyna botulinowa (ang. botulism antitoxin heptavalent) – w USA z rezerw CDC.",
+  "BoNT": "Neurotoksyna botulinowa (ang. botulinum neurotoxin).",
+  "EMG": "Elektromiografia.",
+  "RNS": "Powtarzana stymulacja nerwu – próba męczliwości (ang. repetitive nerve stimulation).",
+  "NCS": "Badanie przewodnictwa nerwowego (ang. nerve conduction study).",
+  "MIPLD50": "Dawka toksyny zabijająca 50% myszy po podaniu dootrzewnowym – jednostka siły toksyny botulinowej.",
+  "EtCO2": "Końcowowydechowe stężenie dwutlenku węgla (kapnometria).",
+  "FVC": "Natężona pojemność życiowa (ang. forced vital capacity).",
+  "NMBA": "Leki blokujące przewodnictwo nerwowo-mięśniowe (zwiotczające; ang. neuromuscular blocking agents).",
+  "GBS": "Zespół Guillaina-Barrégo (ang. Guillain-Barré syndrome).",
+  "BabyBIG": "Ludzka immunoglobulina botulinowa anty-A/anty-B do leczenia botulizmu niemowlęcego.",
+  "ZŻG": "Zakrzepica żył głębokich.",
+  "GIS": "Główny Inspektorat Sanitarny."
+ }
+}
