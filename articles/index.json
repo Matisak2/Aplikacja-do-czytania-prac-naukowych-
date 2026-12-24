@@ -110,6 +110,19 @@
    "why": "Szycie krocza po porodzie to codzienność stażu na położnictwie, a powikłania gojenia ma co **czwarta** kobieta. Duńskie badanie z placebo pokazuje, że **3 tabletki amoksycyliny z klawulanianem** w pierwszej dobie zmniejszają klinicznie istotne powikłania gojenia z **17% do 9%** (NNT 12) – choć główny punkt końcowy nie osiągnął istotności. Dobra lekcja czytania badań: punkt pierwszo- vs drugorzędowy."
   },
   {
+   "id": "2026-12-24-jelitowka-bacillus-cereus",
+   "date": "2026-12-24",
+   "kind": "podstawy",
+   "domain": "zakazne",
+   "minutes": 32,
+   "long": false,
+   "lek": true,
+   "title": "Zatrucie pokarmowe _Bacillus cereus_: postać wymiotna (ryż) i biegunkowa – toksyny, objawy, ciężkie przypadki",
+   "titleOrig": "The Food Poisoning Toxins of Bacillus cereus",
+   "why": "To **odwieczne „zatrucie po ryżu z chińskiej restauracji”** – ale praca pokazuje, że _B. cereus_ to dwie zupełnie różne choroby: wymiotna (toksyna **cereulid** gotowa w jedzeniu, wymioty po 0,5–6 h) i biegunkowa (bakteria wytwarza enterotoksyny dopiero w jelicie, biegunka po 8–16 h). Dowiesz się, dlaczego **podgrzanie nie pomaga**, czemu zdarzają się zgony z niewydolności wątroby i kiedy _B. cereus_ daje ciężkie zakażenia poza jelitem (oko, posocznica, opony).",
+   "extra": "jelitowka"
+  },
+  {
    "id": "2026-12-24-jelitowka-botulizm-1-rozpoznanie",
    "date": "2026-12-24",
    "kind": "podstawy",

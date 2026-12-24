@@ -61,7 +61,7 @@
       "id": "jelitowka",
       "icon": "🤢",
       "title": "Jelitówka i zatrucia pokarmowe",
-      "intro": "Ostra biegunka infekcyjna od wywiadu do leczenia: **wytyczne koreańskie 2019 dla dorosłych** (okres wylęgania, badania, kiedy antybiotyk, loperamid, probiotyki) i **konsensus pediatryczny oparty na ESPGHAN** (skala odwodnienia CDS, ORS, ondansetron, kiedy szpital). Do tego **botulizm – wytyczne CDC 2021** (rozpoznanie, badania, antytoksyna, leki przeciwwskazane). Wkrótce: zatrucie _Bacillus cereus_.",
+      "intro": "Ostra biegunka infekcyjna od wywiadu do leczenia: **wytyczne koreańskie 2019 dla dorosłych** (okres wylęgania, badania, kiedy antybiotyk, loperamid, probiotyki) i **konsensus pediatryczny oparty na ESPGHAN** (skala odwodnienia CDS, ORS, ondansetron, kiedy szpital). Do tego **botulizm – wytyczne CDC 2021** (rozpoznanie, badania, antytoksyna, leki przeciwwskazane). Na koniec **zatrucie _Bacillus cereus_** – ryż, cereulid i postać biegunkowa.",
       "groups": [
         {
           "title": "Dorośli – wytyczne koreańskie 2019",
@@ -84,6 +84,12 @@
             "2026-12-24-jelitowka-botulizm-2-badania",
             "2026-12-24-jelitowka-botulizm-3-monitorowanie-antytoksyna",
             "2026-12-24-jelitowka-botulizm-4-dzieci-ciaza-leki"
+          ]
+        },
+        {
+          "title": "Inne zatrucia pokarmowe",
+          "items": [
+            "2026-12-24-jelitowka-bacillus-cereus"
           ]
         }
       ]
