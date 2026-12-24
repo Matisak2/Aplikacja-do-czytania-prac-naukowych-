@@ -529,3 +529,25 @@ body[data-theme=dark] .dz summary .ic{background:hsl(var(--h,170) 25% 20%)}
 .row .tx small.fx.ok{color:var(--ok-ink)}
 .dz .btn{margin:8px 0 6px}
 .voice{padding:8px 0;border-top:1px solid var(--line)}.voice:first-of-type{border-top:0}.voice audio{display:block;width:100%;margin-top:6px}
+/* 🎧 Lektor: pasek odtwarzacza nad zakładkami (w artykule – na samym dole), podświetlenie czytanego akapitu */
+.player{position:fixed;left:8px;right:8px;bottom:calc(70px + env(safe-area-inset-bottom,0px));z-index:30;max-width:704px;margin:0 auto;
+  background:var(--surface);border:1px solid var(--acc-line);border-radius:20px;box-shadow:0 8px 28px rgb(0 0 0 / .16);padding:8px 12px 6px;font-family:var(--ui)}
+body.reading .player{bottom:calc(8px + env(safe-area-inset-bottom,0px))}
+body.playing main{padding-bottom:calc(210px + env(safe-area-inset-bottom,0px))}
+body.playing .toast{bottom:calc(210px + env(safe-area-inset-bottom,0px))}
+body.reading.playing .toast{bottom:calc(150px + env(safe-area-inset-bottom,0px))}
+.plrow{display:flex;align-items:center;gap:4px}
+.plrow button{min-width:40px;height:40px;border-radius:12px;font-weight:900;font-size:17px;color:var(--acc-ink);flex:none}
+.plt{flex:1 1 auto !important;text-align:left;font-size:14px !important;font-weight:800 !important;color:var(--fg) !important;overflow:hidden;
+  white-space:nowrap;text-overflow:ellipsis;min-width:0 !important;height:30px !important;padding:0}
+.plt.here{color:var(--muted) !important}
+.plx{color:var(--muted) !important;font-size:15px !important}
+.plc{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;margin-right:auto;min-width:74px}
+.plpp{display:flex;align-items:center;justify-content:center;background:var(--acc) !important;color:#fff !important;width:48px;height:48px !important;border-radius:999px !important;font-size:20px !important}
+.plspd{font-size:13px !important;background:var(--acc-soft) !important;padding:0 6px}
+#plSeek{width:100%;accent-color:var(--acc);margin:2px 0 0}
+.listen{display:flex;flex-direction:column;gap:6px;margin:10px 0 4px}.listen:empty{display:none}
+.lsrow{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.lsoff{font-weight:800;font-size:14px;color:var(--acc-ink);padding:6px 10px;border-radius:12px;background:var(--acc-soft)}
+.speaking{background:color-mix(in srgb,var(--acc-soft) 70%,transparent);border-radius:10px;box-shadow:0 0 0 6px color-mix(in srgb,var(--acc-soft) 70%,transparent);
+  transition:background .3s,box-shadow .3s}

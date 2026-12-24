@@ -3,6 +3,7 @@
 import {streak, goals, counters, earned, weekStats, lastWeeks} from '../js/progress.js';
 import {addArticle, grade, dueKeys, key, todayKeys} from '../js/review.js';
 import {plan} from '../js/articles.js';
+import {speak, ssmlChunks} from '../scripts/speech.mjs';
 
 let bad = 0;
 const eq = (name, got, want) => {
@@ -114,6 +115,16 @@ const {fieldScores, weakFields} = await import('../js/progress.js');
 const FS = {quiz: {x: {best: 5, last: 2, total: 5}}, lekStat: {poz: {ok: 1, n: 4}}};
 eq('dziedziny: ostatnia próba + LEK', fieldScores(FS, [{id: 'x', domain: 'pulmonologia'}]).pulmonologia.pct, 40);
 eq('słabe dziedziny', weakFields(FS, [{id: 'x', domain: 'pulmonologia'}]).sort(), ['poz', 'pulmonologia']);
+
+/* 🎧 lektor: tekst do czytania na głos */
+eq('lektor: dawki', speak('25–30 mg/kg, potem 15–20 mg/kg/dawkę co 8 h'), '25 do 30 miligramów na kilogram, potem 15 do 20 miligramów na kilogram na dawkę co 8 godzin');
+eq('lektor: progi', speak('CRP ≥ 150 mg/l, Hb < 13,5 g/dl'), 'CRP co najmniej 150 miligramów na litr, Hb poniżej 13,5 grama na decylitr');
+eq('lektor: odmiana', speak('1 g, 2 g, 5 g, 12 g, 22 g, 4,5 g'), '1 gram, 2 gramy, 5 gramów, 12 gramów, 22 gramy, 4,5 grama');
+eq('lektor: bez angielskiego', speak('odsetek (ang. _negative appendectomy rate_, NAR) wynosił 19% vs 32%'), 'odsetek wynosił 19 procent wobec 32 procent');
+{ const big = {title: 'T', why: 'W', blocks: Array.from({length: 40}, () => ({t: 'p', pl: 'Zdanie z liczbą 5 mg. '.repeat(40)}))};
+  const ch = ssmlChunks(big);
+  eq('lektor: kawałki ≤ 5000 bajtów', ch.every(c => Buffer.byteLength(c.ssml) <= 5000) && ch.length > 1, true);
+  eq('lektor: znacznik każdego akapitu', ch.map(c => c.ssml).join('').match(/<mark name="k\d+"\/>/g).length, 40); }
 
 if (bad) { console.log(`❌ ${bad} błędów w logice`); process.exit(1); }
 console.log('✅ Logika: seria dni, dzień ochronny, przerwa, cele, odznaki, fiszki, plan dnia.');

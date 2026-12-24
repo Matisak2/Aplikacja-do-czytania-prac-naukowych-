@@ -1,0 +1,111 @@
+// 🎧 Lektor: artykuł → tekst do czytania na głos (SSML dla Google Text-to-Speech), w kawałkach ≤ 4800 bajtów.
+// Każdy blok dostaje znacznik <mark name="k<nr>"/> – robot zapisuje jego czas, a aplikacja podświetla czytany akapit.
+// Klucze jak w aplikacji (data-k): blok główny „12”, rozdział pod przyciskiem „12_3”, „why” (Dlaczego warto), „sum” (Podsumowanie).
+
+const plural = (n, one, few, many) => {
+  const a = Math.abs(n), d = a % 10, t = a % 100;
+  return a === 1 ? one : d >= 2 && d <= 4 && (t < 12 || t > 14) ? few : many;
+};
+/* units after a number: [1, 2–4, 5+, ułamek] */
+const U = {
+  'mg': ['miligram', 'miligramy', 'miligramów', 'miligrama'], 'g': ['gram', 'gramy', 'gramów', 'grama'],
+  'μg': ['mikrogram', 'mikrogramy', 'mikrogramów', 'mikrograma'], 'µg': ['mikrogram', 'mikrogramy', 'mikrogramów', 'mikrograma'],
+  'mcg': ['mikrogram', 'mikrogramy', 'mikrogramów', 'mikrograma'], 'kg': ['kilogram', 'kilogramy', 'kilogramów', 'kilograma'],
+  'ml': ['mililitr', 'mililitry', 'mililitrów', 'mililitra'], 'l': ['litr', 'litry', 'litrów', 'litra'],
+  'dl': ['decylitr', 'decylitry', 'decylitrów', 'decylitra'],
+  'mmol': ['milimol', 'milimole', 'milimoli', 'milimola'], 'μmol': ['mikromol', 'mikromole', 'mikromoli', 'mikromola'],
+  'h': ['godzina', 'godziny', 'godzin', 'godziny'], 'godz.': ['godzina', 'godziny', 'godzin', 'godziny'],
+  'min': ['minuta', 'minuty', 'minut', 'minuty'], 's': ['sekunda', 'sekundy', 'sekund', 'sekundy'],
+  'cm': ['centymetr', 'centymetry', 'centymetrów', 'centymetra'], 'mm': ['milimetr', 'milimetry', 'milimetrów', 'milimetra'],
+  'mm Hg': ['milimetr słupa rtęci', 'milimetry słupa rtęci', 'milimetrów słupa rtęci', 'milimetra słupa rtęci'],
+  'mmHg': ['milimetr słupa rtęci', 'milimetry słupa rtęci', 'milimetrów słupa rtęci', 'milimetra słupa rtęci'],
+  'j.': ['jednostka', 'jednostki', 'jednostek', 'jednostki'], 'IU': ['jednostka', 'jednostki', 'jednostek', 'jednostki'],
+  '°C': ['stopień Celsjusza', 'stopnie Celsjusza', 'stopni Celsjusza', 'stopnia Celsjusza'],
+  '%': ['procent', 'procent', 'procent', 'procent'], 'tys.': ['tysiąc', 'tysiące', 'tysięcy', 'tysiąca'],
+  'mln': ['milion', 'miliony', 'milionów', 'miliona'],
+};
+/* „/x” after a unit: „mg/kg” → „miligramów na kilogram” */
+const PER = [['24 h', 'na dobę'], ['24h', 'na dobę'], ['d', 'na dobę'], ['dobę', 'na dobę'], ['kg', 'na kilogram'], ['l', 'na litr'], ['ml', 'na mililitr'],
+  ['dl', 'na decylitr'], ['100 ml', 'na 100 mililitrów'], ['min', 'na minutę'], ['h', 'na godzinę'], ['mm³', 'na milimetr sześcienny'],
+  ['m²', 'na metr kwadratowy'], ['m2', 'na metr kwadratowy'], ['dawkę', 'na dawkę'], ['tydz.', 'na tydzień'], ['μl', 'na mikrolitr'], ['µl', 'na mikrolitr'], ['mm3', 'na milimetr sześcienny']];
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const NUM = '(\\d+(?:[ ,]\\d+)*)';
+const unitRe = new RegExp(NUM + '\\s?(' + Object.keys(U).sort((a, b) => b.length - a.length).map(u => u.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')
+  + ')((?:/(?:' + PER.map(p => p[0].replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')){0,2})(?=$|[\\s,.;:)\\]–—!?”])', 'g');
+const perOf = Object.fromEntries(PER);
+
+/* plain Polish text for the ear (no markup yet) */
+export function speak(t) {
+  let s = String(t || '');
+  s = s.replace(/\*/g, '').replace(/(^|[\s(„[])_([^_]+?)_(?=$|[\s,.;:)\]”!?–-])/g, '$1$2');
+  s = s.replace(/\s*\((?:ang\.|łac\.)[^()]*\)/g, ''); /* „(ang. negative appendectomy rate, NAR)” – English in a Polish voice only confuses */
+  s = s.replace(/\p{Extended_Pictographic}\uFE0F?/gu, '').replace(/[\u200d\uFE0F]/g, '');
+  const W = [[/\bnp\./g, 'na przykład'], [/\bm\.in\./g, 'między innymi'], [/\btzw\./g, 'tak zwany'], [/\btj\./g, 'to jest'],
+    [/\bitd\./g, 'i tak dalej'], [/\bitp\./g, 'i tym podobne'], [/\bwsp\./g, 'współpracownicy'], [/\bok\.(?=\s*\d)/g, 'około'],
+    [/\bvs\.?(?=\s)/g, 'wobec'], [/\bi\.v\./g, 'dożylnie'], [/\bp\.o\./g, 'doustnie'], [/\bs\.c\./g, 'podskórnie'], [/\bi\.m\./g, 'domięśniowo'],
+    [/\bmies\./g, 'miesięcy'], [/\bpkt\b\.?/g, 'punktów'], [/(\d{4}) r\./g, '$1 roku'], [/\bryc\./g, 'rycina'], [/\btab\./g, 'tabela'],
+    [/\bzob\./g, 'zobacz'], [/\bwg\b/g, 'według'], [/\bdr\b\.?/g, 'doktor'], [/\bprof\./g, 'profesor'],
+    [/\bOR(?=\s*[\d=])/g, 'iloraz szans'], [/\bRR(?=\s*[\d=])/g, 'ryzyko względne'], [/\bHR(?=\s*[\d=])/g, 'hazard względny'],
+    [/(\d)\s?% CI\b/g, '$1-procentowy przedział ufności'], [/\bCI\b/g, 'przedział ufności'], [/\bn = /g, 'n równe '], [/\s=\s/g, ' równe ']];
+  for (const [a, b] of W) s = s.replace(a, b);
+  s = s.replace(/(\d)\s?[–—-]\s?(\d)/g, '$1 do $2');
+  s = s.replace(/≥\s?/g, 'co najmniej ').replace(/≤\s?/g, 'co najwyżej ').replace(/(^|[\s(])>\s?(?=\d)/g, '$1powyżej ')
+    .replace(/(^|[\s(])<\s?(?=\d)/g, '$1poniżej ').replace(/±\s?/g, 'plus minus ').replace(/\s?×\s?(?=\d)/g, ' razy ')
+    .replace(/\s?→\s?/g, ', a dalej ').replace(/\s?↑/g, ' wzrost').replace(/\s?↓/g, ' spadek');
+  s = s.replace(unitRe, (m, n, u, per) => {
+    const v = n.replace(/\s/g, ''), f = U[u], dec = v.includes(',');
+    const w = dec ? f[3] : plural(parseInt(v.replace(/,/g, ''), 10), f[0], f[1], f[2]);
+    const pp = (per || '').split('/').filter(Boolean).map(x => perOf[x]).join(' ');
+    return `${n} ${w}${pp ? ' ' + pp : ''}`;
+  });
+  s = s.replace(/(\d)\/(μl|µl|mm³|kg|l)\b/g, (m, d, u) => `${d} ${perOf[u]}`).replace(/(\p{L})\/(\p{L})/gu, '$1 lub $2');
+  s = s.replace(/\s+[–—]\s+/g, ', ').replace(/\s{2,}/g, ' ').trim();
+  return s;
+}
+
+const MAX = 4800; /* Google: ≤ 5000 bytes of input per request */
+const bytes = s => Buffer.byteLength(s, 'utf8');
+/* a long paragraph is cut at sentence ends */
+function sentences(s) {
+  const out = []; let cur = '';
+  for (const x of s.split(/(?<=[.!?…])\s+/)) {
+    if (cur && bytes(cur + ' ' + x) > MAX - 400) { out.push(cur); cur = x; } else cur = cur ? cur + ' ' + x : x;
+  }
+  if (cur) out.push(cur);
+  return out;
+}
+
+/* article → [{ssml, chars}] ; each piece: <speak> … </speak> with marks and pauses */
+export function ssmlChunks(a) {
+  const parts = []; /* [key|null, ssml fragment] */
+  const say = t => esc(speak(t));
+  const P = (k, txt, pause = 350) => { for (const [n, x] of sentences(say(txt)).entries()) parts.push([n ? null : k, `${x}<break time="${pause}ms"/>`]); };
+  const H = (k, txt) => parts.push([k, `<break time="500ms"/>${say(txt)}.<break time="700ms"/>`]);
+  const L = (k, items) => items.forEach((x, n) => { let t = speak(x); if (!/[.!?:;]$/.test(t)) t += '.'; parts.push([n ? null : k, `${esc(t)}<break time="350ms"/>`]); });
+  const block = (b, k) => {
+    if (b.t === 'h') H(k, b.pl);
+    else if (b.t === 'h3') H(k, b.pl);
+    else if (b.t === 'p') P(k, b.pl);
+    else if (b.t === 'ul' || b.t === 'ol') L(k, b.pl || []);
+    else if (b.t === 'table') parts.push([k, `${say(b.cap || 'Tabela')}.<break time="300ms"/>Szczegóły w tabeli na ekranie.<break time="600ms"/>`]);
+    else if (b.t === 'more') { H(k, b.title); (b.blocks || []).forEach((x, j) => block(x, `${k}_${j}`)); }
+  };
+  parts.push(['top', `${say(a.title)}.<break time="800ms"/>`]);
+  if (a.why) { parts.push(['why', 'Dlaczego warto.<break time="400ms"/>']); P(null, a.why, 700); }
+  a.blocks.forEach((b, i) => block(b, String(i)));
+  const sumL = (title, items) => { if (items?.length) { H(null, title); L(null, items); } };
+  if (a.keyPoints?.length || a.practice?.length || a.safety?.length) {
+    parts.push(['sum', '<break time="600ms"/>Podsumowanie.<break time="600ms"/>']);
+    sumL('Najważniejsze wnioski', a.keyPoints); sumL('Co to zmienia w praktyce', a.practice); sumL('Bezpieczeństwo', a.safety);
+  }
+  parts.push([null, '<break time="500ms"/>Koniec artykułu.']);
+  const chunks = []; let cur = '';
+  const close = () => { if (cur) { const ssml = `<speak>${cur}</speak>`; chunks.push({ssml, chars: ssml.length}); cur = ''; } };
+  for (const [k, x] of parts) {
+    const piece = (k ? `<mark name="k${k}"/>` : '') + x;
+    if (bytes(cur + piece) + 20 > MAX) close();
+    cur += piece;
+  }
+  close();
+  return chunks;
+}

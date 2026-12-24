@@ -8,6 +8,7 @@ import {streak, goals, counters, BADGES, earned, weekStats, lastWeeks, fieldScor
 import {GLOSS, annotate} from './glossary.js';
 import {applyMarks, clearMarks, recolor, selectedIn, COLORS, colorName} from './marks.js';
 import {todayKeys, parse, STEPS} from './review.js';
+import * as pl from './player.js';
 
 const app = $('#app');
 let cloud = null; /* js/cloud.js once loaded (Firebase); null = this phone only */
@@ -97,8 +98,8 @@ async function viewHome() {
     const lbl = done ? 'Przeczytane ✓ – otwórz ponownie' : pos > 0.03 ? `Czytaj dalej (${Math.round(pos * 100)}%)` : 'Czytaj';
     main = `<section class="card today" style="--h:${domain(a.domain).hue}">${chips(a, done ? '<span class="chip ok">✓ Przeczytane</span>' : '')}`
       + `<div class="eyebrow">${p.pause ? '⏸️ Nadrabiasz – najstarszy nieprzeczytany' : p.dated ? '☀️ Artykuł dnia' : '📌 Na dziś proponuję'}</div>`
-      + `<h2 class="atitle">${esc(a.title)}</h2><p class="otitle">${esc(a.titleOrig)}</p>`
-      + `<div class="why"><b class="lbl">Dlaczego warto</b>${rich(a.why || '')}</div>`
+      + `<h2 class="atitle">${esc(a.title)}</h2><p class="otitle">${esc(a.titleOrig)}</p><div id="listen"></div>`
+      + `<div class="why" data-k="why"><b class="lbl">Dlaczego warto</b>${rich(a.why || '')}</div>`
       + `<a class="btn${done ? ' done' : ''}" href="#/a/${encodeURIComponent(a.id)}">${lbl}</a></section>`;
   } else {
     if (weekday(day) === 0 && d.settings.sundayQuiz) main = '';
@@ -148,25 +149,25 @@ function blockHtml(b, i) {
   const enBtn = en ? `<button class="enb" data-en="${i}" aria-pressed="false" aria-label="Pokaż oryginał akapitu">EN</button>` : '';
   const enBox = txt => `<div class="en" id="en${i}" hidden>${txt}</div>`;
   switch (b.t) {
-    case 'h': return `<h2 id="s${i}">${rich(b.pl)}${enBtn}</h2>${en ? enBox(rich(b.en)) : ''}`;
-    case 'h3': return `<h3>${rich(b.pl)}${enBtn}</h3>${en ? enBox(rich(b.en)) : ''}`;
-    case 'p': return `<p>${rich(b.pl)}${enBtn}</p>${en ? enBox(rich(b.en)) : ''}`;
+    case 'h': return `<h2 id="s${i}" data-k="${i}">${rich(b.pl)}${enBtn}</h2>${en ? enBox(rich(b.en)) : ''}`;
+    case 'h3': return `<h3 data-k="${i}">${rich(b.pl)}${enBtn}</h3>${en ? enBox(rich(b.en)) : ''}`;
+    case 'p': return `<p data-k="${i}">${rich(b.pl)}${enBtn}</p>${en ? enBox(rich(b.en)) : ''}`;
     case 'ul': case 'ol': {
       const items = b.pl.map(x => `<li>${rich(x)}</li>`).join('');
-      return `<${b.t}>${items}</${b.t}>${en ? `<p style="margin:-.3em 0 .4em;text-align:right">${enBtn}</p>`
+      return `<${b.t} data-k="${i}">${items}</${b.t}>${en ? `<p style="margin:-.3em 0 .4em;text-align:right">${enBtn}</p>`
         + enBox(`<${b.t}>${b.en.map(x => `<li>${rich(x)}</li>`).join('')}</${b.t}>`) : ''}`;
     }
     case 'more': {
       const inner = (b.blocks || []).map((x, j) => blockHtml(x, `${i}_${j}`)).join('');
       const sum = String(b.sum || '').split(/\n\n+/).map(x => `<p>${rich(x)}</p>`).join('');
-      return `<section class="more" id="s${i}"><h2>${rich(b.title)}</h2><div class="msum"><b class="lbl">W skrócie</b>${sum}</div>`
+      return `<section class="more" id="s${i}"><h2 data-k="${i}">${rich(b.title)}</h2><div class="msum"><b class="lbl">W skrócie</b>${sum}</div>`
         + `<button class="mbtn" data-more="${i}" aria-expanded="false">📖 Cały rozdział po polsku${b.min ? ` · ${b.min} min` : ''}</button>`
         + `<div class="mfull" id="mf${i}" hidden>${inner}<button class="mbtn" data-less="${i}">▲ Zwiń rozdział</button></div></section>`;
     }
     case 'table': {
       const head = b.head ? `<thead><tr>${b.head.map(h => `<th>${rich(h)}</th>`).join('')}</tr></thead>` : '';
       const rows = b.rows.map(r => `<tr>${r.map(c => `<td>${rich(c)}</td>`).join('')}</tr>`).join('');
-      return `<div class="tw"><table>${b.cap ? `<caption>${rich(b.cap)}</caption>` : ''}${head}<tbody>${rows}</tbody></table></div>`
+      return `<div class="tw" data-k="${i}"><table>${b.cap ? `<caption>${rich(b.cap)}</caption>` : ''}${head}<tbody>${rows}</tbody></table></div>`
         + (b.note ? `<p class="tnote">${rich(b.note)}</p>` : '');
     }
     default: return '';
@@ -329,12 +330,12 @@ async function viewArticle(id) {
     + `<p class="tocx"><button data-to="sumCard">📌 Podsumowanie</button>${store.settings().quiz ? '<button data-to="quiz">🧩 Quiz</button>' : ''}`
     + '<button data-to="noteCard">📝 Notatki</button></p></details>' : '';
   app.innerHTML = `<section class="card art-head" style="--h:${d.hue}">`
-    + `<button class="favb" id="favBtn" aria-pressed="${fav}" aria-label="Ulubione">${fav ? '★' : '☆'}</button>${chips(a)}<h1 class="atitle">${esc(a.title)}</h1><p class="otitle">${esc(a.titleOrig)}</p>`
+    + `<button class="favb" id="favBtn" aria-pressed="${fav}" aria-label="Ulubione">${fav ? '★' : '☆'}</button>${chips(a)}<h1 class="atitle" data-k="top">${esc(a.title)}</h1><p class="otitle">${esc(a.titleOrig)}</p><div id="listen"></div>`
     + `<div class="why"><b class="lbl">Dlaczego warto</b>${rich(a.why)}</div>`
     + `<div class="meta">${esc(src.authors || '')}<br><i>${esc(src.journal || '')}</i> ${esc(String(src.year || ''))}<br>${links}</div></section>`
     + scope + notes + toc
     + `<article class="prose" id="prose">${a.blocks.map(blockHtml).join('')}</article>`
-    + `<section class="card sum" id="sumCard"><h2>📌 Podsumowanie</h2>${listBox('🎯 Najważniejsze wnioski', a.keyPoints)}`
+    + `<section class="card sum" id="sumCard" data-k="sum"><h2>📌 Podsumowanie</h2>${listBox('🎯 Najważniejsze wnioski', a.keyPoints)}`
     + listBox('🩺 Co to zmienia w praktyce', a.practice) + listBox('⚠️ Bezpieczeństwo', a.safety) + '</section>'
     + `<button class="btn${done ? ' done' : ''}" id="readBtn">${done ? '✓ Przeczytane – cofnij oznaczenie' : '✓ Oznacz jako przeczytane'}</button>`
     + (store.settings().quiz ? '<section class="card quiz" id="quiz"></section>' : '')
@@ -348,7 +349,9 @@ async function viewArticle(id) {
     + `<p>Tłumaczenie przygotowała AI (Claude). Przy dawkach leków i decyzjach klinicznych sprawdzaj ChPL i aktualne wytyczne.</p></section>`;
   $$('.toc [data-to]', app).forEach(btn => btn.addEventListener('click', () => {
     $('#' + btn.dataset.to)?.scrollIntoView({behavior: 'smooth', block: 'start'}); btn.closest('details').open = false;
+    if (LISTEN?.it && pl.playingId() === a.id) pl.seekKey(a, LISTEN.it, btn.dataset.to === 'sumCard' ? 'sum' : btn.dataset.to.slice(1));
   }));
+  listenCard(a);
   $$('[data-more]', app).forEach(btn => btn.addEventListener('click', () => {
     const f = $('#mf' + btn.dataset.more); f.hidden = false; btn.hidden = true;
   }));
@@ -398,7 +401,56 @@ async function viewArticle(id) {
   requestAnimationFrame(() => { if (pos > 0.03 && pos < 0.98) { scrollTo(0, pos * total()); toast('Wracasz tam, gdzie skończyłeś'); } else scrollTo(0, 0); });
   const onScroll = () => { const f = Math.min(1, scrollY / total()); fill.style.width = (f * 100).toFixed(1) + '%'; store.setPos(a.id, f); };
   addEventListener('scroll', onScroll, {passive: true});
-  stopScroll = () => { removeEventListener('scroll', onScroll); bar.hidden = true; fill.style.width = '0'; stopSel(); stopTap(); };
+  stopScroll = () => { removeEventListener('scroll', onScroll); bar.hidden = true; fill.style.width = '0'; stopSel(); stopTap(); LISTEN = null; pl.refresh(); };
+}
+
+/* ---------- 🎧 Lektor ---------- */
+let LISTEN = null; /* {a, it} of the article on screen */
+const isHead = (a, k) => k === 'sum' || (/^\d+$/.test(k) && ['h', 'more'].includes(a.blocks[+k]?.t));
+pl.init({
+  toast, isHead,
+  viewing: () => view === 'article' && LISTEN ? LISTEN.a.id : '',
+  find: k => {
+    const el = app.querySelector(`[data-k="${k}"]`); if (!el) return null;
+    const f = el.closest('.mfull'); if (f?.hidden) $(`[data-more="${f.id.slice(2)}"]`)?.click();
+    return el;
+  },
+  ended: id => {
+    if (store.isRead(id)) { toast('🎧 Wysłuchane do końca'); return; }
+    store.markRead(id, true, LISTEN?.a.id === id ? (LISTEN.a.cards || []).length : 0); checkBadges();
+    toast('🎧 Wysłuchane – artykuł zaliczony 🎉');
+    const b = LISTEN?.a.id === id && $('#readBtn'); if (b) { b.classList.add('done'); b.textContent = '✓ Przeczytane – cofnij oznaczenie'; }
+  },
+  changed: () => paintListen(),
+});
+async function listenCard(a) {
+  LISTEN = null;
+  const it = await pl.itemOf(a.id), box = $('#listen');
+  if (!box || !it?.url) return;
+  LISTEN = {a, it, saved: await pl.isSaved(it.url)};
+  box.className = 'listen';
+  box.innerHTML = '<button class="btn" id="lsPlay"></button><div class="lsrow"><span class="mini" id="lsInfo"></span>'
+    + '<button class="lsoff" id="lsOff"></button></div>';
+  $('#lsPlay').addEventListener('click', () => { if (pl.playingId() === a.id) pl.toggle(); else pl.play(a, it); });
+  $('#lsOff').addEventListener('click', async () => {
+    const b = $('#lsOff');
+    if (LISTEN.saved) { await pl.dropOffline(it.url); LISTEN.saved = false; toast('Usunięto nagranie z telefonu'); }
+    else {
+      b.disabled = true; b.textContent = '⏳ Pobieram…';
+      try { await pl.saveOffline(it.url); LISTEN.saved = true; toast('✓ Nagranie jest na telefonie – zagra też bez internetu'); }
+      catch (e) { toast('Nie udało się pobrać nagrania – sprawdź internet'); }
+      b.disabled = false;
+    }
+    paintListen();
+  });
+  paintListen();
+}
+function paintListen() {
+  if (!LISTEN || !$('#lsPlay')) return;
+  const {a, it} = LISTEN, on = pl.playingId() === a.id, playing = pl.isPlaying(a.id), p = pl.posOf(a.id);
+  $('#lsPlay').textContent = playing ? '⏸ Pauza' : on ? '▶ Słuchaj dalej' : p > 10 ? `▶ Słuchaj dalej (od ${pl.fmt(p)})` : `🎧 Posłuchaj · ${Math.round(it.dur / 60)} min`;
+  $('#lsInfo').textContent = LISTEN.saved ? '📱 Nagranie na telefonie' : `Lektor · ${(it.kb / 1024).toFixed(1).replace('.', ',')} MB`;
+  $('#lsOff').textContent = LISTEN.saved ? '🗑️ Usuń z telefonu' : '⬇️ Na offline';
 }
 
 /* ---------- Archiwum ---------- */
@@ -784,23 +836,32 @@ async function viewQuick() {
 
 /* ---------- 📖 Słowniczek ---------- */
 let gq = '';
-/* 🎧 voice samples made by the robot (scripts/tts.mjs → audio/probki/glosy.json); Mati picks the voice for the recordings */
-const VKIND = {'Chirp 3 HD': 'najnowszy, najbardziej naturalny', 'WaveNet': 'darmowy w całości', 'Neural2': '', 'Studio': '', 'Chirp HD': ''};
+/* 🎧 Lektor: what is recorded, what is on the phone; below – the voice samples (scripts/tts-probki.mjs → audio/probki/glosy.json) */
 async function viewVoices() {
   header({title: '🎧 Lektor', back: true}); tab('');
+  const [man, all, saved] = await Promise.all([pl.manifest(), list().catch(() => []), pl.savedList()]);
+  const items = man.items || {}, n = all.filter(a => items[a.id]).length;
+  const byUrl = Object.fromEntries(Object.entries(items).map(([id, it]) => [it.url, id])), title = id => all.find(a => a.id === id)?.title || id;
+  const total = saved.reduce((s, x) => s + x.kb, 0);
+  let html = `<section class="card"><h2 class="ch">🎧 Lektor</h2><p style="margin:0 0 6px">Nagrane artykuły: <b>${n} z ${all.length}</b>`
+    + `${man.voice ? ` · głos ${esc(man.voice.split('-').slice(2).join(' '))}` : ''}.</p><p class="mini" style="margin:0">Przycisk „🎧 Posłuchaj” jest na górze artykułu. `
+    + 'Nagranie gra dalej, gdy przechodzisz do innych ekranów albo zablokujesz telefon – sterujesz nim z ekranu blokady i słuchawek. '
+    + 'Nowe artykuły robot nagrywa sam, zwykle w ciągu godziny od dodania.</p></section>'
+    + `<section class="card set"><h2>📱 Na telefonie (offline)</h2>${saved.length ? saved.map(x => `<div class="it"><span>${esc(title(byUrl[x.url]))}`
+      + `<small>${(x.kb / 1024).toFixed(1).replace('.', ',')} MB</small></span><button class="lsoff" data-drop="${esc(x.url)}">🗑️</button></div>`).join('')
+      + `<p class="mini" style="margin:8px 0 0">Razem ${(total / 1024).toFixed(1).replace('.', ',')} MB.</p>`
+      : '<p class="mini" style="margin:0">Nic jeszcze nie pobrano. W artykule: „⬇️ Na offline” – np. przed jazdą bez zasięgu.</p>'}</section>`;
   let d = null;
   try { const r = await fetch('audio/probki/glosy.json', {cache: 'no-cache'}); if (r.ok) d = await r.json(); } catch (e) { d = null; }
-  if (!d?.voices?.length) {
-    app.innerHTML = '<section class="card empty"><div class="big">🎧</div><p>Próbki głosów jeszcze się nagrywają – zajrzyj za kilka minut.</p></section>';
-    return;
+  if (d?.voices?.length) {
+    const nm = v => v.name.split('-').pop(), g = v => v.gender === 'MALE' ? '👨 męski' : v.gender === 'FEMALE' ? '👩 kobiecy' : '';
+    html += `<details class="card"><summary><b>🎙️ Próbki głosów</b></summary><p class="mini">Ten sam fragment w różnych głosach: <i>„${esc(d.text)}”</i></p>`
+      + d.voices.filter(v => v.file).map(v => `<div class="voice"><b>${esc(v.kind)} ${esc(nm(v))}</b> <span class="mini">${g(v)}`
+        + `${man.voice === v.name ? ' · ✓ wybrany' : ''}</span><audio controls preload="none" src="audio/probki/${encodeURIComponent(v.file)}"></audio></div>`).join('')
+      + '</details>';
   }
-  const groups = [...new Set(d.voices.filter(v => v.file).map(v => v.kind))];
-  const nm = v => v.name.split('-').pop(), g = v => v.gender === 'MALE' ? '👨 męski' : v.gender === 'FEMALE' ? '👩 kobiecy' : '';
-  app.innerHTML = `<section class="card"><p class="mini" style="margin:0">Każdy głos czyta ten sam fragment. Posłuchaj (najlepiej w słuchawkach) `
-    + `i napisz Claude'owi nazwę głosu, który najmilej się słucha.</p><p class="mini" style="margin:8px 0 0"><i>„${esc(d.text)}”</i></p></section>`
-    + groups.map(k => `<section class="card set"><h2>${esc(k)}${VKIND[k] ? ` <small class="mini">– ${VKIND[k]}</small>` : ''}</h2>`
-      + d.voices.filter(v => v.kind === k && v.file).map(v => `<div class="voice"><b>${esc(nm(v))}</b> <span class="mini">${g(v)}</span>`
-        + `<audio controls preload="none" src="audio/probki/${encodeURIComponent(v.file)}"></audio></div>`).join('') + '</section>').join('');
+  app.innerHTML = html;
+  $$('[data-drop]', app).forEach(b => b.addEventListener('click', async () => { await pl.dropOffline(b.dataset.drop); toast('Usunięto z telefonu'); viewVoices(); }));
 }
 
 function viewGlossary() {
@@ -829,7 +890,7 @@ function viewSettings() {
   const W = [[0, 'Mniej'], [1, 'Normalnie'], [2, 'Więcej']];
   const order = [1, 2, 3, 4, 5, 6, 0];
   app.innerHTML = accountCard() + pushCard()
-    + `<a class="card cloudtip" href="#/lektor">🎧 <span><b>Lektor</b> – posłuchaj próbek głosów i wybierz ten, który ma czytać artykuły.</span> ›</a>`
+    + `<a class="card cloudtip" href="#/lektor">🎧 <span><b>Lektor</b> – artykuły czytane na głos, nagrania na offline.</span> ›</a>`
     + `<section class="card set"><h2>📖 Czytanie</h2>`
     + `<div class="it"><span>Rozmiar tekstu</span><div class="opts">${opt('size', 1, 'A−')}${opt('size', 2, 'A')}${opt('size', 3, 'A+')}${opt('size', 4, 'A++')}</div></div>`
     + `<div class="it"><span>Motyw</span><div class="opts">${opt('theme', 'auto', 'Auto')}`

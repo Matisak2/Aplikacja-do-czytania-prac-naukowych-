@@ -50,6 +50,13 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
   `scripts/common.mjs`, ewentualnie zmienna `OWNER_UID`). Eksport przepuszcza tylko liczby i znane id dziedzin (żadnego wolnego tekstu).
   W konsoli Firebase: Authentication → Ustawienia → Działania użytkowników → **wyłączone zakładanie kont**.
   Klucze Web Push tworzy automat sam: prywatny `srv/vapid` (zamknięty), publiczny `pub/vapid`. Dziennik wysyłki: `users/<uid>/srv/pushlog`.
+- 🎧 **Lektor**: robot `.github/workflows/tts.yml` (`scripts/tts.mjs`, po każdej zmianie artykułów na `main`, codziennie 2:37 UTC i na żądanie)
+  nagrywa artykuły głosem Google Cloud Text-to-Speech **WaveNet `pl-PL-Wavenet-G`** (wybór Matiego; darmowe 4 mln znaków/mies.) → MP3 w Firebase Storage
+  (`audio/<id>-<skrót>.mp3`, link z tokenem), spis `articles/audio.json` (`{voice, items:{<id>:{h, url, dur, kb, m:[[klucz, s]]}}}`).
+  Tekst na głos: `scripts/speech.mjs` (jednostki i ich odmiana, „≥” → „co najmniej”, bez „(ang. …)”, tabele tylko z tytułu; znaczniki akapitów
+  = `data-k` w artykule). Limit bezpieczeństwa 3,5 mln znaków/mies. (licznik `srv/tts`). Odtwarzacz `js/player.js` (gra w tle, ekran blokady,
+  podświetla akapit, pamięta miejsce, po wysłuchaniu zalicza artykuł, „Na offline” – pamięć `dawka-audio`), ekran `#/lektor`
+  (próbki głosów: tryb `probki`, `scripts/tts-probki.mjs`). Na iPhonie dźwięk nie może iść przez service worker (Range) – `sw.js` pomija `/audio/`.
 - 📤 `scripts/export.mjs` (robot `export.yml`, środa 21:13 zimą): ustawienia treści → `plan/ustawienia.json` (tylko preferencje, bez historii).
 - Sekret GitHuba **`FIREBASE_SA`** = klucz konta usługi Firebase (Ustawienia projektu → Konta usługi → Wygeneruj klucz prywatny,
   cały plik JSON wklejony w GitHub → Settings → Secrets and variables → Actions).

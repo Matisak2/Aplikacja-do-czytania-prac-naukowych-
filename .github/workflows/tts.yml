@@ -1,12 +1,18 @@
-# 🎧 Lektor: nagrania głosem Google Cloud Text-to-Speech (sekret FIREBASE_SA, w projekcie Firebase włączone „Cloud Text-to-Speech API”).
-# Na razie tylko na żądanie: tryb „probki” – próbki polskich głosów do wyboru (ekran #/lektor).
+# 🎧 Lektor: nagrania artykułów głosem Google Cloud Text-to-Speech → Firebase Storage, spis w articles/audio.json (scripts/tts.mjs).
+# Uruchamia się po każdej zmianie artykułów na main, raz dziennie (gdyby coś czekało na nowy miesiąc limitu) i na żądanie.
+# Tryb „probki” (na żądanie): próbki polskich głosów do wyboru (scripts/tts-probki.mjs → audio/probki/, ekran #/lektor).
 name: Lektor
 on:
+  push:
+    branches: [main]
+    paths: ['articles/*.json', 'scripts/speech.mjs', 'scripts/tts.mjs']
+  schedule:
+    - cron: '37 2 * * *'
   workflow_dispatch:
     inputs:
       tryb:
-        description: 'probki'
-        default: 'probki'
+        description: 'nagrania albo probki'
+        default: 'nagrania'
 permissions:
   contents: write
 concurrency:
@@ -15,22 +21,24 @@ concurrency:
 jobs:
   tts:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with:
           node-version: 22
       - name: Instalacja
-        run: npm install --no-save --no-audit --no-fund --ignore-scripts firebase-admin@12.7.0
+        run: |
+          npm install --no-save --no-audit --no-fund --ignore-scripts firebase-admin@12.7.0
+          command -v ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
       - name: Nagrania
-        run: node scripts/tts.mjs
+        run: node scripts/${{ inputs.tryb == 'probki' && 'tts-probki' || 'tts' }}.mjs
         env:
           FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
-          TRYB: ${{ inputs.tryb }}
       - name: Zapis w repozytorium
+        if: always()
         run: |
           git config user.name "Dawka Wiedzy – automat"
           git config user.email "actions@users.noreply.github.com"
-          git add audio
-          git diff --cached --quiet || (git commit -m "Lektor: próbki głosów" && git pull --rebase && git push)
+          git add audio articles/audio.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Lektor: nagrania" && git pull --rebase && git push)
