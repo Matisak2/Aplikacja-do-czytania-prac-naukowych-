@@ -186,7 +186,7 @@ for (const theme of ['light', 'dark']) {
   await page.goto(url + '#/');
   await page.waitForSelector('.today, .empty');
   await check(page, 'dzis-po', theme);
-  for (const [hash, name] of [['#/archiwum', 'archiwum'], ['#/dzialy', 'dzialy'], ['#/dodatkowe', 'dodatkowe'], ['#/postepy', 'postepy'], ['#/tydzien', 'tydzien'], ['#/slowniczek', 'slowniczek'], ['#/zakreslenia', 'zakreslenia'], ['#/eksport', 'eksport'],
+  for (const [hash, name] of [['#/archiwum', 'archiwum'], ['#/dzialy', 'dzialy'], ['#/dodatkowe', 'dodatkowe'], ['#/postepy', 'postepy'], ['#/tydzien', 'tydzien'], ['#/slowniczek', 'slowniczek'], ['#/lektor', 'lektor'], ['#/zakreslenia', 'zakreslenia'], ['#/eksport', 'eksport'],
     ['#/ustawienia', 'ustawienia']]) {
     await page.goto(url + hash); await page.waitForSelector('main .card'); await check(page, name, theme);
   }

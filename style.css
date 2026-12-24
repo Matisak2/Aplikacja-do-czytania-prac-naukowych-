@@ -528,3 +528,4 @@ body[data-theme=dark] .dz summary .ic{background:hsl(var(--h,170) 25% 20%)}
 .row .tx small.fx{color:var(--fg);font-weight:700}
 .row .tx small.fx.ok{color:var(--ok-ink)}
 .dz .btn{margin:8px 0 6px}
+.voice{padding:8px 0;border-top:1px solid var(--line)}.voice:first-of-type{border-top:0}.voice audio{display:block;width:100%;margin-top:6px}

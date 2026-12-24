@@ -784,6 +784,25 @@ async function viewQuick() {
 
 /* ---------- 📖 Słowniczek ---------- */
 let gq = '';
+/* 🎧 voice samples made by the robot (scripts/tts.mjs → audio/probki/glosy.json); Mati picks the voice for the recordings */
+const VKIND = {'Chirp 3 HD': 'najnowszy, najbardziej naturalny', 'WaveNet': 'darmowy w całości', 'Neural2': '', 'Studio': '', 'Chirp HD': ''};
+async function viewVoices() {
+  header({title: '🎧 Lektor', back: true}); tab('');
+  let d = null;
+  try { const r = await fetch('audio/probki/glosy.json', {cache: 'no-cache'}); if (r.ok) d = await r.json(); } catch (e) { d = null; }
+  if (!d?.voices?.length) {
+    app.innerHTML = '<section class="card empty"><div class="big">🎧</div><p>Próbki głosów jeszcze się nagrywają – zajrzyj za kilka minut.</p></section>';
+    return;
+  }
+  const groups = [...new Set(d.voices.filter(v => v.file).map(v => v.kind))];
+  const nm = v => v.name.split('-').pop(), g = v => v.gender === 'MALE' ? '👨 męski' : v.gender === 'FEMALE' ? '👩 kobiecy' : '';
+  app.innerHTML = `<section class="card"><p class="mini" style="margin:0">Każdy głos czyta ten sam fragment. Posłuchaj (najlepiej w słuchawkach) `
+    + `i napisz Claude'owi nazwę głosu, który najmilej się słucha.</p><p class="mini" style="margin:8px 0 0"><i>„${esc(d.text)}”</i></p></section>`
+    + groups.map(k => `<section class="card set"><h2>${esc(k)}${VKIND[k] ? ` <small class="mini">– ${VKIND[k]}</small>` : ''}</h2>`
+      + d.voices.filter(v => v.kind === k && v.file).map(v => `<div class="voice"><b>${esc(nm(v))}</b> <span class="mini">${g(v)}</span>`
+        + `<audio controls preload="none" src="audio/probki/${encodeURIComponent(v.file)}"></audio></div>`).join('') + '</section>').join('');
+}
+
 function viewGlossary() {
   header({title: '📖 Słowniczek', back: true}); tab('');
   const keys = Object.keys(GLOSS).sort((a, b) => a.localeCompare(b, 'pl', {sensitivity: 'base'}));
@@ -810,6 +829,7 @@ function viewSettings() {
   const W = [[0, 'Mniej'], [1, 'Normalnie'], [2, 'Więcej']];
   const order = [1, 2, 3, 4, 5, 6, 0];
   app.innerHTML = accountCard() + pushCard()
+    + `<a class="card cloudtip" href="#/lektor">🎧 <span><b>Lektor</b> – posłuchaj próbek głosów i wybierz ten, który ma czytać artykuły.</span> ›</a>`
     + `<section class="card set"><h2>📖 Czytanie</h2>`
     + `<div class="it"><span>Rozmiar tekstu</span><div class="opts">${opt('size', 1, 'A−')}${opt('size', 2, 'A')}${opt('size', 3, 'A+')}${opt('size', 4, 'A++')}</div></div>`
     + `<div class="it"><span>Motyw</span><div class="opts">${opt('theme', 'auto', 'Auto')}`
@@ -981,6 +1001,7 @@ async function route() {
       else if (h === '/lek' || h.startsWith('/lek/')) await viewLek(h.slice(5));
       else if (h === '/szybko') await viewQuick();
       else if (h === '/slowniczek') viewGlossary();
+      else if (h === '/lektor') await viewVoices();
       else if (h === '/zakreslenia') await viewHighlights();
       else if (h === '/eksport') await viewExport();
       else if (h === '/ustawienia') viewSettings();

@@ -4,7 +4,7 @@
    CACHE must go up with every change of a SHELL file (the robot checks it – tests/cache.mjs).
    Articles (articles/*.json): network first, the last copy from the cache without internet (read on the tram).
    Fonts and the Firebase SDK (versioned URLs): cache first. Firestore/Auth traffic is never touched. */
-const CACHE = 'dawka-v15';
+const CACHE = 'dawka-v16';
 const SHELL = ['./', './index.html', './style.css', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png',
   './apple-touch-icon.png', './js/app.js', './js/util.js', './js/domains.js', './js/store.js', './js/articles.js', './js/quiz.js', './js/cloud.js', './js/progress.js', './js/review.js', './js/push.js',
   './js/glossary.js', './js/marks.js', './js/merge.js'];
@@ -59,6 +59,8 @@ self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
+  /* 🎧 recordings: straight to the network – iPhone plays audio with Range requests, which a cached whole file would break */
+  if (url.origin === location.origin && url.pathname.includes('/audio/')) return;
   if (req.mode === 'navigate' || (url.origin === location.origin && /\/(index\.html)?$/.test(url.pathname))) {
     e.respondWith(shellFirst(req, './index.html'));
   } else if (url.origin === location.origin && url.pathname.includes('/articles/')) {
