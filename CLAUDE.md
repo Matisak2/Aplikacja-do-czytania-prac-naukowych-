@@ -53,7 +53,10 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
 - 🎧 **Lektor**: robot `.github/workflows/tts.yml` (`scripts/tts.mjs`, po każdej zmianie artykułów na `main`, codziennie 2:37 UTC i na żądanie)
   nagrywa artykuły głosem Google Cloud Text-to-Speech **WaveNet `pl-PL-Wavenet-G`** (wybór Matiego; darmowe 4 mln znaków/mies.) → MP3 w Firebase Storage
   (`audio/<id>-<skrót>.mp3`, link z tokenem), spis `articles/audio.json` (`{voice, items:{<id>:{h, url, dur, kb, m:[[klucz, s]]}}}`).
-  Tekst na głos: `scripts/speech.mjs` (jednostki i ich odmiana, „≥” → „co najmniej”, bez „(ang. …)”, tabele tylko z tytułu; znaczniki akapitów
+  Jakość: mono 24 kHz, **24 kb/s** (stała `BR` w `tts.mjs`) – ok. 5 MB na artykuł; `BR` wchodzi do skrótu `h`, więc zmiana jakości sama wymusza
+  ponowne nagranie i kasuje stary plik.
+  Tekst na głos: `scripts/speech.mjs` (jednostki i ich odmiana, „≥” → „co najmniej”, bez „(ang. …)”, tabele tylko z tytułu; rozdziały `more`
+  czytane **w wersji skróconej z pola `sum`** – tyle, ile deklaruje `minutes`; pełny rozdział zostaje do czytania pod przyciskiem; znaczniki akapitów
   = `data-k` w artykule). Limit bezpieczeństwa 3,5 mln znaków/mies. (licznik `srv/tts`). Odtwarzacz `js/player.js` (gra w tle, ekran blokady,
   podświetla akapit, pamięta miejsce, po wysłuchaniu zalicza artykuł, „Na offline” – pamięć `dawka-audio`), ekran `#/lektor`
   (próbki głosów: tryb `probki`, `scripts/tts-probki.mjs`). Na iPhonie dźwięk nie może iść przez service worker (Range) – `sw.js` pomija `/audio/`.

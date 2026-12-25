@@ -126,5 +126,16 @@ eq('lektor: bez angielskiego', speak('odsetek (ang. _negative appendectomy rate_
   eq('lektor: kawałki ≤ 5000 bajtów', ch.every(c => Buffer.byteLength(c.ssml) <= 5000) && ch.length > 1, true);
   eq('lektor: znacznik każdego akapitu', ch.map(c => c.ssml).join('').match(/<mark name="k\d+"\/>/g).length, 40); }
 
+/* 🎧 rozdział „more”: na głos idzie omówienie („W skrócie”), a nie pełny rozdział – tyle samo, ile liczy `minutes` */
+{ const a = {title: 'T', blocks: [{t: 'p', pl: 'Tekst główny.'},
+    {t: 'more', title: 'Metody', sum: 'Krótko o metodach.\n\nDrugi akapit omówienia.',
+      blocks: [{t: 'p', pl: 'Pełny opis metod, którego lektor nie czyta.'}]}]};
+  const txt = ssmlChunks(a).map(c => c.ssml).join('');
+  eq('lektor: rozdział „more” to omówienie', [/Krótko o metodach/.test(txt), /Drugi akapit omówienia/.test(txt),
+    /W skrócie/.test(txt), /którego lektor nie czyta/.test(txt)], [true, true, true, false]);
+  eq('lektor: tytuł rozdziału ze znacznikiem', /<mark name="k1"\/><break time="500ms"\/>Metody\./.test(txt), true);
+  const bezSum = ssmlChunks({title: 'T', blocks: [{t: 'more', title: 'Metody', blocks: [{t: 'p', pl: 'Pełny opis metod.'}]}]}).map(c => c.ssml).join('');
+  eq('lektor: bez omówienia czyta cały rozdział', /Pełny opis metod/.test(bezSum), true); }
+
 if (bad) { console.log(`❌ ${bad} błędów w logice`); process.exit(1); }
 console.log('✅ Logika: seria dni, dzień ochronny, przerwa, cele, odznaki, fiszki, plan dnia.');

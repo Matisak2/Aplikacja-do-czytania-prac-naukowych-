@@ -1,6 +1,7 @@
 // 🎧 Lektor: artykuł → tekst do czytania na głos (SSML dla Google Text-to-Speech), w kawałkach ≤ 4800 bajtów.
 // Każdy blok dostaje znacznik <mark name="k<nr>"/> – robot zapisuje jego czas, a aplikacja podświetla czytany akapit.
 // Klucze jak w aplikacji (data-k): blok główny „12”, rozdział pod przyciskiem „12_3”, „why” (Dlaczego warto), „sum” (Podsumowanie).
+// Rozdziały „more” czytamy w wersji skróconej (pole `sum`) – dokładnie tyle, ile deklaruje `minutes`; pełny rozdział zostaje do czytania.
 
 const plural = (n, one, few, many) => {
   const a = Math.abs(n), d = a % 10, t = a % 100;
@@ -88,7 +89,14 @@ export function ssmlChunks(a) {
     else if (b.t === 'p') P(k, b.pl);
     else if (b.t === 'ul' || b.t === 'ol') L(k, b.pl || []);
     else if (b.t === 'table') parts.push([k, `${say(b.cap || 'Tabela')}.<break time="300ms"/>Szczegóły w tabeli na ekranie.<break time="600ms"/>`]);
-    else if (b.t === 'more') { H(k, b.title); (b.blocks || []).forEach((x, j) => block(x, `${k}_${j}`)); }
+    else if (b.t === 'more') {
+      /* 📖 rozdział poza dziennym czasem: na głos idzie omówienie („W skrócie”) – to samo, co aplikacja pokazuje domyślnie
+         i co liczy pole `minutes`. Pełny rozdział zostaje do czytania pod przyciskiem. */
+      H(k, b.title);
+      const sum = String(b.sum || '').split(/\n\n+/).map(x => x.trim()).filter(Boolean);
+      if (sum.length) { parts.push([null, 'W skrócie.<break time="400ms"/>']); sum.forEach(x => P(null, x, 500)); }
+      else (b.blocks || []).forEach((x, j) => block(x, `${k}_${j}`));
+    }
   };
   parts.push(['top', `${say(a.title)}.<break time="800ms"/>`]);
   if (a.why) { parts.push(['why', 'Dlaczego warto.<break time="400ms"/>']); P(null, a.why, 700); }

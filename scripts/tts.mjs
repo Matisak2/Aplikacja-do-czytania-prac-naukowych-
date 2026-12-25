@@ -1,6 +1,6 @@
 // 🎧 Lektor: nagrywa artykuły głosem Google Cloud Text-to-Speech (WaveNet – w całości w darmowym limicie) i wgrywa MP3 do Firebase Storage.
 // Spis nagrań: articles/audio.json {voice, items: {<id>: {h, url, dur, kb, m: [[klucz akapitu, sekunda], …]}}} – aplikacja z niego gra i podświetla.
-// Nagrywa tylko nowe lub zmienione artykuły (h = skrót tekstu i głosu). 🔒 Limit: licznik znaków w miesiącu (srv/tts), domyślnie 3,5 mln
+// Nagrywa tylko nowe lub zmienione artykuły (h = skrót tekstu, głosu i jakości – zmiana BR sama wymusza ponowne nagranie, stary plik kasuje się). 🔒 Limit: licznik znaków w miesiącu (srv/tts), domyślnie 3,5 mln
 // (darmowe 4 mln dla WaveNet) – po jego osiągnięciu robot czeka do następnego miesiąca.
 import {initializeApp, cert} from 'firebase-admin/app';
 import {getFirestore} from 'firebase-admin/firestore';
@@ -15,6 +15,7 @@ import {ssmlChunks} from './speech.mjs';
 const VOICE = process.env.TTS_VOICE || 'pl-PL-Wavenet-G';
 const LIMIT = Number(process.env.TTS_LIMIT || 3_500_000);
 const MAN = 'articles/audio.json', RATE = 24000, VER = 1;
+const BR = Number(process.env.TTS_BITRATE || 24); /* kb/s MP3, mowa mono – 24 starcza, a plik jest 2× lżejszy niż przy 40 */
 const SITE = 'https://matisak2.github.io';
 
 let sa = null;
@@ -88,7 +89,7 @@ let made = 0, stop = false;
 for (const id of ids) {
   const a = JSON.parse(readFileSync(`articles/${id}.json`, 'utf8'));
   const chunks = ssmlChunks(a);
-  const h = createHash('sha1').update(VER + VOICE + chunks.map(c => c.ssml).join('')).digest('hex').slice(0, 12);
+  const h = createHash('sha1').update(VER + VOICE + BR + chunks.map(c => c.ssml).join('')).digest('hex').slice(0, 12);
   if (man.items[id]?.h === h) continue;
   const need = chunks.reduce((s, c) => s + c.chars, 0);
   if (used + need > LIMIT) { console.log(`⏸️  Limit miesiąca – ${id} i kolejne poczekają do następnego miesiąca.`); stop = true; break; }
@@ -108,7 +109,7 @@ for (const id of ids) {
   const raw = join(tmp, 'a.pcm'), mp3 = join(tmp, 'a.mp3');
   writeFileSync(raw, Buffer.concat(bufs));
   execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 's16le', '-ar', String(RATE), '-ac', '1', '-i', raw,
-    '-codec:a', 'libmp3lame', '-b:a', '40k', '-id3v2_version', '3', '-metadata', `title=${a.title}`, '-metadata', 'artist=Dawka Wiedzy', mp3]);
+    '-codec:a', 'libmp3lame', '-b:a', `${BR}k`, '-id3v2_version', '3', '-metadata', `title=${a.title}`, '-metadata', 'artist=Dawka Wiedzy', mp3]);
   const buf = readFileSync(mp3), path = `audio/${id}-${h}.mp3`, dl = randomUUID();
   await bucket.file(path).save(buf, {resumable: false, metadata: {contentType: 'audio/mpeg', cacheControl: 'public, max-age=31536000, immutable',
     metadata: {firebaseStorageDownloadTokens: dl}}});
