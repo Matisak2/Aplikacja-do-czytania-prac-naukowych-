@@ -7,7 +7,7 @@
 const CACHE = 'dawka-v18';
 const SHELL = ['./', './index.html', './style.css', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png',
   './apple-touch-icon.png', './js/app.js', './js/util.js', './js/domains.js', './js/store.js', './js/articles.js', './js/quiz.js', './js/cloud.js', './js/progress.js', './js/review.js', './js/push.js',
-  './js/glossary.js', './js/marks.js', './js/merge.js', './js/player.js'];
+  './js/glossary.js', './js/marks.js', './js/merge.js', './js/player.js', './js/parts.js'];
 const SHELL_URLS = new Set(SHELL.map(u => new URL(u, self.location.href).pathname));
 const DATA = 'dawka-articles';
 

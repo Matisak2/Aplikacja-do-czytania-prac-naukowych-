@@ -5,6 +5,7 @@ import webpush from 'web-push';
 import {readFileSync} from 'node:fs';
 import {db, ensureVapid, ownerUid} from './common.mjs';
 import {slots, message, warsaw} from './when.mjs';
+import {PARTS, join} from '../js/parts.js';
 
 const mode = process.env.MODE || 'auto';
 const F = db();
@@ -17,8 +18,13 @@ let sent = 0, gone = 0, users = 0;
 const uid = await ownerUid();
 for (const u of uid ? [await F.collection('users').doc(uid).get()] : []) {
   if (!u.exists) continue;
-  const S = u.data(), subs = (await u.ref.collection('push').get()).docs.filter(d => d.data().sub?.endpoint);
+  const subs = (await u.ref.collection('push').get()).docs.filter(d => d.data().sub?.endpoint);
   if (!subs.length) continue;
+  /* the big maps live in users/<uid>/parts/* (js/parts.js) – the evening reminder counts the flash cards due, so they are needed here */
+  const names = Object.keys(PARTS), got = await Promise.all(names.map(n => u.ref.collection('parts').doc(n).get()));
+  const parts = {};
+  got.forEach((p, i) => { if (p.exists) parts[names[i]] = p.data(); });
+  const S = join(u.data(), parts);
   users++;
   const logRef = u.ref.collection('srv').doc('pushlog'), log = (await logRef.get()).data() || {};
   const todo = mode === 'test' ? ['test'] : slots({S, day, now, log});

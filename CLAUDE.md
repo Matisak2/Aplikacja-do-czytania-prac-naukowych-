@@ -32,8 +32,12 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
   🗃️ zakładka **Działy** `#/dzialy` – wszystkie artykuły według dziedzin (data dodania, przeczytane, wynik quizu, ocena, postęp działu),
   ⏸️ **przerwa na nadrabianie** (`settings.pause` = dzień startu, zakończone w `settings.pauses` `[[od, do]]`): zamiast artykułu dnia najstarsze
   nieprzeczytane (`plan(…, pause)`), bez wieczornych przypomnień, dni przerwy nie przerywają serii (`progress.pausedOn`),
-  `cloud.js` (Firebase, ładowany leniwie: logowanie e-mail/hasło, Firestore `users/<uid>` = ten sam obiekt co w `store.js`;
-  po zalogowaniu kopia z telefonu i z chmury są **łączone** – nic przeczytanego, rozwiązanego ani zanotowanego nie ginie).
+  `cloud.js` (Firebase, ładowany leniwie: logowanie e-mail/hasło, Firestore; po zalogowaniu kopia z telefonu i z chmury są **łączone** –
+  nic przeczytanego, rozwiązanego ani zanotowanego nie ginie), `parts.js` (☁️ **podział na dokumenty**, żeby żaden nie zbliżył się do limitu
+  Firestore 1 MB: `users/<uid>` = wszystko poza dużymi mapami, `users/<uid>/parts/cards` = fiszki, `parts/hl` = zakreślenia,
+  `parts/notes` = `{notes, noteTs}`; `split`/`join`/`sizes`, testy w `tests/logic.mjs`. Zapis wysyła **tylko zmienione dokumenty**,
+  a zwykły `setDoc` głównego sam usuwa duże mapy ze starszej kopii – to cała migracja. Nieudany zapis **widać w aplikacji**
+  (`onProblem` → pasek na ekranie Dziś i komunikat w ⚙️ razem z rozmiarem największego dokumentu), nigdy tylko w konsoli.
 - **Firebase**: projekt `aplikacja-do-czytania-prac` (osobny od Budżetu i Kalendarza), SDK z gstatic, wersja zamrożona 10.14.1.
   Reguły Firestore: `firebase/firestore.rules` (wklejone w konsoli) – każdy czyta i zapisuje tylko swój dokument.
 - `sw.js`: offline. Pliki aplikacji (`SHELL`) zawsze komplet jednej wersji. **Przy każdej zmianie pliku z `SHELL` podbij `CACHE`** (`dawka-vN`) –

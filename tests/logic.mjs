@@ -1,9 +1,10 @@
 /* 🤖 Robot: motivation and review rules on examples worked out by hand (days in a row, protective day, goals, flash-card intervals,
    the plan of the day). node tests/logic.mjs */
-import {streak, goals, counters, earned, weekStats, lastWeeks} from '../js/progress.js';
+import {bestStreak, streak, goals, counters, earned, weekStats, lastWeeks} from '../js/progress.js';
 import {addArticle, grade, dueKeys, key, todayKeys} from '../js/review.js';
 import {plan} from '../js/articles.js';
 import {speak, ssmlChunks} from '../scripts/speech.mjs';
+import {split, join, sizes, BIG} from '../js/parts.js';
 
 let bad = 0;
 const eq = (name, got, want) => {
@@ -24,6 +25,18 @@ eq('niedziela z quizem nie przerywa', streak(S(['2026-11-28', '2026-11-30']), '2
 eq('dni bez artykułu (ustawienie) nie przerywają',
   streak({...S(['2026-11-25', '2026-11-27']), settings: {days: [1, 3, 5], sundayQuiz: true}}, '2026-11-27').n, 2);
 eq('powtórki fiszek też liczą się jako dzień', streak(S(['2026-11-26'], {revLog: {'2026-11-27': 4}}), '2026-11-27').n, 2);
+
+/* 🔥 najdłuższa seria – liczona jednym przejściem; dzień ochronny działa tak samo jak przy liczeniu wstecz */
+eq('najdłuższa seria: bez przerw', bestStreak(S(['2026-11-26', '2026-11-27', '2026-11-28']), '2026-11-28'), 3);
+eq('najdłuższa seria: dawniejsza wygrywa z obecną',
+  bestStreak(S(['2026-11-02', '2026-11-03', '2026-11-04', '2026-11-05', '2026-11-06', '2026-11-07', '2026-11-28']), '2026-11-28'), 6);
+/* czytane 23, 26, 27, 28; wt 24 i śr 25 opuszczone – pierwszą stratę kryje dzień ochronny, druga w tym samym tygodniu przerywa */
+eq('najdłuższa seria: dwie straty w tygodniu przerywają',
+  bestStreak({...S(['2026-11-23', '2026-11-26', '2026-11-27', '2026-11-28']), settings: {days: [0, 1, 2, 3, 4, 5, 6], sundayQuiz: false}}, '2026-11-28'), 3);
+/* jedna strata w tygodniu jest kryta – seria biegnie przez nią dalej */
+eq('najdłuższa seria: dzień ochronny nie przerywa',
+  bestStreak({...S(['2026-11-23', '2026-11-24', '2026-11-26', '2026-11-27', '2026-11-28']), settings: {days: [0, 1, 2, 3, 4, 5, 6], sundayQuiz: false}}, '2026-11-28'), 5);
+eq('najdłuższa seria: nic przeczytanego', bestStreak(S([]), '2026-11-28'), 0);
 
 eq('cele', goals(S(['2026-11-23', '2026-11-25', '2026-11-28', '2026-10-30']), '2026-11-28'),
   {week: {done: 3, goal: 5}, month: {done: 3, goal: 20}});
@@ -136,6 +149,37 @@ eq('lektor: bez angielskiego', speak('odsetek (ang. _negative appendectomy rate_
   eq('lektor: tytuł rozdziału ze znacznikiem', /<mark name="k1"\/><break time="500ms"\/>Metody\./.test(txt), true);
   const bezSum = ssmlChunks({title: 'T', blocks: [{t: 'more', title: 'Metody', blocks: [{t: 'p', pl: 'Pełny opis metod.'}]}]}).map(c => c.ssml).join('');
   eq('lektor: bez omówienia czyta cały rozdział', /Pełny opis metod/.test(bezSum), true); }
+
+/* ☁️ podział danych na dokumenty Firestore: duże mapy osobno, nic po drodze nie ginie */
+{ const S = {settings: {minutes: 30}, read: {a1: {at: '2026-12-01'}}, cards: {'a1#0': {box: 2}}, hl: {a1: [{t: 'x', c: 'y'}]},
+    notes: {a1: 'notatka'}, noteTs: {a1: 1700}, quiz: {a1: {best: 5}}};
+  const {main, parts} = split(S);
+  eq('podział: duże mapy znikają z dokumentu głównego', BIG.filter(k => k in main), []);
+  eq('podział: reszta zostaje w głównym', [main.read.a1.at, main.quiz.a1.best, main.settings.minutes], ['2026-12-01', 5, 30]);
+  eq('podział: notatki razem z datami', Object.keys(parts.notes).sort(), ['noteTs', 'notes']);
+  const same = x => Object.fromEntries(Object.keys(x).sort().map(k => [k, x[k]])); /* kolejność kluczy nieistotna */
+  eq('podział i złożenie = to samo', same(join(main, parts)), same(S));
+  /* starsza kopia z chmury: duże mapy wciąż w dokumencie głównym, części jeszcze nie ma */
+  eq('złożenie starszej kopii (przed podziałem)', same(join(S, {})), same(S));
+  /* część pusta nie kasuje tego, co jest w głównym – ważne w chwili przenosin */
+  eq('pusta część nie zjada danych', join(S, {cards: {cards: {}}}).cards, S.cards);
+  /* dokument główny jest wielokrotnie mniejszy niż całość */
+  const z = sizes(S);
+  eq('rozmiary: główny mniejszy od sumy', z.main < z.parts.cards + z.parts.hl + z.parts.notes + z.main, true); }
+
+{ /* realny rok używania: dokument główny musi zejść daleko poniżej limitu 1 MB */
+  const S = {settings: {}, read: {}, pos: {}, quiz: {}, cards: {}, hl: {}, notes: {}, noteTs: {}, revLog: {}};
+  for (let i = 0; i < 312; i++) { const id = '2026-01-01-artykul-numer-' + i;
+    S.read[id] = {at: '2026-06-01', ts: 1764000000000}; S.pos[id] = 0.87; S.quiz[id] = {best: 4, last: 4, total: 5, at: '2026-06-01', tries: 2};
+    for (let c = 0; c < 9; c++) S.cards[id + '#' + c] = {box: 3, due: '2027-02-01', last: '2026-12-01'};
+    S.hl[id] = [1, 2, 3].map(n => ({t: 'Zdanie zakreślone w artykule numer ' + n + ', dość długie jak w prawdziwym tekście.', c: 'y'}));
+    S.notes[id] = 'Moja notatka do tego artykułu, kilka zdań.'; S.noteTs[id] = 1764000000000; }
+  const z = sizes(S), kb = x => Math.round(x / 1024);
+  const przed = Math.round(new TextEncoder().encode(JSON.stringify(S)).length / 1024);
+  eq('po roku: dokument główny poniżej 300 KB', z.main < 300 * 1024, true);
+  eq('po roku: żaden dokument nie przekracza 400 KB', z.max < 400 * 1024, true);
+  if (process.env.SIZES) console.log(`   (rok używania: całość ${przed} KB → główny ${kb(z.main)} KB, fiszki ${kb(z.parts.cards)} KB, `
+    + `zakreślenia ${kb(z.parts.hl)} KB, notatki ${kb(z.parts.notes)} KB)`); }
 
 if (bad) { console.log(`❌ ${bad} błędów w logice`); process.exit(1); }
 console.log('✅ Logika: seria dni, dzień ochronny, przerwa, cele, odznaki, fiszki, plan dnia.');

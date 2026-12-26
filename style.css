@@ -323,6 +323,7 @@ textarea:focus{outline:2px solid var(--acc-line);outline-offset:0}
   background:linear-gradient(150deg,#e0f2fe,var(--surface) 70%)}
 body[data-theme=dark] .cloudtip{background:linear-gradient(150deg,#0c2d40,var(--surface) 70%)}
 .cloudtip span{flex:1}
+.cloudtip.warn{background:var(--warn);border-color:var(--warn-line);color:var(--warn-ink)}
 
 /* ===== stage 3: streak, goals, badges, reviews, Sunday quiz ===== */
 .pills{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}

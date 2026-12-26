@@ -1,4 +1,7 @@
-// ☁️ Firebase (project aplikacja-do-czytania-prac): e-mail/password login + Firestore users/<uid> = the same object as store.js keeps.
+// ☁️ Firebase (project aplikacja-do-czytania-prac): e-mail/password login + Firestore users/<uid> + users/<uid>/parts/* (js/parts.js).
+// The big maps (cards, highlights, notes) live in their own documents, so nothing nears the 1 MB limit of a Firestore document
+// and an ordinary change sends kilobytes instead of the whole history. A failed save is shown in the app (⚙️ and the Dziś screen),
+// never only in the console – otherwise the sync could die silently and Mati would notice only when something went missing.
 // Loaded lazily by app.js – without internet (or when the SDK cannot load) the app simply works on the phone alone.
 // On login the phone copy and the cloud copy are merged (nothing read, solved or noted is ever lost), then every change goes up,
 // and changes from another phone come down (onSnapshot). Rules: firebase/firestore.rules (only the owner reads and writes his doc).
@@ -9,7 +12,9 @@ import {initializeFirestore, persistentLocalCache, persistentMultipleTabManager,
   from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js';
 import * as store from './store.js';
 import {merge} from './merge.js';
+import {PARTS, split, join} from './parts.js';
 export {merge};
+export {sizes} from './parts.js';
 
 const app = initializeApp({
   apiKey: 'AIzaSyDgTJ-RrcrcUEkmIJDey_0zdhc15-Asxoc',
@@ -20,8 +25,19 @@ const app = initializeApp({
 const auth = getAuth(app);
 export const db = initializeFirestore(app, {localCache: persistentLocalCache({tabManager: persistentMultipleTabManager()})});
 
-let ready = false, user = null, stopSnap = null, stopSub = null, pushT = 0, lastJson = '';
+let ready = false, user = null, stopSub = null, pushT = 0;
+let stopSnap = [];           /* one listener per document */
+let sentJson = {};           /* document name → what was last sent, so nothing is sent twice */
+let remote = {main: null, parts: {}};
 const listeners = new Set();
+/* 🚨 a save or read that failed – the app shows it, see onProblem */
+let problem = '';
+const probs = new Set();
+const tellProblem = () => probs.forEach(f => f(problem));
+const setProblem = p => { if (p !== problem) { problem = p; tellProblem(); } };
+/* f(problem): '' = fine, 'save' = changes are not reaching the cloud, 'read' = cannot be read */
+export const onProblem = f => { probs.add(f); f(problem); return () => probs.delete(f); };
+export const cloudProblem = () => problem;
 const tell = () => listeners.forEach(f => f(user));
 /* f(user) after the first answer from Firebase (null = logged out), then on every change */
 export const onUser = f => { listeners.add(f); if (ready) f(user); return () => listeners.delete(f); };
@@ -30,34 +46,69 @@ export const currentUser = () => user;
 
 
 const ref = () => doc(db, 'users', user.uid);
+const partRef = name => doc(db, 'users', user.uid, 'parts', name);
 const clean = x => JSON.parse(JSON.stringify(x)); /* no undefined values for Firestore */
+
+/* sends only the documents that really changed; a plain setDoc of the main one also drops the big maps
+   of an older copy, which is the whole migration to users/<uid>/parts/* */
 function push() {
   clearTimeout(pushT);
-  pushT = setTimeout(() => {
-    const data = clean(store.data()), js = JSON.stringify(data);
-    if (!user || js === lastJson) return;
-    lastJson = js;
-    setDoc(ref(), {...data, updated: Date.now()}).catch(e => console.warn('cloud save', e.code || e));
+  pushT = setTimeout(async () => {
+    if (!user) return;
+    const {main, parts} = split(clean(store.data()));
+    const jobs = [];
+    const js = JSON.stringify(main);
+    if (js !== sentJson.main) jobs.push(['main', js, setDoc(ref(), {...main, updated: Date.now()})]);
+    for (const name of Object.keys(PARTS)) {
+      const pj = JSON.stringify(parts[name]);
+      if (pj !== sentJson[name]) jobs.push([name, pj, setDoc(partRef(name), parts[name])]);
+    }
+    if (!jobs.length) return;
+    try {
+      await Promise.all(jobs.map(j => j[2]));
+      for (const [name, j] of jobs) sentJson[name] = j;
+      setProblem('');
+    } catch (e) { console.warn('cloud save', e.code || e); setProblem('save'); }
   }, 800);
 }
 
-async function start() {
-  try {
-    const snap = await getDoc(ref());
-    const merged = merge(store.data(), snap.exists() ? snap.data() : null);
-    store.replaceData(merged);
-    push();
-  } catch (e) { console.warn('cloud read', e.code || e); }
-  stopSub = store.onChange((S, origin) => { if (origin === 'local') push(); });
-  stopSnap = onSnapshot(ref(), s => {
-    if (!s.exists() || s.metadata.hasPendingWrites) return;
-    const {updated, ...x} = s.data(), js = JSON.stringify(clean(store.normalize(x)));
-    if (js === JSON.stringify(clean(store.data()))) return;
-    lastJson = js;
-    store.replaceData(x);
-  }, e => console.warn('cloud listen', e.code || e));
+/* what came down from the cloud → one object → into the store (only when it really differs) */
+function applyRemote() {
+  if (!remote.main) return;
+  const {updated, ...main} = remote.main;
+  const x = join(main, remote.parts);
+  if (JSON.stringify(clean(store.normalize(x))) === JSON.stringify(clean(store.data()))) return;
+  store.replaceData(x);
 }
-function stop() { stopSnap?.(); stopSub?.(); stopSnap = stopSub = null; lastJson = ''; }
+
+async function start() {
+  const names = Object.keys(PARTS);
+  try {
+    const [snap, ...ps] = await Promise.all([getDoc(ref()), ...names.map(n => getDoc(partRef(n)))]);
+    const parts = {};
+    ps.forEach((p, i) => { if (p.exists()) parts[names[i]] = p.data(); });
+    const cloud = snap.exists() || Object.keys(parts).length ? join(snap.exists() ? snap.data() : {}, parts) : null;
+    store.replaceData(merge(store.data(), cloud));
+    setProblem('');
+    push();
+  } catch (e) { console.warn('cloud read', e.code || e); setProblem('read'); }
+  stopSub = store.onChange((S, origin) => { if (origin === 'local') push(); });
+  stopSnap = [
+    onSnapshot(ref(), s => {
+      if (!s.exists() || s.metadata.hasPendingWrites) return;
+      remote.main = s.data(); applyRemote();
+    }, e => { console.warn('cloud listen', e.code || e); setProblem('read'); }),
+    ...names.map(n => onSnapshot(partRef(n), s => {
+      if (!s.exists() || s.metadata.hasPendingWrites) return;
+      remote.parts[n] = s.data(); applyRemote();
+    }, e => { console.warn('cloud listen', e.code || e); setProblem('read'); })),
+  ];
+}
+function stop() {
+  stopSnap.forEach(f => f?.()); stopSub?.();
+  stopSnap = []; stopSub = null; sentJson = {}; remote = {main: null, parts: {}};
+  setProblem('');
+}
 
 setPersistence(auth, browserLocalPersistence).catch(() => {});
 onAuthStateChanged(auth, async u => {

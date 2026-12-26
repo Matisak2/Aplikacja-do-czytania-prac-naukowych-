@@ -133,7 +133,10 @@ async function viewHome() {
         : '<p>W tym tygodniu nie było jeszcze przeczytanych artykułów – nadrób zaległy, a w przyszłą niedzielę będzie quiz 🙂</p>')
       + '<a class="btn soft" href="#/tydzien">📊 Podsumowanie tygodnia</a></section>';
   }
-  const login = cloud?.isReady() && !cloud.currentUser()
+  const login = cloud?.cloudProblem()
+    ? `<a class="card cloudtip warn" href="#/ustawienia">🚨 <span><b>${cloud.cloudProblem() === 'save' ? 'Zmiany nie docierają do chmury'
+      : 'Nie można odczytać chmury'}</b> – wszystko jest bezpieczne na tym telefonie, ale kopia w chmurze się nie odświeża.</span> ›</a>`
+    : cloud?.isReady() && !cloud.currentUser()
     ? '<a class="card cloudtip" href="#/ustawienia">☁️ <span><b>Zaloguj się</b>, żeby postępy, notatki i quizy były bezpieczne w chmurze.</span> ›</a>' : '';
   app.innerHTML = `<section class="hello"><h1>${greeting()}</h1><p>Twoja dawka wiedzy na dziś 💊</p>`
     + `<div class="pills"><span class="pill fire${st.n ? '' : ' off'}">🔥 ${st.n} ${plural(st.n, 'dzień', 'dni', 'dni')} z rzędu</span>`
@@ -417,9 +420,13 @@ pl.init({
     const f = el.closest('.mfull'); if (f?.hidden) $(`[data-more="${f.id.slice(2)}"]`)?.click();
     return el;
   },
-  ended: id => {
+  ended: async id => {
     if (store.isRead(id)) { toast('🎧 Wysłuchane do końca'); return; }
-    store.markRead(id, true, LISTEN?.a.id === id ? (LISTEN.a.cards || []).length : 0); checkBadges();
+    /* 🎧 przy słuchaniu w tle LISTEN jest już pusty – liczbę fiszek bierzemy z samego artykułu, inaczej nie powstałaby żadna */
+    let n = LISTEN?.a.id === id ? (LISTEN.a.cards || []).length : 0;
+    if (!n) n = await article(id).then(a => (a.cards || []).length).catch(() => 0);
+    if (store.isRead(id)) return; /* mogło się zaliczyć, gdy czekaliśmy na artykuł */
+    store.markRead(id, true, n); checkBadges();
     toast('🎧 Wysłuchane – artykuł zaliczony 🎉');
     const b = LISTEN?.a.id === id && $('#readBtn'); if (b) { b.classList.add('done'); b.textContent = '✓ Przeczytane – cofnij oznaczenie'; }
   },
@@ -972,9 +979,19 @@ function accountCard() {
   const u = cloud?.currentUser();
   if (!cloud || !cloud.isReady()) return `<section class="card set acct"><h2>☁️ Konto</h2><p class="mini">${cloud ? 'Łączenie…'
     : 'Chmura jest teraz niedostępna (brak internetu?). Wszystko zapisuje się na tym telefonie.'}</p></section>`;
-  if (u) return `<section class="card set acct"><h2>☁️ Konto</h2><p style="margin:2px 0 8px">Zalogowano: <b>${esc(u.email)}</b><br>`
-    + `<span class="mini">✓ Postępy, notatki, quizy i ustawienia zapisują się w chmurze – na każdym telefonie te same.</span></p>`
-    + `<button class="btn soft" id="logout">Wyloguj</button></section>`;
+  if (u) {
+    const p = cloud.cloudProblem();
+    /* 📏 największy dokument wobec limitu Firestore (1 MB) – dane rosną latami, więc lepiej to widzieć z wyprzedzeniem */
+    const sz = cloud.sizes ? cloud.sizes(store.data()) : null;
+    const pct = sz ? Math.round(sz.max / 1048576 * 100) : 0;
+    return `<section class="card set acct"><h2>☁️ Konto</h2><p style="margin:2px 0 8px">Zalogowano: <b>${esc(u.email)}</b><br>`
+      + (p ? `<span class="mini err">🚨 ${p === 'save' ? 'Ostatnie zmiany nie zapisały się w chmurze' : 'Nie udało się odczytać chmury'}`
+        + ' – dane są bezpieczne na telefonie. Sprawdź internet; aplikacja spróbuje ponownie przy następnej zmianie.</span>'
+        : '<span class="mini">✓ Postępy, notatki, quizy i ustawienia zapisują się w chmurze – na każdym telefonie te same.</span>')
+      + (sz ? `<br><span class="mini">📏 Największy dokument: ${Math.round(sz.max / 1024)} KB z 1024 KB (${pct}%)`
+        + `${pct >= 70 ? ' – zrobiło się dużo, powiedz mi o tym' : ''}.</span>` : '') + '</p>'
+      + `<button class="btn soft" id="logout">Wyloguj</button></section>`;
+  }
   return `<section class="card set acct"><h2>☁️ Zaloguj się</h2><p class="mini" style="margin:0 0 8px">Konto z Firebase (Authentication → Users). `
     + `Po zalogowaniu wszystko z tego telefonu trafi do chmury – nic nie zginie.</p>`
     + `<form id="loginF" class="loginf"><input type="email" id="em" autocomplete="username" placeholder="e-mail" required>`
@@ -1095,6 +1112,7 @@ checkBadges();
 import('./cloud.js').then(m => {
   cloud = m;
   m.onUser(redraw);
+  m.onProblem(() => redraw());
   store.onChange((S, origin) => { if (origin === 'cloud') redraw(); });
 }).catch(e => console.warn('Chmura niedostępna', e));
 

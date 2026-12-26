@@ -33,12 +33,28 @@ export function streak(S, day = today()) {
   }
   return {n, shieldUsed: used.has(monday(day)), todayDone};
 }
-/* the longest run so far (for badges) */
+/* The longest run so far (for badges). One pass over the history instead of running `streak` for every day –
+   with two years of use that was hundreds of milliseconds at every app start and after every article.
+   A missed day is covered by the week's shield 🛡️; the NEXT missed day of the same week is what breaks a run,
+   and it breaks it back at the earlier one (exactly like walking backwards in `streak`). */
 export function bestStreak(S, day = today()) {
-  const act = [...activeDays(S)].sort();
-  if (!act.length) return 0;
-  let best = 0;
-  for (let d = act[0]; d <= day; d = addDays(d, 1)) if (act.includes(d)) best = Math.max(best, streak(S, d).n);
+  const act = activeDays(S), all = [...act].sort();
+  if (!all.length) return 0;
+  const days = new Set(S.settings?.days || [0, 1, 2, 3, 4, 5, 6]), sq = S.settings?.sundayQuiz;
+  const free = d => !days.has(weekday(d)) || (sq && weekday(d) === 0) || pausedOn(S, d);
+  const cut = new Map(), last = new Map(); /* cut: day → the day a run ending here cannot reach past */
+  for (let d = all[0]; d <= day; d = addDays(d, 1)) {
+    if (act.has(d) || free(d)) continue;
+    const w = monday(d);
+    if (last.has(w)) cut.set(d, last.get(w));
+    last.set(w, d);
+  }
+  let best = 0, lo = 0, hi = -1; /* all[lo…hi] = active days of the run that ends today */
+  for (let d = all[0]; d <= day; d = addDays(d, 1)) {
+    const c = cut.get(d);
+    if (c !== undefined) while (lo < all.length && all[lo] <= c) lo++;
+    if (act.has(d) && ++hi - lo + 1 > best) best = hi - lo + 1;
+  }
   return best;
 }
 
@@ -56,10 +72,11 @@ export function counters(S, list, day = today()) {
   const byId = Object.fromEntries(list.map(a => [a.id, a]));
   const read = Object.keys(S.read || {}).map(id => byId[id]).filter(Boolean);
   const quiz = Object.values(S.quiz || {});
+  /* weeks with the goal reached – counted in one pass (going week by week and rescanning every article was quadratic too) */
+  const goal = S.settings?.goalWeek || 5, perWeek = new Map();
+  for (const r of Object.values(S.read || {})) if (r.at <= day) perWeek.set(monday(r.at), (perWeek.get(monday(r.at)) || 0) + 1);
   let weeks = 0;
-  const firstRead = Object.values(S.read || {}).map(r => r.at).sort()[0];
-  if (firstRead) for (let m = monday(firstRead); m <= day; m = addDays(m, 7))
-    if (countIn(S, m, addDays(m, 6)) >= (S.settings?.goalWeek || 5)) weeks++;
+  for (const n of perWeek.values()) if (n >= goal) weeks++;
   return {
     read: read.length, best: bestStreak(S, day), perfect: quiz.filter(q => q.best === q.total && q.total).length,
     notes: Object.keys(S.notes || {}).length, reviews: Object.values(S.revLog || {}).reduce((a, b) => a + b, 0),
