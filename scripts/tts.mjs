@@ -122,5 +122,25 @@ for (const id of ids) {
 }
 for (const id of Object.keys(man.items)) if (!ids.includes(id)) delete man.items[id];
 saveMan();
+
+/* 🧹 Sprzątanie Storage: do tej pory usunięcie artykułu kasowało wpis w spisie, ale plik MP3 zostawał w Storage na zawsze
+   (a każdy taki plik to ok. 5 MB z darmowych 5 GB). Kasujemy pliki z audio/, do których nie prowadzi żaden wpis spisu.
+   Zostawiamy nietknięte wszystko spoza audio/ i pliki młodsze niż dobę – nagranie może właśnie powstawać w równoległym starcie. */
+try {
+  const zyje = new Set(Object.values(man.items).map(x => x.p).filter(Boolean));
+  const [pliki] = await bucket.getFiles({prefix: 'audio/'});
+  const doba = Date.now() - 24 * 3600 * 1000;
+  let skas = 0, mb = 0;
+  for (const f of pliki) {
+    if (zyje.has(f.name)) continue;
+    const t = Date.parse(f.metadata?.timeCreated || 0);
+    if (t && t > doba) continue;
+    mb += Number(f.metadata?.size || 0) / 1048576;
+    await f.delete().catch(e => { console.log(`(nie udało się skasować ${f.name}: ${e.message})`); skas--; });
+    skas++;
+  }
+  if (skas > 0) console.log(`🧹 Usunięte osierocone nagrania: ${skas} (${mb.toFixed(0)} MB odzyskane).`);
+  else console.log(`🧹 Osieroconych nagrań nie ma (${pliki.length} ${pliki.length === 1 ? 'plik' : 'plików'} w audio/, wszystkie w spisie).`);
+} catch (e) { console.log('(sprzątanie Storage pominięte: ' + e.message + ')'); }
 await cnt.set({month, chars: used, at: Date.now(), last: made}, {merge: true});
 console.log(`Gotowe: nagrano ${made}; zużyto w tym miesiącu ${used.toLocaleString('pl')} znaków.${stop ? ' Reszta w kolejnym miesiącu.' : ''}`);

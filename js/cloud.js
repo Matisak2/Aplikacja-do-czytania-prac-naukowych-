@@ -8,7 +8,7 @@
 import {initializeApp} from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
 import {getAuth, onAuthStateChanged, signInWithEmailAndPassword, signOut, setPersistence, browserLocalPersistence, sendPasswordResetEmail}
   from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
-import {initializeFirestore, persistentLocalCache, persistentMultipleTabManager, doc, getDoc, setDoc, onSnapshot}
+import {initializeFirestore, persistentLocalCache, persistentMultipleTabManager, doc, getDoc, setDoc, onSnapshot, collection, getDocs}
   from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js';
 import * as store from './store.js';
 import {merge} from './merge.js';
@@ -47,6 +47,37 @@ export const currentUser = () => user;
 
 const ref = () => doc(db, 'users', user.uid);
 const partRef = name => doc(db, 'users', user.uid, 'parts', name);
+
+/* 💾 Tygodniowe kopie postępów robi automat (scripts/export.mjs, środa) w users/<uid>/backups.
+   Tu je tylko czytamy: lista dni i przywrócenie wybranego dnia. Przywrócenie ŁĄCZY kopię z tym, co jest teraz
+   (ta sama reguła co przy logowaniu i wczytywaniu pliku) – nic przeczytanego ani zanotowanego nie ginie. */
+export async function backups() {
+  if (!user) return [];
+  const snap = await getDocs(collection(db, 'users', user.uid, 'backups'));
+  const byDay = {};
+  snap.forEach(d => {
+    const day = String(d.id).split('__')[0];
+    const x = byDay[day] ||= {day, at: 0, docs: 0};
+    x.at = Math.max(x.at, d.data()?.at || 0); x.docs++;
+  });
+  return Object.values(byDay).sort((a, b) => b.day.localeCompare(a.day));
+}
+export async function restoreBackup(day) {
+  if (!user) throw new Error('nie jesteś zalogowany');
+  const snap = await getDocs(collection(db, 'users', user.uid, 'backups'));
+  let main = null; const parts = {};
+  snap.forEach(d => {
+    const [dd, what] = String(d.id).split('__');
+    if (dd !== day) return;
+    if (what === 'main') main = d.data()?.d || null; else parts[what] = d.data()?.d || {};
+  });
+  if (!main) throw new Error('nie ma takiej kopii');
+  const kopia = join(main, parts);
+  store.importData(merge(store.data(), kopia));
+  sentJson = {}; /* po scaleniu wysyłamy wszystko na nowo */
+  push();
+  return kopia;
+}
 const clean = x => JSON.parse(JSON.stringify(x)); /* no undefined values for Firestore */
 
 /* sends only the documents that really changed; a plain setDoc of the main one also drops the big maps

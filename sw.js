@@ -3,6 +3,8 @@
    downloads the WHOLE set first (one failed file = the install fails and the old version stays), then takes over.
    CACHE must go up with every change of a SHELL file (the robot checks it – tests/cache.mjs).
    Articles (articles/*.json): network first, the last copy from the cache without internet (read on the tram).
+   Wyjątek – search.json i study.json (duże, a zmieniają się raz w tygodniu): najpierw pamięć, świeża kopia dociąga się w tle
+   (stale-while-revalidate), żeby szukanie i Tryb LEK ruszały od razu i nie pobierały kilkuset kilobajtów w każdej sesji.
    Fonts and the Firebase SDK (versioned URLs): cache first. Firestore/Auth traffic is never touched. */
 const CACHE = 'dawka-v18';
 const SHELL = ['./', './index.html', './style.css', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png',
@@ -10,6 +12,7 @@ const SHELL = ['./', './index.html', './style.css', './manifest.json', './icon-1
   './js/glossary.js', './js/marks.js', './js/merge.js', './js/player.js', './js/parts.js'];
 const SHELL_URLS = new Set(SHELL.map(u => new URL(u, self.location.href).pathname));
 const DATA = 'dawka-articles';
+const BIGDATA = /\/articles\/(search|study)\.json$/; /* duże pliki pomocnicze – z pamięci, odświeżane w tle */
 
 self.addEventListener('install', e => {
   e.waitUntil((async () => {
@@ -47,6 +50,15 @@ async function networkFirst(req, name) {
   }
 }
 
+/* 📶 z pamięci od razu, a w tle pobieramy świeższą kopię na następny raz */
+async function staleWhileRevalidate(req, name) {
+  const c = await caches.open(name);
+  const hit = await c.match(req, {ignoreSearch: true});
+  const fresh = fetch(req, {cache: 'no-cache'}).then(res => { if (res.ok) c.put(req, res.clone()); return res; }).catch(() => null);
+  if (hit) return hit;
+  return (await fresh) || Response.error();
+}
+
 async function cacheFirst(req) {
   const c = await caches.open(CACHE);
   const hit = await c.match(req);
@@ -64,6 +76,8 @@ self.addEventListener('fetch', e => {
   if (url.origin === location.origin && url.pathname.includes('/audio/')) return;
   if (req.mode === 'navigate' || (url.origin === location.origin && /\/(index\.html)?$/.test(url.pathname))) {
     e.respondWith(shellFirst(req, './index.html'));
+  } else if (url.origin === location.origin && BIGDATA.test(url.pathname)) {
+    e.respondWith(staleWhileRevalidate(req, DATA));
   } else if (url.origin === location.origin && url.pathname.includes('/articles/')) {
     e.respondWith(networkFirst(req, DATA));
   } else if (url.origin === location.origin) {

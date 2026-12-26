@@ -110,7 +110,7 @@ eq('⏸️ zakończona przerwa też chroni', streak({...S(['2026-11-23', '2026-1
 eq('bez przerwy seria pęka', streak(SP, '2026-11-29').n, 0);
 
 /* notifications: when and what (scripts/when.mjs) – 2026-11-30 is a Monday, 2026-11-29 a Sunday */
-const {slots, message, minutesOf} = await import('../scripts/when.mjs');
+const {slots, message, minutesOf, missingDays} = await import('../scripts/when.mjs');
 const U = (extra = {}) => ({settings: {pushAt: '06:30', remindAt: '20:30', remindOn: true, days: [0, 1, 2, 3, 4, 5, 6], sundayQuiz: true},
   read: {}, cards: {}, ...extra});
 eq('godzina', minutesOf('06:30'), 390);
@@ -135,6 +135,23 @@ const UP = U({settings: {...U().settings, pause: '2026-11-28'}});
 eq('⏸️ przerwa: bez wieczornego przypomnienia', slots({S: UP, day: '2026-11-30', now: minutesOf('20:45'), log: {m: '2026-11-30'}}), []);
 eq('⏸️ przerwa: rano najstarszy zaległy', message('m', {S: UP, day: '2026-11-30', index: [...idx, {id: 'o', date: '2026-11-20', title: 'Stary', minutes: 9}]}),
   {title: '⏸️ Nadrabianie – bez pośpiechu', body: 'Stary · 9 min · do nadrobienia: 2', url: './#/a/o', tag: 'morning'});
+
+/* ⚠️ alarm planu: na któryś z 3 najbliższych dni brakuje artykułu dnia (pomysł 42) */
+{
+  const Sp = {settings: {days: [1, 2, 3, 4, 5, 6], sundayQuiz: true, pushAt: '06:30'}, read: {}, cards: {}, revLog: {}, weekQuiz: {}};
+  const jeden = [{id: 'a', date: '2026-11-30'}]; /* dziś 29.11 (niedziela): jest poniedziałek, brak wtorku i środy */
+  eq('brakujące dni', missingDays(Sp, '2026-11-29', jeden), ['2026-12-01', '2026-12-02']);
+  eq('alarm w slotach', slots({S: Sp, day: '2026-11-29', now: 420, log: {}, index: jeden}).includes('p'), true);
+  eq('alarm raz dziennie', slots({S: Sp, day: '2026-11-29', now: 420, log: {p: '2026-11-29'}, index: jeden}).includes('p'), false);
+  eq('pełny plan – bez alarmu', missingDays(Sp, '2026-11-29',
+    [{id: 'a', date: '2026-11-30'}, {id: 'b', date: '2026-12-01'}, {id: 'c', date: '2026-12-02'}]), []);
+  eq('⏸️ przerwa wycisza alarm',
+    slots({S: {...Sp, settings: {...Sp.settings, pause: '2026-11-20'}}, day: '2026-11-29', now: 420, log: {}, index: jeden}).includes('p'), false);
+  eq('pusty spis to nie alarm', missingDays(Sp, '2026-11-29', []), []);
+  eq('📚 dodatkowe nie zapełniają planu', missingDays(Sp, '2026-11-29',
+    [{id: 'a', date: '2026-11-30'}, {id: 'x', date: '2026-12-01', extra: 'p'}, {id: 'c', date: '2026-12-02'}]), ['2026-12-01']);
+  eq('treść alarmu wymienia dni', message('p', {S: Sp, day: '2026-11-29', index: jeden}).body.includes('1 gru i 2 gru'), true);
+}
 
 /* 📊 weekly summary: Mon 23.11 – Sun 29.11; a0 (10 min) on Tue, a1 (20 min) + a2 (5 min) on Thu, one outside the week */
 const W = {read: {a0: {at: '2026-11-24'}, a1: {at: '2026-11-26'}, a2: {at: '2026-11-26'}, z: {at: '2026-11-30'}},
@@ -161,6 +178,15 @@ eq('lektor: dawki', speak('25–30 mg/kg, potem 15–20 mg/kg/dawkę co 8 h'), '
 eq('lektor: progi', speak('CRP ≥ 150 mg/l, Hb < 13,5 g/dl'), 'CRP co najmniej 150 miligramów na litr, Hb poniżej 13,5 grama na decylitr');
 eq('lektor: odmiana', speak('1 g, 2 g, 5 g, 12 g, 22 g, 4,5 g'), '1 gram, 2 gramy, 5 gramów, 12 gramów, 22 gramy, 4,5 grama');
 eq('lektor: bez angielskiego', speak('odsetek (ang. _negative appendectomy rate_, NAR) wynosił 19% vs 32%'), 'odsetek wynosił 19 procent wobec 32 procent');
+/* poprawki z przeglądu (B16): przypadek po „w ciągu/do”, masa ciała, femtolitry, zakres lat, kropka po „… r.” */
+eq('lektor: w ciągu 24 godzin', speak('Objawy ustąpiły w ciągu 24 h.'), 'Objawy ustąpiły w ciągu 24 godzin.');
+eq('lektor: samo 24 h to godziny', speak('Leczenie trwało 24 h.'), 'Leczenie trwało 24 godziny.');
+eq('lektor: masa ciała', speak('10 mg/kg mc.'), '10 miligramów na kilogram masy ciała');
+eq('lektor: femtolitry i pikogramy', speak('MCV 78 fl, MCH 25 pg'), 'MCV 78 femtolitrów, MCH 25 pikogramów');
+eq('lektor: zakres lat', speak('W latach 2015–2020 odsetek wzrósł.'), 'W latach od 2015 do 2020 odsetek wzrósł.');
+eq('lektor: kropka po „r.” na końcu zdania', speak('Wytyczne pochodzą z 2018 r.'), 'Wytyczne pochodzą z 2018 roku.');
+eq('lektor: „r.” w środku zdania bez kropki', speak('Zgodnie z wytycznymi z 2018 r. należy operować.'), 'Zgodnie z wytycznymi z 2018 roku należy operować.');
+eq('lektor: „r.” przed nowym zdaniem', speak('Badanie z 2018 r. Kolejne prace to potwierdziły.'), 'Badanie z 2018 roku. Kolejne prace to potwierdziły.');
 { const big = {title: 'T', why: 'W', blocks: Array.from({length: 40}, () => ({t: 'p', pl: 'Zdanie z liczbą 5 mg. '.repeat(40)}))};
   const ch = ssmlChunks(big);
   eq('lektor: kawałki ≤ 5000 bajtów', ch.every(c => Buffer.byteLength(c.ssml) <= 5000) && ch.length > 1, true);

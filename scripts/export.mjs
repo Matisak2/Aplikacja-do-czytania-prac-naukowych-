@@ -1,10 +1,12 @@
 // 📤 Before the weekly automat (Wednesday evening; the automat runs on Thursday ~4:00): the content settings from the app → plan/ustawienia.json in the repository,
 // so the Claude task knows the daily time, proportions, fields, long-read rule and where quizzes go worse.
 // Only these preferences are exported – nothing personal (no notes, no reading history).
+// 💾 Przy okazji powstaje tygodniowa kopia postępów w samej chmurze (users/<uid>/backups/…) – nic z niej nie trafia do repozytorium.
 import {readFileSync, writeFileSync, mkdirSync} from 'node:fs';
 import {db, ownerUid} from './common.mjs';
 import {DOMAINS} from '../js/domains.js';
 import {weakFields} from '../js/progress.js';
+import {PARTS, split} from '../js/parts.js';
 
 const F = db();
 const index = JSON.parse(readFileSync(new URL('../articles/index.json', import.meta.url), 'utf8')).articles;
@@ -36,4 +38,30 @@ const out = {
 mkdirSync(new URL('../plan/', import.meta.url), {recursive: true});
 writeFileSync(new URL('../plan/ustawienia.json', import.meta.url), JSON.stringify(out, null, 1) + '\n');
 console.log('✓ plan/ustawienia.json', JSON.stringify(out));
+
+/* 💾 Tygodniowa kopia postępów – zostaje w chmurze Matiego (users/<uid>/backups), nigdy w publicznym repozytorium.
+   Chmura sama w sobie jest kopią telefonu, ale nie chroni przed nadpisaniem dobrych danych; tu zostaje 8 ostatnich tygodni,
+   z których można wrócić w ⚙️ Ustawieniach. Zapis idzie w tym samym podziale co dane bieżące, żeby żaden dokument
+   nie zbliżył się do limitu 1 MB. */
+try {
+  const names = Object.keys(PARTS);
+  const got = await Promise.all(names.map(n => F.collection('users').doc(uid).collection('parts').doc(n).get()));
+  const parts = {};
+  got.forEach((p, i) => { if (p.exists) parts[names[i]] = p.data(); });
+  const pelne = {...S};
+  for (const [n, keys] of Object.entries(PARTS)) for (const k of keys) if (parts[n]?.[k]) pelne[k] = parts[n][k];
+  const {main, parts: sp} = split(pelne);
+  const dzien = new Date().toISOString().slice(0, 10);
+  const col = F.collection('users').doc(uid).collection('backups');
+  const stamp = {at: Date.now(), day: dzien};
+  await col.doc(`${dzien}__main`).set({...stamp, d: main});
+  for (const [n, v] of Object.entries(sp)) await col.doc(`${dzien}__${n}`).set({...stamp, d: v});
+  /* zostaje 8 ostatnich dni – starsze kasujemy w całości */
+  const all = await col.get();
+  const dni = [...new Set(all.docs.map(d => String(d.id).split('__')[0]))].sort().reverse();
+  const stare = dni.slice(8);
+  for (const d of all.docs) if (stare.includes(String(d.id).split('__')[0])) await d.ref.delete();
+  console.log(`✓ kopia tygodniowa ${dzien} (${1 + Object.keys(sp).length} dokumentów); w chmurze kopii: ${Math.min(dni.length, 8)}`
+    + (stare.length ? `; usunięte starsze: ${stare.length}` : ''));
+} catch (e) { console.log('– kopia tygodniowa się nie udała: ' + e.message); }
 process.exit(0);

@@ -15,6 +15,7 @@ const U = {
   'ml': ['mililitr', 'mililitry', 'mililitrów', 'mililitra'], 'l': ['litr', 'litry', 'litrów', 'litra'],
   'dl': ['decylitr', 'decylitry', 'decylitrów', 'decylitra'],
   'mmol': ['milimol', 'milimole', 'milimoli', 'milimola'], 'μmol': ['mikromol', 'mikromole', 'mikromoli', 'mikromola'],
+  'fl': ['femtolitr', 'femtolitry', 'femtolitrów', 'femtolitra'], 'pg': ['pikogram', 'pikogramy', 'pikogramów', 'pikograma'],
   'h': ['godzina', 'godziny', 'godzin', 'godziny'], 'godz.': ['godzina', 'godziny', 'godzin', 'godziny'],
   'min': ['minuta', 'minuty', 'minut', 'minuty'], 's': ['sekunda', 'sekundy', 'sekund', 'sekundy'],
   'cm': ['centymetr', 'centymetry', 'centymetrów', 'centymetra'], 'mm': ['milimetr', 'milimetry', 'milimetrów', 'milimetra'],
@@ -44,18 +45,26 @@ export function speak(t) {
   const W = [[/\bnp\./g, 'na przykład'], [/\bm\.in\./g, 'między innymi'], [/\btzw\./g, 'tak zwany'], [/\btj\./g, 'to jest'],
     [/\bitd\./g, 'i tak dalej'], [/\bitp\./g, 'i tym podobne'], [/\bwsp\./g, 'współpracownicy'], [/\bok\.(?=\s*\d)/g, 'około'],
     [/\bvs\.?(?=\s)/g, 'wobec'], [/\bi\.v\./g, 'dożylnie'], [/\bp\.o\./g, 'doustnie'], [/\bs\.c\./g, 'podskórnie'], [/\bi\.m\./g, 'domięśniowo'],
-    [/\bmies\./g, 'miesięcy'], [/\bpkt\b\.?/g, 'punktów'], [/(\d{4}) r\./g, '$1 roku'], [/\bryc\./g, 'rycina'], [/\btab\./g, 'tabela'],
+    [/\bmies\./g, 'miesięcy'], [/\bpkt\b\.?/g, 'punktów'], [/\bmc\./g, 'masy ciała'],
+    /* „z 2018 r.” na końcu zdania: kropka po „r.” jest kropką zdania – bez tego znikała pauza i psuło się dzielenie na zdania */
+    [/(\d{4}) r\.(?=\s*$|\s+[A-ZĄĆĘŁŃÓŚŹŻ„])/g, '$1 roku.'], [/(\d{4}) r\./g, '$1 roku'],
+    [/\bryc\./g, 'rycina'], [/\btab\./g, 'tabela'],
     [/\bzob\./g, 'zobacz'], [/\bwg\b/g, 'według'], [/\bdr\b\.?/g, 'doktor'], [/\bprof\./g, 'profesor'],
     [/\bOR(?=\s*[\d=])/g, 'iloraz szans'], [/\bRR(?=\s*[\d=])/g, 'ryzyko względne'], [/\bHR(?=\s*[\d=])/g, 'hazard względny'],
     [/(\d)\s?% CI\b/g, '$1-procentowy przedział ufności'], [/\bCI\b/g, 'przedział ufności'], [/\bn = /g, 'n równe '], [/\s=\s/g, ' równe ']];
   for (const [a, b] of W) s = s.replace(a, b);
+  /* lata: „w latach 2015–2020” samo „do” brzmi jak urwane – dokładamy „od” */
+  s = s.replace(/\b(w )?(lat(?:ach|a)|roku) (\d{4})\s?[–—-]\s?(\d{4})/g, (m, w, l, a, b) => `${w || ''}${l} od ${a} do ${b}`);
   s = s.replace(/(\d)\s?[–—-]\s?(\d)/g, '$1 do $2');
   s = s.replace(/≥\s?/g, 'co najmniej ').replace(/≤\s?/g, 'co najwyżej ').replace(/(^|[\s(])>\s?(?=\d)/g, '$1powyżej ')
     .replace(/(^|[\s(])<\s?(?=\d)/g, '$1poniżej ').replace(/±\s?/g, 'plus minus ').replace(/\s?×\s?(?=\d)/g, ' razy ')
     .replace(/\s?→\s?/g, ', a dalej ').replace(/\s?↑/g, ' wzrost').replace(/\s?↓/g, ' spadek');
-  s = s.replace(unitRe, (m, n, u, per) => {
+  /* „w ciągu 24 h” to „w ciągu 24 godzin”, nie „24 godziny” – te przyimki rządzą dopełniaczem (forma „wielu”) */
+  const GEN = /(?:w ciągu|do|od|powyżej|poniżej|około|przeszło|blisko|niespełna|średnio)\s*$/i;
+  s = s.replace(unitRe, (m, n, u, per, offset, whole) => {
     const v = n.replace(/\s/g, ''), f = U[u], dec = v.includes(',');
-    const w = dec ? f[3] : plural(parseInt(v.replace(/,/g, ''), 10), f[0], f[1], f[2]);
+    const w = dec ? f[3] : GEN.test(whole.slice(Math.max(0, offset - 24), offset))
+      ? f[2] : plural(parseInt(v.replace(/,/g, ''), 10), f[0], f[1], f[2]);
     const pp = (per || '').split('/').filter(Boolean).map(x => perOf[x]).join(' ');
     return `${n} ${w}${pp ? ' ' + pp : ''}`;
   });

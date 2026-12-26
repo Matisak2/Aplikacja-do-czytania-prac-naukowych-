@@ -336,6 +336,10 @@ body[data-theme=dark] .qrow .ic{background:hsl(var(--h) 30% 20%)}
 .tn.up{color:#15803d} .tn.dn{color:#b91c1c}
 /* 🎯 plakietka „Pod LEK” – teraz ma ją nieco ponad połowa artykułów, więc coś znaczy */
 .chip.lek{background:var(--acc-soft);border-color:var(--acc-line);color:var(--acc-ink)}
+/* 💾 lista tygodniowych kopii w chmurze */
+.bklist{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.bki{padding:7px 11px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line);color:var(--fg);
+  font-family:var(--ui);font-size:12.5px;font-weight:800}
 body[data-theme=dark] .tn.up{color:#86efac} body[data-theme=dark] .tn.dn{color:#fca5a5}
 .plq span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .plq button{flex:0 0 auto;padding:3px 9px;border-radius:9px;background:var(--surface-2);border:1px solid var(--line);

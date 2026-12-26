@@ -27,16 +27,27 @@ for (const u of uid ? [await F.collection('users').doc(uid).get()] : []) {
   const S = join(u.data(), parts);
   users++;
   const logRef = u.ref.collection('srv').doc('pushlog'), log = (await logRef.get()).data() || {};
-  const todo = mode === 'test' ? ['test'] : slots({S, day, now, log});
+  const todo = mode === 'test' ? ['test'] : slots({S, day, now, log, index});
   for (const slot of todo) {
     const msg = slot === 'test' ? {title: '🔔 Próba powiadomień', body: 'Działa! Rano przyjdzie artykuł dnia, wieczorem – przypomnienie. 💊',
       url: './', tag: 'test'} : message(slot, {S, day, index});
     /* „sent” is written first: a crash half-way never sends the same message twice */
+    const byl = log[slot];
     if (slot !== 'test') await logRef.set({[slot]: day}, {merge: true});
     if (!msg) continue;
+    let ok = 0, ponow = 0;
     for (const d of subs) {
-      try { await webpush.sendNotification(d.data().sub, JSON.stringify(msg), {TTL: 6 * 3600, urgency: 'normal'}); sent++; }
-      catch (e) { if (e.statusCode === 404 || e.statusCode === 410) { await d.ref.delete(); gone++; } else console.log('– nie udało się wysłać (' + (e.statusCode || e.message) + ')'); }
+      try { await webpush.sendNotification(d.data().sub, JSON.stringify(msg), {TTL: 6 * 3600, urgency: 'normal'}); sent++; ok++; }
+      catch (e) {
+        if (e.statusCode === 404 || e.statusCode === 410) { await d.ref.delete(); gone++; }
+        else { ponow++; console.log('– nie udało się wysłać (' + (e.statusCode || e.message) + ')'); }
+      }
+    }
+    /* 🔁 nikomu nie dotarło, a błąd był przejściowy (nie 404/410) → cofamy znacznik, żeby kolejny start za pół godziny
+       spróbował jeszcze raz, póki okno slotu trwa. Gdy choć jeden telefon dostał wiadomość, znacznik zostaje – żadnych dubli. */
+    if (slot !== 'test' && !ok && ponow) {
+      await logRef.set({[slot]: byl ?? null}, {merge: true});
+      console.log(`↻ ${slot}: nie dotarło do nikogo – spróbuję ponownie przy kolejnym starcie`);
     }
   }
 }

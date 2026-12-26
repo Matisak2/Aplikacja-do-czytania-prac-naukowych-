@@ -47,7 +47,8 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
   (`onProblem` → pasek na ekranie Dziś i komunikat w ⚙️ razem z rozmiarem największego dokumentu), nigdy tylko w konsoli.
 - **Firebase**: projekt `aplikacja-do-czytania-prac` (osobny od Budżetu i Kalendarza), SDK z gstatic, wersja zamrożona 10.14.1.
   Reguły Firestore: `firebase/firestore.rules` (wklejone w konsoli) – każdy czyta i zapisuje tylko swój dokument.
-- `sw.js`: offline. Pliki aplikacji (`SHELL`) zawsze komplet jednej wersji. **Przy każdej zmianie pliku z `SHELL` podbij `CACHE`** (`dawka-vN`) –
+- `sw.js`: offline. Pliki aplikacji (`SHELL`) zawsze komplet jednej wersji. `search.json` i `study.json` (duże, zmieniają się raz
+  w tygodniu) idą **najpierw z pamięci**, a świeża kopia dociąga się w tle – inaczej każda sesja pobierała kilkaset kilobajtów. **Przy każdej zmianie pliku z `SHELL` podbij `CACHE`** (`dawka-vN`) –
   robot `tests/cache.mjs` to sprawdza. Artykuły (`articles/*.json`): najpierw sieć, bez internetu ostatnia kopia.
 - Artykuły to pliki w repozytorium: `articles/<data>-<slug>.json` + `articles/index.json` (budowany: `node tools/build-index.mjs`).
   Repo jest publiczne – dlatego **tylko prace z licencją pozwalającą na tłumaczenie i udostępnianie** (niżej). Prywatne dane (postępy, notatki)
@@ -55,6 +56,8 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
 - Ikony: `python3 tools/icons.py`.
 - 🔔 **Powiadomienia**: `js/push.js` (zgoda, adres telefonu w `users/<uid>/push/<id>`), `sw.js` pokazuje je i otwiera właściwy ekran.
   Wysyła `scripts/notify.mjs` (robot `.github/workflows/notify.yml` co 30 min; kiedy i co – `scripts/when.mjs`, testy w `tests/logic.mjs`).
+  Gdy wiadomość nie dotarła do **żadnego** telefonu z powodu przejściowego błędu, znacznik „wysłano” jest cofany i kolejny start próbuje ponownie.
+  ⚠️ Trzeci rodzaj wiadomości: **alarm planu** (`missingDays`) – raz dziennie, gdy na któryś z 3 najbliższych dni brakuje artykułu dnia.
   GitHub spóźnia/pomija starty o godziny (jak w Budżecie M&W) → szerokie okna: rano od `pushAt` do 13:00, wieczorem od `remindAt` do 23:30;
   gdy dziś już coś zrobione – nic nie wysyła.
 - 🔒 Automaty (`notify.mjs`, `export.mjs`) biorą **tylko konto właściciela** = najstarsze w Firebase Authentication (`ownerUid` w
@@ -64,6 +67,7 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
 - 🎧 **Lektor**: robot `.github/workflows/tts.yml` (`scripts/tts.mjs`, po każdej zmianie artykułów na `main`, codziennie 2:37 UTC i na żądanie)
   nagrywa artykuły głosem Google Cloud Text-to-Speech **WaveNet `pl-PL-Wavenet-G`** (wybór Matiego; darmowe 4 mln znaków/mies.) → MP3 w Firebase Storage
   (`audio/<id>-<skrót>.mp3`, link z tokenem), spis `articles/audio.json` (`{voice, items:{<id>:{h, url, dur, kb, m:[[klucz, s]]}}}`).
+  Po nagraniu robot **kasuje z Storage osierocone pliki** `audio/` (bez wpisu w spisie, starsze niż doba).
   Jakość: mono 24 kHz, **24 kb/s** (stała `BR` w `tts.mjs`) – ok. 5 MB na artykuł; `BR` wchodzi do skrótu `h`, więc zmiana jakości sama wymusza
   ponowne nagranie i kasuje stary plik.
   Tekst na głos: `scripts/speech.mjs` (jednostki i ich odmiana, „≥” → „co najmniej”, bez „(ang. …)”, tabele tylko z tytułu; rozdziały `more`
@@ -73,6 +77,8 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
   🎧 **kolejka** `setQueue`/`queueLeft`/`clearQueue` – „Posłuchaj po kolei” na ekranie Dziś puszcza artykuł dnia i zaległe jeden po drugim), ekran `#/lektor`
   (próbki głosów: tryb `probki`, `scripts/tts-probki.mjs`). Na iPhonie dźwięk nie może iść przez service worker (Range) – `sw.js` pomija `/audio/`.
 - 📤 `scripts/export.mjs` (robot `export.yml`, środa 21:13 zimą): ustawienia treści → `plan/ustawienia.json` (tylko preferencje, bez historii).
+  Przy okazji robi 💾 **tygodniową kopię postępów** w `users/<uid>/backups/<data>__{main,cards,hl,notes}` (8 ostatnich, zostaje w chmurze Matiego,
+  nigdy w repozytorium); lista i przywracanie w ⚙️ Ustawieniach (`cloud.backups` / `cloud.restoreBackup` – **łączy** kopię z bieżącymi danymi).
 - Sekret GitHuba **`FIREBASE_SA`** = klucz konta usługi Firebase (Ustawienia projektu → Konta usługi → Wygeneruj klucz prywatny,
   cały plik JSON wklejony w GitHub → Settings → Secrets and variables → Actions).
 

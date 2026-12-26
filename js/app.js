@@ -561,7 +561,12 @@ async function viewArchive() {
   const pick = a => filt === 'all' ? true : filt === 'unread' ? !store.isRead(a.id) : filt === 'lek' ? !!a.lek : filt === 'fav' ? store.isFav(a.id)
     : filt === 'notes' ? !!store.noteOf(a.id) : filt === 'hl' ? store.hlOf(a.id).length > 0 : filt === a.kind || filt === a.domain;
   const q = norm(query.trim()), words = q.split(/\s+/).filter(Boolean);
-  if (q.length >= 3 && !SEARCH) SEARCH = await fetch('articles/search.json').then(r => r.json()).catch(() => ({}));
+  /* B18: gdy search.json się nie pobierze, NIE zapamiętujemy pustki – inaczej szukanie w treściach milczałoby do końca sesji */
+  let searchFail = false;
+  if (q.length >= 3 && !SEARCH) {
+    try { const r = await fetch('articles/search.json'); if (!r.ok) throw new Error(r.status); SEARCH = await r.json(); }
+    catch (e) { SEARCH = null; searchFail = true; }
+  }
   const meta = a => norm([a.title, a.titleOrig, a.why, domain(a.domain).name, store.noteOf(a.id), ...store.hlOf(a.id).map(h => h.t)].join(' '));
   const inText = a => q.length >= 3 && words.every(w => (SEARCH?.[a.id] || '').includes(w));
   const hit = a => !q || words.every(w => meta(a).includes(w)) || inText(a);
@@ -570,6 +575,8 @@ async function viewArchive() {
     + `value="${esc(query)}" aria-label="Szukaj w archiwum"></div><a class="card cloudtip" href="#/slowniczek">📖 <span><b>Słowniczek</b> – skróty i terminy z artykułów</span> ›</a><div class="seg" role="toolbar">${F.map(([k, l]) => `<button data-f="${k}" aria-pressed="${filt === k}">${esc(l)}</button>`).join('')}</div>`
     + (shown.length ? `<section class="card">${shown.map(rowOf).join('')}</section>`
       : '<section class="card empty"><div class="big">🗂️</div><p>Nic tu jeszcze nie ma.</p></section>')
+    + (searchFail ? '<p class="mini" style="text-align:center">📡 Bez internetu szukam tylko w tytułach, notatkach i zakreśleniach – '
+      + 'szukanie w całych tekstach wróci po połączeniu.</p>' : '')
     + `<p class="mini" style="text-align:center">${all.length} ${plural(all.length, 'artykuł', 'artykuły', 'artykułów')} · przeczytane: `
     + `${all.filter(a => store.isRead(a.id)).length}</p>`;
   $$('.seg button', app).forEach(b => b.addEventListener('click', () => { filt = b.dataset.f; viewArchive(); }));
@@ -583,7 +590,8 @@ async function viewArchive() {
 /* ---------- 📚 Dodatkowe: pakiety tematyczne (articles/packs.json), poza planem dnia ---------- */
 async function viewExtras() {
   header({title: 'Dodatkowe'}); tab('extra');
-  const P = await packs(), idx = Object.fromEntries((await list()).map(a => [a.id, a]));
+  /* jak w Archiwum i Działach: artykuł z przyszłą datą jeszcze się nie pojawia */
+  const P = await packs(), idx = Object.fromEntries((await list()).filter(a => a.date <= today()).map(a => [a.id, a]));
   const ids = p => p.groups.flatMap(g => g.items).filter(id => idx[id]);
   warm(P.flatMap(ids));
   const one = p => {
@@ -637,8 +645,11 @@ async function viewFields() {
       + `${esc(plDate(d.settings.pause, {day: 'numeric', month: 'short'}))}</span> ›</a>` : '')
     + groups.map(g => {
       const n = g.arts.filter(a => d.read[a.id]).length, f = fs[g.id], left = g.arts.length - n;
+      /* „Chirurgia 22” to w większości pakiety 📚 Dodatkowe – bez tego podziału statystyka wyglądała na przekrzywioną */
+      const ex = g.arts.filter(a => a.extra).length;
       return `<details class="card dz"><summary><span class="ic" style="--h:${g.hue}">${g.icon}</span><span class="tx"><b>${esc(g.name)}</b>`
-        + `<small>${n}/${g.arts.length} przeczytane${left ? ` · ${left} do przeczytania` : ' ✓'}${f ? ` · 🎯 ${f.pct}%` : ''}</small>`
+        + `<small>${n}/${g.arts.length} przeczytane${ex ? ` (${g.arts.length - ex} z planu dnia + ${ex} 📚)` : ''}`
+        + `${left ? ` · ${left} do przeczytania` : ' ✓'}${f ? ` · 🎯 ${f.pct}%` : ''}</small>`
         + `${bar(n, g.arts.length)}</span></summary>${g.arts.map(line).join('')}`
         + (f ? `<a class="btn soft" href="#/lek/${g.id}">🎯 Poćwicz: ${esc(g.name)} (Tryb LEK)</a>` : '') + '</details>';
     }).join('')
@@ -793,10 +804,12 @@ async function viewWeekQuiz() {
   const Q = [];
   for (const meta of w.arts) {
     const a = await article(meta.id).catch(() => null);
-    const qs = (a?.quiz || []).map((q, qi) => ({...q, from: a.title, aid: a.id, qi})).sort(() => Math.random() - .5);
-    Q.push(...qs.slice(0, w.arts.length > 4 ? 2 : 3));
+    /* tasujemy przez order() (Fisher–Yates); sort(() => Math.random() - .5) nie losuje równomiernie */
+    const qs = (a?.quiz || []).map((q, qi) => ({...q, from: a.title, aid: a.id, qi}));
+    const o = order(qs.length);
+    Q.push(...o.slice(0, w.arts.length > 4 ? 2 : 3).map(i => qs[i]));
   }
-  Q.sort(() => Math.random() - .5);
+  { const o = order(Q.length), mixed = o.map(i => Q[i]); Q.length = 0; Q.push(...mixed); }
   app.innerHTML = '<section class="card quiz" id="wq"></section>';
   quizCard($('#wq'), {id: 'week-' + w.mon, quiz: Q.slice(0, 12)}, () => checkBadges(),
     {title: '📆 Quiz z tygodnia', prev: d.weekQuiz[w.mon] || null, save: (sc, t) => store.saveWeekQuiz(w.mon, sc, t)});
@@ -1167,6 +1180,7 @@ function accountCard() {
         : '<span class="mini">✓ Postępy, notatki, quizy i ustawienia zapisują się w chmurze – na każdym telefonie te same.</span>')
       + (sz ? `<br><span class="mini">📏 Największy dokument: ${Math.round(sz.max / 1024)} KB z 1024 KB (${pct}%)`
         + `${pct >= 70 ? ' – zrobiło się dużo, powiedz mi o tym' : ''}.</span>` : '') + '</p>'
+      + '<div id="bkBox"></div>'
       + `<button class="btn soft" id="logout">Wyloguj</button></section>`;
   }
   return `<section class="card set acct"><h2>☁️ Zaloguj się</h2><p class="mini" style="margin:0 0 8px">Konto z Firebase (Authentication → Users). `
@@ -1177,6 +1191,7 @@ function accountCard() {
     + `<p class="mini err" id="lerr" hidden></p></form></section>`;
 }
 function wireAccount() {
+  backupsCard();
   $('#logout')?.addEventListener('click', async () => { await cloud.logout(); toast('Wylogowano – dane zostają na tym telefonie'); });
   $('#loginF')?.addEventListener('submit', async e => {
     e.preventDefault();
@@ -1222,6 +1237,31 @@ async function wirePush() {
     const y = scrollY; viewSettings(); scrollTo(0, y);
   });
   $('#pushOff')?.addEventListener('click', async () => { await pushMod.disable(); pushState = 'off'; toast('Wyłączono'); const y = scrollY; viewSettings(); scrollTo(0, y); });
+}
+
+/* 💾 Tygodniowe kopie postępów w chmurze (robi je automat w środę) – lista i przywracanie.
+   Przywrócenie ŁĄCZY kopię z dzisiejszymi danymi, więc nic nowszego nie znika; to ratunek po nadpisaniu, nie cofanie czasu. */
+async function backupsCard() {
+  const box = $('#bkBox'); if (!box || !cloud?.backups) return;
+  let lista = [];
+  try { lista = await cloud.backups(); } catch (e) { box.innerHTML = '<p class="mini">Nie udało się odczytać kopii z chmury.</p>'; return; }
+  if (!$('#bkBox')) return;
+  if (!lista.length) {
+    $('#bkBox').innerHTML = '<p class="mini">💾 Kopie tygodniowe: jeszcze żadnej. Automat robi je w środę wieczorem.</p>';
+    return;
+  }
+  $('#bkBox').innerHTML = `<p class="mini" style="margin:8px 0 4px">💾 <b>Kopie tygodniowe w chmurze: ${lista.length}</b> `
+    + `(najnowsza ${esc(plDate(lista[0].day, {day: 'numeric', month: 'long'}))}). Przywrócenie <b>łączy</b> kopię z dzisiejszymi `
+    + 'danymi – nic nowszego nie znika.</p>'
+    + `<div class="bklist">${lista.map(b => `<button class="bki" data-bk="${esc(b.day)}">`
+      + `${esc(plDate(b.day, {day: 'numeric', month: 'short', year: 'numeric'}))}</button>`).join('')}</div>`;
+  $$('#bkBox [data-bk]').forEach(b => b.addEventListener('click', async () => {
+    const day = b.dataset.bk;
+    if (!confirm(`Przywrócić kopię z ${plDate(day, {day: 'numeric', month: 'long'})}? Zostanie połączona z dzisiejszymi danymi – nic nie zginie.`)) return;
+    b.disabled = true; b.textContent = '⏳';
+    try { await cloud.restoreBackup(day); toast('✓ Kopia połączona z Twoimi danymi'); viewSettings(); }
+    catch (e) { toast('Nie udało się przywrócić: ' + e.message); b.disabled = false; b.textContent = day; }
+  }));
 }
 
 /* ---------- Aa sheet (text look while reading) ---------- */
