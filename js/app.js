@@ -4,10 +4,10 @@ import {DOMAINS, domain, kind} from './domains.js';
 import * as store from './store.js';
 import {list, article, plan, warm, weekMarks, study, packs} from './articles.js';
 import {quizCard, order, L} from './quiz.js';
-import {streak, goals, counters, BADGES, earned, weekStats, lastWeeks, fieldScores} from './progress.js';
+import {streak, goals, counters, BADGES, earned, weekStats, lastWeeks, fieldScores, fieldTrend} from './progress.js';
 import {GLOSS, annotate} from './glossary.js';
 import {applyMarks, clearMarks, recolor, selectedIn, COLORS, colorName} from './marks.js';
-import {todayKeys, parse, STEPS} from './review.js';
+import {todayKeys, parse, STEPS, next as revNext} from './review.js';
 import * as pl from './player.js';
 
 const app = $('#app');
@@ -57,6 +57,7 @@ const chips = (a, extra = '') => {
   const k = kind(a.kind), d = domain(a.domain);
   return `<div class="chips"><span class="chip ${k.cls}">${k.icon} ${esc(k.name)}</span>`
     + `<span class="chip dom" style="--h:${d.hue}">${d.icon} ${esc(d.name)}</span><span class="chip">⏱️ ${a.minutes} min</span>`
+    + (a.lek ? '<span class="chip lek">🎯 Pod LEK</span>' : '')
     + (a.long ? '<span class="chip long">⏳ Dłuższa lektura</span>' : '') + (a.extra ? '<span class="chip">📚 Dodatkowe</span>' : '') + extra + '</div>';
 };
 const rowOf = a => {
@@ -645,6 +646,45 @@ async function viewFields() {
 }
 
 /* ---------- Postępy ---------- */
+/* ---------- 📊 Statystyka pytań ---------- */
+/* Które pytania wracają najczęściej (licznik pomyłek i łatwość fiszki) i jak idą dziedziny
+   w ostatnich 30 dniach w porównaniu z wcześniejszymi. Liczone wyłącznie z dat, które naprawdę są w danych. */
+async function viewQuestions() {
+  header({title: '📊 Statystyka pytań', back: true}); tab('');
+  const [all, st] = await Promise.all([list(), study().catch(() => ({}))]);
+  const d = store.data(), idx = Object.fromEntries(all.map(a => [a.id, a]));
+  const miss = Object.entries(d.cards || {}).filter(([k]) => k.startsWith('quiz#')).map(([k, c]) => {
+    const {id, i} = parse(k.slice(5));
+    return {k, id, i, c, q: st[id]?.quiz?.[i] || null, art: idx[id] || null};
+  }).filter(x => x.q && x.art)
+    .sort((a, b) => (b.c.miss || 1) - (a.c.miss || 1) || (a.c.ef || 2.5) - (b.c.ef || 2.5) || a.k.localeCompare(b.k));
+  const tr = Object.entries(fieldTrend(d, all)).filter(([, x]) => x.now.n || x.before.n)
+    .sort((a, b) => (b[1].diff ?? -999) - (a[1].diff ?? -999));
+  const strzalka = x => x.diff == null ? '<span class="tn">–</span>'
+    : x.diff > 2 ? `<span class="tn up">▲ +${x.diff} pkt</span>` : x.diff < -2 ? `<span class="tn dn">▼ ${x.diff} pkt</span>` : '<span class="tn">bez zmian</span>';
+  app.innerHTML = `<section class="card"><h2 class="ch">❌ Pytania, które wracają</h2>`
+    + (miss.length ? `<p class="mini" style="margin:0 0 8px">Pytania z quizów, w których się pomyliłeś – najpierw te mylone najczęściej. `
+      + 'Dotknij, żeby otworzyć artykuł, z którego pochodzą.</p>'
+      + miss.slice(0, 30).map(x => { const dm = domain(x.art.domain), n = x.c.miss || 1;
+        return `<a class="qrow" href="#/a/${encodeURIComponent(x.id)}"><span class="ic" style="--h:${dm.hue}">${dm.icon}</span>`
+          + `<span class="tx"><b>${esc(String(x.q.q).slice(0, 120))}</b><small>${esc(x.art.title.slice(0, 60))}`
+          + ` · pomyłek: ${n} · wraca ${x.c.iv && x.c.iv > 1 ? `co ${x.c.iv} ${plural(x.c.iv, 'dzień', 'dni', 'dni')}` : 'jutro'}</small></span></a>`;
+      }).join('')
+      + (miss.length > 30 ? `<p class="mini">…i jeszcze ${miss.length - 30}. Wszystkie wracają w 🔁 Powtórkach.</p>` : '')
+      : '<p class="mini">Nie masz pomylonych pytań – albo jeszcze nie rozwiązywałeś quizów. Każde błędne pytanie wraca tu i w powtórkach.</p>')
+    + '</section>'
+    + `<section class="card"><h2 class="ch">📈 Dziedziny: ostatnie 30 dni</h2>`
+    + (tr.length ? `<div class="trend">${tr.map(([id, x]) => { const dm = domain(id);
+      return `<div class="r"><span class="d">${dm.icon} ${esc(dm.name)}</span>`
+        + `<span class="v">${x.before.pct == null ? '—' : x.before.pct + '%'} → <b>${x.now.pct == null ? '—' : x.now.pct + '%'}</b></span>`
+        + strzalka(x) + '</div>'; }).join('')}</div>`
+      + '<p class="mini">Po lewej wyniki sprzed ponad 30 dni, po prawej z ostatnich 30. Liczone z dat quizów i sesji Trybu LEK '
+      + '(aplikacja pamięta 30 ostatnich sesji), więc „—” znaczy tylko tyle, że z tego okresu nie ma jeszcze odpowiedzi.</p>'
+      : '<p class="mini">Tu pojawi się porównanie, gdy rozwiążesz quizy w dwóch różnych miesiącach.</p>')
+    + '</section><a class="btn soft" href="#/powtorki">🔁 Powtórz dzisiejsze fiszki</a>'
+    + '<a class="btn soft" href="#/postepy">↩ Wróć do Postępów</a>';
+}
+
 async function viewProgress() {
   header({title: 'Postępy'}); tab('progress');
   const all = await list(), d = store.data(), day = today();
@@ -655,7 +695,8 @@ async function viewProgress() {
   const mx = Math.max(1, ...per.map(x => x.n));
   const base = read.filter(a => a.kind === 'podstawy').length;
   const qz = Object.values(d.quiz || {}), qs = qz.reduce((x, r) => x + r.best, 0), qt = qz.reduce((x, r) => x + r.total, 0);
-  const cards = Object.values(d.cards), learned = cards.filter(k => k.box >= 3).length;
+  /* „umiem” = fiszka, która wraca najwcześniej za dwa tygodnie (dawniej: pudełko ≥ 3, czyli dokładnie te 14 dni) */
+  const cards = Object.values(d.cards), learned = cards.filter(k => (k.iv || STEPS[k.box || 0] || 0) >= 14).length;
   const got = new Set(Object.keys(d.badges));
   const fsl = Object.entries(fieldScores(d, all)).sort((a, b) => a[1].pct - b[1].pct);
   app.innerHTML = `<section class="card streak"><div class="flame">🔥</div><div><b>${st.n}</b> ${plural(st.n, 'dzień', 'dni', 'dni')} z rzędu`
@@ -685,6 +726,7 @@ async function viewProgress() {
         + `<span class="n">${x.pct}%</span></a>`; }).join('')}</div><p class="mini">Ostatnia próba każdego quizu i odpowiedzi w Trybie LEK. `
       + '<b class="wk">Czerwone</b> = poniżej 60% – dotknij, żeby poćwiczyć tę dziedzinę; automat dobierze z niej trochę więcej artykułów.</p>'
       : '<p class="mini">Po pierwszych quizach zobaczysz tu, które dziedziny idą Ci najlepiej, a które warto poćwiczyć.</p>')
+    + '<a class="btn soft" href="#/pytania">📊 Statystyka pytań</a>'
     + '<div class="two"><a class="btn soft" href="#/lek">🎯 Tryb LEK</a><a class="btn soft" href="#/szybko">⚡ Szybka powtórka</a></div></section>'
     + '<a class="btn soft" href="#/tydzien">📊 Podsumowanie tygodnia</a><a class="btn soft" href="#/zakreslenia">🖍️ Moje zakreślenia</a>'
     + '<a class="btn soft" href="#/slowniczek">📖 Słowniczek skrótów</a><a class="btn soft" href="#/eksport">📄 Notatki do pliku i kopia zapasowa</a>';
@@ -696,7 +738,8 @@ async function viewReview() {
   const keys = todayKeys(store.data()).keys;
   if (!keys.length) {
     app.innerHTML = `<section class="card empty"><div class="big">✅</div><p><b>Na dziś wszystko powtórzone.</b></p>`
-      + `<p>Fiszki z przeczytanych artykułów, Twoje fiszki i pytania z błędnymi odpowiedziami z quizów wracają po 1, 3, 7, 14, 30 i 60 dniach.</p>`
+      + '<p>Fiszki z przeczytanych artykułów, Twoje fiszki i pytania z błędnymi odpowiedziami z quizów wracają w odstępach '
+      + 'dobranych do każdej z osobna: łatwa oddala się coraz bardziej, trudna wraca często.</p>'
       + `<a class="btn soft" href="#/">Wróć do Dziś</a></section>`;
     return;
   }
@@ -705,17 +748,19 @@ async function viewReview() {
   for (const k of keys) { if (k.startsWith('mine#')) continue; const {id} = P(k); if (!arts[id]) arts[id] = await article(id).catch(() => null); }
   const cards = keys.map(k => k.startsWith('mine#') ? (mine[k] ? {k, own: mine[k]} : null) : P(k))
     .filter(x => x && (x.own || (x.miss ? arts[x.id]?.quiz?.[x.i] : arts[x.id]?.cards?.[x.i])));
-  let n = 0, ok = 0;
+  let n = 0, ok = 0, hard = 0;
   const show = () => {
     if (n >= cards.length) {
       app.innerHTML = `<section class="card empty"><div class="big">🎉</div><p><b>Gotowe! ${cards.length} ${plural(cards.length, 'fiszka', 'fiszki', 'fiszek')}.</b></p>`
-        + `<p>Pamiętałeś ${ok} z ${cards.length}. Te, których nie pamiętałeś, wrócą jutro.</p><a class="btn" href="#/">Wróć do Dziś</a></section>`;
+        + `<p>Pamiętałeś ${ok} z ${cards.length}${hard ? ` (w tym ${hard} z trudem – ${plural(hard, 'ta wróci', 'te wrócą', 'te wrócą')} szybciej)` : ''}.`
+        + ` Te, których nie pamiętałeś, wrócą jutro.</p><a class="btn" href="#/">Wróć do Dziś</a></section>`;
       checkBadges(); return;
     }
     const x = cards[n], a = x.own ? (idx[x.own.art] || {id: x.own.art, title: 'artykuł', domain: 'poz'}) : arts[x.id];
     const q = x.miss ? a.quiz[x.i] : null, ord = q ? order(q.options.length) : [];
     const c = x.own || (q ? {front: q.q, back: `**${L[ord.indexOf(q.correct)]}. ${q.options[q.correct]}**\n\n${q.explain}`} : a.cards[x.i]);
-    const dm = domain(a.domain), box = store.data().cards[x.k]?.box || 0;
+    const dm = domain(a.domain), kc = store.data().cards[x.k] || {};
+    const dni = g => { const n = revNext(kc, g).iv; return n === 1 ? 'jutro' : `za ${n} ${plural(n, 'dzień', 'dni', 'dni')}`; };
     app.innerHTML = `<div class="revtop"><span>${n + 1} / ${cards.length}</span><span class="gbar"><i style="width:${n / cards.length * 100}%"></i></span></div>`
       + `<section class="card flash" style="--h:${dm.hue}"><span class="chip dom" style="--h:${dm.hue}">${dm.icon} ${esc(dm.name)}</span>`
       + (x.own ? ' <span class="chip">🃏 Twoja fiszka</span>' : q ? ' <span class="chip bad">❌ Pytanie z quizu</span>' : '')
@@ -725,11 +770,12 @@ async function viewReview() {
         : String(c.back).split(/\n\n/).map(t => `<p>${rich(t)}</p>`).join('')}</div>`
       + `<p class="mini">z artykułu: <a href="#/a/${encodeURIComponent(a.id)}">${esc(a.title)}</a></p></div>`
       + `<button class="btn soft" id="reveal">Pokaż odpowiedź</button><div class="grade" id="grade" hidden>`
-      + `<button class="btn no" data-ok="0">😕 Nie pamiętam<small>wróci jutro</small></button>`
-      + `<button class="btn yes" data-ok="1">🙂 Pamiętam<small>za ${STEPS[Math.min(box + 1, STEPS.length - 1)]} dni</small></button></div></section>`;
+      + `<button class="btn no" data-ok="0">😕 Nie pamiętam<small>${dni(0)}</small></button>`
+      + `<button class="btn hard" data-ok="1">🤔 Z trudem<small>${dni(1)}</small></button>`
+      + `<button class="btn yes" data-ok="2">🙂 Pamiętam<small>${dni(2)}</small></button></div></section>`;
     $('#reveal').addEventListener('click', () => { $('#ans').hidden = false; $('#reveal').hidden = true; $('#grade').hidden = false; });
     $$('#grade button').forEach(b => b.addEventListener('click', () => {
-      const yes = b.dataset.ok === '1'; store.reviewCard(x.k, yes); if (yes) ok++; n++; show();
+      const g = +b.dataset.ok; store.reviewCard(x.k, g); if (g) ok++; if (g === 1) hard++; n++; show();
     }));
   };
   show();
@@ -830,6 +876,37 @@ const download = (name, text, type) => {
   const u = URL.createObjectURL(new Blob([text], {type})), l = document.createElement('a');
   l.href = u; l.download = name; document.body.append(l); l.click(); l.remove(); setTimeout(() => URL.revokeObjectURL(u), 2000);
 };
+/* 🃏 Eksport fiszek do Anki: plik tekstowy rozdzielany tabulatorami, z nagłówkami, które Anki rozumie od wersji 2.1.50.
+   Kolumny: przód, tył, znaczniki. Pogrubienia i kursywa idą jako HTML, bo Anki je wyświetli. */
+function ankiRow(front, back, tags) {
+  const html = t => esc(String(t || '')).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/_(.+?)_/g, '<i>$1</i>')
+    .replace(/\r?\n/g, '<br>').replace(/\t/g, ' ').trim();
+  return [html(front), html(back), tags.join(' ')].join('\t');
+}
+async function ankiFile() {
+  const d = store.data(), all = await list(), byId = Object.fromEntries(all.map(a => [a.id, a]));
+  const st = await study().catch(() => ({}));
+  const keys = Object.keys(d.cards || {});
+  const ids = [...new Set(keys.filter(k => !k.startsWith('mine#')).map(k => parse(k.startsWith('quiz#') ? k.slice(5) : k).id))];
+  const arts = {};
+  for (const id of ids) if (byId[id]) arts[id] = await article(id).catch(() => null);
+  const rows = [], tagOf = id => ['dawka-wiedzy', (domain(byId[id]?.domain || '').name || '').toLowerCase().replace(/\s+/g, '-')].filter(Boolean);
+  let pom = 0, moje = 0, zwy = 0;
+  for (const k of keys) {
+    if (k.startsWith('mine#')) { const c = d.mine[k]; if (c) { rows.push(ankiRow(c.front, c.back, ['dawka-wiedzy', 'moje'])); moje++; } continue; }
+    if (k.startsWith('quiz#')) {
+      const {id, i} = parse(k.slice(5)), q = st[id]?.quiz?.[i] || arts[id]?.quiz?.[i];
+      if (!q) continue;
+      rows.push(ankiRow(q.q + '\n\n' + q.options.map((o, j) => `${L[j]}. ${o}`).join('\n'),
+        `**${L[q.correct]}. ${q.options[q.correct]}**\n\n${q.explain}`, [...tagOf(id), 'pytanie-z-quizu'])); pom++; continue;
+    }
+    const {id, i} = parse(k), c = arts[id]?.cards?.[i];
+    if (c) { rows.push(ankiRow(c.front, c.back, tagOf(id))); zwy++; }
+  }
+  const head = ['#separator:tab', '#html:true', '#deck:Dawka Wiedzy', '#notetype:Basic', '#columns:Przód\tTył\tZnaczniki', '#tags column:3'];
+  return {text: head.join('\n') + '\n' + rows.join('\n') + '\n', n: rows.length, zwy, pom, moje};
+}
+
 async function viewExport() {
   header({title: '📄 Notatki i kopia', back: true}); tab('');
   const all = await list(), d = store.data();
@@ -856,8 +933,23 @@ async function viewExport() {
     + `notatki, zakreślenia, ustawienia) w jednym pliku. Wczytanie kopii <b>łączy</b> ją z tym, co jest w telefonie – nic nie ginie.</p>`
     + `<div class="two"><button class="btn soft" id="bk">⬇️ Zapisz kopię</button><label class="btn soft">⬆️ Wczytaj kopię<input type="file" id="rs" `
     + `accept=".json,application/json" hidden></label></div></section>`
+    + `<section class="card noprint"><h2 class="ch">🃏 Fiszki do Anki</h2><p class="mini" style="margin:0 0 8px">Wszystkie Twoje fiszki `
+    + `(z artykułów, własne i pomylone pytania z quizów) jako plik do wczytania w Anki: <b>Plik → Importuj</b>. `
+    + `Trafią do talii „Dawka Wiedzy”, ze znacznikiem dziedziny. Odstępy powtórek zaczynają się w Anki od nowa.</p>`
+    + `<button class="btn soft" id="anki">⬇️ Pobierz plik dla Anki</button></section>`
     + (ids.length ? html : '<section class="card empty"><div class="big">📝</div><p>Jeszcze nie ma notatek ani zakreśleń.</p></section>');
   $('#pdf').addEventListener('click', () => print());
+  $('#anki').addEventListener('click', async () => {
+    const b = $('#anki'); b.disabled = true; b.textContent = '⏳ Zbieram fiszki…';
+    try {
+      const f = await ankiFile();
+      if (!f.n) toast('Nie masz jeszcze żadnych fiszek – przeczytaj artykuł, a pojawią się następnego dnia.');
+      else { download(`dawka-wiedzy-anki-${today()}.txt`, f.text, 'text/tab-separated-values');
+        toast(`✓ ${f.n} ${plural(f.n, 'fiszka', 'fiszki', 'fiszek')}: ${f.zwy} z artykułów, `
+          + `${f.moje} ${plural(f.moje, 'własna', 'własne', 'własnych')}, ${f.pom} ${plural(f.pom, 'z quizu', 'z quizów', 'z quizów')}`); }
+    } catch (e) { toast('Nie udało się przygotować pliku: ' + e.message); }
+    b.disabled = false; b.textContent = '⬇️ Pobierz plik dla Anki';
+  });
   $('#md').addEventListener('click', () => download(`dawka-wiedzy-notatki-${today()}.md`, md.join('\n'), 'text/markdown'));
   $('#bk').addEventListener('click', () => download(`dawka-wiedzy-kopia-${today()}.json`, JSON.stringify({app: 'dawka-wiedzy', v: 1, data: d}), 'application/json'));
   $('#rs').addEventListener('change', async e => {
@@ -1164,6 +1256,7 @@ async function route() {
       if (h === '/archiwum') await viewArchive();
       else if (h === '/dzialy') await viewFields();
       else if (h === '/postepy') await viewProgress();
+      else if (h === '/pytania') await viewQuestions();
       else if (h === '/dodatkowe') await viewExtras();
       else if (h === '/powtorki') await viewReview();
       else if (h === '/quiz-tygodnia') await viewWeekQuiz();

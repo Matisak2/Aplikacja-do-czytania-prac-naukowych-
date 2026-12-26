@@ -99,9 +99,9 @@ export function saveQuiz(id, score, total) {
   S.quiz[id] = {best: Math.max(q.best, score), last: score, total, at: today(), tries: q.tries + 1};
   save();
 }
-export function reviewCard(k, ok) {
+export function reviewCard(k, g) {
   if (!S.cards[k]) return;
-  S.cards[k] = grade(S.cards[k], ok);
+  S.cards[k] = grade(S.cards[k], g);
   const d = today(); S.revLog[d] = (S.revLog[d] || 0) + 1;
   save();
 }
@@ -137,10 +137,12 @@ export function addMyCard(art, front, back) {
 }
 export function removeMyCard(k) { delete S.mine[k]; delete S.cards[k]; save(); }
 export const myCardsOf = id => Object.entries(S.mine).filter(([, c]) => c.art === id).map(([k, c]) => ({k, ...c}));
-/* ❌ a wrong quiz answer → the question joins the reviews tomorrow (key 'quiz#<article>#<i>'; back in box 0 when missed again) */
+/* ❌ a wrong quiz answer → the question joins the reviews tomorrow (key 'quiz#<article>#<i>').
+   Missing it again starts the interval from scratch (iv = 1) and lowers the ease – inaczej pytanie z odstępem 35 dni
+   wróciłoby po pomyłce znów na 35 dni. `miss` liczy pomyłki (📊 Statystyka pytań). */
 export function addMiss(art, i) {
-  const k = `quiz#${art}#${i}`;
-  S.cards[k] = {...(S.cards[k] || {}), box: 0, due: addDays(today(), 1)};
+  const k = `quiz#${art}#${i}`, old = S.cards[k] || {};
+  S.cards[k] = {...old, box: 0, iv: 1, ef: Math.max(1.3, (old.ef || 2.5) - 0.2), miss: (old.miss || 0) + 1, due: addDays(today(), 1)};
   save();
 }
 /* 👍/👎 and „za trudny / za łatwy” */

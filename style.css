@@ -318,6 +318,25 @@ body.noscroll{overflow:hidden}
 .qcard .btn{width:auto;flex:0 0 auto;margin:0;padding:10px 14px}
 .plq{display:flex;align-items:center;gap:8px;padding:4px 2px 0;font-family:var(--ui);font-size:12.5px;color:var(--head-muted)}
 .plq[hidden]{display:none} /* jak wyżej: display:flex sam z siebie przykryłby atrybut hidden */
+/* 📊 statystyka pytań */
+.qrow{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line);color:var(--fg)}
+.qrow:first-of-type{border-top:0}
+.qrow .ic{flex:0 0 auto;width:30px;height:30px;border-radius:10px;display:flex;align-items:center;justify-content:center;
+  background:hsl(var(--h) 60% 94%);font-size:15px}
+body[data-theme=dark] .qrow .ic{background:hsl(var(--h) 30% 20%)}
+.qrow .tx{flex:1;min-width:0}
+.qrow .tx b{display:block;font-size:14px;line-height:1.35;font-weight:800}
+.qrow .tx small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+.trend .r{display:flex;align-items:center;gap:8px;padding:7px 0;border-top:1px solid var(--line);font-family:var(--ui);font-size:13.5px}
+.trend .r:first-child{border-top:0}
+.trend .d{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.trend .v{flex:0 0 auto;color:var(--muted);font-variant-numeric:tabular-nums}
+.trend .v b{color:var(--fg)}
+.tn{flex:0 0 auto;font-size:12px;font-weight:800;color:var(--muted);min-width:66px;text-align:right}
+.tn.up{color:#15803d} .tn.dn{color:#b91c1c}
+/* 🎯 plakietka „Pod LEK” – teraz ma ją nieco ponad połowa artykułów, więc coś znaczy */
+.chip.lek{background:var(--acc-soft);border-color:var(--acc-line);color:var(--acc-ink)}
+body[data-theme=dark] .tn.up{color:#86efac} body[data-theme=dark] .tn.dn{color:#fca5a5}
 .plq span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .plq button{flex:0 0 auto;padding:3px 9px;border-radius:9px;background:var(--surface-2);border:1px solid var(--line);
   color:var(--fg);font-family:var(--ui);font-size:12px;font-weight:800}
@@ -405,10 +424,13 @@ body[data-theme=dark] .badge.on{background:linear-gradient(160deg,#3a2f14,var(--
 .flash hr{border:0;border-top:1px dashed var(--line);margin:4px 0 10px}
 .flash .backt{font-family:var(--read);font-size:var(--rs);line-height:1.6;margin:0 0 8px}
 .flash > .btn{margin-top:auto}
-.grade{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto}
-.grade .btn{flex-direction:column;gap:0;margin-top:12px;min-height:62px;box-shadow:none}
-.grade .btn small{font-size:11.5px;font-weight:700;opacity:.8}
+/* 🔁 trzy oceny powtórki – na wąskim telefonie jedna pod drugą, od 360 px obok siebie */
+.grade{display:grid;grid-template-columns:1fr;gap:8px;margin-top:auto}
+@media (min-width:360px){.grade{grid-template-columns:1fr 1fr 1fr}}
+.grade .btn{flex-direction:column;gap:0;margin-top:12px;min-height:62px;box-shadow:none;padding:10px 6px;font-size:14px}
+.grade .btn small{font-size:11px;font-weight:700;opacity:.8;line-height:1.25}
 .btn.no{background:#ffe4e6;color:#9f1239} .btn.yes{background:var(--ok);color:var(--ok-ink)}
+.btn.hard{background:var(--warn);color:var(--warn-ink)}
 body[data-theme=dark] .btn.no{background:#3b1820;color:#fecdd3}
 .qfrom{margin:8px 0 -4px}
 

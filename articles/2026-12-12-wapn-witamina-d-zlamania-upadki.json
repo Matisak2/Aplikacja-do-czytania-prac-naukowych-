@@ -5,7 +5,7 @@
   "domain": "geriatria",
   "minutes": 31,
   "long": false,
-  "lek": true,
+  "lek": false,
   "title": "Wapń, witamina D czy oba – czy suplementy zapobiegają złamaniom i upadkom? Przegląd systematyczny i metaanaliza 69 badań",
   "titleOrig": "Calcium, vitamin D, or combined supplementation to prevent fractures and falls: systematic review and meta-analysis",
   "why": "Witamina D i wapń to jedne z najczęściej zalecanych „na wszelki wypadek” preparatów u starszych pacjentów. Ta metaanaliza z BMJ (2026, **69 badań, ponad 150 tys. osób**) sprawdza, czy rzeczywiście zmniejszają ryzyko złamań i upadków – z oceną pewności danych GRADE i progami istotności klinicznej. Wnioski są ważne dla codziennej praktyki w POZ i geriatrii – i dobrze uczą, czym różni się **istotność statystyczna od klinicznej** (NNT).",

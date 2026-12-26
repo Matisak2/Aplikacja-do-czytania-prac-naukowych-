@@ -46,7 +46,7 @@ const c = counters(S(['2026-11-26', '2026-11-27', '2026-11-28'], {quiz: {a0: {be
 eq('liczniki', [c.read, c.best, c.perfect, c.notes, c.fields], [3, 3, 1, 1, 3]);
 eq('odznaki', earned(c), ['first', 's3', 'q1', 'note']);
 
-/* flash cards: 1, 3, 7, 14, 30, 60 days */
+/* flash cards: nowe wchodzą jutro */
 const cards = addArticle({}, 'x', 2, '2026-11-28');
 eq('fiszki wchodzą jutro', cards[key('x', 0)], {box: 0, due: '2026-11-29'});
 eq('nic na dziś', dueKeys(cards, '2026-11-28'), []);
@@ -61,10 +61,24 @@ eq('jutro obie', dueKeys(cards, '2026-11-29'), ['x#0', 'x#1']);
   eq('domyślnie', todayKeys({cards: C}, '2026-11-29').waiting, 4);
   eq('pierwsza powtórka zapamiętana', grade({box: 0, due: '2026-11-29'}, true, '2026-11-29').first, '2026-11-29');
 }
+/* 🔁 odstępy liczone dla każdej fiszki z osobna (SM-2): łatwa oddala się coraz bardziej, trudna wraca często.
+   Pierwsze „pamiętam” to nadal 3 dni (1 × 2,5 ≈ 3), więc dla Matiego nic się nie zmienia na starcie. */
 let k = {box: 0, due: '2026-11-29'};
-k = grade(k, true, '2026-11-29'); eq('pamiętam → 3 dni', k, {box: 1, due: '2026-12-02', last: '2026-11-29', first: '2026-11-29'});
-k = grade(k, true, '2026-12-02'); eq('pamiętam → 7 dni', k.due, '2026-12-09');
-k = grade(k, false, '2026-12-09'); eq('nie pamiętam → jutro, od nowa', k, {box: 0, due: '2026-12-10', last: '2026-12-09', first: '2026-11-29'});
+k = grade(k, 2, '2026-11-29'); eq('pamiętam → 3 dni', k, {box: 1, iv: 3, ef: 2.55, due: '2026-12-02', last: '2026-11-29', first: '2026-11-29'});
+k = grade(k, 2, '2026-12-02'); eq('pamiętam drugi raz → 8 dni (3 × 2,55)', [k.iv, k.due], [8, '2026-12-10']);
+k = grade(k, 0, '2026-12-10'); eq('nie pamiętam → jutro, łatwość spada',
+  k, {box: 0, iv: 1, ef: 2.4, due: '2026-12-11', last: '2026-12-10', first: '2026-11-29'});
+/* „z trudem”: odstęp rośnie ledwo-ledwo, więc trudna fiszka nie ucieka na miesiące */
+let h = {box: 0, due: '2026-11-29'};
+const hv = []; for (let i = 0; i < 5; i++) { h = grade(h, 1, '2026-11-29'); hv.push(h.iv); }
+eq('z trudem → odstępy rosną po dniu', hv, [2, 3, 4, 5, 6]);
+eq('łatwość nie spada poniżej 1,3', grade({box: 0, ef: 1.3}, 1, '2026-11-29').ef, 1.3);
+const ez = []; let e = {box: 0}; for (let i = 0; i < 7; i++) { e = grade(e, 2, '2026-11-29'); ez.push(e.iv); }
+eq('pamiętam zawsze → odstępy rosną i stają na roku', ez, [3, 8, 21, 56, 151, 365, 365]);
+/* stare fiszki (sprzed zmiany) mają samo „pudełko” – ruszają z jego odstępu, nic nie gubią */
+eq('stara fiszka z pudełka 3 → 14 dni × 2,5', grade({box: 3, due: '2026-11-29'}, 2, '2026-11-29').iv, 35);
+eq('true/false nadal działa jak pamiętam/nie pamiętam',
+  [grade({box: 0}, true, '2026-11-29').iv, grade({box: 2, iv: 7}, false, '2026-11-29').iv], [3, 1]);
 eq('nie dubluje fiszek', Object.keys(addArticle({...cards}, 'x', 2)).length, 2);
 
 /* plan of the day */

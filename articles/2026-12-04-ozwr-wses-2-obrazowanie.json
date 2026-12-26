@@ -6,7 +6,7 @@
   "extra": "ostry-brzuch",
   "minutes": 16,
   "long": false,
-  "lek": true,
+  "lek": false,
   "title": "OZWR – wytyczne WSES 2020, cz. 2/5: badania obrazowe (USG, TK niskodawkowa, MR w ciąży, dzieci)",
   "titleOrig": "Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines (Topic 1: Diagnosis – Q.1.5–1.6, imaging)",
   "why": "Kiedy USG wystarczy, kiedy TK, a kiedy MR? Ta część pokazuje **ścieżkę obrazowania**: skala → USG (także POCUS) → warunkowa TK niskodawkowa. Wyjaśnia, komu można **oszczędzić TK** (młodzi z wysokim wynikiem skal), co robić u **ciężarnej** (USG, potem MR) i dlaczego u **dzieci** TK nie jest badaniem pierwszego wyboru.",

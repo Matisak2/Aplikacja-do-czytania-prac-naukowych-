@@ -7,7 +7,7 @@
  "minutes": 15,
  "minutesFull": 20,
  "long": false,
- "lek": true,
+ "lek": false,
  "title": "Ostra biegunka infekcyjna u dorosłych – wytyczne koreańskie 2019, cz. 1/3: wywiad, okres wylęgania i powikłania",
  "titleOrig": "Guideline for the Antibiotic Use in Acute Gastroenteritis (Introduction, Development of clinical guideline, KQ1)",
  "why": "Przy biegunce najwięcej mówi **wywiad**: co i kiedy pacjent zjadł, czy podróżował, czy brał antybiotyki. Ta część uczy kojarzyć **okres wylęgania** z patogenem (1–6 h – gotowa toksyna _S. aureus_ / _B. cereus_; 8–16 h – _C. perfringens_; 16–72 h – _Salmonella_, _Shigella_, ETEC), pokarm z bakterią i objawy z powikłaniami (HUS, Guillain-Barré, reaktywne zapalenie stawów) – typowe pytania LEK.",

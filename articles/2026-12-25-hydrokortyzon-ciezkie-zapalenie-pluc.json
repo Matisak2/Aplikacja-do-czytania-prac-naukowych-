@@ -6,7 +6,7 @@
  "minutes": 16,
  "minutesFull": 18,
  "long": false,
- "lek": true,
+ "lek": false,
  "title": "Który steryd w ciężkim pozaszpitalnym zapaleniu płuc? Hydrokortyzon zmniejsza śmiertelność o połowę – metaanaliza",
  "titleOrig": "Impact of different corticosteroids on severe community-acquired pneumonia: a systematic review and meta-analysis",
  "why": "Czy podać steryd choremu z ciężkim zapaleniem płuc – i który? Ta metaanaliza 10 badań z randomizacją (1962 chorych) pokazuje, że korzyść daje **hydrokortyzon** (śmiertelność RR 0,48, mniej intubacji, ARDS i wstrząsu), a metyloprednizolon, deksametazon i prednizolon – nie. Przy okazji powtórzysz kryteria ciężkiego CAP (CURB-65, PSI, IDSA/ATS) i przeliczniki sterydów.",

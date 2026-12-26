@@ -7,7 +7,7 @@
  "minutes": 23,
  "minutesFull": 23,
  "long": false,
- "lek": true,
+ "lek": false,
  "title": "Botulizm – wytyczne CDC 2021 (4/4): dzieci, ciąża, karmienie piersią, niedobory i leki przeciwwskazane",
  "titleOrig": "Clinical Guidelines for Diagnosis and Treatment of Botulism, 2021",
  "why": "Ostatnia część: jak dawkować antytoksynę u dzieci (i dlaczego masa ciała to nie wszystko), co z ciężarną i karmiącą, jak dzielić antytoksynę przy niedoborze – i **których leków unikać** (aminoglikozydy, magnez, klindamycyna, zwiotczające). Na koniec opieka nad przytomnym, porażonym chorym.",

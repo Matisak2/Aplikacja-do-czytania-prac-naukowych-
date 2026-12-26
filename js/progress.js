@@ -141,5 +141,24 @@ export function fieldScores(S, list) {
   for (const x of Object.values(out)) x.pct = Math.round(x.ok / x.n * 100);
   return out;
 }
+/* 📊 wyniki w dziedzinach z podziałem na czas: ostatnie 30 dni i wcześniej. Liczymy z dat, które naprawdę mamy:
+   `quiz[id].at` (ostatnie podejście do quizu artykułu) i `lek` (ostatnie 30 sesji Trybu LEK, każda z datą). */
+export function fieldTrend(S, list, day = today()) {
+  const dom = Object.fromEntries(list.map(a => [a.id, a.domain])), cut = addDays(day, -30), out = {};
+  const add = (d, when, ok, n) => {
+    if (!d || !n || !when) return;
+    const x = out[d] ||= {now: {ok: 0, n: 0}, before: {ok: 0, n: 0}};
+    const t = when >= cut ? x.now : x.before; t.ok += ok; t.n += n;
+  };
+  for (const [id, q] of Object.entries(S.quiz || {})) add(dom[id], q.at, q.last ?? q.best ?? 0, q.total || 0);
+  for (const r of S.lek || []) add(r.dom, r.at, r.s || 0, r.t || 0);
+  for (const x of Object.values(out)) {
+    x.now.pct = x.now.n ? Math.round(x.now.ok / x.now.n * 100) : null;
+    x.before.pct = x.before.n ? Math.round(x.before.ok / x.before.n * 100) : null;
+    x.diff = x.now.pct != null && x.before.pct != null ? x.now.pct - x.before.pct : null;
+  }
+  return out;
+}
+
 /* fields below 60% (at least 3 answers) – a little more of them next week */
 export const weakFields = (S, list) => Object.entries(fieldScores(S, list)).filter(([, x]) => x.n >= 3 && x.pct < 60).map(([d]) => d);

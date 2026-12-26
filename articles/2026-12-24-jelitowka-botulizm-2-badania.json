@@ -7,7 +7,7 @@
  "minutes": 23,
  "minutesFull": 23,
  "long": false,
- "lek": true,
+ "lek": false,
  "title": "Botulizm – wytyczne CDC 2021 (2/4): badania dodatkowe, narzędzie kryteriów klinicznych i laboratorium",
  "titleOrig": "Clinical Guidelines for Diagnosis and Treatment of Botulism, 2021",
  "why": "Jak odróżnić botulizm od miastenii i zespołu Guillaina-Barrégo? Ta część omawia **EMG i próbę męczliwości**, prosty **trzypunktowy test kliniczny** (bez gorączki + objaw podmiotowy + objaw przedmiotowy), tabele częstości objawów oraz to, **jakie próbki pobrać i jak je przechować** – zanim poda się antytoksynę.",

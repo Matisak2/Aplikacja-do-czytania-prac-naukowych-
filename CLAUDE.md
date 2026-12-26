@@ -16,7 +16,8 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
   `app.js` (ekrany i nawigacja `#/`, `#/a/<id>`, `#/archiwum`, `#/postepy`, `#/ustawienia`), `articles.js` (wczytywanie artykułów, plan dnia),
   `store.js` (ustawienia i postępy – na razie `localStorage` `dw_v1`; później Firestore `users/<uid>`), `domains.js` (dziedziny i rodzaje),
   `util.js` (daty w Polsce, odmiana, escapowanie), `quiz.js` (quiz po artykule i quiz tygodnia), `progress.js` (seria dni, dzień ochronny, cele, odznaki),
-  `review.js` (fiszki: 1, 3, 7, 14, 30, 60 dni; własne fiszki Matiego mają klucz `mine#<ts>`, treść w `store.mine`;
+  `review.js` (fiszki, **algorytm SM-2**: każda ma własny odstęp `iv` i łatwość `ef` 1,3–2,8, trzy oceny
+  (nie pamiętam / z trudem / pamiętam), odstęp do roku; stare fiszki z samym `box` ruszają z dawnych 1, 3, 7, 14, 30, 60 dni; własne fiszki Matiego mają klucz `mine#<ts>`, treść w `store.mine`;
   ❌ błędne odpowiedzi z quizów wracają jako `quiz#<artykuł>#<nr pytania>`), `merge.js` (łączenie dwóch kopii danych – chmura i plik kopii),
   `#/eksport` (notatki/zakreślenia do PDF i pliku .md, kopia zapasowa .json do zapisania i wczytania), wyszukiwarka w archiwum szuka też
   w całych tekstach (`articles/search.json`, budowany razem z indeksem; tak samo `articles/study.json` – quizy i podsumowania),
@@ -28,7 +29,9 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
   ocena artykułu 👍/👎 + „za łatwy / w sam raz / za trudny” (`store.rate`), 📊 podsumowanie tygodnia `#/tydzien` (`progress.weekStats`),
   🎯 Tryb LEK `#/lek[/<dziedzina>]` (losowe pytania z `articles/study.json`, `store.lek`, `store.lekStat`), ⚡ szybka powtórka `#/szybko`
   (same podsumowania), 🎯 wyniki w dziedzinach w Postępach (`progress.fieldScores` – ostatnia próba quizu + Tryb LEK; to samo liczy eksport
-  `weakFields`), 📑 spis treści w artykule (≥ 3 rozdziały), 🎯 tryb skupienia (sam tekst + „następny rozdział”),
+  `weakFields`), 📊 **statystyka pytań** `#/pytania` (pytania mylone najczęściej – licznik `miss` na fiszce `quiz#…`;
+  dziedziny: ostatnie 30 dni vs wcześniej – `progress.fieldTrend`, liczone z dat `quiz[id].at` i sesji `lek`),
+  🃏 eksport fiszek do **Anki** w `#/eksport` (plik z tabulatorami, nagłówki `#separator:tab` / `#html:true`, talia „Dawka Wiedzy”), 📑 spis treści w artykule (≥ 3 rozdziały), 🎯 tryb skupienia (sam tekst + „następny rozdział”),
   ⤢ tabela na pełnym ekranie, zaliczanie artykułu po dojechaniu do końca (po minucie na ekranie), limity fiszek `revMax`/`newMax` (`review.todayKeys`), motywy „Auto” (za telefonem) i 🌑 „Czarny” (OLED),
   odpowiedzi w quizach i powtórkach zawsze w losowej kolejności (`quiz.order`), notatki z datą zmiany `store.noteTs` (przy łączeniu wygrywa nowsza),
   📚 zakładka **Dodatkowe** `#/dodatkowe` – pakiety tematyczne z `articles/packs.json` (`{packs:[{id, icon, title, intro, groups:[{title, items:[id…]}]}]}`);

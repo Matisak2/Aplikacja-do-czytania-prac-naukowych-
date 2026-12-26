@@ -6,7 +6,7 @@
  "extra": "szczepienia",
  "minutes": 7,
  "long": false,
- "lek": true,
+ "lek": false,
  "title": "Kalendarz szczepień, cz. 3/5: szczepienia wyrównawcze (doszczepianie), odstępy między szczepionkami i grupy ryzyka",
  "titleOrig": "Program Szczepień Ochronnych na rok 2027 – cz. V (szczepienia wyrównawcze), cz. IV (ogólne zasady), cz. I.B (szczepienia obowiązkowe osób narażonych w sposób szczególny), cz. III (zasady uzupełniania poszczególnych szczepień)",
  "why": "Dziecko z zagranicy, nastolatek bez dawki MMR, brak wpisu o BCG, przerwany schemat WZW B – w POZ to codzienność. PSO 2027 mówi jasno: **uzupełniamy tylko brakujące dawki, niezależnie od tego, ile czasu minęło**, i robimy to jak najszybciej. Tu są wszystkie zasady doszczepiania, granice wieku obowiązku, odstępy między szczepionkami żywymi i inaktywowanymi oraz obowiązkowe szczepienia grup ryzyka.",
