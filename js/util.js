@@ -29,4 +29,3 @@ export function plural(n, one, few, many) {
   const a = Math.abs(n), d = a % 10, t = a % 100;
   return a === 1 ? one : d >= 2 && d <= 4 && (t < 12 || t > 14) ? few : many;
 }
-export const minutes = n => `${n} ${plural(n, 'minuta', 'minuty', 'minut')}`;

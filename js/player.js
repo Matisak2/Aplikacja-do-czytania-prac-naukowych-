@@ -71,7 +71,7 @@ export function init(h) {
 export async function play(a, it, at = null) {
   if (cur?.id !== a.id) {
     keepPos(true);
-    cur = {id: a.id, title: a.title, it, n: (a.cards || []).length, heads: (it.m || []).filter(([k]) => hooks.isHead?.(a, k))};
+    cur = {id: a.id, title: a.title, it, heads: (it.m || []).filter(([k]) => hooks.isHead?.(a, k))};
     if (blobUrl) { URL.revokeObjectURL(blobUrl); blobUrl = ''; }
     let src = it.url;
     try { const m = await (await caches.open(BOX)).match(it.url); if (m) { blobUrl = URL.createObjectURL(await m.blob()); src = blobUrl; } } catch (e) { /* online copy */ }

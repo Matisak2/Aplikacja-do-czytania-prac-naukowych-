@@ -141,6 +141,8 @@ async function viewHome() {
     + `${login}${pause}${sunday}${main}${rev}${back}${week}`
     + '<div class="qlinks"><a class="btn soft" href="#/lek">🎯 Tryb LEK</a><a class="btn soft" href="#/szybko">⚡ Szybka powtórka</a></div>';
   wirePause(viewHome);
+  /* 🎧 przycisk „Posłuchaj” wprost z ekranu Dziś – pełny artykuł (fiszki, rozdziały), bo plan dnia ma tylko wpis ze spisu */
+  if (p.main) article(p.main.id).then(full => { if (view === '/') listenCard(full); }).catch(() => {});
 }
 
 /* ---------- Artykuł ---------- */
@@ -460,10 +462,10 @@ const norm = t => String(t || '').toLowerCase().replace(/ł/g, 'l').normalize('N
 async function viewArchive() {
   header({title: 'Archiwum'}); tab('archive');
   const all = (await list()).filter(a => a.date <= today());
-  const F = [['all', 'Wszystkie'], ['unread', 'Nieprzeczytane'], ['fav', '⭐ Ulubione'], ['notes', '📝 Z notatkami'], ['hl', '🖍️ Z zakreśleniami'],
+  const F = [['all', 'Wszystkie'], ['unread', 'Nieprzeczytane'], ['lek', '🎯 Pod LEK'], ['fav', '⭐ Ulubione'], ['notes', '📝 Z notatkami'], ['hl', '🖍️ Z zakreśleniami'],
     ['podstawy', '🧱 Podstawy'], ['nowosci', '✨ Nowości'],
     ...DOMAINS.filter(d => all.some(a => a.domain === d.id)).map(d => [d.id, d.icon + ' ' + d.name])];
-  const pick = a => filt === 'all' ? true : filt === 'unread' ? !store.isRead(a.id) : filt === 'fav' ? store.isFav(a.id)
+  const pick = a => filt === 'all' ? true : filt === 'unread' ? !store.isRead(a.id) : filt === 'lek' ? !!a.lek : filt === 'fav' ? store.isFav(a.id)
     : filt === 'notes' ? !!store.noteOf(a.id) : filt === 'hl' ? store.hlOf(a.id).length > 0 : filt === a.kind || filt === a.domain;
   const q = norm(query.trim()), words = q.split(/\s+/).filter(Boolean);
   if (q.length >= 3 && !SEARCH) SEARCH = await fetch('articles/search.json').then(r => r.json()).catch(() => ({}));
@@ -517,6 +519,9 @@ async function viewFields() {
   header({title: 'Działy'}); tab('fields');
   const all = (await list()).filter(a => a.date <= today()), d = store.data(), fs = fieldScores(d, all);
   const read = all.filter(a => d.read[a.id]).length;
+  /* minuty z nieprzeczytanych – „63 do przeczytania” mówiło to samo, co „0/63 przeczytane” */
+  const mLeft = all.filter(a => !d.read[a.id]).reduce((s, a) => s + (a.minutes || 0), 0);
+  const hLeft = mLeft >= 60 ? `${Math.round(mLeft / 60)} h` : `${mLeft} min`;
   const qz = all.map(a => d.quiz[a.id]).filter(q => q?.total), qs = qz.reduce((x, q) => x + q.best, 0), qt = qz.reduce((x, q) => x + q.total, 0);
   const line = a => {
     const q = d.quiz[a.id], r = store.rateOf(a.id), dm = domain(a.domain), ok = store.isRead(a.id), pos = store.posOf(a.id);
@@ -533,7 +538,7 @@ async function viewFields() {
   app.innerHTML = '<section class="hello"><h1>🗃️ Działy</h1><p>Wszystkie artykuły według dziedzin – z datą dodania, wynikami quizów i postępem. '
     + 'Nic tu nie znika.</p></section>'
     + `<div class="stats"><div class="stat"><b>${read}/${all.length}</b><small>przeczytane</small></div>`
-    + `<div class="stat"><b>${all.length - read}</b><small>do przeczytania</small></div>`
+    + `<div class="stat"><b>${hLeft}</b><small>czytania przed Tobą</small></div>`
     + `<div class="stat"><b>${qt ? Math.round(qs / qt * 100) + '%' : '–'}</b><small>quizy (najlepsze)</small></div></div>`
     + (d.settings.pause ? `<a class="card cloudtip" href="#/">⏸️ <span><b>Trwa przerwa na nadrabianie</b> – od `
       + `${esc(plDate(d.settings.pause, {day: 'numeric', month: 'short'}))}</span> ›</a>` : '')

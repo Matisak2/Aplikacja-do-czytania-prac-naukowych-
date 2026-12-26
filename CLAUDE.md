@@ -66,7 +66,10 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
 
 ## Format artykułu (`articles/<id>.json`)
 `id` = `YYYY-MM-DD-slug` (data = dzień, w którym artykuł jest „artykułem dnia”), `date`, `kind` (`podstawy` | `nowosci`), `domain` (id z `js/domains.js`),
-`minutes` (≈ słowa PL / 150), `long` (true = dłuższa lektura), `lek` (przydatne do LEK-u), `title` (PL), `titleOrig`, `why` (2–3 zdania „dlaczego warto”),
+`minutes` (≈ słowa PL / 150), `long` (true = dłuższa lektura),
+`lek` – **wybiórczo**: true tylko wtedy, gdy praca wprost pokrywa materiał LEK-u (rozpoznanie, dawki, progi, postępowanie w typowej sytuacji
+egzaminacyjnej), a nie „ogólnie z medycyny”. Służy filtrowi 🎯 Pod LEK w Archiwum, więc zaznaczenie wszystkiego czyni go bezużytecznym –
+celuj w mniej więcej połowę artykułów. `title` (PL), `titleOrig`, `why` (2–3 zdania „dlaczego warto”),
 `scope` `{full, text}` (pełny tekst czy skrót i co pominięto), `readerNotes` (lista: „Czytaj krytycznie” – nieścisłości, ograniczenia, różnice z wytycznymi,
 jednostki), `source` `{authors, journal, year, doi, pmid, pmcid, citation}`, `license` `{name, url, changes}`,
 `blocks` – tekst akapit po akapicie: `{t:'h'|'h3'|'p', pl, en}`, `{t:'ul'|'ol', pl:[…], en:[…]}`, `{t:'table', cap, head:[…], rows:[[…]], note}`;

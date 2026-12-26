@@ -4,9 +4,9 @@
 const BLOCKS = 'p, li, td, th, caption, h2, h3';
 /* 8 colours, each with a default meaning (names can be changed in ⚙️ → settings.hlNames) */
 export const COLORS = [
-  {c: 'y', name: 'Ważne', icon: '🟡'}, {c: 'g', name: 'Na LEK', icon: '🟢'}, {c: 'r', name: 'Uwaga / bezpieczeństwo', icon: '🔴'},
-  {c: 'b', name: 'Dawki i liczby', icon: '🔵'}, {c: 'v', name: 'Definicje i mechanizmy', icon: '🟣'}, {c: 'p', name: 'Do sprawdzenia', icon: '🩷'},
-  {c: 'o', name: 'Z praktyki', icon: '🟠'}, {c: 's', name: 'Ciekawostka', icon: '⚪'},
+  {c: 'y', name: 'Ważne'}, {c: 'g', name: 'Na LEK'}, {c: 'r', name: 'Uwaga / bezpieczeństwo'},
+  {c: 'b', name: 'Dawki i liczby'}, {c: 'v', name: 'Definicje i mechanizmy'}, {c: 'p', name: 'Do sprawdzenia'},
+  {c: 'o', name: 'Z praktyki'}, {c: 's', name: 'Ciekawostka'},
 ];
 export const colorName = (c, names = {}) => (names[c] || '').trim() || (COLORS.find(x => x.c === c) || COLORS[0]).name;
 const skip = n => n.parentElement.closest('.enb, .en');

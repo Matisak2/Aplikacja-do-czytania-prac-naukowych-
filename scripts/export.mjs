@@ -22,9 +22,9 @@ const days = [...new Set((Array.isArray(s.days) ? s.days : []).filter(d => Numbe
 const fb = {up: 0, down: 0, easy: 0, ok: 0, hard: 0, byField: {}};
 for (const [id, r] of Object.entries(S.rate || {})) {
   if (!IDS.has(dom[id])) continue;
-  const f = fb.byField[dom[id]] ||= {up: 0, down: 0, easy: 0, hard: 0};
+  const f = fb.byField[dom[id]] ||= {up: 0, down: 0, easy: 0, ok: 0, hard: 0};
   if (r.like === 1) { fb.up++; f.up++; } if (r.like === -1) { fb.down++; f.down++; }
-  if (r.level === 'easy') { fb.easy++; f.easy++; } if (r.level === 'hard') { fb.hard++; f.hard++; } if (r.level === 'ok') fb.ok++;
+  if (r.level === 'easy') { fb.easy++; f.easy++; } if (r.level === 'hard') { fb.hard++; f.hard++; } if (r.level === 'ok') { fb.ok++; f.ok++; }
 }
 const out = {
   minutes: num(s.minutes, [10, 20, 30], 30), basics: num(s.basics, [20, 30, 40, 50, 60, 70, 80], 60), weights,

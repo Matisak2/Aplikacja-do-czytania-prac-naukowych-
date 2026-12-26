@@ -43,7 +43,7 @@ Kolejny etap zaczynamy dopiero na wyraźną komendę Matiego. Po każdym etapie:
 - [x] Robot GitHub: składnia, artykuły, logika, wersja CACHE, wszystkie ekrany (jasny/ciemny) – zielony.
 - [x] Automaty bez sekretu kończą się spokojnie (bez maili o błędach).
 - [x] Artykuły na 30.11–2.12 przygotowane ręcznie (pierwszy tydzień), dalej automat.
-- [ ] Mati: konektor PubMed w zaplanowanym zadaniu (claude.ai), sekret FIREBASE_SA, nowe reguły Firestore, powiadomienia na telefonie.
+- [x] Mati: konektor PubMed w zaplanowanym zadaniu (claude.ai), sekret FIREBASE_SA, nowe reguły Firestore, powiadomienia na telefonie.
 
 ## Udoskonalenia (zgoda Matiego) ✅
 - [x] 🖍️ Zakreślacz: zaznacz zdanie → zakreśl, dodaj do notatek albo zrób własną fiszkę (wraca w powtórkach).
@@ -65,4 +65,5 @@ Kolejny etap zaczynamy dopiero na wyraźną komendę Matiego. Po każdym etapie:
 - [x] Notatki: przy łączeniu telefonu z chmurą wygrywa nowsza.
 - [x] Automat: rotacja dziedzin, lepsze czasopisma, zasady quizów (CLAUDE.md).
 - [x] 🎯 Tryb LEK, 🎯 wyniki w dziedzinach, 📑 spis treści, ⚡ szybka powtórka, 🌙 motyw „Auto”.
-- [ ] Na później (do decyzji): czytanie na głos, zwinięcie siatki odznak.
+- [x] 🎧 Czytanie na głos (lektor): nagrania WaveNet w Firebase Storage, odtwarzacz w tle, ekran blokady, podświetlanie akapitu.
+- [ ] Na później (do decyzji): zwinięcie siatki odznak.
