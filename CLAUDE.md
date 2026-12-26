@@ -28,7 +28,8 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
   ocena artykułu 👍/👎 + „za łatwy / w sam raz / za trudny” (`store.rate`), 📊 podsumowanie tygodnia `#/tydzien` (`progress.weekStats`),
   🎯 Tryb LEK `#/lek[/<dziedzina>]` (losowe pytania z `articles/study.json`, `store.lek`, `store.lekStat`), ⚡ szybka powtórka `#/szybko`
   (same podsumowania), 🎯 wyniki w dziedzinach w Postępach (`progress.fieldScores` – ostatnia próba quizu + Tryb LEK; to samo liczy eksport
-  `weakFields`), 📑 spis treści w artykule (≥ 3 rozdziały), limity fiszek `revMax`/`newMax` (`review.todayKeys`), motyw „Auto” (za telefonem),
+  `weakFields`), 📑 spis treści w artykule (≥ 3 rozdziały), 🎯 tryb skupienia (sam tekst + „następny rozdział”),
+  ⤢ tabela na pełnym ekranie, zaliczanie artykułu po dojechaniu do końca (po minucie na ekranie), limity fiszek `revMax`/`newMax` (`review.todayKeys`), motywy „Auto” (za telefonem) i 🌑 „Czarny” (OLED),
   odpowiedzi w quizach i powtórkach zawsze w losowej kolejności (`quiz.order`), notatki z datą zmiany `store.noteTs` (przy łączeniu wygrywa nowsza),
   📚 zakładka **Dodatkowe** `#/dodatkowe` – pakiety tematyczne z `articles/packs.json` (`{packs:[{id, icon, title, intro, groups:[{title, items:[id…]}]}]}`);
   artykuły z polem `extra: "<id pakietu>"` są poza planem dnia, zaległościami i powiadomieniami, ale liczą się do serii dni, quizów, Trybu LEK i fiszek,

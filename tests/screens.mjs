@@ -40,7 +40,7 @@ async function check(page, name, theme) {
   if (shots) await page.screenshot({path: `${shots}/${String(++n).padStart(2, '0')}-${theme}-${name}.png`});
 }
 
-for (const theme of ['light', 'dark']) {
+for (const theme of ['light', 'dark', 'oled']) { /* 🌑 czarny motyw sprawdzamy tak samo jak pozostałe */
   const {ctx, page} = await phone(theme);
   await page.goto(url);
   await page.waitForSelector('.today, .empty');
@@ -216,4 +216,4 @@ for (const theme of ['light', 'dark']) {
 }
 await browser.close(); srv.close();
 if (problems.length) { console.log('❌ Ekrany:\n- ' + problems.join('\n- ')); process.exit(1); }
-console.log('✅ Ekrany jak na telefonie: bez błędów (jasny i ciemny motyw).');
+console.log('✅ Ekrany jak na telefonie: bez błędów (jasny, ciemny i czarny motyw).');

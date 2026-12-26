@@ -1,7 +1,9 @@
 // 🖍️ Zakreślacz: zaznaczony fragment artykułu → <mark class="hl">. Zapisujemy sam tekst (store.hl), a przy otwarciu
 // artykułu odszukujemy go w akapitach i zakreślamy ponownie. Fragment z kilku akapitów zapisuje się jako jeden wpis (linie).
 
-const BLOCKS = 'p, li, td, th, caption, h2, h3';
+const BLOCKS = 'p, li, td, th, caption, h2, h3, .why';
+/* 🖍️ wolno zakreślać w tekście, w „Dlaczego warto”, „Czytaj krytycznie” i w podsumowaniu – nie w quizie, notatkach czy spisie treści */
+const ZONE = '.hlzone';
 /* 8 colours, each with a default meaning (names can be changed in ⚙️ → settings.hlNames) */
 export const COLORS = [
   {c: 'y', name: 'Ważne'}, {c: 'g', name: 'Na LEK'}, {c: 'r', name: 'Uwaga / bezpieczeństwo'},
@@ -35,7 +37,7 @@ function wrap(bl, from, to, txt, c) {
 }
 /* highlight every stored fragment {t, c} (a fragment may span lines = several blocks) */
 export function applyMarks(root, list) {
-  const blocks = [...root.querySelectorAll(BLOCKS)].filter(b => !b.closest('.en'));
+  const blocks = [...root.querySelectorAll(BLOCKS)].filter(b => !b.closest('.en') && (!root.querySelector(ZONE) || b.closest(ZONE)));
   for (const {t: txt, c} of list) {
     for (const part of txt.split(/\n+/).map(x => x.trim()).filter(x => x.length > 1)) {
       for (const bl of blocks) {
@@ -58,5 +60,6 @@ export function selectedIn(root) {
   if (!root.contains(r.commonAncestorContainer)) return '';
   const el = r.commonAncestorContainer.nodeType === 1 ? r.commonAncestorContainer : r.commonAncestorContainer.parentElement;
   if (el.closest('.en')) return '';
+  if (root.querySelector(ZONE) && !el.closest(ZONE)) return '';
   return s.toString().replace(/\bEN\b(?=\s*$|\n)/g, '').replace(/[ \t]+/g, ' ').replace(/\s*\n\s*/g, '\n').trim();
 }

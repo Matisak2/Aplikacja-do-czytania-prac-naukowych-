@@ -21,7 +21,9 @@ const DARK = matchMedia('(prefers-color-scheme: dark)');
 DARK.addEventListener?.('change', () => applyLook());
 function applyLook() {
   const s = store.settings(), b = document.body;
-  b.dataset.theme = s.theme === 'auto' ? (DARK.matches ? 'dark' : 'light') : s.theme; b.dataset.size = String(s.size); b.dataset.font = s.font;
+  /* 🌑 „Czarny” to ciemny motyw z czarnym tłem – dzięki temu 27 reguł pisanych dla [data-theme=dark] działa dalej */
+  b.dataset.theme = s.theme === 'auto' ? (DARK.matches ? 'dark' : 'light') : s.theme === 'oled' ? 'dark' : s.theme;
+  b.toggleAttribute('data-oled', s.theme === 'oled'); b.dataset.size = String(s.size); b.dataset.font = s.font;
   b.classList.toggle('noen', !s.showEn);
   const meta = document.querySelector('meta[name=theme-color]');
   if (meta) meta.content = getComputedStyle(b).getPropertyValue('--head').trim() || '#e6f4f1';
@@ -90,8 +92,8 @@ async function viewHome() {
   const p = plan(all, d.read, day, !!d.settings.pause);
   warm([...new Set([p.main, ...p.backlog].filter(Boolean).map(a => a.id)
     .concat(all.filter(a => a.date >= addDays(day, -7) && a.date <= addDays(day, 7)).map(a => a.id)))]); /* 📶 a week back and ahead offline */
-  const wk = weekMarks(d.read, monday(day));
-  const readWeek = wk.filter(x => x.on).length;
+  const wk = weekMarks(d, monday(day));
+  const readWeek = wk.filter(x => x.on).length, revWeek = wk.filter(x => x.rev).length;
   let main = '';
   if (p.main) {
     const a = p.main, done = store.isRead(a.id), pos = store.posOf(a.id);
@@ -115,8 +117,11 @@ async function viewHome() {
     : p.left >= 4 ? `<section class="card pausecard"><div><b>Sporo zaległości (${p.left})?</b><small>Włącz przerwę – nadrobisz po kolei, `
     + `bez nowych artykułów i bez utraty serii.</small></div><button class="btn soft" data-pause="1">⏸️ Przerwa</button></section>` : '';
   const week = `<div class="h2">Ten tydzień</div><section class="card"><div class="week">`
-    + wk.map(x => `<div>${DAYS_SHORT[new Date(x.d + 'T12:00:00Z').getUTCDay()]}<i class="${x.on ? 'on' : ''}${x.d === day ? ' now' : ''}">${x.on ? '✓' : ''}</i></div>`).join('')
-    + `</div><p class="mini" style="margin:10px 0 0;text-align:center">${readWeek ? `W tym tygodniu: ${readWeek} ${plural(readWeek, 'dzień', 'dni', 'dni')} z lekturą. Tak trzymaj!`
+    + wk.map(x => `<div>${DAYS_SHORT[new Date(x.d + 'T12:00:00Z').getUTCDay()]}<i class="${x.on ? 'on' : x.rev ? 'rev' : ''}${x.d === day ? ' now' : ''}"`
+      + ` title="${x.on ? 'Przeczytany artykuł' : x.rev ? 'Powtórki lub quiz tygodnia' : ''}">${x.on ? '✓' : x.rev ? '🂠' : ''}</i></div>`).join('')
+    + `</div><p class="mini" style="margin:10px 0 0;text-align:center">${readWeek || revWeek
+      ? [readWeek ? `${readWeek} ${plural(readWeek, 'dzień', 'dni', 'dni')} z lekturą` : '',
+        revWeek ? `${revWeek} ${plural(revWeek, 'dzień', 'dni', 'dni')} z samymi powtórkami` : ''].filter(Boolean).join(' i ') + '. Tak trzymaj!'
       : 'Zacznij tydzień od jednego artykułu – reszta pójdzie łatwiej.'}</p></section>`;
   const st = streak(d, day), gl = goals(d, day);
   const tk = todayKeys(d, day), due = tk.keys.length, anyCards = Object.keys(d.cards).length, wait = tk.waiting - due;
@@ -149,6 +154,41 @@ async function viewHome() {
 }
 
 /* ---------- Artykuł ---------- */
+/* ⤢ tabela na pełnym ekranie: kopia tabeli na całą szerokość, przewijana w obie strony (na telefonie i tak trzeba przewijać w poziomie) */
+function tableFull(tw) {
+  let ov = $('#tfull');
+  if (!ov) { ov = document.createElement('div'); ov.id = 'tfull'; ov.className = 'tfull'; ov.hidden = true; document.body.append(ov); }
+  const cap = tw.querySelector('caption')?.textContent || 'Tabela';
+  ov.innerHTML = `<div class="tfbar"><b>${esc(cap)}</b><button data-tf="x" aria-label="Zamknij tabelę">✕</button></div><div class="tfbody prose"></div>`;
+  const copy = tw.querySelector('table').cloneNode(true);
+  copy.querySelectorAll('mark.hl, .gl').forEach(el => el.replaceWith(...el.childNodes)); /* w kopii nie zakreślamy – oryginał zostaje nietknięty */
+  copy.querySelector('caption')?.remove();
+  $('.tfbody', ov).append(copy);
+  ov.hidden = false; document.body.classList.add('noscroll');
+  $('[data-tf]', ov).addEventListener('click', closeTable);
+}
+function closeTable() { const ov = $('#tfull'); if (ov) ov.hidden = true; document.body.classList.remove('noscroll'); }
+
+/* 🎯 tryb skupienia: na ekranie zostaje sam tekst i pasek „następny rozdział” */
+function focusMode(on) {
+  document.body.classList.toggle('focus', on);
+  let fb = $('#focusbar');
+  if (on) {
+    if (!fb) { fb = document.createElement('div'); fb.id = 'focusbar'; fb.className = 'focusbar'; document.body.append(fb); }
+    fb.innerHTML = '<button data-f="out">✕ Wyjdź</button><button data-f="next" class="main">Następny rozdział ›</button>';
+    fb.hidden = false;
+    fb.onclick = e => {
+      const b = e.target.closest('[data-f]'); if (!b) return;
+      if (b.dataset.f === 'out') { focusMode(false); return; }
+      /* następny tytuł rozdziału poniżej górnej krawędzi; na końcu – koniec tekstu */
+      const heads = [...document.querySelectorAll('#prose h2')].filter(h => h.getBoundingClientRect().top > 80);
+      if (heads.length) heads[0].scrollIntoView({behavior: 'smooth', block: 'start'});
+      else { scrollTo({top: document.documentElement.scrollHeight, behavior: 'smooth'}); toast('To już ostatni rozdział'); }
+    };
+    toast('🎯 Tryb skupienia – sam tekst');
+  } else if (fb) { fb.hidden = true; }
+}
+
 function blockHtml(b, i) {
   const en = b.en && (Array.isArray(b.en) ? b.en.length : true);
   const enBtn = en ? `<button class="enb" data-en="${i}" aria-pressed="false" aria-label="Pokaż oryginał akapitu">EN</button>` : '';
@@ -172,7 +212,9 @@ function blockHtml(b, i) {
     case 'table': {
       const head = b.head ? `<thead><tr>${b.head.map(h => `<th>${rich(h)}</th>`).join('')}</tr></thead>` : '';
       const rows = b.rows.map(r => `<tr>${r.map(c => `<td>${rich(c)}</td>`).join('')}</tr>`).join('');
-      return `<div class="tw" data-k="${i}"><table>${b.cap ? `<caption>${rich(b.cap)}</caption>` : ''}${head}<tbody>${rows}</tbody></table></div>`
+      /* przycisk ⤢ poza .tw – w środku uciekałby w bok razem z przewijaną tabelą */
+      return `<div class="twbox"><button class="twx" data-tw="${i}" aria-label="Pokaż tabelę na pełnym ekranie">⤢ Pełny ekran</button>`
+        + `<div class="tw" data-k="${i}"><table>${b.cap ? `<caption>${rich(b.cap)}</caption>` : ''}${head}<tbody>${rows}</tbody></table></div></div>`
         + (b.note ? `<p class="tnote">${rich(b.note)}</p>` : '');
     }
     default: return '';
@@ -230,9 +272,9 @@ const hlName = c => colorName(c, store.settings().hlNames);
 const dots = (cur = '') => COLORS.map(x => `<button class="dot" data-c="${x.c}" aria-pressed="${x.c === cur}">`
   + `<i data-c="${x.c}"></i>${esc(hlName(x.c))}</button>`).join('');
 function highlight(a, txt, c = store.settings().hlLast || 'y') {
-  const prose = $('#prose'), had = store.hlOf(a.id).some(x => x.t === txt);
+  const root = $('#app'), had = store.hlOf(a.id).some(x => x.t === txt);
   store.addHl(a.id, txt, c);
-  if (had) recolor(prose, txt, c); else applyMarks(prose, [{t: txt, c}]);
+  if (had) recolor(root, txt, c); else applyMarks(root, [{t: txt, c}]);
   refreshHl(a);
 }
 /* „Moje zakreślenia” in the notes card, grouped by colour */
@@ -266,7 +308,7 @@ function markSheet(a, txt) {
     sh.hidden = true;
     if (b.dataset.a === 'note') toNotes(a, txt);
     else if (b.dataset.a === 'card') cardSheet(a, txt);
-    else { store.removeHl(a.id, txt); clearMarks($('#prose'), txt); refreshHl(a); toast('Usunięto zakreślenie'); }
+    else { store.removeHl(a.id, txt); clearMarks($('#app'), txt); refreshHl(a); toast('Usunięto zakreślenie'); }
   }));
 }
 /* selecting text in the article shows a small bar: 🖍️ / 📝 / 🃏 */
@@ -318,7 +360,7 @@ async function viewArticle(id) {
     src.pmid && `<a href="https://pubmed.ncbi.nlm.nih.gov/${esc(src.pmid)}/" target="_blank" rel="noopener">PubMed</a>`,
     src.url && `<a href="${esc(src.url)}" target="_blank" rel="noopener">Dokument źródłowy</a>`].filter(Boolean).join(' · ');
   const notes = (a.readerNotes || []).length
-    ? `<section class="note warn"><b class="h">🧐 Czytaj krytycznie</b><ul>${a.readerNotes.map(x => `<li>${rich(x)}</li>`).join('')}</ul></section>` : '';
+    ? `<section class="note warn hlzone"><b class="h">🧐 Czytaj krytycznie</b><ul>${a.readerNotes.map(x => `<li>${rich(x)}</li>`).join('')}</ul></section>` : '';
   const hasMore = a.blocks.some(b => b.t === 'more');
   const orig = src.pmcid ? `https://pmc.ncbi.nlm.nih.gov/articles/${src.pmcid}/` : src.doi ? `https://doi.org/${src.doi}` : '';
   const origBtn = orig ? `<a class="btn soft orig" href="${esc(orig)}" target="_blank" rel="noopener">🔗 Oryginał po angielsku${src.pmcid ? ' (PMC)' : ''}</a>`
@@ -335,12 +377,13 @@ async function viewArticle(id) {
     + `<p class="tocx"><button data-to="sumCard">📌 Podsumowanie</button>${store.settings().quiz ? '<button data-to="quiz">🧩 Quiz</button>' : ''}`
     + '<button data-to="noteCard">📝 Notatki</button></p></details>' : '';
   app.innerHTML = `<section class="card art-head" style="--h:${d.hue}">`
-    + `<button class="favb" id="favBtn" aria-pressed="${fav}" aria-label="Ulubione">${fav ? '★' : '☆'}</button>${chips(a)}<h1 class="atitle" data-k="top">${esc(a.title)}</h1><p class="otitle">${esc(a.titleOrig)}</p><div id="listen"></div>`
-    + `<div class="why"><b class="lbl">Dlaczego warto</b>${rich(a.why)}</div>`
+    + `<button class="favb" id="favBtn" aria-pressed="${fav}" aria-label="Ulubione">${fav ? '★' : '☆'}</button>`
+    + `<button class="focb" id="focBtn" aria-label="Tryb skupienia – sam tekst">🎯</button>${chips(a)}<h1 class="atitle" data-k="top">${esc(a.title)}</h1><p class="otitle">${esc(a.titleOrig)}</p><div id="listen"></div>`
+    + `<div class="why hlzone"><b class="lbl">Dlaczego warto</b>${rich(a.why)}</div>`
     + `<div class="meta">${esc(src.authors || '')}<br><i>${esc(src.journal || '')}</i> ${esc(String(src.year || ''))}<br>${links}</div></section>`
     + scope + notes + toc
-    + `<article class="prose" id="prose">${a.blocks.map(blockHtml).join('')}</article>`
-    + `<section class="card sum" id="sumCard" data-k="sum"><h2>📌 Podsumowanie</h2>${listBox('🎯 Najważniejsze wnioski', a.keyPoints)}`
+    + `<article class="prose hlzone" id="prose">${a.blocks.map(blockHtml).join('')}</article>`
+    + `<section class="card sum hlzone" id="sumCard" data-k="sum"><h2>📌 Podsumowanie</h2>${listBox('🎯 Najważniejsze wnioski', a.keyPoints)}`
     + listBox('🩺 Co to zmienia w praktyce', a.practice) + listBox('⚠️ Bezpieczeństwo', a.safety) + '</section>'
     + `<button class="btn${done ? ' done' : ''}" id="readBtn">${done ? '✓ Przeczytane – cofnij oznaczenie' : '✓ Oznacz jako przeczytane'}</button>`
     + (store.settings().quiz ? '<section class="card quiz" id="quiz"></section>' : '')
@@ -380,6 +423,7 @@ async function viewArticle(id) {
     }
   });
   if ($('#quiz')) quizCard($('#quiz'), a, () => { if (!store.isRead(a.id)) $('#readBtn').click(); else checkBadges(); });
+  $('#focBtn').addEventListener('click', () => focusMode(!document.body.classList.contains('focus')));
   $('#favBtn').addEventListener('click', e => {
     const b = e.currentTarget, on = store.toggleFav(a.id);
     b.textContent = on ? '★' : '☆'; b.setAttribute('aria-pressed', String(on));
@@ -390,21 +434,32 @@ async function viewArticle(id) {
   wireRate(a.id); wireMyCards(a.id);
   /* 🖍️ highlights, then 📖 glossary (so a highlight never splits a term) */
   const prose = $('#prose');
-  applyMarks(prose, store.hlOf(a.id)); refreshHl(a);
+  applyMarks(app, store.hlOf(a.id)); refreshHl(a);
   const dict = {...GLOSS, ...(a.gloss || {})};
   for (const el of [$('.art-head .why', app), $('.note.warn', app), prose, $('.sum', app)]) if (el) annotate(el, a.gloss || {});
   const onTap = e => {
+    const tw = e.target.closest('[data-tw]'); if (tw) { e.preventDefault(); tableFull($('.tw', tw.closest('.twbox'))); return; }
     const g = e.target.closest('.gl'); if (g) { e.preventDefault(); glossSheet(g.dataset.g, dict); return; }
-    const m = e.target.closest('mark.hl'); if (m && !selectedIn(prose)) markSheet(a, m.dataset.hl);
+    const m = e.target.closest('mark.hl'); if (m && !selectedIn(app)) markSheet(a, m.dataset.hl);
   };
   app.addEventListener('click', onTap);
-  const stopSel = wireSelection(a, prose), stopTap = () => app.removeEventListener('click', onTap);
+  const stopSel = wireSelection(a, app), stopTap = () => app.removeEventListener('click', onTap);
   /* reading progress: the bar at the top + where to continue next time */
   const bar = $('#bar'), fill = $('#bar i'); bar.hidden = false;
   const pos = store.posOf(a.id);
   const total = () => Math.max(1, document.documentElement.scrollHeight - innerHeight);
   requestAnimationFrame(() => { if (pos > 0.03 && pos < 0.98) { scrollTo(0, pos * total()); toast('Wracasz tam, gdzie skończyłeś'); } else scrollTo(0, 0); });
-  const onScroll = () => { const f = Math.min(1, scrollY / total()); fill.style.width = (f * 100).toFixed(1) + '%'; store.setPos(a.id, f); };
+  /* ✓ dojechanie do końca zalicza artykuł samo – tak samo jak wysłuchanie go do końca. Liczy się dopiero po minucie
+     na ekranie, żeby szybkie zjechanie na sam dół („co tu jest?”) niczego nie zaliczyło; toast pozwala cofnąć. */
+  const opened = Date.now();
+  let selfRead = false;
+  const onScroll = () => {
+    const f = Math.min(1, scrollY / total()); fill.style.width = (f * 100).toFixed(1) + '%'; store.setPos(a.id, f);
+    if (f < 0.985 || selfRead || store.isRead(a.id) || Date.now() - opened < 60000) return;
+    selfRead = true; $('#readBtn').click();
+    /* po zaliczeniu lecą jeszcze komunikaty o quizie i odznakach – podpowiedź o cofnięciu pokazujemy na końcu, żeby jej nie przykryły */
+    setTimeout(() => toast('✓ Koniec artykułu – zaliczony sam. Przycisk na dole cofa.'), 2800);
+  };
   addEventListener('scroll', onScroll, {passive: true});
   stopScroll = () => { removeEventListener('scroll', onScroll); bar.hidden = true; fill.style.width = '0'; stopSel(); stopTap(); LISTEN = null; pl.refresh(); };
 }
@@ -1054,7 +1109,8 @@ function openLook() {
     sh.innerHTML = `<h3>Wygląd tekstu</h3><div class="set"><div class="it"><span>Rozmiar</span><div class="opts">`
       + `${opt('size', 1, 'A−')}${opt('size', 2, 'A')}${opt('size', 3, 'A+')}${opt('size', 4, 'A++')}</div></div>`
       + `<div class="it"><span>Motyw</span><div class="opts">${opt('theme', 'auto', 'Auto')}`
-      + `${opt('theme', 'light', 'Jasny')}${opt('theme', 'sepia', 'Sepia')}${opt('theme', 'dark', 'Ciemny')}</div></div>`
+      + `${opt('theme', 'light', 'Jasny')}${opt('theme', 'sepia', 'Sepia')}${opt('theme', 'dark', 'Ciemny')}`
+      + `${opt('theme', 'oled', '🌑 Czarny')}</div></div>`
       + `<div class="it"><span>Czcionka</span><div class="opts">${opt('font', 'serif', 'Książkowa')}${opt('font', 'sans', 'Prosta')}</div></div>`
       + `</div><button class="btn soft" id="closeLook">Gotowe</button>`;
     $$('[data-k]', sh).forEach(b => b.addEventListener('click', () => { store.setSetting(b.dataset.k, JSON.parse(b.dataset.v)); applyLook(); draw(); }));
@@ -1068,6 +1124,7 @@ async function route() {
   app.classList.remove('in'); void app.offsetWidth; app.classList.add('in');
   if (stopScroll) { stopScroll(); stopScroll = null; }
   document.body.classList.remove('reading');
+  focusMode(false); closeTable();
   $('#sheet').hidden = true; $('#toast').hidden = true;
   const h = decodeURIComponent(location.hash.slice(1) || '/');
   try {

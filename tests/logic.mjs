@@ -2,7 +2,7 @@
    the plan of the day). node tests/logic.mjs */
 import {bestStreak, streak, goals, counters, earned, weekStats, lastWeeks} from '../js/progress.js';
 import {addArticle, grade, dueKeys, key, todayKeys} from '../js/review.js';
-import {plan} from '../js/articles.js';
+import {plan, weekMarks} from '../js/articles.js';
 import {speak, ssmlChunks} from '../scripts/speech.mjs';
 import {split, join, sizes, BIG} from '../js/parts.js';
 
@@ -73,6 +73,19 @@ const p = plan(all, {b: {at: '2026-11-27'}}, '2026-11-28');
 eq('plan dnia', [p.main.id, p.dated, p.backlog.map(x => x.id), p.next.id], ['c', true, ['a'], 'n']);
 const px = plan([...all, {id: 'x', date: '2026-11-28', extra: 'p'}, {id: 'y', date: '2026-11-25', extra: 'p'}], {b: {at: '2026-11-27'}}, '2026-11-28');
 eq('📚 dodatkowe poza planem dnia', [px.main.id, px.backlog.map(x => x.id)], ['c', ['a']]);
+/* 📋 zaległe od najstarszych: nieprzeczytane 26, 27 (i artykuł dnia 28) → najpierw 26, potem 27 */
+const pb = plan([{id: 'c', date: '2026-11-28'}, {id: 'b', date: '2026-11-27'}, {id: 'a', date: '2026-11-26'}], {}, '2026-11-28');
+eq('zaległe od najstarszych', [pb.main.id, pb.backlog.map(x => x.id)], ['c', ['a', 'b']]);
+const pm = plan([{id: 'e', date: '2026-11-28'}, {id: 'd', date: '2026-11-27'}, {id: 'c', date: '2026-11-26'},
+  {id: 'b', date: '2026-11-25'}, {id: 'a', date: '2026-11-24'}], {}, '2026-11-28');
+eq('…a reszta czeka w „…i ile jeszcze”', [pm.backlog.map(x => x.id), pm.more, pm.left], [['a', 'b', 'c'], 1, 5]);
+
+/* 📅 kratka tygodnia liczy to samo co seria dni: dzień z samymi fiszkami nie może zostać pusty */
+const wm = weekMarks({read: {x: {at: '2026-11-24'}}, revLog: {'2026-11-26': 3, '2026-11-27': 0}, weekQuiz: {w: {at: '2026-11-29'}}}, '2026-11-23');
+eq('kratka: lektura, powtórki, quiz tygodnia', wm.map(x => x.on ? 'A' : x.rev ? 'p' : '-').join(''), '-A-p--p');
+eq('dzień z lekturą i powtórkami liczy się jako lektura',
+  weekMarks({read: {x: {at: '2026-11-24'}}, revLog: {'2026-11-24': 5}}, '2026-11-23').map(x => x.on ? 'A' : x.rev ? 'p' : '-').join(''), '-A-----');
+
 /* ⏸️ break for catching up: the oldest unread first, no article of the day; days of the break never break the run */
 const pp = plan(all, {b: {at: '2026-11-27'}}, '2026-11-28', true);
 eq('⏸️ przerwa: najstarsze najpierw', [pp.main.id, pp.dated, pp.backlog.map(x => x.id), pp.left], ['a', false, ['c'], 2]);

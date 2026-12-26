@@ -21,6 +21,9 @@ body[data-theme=dark]{color-scheme:dark;--bg:#0f1716;--surface:#16211f;--surface
   --base:#2a2346;--base-ink:#ddd6fe;--base-line:#3d3466;--new:#3a2f14;--new-ink:#fde68a;--new-line:#5a4a1e;
   --long:#3b1d2d;--long-ink:#fbcfe8;--long-line:#5c2c45;--ok:#12331f;--ok-ink:#bbf7d0;--warn:#3a2414;--warn-ink:#fed7aa;--warn-line:#5c3a20;
   --en:#1d2a33;--en-ink:#c4d0da}
+/* 🌑 motyw czarny (OLED): ciemny motyw z czarnym tłem – na nocny dyżur i dla baterii */
+body[data-oled]{--bg:#000;--surface:#0a0d0c;--surface-2:#121817;--line:#1f2b29;--head:#000;--en:#101a20}
+body[data-oled] .card,body[data-oled] .sheet{box-shadow:none}
 body[data-size="1"]{--rs:15.5px} body[data-size="2"]{--rs:17px} body[data-size="3"]{--rs:19px} body[data-size="4"]{--rs:21.5px}
 body[data-font=sans]{--read:var(--ui)}
 *{box-sizing:border-box}
@@ -97,6 +100,8 @@ body[data-theme=dark] .btn{color:#062b27}
 .week i{display:flex;align-items:center;justify-content:center;margin:4px auto 0;width:34px;height:34px;border-radius:50%;background:var(--surface-2);
   border:1px dashed var(--line);font-style:normal;font-size:15px}
 .week i.on{background:var(--ok);border:0}
+/* 🂠 dzień z samymi powtórkami lub quizem tygodnia – seria dni go liczy, więc kratka też go pokazuje, tylko ciszej */
+.week i.rev{background:var(--surface-2);border:2px dashed var(--ok-ink);color:var(--ok-ink);font-size:13px}
 .week i.now{border:2px solid var(--acc-line)}
 .empty{text-align:center;padding:26px 16px;color:var(--muted)}
 .empty .big{font-size:40px}
@@ -280,6 +285,32 @@ input[type=time],input[type=text]{border-radius:12px;padding:8px 10px}
   background:var(--surface-2);border:1px solid var(--line);display:flex;align-items:center;justify-content:center}
 .favb[aria-pressed=true]{background:#fef3c7;border-color:#fde68a}
 body[data-theme=dark] .favb[aria-pressed=true]{background:#3a2f14;border-color:#5a4a1e}
+/* 🎯 tryb skupienia – przycisk obok gwiazdki */
+.focb{position:absolute;top:12px;right:60px;width:42px;height:42px;border-radius:50%;font-size:19px;
+  background:var(--surface-2);border:1px solid var(--line);display:flex;align-items:center;justify-content:center}
+body.focus .head,body.focus .tabs,body.focus #app>*:not(#prose){display:none}
+body.focus #prose{margin-top:14px}
+body.focus{padding-bottom:84px}
+.focusbar{position:fixed;left:10px;right:10px;bottom:10px;z-index:28;display:flex;gap:8px;
+  background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:8px;box-shadow:0 6px 20px rgba(0,0,0,.14)}
+.focusbar button{flex:0 0 auto;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--surface-2);
+  font-family:var(--ui);font-weight:800;font-size:14.5px;color:var(--fg)}
+.focusbar button.main{flex:1;background:var(--acc-soft);border-color:var(--acc-line);color:var(--acc-ink)}
+/* ⤢ tabela na pełnym ekranie */
+.twbox{margin:.8em 0 0}
+.twbox .tw{margin-top:.2em}
+.twx{display:block;margin-left:auto;padding:5px 10px;border-radius:10px;font-family:var(--ui);font-size:12.5px;font-weight:800;
+  background:var(--surface-2);border:1px solid var(--line);color:var(--muted)}
+.tfull{position:fixed;inset:0;z-index:40;background:var(--bg);display:flex;flex-direction:column}
+.tfull[hidden]{display:none} /* display:flex wyżej sam z siebie przykryłby atrybut hidden */
+.tfbar{display:flex;align-items:center;gap:10px;padding:10px 12px;background:var(--head);color:var(--head-fg);border-bottom:1px solid var(--line)}
+.tfbar b{flex:1;font-size:14.5px;line-height:1.3}
+.tfbar button{width:38px;height:38px;flex:0 0 auto;border-radius:12px;background:var(--surface-2);border:1px solid var(--line);color:var(--fg);font-size:17px}
+.tfbody{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;padding:10px}
+.tfbody table{border-collapse:collapse;font-family:var(--ui);font-size:14px;line-height:1.35}
+.tfbody th,.tfbody td{border:1px solid var(--line);padding:7px 9px;vertical-align:top;text-align:left;white-space:normal}
+.tfbody thead th{position:sticky;top:0;background:var(--surface-2);z-index:1}
+body.noscroll{overflow:hidden}
 .art-head .chips{padding-right:48px}
 .quiz,.notes{scroll-margin-top:70px}
 .quiz h2,.notes h2{margin:0 0 4px;font-size:18px;font-weight:900}

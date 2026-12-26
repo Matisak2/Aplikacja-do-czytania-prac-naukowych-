@@ -410,7 +410,10 @@ const rx = terms => new RegExp(`(?<![\\p{L}\\p{N}_-])(${terms.sort((a, b) => b.l
 export function annotate(root, extra = {}) {
   const dict = {...GLOSS, ...extra};
   const re = Object.keys(extra).length ? rx(Object.keys(dict)) : (cache ||= rx(Object.keys(GLOSS)));
-  const blocks = root.querySelectorAll('p, li, td, th, h2, h3, caption');
+  /* „Dlaczego warto” to goły tekst w <div class="why"> – bez tego sam element nigdy nie byłby akapitem do przejrzenia */
+  const sel = 'p, li, td, th, h2, h3, caption, .why';
+  const blocks = [...root.querySelectorAll(sel)];
+  if (root.matches?.(sel)) blocks.unshift(root);
   for (const bl of blocks) {
     if (bl.closest('.en, .cite, .gl, a, button')) continue;
     const seen = new Set();

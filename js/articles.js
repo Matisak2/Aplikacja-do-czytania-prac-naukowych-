@@ -49,12 +49,16 @@ export function plan(all, read, day, pause = false) {
   }
   const dated = due.find(a => a.date === day) || null;
   const main = dated || unread[0] || null;
-  const backlog = unread.filter(a => a !== main).slice(0, 3);
-  return {main, dated: !!dated, pause: false, backlog, next, more: Math.max(0, unread.filter(a => a !== main).length - 3),
+  /* 📋 zaległe od najstarszych – nadrabia się od tych, które czekają najdłużej (tak samo jak w trybie ⏸️ przerwy) */
+  const rest = unread.filter(a => a !== main).sort((a, b) => a.date.localeCompare(b.date) || a.id.localeCompare(b.id));
+  return {main, dated: !!dated, pause: false, backlog: rest.slice(0, 3), next, more: Math.max(0, rest.length - 3),
     left: unread.length};
 }
-/* Monday..Sunday of the week of `day`, each with: read anything that day? */
-export function weekMarks(read, mon) {
-  const days = new Set(Object.values(read).map(r => r.at));
-  return Array.from({length: 7}, (_, i) => { const d = addDays(mon, i); return {d, on: days.has(d)}; });
+/* Monday..Sunday of the week of `day`: `on` = read an article, `rev` = only flashcards or the weekly quiz
+   (the streak counts those days too, so the grid must not leave them empty – that was misleading) */
+export function weekMarks(S, mon) {
+  const read = new Set(Object.values(S.read || {}).map(r => r.at)), act = new Set(read);
+  for (const v of Object.values(S.weekQuiz || {})) if (v.at) act.add(v.at);
+  for (const [k, n] of Object.entries(S.revLog || {})) if (n > 0) act.add(k);
+  return Array.from({length: 7}, (_, i) => { const d = addDays(mon, i); return {d, on: read.has(d), rev: !read.has(d) && act.has(d)}; });
 }
