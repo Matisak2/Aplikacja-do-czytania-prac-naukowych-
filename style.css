@@ -267,6 +267,11 @@ body[data-theme=dark] .art-head{border-top-color:hsl(var(--h) 35% 35%)}
 .opts button[aria-pressed=true]{background:var(--surface);color:var(--acc-ink);box-shadow:0 1px 3px rgb(0 0 0 / .12)}
 body[data-theme=dark] .opts button[aria-pressed=true]{background:var(--acc-soft)}
 .dom .opts button{padding:6px 9px;font-size:12.5px}
+/* B14: przy 9 z 15 dziedzin nazwa i przyciski nie mieściły się w jednym wierszu i lista wyglądała nierówno –
+   nazwa ma teraz własny wiersz, więc wszystkie wiersze są jednakowe */
+.dom{display:block;padding:9px 0}
+.dom > span{display:block;margin-bottom:6px}
+.dom .opts{justify-content:flex-start}
 .set h2{font-size:17px;margin-bottom:6px}
 .days{flex-wrap:wrap}
 .days button{width:38px;height:38px}
@@ -338,6 +343,34 @@ body[data-theme=dark] .qrow .ic{background:hsl(var(--h) 30% 20%)}
 .chip.lek{background:var(--acc-soft);border-color:var(--acc-line);color:var(--acc-ink)}
 /* 💾 lista tygodniowych kopii w chmurze */
 .bklist{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+/* 💡 kolejka życzeń na przyszłe artykuły */
+.wishf{display:flex;flex-direction:column;gap:8px;margin-bottom:8px}
+.wishf input[type=text]{width:100%}
+.wchk{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--muted);font-weight:700}
+.wlist{display:flex;flex-direction:column;gap:6px}
+.wi{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;border-radius:12px;
+  background:var(--surface-2);border:1px solid var(--line)}
+.wi span{min-width:0;font-weight:700;font-size:14px}
+.wi small{display:block;color:var(--muted);font-size:12px;font-weight:700}
+.wx{flex:none;width:30px;height:30px;border-radius:50%;background:var(--surface);border:1px solid var(--line);color:var(--muted);font-weight:900}
+.chip.wish{background:var(--acc-soft);border-color:var(--acc-line);color:var(--acc-ink)}
+.chip.stale{background:#fef3c7;border-color:#fde68a;color:#92400e}
+body[data-theme=dark] .chip.stale{background:#3a2f14;border-color:#5a4a1e;color:#fde68a}
+/* ⚠️ artykuł, przy którym coś się zmieniło, i 🇵🇱 rubryka o Polsce */
+.note.stale{background:#fffbeb;border-color:#fde68a}
+body[data-theme=dark] .note.stale{background:#2a2211;border-color:#4a3c18}
+.note.pl{background:var(--surface-2);border-color:var(--line)}
+/* 🪗 zwijane sekcje (długie listy: dziedziny, kolory, odznaki) */
+.fold{border-top:1px solid var(--line);margin-top:6px}
+.fold.plain{border-top:0;margin-top:0}
+.fold > summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:11px 0;font-family:var(--ui);font-weight:900;font-size:14.5px}
+.fold > summary::-webkit-details-marker{display:none}
+.fold > summary::after{content:'▾';color:var(--muted);font-size:13px;margin-left:auto;padding-left:6px}
+.fold[open] > summary::after{content:'▴'}
+.fold > summary small{font-weight:700;font-size:12.5px;color:var(--muted);text-align:right}
+.fold > summary small + *{margin-left:0}
+.fold .dom:first-of-type{border-top:1px solid var(--line)}
 .bki{padding:7px 11px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line);color:var(--fg);
   font-family:var(--ui);font-size:12.5px;font-weight:800}
 body[data-theme=dark] .tn.up{color:#86efac} body[data-theme=dark] .tn.dn{color:#fca5a5}
@@ -515,7 +548,9 @@ blockquote.q small{display:block;margin-top:4px;font-family:var(--ui);font-size:
 .hlart .ht{display:block;font-weight:900;text-decoration:none;margin-bottom:6px}
 .seg .sw8{width:12px;height:12px;margin-right:5px;vertical-align:-1px}
 .hln span{display:flex;align-items:center}
-.hln input{flex:1;min-width:0;margin-left:10px}
+/* B13: pole na nazwę koloru miało 87 px (span z samą próbką zabierał 150 px), więc domyślne nazwy były ucięte */
+.set .it.hln > span{flex:0 0 auto}
+.hln input{flex:1 1 auto;width:auto;min-width:130px;margin-left:10px}
 
 /* 📖 chapters outside the daily time: a compressed review + the full chapter under a button */
 .more{border:1px solid var(--line);border-radius:18px;padding:2px 14px 12px;margin:1.2em 0;background:var(--surface-2)}

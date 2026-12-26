@@ -44,6 +44,7 @@ export const DEFAULTS = {
   rate: {},   /* id → {like: 1 | -1 | 0, level: 'easy' | 'ok' | 'hard' | '', at} */
   lek: [],    /* 🎯 LEK mode runs: [{at, dom, s, t}] (the last 30) */
   lekStat: {}, /* domain → {ok, n} – answers in the LEK mode (Postępy → quiz results per field) */
+  wish: [],   /* 💡 życzenia na przyszłe artykuły: [{t: temat, pack: cały pakiet?, at}] – automat czyta je z plan/zyczenia.json */
 };
 
 let S = load();
@@ -146,6 +147,20 @@ export function addMiss(art, i) {
   save();
 }
 /* 👍/👎 and „za trudny / za łatwy” */
+/* 💡 życzenia: temat przyszłego artykułu albo całego pakietu. Trzymamy same litery, cyfry, spacje i myślniki –
+   ten tekst jako jedyny wychodzi z aplikacji do automatu, więc nie może nieść żadnych poleceń ani znaków sterujących. */
+export const WISH_MAX = 10;
+export const wishClean = t => String(t || '').replace(/[^0-9A-Za-zĄĆĘŁŃÓŚŹŻąćęłńóśźż \-]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 80);
+export function addWish(t, pack = false) {
+  const txt = wishClean(t);
+  if (!txt || txt.length < 3) return false;
+  const l = (S.wish || []).filter(w => w.t.toLowerCase() !== txt.toLowerCase());
+  S.wish = [...l, {t: txt, pack: !!pack, at: today()}].slice(-WISH_MAX);
+  save(); return true;
+}
+export function delWish(t) { S.wish = (S.wish || []).filter(w => w.t !== t); save(); }
+export const wishes = () => S.wish || [];
+
 export const rateOf = id => S.rate[id] || {like: 0, level: ''};
 export function setRate(id, k, v) { S.rate[id] = {...rateOf(id), [k]: v, at: today()}; save(); }
 /* 🎯 LEK mode: every answer counts for its field; a finished run is kept (the last 30) */

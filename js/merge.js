@@ -33,6 +33,8 @@ export function merge(a, b) {
   m.lek = [...new Map([...A.lek, ...B.lek].map(x => [JSON.stringify(x), x])).values()].sort((x, y) => x.at.localeCompare(y.at)).slice(-30);
   m.lekStat = {...A.lekStat};
   for (const [k, v] of Object.entries(B.lekStat)) { const o = m.lekStat[k]; if (!o || v.n > o.n) m.lekStat[k] = v; }
+  /* 💡 życzenia: suma obu kopii, bez powtórzeń; skreślone na jednym telefonie wracają, dopóki automat ich nie zrobi */
+  m.wish = [...new Map([...(A.wish || []), ...(B.wish || [])].map(w => [w.t.toLowerCase(), w])).values()].slice(-store.WISH_MAX);
   m.rate = {...A.rate};
   for (const [k, v] of Object.entries(B.rate)) { const o = m.rate[k]; if (!o || (v.at || '') >= (o.at || '')) m.rate[k] = v; }
   return m;

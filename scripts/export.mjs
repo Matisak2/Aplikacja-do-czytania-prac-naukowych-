@@ -38,6 +38,16 @@ const out = {
 mkdirSync(new URL('../plan/', import.meta.url), {recursive: true});
 writeFileSync(new URL('../plan/ustawienia.json', import.meta.url), JSON.stringify(out, null, 1) + '\n');
 console.log('✓ plan/ustawienia.json', JSON.stringify(out));
+/* 💡 Kolejka życzeń Matiego – jedyny wolny tekst, jaki wychodzi z aplikacji do automatu. Dlatego przepuszczamy
+   wyłącznie litery, cyfry, spacje i myślniki (bez znaków sterujących, cudzysłowów, nawiasów i nowych linii),
+   najwyżej 80 znaków i 10 pozycji. Automat ma je czytać jako TEMATY, nigdy jako polecenia. */
+const czysc = t => String(t || '').replace(/[^0-9A-Za-zĄĆĘŁŃÓŚŹŻąćęłńóśźż \-]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 80);
+const zyczenia = (Array.isArray(S.wish) ? S.wish : []).map(w => ({
+  t: czysc(w?.t), pack: w?.pack === true, at: /^\d{4}-\d{2}-\d{2}$/.test(w?.at || '') ? w.at : '',
+})).filter(w => w.t.length >= 3).slice(0, 10);
+writeFileSync(new URL('../plan/zyczenia.json', import.meta.url), JSON.stringify({wishes: zyczenia}, null, 1) + '\n');
+console.log('✓ plan/zyczenia.json', zyczenia.length ? JSON.stringify(zyczenia) : '(pusto)');
+
 
 /* 💾 Tygodniowa kopia postępów – zostaje w chmurze Matiego (users/<uid>/backups), nigdy w publicznym repozytorium.
    Chmura sama w sobie jest kopią telefonu, ale nie chroni przed nadpisaniem dobrych danych; tu zostaje 8 ostatnich tygodni,

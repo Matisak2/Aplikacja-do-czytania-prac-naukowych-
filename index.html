@@ -27,7 +27,7 @@
     <button id="aa" class="hb sm" aria-label="Wygląd tekstu" hidden>Aa</button>
   </div>
 </header>
-<main id="app" class="gut" aria-live="polite"><p class="mini">Ładowanie…</p></main>
+<main id="app" class="gut"><p class="mini">Ładowanie…</p></main>
 <nav class="tabs" aria-label="Zakładki">
   <a href="#/" data-tab="home"><span>📖</span>Dziś</a>
   <a href="#/archiwum" data-tab="archive"><span>🗂️</span>Archiwum</a>
@@ -37,7 +37,7 @@
   <a href="#/ustawienia" data-tab="settings"><span>⚙️</span>Ustawienia</a>
 </nav>
 <div id="sheet" class="sheet" hidden></div>
-<div id="toast" class="toast" hidden></div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 <script type="module" src="js/app.js"></script>
 </body>
 </html>

@@ -92,6 +92,18 @@ try {
   }
   for (const a of all) {
     if (a.extra && !P.some(p => p.id === a.extra)) err(a.id, `extra „${a.extra}” – nie ma takiego pakietu w packs.json`);
+  /* 🇵🇱 „Jak to wygląda w Polsce”, ⚠️ „coś się zmieniło od publikacji” i 💡 artykuł na życzenie – wszystkie pola są nieobowiązkowe,
+     ale gdy już są, muszą mieć właściwy kształt (aplikacja rysuje z nich osobne ramki). */
+  if (a.poland !== undefined && (!Array.isArray(a.poland) || !a.poland.length || a.poland.some(x => typeof x !== 'string' || !x.trim())))
+    err(a.id, 'poland – ma być niepustą listą zdań o realiach w Polsce (NFZ, refundacja, dostępność)');
+  if (a.stale !== undefined) {
+    if (typeof a.stale !== 'object' || !a.stale || typeof a.stale.why !== 'string' || a.stale.why.trim().length < 20)
+      err(a.id, 'stale – ma być {why: "co się zmieniło", at: "RRRR-MM-DD"}; `why` co najmniej 20 znaków');
+    else if (a.stale.at !== undefined && !/^\d{4}-\d{2}-\d{2}$/.test(a.stale.at)) err(a.id, 'stale.at – zła data');
+  }
+  if (a.wish !== undefined && (typeof a.wish !== 'string' || a.wish.trim().length < 3 || a.wish.length > 80))
+    err(a.id, 'wish – temat życzenia, 3–80 znaków');
+
     if (a.extra && !inPacks.has(a.id)) err(a.id, 'artykuł dodatkowy nie jest w żadnej grupie packs.json');
   }
 } catch (e) { err('packs.json', 'brak lub błędny – ' + e.message); }

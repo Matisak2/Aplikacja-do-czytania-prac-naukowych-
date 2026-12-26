@@ -58,7 +58,9 @@ const chips = (a, extra = '') => {
   return `<div class="chips"><span class="chip ${k.cls}">${k.icon} ${esc(k.name)}</span>`
     + `<span class="chip dom" style="--h:${d.hue}">${d.icon} ${esc(d.name)}</span><span class="chip">⏱️ ${a.minutes} min</span>`
     + (a.lek ? '<span class="chip lek">🎯 Pod LEK</span>' : '')
-    + (a.long ? '<span class="chip long">⏳ Dłuższa lektura</span>' : '') + (a.extra ? '<span class="chip">📚 Dodatkowe</span>' : '') + extra + '</div>';
+    + (a.long ? '<span class="chip long">⏳ Dłuższa lektura</span>' : '') + (a.extra ? '<span class="chip">📚 Dodatkowe</span>' : '')
+    + (a.wish ? '<span class="chip wish">💡 Na Twoje życzenie</span>' : '') /* automat wpisał w artykule życzenie, które realizuje */
+    + (a.stale ? '<span class="chip stale">⚠️ Coś się zmieniło</span>' : '') + extra + '</div>';
 };
 const rowOf = a => {
   const r = store.isRead(a.id), d = domain(a.domain);
@@ -98,7 +100,9 @@ async function viewHome() {
   let main = '';
   if (p.main) {
     const a = p.main, done = store.isRead(a.id), pos = store.posOf(a.id);
-    const lbl = done ? 'Przeczytane ✓ – otwórz ponownie' : pos > 0.03 ? `Czytaj dalej (${Math.round(pos * 100)}%)` : 'Czytaj';
+    const lbl = done ? 'Przeczytane ✓ – otwórz ponownie'
+      : pos >= 0.98 ? 'Otwórz – byłeś na końcu' /* „Czytaj dalej (100%)” nie miało sensu */
+      : pos > 0.03 ? `Czytaj dalej (${Math.round(pos * 100)}%)` : 'Czytaj';
     main = `<section class="card today" style="--h:${domain(a.domain).hue}">${chips(a, done ? '<span class="chip ok">✓ Przeczytane</span>' : '')}`
       + `<div class="eyebrow">${p.pause ? '⏸️ Nadrabiasz – najstarszy nieprzeczytany' : p.dated ? '☀️ Artykuł dnia' : '📌 Na dziś proponuję'}</div>`
       + `<h2 class="atitle">${esc(a.title)}</h2><p class="otitle">${esc(a.titleOrig)}</p><div id="listen"></div>`
@@ -375,6 +379,15 @@ async function viewArticle(id) {
     src.url && `<a href="${esc(src.url)}" target="_blank" rel="noopener">Dokument źródłowy</a>`].filter(Boolean).join(' · ');
   const notes = (a.readerNotes || []).length
     ? `<section class="note warn hlzone"><b class="h">🧐 Czytaj krytycznie</b><ul>${a.readerNotes.map(x => `<li>${rich(x)}</li>`).join('')}</ul></section>` : '';
+  /* 💡 artykuł zrobiony na życzenie ma w sobie jego temat – skreślamy je wtedy z kolejki, żeby Mati nie musiał tego robić ręcznie */
+  if (a.wish) store.delWish(store.wishClean(a.wish));
+  /* ⚠️ raz na kwartał automat sprawdza, czy nie wyszły nowsze wytyczne – wtedy artykuł dostaje pole `stale` (pomysł 33) */
+  const stale = a.stale ? `<section class="note stale hlzone"><b class="h">⚠️ Uwaga: coś się zmieniło od publikacji</b>`
+    + `<p>${rich(a.stale.why || '')}</p><p class="mini">Sprawdzone ${esc(plDate(a.stale.at || a.date, {day: 'numeric', month: 'long', year: 'numeric'}))}.`
+    + ' Tekst pracy zostaje bez zmian – poprawka jest tylko tutaj.</p></section>' : '';
+  /* 🇵🇱 stała rubryka „Jak to wygląda w Polsce” – NFZ, refundacja, dostępność leku (pomysł 34) */
+  const poland = (a.poland || []).length
+    ? `<section class="note pl hlzone"><b class="h">🇵🇱 Jak to wygląda w Polsce</b><ul>${a.poland.map(x => `<li>${rich(x)}</li>`).join('')}</ul></section>` : '';
   const hasMore = a.blocks.some(b => b.t === 'more');
   const orig = src.pmcid ? `https://pmc.ncbi.nlm.nih.gov/articles/${src.pmcid}/` : src.doi ? `https://doi.org/${src.doi}` : '';
   const origBtn = orig ? `<a class="btn soft orig" href="${esc(orig)}" target="_blank" rel="noopener">🔗 Oryginał po angielsku${src.pmcid ? ' (PMC)' : ''}</a>`
@@ -395,7 +408,7 @@ async function viewArticle(id) {
     + `<button class="focb" id="focBtn" aria-label="Tryb skupienia – sam tekst">🎯</button>${chips(a)}<h1 class="atitle" data-k="top">${esc(a.title)}</h1><p class="otitle">${esc(a.titleOrig)}</p><div id="listen"></div>`
     + `<div class="why hlzone"><b class="lbl">Dlaczego warto</b>${rich(a.why)}</div>`
     + `<div class="meta">${esc(src.authors || '')}<br><i>${esc(src.journal || '')}</i> ${esc(String(src.year || ''))}<br>${links}</div></section>`
-    + scope + notes + toc
+    + stale + scope + notes + poland + toc
     + `<article class="prose hlzone" id="prose">${a.blocks.map(blockHtml).join('')}</article>`
     + `<section class="card sum hlzone" id="sumCard" data-k="sum"><h2>📌 Podsumowanie</h2>${listBox('🎯 Najważniejsze wnioski', a.keyPoints)}`
     + listBox('🩺 Co to zmienia w praktyce', a.practice) + listBox('⚠️ Bezpieczeństwo', a.safety) + '</section>'
@@ -462,7 +475,14 @@ async function viewArticle(id) {
   const bar = $('#bar'), fill = $('#bar i'); bar.hidden = false;
   const pos = store.posOf(a.id);
   const total = () => Math.max(1, document.documentElement.scrollHeight - innerHeight);
-  requestAnimationFrame(() => { if (pos > 0.03 && pos < 0.98) { scrollTo(0, pos * total()); toast('Wracasz tam, gdzie skończyłeś'); } else scrollTo(0, 0); });
+  /* czekamy na czcionki: wcześniej miejsce liczyło się przed ich doczytaniem, więc tekst potrafił się przesunąć
+     (zapasowy limit 600 ms, żeby przy kiepskim łączu nie czekać w nieskończoność) */
+  const wroc = () => { if (pos > 0.03 && pos < 0.98) { scrollTo(0, pos * total()); toast('Wracasz tam, gdzie skończyłeś'); } else scrollTo(0, 0); };
+  if (pos > 0.03 && pos < 0.98) {
+    scrollTo(0, 0);
+    Promise.race([document.fonts?.ready || Promise.resolve(), new Promise(r => setTimeout(r, 600))])
+      .then(() => requestAnimationFrame(() => { if (location.hash.includes(encodeURIComponent(a.id))) wroc(); }));
+  } else requestAnimationFrame(() => scrollTo(0, 0));
   /* ✓ dojechanie do końca zalicza artykuł samo – tak samo jak wysłuchanie go do końca. Liczy się dopiero po minucie
      na ekranie, żeby szybkie zjechanie na sam dół („co tu jest?”) niczego nie zaliczyło; toast pozwala cofnąć. */
   const opened = Date.now();
@@ -709,6 +729,8 @@ async function viewProgress() {
   /* „umiem” = fiszka, która wraca najwcześniej za dwa tygodnie (dawniej: pudełko ≥ 3, czyli dokładnie te 14 dni) */
   const cards = Object.values(d.cards), learned = cards.filter(k => (k.iv || STEPS[k.box || 0] || 0) >= 14).length;
   const got = new Set(Object.keys(d.badges));
+  const bdg = b => `<div class="badge${got.has(b.id) ? ' on' : ''}" title="${esc(b.desc)}"><span>${b.icon}</span><b>${esc(b.name)}</b>`
+    + `<small>${esc(b.desc)}</small></div>`;
   const fsl = Object.entries(fieldScores(d, all)).sort((a, b) => a[1].pct - b[1].pct);
   app.innerHTML = `<section class="card streak"><div class="flame">🔥</div><div><b>${st.n}</b> ${plural(st.n, 'dzień', 'dni', 'dni')} z rzędu`
     + `<small>${st.todayDone ? 'Dzisiaj zaliczone ✓' : st.n ? 'Przeczytaj dziś, żeby nie przerwać serii' : 'Zacznij serię od artykułu dnia'}`
@@ -719,9 +741,13 @@ async function viewProgress() {
       : `Do celu tygodnia: ${gl.week.goal - gl.week.done} ${plural(gl.week.goal - gl.week.done, 'artykuł', 'artykuły', 'artykułów')}.`} Cele zmienisz w Ustawieniach.</p></section>`
     + `<div class="stats"><div class="stat"><b>${read.length}</b><small>${plural(read.length, 'artykuł', 'artykuły', 'artykułów')}</small></div>`
     + `<div class="stat"><b>${mins}</b><small>minut lektury</small></div><div class="stat"><b>${c.reviews}</b><small>powtórzonych fiszek</small></div></div>`
-    + `<section class="card"><h2 class="ch">🏅 Odznaki <span class="mini">${got.size}/${BADGES.length}</span></h2><div class="badges">`
-    + BADGES.map(b => `<div class="badge${got.has(b.id) ? ' on' : ''}" title="${esc(b.desc)}"><span>${b.icon}</span><b>${esc(b.name)}</b><small>${esc(b.desc)}</small></div>`).join('')
-    + `</div></section>`
+    /* 23 odznaki, w większości szare, zajmowały pół ekranu – zdobyte widać od razu, reszta czeka pod rozwinięciem */
+    + `<section class="card"><h2 class="ch">🏅 Odznaki <span class="mini">${got.size}/${BADGES.length}</span></h2>`
+    + (got.size ? `<div class="badges">${BADGES.filter(b => got.has(b.id)).map(bdg).join('')}</div>` : '')
+    + (got.size < BADGES.length ? `<details class="fold plain"><summary>${got.size ? 'Jeszcze do zdobycia' : 'Co można zdobyć'}`
+      + `<small>${BADGES.length - got.size} ${plural(BADGES.length - got.size, 'odznaka', 'odznaki', 'odznak')}</small></summary>`
+      + `<div class="badges">${BADGES.filter(b => !got.has(b.id)).map(bdg).join('')}</div></details>` : '')
+    + '</section>'
     + `<section class="card"><h2 class="ch">Dziedziny</h2>`
     + (per.length ? `<div class="bars">${per.map(x => `<div class="r"><span>${x.icon} ${esc(x.name)}</span><span class="t"><i style="width:${x.n / mx * 100}%"></i></span>`
       + `<span class="n">${x.n}</span></div>`).join('')}</div><p class="mini">Podstawy: ${base} · Nowości: ${read.length - base}</p>`
@@ -1131,16 +1157,24 @@ function viewSettings() {
     + `<input type="range" min="20" max="80" step="10" value="${s.basics}" id="basics" aria-label="Proporcja podstaw i nowości">`
     + `<p class="mini" style="margin:2px 0 8px">Podstawy: patofizjologia, farmakologia, diagnostyka i leczenie najczęstszych stanów. `
     + `Nowości: zmiany w wytycznych i ważne badania.</p>`
+    /* 15 dziedzin to pół ekranu, a zmienia się je raz na kilka miesięcy – chowamy je w rozwijanej sekcji.
+       Nazwa dziedziny ma własny wiersz, bo przy 9 z 15 przyciski i tak łamały się na dwie linie i wyglądało to nierówno. */
+    + `<details class="fold"><summary>🧪 Ile czego czytać – ${DOMAINS.length} dziedzin`
+      + `<small>${DOMAINS.filter(d => (s.weights[d.id] ?? 1) === 2).length} × więcej · `
+      + `${DOMAINS.filter(d => (s.weights[d.id] ?? 1) === 0).length} × mniej</small></summary>`
     + DOMAINS.map(d => `<div class="dom"><span>${d.icon} ${esc(d.name)}</span><div class="opts">`
       + W.map(([w, l]) => `<button data-w="${d.id}" data-wv="${w}" aria-pressed="${(s.weights[d.id] ?? 1) === w}">${l}</button>`).join('') + '</div></div>').join('')
+    + '</details>'
     + sw('quiz', 'Quiz po artykule', '5 pytań w stylu LEK-u z wyjaśnieniami') + '</section>'
-    + `<section class="card set"><h2>🖍️ Kolory zakreślacza</h2><p class="mini" style="margin:0 0 6px">Możesz zmienić znaczenie każdego koloru `
+    + `<section class="card set"><details class="fold plain"><summary>🖍️ Kolory zakreślacza<small>Znaczenie każdego koloru</small></summary>`
+    + `<p class="mini" style="margin:0 0 6px">Możesz zmienić znaczenie każdego koloru `
     + `(puste pole = domyślne).</p>${COLORS.map(x => `<div class="it hln"><span><i class="sw8" data-c="${x.c}"></i></span>`
-      + `<input type="text" data-hln="${x.c}" maxlength="28" placeholder="${esc(x.name)}" value="${esc(s.hlNames?.[x.c] || '')}"></div>`).join('')}</section>`
+      + `<input type="text" data-hln="${x.c}" maxlength="28" placeholder="${esc(x.name)}" value="${esc(s.hlNames?.[x.c] || '')}"></div>`).join('')}</details></section>`
+    + wishCard()
     + `<section class="card set"><h2>🙂 O Tobie</h2><div class="it"><span>Jak się do Ciebie zwracać</span>`
     + `<input type="text" id="name" maxlength="24" placeholder="np. Mati" value="${esc(s.name)}"></div></section>`
     + `<p class="mini" style="text-align:center">Dawka Wiedzy · ${VERSION}<br>Artykuły z licencjami Creative Commons, przetłumaczone przez AI.</p>`;
-  wireAccount(); wirePush(); wirePause(viewSettings);
+  wireAccount(); wirePush(); wirePause(viewSettings); wireWishes(viewSettings);
   $$('[data-k]', app).forEach(b => b.addEventListener('click', () => {
     store.setSetting(b.dataset.k, JSON.parse(b.dataset.v)); applyLook(); viewSettings();
   }));
@@ -1237,6 +1271,31 @@ async function wirePush() {
     const y = scrollY; viewSettings(); scrollTo(0, y);
   });
   $('#pushOff')?.addEventListener('click', async () => { await pushMod.disable(); pushState = 'off'; toast('Wyłączono'); const y = scrollY; viewSettings(); scrollTo(0, y); });
+}
+
+/* 💡 Kolejka życzeń: „chcę artykuł o hiponatremii” albo cały pakiet tematyczny. Automat czyta ją raz w tygodniu
+   z plan/zyczenia.json i w podsumowaniu pisze, które życzenia zrealizował; zrobione znikają same (artykuł ma wtedy pole `wish`). */
+function wishCard() {
+  const w = store.wishes();
+  return `<section class="card set"><h2>💡 Życzenia</h2><p class="mini" style="margin:0 0 8px">Napisz, o czym chcesz przeczytać. `
+    + `Automat zajrzy tu w czwartek i w miarę możliwości dołoży to do przyszłego tygodnia `
+    + `(najwyżej ${store.WISH_MAX} naraz; zrealizowane znikają same).</p>`
+    + `<form id="wishF" class="wishf"><input type="text" id="wishT" maxlength="80" placeholder="np. hiponatremia – rozpoznanie i leczenie">`
+    + `<label class="wchk"><input type="checkbox" id="wishP"> cały pakiet na ten temat (kilka artykułów)</label>`
+    + `<button class="btn soft" type="submit">Dodaj życzenie</button></form>`
+    + (w.length ? `<div class="wlist">${w.map(x => `<div class="wi"><span>${x.pack ? '📚' : '💡'} ${esc(x.t)}`
+      + `<small>dodane ${esc(plDate(x.at, {day: 'numeric', month: 'short'}))}${x.pack ? ' · cały pakiet' : ''}</small></span>`
+      + `<button class="wx" data-wdel="${esc(x.t)}" aria-label="Usuń życzenie">✕</button></div>`).join('')}</div>`
+      : '<p class="mini">Na razie pusto – kolejka jest Twoja.</p>') + '</section>';
+}
+function wireWishes(again) {
+  $('#wishF')?.addEventListener('submit', e => {
+    e.preventDefault();
+    const t = $('#wishT').value;
+    if (!store.addWish(t, $('#wishP').checked)) { toast('Napisz temat – przynajmniej trzy litery'); return; }
+    toast('💡 Zapisane – automat zajrzy tu w czwartek'); again();
+  });
+  $$('[data-wdel]', app).forEach(b => b.addEventListener('click', () => { store.delWish(b.dataset.wdel); toast('Skreślone'); again(); }));
 }
 
 /* 💾 Tygodniowe kopie postępów w chmurze (robi je automat w środę) – lista i przywracanie.

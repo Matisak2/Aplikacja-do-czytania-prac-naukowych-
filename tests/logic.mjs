@@ -173,6 +173,19 @@ const FS = {quiz: {x: {best: 5, last: 2, total: 5}}, lekStat: {poz: {ok: 1, n: 4
 eq('dziedziny: ostatnia próba + LEK', fieldScores(FS, [{id: 'x', domain: 'pulmonologia'}]).pulmonologia.pct, 40);
 eq('słabe dziedziny', weakFields(FS, [{id: 'x', domain: 'pulmonologia'}]).sort(), ['poz', 'pulmonologia']);
 
+/* 💡 kolejka życzeń: do automatu wychodzą same litery, cyfry, spacje i myślniki (pomysły 30 i 31) */
+{
+  const {wishClean} = await import('../js/store.js');
+  eq('życzenie: znaki specjalne znikają', wishClean('hiponatremia: rozpoznanie i leczenie!!!'), 'hiponatremia rozpoznanie i leczenie');
+  eq('życzenie: nowe linie i cudzysłowy znikają', wishClean('temat\n\n"drugi"\t{trzeci}'), 'temat drugi trzeci');
+  eq('życzenie: polskie litery zostają', wishClean('żółć i zaburzenia wodno-elektrolitowe'), 'żółć i zaburzenia wodno-elektrolitowe');
+  eq('życzenie: najwyżej 80 znaków', wishClean('a'.repeat(200)).length, 80);
+  const A1 = {wish: [{t: 'hiponatremia', pack: false, at: '2026-12-01'}]};
+  const B1 = {wish: [{t: 'hiperkaliemia', pack: true, at: '2026-12-02'}]};
+  eq('życzenia: łączenie dwóch kopii', merge(A1, B1).wish.map(w => w.t), ['hiponatremia', 'hiperkaliemia']);
+  eq('życzenia: bez powtórek', merge(A1, {wish: [{t: 'hiponatremia', pack: true, at: '2026-12-03'}]}).wish.length, 1);
+}
+
 /* 🎧 lektor: tekst do czytania na głos */
 eq('lektor: dawki', speak('25–30 mg/kg, potem 15–20 mg/kg/dawkę co 8 h'), '25 do 30 miligramów na kilogram, potem 15 do 20 miligramów na kilogram na dawkę co 8 godzin');
 eq('lektor: progi', speak('CRP ≥ 150 mg/l, Hb < 13,5 g/dl'), 'CRP co najmniej 150 miligramów na litr, Hb poniżej 13,5 grama na decylitr');
