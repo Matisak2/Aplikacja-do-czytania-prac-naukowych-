@@ -6,7 +6,7 @@
    Wyjątek – search.json i study.json (duże, a zmieniają się raz w tygodniu): najpierw pamięć, świeża kopia dociąga się w tle
    (stale-while-revalidate), żeby szukanie i Tryb LEK ruszały od razu i nie pobierały kilkuset kilobajtów w każdej sesji.
    Fonts and the Firebase SDK (versioned URLs): cache first. Firestore/Auth traffic is never touched. */
-const CACHE = 'dawka-v18';
+const CACHE = 'dawka-v19';
 const SHELL = ['./', './index.html', './style.css', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png',
   './apple-touch-icon.png', './js/app.js', './js/util.js', './js/domains.js', './js/store.js', './js/articles.js', './js/quiz.js', './js/cloud.js', './js/progress.js', './js/review.js', './js/push.js',
   './js/glossary.js', './js/marks.js', './js/merge.js', './js/player.js', './js/parts.js'];
