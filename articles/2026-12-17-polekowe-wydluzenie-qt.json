@@ -148,17 +148,6 @@
       "back": "Niejasne EKG (np. QTc > 480 ms bez leków, utrzymujące się wydłużenie mimo korekty) lub komorowe zaburzenia rytmu; zebrać wywiad kardiologiczny i rodzinny."
     }
   ],
-  "gloss": {
-    "QTc": "odstęp QT skorygowany względem częstości rytmu serca",
-    "TdP": "torsade de pointes – polimorficzny częstoskurcz komorowy przy wydłużonym QT",
-    "LQTS": "zespół długiego QT (ang. long QT syndrome)",
-    "IKr": "szybka składowa opóźnionego prądu prostowniczego potasowego – główny cel leków wydłużających QT",
-    "MHRA": "Medicines and Healthcare products Regulatory Agency – brytyjski urząd ds. leków",
-    "CredibleMeds": "internetowa baza leków wydłużających QT i ich kategorii ryzyka",
-    "CCCU": "oddział intensywnej opieki kardiologicznej (ang. cardiac critical care unit)",
-    "NOS1AP": "białko adaptorowe syntazy tlenku azotu 1 – jego polimorfizmy wiążą się z dłuższym QT",
-    "U&Es": "mocznik i elektrolity (ang. urea and electrolytes)"
-  },
   "blocks": [
     {
       "t": "h",

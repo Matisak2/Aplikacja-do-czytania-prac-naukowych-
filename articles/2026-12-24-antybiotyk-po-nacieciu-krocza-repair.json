@@ -773,12 +773,6 @@
   }
  ],
  "gloss": {
-  "REPAIR": "nazwa badania o profilaktyce antybiotykowej po epizjotomii lub pęknięciu krocza II stopnia",
-  "ANODE": "badanie o pojedynczej dawce antybiotyku po porodzie zabiegowym drogą pochwową (Lancet 2019)",
-  "OASI": "okołoporodowe uszkodzenie zwieracza odbytu (pęknięcie krocza III–IV stopnia)",
-  "GBS": "paciorkowiec grupy B (Streptococcus agalactiae)",
-  "GCP": "Dobra Praktyka Kliniczna (ang. Good Clinical Practice)",
-  "REDCap": "elektroniczna baza danych do badań klinicznych",
-  "PP": "analiza zgodna z protokołem (ang. per protocol)"
+  "GBS": "paciorkowiec grupy B (Streptococcus agalactiae)"
  }
 }

@@ -1295,36 +1295,5 @@
    "front": "Leczenie nieoperacyjne guzków",
    "back": "Guzek nadczynny – radiojod (lub TA, operacja); torbiel – ablacja etanolem; lity łagodny objawowy – ablacja termiczna; lewotyroksyna – nie."
   }
- ],
- "gloss": {
-  "BAC": "biopsja aspiracyjna cienkoigłowa (ang. fine-needle aspiration, FNA)",
-  "FNA": "biopsja aspiracyjna cienkoigłowa",
-  "EU-TIRADS": "europejski system oceny ryzyka guzków tarczycy w USG (kategorie 1–5)",
-  "TIRADS": "system opisu i oceny ryzyka guzków tarczycy w USG",
-  "ETA": "European Thyroid Association – Europejskie Towarzystwo Tarczycowe",
-  "CNB": "biopsja gruboigłowa (ang. core-needle biopsy)",
-  "CEUS": "USG z kontrastem",
-  "MIT": "techniki małoinwazyjne (ablacja etanolem, ablacja termiczna)",
-  "TA": "ablacja termiczna (laser, fale radiowe, mikrofale, HIFU)",
-  "EA": "ablacja etanolem",
-  "RAI": "leczenie jodem promieniotwórczym (radiojodem)",
-  "ROM": "ryzyko złośliwości (ang. risk of malignancy)",
-  "PTC": "rak brodawkowaty tarczycy",
-  "FTC": "rak pęcherzykowy tarczycy",
-  "MTC": "rak rdzeniasty tarczycy",
-  "ATC": "rak anaplastyczny tarczycy",
-  "DTC": "rak zróżnicowany tarczycy",
-  "NIFTP": "nieinwazyjny nowotwór pęcherzykowy tarczycy z jądrami typu brodawkowatego",
-  "AUS/FLUS": "atypia lub zmiana pęcherzykowa o nieokreślonym znaczeniu (Bethesda III)",
-  "FN/SFN": "nowotwór pęcherzykowy lub jego podejrzenie (Bethesda IV)",
-  "TBSRTC": "System Bethesda opisywania cytologii tarczycy",
-  "PRO": "wyniki zgłaszane przez chorego (kwestionariusze)",
-  "MIBI": "metoksyizobutyloizonitryl (znacznik w scyntygrafii)",
-  "rhTSH": "rekombinowany ludzki TSH",
-  "TRAb": "przeciwciała przeciw receptorowi TSH",
-  "NPV": "ujemna wartość predykcyjna",
-  "PPV": "dodatnia wartość predykcyjna",
-  "NGS": "sekwencjonowanie nowej generacji",
-  "MEN2": "zespół mnogiej gruczolakowatości wewnątrzwydzielniczej typu 2"
- }
+ ]
 }

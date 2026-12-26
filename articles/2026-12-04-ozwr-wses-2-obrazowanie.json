@@ -332,10 +332,6 @@
     }
   ],
   "gloss": {
-    "AAS": "Adult Appendicitis Score – skala ryzyka OZWR u dorosłych (≥ 16 pkt – duże, 11–15 – pośrednie, < 11 – małe).",
-    "QoE": "Jakość danych naukowych w systemie GRADE (wysoka, umiarkowana, niska, bardzo niska).",
-    "SoR": "Siła zalecenia w systemie GRADE (silna lub słaba).",
-    "POCUS": "USG przyłóżkowe (ang. point-of-care ultrasonography) wykonywane przez lekarza SOR lub chirurga.",
-    "OPTICAP": "Fińskie badanie z randomizacją: niskodawkowa vs standardowa TK z kontrastem w podejrzeniu OZWR."
+    "AAS": "Adult Appendicitis Score – skala ryzyka OZWR u dorosłych (≥ 16 pkt – duże, 11–15 – pośrednie, < 11 – małe)."
   }
 }

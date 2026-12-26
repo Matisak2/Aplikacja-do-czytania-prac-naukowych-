@@ -938,17 +938,6 @@
   }
  ],
  "gloss": {
-  "LHR": "laserowe usuwanie owłosienia (ang. laser hair removal)",
-  "IPL": "intensywne światło impulsowe (ang. intense pulsed light)",
-  "Nd:YAG": "laser neodymowo-itrowo-aluminiowy (1064 nm)",
-  "PSD": "torbiel (zatoka) pilonidalna (ang. pilonidal sinus disease)",
-  "HS": "ropne zapalenie apokrynowych gruczołów potowych (łac. hidradenitis suppurativa)",
-  "PFB": "rzekome zapalenie mieszków brody",
-  "FD": "zapalenie mieszków prowadzące do wyłysienia (łac. folliculitis decalvans)",
-  "KP": "rogowacenie przymieszkowe (łac. keratosis pilaris)",
-  "GAS": "operacja afirmująca płeć (ang. gender affirming surgery)",
-  "ALT": "płat przednio-boczny uda (ang. anterolateral thigh)",
-  "Er:YAG": "laser erbowo-itrowo-aluminiowy",
-  "QS": "tryb Q-switched (bardzo krótkie impulsy)"
+  "GAS": "operacja afirmująca płeć (ang. gender affirming surgery)"
  }
 }

@@ -426,21 +426,5 @@
    "front": "Ryfaksymina w biegunce – kiedy?",
    "back": "Podejrzenie bakterii nieinwazyjnych (np. ETEC) bez krwi w stolcu; 200 mg 3× na dobę przez 3 dni."
   }
- ],
- "gloss": {
-  "STEC": "_E. coli_ wytwarzające toksynę Shiga (ang. Shiga toxin-producing E. coli); dawniej EHEC; ryzyko zespołu hemolityczno-mocznicowego.",
-  "ETEC": "Enterotoksyczne _E. coli_ – najczęstsza przyczyna biegunki podróżnych.",
-  "EIEC": "Enteroinwazyjne _E. coli_ – biegunka krwista, podobna do czerwonki.",
-  "EHEC": "Enterokrwotoczne _E. coli_ – praktycznie to samo co STEC.",
-  "EPEC": "Enteropatogenne _E. coli_.",
-  "EAEC": "Enteroagregacyjne _E. coli_.",
-  "KCDC": "Koreańskie Centrum Kontroli i Zapobiegania Chorobom (ang. Korea Centers for Disease Control and Prevention).",
-  "KQ": "Pytanie kluczowe (ang. key question) wytycznych.",
-  "PICO": "Schemat pytania klinicznego: populacja, interwencja, porównanie, wynik (ang. outcome).",
-  "PCR": "Reakcja łańcuchowa polimerazy – wykrywanie DNA drobnoustroju.",
-  "TMP/SMX": "Trimetoprim-sulfametoksazol (kotrimoksazol).",
-  "CMV": "Cytomegalowirus.",
-  "AIDS": "Zespół nabytego niedoboru odporności.",
-  "HUS": "Zespół hemolityczno-mocznicowy: niedokrwistość hemolityczna, małopłytkowość, ostre uszkodzenie nerek."
- }
+ ]
 }

@@ -628,14 +628,6 @@
   }
  ],
  "gloss": {
-  "FGSI": "Fournier’s Gangrene Severity Index – wskaźnik ciężkości zgorzeli Fourniera (9 parametrów); > 9 – duże ryzyko zgonu.",
-  "FG": "Zgorzel Fourniera (ang. Fournier’s gangrene).",
-  "NSTI": "Martwicze zakażenie tkanek miękkich.",
-  "GAS": "Paciorkowce grupy A (S. pyogenes).",
-  "CDC": "Centers for Disease Control and Prevention – tu klasyfikacja czystości rany (klasy 1–4).",
-  "NPWT": "Leczenie ran podciśnieniem.",
-  "SSTI": "Zakażenia skóry i tkanek miękkich.",
-  "SSI": "Zakażenie miejsca operowanego.",
-  "MODS": "Zespół niewydolności wielonarządowej."
+  "GAS": "Paciorkowce grupy A (S. pyogenes)."
  }
 }

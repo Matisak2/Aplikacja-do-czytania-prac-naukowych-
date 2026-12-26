@@ -618,17 +618,5 @@
    "front": "Szigeloza u dziecka – leczenie",
    "back": "Azytromycyna 12 mg/kg w 1. dniu, potem 6 mg/kg przez 4 dni; lub ceftriakson 50–100 mg/kg i.v./i.m. przez 2–5 dni."
   }
- ],
- "gloss": {
-  "AGE": "Ostry nieżyt żołądkowo-jelitowy (ang. acute gastroenteritis).",
-  "ORS": "Doustny płyn nawadniający (ang. oral rehydration solution).",
-  "CDS": "Kliniczna Skala Odwodnienia (ang. Clinical Dehydration Scale) – 0–8 pkt.",
-  "ESPGHAN": "Europejskie Towarzystwo Gastroenterologii, Hepatologii i Żywienia Dzieci.",
-  "ESPID": "Europejskie Towarzystwo Pediatrycznych Chorób Zakaźnych.",
-  "FISPGHAN": "Federacja Międzynarodowych Towarzystw Gastroenterologii, Hepatologii i Żywienia Dzieci.",
-  "CFU": "Jednostki tworzące kolonie (ang. colony-forming units) – miara liczby żywych drobnoustrojów.",
-  "TMP/SMX": "Trimetoprim-sulfametoksazol (kotrimoksazol).",
-  "UNICEF": "Fundusz Narodów Zjednoczonych na rzecz Dzieci.",
-  "WHO": "Światowa Organizacja Zdrowia."
- }
+ ]
 }

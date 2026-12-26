@@ -142,16 +142,6 @@
       "back": "U chorych z wcześniejszymi działaniami niepożądanymi i ze słabą czynnością nerek – decyzja wspólna z pacjentem."
     }
   ],
-  "gloss": {
-    "RAA": "układ renina–angiotensyna–aldosteron (leki: IKA, sartany, aliskiren)",
-    "REML": "metoda ograniczonej największej wiarygodności (ang. restricted maximum likelihood)",
-    "IQR": "rozstęp międzykwartylowy",
-    "PROSPERO": "międzynarodowy rejestr protokołów przeglądów systematycznych",
-    "PRISMA": "standard raportowania przeglądów systematycznych",
-    "KDIGO": "Kidney Disease: Improving Global Outcomes – międzynarodowe wytyczne nefrologiczne",
-    "ChSN": "choroba sercowo-naczyniowa",
-    "NYHA": "klasyfikacja niewydolności serca New York Heart Association"
-  },
   "blocks": [
     {
       "t": "h",

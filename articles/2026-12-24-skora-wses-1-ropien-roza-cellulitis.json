@@ -926,21 +926,6 @@
   }
  ],
  "gloss": {
-  "NSTI": "Martwicze zakażenie tkanek miękkich (ang. necrotizing soft-tissue infection).",
-  "ABSSSI": "Ostre bakteryjne zakażenie skóry i jej struktur (definicja FDA, zmiana ≥ 75 cm²).",
-  "CA-MRSA": "MRSA pozaszpitalny (ang. community-acquired).",
-  "HA-MRSA": "MRSA szpitalny (ang. hospital-associated).",
-  "PVL": "Leukocydyna Pantona-Valentine’a – cytotoksyna gronkowca.",
-  "GAS": "Paciorkowce grupy A (S. pyogenes).",
-  "VISA": "S. aureus średniowrażliwy na wankomycynę.",
-  "hVISA": "Heterogenny VISA – subpopulacja oporna przy MIC w zakresie wrażliwości.",
-  "VRSA": "S. aureus oporny na wankomycynę.",
-  "MIC": "Minimalne stężenie hamujące antybiotyku.",
-  "SSI": "Zakażenie miejsca operowanego (ang. surgical site infection).",
-  "TMP-SMX": "Trimetoprim z sulfametoksazolem (kotrimoksazol).",
-  "GAIS": "Global Alliance for Infections in Surgery.",
-  "WSIS": "World Surgical Infection Society.",
-  "PBP-2a": "Zmienione białko wiążące penicylinę – przyczyna oporności na metycylinę (gen mecA).",
-  "AAST": "American Association for the Surgery of Trauma."
+  "GAS": "Paciorkowce grupy A (S. pyogenes)."
  }
 }

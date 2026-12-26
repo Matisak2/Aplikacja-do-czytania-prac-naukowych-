@@ -1194,18 +1194,6 @@
   }
  ],
  "gloss": {
-  "MDR-TB": "gruźlica wielolekooporna (izoniazyd + ryfampicyna)",
-  "XDR-TB": "gruźlica o rozszerzonej lekooporności",
-  "pre-XDR-TB": "gruźlica oporna na ryfampicynę i fluorochinolon",
-  "RR-TB": "gruźlica oporna na ryfampicynę",
-  "Hr-TB": "gruźlica oporna na izoniazyd",
-  "HRZE": "izoniazyd, ryfampicyna, pirazynamid, etambutol",
-  "BPaL": "bedakilina, pretomanid, linezolid",
-  "BPaLM": "bedakilina, pretomanid, linezolid, moksyfloksacyna",
-  "DprE1": "enzym syntezy ściany komórkowej prątka (cel nowych leków)",
-  "mTOR": "ssaczy cel rapamycyny (kinaza regulująca autofagię)",
-  "NNRTI": "nienukleozydowe inhibitory odwrotnej transkryptazy",
-  "PAS": "kwas p-aminosalicylowy",
-  "FEV₁": "natężona objętość wydechowa pierwszosekundowa"
+  "PAS": "kwas p-aminosalicylowy"
  }
 }

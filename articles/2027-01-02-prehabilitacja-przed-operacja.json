@@ -765,16 +765,5 @@
    "front": "Prehabilitacja poznawcza",
    "back": "Trening mózgu na komputerze lub tablecie (5 razy w tygodniu, ≥ 150 min/tydzień). Majaczenie pooperacyjne u starszych: 15–53%. W kardiochirurgii (n = 208) majaczenie OR 0,43; problem – przestrzeganie tylko 9–40%."
   }
- ],
- "gloss": {
-  "IMT": "trening mięśni wdechowych",
-  "HIIT": "trening interwałowy o wysokiej intensywności",
-  "MIP": "maksymalne ciśnienie wdechowe",
-  "1RM": "ciężar maksymalny na jedno powtórzenie",
-  "RPE": "ocena odczuwanego wysiłku (skala Borga)",
-  "SF-36": "kwestionariusz jakości życia związanej ze zdrowiem",
-  "CrI": "przedział wiarygodności (statystyka bayesowska)",
-  "RE-AIM": "ramy wdrażania: zasięg, skuteczność, przyjęcie, wdrożenie, utrzymanie",
-  "ESPEN": "Europejskie Towarzystwo Żywienia Klinicznego i Metabolizmu"
- }
+ ]
 }

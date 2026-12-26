@@ -424,18 +424,7 @@
   }
  ],
  "gloss": {
-  "BAT": "Heptawalentna (A–G) końska antytoksyna botulinowa (ang. botulism antitoxin heptavalent) – w USA z rezerw CDC.",
-  "BoNT": "Neurotoksyna botulinowa (ang. botulinum neurotoxin).",
-  "EMG": "Elektromiografia.",
-  "RNS": "Powtarzana stymulacja nerwu – próba męczliwości (ang. repetitive nerve stimulation).",
   "NCS": "Badanie przewodnictwa nerwowego (ang. nerve conduction study).",
-  "MIPLD50": "Dawka toksyny zabijająca 50% myszy po podaniu dootrzewnowym – jednostka siły toksyny botulinowej.",
-  "EtCO2": "Końcowowydechowe stężenie dwutlenku węgla (kapnometria).",
-  "FVC": "Natężona pojemność życiowa (ang. forced vital capacity).",
-  "NMBA": "Leki blokujące przewodnictwo nerwowo-mięśniowe (zwiotczające; ang. neuromuscular blocking agents).",
-  "GBS": "Zespół Guillaina-Barrégo (ang. Guillain-Barré syndrome).",
-  "BabyBIG": "Ludzka immunoglobulina botulinowa anty-A/anty-B do leczenia botulizmu niemowlęcego.",
-  "ZŻG": "Zakrzepica żył głębokich.",
-  "GIS": "Główny Inspektorat Sanitarny."
+  "GBS": "Zespół Guillaina-Barrégo (ang. Guillain-Barré syndrome)."
  }
 }

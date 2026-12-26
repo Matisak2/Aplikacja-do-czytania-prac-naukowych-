@@ -382,11 +382,6 @@
   ],
   "gloss": {
     "AAS": "Adult Appendicitis Score – skala ryzyka OZWR u dorosłych (≥ 16 pkt – duże, 11–15 – pośrednie, < 11 – małe).",
-    "QoE": "Jakość danych naukowych w systemie GRADE (wysoka, umiarkowana, niska, bardzo niska).",
-    "SoR": "Siła zalecenia w systemie GRADE (silna lub słaba).",
-    "APPAC": "Fińskie badania z randomizacją: antybiotyki vs appendektomia w niepowikłanym OZWR (APPAC, APPAC II, APPAC III).",
-    "NSQIP": "Amerykański rejestr jakości chirurgii (National Surgical Quality Improvement Program).",
-    "SSI": "Zakażenie miejsca operowanego (ang. surgical site infection).",
     "ASA": "Klasyfikacja stanu ogólnego chorego przed znieczuleniem (American Society of Anesthesiologists), I–VI."
   }
 }

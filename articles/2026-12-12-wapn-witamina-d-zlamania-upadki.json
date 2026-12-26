@@ -788,13 +788,5 @@
       "front": "Działania niepożądane suplementów wapnia?",
       "back": "Zaparcia, wzdęcia, ból brzucha, kurcze; kamica nerkowa (WHI +0,05%); możliwy wzrost ryzyka zawału (dane niespójne)."
     }
-  ],
-  "gloss": {
-    "NNT": "liczba chorych, których trzeba leczyć, by u jednego zapobiec zdarzeniu",
-    "IRR": "iloraz częstości zdarzeń (ang. incidence rate ratio)",
-    "GRADE": "system oceny pewności danych naukowych",
-    "RoB 2": "narzędzie Cochrane do oceny ryzyka błędu w badaniach z randomizacją",
-    "PRISMA": "standard raportowania przeglądów systematycznych",
-    "WHI": "Women’s Health Initiative – duże badanie u kobiet po menopauzie"
-  }
+  ]
 }

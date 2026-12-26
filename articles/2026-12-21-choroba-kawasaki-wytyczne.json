@@ -1507,18 +1507,6 @@
   }
  ],
  "gloss": {
-  "KD": "choroba Kawasaki (ang. Kawasaki disease)",
-  "CAA": "tętniaki tętnic wieńcowych (ang. coronary artery aneurysms)",
-  "IVIG": "dożylne immunoglobuliny (ang. intravenous immunoglobulin)",
-  "ASA": "kwas acetylosalicylowy (aspiryna)",
-  "DSCT": "dwuźródłowa tomografia komputerowa (ang. dual-source CT)",
-  "RONS": "reaktywne formy tlenu i azotu",
-  "VAERS": "amerykański system zgłaszania niepożądanych zdarzeń poszczepiennych",
-  "MMRV": "szczepionka przeciw odrze, śwince, różyczce i ospie wietrznej",
-  "MAS": "zespół aktywacji makrofagów",
-  "AHA": "American Heart Association – Amerykańskie Towarzystwo Kardiologiczne",
-  "ACIP": "amerykański Komitet Doradczy ds. Szczepień (Advisory Committee on Immunization Practices)",
-  "LAIV": "żywa atenuowana szczepionka przeciw grypie (donosowa)",
-  "MIS-C": "wieloukładowy zespół zapalny u dzieci związany z COVID-19"
+  "ASA": "kwas acetylosalicylowy (aspiryna)"
  }
 }

@@ -581,19 +581,5 @@
    "front": "Kogo wykluczało CAPE COD?",
    "back": "Chorych ze wstrząsem septycznym i z grypą (oraz m.in. z immunosupresją)."
   }
- ],
- "gloss": {
-  "CAP": "pozaszpitalne zapalenie płuc (ang. community-acquired pneumonia)",
-  "ARDS": "zespół ostrej niewydolności oddechowej (ang. acute respiratory distress syndrome)",
-  "PSI": "Pneumonia Severity Index – skala ciężkości zapalenia płuc (klasy I–V)",
-  "HFNC": "tlenoterapia donosowa o wysokim przepływie (ang. high-flow nasal cannula)",
-  "ATS": "American Thoracic Society – Amerykańskie Towarzystwo Chorób Klatki Piersiowej",
-  "BTS": "British Thoracic Society – Brytyjskie Towarzystwo Chorób Klatki Piersiowej",
-  "I²": "wskaźnik niejednorodności wyników badań w metaanalizie (0–100%)",
-  "PRISMA": "standard raportowania przeglądów systematycznych i metaanaliz",
-  "PROSPERO": "międzynarodowy rejestr protokołów przeglądów systematycznych",
-  "CAPE COD": "badanie z randomizacją hydrokortyzonu w ciężkim CAP (Dequin i wsp., NEJM 2023)",
-  "ERS": "European Respiratory Society – Europejskie Towarzystwo Oddechowe",
-  "ESICM": "European Society of Intensive Care Medicine"
- }
+ ]
 }

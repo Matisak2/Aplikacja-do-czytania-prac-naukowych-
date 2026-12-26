@@ -149,26 +149,7 @@
     }
   ],
   "gloss": {
-    "HRS": "zespół wątrobowo-nerkowy (ang. hepatorenal syndrome)",
-    "HRS-AKI": "zespół wątrobowo-nerkowy z ostrym uszkodzeniem nerek (dawny HRS typu 1)",
-    "HRS-NAKI": "zespół wątrobowo-nerkowy bez ostrego uszkodzenia nerek (dawny HRS typu 2): HRS-AKD i HRS-CKD",
-    "ICA": "International Club of Ascites – międzynarodowe towarzystwo zajmujące się wodobrzuszem",
-    "ATN": "ostra martwica cewek nerkowych (ang. acute tubular necrosis)",
-    "ACLF": "ostra niewydolność wątroby nałożona na przewlekłą (ang. acute-on-chronic liver failure)",
-    "SBZO": "samoistne bakteryjne zapalenie otrzewnej",
-    "FeNa": "frakcyjne wydalanie sodu",
-    "FeUrea": "frakcyjne wydalanie mocznika",
-    "NGAL": "lipokalina związana z żelatynazą neutrofilów – biomarker uszkodzenia cewek",
-    "KIM-1": "cząsteczka uszkodzenia nerek 1 – biomarker uszkodzenia cewki proksymalnej",
-    "TIPS": "przezszyjne wewnątrzwątrobowe zespolenie wrotno-systemowe",
-    "SLK": "jednoczasowe przeszczepienie wątroby i nerki",
-    "RRT": "leczenie nerkozastępcze",
-    "AASLD": "American Association for the Study of Liver Diseases",
-    "EASL": "European Association for the Study of the Liver",
-    "AVP": "wazopresyna argininowa",
-    "sCr": "stężenie kreatyniny w surowicy",
-    "NSBB": "nieselektywne beta-adrenolityki (np. propranolol, karwedilol)",
-    "MAP": "średnie ciśnienie tętnicze"
+    "ICA": "International Club of Ascites – międzynarodowe towarzystwo zajmujące się wodobrzuszem"
   },
   "blocks": [
     {

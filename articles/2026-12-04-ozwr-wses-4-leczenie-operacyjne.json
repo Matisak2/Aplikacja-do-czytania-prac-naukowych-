@@ -487,17 +487,6 @@
   ],
   "gloss": {
     "AAS": "Adult Appendicitis Score – skala ryzyka OZWR u dorosłych (≥ 16 pkt – duże, 11–15 – pośrednie, < 11 – małe).",
-    "QoE": "Jakość danych naukowych w systemie GRADE (wysoka, umiarkowana, niska, bardzo niska).",
-    "SoR": "Siła zalecenia w systemie GRADE (silna lub słaba).",
-    "IAA": "Ropień wewnątrzbrzuszny (ang. intra-abdominal abscess).",
-    "SSI": "Zakażenie miejsca operowanego (ang. surgical site infection).",
-    "SILA": "Appendektomia laparoskopowa z pojedynczego cięcia (ang. single-incision laparoscopic appendectomy).",
-    "CLA": "Klasyczna appendektomia laparoskopowa z trzech portów (ang. conventional laparoscopic appendectomy).",
-    "TULAA": "Przezpępkowa appendektomia wspomagana laparoskopowo – wyrostek wyciągany przez pępek i usuwany na zewnątrz.",
-    "ERAS": "Protokół szybkiego powrotu do zdrowia po operacji (ang. enhanced recovery after surgery).",
-    "WMD": "Ważona różnica średnich (ang. weighted mean difference).",
-    "HOL": "Klipsy polimerowe Hem-o-lok.",
-    "NSQIP": "Amerykański rejestr jakości chirurgii (National Surgical Quality Improvement Program).",
     "ASA": "Klasyfikacja stanu ogólnego chorego przed znieczuleniem (American Society of Anesthesiologists), I–VI."
   }
 }

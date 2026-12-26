@@ -506,19 +506,6 @@
     }
   ],
   "gloss": {
-    "AAS": "Adult Appendicitis Score – skala ryzyka OZWR u dorosłych (≥ 16 pkt – duże, 11–15 – pośrednie, < 11 – małe).",
-    "QoE": "Jakość danych naukowych w systemie GRADE (wysoka, umiarkowana, niska, bardzo niska).",
-    "SoR": "Siła zalecenia w systemie GRADE (silna lub słaba).",
-    "IAA": "Ropień wewnątrzbrzuszny (ang. intra-abdominal abscess).",
-    "SSI": "Zakażenie miejsca operowanego (ang. surgical site infection).",
-    "AAST": "American Association for the Surgery of Trauma – także skale ciężkości chorób w chirurgii ratunkowej (I–V).",
-    "EGS": "Chirurgia ogólna w trybie nagłym (ang. emergency general surgery).",
-    "LAPP": "Skala Laparoscopic APPendicitis – 6 kryteriów oceny wyrostka w laparoskopii.",
-    "SAGS": "Sunshine Appendicitis Grading System – skala ciężkości OZWR.",
-    "PICC": "Cewnik centralny wprowadzany z żyły obwodowej.",
-    "SAGES": "Society of American Gastrointestinal and Endoscopic Surgeons.",
-    "EAES": "European Association of Endoscopic Surgery.",
-    "NIS": "National Inpatient Sample – amerykańska baza hospitalizacji.",
-    "STOP-IT": "RCT: krótka (ok. 4 dni) vs dłuższa antybiotykoterapia w zakażeniach wewnątrzbrzusznych."
+    "AAS": "Adult Appendicitis Score – skala ryzyka OZWR u dorosłych (≥ 16 pkt – duże, 11–15 – pośrednie, < 11 – małe)."
   }
 }

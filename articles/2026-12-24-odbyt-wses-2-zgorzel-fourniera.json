@@ -383,15 +383,5 @@
    "front": "Co zrobić z antybiotykiem po posiewach w zgorzeli Fourniera?",
    "back": "Deeskalacja wg poprawy klinicznej, wyhodowanych patogenów i szybkich testów (1B). Materiał na posiew – przy pierwszej operacji (1B)."
   }
- ],
- "gloss": {
-  "LRINEC": "Laboratory Risk Indicator for Necrotising Fasciitis – skala laboratoryjna martwiczego zapalenia powięzi (CRP, leukocyty, Hb, Na, kreatynina, glukoza).",
-  "FGSI": "Fournier’s Gangrene Severity Index – wskaźnik ciężkości zgorzeli Fourniera (9 parametrów); > 9 ≈ 75% ryzyko zgonu.",
-  "UFGSI": "Uludag FGSI – FGSI uzupełniony o wiek i rozległość choroby.",
-  "SFGSI": "Uproszczony FGSI (ang. simplified) – tylko kreatynina, hematokryt i potas.",
-  "SIARI": "Skala martwiczego zakażenia: umiejscowienie (Site), immunosupresja, wiek (Age), nerki (Renal), markery zapalne (Inflammation).",
-  "NPWT": "Leczenie ran podciśnieniem (ang. negative pressure wound therapy).",
-  "SIS-E": "Surgical Infection Society Europe – europejskie towarzystwo zakażeń chirurgicznych.",
-  "SOFA": "Skala niewydolności narządów (Sequential Organ Failure Assessment)."
- }
+ ]
 }

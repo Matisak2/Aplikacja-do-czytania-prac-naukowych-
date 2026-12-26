@@ -1061,13 +1061,6 @@
   }
  ],
  "gloss": {
-  "ASA": "American Society of Anesthesiologists – skala stanu fizycznego chorego przed znieczuleniem (1–6).",
-  "MME": "ekwiwalent morfiny w miligramach (ang. morphine milligram equivalents) – przelicznik dawek opioidów",
-  "OSAS": "zespół obturacyjnego bezdechu sennego (ang. obstructive sleep apnoea syndrome)",
-  "FRC": "czynnościowa pojemność zalegająca (ang. functional residual capacity)",
-  "PEEP": "dodatnie ciśnienie końcowowydechowe (ang. positive end-expiratory pressure)",
-  "BIS": "indeks bispektralny – monitorowanie głębokości znieczulenia na podstawie EEG (zakres 0–100, 40–60 = znieczulenie ogólne)",
-  "MD": "różnica średnich (ang. mean difference)",
-  "RD": "różnica ryzyka (ang. risk difference)"
+  "ASA": "American Society of Anesthesiologists – skala stanu fizycznego chorego przed znieczuleniem (1–6)."
  }
 }

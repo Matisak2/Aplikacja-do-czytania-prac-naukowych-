@@ -1211,20 +1211,6 @@
   }
  ],
  "gloss": {
-  "AnA": "łysienie androgenowe (ang. androgenetic alopecia)",
-  "MPAnA": "łysienie androgenowe typu męskiego",
-  "FPAnA": "łysienie androgenowe typu żeńskiego",
-  "FPHL": "łysienie typu żeńskiego (ang. female pattern hair loss)",
-  "MPHL": "łysienie typu męskiego (ang. male pattern hair loss)",
-  "TE": "łysienie telogenowe (ang. telogen effluvium)",
-  "AA": "łysienie plackowate (ang. alopecia areata) (w artykułach chirurgicznych AA to ostre zapalenie wyrostka)",
-  "DHT": "dihydrotestosteron",
-  "PRP": "osocze bogatopłytkowe (ang. platelet rich plasma)",
-  "RPR": "nieswoisty test kiłowy (ang. rapid plasma reagin)",
-  "OAPT": "profil kwasów organicznych w moczu (ang. organic acid profile testing)",
-  "HIF": "czynnik indukowany hipoksją",
-  "VDR": "receptor witaminy D",
-  "PSQI": "wskaźnik jakości snu Pittsburgh",
-  "SMD": "standaryzowana różnica średnich"
+  "AA": "łysienie plackowate (ang. alopecia areata) (w artykułach chirurgicznych AA to ostre zapalenie wyrostka)"
  }
 }

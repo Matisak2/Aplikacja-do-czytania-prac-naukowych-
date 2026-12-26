@@ -825,16 +825,5 @@
    "front": "Skala zrostów Zühlkego – stopień 4",
    "back": "Uwolnienie tylko preparowaniem ostrym, narządy silnie zrośnięte, uszkodzenie narządów trudne do uniknięcia."
   }
- ],
- "gloss": {
-  "ASBO": "niedrożność jelita cienkiego na tle zrostów (ang. adhesive small bowel obstruction)",
-  "SBO": "niedrożność jelita cienkiego (ang. small bowel obstruction)",
-  "BUN": "azot mocznika we krwi (ang. blood urea nitrogen)",
-  "PAI": "otrzewnowy wskaźnik zrostów (ang. peritoneal adhesion index)",
-  "AFS": "skala zrostów American Fertility Society (ginekologia)",
-  "NELA": "brytyjski krajowy audyt pilnych laparotomii (National Emergency Laparotomy Audit)",
-  "CEBM": "Centre for Evidence-Based Medicine (Oksford) – klasyfikacja poziomów dowodów",
-  "AUC": "pole pod krzywą ROC (ang. area under the curve) – miara trafności testu",
-  "MeSH": "słownik haseł przedmiotowych bazy MEDLINE/PubMed"
- }
+ ]
 }

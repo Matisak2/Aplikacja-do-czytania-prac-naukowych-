@@ -690,16 +690,6 @@
     }
   ],
   "gloss": {
-    "AIRS": "Appendicitis Inflammatory Response Score (to samo co skala AIR).",
-    "AAS": "Adult Appendicitis Score – skala ryzyka OZWR u dorosłych.",
-    "NAR": "Odsetek negatywnych appendektomii (ang. negative appendectomy rate) – usunięty wyrostek bez zapalenia.",
-    "NSAP": "Niecharakterystyczny ból brzucha (ang. non-specific abdominal pain).",
-    "SAS": "Scoring systems for Appendicitis Severity – skale ciężkości OZWR (Atema i wsp.).",
-    "APSI": "APpendicitis Severity Index – skala ciężkości OZWR oparta na TK (Avanesov i wsp.).",
-    "RIFT": "Brytyjskie badanie kohortowe chorych z bólem w prawym dole biodrowym.",
-    "CODA": "Amerykańskie RCT: antybiotyki vs appendektomia w OZWR (Comparison of Outcomes of antibiotic Drugs and Appendectomy).",
-    "APPAC": "Fińskie RCT: antybiotyki vs appendektomia w niepowikłanym OZWR.",
-    "HASTE": "Szybka sekwencja MR (half-Fourier single-shot turbo spin-echo).",
-    "SNAPSHOT": "Prospektywne krajowe audyty leczenia OZWR (Holandia, Wielka Brytania)."
+    "AAS": "Adult Appendicitis Score – skala ryzyka OZWR u dorosłych."
   }
 }

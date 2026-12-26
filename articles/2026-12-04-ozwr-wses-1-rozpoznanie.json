@@ -587,16 +587,6 @@
     }
   ],
   "gloss": {
-    "AAS": "Adult Appendicitis Score – skala ryzyka OZWR u dorosłych (≥ 16 pkt – duże, 11–15 – pośrednie, < 11 – małe).",
-    "QoE": "Jakość danych naukowych w systemie GRADE (wysoka, umiarkowana, niska, bardzo niska).",
-    "SoR": "Siła zalecenia w systemie GRADE (silna lub słaba).",
-    "RIPASA": "Skala Raja Isteri Pengiran Anak Saleha Appendicitis – skala ryzyka OZWR opracowana w Azji.",
-    "PALabS": "Pediatric Appendicitis Laboratory Score – skala z objawami, leukocytami, neutrofilami, CRP i kalprotektyną.",
-    "APPY1": "Zestaw biomarkerów: leukocyty, CRP i białko mieloidalne 8/14 (MRP 8/14).",
-    "APPE": "Appendicitis-PEdiatric score – skala ryzyka OZWR u dzieci.",
-    "IMA": "Albumina modyfikowana niedokrwieniem (ang. ischemia-modified albumin).",
-    "AuB": "Moczowy biomarker zapalenia wyrostka – bogata w leucynę α2-glikoproteina.",
-    "LRG": "Bogata w leucynę α2-glikoproteina (ang. leucine-rich α2-glycoprotein).",
-    "PICO": "Schemat pytania badawczego: populacja, interwencja, porównanie, wynik."
+    "AAS": "Adult Appendicitis Score – skala ryzyka OZWR u dorosłych (≥ 16 pkt – duże, 11–15 – pośrednie, < 11 – małe)."
   }
 }

@@ -639,13 +639,5 @@
    "front": "Dlaczego pewność wyników metaanalizy była mała?",
    "back": "Większość efektów tylko z dowodów pośrednich, małe badania z dużym ryzykiem błędu, brakujące dane (imputacja), niespójność sieci (np. ibuprofen i paracetamol vs placebo), brak odporności na analizy wrażliwości."
   }
- ],
- "gloss": {
-  "MD": "różnica średnich (ang. mean difference)",
-  "SR": "postać o przedłużonym uwalnianiu (ang. sustained release)",
-  "CINeMA": "metoda oceny pewności wyników metaanalizy sieciowej (ang. Confidence in Network Meta-Analysis)",
-  "RoB 2": "narzędzie Cochrane do oceny ryzyka błędu w badaniach randomizowanych",
-  "NMA": "metaanaliza sieciowa (ang. network meta-analysis)",
-  "SUCRA": "pole pod skumulowaną krzywą rankingu (ang. surface under the cumulative ranking curve)"
- }
+ ]
 }

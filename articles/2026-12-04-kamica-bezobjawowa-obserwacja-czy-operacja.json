@@ -640,12 +640,6 @@
     "Pogrubiała, nieregularna ściana pęcherzyka, rosnący polip lub polip > 1 cm – podejrzenie nowotworu, wskazanie do cholecystektomii.",
     "Po operacji bariatrycznej kamica jest częsta (do 53%); chorego trzeba uprzedzić o objawach."
   ],
-  "gloss": {
-    "AC": "Bezobjawowa kamica pęcherzyka (ang. asymptomatic cholelithiasis).",
-    "PRISMA": "Standard raportowania przeglądów systematycznych i metaanaliz (ang. Preferred Reporting Items for Systematic Reviews and Meta-Analyses).",
-    "PICOS": "Uczestnicy, interwencje, porównania, wyniki, typ badania – schemat pytania badawczego.",
-    "QALY": "Lata życia skorygowane o jakość (ang. quality-adjusted life years)."
-  },
   "quiz": [
     {
       "q": "Jakie jest roczne ryzyko pojawienia się objawów lub powikłań w bezobjawowej kamicy pęcherzyka wg przeglądu?",

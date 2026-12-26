@@ -424,14 +424,5 @@
    "front": "Zakażenia pozajelitowe _B. cereus_",
    "back": "Zakażenia ran (pooperacyjnych), posocznica, zapalenie opon, płuc, wsierdzia i zapalenie wnętrza gałki ocznej po urazie (utrata wzroku < 48 h); grupy ryzyka: noworodki, osoby starsze, immunosupresja."
   }
- ],
- "gloss": {
-  "Hbl": "Hemolizyna BL – trójskładnikowa enterotoksyna _B. cereus_ tworząca pory w błonie komórkowej.",
-  "Nhe": "Enterotoksyna niehemolityczna (ang. non-hemolytic enterotoxin) – trójskładnikowa enterotoksyna _B. cereus_; mimo nazwy bywa hemolityczna.",
-  "CytK": "Cytotoksyna K – jednobiałkowa enterotoksyna _B. cereus_ tworząca pory typu β-baryłki.",
-  "jtk": "Jednostka tworząca kolonię (ang. colony forming unit, cfu) – miara liczby żywych bakterii.",
-  "NLRP3": "Inflamasom NLRP3 – kompleks białkowy komórek odporności, którego pobudzenie prowadzi do wydzielania IL-1β i IL-18 oraz piroptozy.",
-  "NRPS": "Nierybosomalna syntetaza peptydowa – układ enzymów składający peptydy poza rybosomem (tu: syntetaza cereulidu).",
-  "MALDI-ToF MS": "Spektrometria mas z jonizacją laserową wspomaganą matrycą – szybka identyfikacja drobnoustrojów i białek."
- }
+ ]
 }

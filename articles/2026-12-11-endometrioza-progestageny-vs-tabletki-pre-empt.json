@@ -699,13 +699,5 @@
       "front": "EHP-30 – co to?",
       "back": "Endometriosis Health Profile-30: swoisty kwestionariusz jakości życia w endometriozie; domena bólu 0 (najlepiej) – 100 (najgorzej)."
     }
-  ],
-  "gloss": {
-    "LAP": "długo działający progestagen (ang. long acting progestogen)",
-    "COCP": "złożona doustna tabletka antykoncepcyjna",
-    "DMPA": "octan medroksyprogesteronu w postaci depot",
-    "LNG-IUS": "system wewnątrzmaciczny uwalniający lewonorgestrel",
-    "EHP-30": "Endometriosis Health Profile-30 – kwestionariusz jakości życia w endometriozie",
-    "ASRM": "American Society for Reproductive Medicine"
-  }
+  ]
 }

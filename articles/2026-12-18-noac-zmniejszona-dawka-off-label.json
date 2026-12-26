@@ -142,20 +142,6 @@
       "back": "Chorzy dostają leczenie (np. mniejszą dawkę) z powodu cech, które same wpływają na rokowanie; ogranicza się je m.in. metodami skłonności (propensity score)."
     }
   ],
-  "gloss": {
-    "TIA": "przemijający napad niedokrwienny mózgu",
-    "CrCl": "klirens kreatyniny (zwykle wg Cockcrofta–Gaulta, ml/min)",
-    "VKA": "antagonista witaminy K (warfaryna, acenokumarol)",
-    "INR": "międzynarodowy współczynnik znormalizowany – kontrola leczenia VKA",
-    "GERD": "choroba refluksowa przełyku",
-    "OLRD": "zmniejszona dawka leku niezgodna z charakterystyką produktu (ang. off-label reduced dosing)",
-    "OLNRD": "niezmniejszona dawka zgodna z charakterystyką produktu (ang. on-label non-reduced dosing)",
-    "PI": "przedział predykcji – zakres efektu oczekiwany w przyszłym podobnym badaniu",
-    "NOS": "skala Newcastle–Ottawa – ocena jakości badań obserwacyjnych",
-    "EHRA": "European Heart Rhythm Association – Europejskie Stowarzyszenie Rytmu Serca",
-    "REML": "metoda ograniczonej największej wiarygodności (ang. restricted maximum likelihood)",
-    "P-gp": "glikoproteina P – białko wypompowujące leki z komórek; jej inhibitory zwiększają stężenie NOAC"
-  },
   "blocks": [
     {
       "t": "h",

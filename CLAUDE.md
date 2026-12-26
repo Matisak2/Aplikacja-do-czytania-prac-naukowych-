@@ -20,7 +20,10 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
   ❌ błędne odpowiedzi z quizów wracają jako `quiz#<artykuł>#<nr pytania>`), `merge.js` (łączenie dwóch kopii danych – chmura i plik kopii),
   `#/eksport` (notatki/zakreślenia do PDF i pliku .md, kopia zapasowa .json do zapisania i wczytania), wyszukiwarka w archiwum szuka też
   w całych tekstach (`articles/search.json`, budowany razem z indeksem; tak samo `articles/study.json` – quizy i podsumowania),
-  `glossary.js` (📖 słowniczek skrótów – `GLOSS`, w artykule podkreślone kropkami, ekran `#/slowniczek`),
+  `glossary.js` (📖 słowniczek skrótów – `GLOSS` (572 hasła), w artykule podkreślone kropkami, ekran `#/slowniczek`;
+  **jeden skrót = jedno wyjaśnienie** – robot w `tests/articles.mjs` tego pilnuje. Skróty naprawdę wieloznaczne są w `AMBIG`
+  (`AA`, `AAS`, `ACC`, `AF`, `ASA`, `GAS`, `GBS`, `ICA`, `NCS`, `PAS`): ich hasło w `GLOSS` wymienia **wszystkie** znaczenia,
+  bo artykuł, który skrótu sam nie definiuje, bierze opis stamtąd – i nie wolno pokazać w nim nieprawdy),
   `marks.js` (🖍️ zakreślacz: zaznaczenie → zakreślenie / do notatek / własna fiszka; `store.hl`),
   ocena artykułu 👍/👎 + „za łatwy / w sam raz / za trudny” (`store.rate`), 📊 podsumowanie tygodnia `#/tydzien` (`progress.weekStats`),
   🎯 Tryb LEK `#/lek[/<dziedzina>]` (losowe pytania z `articles/study.json`, `store.lek`, `store.lekStat`), ⚡ szybka powtórka `#/szybko`
@@ -87,7 +90,9 @@ Rozdziały poza dziennym czasem: blok `{t:'more', title, sum, min, blocks:[…]}
 (wszystkie liczby i wnioski rozdziału, akapity rozdziela `\n\n`), `blocks` – pełne tłumaczenie rozdziału (rozwijane przyciskiem); wtedy też `minutesFull`
 (cała praca), a `minutes` = główny tekst + omówienia.
 Wyjątek: **dokument urzędowy** (np. PSO – Komunikat GIS; bez ochrony prawa autorskiego, art. 4 pr. aut.): `license.name` zaczyna się od „Dokument urzędowy”, `license.url` i `source.url` = link do PDF (zamiast DOI/PMID); komentarze spoza dokumentu oznaczone „💬 Komentarz”.
-Opcjonalnie `extra` (id pakietu z `articles/packs.json` – artykuł dodatkowy, data = dzień dodania; robot sprawdza, że jest w pakiecie). Opcjonalnie `gloss` (`{"SKRÓT": "wyjaśnienie"}`) – skróty spoza `js/glossary.js` (nowe, częste skróty lepiej dopisać od razu do `GLOSS`).
+Opcjonalnie `extra` (id pakietu z `articles/packs.json` – artykuł dodatkowy, data = dzień dodania; robot sprawdza, że jest w pakiecie). Opcjonalnie `gloss` (`{"SKRÓT": "wyjaśnienie"}`) – **tylko** skróty spoza `js/glossary.js` albo doprecyzowanie skrótu z `AMBIG`
+w kontekście tego artykułu. Skrótu, który jest już w `GLOSS` (a nie ma go w `AMBIG`), nie wolno opisać inaczej – robot to odrzuci.
+Nowe skróty najlepiej dopisywać od razu do `GLOSS`: wtedy są rozpoznawane także w innych artykułach i widać je w 📖 Słowniczku.
 Robot `node tests/articles.mjs` sprawdza wszystko powyżej.
 
 ## 🤖 Cotygodniowy automat (etap 4) – jak przygotować artykuły

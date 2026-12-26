@@ -575,14 +575,5 @@
    "front": "Dlaczego leki przeciwzapalne mogą zapobiegać majaczeniu?",
    "back": "Neurozapalenie i uszkodzona bariera krew–mózg odgrywają rolę w majaczeniu; deksmedetomidyna, kortykosteroidy, ketamina, lidokaina i parekoksyb działają przeciwzapalnie i przeciwbólowo (oszczędzanie opioidów)."
   }
- ],
- "gloss": {
-  "CrI": "przedział wiarygodności (bayesowski odpowiednik przedziału ufności, ang. credible interval)",
-  "MDAS": "skala ciężkości majaczenia (ang. Memorial Delirium Assessment Scale)",
-  "CAM": "metoda oceny splątania (ang. Confusion Assessment Method)",
-  "CAM-ICU": "odmiana CAM dla oddziałów intensywnej terapii",
-  "DIC": "kryterium informacyjne dewiancji (ang. deviance information criterion)",
-  "NMA": "metaanaliza sieciowa (ang. network meta-analysis)",
-  "COX-2": "cyklooksygenaza 2"
- }
+ ]
 }

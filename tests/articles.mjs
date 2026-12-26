@@ -2,6 +2,7 @@
    node tests/articles.mjs   – exit code 1 and a list of problems when something is wrong. */
 import {readdirSync, readFileSync} from 'node:fs';
 import {DOMAINS, KINDS} from '../js/domains.js';
+import {GLOSS, AMBIG} from '../js/glossary.js';
 
 const dir = new URL('../articles/', import.meta.url);
 const bad = [];
@@ -117,6 +118,29 @@ try {
       err('study.json', `${id} nieaktualny – uruchom node tools/build-index.mjs`);
   }
 } catch (e) { err('index.json', 'brak lub błędny – ' + e.message); }
+
+/* 📖 słowniczek: jeden skrót = jedno wyjaśnienie. Dotknięcie skrótu w artykule, który sam go nie definiuje, bierze opis z GLOSS –
+   gdyby ten sam skrót znaczył gdzie indziej co innego, aplikacja medyczna pokazywałaby nieprawdę. Skróty naprawdę wieloznaczne
+   są wypisane w AMBIG (ich hasło w GLOSS wymienia wszystkie znaczenia) i tylko one mogą mieć w artykułach własne opisy. */
+{
+  const opisy = new Map(); /* skrót → Map(opis → [artykuły]) */
+  for (const a of all) for (const [k, v] of Object.entries(a.gloss || {})) {
+    if (!opisy.has(k)) opisy.set(k, new Map());
+    const m = opisy.get(k);
+    m.set(v, [...(m.get(v) || []), a.id]);
+  }
+  for (const [k, m] of opisy) {
+    if (AMBIG.includes(k)) continue;
+    if (m.size > 1) err('słowniczek', `„${k}” ma ${m.size} różne opisy w artykułach (${[...m.values()].flat().join(', ')}) `
+      + '– zostaw jeden albo dopisz skrót do AMBIG w js/glossary.js');
+    const v = [...m.keys()][0];
+    if (k in GLOSS && v !== GLOSS[k]) err('słowniczek', `„${k}” jest opisany inaczej w GLOSS i w artykule `
+      + `(${[...m.values()].flat().join(', ')}) – ujednolić albo dopisać do AMBIG`);
+  }
+  for (const k of AMBIG) if (!(k in GLOSS)) err('słowniczek', `„${k}” jest na liście AMBIG, ale nie ma go w GLOSS`);
+  for (const k of AMBIG) if (!/;| albo /.test(GLOSS[k] || '')) err('słowniczek', `„${k}” jest wieloznaczny, `
+    + 'więc jego hasło w GLOSS musi wymieniać wszystkie znaczenia');
+}
 
 if (bad.length) { console.log('❌ Problemy z artykułami:\n- ' + bad.join('\n- ')); process.exit(1); }
 console.log(`✅ Artykuły w porządku (${all.length}).`);

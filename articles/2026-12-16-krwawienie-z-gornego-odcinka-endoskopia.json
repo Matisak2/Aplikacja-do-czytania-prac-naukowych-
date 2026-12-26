@@ -149,20 +149,7 @@
     }
   ],
   "gloss": {
-    "UGIB": "krwawienie z górnego odcinka przewodu pokarmowego (ang. upper gastrointestinal bleeding)",
-    "GBS": "skala Glasgow-Blatchford – ocena ryzyka w krwawieniu z górnego odcinka",
-    "AIMS65": "skala ryzyka zgonu w UGIB: albumina < 3 g/dl, INR > 1,5, zaburzenia świadomości, SBP ≤ 90 mm Hg, wiek ≥ 65 lat",
-    "APC": "koagulacja plazmą argonową",
-    "OTSC": "klips zakładany z nasadki endoskopu (ang. over-the-scope clip)",
-    "TTSC": "klips zakładany przez kanał roboczy endoskopu (ang. through-the-scope clip)",
-    "BPT": "koagulacja dwubiegunowa (ang. bipolar thermal)",
-    "EBL": "endoskopowe opaskowanie (ang. endoscopic band ligation)",
-    "GAVE": "ektazja naczyń okolicy przedodźwiernikowej („żołądek arbuzowy”)",
-    "KKCz": "koncentrat krwinek czerwonych",
-    "PUD": "choroba wrzodowa (ang. peptic ulcer disease)",
-    "GIST": "nowotwór podścieliskowy przewodu pokarmowego",
-    "ESGE": "European Society of Gastrointestinal Endoscopy",
-    "ACG": "American College of Gastroenterology"
+    "GBS": "skala Glasgow-Blatchford – ocena ryzyka w krwawieniu z górnego odcinka"
   },
   "blocks": [
     {

@@ -565,13 +565,7 @@
     "Badania wyłączały m.in. ciężarne, chorych z niedoborem odporności i nieswoistym zapaleniem jelit – u nich dane o antybiotyku są bardzo skąpe."
   ],
   "gloss": {
-    "AAS": "Adult Appendicitis Score – skala ryzyka OZWR u dorosłych.",
-    "WMD": "Ważona różnica średnich (ang. weighted mean difference) w metaanalizie.",
-    "SMD": "Standaryzowana różnica średnich (ang. standardized mean difference).",
-    "NRS": "Skala numeryczna bólu (0–10).",
-    "RIF": "Prawy dół biodrowy (ang. right iliac fossa).",
-    "ASAA": "Antibiotics vs. Surgery in Acute Appendicitis – włoskie RCT.",
-    "APPAC": "APPendicitis ACuta – fińskie RCT antybiotyku i appendektomii."
+    "AAS": "Adult Appendicitis Score – skala ryzyka OZWR u dorosłych."
   },
   "quiz": [
     {

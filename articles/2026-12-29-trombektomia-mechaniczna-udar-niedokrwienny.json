@@ -989,20 +989,6 @@
   }
  ],
  "gloss": {
-  "MT": "trombektomia mechaniczna",
-  "LVO": "niedrożność dużego naczynia (ang. large vessel occlusion)",
-  "ASPECTS": "skala wczesnych zmian niedokrwiennych w TK (ang. Alberta Stroke Programme Early CT Score)",
-  "pc-ASPECTS": "ASPECTS dla krążenia tylnego",
-  "mRS": "zmodyfikowana skala Rankina",
-  "mTICI": "zmodyfikowana skala reperfuzji po leczeniu wewnątrznaczyniowym (ang. modified thrombolysis in cerebral infarction)",
-  "TICI": "skala reperfuzji po leczeniu wewnątrznaczyniowym (ang. thrombolysis in cerebral infarction)",
-  "IVT": "tromboliza dożylna (ang. intravenous thrombolysis)",
-  "CBF": "mózgowy przepływ krwi (ang. cerebral blood flow)",
-  "Tmax": "czas do maksimum krzywej kontrastu w badaniu perfuzyjnym",
-  "MeVO": "niedrożność średniego naczynia (ang. medium vessel occlusion)",
-  "ICA": "tętnica szyjna wewnętrzna (ang. internal carotid artery)",
-  "ESO": "Europejska Organizacja Udarowa (ang. European Stroke Organisation)",
-  "AHA": "Amerykańskie Towarzystwo Kardiologiczne (ang. American Heart Association)",
-  "NIHSS": "skala udarowa NIH (ang. National Institutes of Health Stroke Scale)"
+  "ICA": "tętnica szyjna wewnętrzna (ang. internal carotid artery)"
  }
 }

@@ -148,19 +148,6 @@
       "back": "Decyzja indywidualna wg czynników chorego (np. immunosupresja, utrzymujące się objawy, powikłania), a nie liczby epizodów – zasada „po 2 epizodach” jest nieaktualna."
     }
   ],
-  "gloss": {
-    "ALCD": "ostre zapalenie uchyłków lewej połowy okrężnicy",
-    "ARCD": "ostre zapalenie uchyłków prawej połowy okrężnicy",
-    "HP": "operacja Hartmanna – resekcja z zamknięciem kikuta odbytnicy i kolostomią końcową",
-    "DCS": "chirurgia ograniczenia uszkodzeń (damage control surgery)",
-    "IAI": "zakażenie wewnątrzbrzuszne",
-    "IMS": "immunosupresja",
-    "n-RCS": "nierandomizowane badanie kohortowe",
-    "CRC": "rak jelita grubego",
-    "LDK": "lewy dolny kwadrant brzucha",
-    "AUC": "pole pod krzywą ROC – miara trafności testu",
-    "MPI": "Mannheimski Wskaźnik Zapalenia Otrzewnej"
-  },
   "blocks": [
     {
       "t": "h",

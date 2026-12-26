@@ -747,19 +747,6 @@
   }
  ],
  "gloss": {
-  "NSTI": "Martwicze zakażenie tkanek miękkich (ang. necrotizing soft-tissue infection).",
-  "LRINEC": "Laboratory Risk Indicator for Necrotizing Infection – skala laboratoryjna (CRP, leukocyty, Hb, Na, kreatynina, glukoza).",
-  "HBO": "Tlenoterapia hiperbaryczna.",
-  "IVIG": "Immunoglobuliny podawane dożylnie.",
-  "STSS": "Paciorkowcowy zespół wstrząsu toksycznego.",
-  "TSS": "Zespół wstrząsu toksycznego (ang. toxic shock syndrome).",
-  "GAS": "Paciorkowce grupy A (S. pyogenes).",
-  "APACHE": "Skala ciężkości stanu chorych na OIT (APACHE II).",
-  "PK": "Farmakokinetyka.",
-  "PD": "Farmakodynamika.",
-  "MIC": "Minimalne stężenie hamujące antybiotyku.",
-  "NPWT": "Leczenie ran podciśnieniem (ang. negative pressure wound therapy).",
-  "NPWTi": "Leczenie podciśnieniem z wkraplaniem płynu do płukania rany.",
-  "SSTI": "Zakażenia skóry i tkanek miękkich."
+  "GAS": "Paciorkowce grupy A (S. pyogenes)."
  }
 }

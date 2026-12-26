@@ -419,12 +419,5 @@
    "front": "Flozyna a operacja i dni choroby",
    "back": "Przed operacją wstrzymać 3–4 dni. Przy złym samopoczuciu, nudnościach, wymiotach: zmierzyć glikemię, sprawdzić ketony, pić i jeść węglowodany, dodatkowe dawki insuliny szybkodziałającej, zgłosić się do lekarza."
   }
- ],
- "gloss": {
-  "EDKA": "kwasica ketonowa z prawidłową glikemią (ang. euglycemic diabetic ketoacidosis)",
-  "AKA": "alkoholowa kwasica ketonowa",
-  "AG": "luka anionowa (ang. anion gap)",
-  "D10W": "10% roztwór glukozy w wodzie",
-  "LADA": "autoimmunologiczna cukrzyca o późnym początku u dorosłych"
- }
+ ]
 }
