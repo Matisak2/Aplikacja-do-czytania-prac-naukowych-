@@ -66,7 +66,8 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
   Tekst na głos: `scripts/speech.mjs` (jednostki i ich odmiana, „≥” → „co najmniej”, bez „(ang. …)”, tabele tylko z tytułu; rozdziały `more`
   czytane **w wersji skróconej z pola `sum`** – tyle, ile deklaruje `minutes`; pełny rozdział zostaje do czytania pod przyciskiem; znaczniki akapitów
   = `data-k` w artykule). Limit bezpieczeństwa 3,5 mln znaków/mies. (licznik `srv/tts`). Odtwarzacz `js/player.js` (gra w tle, ekran blokady,
-  podświetla akapit, pamięta miejsce, po wysłuchaniu zalicza artykuł, „Na offline” – pamięć `dawka-audio`), ekran `#/lektor`
+  podświetla akapit, pamięta miejsce, po wysłuchaniu zalicza artykuł, „Na offline” – pamięć `dawka-audio`,
+  🎧 **kolejka** `setQueue`/`queueLeft`/`clearQueue` – „Posłuchaj po kolei” na ekranie Dziś puszcza artykuł dnia i zaległe jeden po drugim), ekran `#/lektor`
   (próbki głosów: tryb `probki`, `scripts/tts-probki.mjs`). Na iPhonie dźwięk nie może iść przez service worker (Range) – `sw.js` pomija `/audio/`.
 - 📤 `scripts/export.mjs` (robot `export.yml`, środa 21:13 zimą): ustawienia treści → `plan/ustawienia.json` (tylko preferencje, bez historii).
 - Sekret GitHuba **`FIREBASE_SA`** = klucz konta usługi Firebase (Ustawienia projektu → Konta usługi → Wygeneruj klucz prywatny,

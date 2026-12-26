@@ -146,11 +146,24 @@ async function viewHome() {
   app.innerHTML = `<section class="hello"><h1>${greeting()}</h1><p>Twoja dawka wiedzy na dziś 💊</p>`
     + `<div class="pills"><span class="pill fire${st.n ? '' : ' off'}">🔥 ${st.n} ${plural(st.n, 'dzień', 'dni', 'dni')} z rzędu</span>`
     + `<span class="pill">🎯 ${gl.week.done}/${gl.week.goal} w tygodniu</span></div></section>`
-    + `${login}${pause}${sunday}${main}${rev}${back}${week}`
+    + `${login}${pause}${sunday}${main}${rev}${back}<div id="qbox"></div>${week}`
     + '<div class="qlinks"><a class="btn soft" href="#/lek">🎯 Tryb LEK</a><a class="btn soft" href="#/szybko">⚡ Szybka powtórka</a></div>';
   wirePause(viewHome);
   /* 🎧 przycisk „Posłuchaj” wprost z ekranu Dziś – pełny artykuł (fiszki, rozdziały), bo plan dnia ma tylko wpis ze spisu */
   if (p.main) article(p.main.id).then(full => { if (view === '/') listenCard(full); }).catch(() => {});
+  /* 🎧 „Posłuchaj zaległych” – pojawia się, gdy nagranie ma co najmniej dwa nieprzeczytane artykuły z planu */
+  queueCard([p.main, ...p.backlog].filter(Boolean).map(a => a.id));
+}
+async function queueCard(ids) {
+  const box = $('#qbox'); if (!box || !ids.length) return;
+  const man = await pl.manifest().catch(() => null);
+  const have = ids.filter(id => man?.items?.[id]?.url);
+  if (view !== '/' || have.length < 2 || !$('#qbox')) return;
+  const min = Math.round(have.reduce((s, id) => s + (man.items[id].dur || 0), 0) / 60);
+  $('#qbox').innerHTML = `<section class="card qcard"><div><b>🎧 Posłuchaj po kolei</b>`
+    + `<small>${have.length} ${have.length < 5 ? 'artykuły' : 'artykułów'} z planu · razem ok. ${min} min – gra też przy zgaszonym ekranie</small></div>`
+    + '<button class="btn soft" id="qPlay">▶ Włącz</button></section>';
+  $('#qPlay').addEventListener('click', () => playQueue(have));
 }
 
 /* ---------- Artykuł ---------- */
@@ -486,7 +499,24 @@ pl.init({
     const b = LISTEN?.a.id === id && $('#readBtn'); if (b) { b.classList.add('done'); b.textContent = '✓ Przeczytane – cofnij oznaczenie'; }
   },
   changed: () => paintListen(),
+  /* 🎧 kolejka: artykuł z kolejki trzeba najpierw wczytać razem z jego nagraniem */
+  playNext: async id => {
+    try {
+      const [a, it] = await Promise.all([article(id), pl.itemOf(id)]);
+      if (it?.url) { pl.play(a, it, 0); toast('🎧 Następny: ' + a.title); }
+    } catch (e) { toast('Nie udało się włączyć następnego nagrania'); }
+  },
 });
+
+/* 🎧 „Posłuchaj zaległych”: bieżący artykuł gra od razu, reszta czeka w kolejce */
+async function playQueue(ids) {
+  const first = ids[0];
+  const [a, it] = await Promise.all([article(first), pl.itemOf(first)]);
+  if (!it?.url) { toast('Ten artykuł nie ma jeszcze nagrania'); return; }
+  pl.setQueue(ids.slice(1));
+  pl.play(a, it);
+  toast(ids.length > 1 ? `🎧 Gramy ${ids.length} ${ids.length < 5 ? 'artykuły' : 'artykułów'} po kolei` : '🎧 Odtwarzam');
+}
 async function listenCard(a) {
   LISTEN = null;
   const it = await pl.itemOf(a.id), box = $('#listen');

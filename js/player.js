@@ -9,6 +9,7 @@ const ICON = {play: '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden
 const SPEEDS = [0.8, 1, 1.2, 1.4, 1.6, 1.8, 2];
 const POS = 'dw_listen', SPD = 'dw_speed', BOX = 'dawka-audio';
 let MAN = null, manAt = 0, cur = null, blobUrl = '', hooks = {}, lastKey = '', followOff = 0, posT = 0;
+let queue = [], qOn = false; /* 🎧 kolejka: identyfikatory artykułów do puszczenia po bieżącym („posłuchaj zaległych”) */
 const audio = document.createElement('audio');
 audio.preload = 'metadata';
 const bar = document.createElement('div');
@@ -51,6 +52,10 @@ export function init(h) {
     const c = cur; if (!c) return;
     const p = lsGet(POS, {}); delete p[c.id]; lsSet(POS, p);
     paint(); hooks.ended?.(c.id);
+    /* 🎧 kolejka: następny artykuł startuje sam od początku (aplikacja dostarczy treść i nagranie) */
+    const nx = queue.shift();
+    if (nx) hooks.playNext?.(nx);
+    else if (qOn) { qOn = false; hooks.toast?.('🎧 Koniec kolejki – wszystko wysłuchane 🎉'); }
   });
   audio.addEventListener('error', () => { if (cur) hooks.toast?.('Nie udało się odtworzyć nagrania – sprawdź internet albo pobierz je na offline.'); paint(); });
   bar.addEventListener('click', onBar);
@@ -89,6 +94,10 @@ export async function play(a, it, at = null) {
   try { await audio.play(); } catch (e) { /* iPhone may want one more tap */ }
   paint();
 }
+/* 🎧 kolejka odtwarzania – bez bieżącego artykułu, sam ogonek */
+export const setQueue = ids => { queue = [...ids]; qOn = !!queue.length; paint(); };
+export const queueLeft = () => queue.length;
+export const clearQueue = () => { queue = []; qOn = false; paint(); hooks.toast?.('Kolejka wyczyszczona'); };
 export const toggle = () => { if (!cur) return; if (audio.paused) audio.play().catch(() => {}); else audio.pause(); };
 export const isPlaying = id => cur?.id === id && !audio.paused;
 const skip = s => { audio.currentTime = Math.max(0, Math.min((audio.duration || 1e9) - 1, audio.currentTime + s)); };
@@ -106,7 +115,7 @@ export function seekKey(a, it, k) {
 function close() {
   keepPos(true); audio.pause(); audio.removeAttribute('src'); audio.load();
   if (blobUrl) { URL.revokeObjectURL(blobUrl); blobUrl = ''; }
-  cur = null; bar.hidden = true; document.body.classList.remove('playing'); unmark(); hooks.changed?.();
+  cur = null; queue = []; qOn = false; bar.hidden = true; document.body.classList.remove('playing'); unmark(); hooks.changed?.();
 }
 function keepPos(now) {
   if (!cur || (!now && Date.now() - posT < 5000)) return;
@@ -123,6 +132,7 @@ function onBar(e) {
   else if (k === 'prev') chapter(-1);
   else if (k === 'next') chapter(1);
   else if (k === 'x') close();
+  else if (k === 'q') clearQueue();
   else if (k === 'spd') {
     const i = (SPEEDS.indexOf(audio.playbackRate) + 1) % SPEEDS.length;
     audio.playbackRate = SPEEDS[i < 0 ? 1 : i]; lsSet(SPD, audio.playbackRate); paint();
@@ -136,8 +146,13 @@ function paint() {
       + `<input id="plSeek" type="range" min="0" step="1" aria-label="Przewiń nagranie"><div class="plrow">`
       + `<span class="plc" id="plT"></span><button data-pl="prev" aria-label="Poprzedni rozdział">⏮</button><button data-pl="back" aria-label="15 sekund wstecz">↺15</button>`
       + `<button class="plpp" data-pl="pp" aria-label="Odtwarzaj lub pauza"></button><button data-pl="fwd" aria-label="15 sekund do przodu">15↻</button>`
-      + `<button data-pl="next" aria-label="Następny rozdział">⏭</button><button class="plspd" data-pl="spd" aria-label="Prędkość"></button></div>`;
+      + `<button data-pl="next" aria-label="Następny rozdział">⏭</button><button class="plspd" data-pl="spd" aria-label="Prędkość"></button></div>`
+      + '<div class="plq" hidden></div>';
   }
+  const q = $('.plq', bar);
+  q.hidden = !queue.length;
+  if (queue.length) q.innerHTML = `<span>🎧 W kolejce jeszcze ${queue.length} ${queue.length === 1 ? 'artykuł'
+    : queue.length < 5 ? 'artykuły' : 'artykułów'}</span><button data-pl="q">Wyczyść</button>`;
   $('.plt', bar).textContent = (here ? '' : '🎧 ') + cur.title;
   $('.plt', bar).classList.toggle('here', here);
   const s = $('#plSeek', bar); s.max = String(Math.round(d)); if (document.activeElement !== s) s.value = String(Math.round(t));
