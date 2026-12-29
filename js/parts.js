@@ -10,7 +10,7 @@
 // Czysty moduł bez zależności – korzysta z niego aplikacja (js/cloud.js) i automat powiadomień (scripts/notify.mjs).
 
 /* nazwa dokumentu → klucze danych, które w nim siedzą */
-export const PARTS = {cards: ['cards'], hl: ['hl'], notes: ['notes', 'noteTs'], pos: ['pos', 'revLog']};
+export const PARTS = {cards: ['cards'], hl: ['hl'], notes: ['notes', 'noteTs'], pos: ['pos', 'revLog', 'time']};
 /* wszystkie klucze trzymane poza dokumentem głównym */
 export const BIG = Object.values(PARTS).flat();
 

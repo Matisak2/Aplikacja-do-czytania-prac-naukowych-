@@ -355,6 +355,31 @@ body[data-theme=dark] .qrow .ic{background:hsl(var(--h) 30% 20%)}
 .wx{flex:none;width:30px;height:30px;border-radius:50%;background:var(--surface);border:1px solid var(--line);color:var(--muted);font-weight:900}
 .chip.wish{background:var(--acc-soft);border-color:var(--acc-line);color:var(--acc-ink)}
 .chip.stale{background:#fef3c7;border-color:#fde68a;color:#92400e}
+/* 🧰 narzędzia artykułu: na dyżur, same tabele, wszystkie oryginały (pomysły 9, 26, 27) */
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
+.tools button{flex:1 1 auto;font-family:var(--ui);font-size:13px;font-weight:800;border-radius:12px;padding:8px 10px;
+  background:var(--surface);border:1px solid var(--line);color:var(--fg)}
+.tools button[aria-pressed=true]{background:var(--acc-soft);border-color:var(--acc-line);color:var(--acc-ink)}
+.prose.duty,.prose.sheetTab{border:0;padding:0;background:none;font-size:15px;max-height:62vh;overflow:auto}
+.prose.duty h3:first-child{margin-top:0}
+#sheet h3 small{display:block;font-weight:700;font-size:12.5px;color:var(--muted);margin-top:2px}
+/* 📅 oś czasu: co czytałem tydzień po tygodniu (pomysł 39) */
+.tline{display:flex;flex-direction:column;gap:10px;margin:.4em 0}
+.tline .tw{border-left:3px solid var(--acc-line);padding:2px 0 2px 12px}
+.tline .tw b{display:flex;justify-content:space-between;gap:8px;font-size:13.5px}
+.tline .tw b small{font-weight:700;color:var(--muted)}
+.tline .tw ul{margin:.3em 0 0;padding-left:1.1em}
+.tline .tw li{margin:.15em 0;font-size:13.5px}
+.tline .tw a{color:inherit;text-decoration:none}
+/* 📉 kiedy wracają fiszki (pomysł 19) */
+.curve{display:flex;align-items:flex-end;gap:3px;height:90px;margin:.5em 0;padding:0 2px}
+.curve span{flex:1;min-height:3px;border-radius:5px 5px 0 0;background:linear-gradient(180deg,var(--acc),var(--acc-soft));
+  position:relative;display:flex;justify-content:center}
+.curve span:first-child{background:linear-gradient(180deg,#f59e0b,#fde68a)}
+.curve i{position:absolute;top:-15px;font-size:10.5px;font-style:normal;font-weight:800;color:var(--muted)}
+/* 🗺️ mapa LEK: dział bez artykułów i dział poza zakresem aplikacji */
+.bars.fs .r.off{opacity:.5}
+.bars.fs .r.off .t i{background:var(--line)}
 /* 🎚️ poziom trudności artykułu (pomysł 6) */
 .chip.lvl{background:var(--surface-2);border-color:var(--line);color:var(--muted)}
 body[data-theme=dark] .chip.stale{background:#3a2f14;border-color:#5a4a1e;color:#fde68a}

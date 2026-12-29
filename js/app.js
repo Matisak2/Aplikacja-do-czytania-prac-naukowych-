@@ -4,7 +4,9 @@ import {DOMAINS, domain, kind} from './domains.js';
 import * as store from './store.js';
 import {list, article, plan, warm, weekMarks, study, packs, searchIndex, setPrivate, needsLogin, privList} from './articles.js';
 import {quizCard, order, L} from './quiz.js';
-import {streak, goals, counters, BADGES, earned, weekStats, lastWeeks, fieldScores, fieldTrend} from './progress.js';
+import {streak, goals, counters, BADGES, earned, weekStats, lastWeeks, fieldScores, fieldTrend, known, knownCount, timeline,
+  KNOWN_IV, KNOWN_PCT} from './progress.js';
+import {LEK, PYTAN, coverage} from './lekmap.js';
 import {GLOSS, annotate, glossKey} from './glossary.js';
 import {applyMarks, clearMarks, recolor, selectedIn, COLORS, colorName} from './marks.js';
 import {todayKeys, parse, STEPS, next as revNext} from './review.js';
@@ -68,7 +70,8 @@ const chips = (a, extra = '') => {
     + (a.wish ? '<span class="chip wish">💡 Na Twoje życzenie</span>' : '') /* automat wpisał w artykule życzenie, które realizuje */
     + (a.stale ? '<span class="chip stale">⚠️ Coś się zmieniło</span>' : '')
     + (a.priv ? '<span class="chip">🔒 Prywatny – tylko w Twojej chmurze</span>' : '')
-    + (LEVELS[a.level] ? `<span class="chip lvl">${LEVELS[a.level]}</span>` : '') + extra + '</div>';
+    + (LEVELS[a.level] ? `<span class="chip lvl">${LEVELS[a.level]}</span>` : '')
+    + (known(store.data(), a.id) ? '<span class="chip ok">🟢 Umiem</span>' : '') + extra + '</div>';
 };
 /* 🎚️ pomysł 6: poziom trudności – automat dobiera kolejne prace także po nim, nie tylko po Twoich ocenach */
 const LEVELS = {podstawowy: '🟢 Podstawowy', sredni: '🟡 Średni', zaawansowany: '🔴 Zaawansowany'};
@@ -473,6 +476,11 @@ async function viewArticle(id) {
     + `<div class="why hlzone"><b class="lbl">Dlaczego warto</b>${rich(a.why)}</div>`
     + `<div class="meta">${esc(src.authors || '')}<br><i>${esc(src.journal || '')}</i> ${esc(String(src.year || ''))}<br>${links}</div></section>`
     + stale + scope + notes + poland + toc
+    /* 🧰 narzędzia artykułu: ściąga na dyżur (9), wszystkie oryginały naraz (26), same tabele (27) */
+    + '<p class="tools">' + '<button id="duty">🩺 Na dyżur</button>'
+    + (a.blocks.some(b => b.t === 'table') ? '<button id="onlyTab">📊 Same tabele</button>' : '')
+    + (a.blocks.some(b => b.en && (Array.isArray(b.en) ? b.en.length : true)) ? '<button id="allEn" aria-pressed="false">🇬🇧 Wszystkie oryginały</button>' : '')
+    + '</p>'
     + `<article class="prose hlzone" id="prose">${a.blocks.map(blockHtml).join('')}</article>`
     + `<section class="card sum hlzone" id="sumCard" data-k="sum"><h2>📌 Podsumowanie</h2>${listBox('🎯 Najważniejsze wnioski', a.keyPoints)}`
     + listBox('🩺 Co to zmienia w praktyce', a.practice) + listBox('⚠️ Bezpieczeństwo', a.safety) + '</section>'
@@ -503,6 +511,36 @@ async function viewArticle(id) {
     const box = $('#en' + btn.dataset.en), on = box.hidden;
     box.hidden = !on; btn.setAttribute('aria-pressed', String(on));
   }));
+  /* 🇬🇧 pomysł 26: wszystkie oryginały naraz – przy sprawdzaniu tłumaczenia akapit po akapicie klikanie EN 40 razy to udręka */
+  $('#allEn')?.addEventListener('click', () => {
+    const btn = $('#allEn'), on = btn.getAttribute('aria-pressed') !== 'true';
+    $$('#prose .en').forEach(b => { b.hidden = !on; });
+    $$('#prose .enb').forEach(b => b.setAttribute('aria-pressed', String(on)));
+    btn.setAttribute('aria-pressed', String(on));
+    btn.textContent = on ? '🇬🇧 Schowaj oryginały' : '🇬🇧 Wszystkie oryginały';
+  });
+  /* 📊 pomysł 27: same tabele – przy progach i dawkach zwykle szuka się właśnie tabeli */
+  $('#onlyTab')?.addEventListener('click', () => {
+    const t = a.blocks.map((b, i) => [b, i]).filter(([b]) => b.t === 'table');
+    sheet(`<h3>📊 Tabele w tym artykule <small>(${t.length})</small></h3>`
+      + `<div class="prose sheetTab">${t.map(([b, i]) => blockHtml({...b, en: null}, 't' + i)).join('')}</div>`
+      + '<button class="btn soft" data-close>Zamknij</button>');
+    $$('[data-tw]', $('#sheet')).forEach(b => b.addEventListener('click', ev => {
+      ev.preventDefault(); $('#sheet').hidden = true; tableFull($('.tw', b.closest('.twbox')));
+    }));
+  });
+  /* 🩺 pomysł 9: ściąga na dyżur – bez wstępu, metod i dyskusji; to, co sprawdza się przy chorym */
+  $('#duty')?.addEventListener('click', () => {
+    const kroki = a.blocks.filter(b => b.t === 'steps'), tab = a.blocks.filter(b => b.t === 'table');
+    const li = (t, l) => l?.length ? `<h3>${t}</h3><ul>${l.map(x => `<li>${rich(x)}</li>`).join('')}</ul>` : '';
+    sheet(`<h3>🩺 Na dyżur <small>${esc(a.title)}</small></h3><div class="prose duty">`
+      + li('🎯 Najważniejsze', a.keyPoints) + li('🩺 W praktyce', a.practice) + li('⚠️ Bezpieczeństwo', a.safety)
+      + kroki.map((b, i) => blockHtml(b, 'd' + i)).join('')
+      + (tab.length ? `<p class="mini">W artykule są też tabele (${tab.length}) – otwórz „📊 Same tabele”.</p>` : '')
+      + ((a.drugs || []).length ? `<p class="drugs">${a.drugs.map(n => '<a href="https://rejestrymedyczne.ezdrowie.gov.pl/rpl/search/public?'
+        + `nazwaProduktu=${encodeURIComponent(n)}" target="_blank" rel="noopener">💊 ${esc(n)}</a>`).join('')}</p>` : '')
+      + '</div><button class="btn soft" data-close>Zamknij</button>');
+  });
   $('#readBtn').addEventListener('click', () => {
     const was = store.isRead(a.id), btn = $('#readBtn');
     store.markRead(a.id, !was, (a.cards || []).length);
@@ -576,7 +614,13 @@ async function viewArticle(id) {
     setTimeout(() => toast('✓ Koniec artykułu – zaliczony sam. Przycisk na dole cofa.'), 2800);
   };
   addEventListener('scroll', onScroll, {passive: true});
+  /* ⏱️ pomysł 25: licznik realnego czasu czytania – chodzi tylko wtedy, gdy ekran artykułu jest na wierzchu */
+  let od = document.visibilityState === 'visible' ? Date.now() : 0;
+  const zlicz = () => { if (od) { store.addTime(a.id, (Date.now() - od) / 1000); od = 0; } };
+  const przelacz = () => { if (document.visibilityState === 'visible') od = Date.now(); else zlicz(); };
+  addEventListener('visibilitychange', przelacz);
   stopScroll = () => { removeEventListener('scroll', onScroll); store.flushPos(); /* 🛟 B4 */
+    zlicz(); removeEventListener('visibilitychange', przelacz);
     bar.hidden = true; fill.style.width = '0'; stopSel(); stopTap(); LISTEN = null; pl.refresh(); };
 }
 
@@ -708,10 +752,20 @@ async function viewExtras() {
   /* 🛟 B3: wcześniej szło tu ok. 3 MB przy każdym wejściu (wszystkie artykuły ze wszystkich pakietów). Teraz zapas offline
      obejmuje najbliższy nieprzeczytany artykuł z każdego pakietu – resztę aplikacja pobierze, gdy ją otworzysz. */
   warm(P.map(p => ids(p).find(id => !store.isRead(id))).filter(Boolean).slice(0, 5));
+  /* 📚 pomysł 7: pakiet jest całością, a nie tylko listą – ma swój postęp, quiz z całości i stan „ukończony” */
+  const d = store.data();
   const one = p => {
     const all = ids(p), done = all.filter(id => store.isRead(id)).length;
-    return `<div class="h2">${esc(p.icon)} ${esc(p.title)}</div><section class="card"><p>${rich(p.intro)}</p>`
-      + `<p class="mini"><b>Przeczytane: ${done}/${all.length}</b></p>${bar(done, all.length)}</section>`
+    const umiem = all.filter(id => known(d, id)).length;
+    const q = store.packQuizOf(p.id);
+    const pelny = all.length > 0 && done === all.length;
+    return `<div class="h2">${esc(p.icon)} ${esc(p.title)}${pelny ? ' <span class="chip ok">✓ Ukończony</span>' : ''}</div>`
+      + `<section class="card"><p>${rich(p.intro)}</p>`
+      + `<p class="mini"><b>Przeczytane: ${done}/${all.length}</b>${umiem ? ` · 🟢 umiem: ${umiem}` : ''}`
+      + `${q ? ` · 🧩 quiz pakietu: ${q.best}/${q.total}` : ''}</p>${bar(done, all.length)}`
+      + (done >= 2 ? `<a class="btn soft" href="#/pakiet/${encodeURIComponent(p.id)}">🧩 Quiz z całego pakietu`
+        + `${q ? ' – popraw wynik' : ''}</a>` : '<p class="mini">Quiz z całego pakietu odblokuje się po dwóch przeczytanych artykułach.</p>')
+      + '</section>'
       + p.groups.map(g => `<section class="card"><div class="eyebrow">${esc(g.title)}</div>`
         + g.items.filter(id => idx[id]).map(id => rowOf(idx[id])).join('') + '</section>').join('');
   };
@@ -833,6 +887,25 @@ async function viewProgress() {
   const bdg = b => `<div class="badge${got.has(b.id) ? ' on' : ''}" title="${esc(b.desc)}"><span>${b.icon}</span><b>${esc(b.name)}</b>`
     + `<small>${esc(b.desc)}</small></div>`;
   const fsl = Object.entries(fieldScores(d, all)).sort((a, b) => a[1].pct - b[1].pct);
+  const umiem = knownCount(d, all.filter(a => d.read[a.id]));
+  /* ⏱️ pomysł 25: realny czas czytania – sumujemy sekundy zebrane na ekranach artykułów */
+  const realne = Math.round(all.reduce((x, a) => x + store.timeOf(a.id), 0) / 60);
+  /* 📅 pomysł 39: oś czasu – co było przeczytane w ostatnich 8 tygodniach */
+  const tl = timeline(d, all, monday(day), 8).filter(w => w.items.length);
+  const oneTimeline = tl.length ? '<section class="card"><h2 class="ch">📅 Co czytałeś tydzień po tygodniu</h2>'
+    + `<div class="tline">${tl.reverse().map(w => `<div class="tw"><b>${plDate(w.od, true)} – ${plDate(w.do, true)}`
+      + `<small>${w.items.length} ${plural(w.items.length, 'artykuł', 'artykuły', 'artykułów')}</small></b>`
+      + `<ul>${w.items.map(x => `<li><a href="#/a/${esc(x.id)}">${domain(x.a.domain).icon} ${esc(x.a.title)}</a></li>`).join('')}</ul></div>`).join('')}</div>`
+    + '<p class="mini">Widać przerwy i tygodnie z nadrabianiem – przydaje się przy planowaniu nauki przed LEK-iem.</p></section>' : '';
+  /* 📉 pomysł 19: krzywa zapominania – ile fiszek wraca w kolejnych dniach */
+  const dni = Array.from({length: 14}, (_, i) => addDays(day, i));
+  const wraca = dni.map(x => Object.values(d.cards).filter(c => (c.due || '') <= x && (c.due || '') >= (x === day ? '' : x)).length);
+  const mxw = Math.max(1, ...wraca);
+  const forget = Object.keys(d.cards).length ? '<section class="card"><h2 class="ch">📉 Kiedy wracają fiszki</h2>'
+    + `<div class="curve" role="img" aria-label="Wykres: ile fiszek wraca w kolejnych 14 dniach">${wraca.map((n, i) => `<span style="height:${Math.round(n / mxw * 100)}%" `
+      + `title="${plDate(dni[i], {day: 'numeric', month: 'short'})}: ${n}"><i>${n || ''}</i></span>`).join('')}</div>`
+    + `<p class="mini">Dziś i przez najbliższe dwa tygodnie. Słupek po lewej to dziś (${wraca[0]}). `
+    + 'Algorytm sam rozkłada powtórki tak, żeby trudne wracały często, a dobrze utrwalone coraz rzadziej.</p></section>' : '';
   if (gone()) return;
   app.innerHTML = `<section class="card streak"><div class="flame">🔥</div><div><b>${st.n}</b> ${plural(st.n, 'dzień', 'dni', 'dni')} z rzędu`
     + `<small>${st.todayDone ? 'Dzisiaj zaliczone ✓' : st.n ? 'Przeczytaj dziś, żeby nie przerwać serii' : 'Zacznij serię od artykułu dnia'}`
@@ -842,7 +915,11 @@ async function viewProgress() {
     + `<p class="mini" style="margin:6px 0 0">${gl.week.done >= gl.week.goal ? 'Cel tygodnia osiągnięty – brawo! 🎉'
       : `Do celu tygodnia: ${gl.week.goal - gl.week.done} ${plural(gl.week.goal - gl.week.done, 'artykuł', 'artykuły', 'artykułów')}.`} Cele zmienisz w Ustawieniach.</p></section>`
     + `<div class="stats"><div class="stat"><b>${read.length}</b><small>${plural(read.length, 'artykuł', 'artykuły', 'artykułów')}</small></div>`
-    + `<div class="stat"><b>${mins}</b><small>minut lektury</small></div><div class="stat"><b>${c.reviews}</b><small>powtórzonych fiszek</small></div></div>`
+    + `<div class="stat"><b>${realne || mins}</b><small>minut lektury${realne ? '' : ' (szacowane)'}</small></div>`
+    + `<div class="stat"><b>${c.reviews}</b><small>powtórzonych fiszek</small></div></div>`
+    + (realne ? `<p class="mini" style="text-align:center;margin:-4px 0 0">⏱️ Tyle naprawdę spędziłeś w artykułach. `
+      + `Szacowany czas tych lektur to ${mins} min – ${realne > mins * 1.15 ? 'czytasz wolniej, niż zakłada aplikacja'
+        : realne < mins * 0.7 ? 'czytasz szybciej, niż zakłada aplikacja' : 'mniej więcej zgodnie z szacunkiem'}.</p>` : '')
     /* 23 odznaki, w większości szare, zajmowały pół ekranu – zdobyte widać od razu, reszta czeka pod rozwinięciem */
     + `<section class="card"><h2 class="ch">🏅 Odznaki <span class="mini">${got.size}/${BADGES.length}</span></h2>`
     + (got.size ? `<div class="badges">${BADGES.filter(b => got.has(b.id)).map(bdg).join('')}</div>` : '')
@@ -858,6 +935,8 @@ async function viewProgress() {
     + (qz.length ? `<p style="margin:0 0 4px">Quizy: <b>${qz.length}</b> · najlepsze wyniki łącznie: <b>${qs}/${qt}</b> (${Math.round(qs / qt * 100)}%)</p>`
       : '<p class="mini" style="margin:0 0 4px">Po każdym artykule czeka 5 pytań – tu zobaczysz wyniki.</p>')
     + `<p style="margin:0">Fiszki: <b>${cards.length}</b> · dobrze utrwalone (≥ 2 tygodnie): <b>${learned}</b></p>`
+    + `<p class="mini" style="margin:6px 0 0">🟢 <b>Umiem</b>: ${umiem} z ${read.length} przeczytanych – `
+    + `to artykuły z quizem co najmniej ${KNOWN_PCT}% i fiszkami, które wracają najwcześniej za ${KNOWN_IV} dni.</p>`
     + `<a class="btn soft" href="#/quiz-tygodnia">📆 Quiz z bieżącego tygodnia</a></section>`
     + `<section class="card"><h2 class="ch">🎯 Wyniki w dziedzinach</h2>` + (fsl.length ? `<div class="bars fs">${fsl.map(([id, x]) => {
       const dm = domain(id), weak = x.n >= 3 && x.pct < 60;
@@ -867,8 +946,81 @@ async function viewProgress() {
       : '<p class="mini">Po pierwszych quizach zobaczysz tu, które dziedziny idą Ci najlepiej, a które warto poćwiczyć.</p>')
     + '<a class="btn soft" href="#/pytania">📊 Statystyka pytań</a>'
     + '<div class="two"><a class="btn soft" href="#/lek">🎯 Tryb LEK</a><a class="btn soft" href="#/szybko">⚡ Szybka powtórka</a></div></section>'
+    + oneTimeline + forget
+    + '<a class="btn soft" href="#/mapa">🗺️ Mapa pokrycia LEK</a>'
     + '<a class="btn soft" href="#/tydzien">📊 Podsumowanie tygodnia</a><a class="btn soft" href="#/zakreslenia">🖍️ Moje zakreślenia</a>'
     + '<a class="btn soft" href="#/slowniczek">📖 Słowniczek skrótów</a><a class="btn soft" href="#/eksport">📄 Notatki do pliku i kopia zapasowa</a>';
+}
+
+/* ---------- 📚 Quiz z całego pakietu (pomysł 7) ---------- */
+async function viewPackQuiz(id) {
+  const gone = painter();
+  header({title: '🧩 Quiz pakietu', back: true}); tab('');
+  const P = await packs(), p = P.find(x => x.id === id);
+  const idx = Object.fromEntries((await list()).filter(a => a.date <= today()).map(a => [a.id, a]));
+  const czyt = p ? p.groups.flatMap(g => g.items).filter(x => idx[x] && store.isRead(x)) : [];
+  if (!p || czyt.length < 2) {
+    if (gone()) return;
+    app.innerHTML = '<section class="card empty"><div class="big">📚</div>'
+      + `<p>${p ? 'Przeczytaj najpierw co najmniej dwa artykuły z tego pakietu.' : 'Nie ma takiego pakietu.'}</p>`
+      + '<a class="btn soft" href="#/dodatkowe">Wróć do Dodatkowych</a></section>';
+    return;
+  }
+  /* z każdego przeczytanego artykułu bierzemy 2 pytania, potem mieszamy całość – jak w quizie tygodnia */
+  const S = await study().catch(() => ({}));
+  const Q = [];
+  for (const aid of czyt) {
+    const qs = (S[aid]?.quiz || []).map((q, qi) => ({...q, from: idx[aid].title, aid, qi}));
+    if (!qs.length) continue;
+    const o = order(qs.length);
+    Q.push(...o.slice(0, 2).map(i => qs[i]));
+  }
+  if (!Q.length) {
+    if (gone()) return;
+    app.innerHTML = '<section class="card empty"><div class="big">🧩</div><p>Do tych artykułów nie ma jeszcze pytań.</p>'
+      + '<a class="btn soft" href="#/dodatkowe">Wróć do Dodatkowych</a></section>';
+    return;
+  }
+  { const o = order(Q.length), mix = o.map(i => Q[i]); Q.length = 0; Q.push(...mix); }
+  if (gone()) return;
+  app.innerHTML = `<section class="hello"><h1>${esc(p.icon)} ${esc(p.title)}</h1>`
+    + `<p>Pytania z ${czyt.length} przeczytanych ${plural(czyt.length, 'artykułu', 'artykułów', 'artykułów')} tego pakietu.</p></section>`
+    + '<section class="card quiz" id="pq"></section>';
+  quizCard($('#pq'), {id: 'pack-' + p.id, quiz: Q.slice(0, 12)}, () => checkBadges(),
+    {title: `🧩 ${p.title}`, prev: store.packQuizOf(p.id), save: (sc, t) => store.savePackQuiz(p.id, sc, t)});
+}
+
+/* ---------- 🗺️ Mapa pokrycia LEK (pomysł 5) ---------- */
+async function viewLekMap() {
+  const gone = painter();
+  header({title: '🗺️ Mapa LEK', back: true}); tab('');
+  const all = (await list()).filter(a => a.date <= today()), d = store.data();
+  const cov = coverage(all, id => !!d.read[id], id => known(d, id));
+  const pkt = Math.round(cov.reduce((x, c) => x + c.pkt, 0));
+  const bezArt = cov.filter(c => !c.off && !c.n);
+  if (gone()) return;
+  app.innerHTML = '<section class="card"><h2 class="ch">🗺️ Ile LEK-u masz już w kieszeni</h2>'
+    + `<p>Z <b>${PYTAN}</b> pytań egzaminu na dziedziny, z których czytasz, przypada `
+    + `<b>${cov.filter(c => !c.off).reduce((x, c) => x + c.q, 0)}</b> pytań. Opanowane (🟢 umiem) artykuły pokrywają z tego `
+    + `orientacyjnie <b>${pkt}</b>.</p>`
+    + '<p class="mini">To zgrubna miara, nie prognoza wyniku: liczy, jaką część artykułów danego działu już umiesz, '
+    + 'i przelicza to na udział działu w egzaminie. Liczby pytań – rozporządzenie Ministra Zdrowia w sprawie LEK i LDEK '
+    + '(Dz.U. 2021 poz. 828). Jeśli przepis się zmieni, poprawiamy je w jednym miejscu.</p></section>'
+    + `<section class="card"><h2 class="ch">Działy egzaminu</h2><div class="bars fs">${cov.map(c => {
+      const w = c.off ? 'off' : c.n ? '' : 'weak';
+      const inner = `<span>${c.icon} ${esc(c.name)} <small>${c.q} ${plural(c.q, 'pytanie', 'pytania', 'pytań')}</small></span>`
+        + `<span class="t"><i style="width:${c.pct}%"></i></span><span class="n">${c.n ? c.pct + '%' : '–'}</span>`;
+      return c.fields.length === 1 ? `<a class="r ${w}" href="#/lek/${c.fields[0]}">${inner}</a>` : `<div class="r ${w}">${inner}</div>`;
+    }).join('')}</div>`
+    + `<p class="mini">Słupek = ile artykułów z tego działu już umiesz. Liczba w nawiasie to waga działu na egzaminie. `
+    + 'Dotknij dział z jedną dziedziną, żeby poćwiczyć z niego pytania.</p></section>'
+    + '<section class="note info"><b class="h">Czego tu nie ma</b>'
+    + '<p>🧩 Psychiatrii nie czytasz z własnego wyboru (14 pytań). Bioetyki i prawa medycznego, orzecznictwa i zdrowia publicznego '
+    + '(razem 25 pytań) aplikacja nie obejmuje – to wiedza z rozporządzeń i podręczników, a nie z prac naukowych; '
+    + `na egzaminie to razem ${14 + 25} z ${PYTAN} pytań, więc warto je przerobić osobno.</p>`
+    + (bezArt.length ? `<p>Dziedziny bez ani jednego artykułu: ${bezArt.map(c => esc(c.name)).join(', ')}.</p>` : '')
+    + '</section>'
+    + '<div class="two"><a class="btn soft" href="#/lek">🎯 Tryb LEK</a><a class="btn soft" href="#/dzialy">🗃️ Działy</a></div>';
 }
 
 /* ---------- Powtórki (fiszki) ---------- */
@@ -1534,6 +1686,8 @@ async function route() {
       else if (h === '/dzialy') await viewFields();
       else if (h === '/postepy') await viewProgress();
       else if (h === '/pytania') await viewQuestions();
+      else if (h === '/mapa') await viewLekMap();
+      else if (h.startsWith('/pakiet/')) await viewPackQuiz(h.slice(8));
       else if (h === '/dodatkowe') await viewExtras();
       else if (h === '/powtorki') await viewReview();
       else if (h === '/quiz-tygodnia') await viewWeekQuiz();

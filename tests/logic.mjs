@@ -292,5 +292,50 @@ eq('lektor: „r.” przed nowym zdaniem', speak('Badanie z 2018 r. Kolejne prac
   eq('pozycje czytania poza dokumentem głównym', BIG.includes('pos') && BIG.includes('revLog'), true);
 }
 
+/* 🟢 pomysł 10: „przeczytane” to nie to samo co „umiem”. Przykłady policzone ręcznie. */
+{
+  const {known, knownCount, KNOWN_IV} = await import('../js/progress.js');
+  const art = id => ({id, domain: 'chirurgia', date: '2026-12-01'});
+  const baza = (quiz, cards) => ({read: {a1: {at: '2026-12-01'}}, quiz, cards});
+  eq('nieprzeczytany nigdy nie jest „umiem”', known({read: {}, quiz: {a1: {last: 5, total: 5}}, cards: {}}, 'a1'), false);
+  eq('sam fakt przeczytania to za mało', known(baza({}, {}), 'a1'), false);
+  eq('quiz 3/5 to za mało', known(baza({a1: {last: 3, total: 5}}, {}), 'a1'), false);
+  eq('quiz 4/5 wystarczy', known(baza({a1: {last: 4, total: 5}}, {}), 'a1'), true);
+  eq('świeża fiszka psuje „umiem”', known(baza({a1: {last: 5, total: 5}}, {'a1#0': {iv: 3}}), 'a1'), false);
+  eq('fiszki po 21 dniach są w porządku', known(baza({a1: {last: 5, total: 5}}, {'a1#0': {iv: KNOWN_IV}, 'a1#1': {iv: 60}}), 'a1'), true);
+  eq('fiszka innego artykułu nie przeszkadza', known(baza({a1: {last: 5, total: 5}}, {'a2#0': {iv: 1}}), 'a1'), true);
+  eq('liczymy tylko opanowane', knownCount(baza({a1: {last: 5, total: 5}}, {}), [art('a1'), art('a2')]), 1);
+}
+
+/* 📅 pomysł 39: oś czasu – przeczytane z podziałem na tygodnie. Poniedziałek 2026-12-28. */
+{
+  const {timeline} = await import('../js/progress.js');
+  const S = {read: {a1: {at: '2026-12-29'}, a2: {at: '2026-12-31'}, a3: {at: '2026-12-22'}}};
+  const L = [{id: 'a1', domain: 'chirurgia', title: 'A'}, {id: 'a2', domain: 'poz', title: 'B'}, {id: 'a3', domain: 'poz', title: 'C'}];
+  const t = timeline(S, L, '2026-12-28', 2);
+  eq('dwa tygodnie', t.length, 2);
+  eq('poprzedni tydzień: jeden artykuł', t[0].items.length, 1);
+  eq('bieżący tydzień: dwa artykuły', t[1].items.length, 2);
+  eq('w tygodniu po kolei', t[1].items.map(x => x.id).join(','), 'a1,a2');
+  eq('artykuł spoza spisu wypada', timeline({read: {zz: {at: '2026-12-29'}}}, L, '2026-12-28', 1)[0].items.length, 0);
+}
+
+/* 🗺️ pomysł 5: mapa pokrycia LEK. Suma pytań musi się zgadzać z rozporządzeniem (200). */
+{
+  const {LEK, PYTAN, coverage} = await import('../js/lekmap.js');
+  eq('razem 200 pytań', PYTAN, 200);
+  eq('dziesięć działów egzaminu', LEK.length, 10);
+  const L = [{id: 'c1', domain: 'chirurgia'}, {id: 'c2', domain: 'chirurgia'}, {id: 'p1', domain: 'pediatria'}];
+  const czyt = new Set(['c1', 'c2', 'p1']), umiem = new Set(['c1']);
+  const cov = coverage(L, id => czyt.has(id), id => umiem.has(id));
+  const chir = cov.find(c => c.id === 'chir'), ped = cov.find(c => c.id === 'ped'), psych = cov.find(c => c.id === 'psych');
+  eq('chirurgia: 2 artykuły', chir.n, 2);
+  eq('chirurgia: połowa opanowana', chir.pct, 50);
+  eq('chirurgia: połowa z 27 pytań', Math.round(chir.pkt), 14);
+  eq('pediatria: nic nie umiem', ped.pct, 0);
+  eq('psychiatria bez artykułów nie dzieli przez zero', psych.pct, 0);
+  eq('dziedzina w dwóch działach nie psuje liczenia', cov.find(c => c.id === 'wew').n, 0);
+}
+
 if (bad) { console.log(`❌ ${bad} błędów w logice`); process.exit(1); }
 console.log('✅ Logika: seria dni, dzień ochronny, przerwa, cele, odznaki, fiszki, plan dnia.');

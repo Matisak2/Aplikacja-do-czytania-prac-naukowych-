@@ -160,5 +160,31 @@ export function fieldTrend(S, list, day = today()) {
   return out;
 }
 
+/* 🟢 pomysł 10: „przeczytane” to nie to samo co „umiem”. Artykuł jest opanowany, gdy:
+   przeczytany, ostatni quiz co najmniej 80% i wszystkie jego fiszki mają odstęp co najmniej 21 dni
+   (czyli przeszły przez „pamiętam” kilka razy, a nie raz z trudem). Liczymy z danych, które już są –
+   nic nowego nie zapisujemy, więc stare kopie też od razu pokazują prawdę. */
+export const KNOWN_IV = 21, KNOWN_PCT = 80;
+export function known(S, id) {
+  if (!S.read?.[id]) return false;
+  const q = S.quiz?.[id];
+  if (q && q.total) { const ost = q.last ?? q.best ?? 0; if (ost / q.total * 100 < KNOWN_PCT) return false; }
+  const moje = Object.entries(S.cards || {}).filter(([k]) => k.startsWith(id + '#'));
+  if (moje.length && !moje.every(([, c]) => (c.iv || 0) >= KNOWN_IV)) return false;
+  return !!(q?.total || moje.length); /* sam fakt przeczytania to za mało na „umiem” */
+}
+export const knownCount = (S, list) => list.filter(a => known(S, a.id)).length;
+
+/* 📅 pomysł 39: oś czasu – co było przeczytane w każdym z ostatnich tygodni (do „Postępów”) */
+export function timeline(S, list, mon, n = 8) {
+  const dom = Object.fromEntries(list.map(a => [a.id, a])), out = [];
+  for (let i = n - 1; i >= 0; i--) {
+    const od = addDays(mon, -7 * i), doD = addDays(od, 6);
+    const ids = Object.entries(S.read || {}).filter(([, r]) => r.at >= od && r.at <= doD).sort((a, b) => a[1].at.localeCompare(b[1].at));
+    out.push({od, do: doD, items: ids.map(([id, r]) => ({id, at: r.at, a: dom[id]})).filter(x => x.a)});
+  }
+  return out;
+}
+
 /* fields below 60% (at least 3 answers) – a little more of them next week */
 export const weakFields = (S, list) => Object.entries(fieldScores(S, list)).filter(([, x]) => x.n >= 3 && x.pct < 60).map(([d]) => d);

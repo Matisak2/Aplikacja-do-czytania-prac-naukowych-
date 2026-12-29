@@ -4,6 +4,7 @@
 import {createRequire} from 'node:module';
 import {serve} from './server.mjs';
 import {mkdirSync} from 'node:fs';
+import {readFile} from 'node:fs/promises';
 
 /* playwright: from node_modules (CI) or the globally installed copy (NODE_PATH) */
 const {chromium} = await import('playwright').catch(() => createRequire(import.meta.url)('playwright'));
@@ -16,7 +17,7 @@ let n = 0;
 
 async function phone(theme) {
   const ctx = await browser.newContext({viewport: {width: 390, height: 844}, deviceScaleFactor: shots ? 2 : 1, locale: 'pl-PL',
-    timezoneId: 'Europe/Warsaw', serviceWorkers: 'block'});
+    timezoneId: 'Europe/Warsaw', serviceWorkers: 'block', acceptDownloads: true});
   const page = await ctx.newPage();
   await page.route(u => !u.href.startsWith(url), r => r.abort()); /* no outside internet in the test (fonts fall back) */
   page.on('pageerror', e => problems.push(`[${theme}] błąd JS: ${e.message}`));
@@ -187,7 +188,7 @@ for (const theme of ['light', 'dark', 'oled']) { /* 🌑 czarny motyw sprawdzamy
   await page.waitForSelector('.today, .empty');
   await check(page, 'dzis-po', theme);
   for (const [hash, name] of [['#/archiwum', 'archiwum'], ['#/dzialy', 'dzialy'], ['#/dodatkowe', 'dodatkowe'], ['#/postepy', 'postepy'], ['#/tydzien', 'tydzien'], ['#/slowniczek', 'slowniczek'], ['#/lektor', 'lektor'], ['#/zakreslenia', 'zakreslenia'], ['#/eksport', 'eksport'],
-    ['#/ustawienia', 'ustawienia']]) {
+    ['#/ustawienia', 'ustawienia'], ['#/pytania', 'pytania'], ['#/mapa', 'mapa-lek']]) {
     await page.goto(url + hash); await page.waitForSelector('main .card'); await check(page, name, theme);
   }
   await page.goto(url + '#/tydzien'); await page.waitForSelector('.wchart .wb');
@@ -208,6 +209,24 @@ for (const theme of ['light', 'dark', 'oled']) { /* 🌑 czarny motyw sprawdzamy
   await page.goto(url + '#/dzialy'); await page.waitForSelector('.dz'); await page.locator('.dz summary').first().click();
   if (!await page.locator('.dz[open] .row').count()) problems.push(`[${theme}] Działy: dział się nie rozwija`);
   await check(page, 'dzialy-otwarte', theme);
+  /* 🗺️ mapa pokrycia LEK: wszystkie działy egzaminu i suma pytań */
+  await page.goto(url + '#/mapa'); await page.waitForSelector('.bars.fs .r');
+  if (await page.locator('.bars.fs .r').count() !== 10) problems.push(`[${theme}] mapa LEK: nie ma 10 działów egzaminu`);
+  if (!/200/.test(await page.locator('main').textContent())) problems.push(`[${theme}] mapa LEK: brak liczby pytań egzaminu`);
+  /* 📊 statystyka pytań – ekran dotąd nieodwiedzany przez robota */
+  await page.goto(url + '#/pytania'); await page.waitForSelector('main .card');
+  /* 💾 kopia zapasowa: zapis do pliku i wczytanie z powrotem (pomysł 45) */
+  await page.goto(url + '#/eksport'); await page.waitForSelector('#bk');
+  const plik = await Promise.all([page.waitForEvent('download'), page.click('#bk')]).then(([d]) => d);
+  const sciezka = await plik.path();
+  const tresc = JSON.parse(await readFile(sciezka, 'utf8'));
+  if (tresc.app !== 'dawka-wiedzy') problems.push(`[${theme}] kopia zapasowa: plik nie wygląda na kopię aplikacji`);
+  if (!tresc.data?.read) problems.push(`[${theme}] kopia zapasowa: w pliku nie ma przeczytanych artykułów`);
+  await page.setInputFiles('#rs', sciezka);
+  await page.waitForTimeout(400);
+  if (!/wczytana i połączona/.test(await page.locator('#toast').textContent()))
+    problems.push(`[${theme}] kopia zapasowa: wczytanie pliku nic nie powiedziało`);
+
   await page.goto(url + '#/ustawienia'); await page.waitForSelector('[data-pause="0"]'); await page.click('[data-pause="0"]');
   /* 🌙 „Auto” follows the phone's dark mode */
   await page.emulateMedia({colorScheme: 'dark'}); await page.click('[data-k=theme][data-v=\'"auto"\']');

@@ -33,6 +33,7 @@ export const DEFAULTS = {
   setTs: {},  /* 🛟 B2: pole ustawień → kiedy zmieniono je ostatnio (ms). Przy łączeniu telefonu z chmurą albo przy wczytaniu
                  starej kopii wygrywa nowsza zmiana – wcześniej ustawienia z drugiej kopii zawsze nadpisywały te z telefonu. */
   pos: {},    /* id → scroll position 0..1 */
+  time: {},   /* ⏱️ id → sekundy realnego czytania (pomysł 25) */
   notes: {},  /* id → text */
   noteTs: {}, /* id → when the note was last changed (ms) – the newer copy wins when phone and cloud are joined (also an emptied note) */
   quiz: {},   /* id → {best, last, total, at, tries} */
@@ -40,6 +41,7 @@ export const DEFAULTS = {
   cards: {},  /* '<id>#<i>' → {box, due, last} – flash-card reviews */
   revLog: {}, /* day → cards reviewed */
   weekQuiz: {}, /* Monday of the week → {best, last, total, at} */
+  packQuiz: {}, /* 📚 id pakietu → {best, last, total, at} (pomysł 7) */
   badges: {}, /* badge id → day earned */
   hl: {},     /* id → [highlighted text, …] 🖍️ */
   mine: {},   /* 'mine#<ts>' → {art, front, back, at} – own flash cards (their review state lives in cards) */
@@ -111,6 +113,14 @@ export function setPos(id, f) {
   else posT = setTimeout(() => { posT = 0; posAt = Date.now(); save(); }, POS_MS - (now - posAt));
 }
 export const posOf = id => S.pos[id] || 0;
+/* ⏱️ pomysł 25: ile naprawdę czytałeś. Sekundy, dopisywane tylko wtedy, gdy ekran artykułu jest na wierzchu.
+   Leży w tym samym dokumencie co `pos` (part „pos”), bo zmienia się równie często – główny dokument zostaje w spokoju. */
+export const timeOf = id => S.time?.[id] || 0;
+export function addTime(id, sec) {
+  if (!(sec > 0) || sec > 3600) return; /* ponad godzina w jednym kawałku to telefon w kieszeni, nie czytanie */
+  S.time = {...S.time, [id]: (S.time?.[id] || 0) + Math.round(sec)};
+  saveSoon();
+}
 export const noteOf = id => S.notes[id] || '';
 export function setNote(id, txt) { if (txt.trim()) S.notes[id] = txt; else delete S.notes[id]; S.noteTs[id] = Date.now(); saveSoon(); }
 export const isFav = id => !!S.fav[id];
@@ -125,6 +135,13 @@ export function reviewCard(k, g) {
   if (!S.cards[k]) return;
   S.cards[k] = grade(S.cards[k], g);
   const d = today(); S.revLog[d] = (S.revLog[d] || 0) + 1;
+  save();
+}
+/* 📚 pomysł 7: quiz całego pakietu – pakiet ma własny wynik, tak jak quiz tygodnia */
+export const packQuizOf = id => S.packQuiz?.[id] || null;
+export function savePackQuiz(id, score, total) {
+  const q = S.packQuiz?.[id] || {best: 0};
+  S.packQuiz = {...S.packQuiz, [id]: {best: Math.max(q.best, score), last: score, total, at: today()}};
   save();
 }
 export function saveWeekQuiz(mon, score, total) {
