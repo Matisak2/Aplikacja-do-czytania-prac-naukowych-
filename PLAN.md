@@ -74,7 +74,12 @@ Rozwiązanie: kod zostaje publiczny, a treści, których nie wolno udostępniać
 tam jest to naprawdę użytek osobisty, więc tłumaczenie może być pełne i wierne, z przyciskiem **EN** przy każdym akapicie.
 - [x] `js/private.js` – czytanie z Firestore `users/<uid>/arts` (spis, pakiety, quizy, wyszukiwarka, treść artykułu).
 - [x] `js/articles.js` – jeden spis z publicznych i prywatnych; treść z właściwego miejsca; po wylogowaniu prywatne znikają.
-- [x] `scripts/arts.mjs` – wysyłka z lokalnego folderu `private/` (poza repozytorium); nigdy nie kasuje sam.
+- [x] ⬆️ Wczytanie prywatnych artykułów **w aplikacji** (⚙️ → 📄 → 🔒) – jedyna droga, która działa od ręki: klucz Firebase jest
+      sekretem GitHub Actions, a prywatne treści nie przechodzą przez repozytorium, więc automat nie wyśle ich sam.
+- [x] `scripts/arts.mjs` – ta sama wysyłka z lokalnego folderu `private/`, na wypadek gdyby automat kiedyś dostał klucz; nigdy nie kasuje sam.
+- [x] `js/artindex.js` – spisy liczone tak samo w przeglądarce i w Node, żeby obie drogi dały identyczny wynik.
+- [x] 🏁 Przy okazji naprawiony wyścig z raportu (B6): karta lektora podpinała przyciski po dwóch `await`, więc przy przerysowaniu
+      ekranu w tym czasie aplikacja rzucała błędem „Cannot read properties of null”. Znalazł to test w przeglądarce.
 - [x] Aplikacja: plakietka 🔒, „zaloguj się” zamiast „sprawdź internet”, licznik w ⚙️, zapis własnej kopii do pliku.
 - [x] Powiadomienia (`notify.mjs`) widzą prywatny artykuł dnia.
 - [x] Roboty: `tests/private.mjs` (nowy) i `tests/articles.mjs` sprawdzający folder `private/` tak samo jak publiczny.

@@ -2,7 +2,7 @@
 // The index keeps only what the lists need; the full text stays in articles/<id>.json.
 // 🔒 Prywatne artykuły (folder private/) mają swój własny spis w chmurze – robi go `node scripts/arts.mjs`.
 import {readdirSync, readFileSync, writeFileSync} from 'node:fs';
-import {entry, words, studyOf} from './article-index.mjs';
+import {entry, words, studyOf} from '../js/artindex.js';
 const dir = new URL('../articles/', import.meta.url);
 const files = readdirSync(dir).filter(f => /^\d{4}-\d\d-\d\d-.+\.json$/.test(f));
 const read = f => JSON.parse(readFileSync(new URL(f, dir), 'utf8'));

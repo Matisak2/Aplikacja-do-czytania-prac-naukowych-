@@ -1,4 +1,5 @@
-// Wspólne dla publicznego spisu (tools/build-index.mjs) i prywatnych artykułów (scripts/arts.mjs): jak powstaje wpis spisu,
+// Wspólne dla publicznego spisu (tools/build-index.mjs), prywatnych artykułów (js/private.js, scripts/arts.mjs) i robotów:
+// jak powstaje wpis spisu,
 // słowa do wyszukiwarki i wpis study.json. Jedno miejsce, żeby obie ścieżki nie rozjechały się po cichu – inaczej
 // wyszukiwarka albo 🎯 Tryb LEK działałyby tylko dla części artykułów i nikt by nie zauważył dlaczego.
 
@@ -17,14 +18,30 @@ export const words = a => ' ' + [...new Set(norm(texts(a).join(' ')).split(/[^\p
 /* quizy i podsumowania – 🎯 Tryb LEK, ⚡ szybka powtórka, 📊 statystyka pytań, 🃏 eksport do Anki */
 export const studyOf = a => ({quiz: a.quiz || [], keyPoints: a.keyPoints || [], practice: a.practice || [], safety: a.safety || []});
 
+const enc = new TextEncoder(); /* ten sam rachunek bajtów w przeglądarce i w Node */
+export const len = t => enc.encode(String(t)).length;
 /* 🔒 duży obiekt → kilka mniejszych, żeby żaden dokument Firestore nie zbliżył się do limitu 1 MB (scripts/arts.mjs) */
 export function shards(obj, max) {
   const out = []; let cur = {}, n = 0;
   for (const [k, v] of Object.entries(obj)) {
-    const s = Buffer.byteLength(JSON.stringify(v), 'utf8') + k.length + 4;
+    const s = len(JSON.stringify(v)) + k.length + 4;
     if (n && n + s > max) { out.push(cur); cur = {}; n = 0; }
     cur[k] = v; n += s;
   }
   if (n || !out.length) out.push(cur);
   return out;
 }
+
+/* 🔒 spisy prywatnych artykułów: dokładane do tego, co już jest w chmurze (nigdy budowane od zera – patrz scripts/arts.mjs) */
+export function build(articles, before = {}) {
+  const byId = new Map((before.index || []).map(a => [a.id, a]));
+  const study = {...(before.study || {})}, search = {...(before.search || {})};
+  for (const a of articles) { byId.set(a.id, {...entry(a), priv: true}); study[a.id] = studyOf(a); search[a.id] = words(a); }
+  const index = [...byId.values()].sort((x, y) => y.date.localeCompare(x.date) || x.id.localeCompare(y.id));
+  return {index, study, search};
+}
+/* czy to naprawdę wygląda na prywatny artykuł Dawki Wiedzy – zanim cokolwiek wyślemy do chmury */
+export const badArticle = a => !a || typeof a !== 'object' ? 'to nie jest artykuł'
+  : !/^\d{4}-\d\d-\d\d-.+/.test(a.id || '') ? 'brak poprawnego id (RRRR-MM-DD-nazwa)'
+  : a.priv !== true ? `${a.id}: brak "priv": true – to nie jest artykuł prywatny`
+  : !a.date || !a.title || !a.domain || !Array.isArray(a.blocks) || !a.blocks.length ? `${a.id}: brak daty, tytułu, dziedziny albo treści` : '';

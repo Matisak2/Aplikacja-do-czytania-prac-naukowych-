@@ -547,14 +547,18 @@ async function playQueue(ids) {
 }
 async function listenCard(a) {
   LISTEN = null;
-  const it = await pl.itemOf(a.id), box = $('#listen');
-  if (!box || !it?.url) return;
-  LISTEN = {a, it, saved: await pl.isSaved(it.url)};
+  const it = await pl.itemOf(a.id);
+  if (!it?.url) return; /* 🔒 prywatne artykuły nie mają jeszcze nagrania – po prostu nie ma karty lektora */
+  const saved = await pl.isSaved(it.url);
+  /* 🏁 ekran mógł się w międzyczasie przerysować (B6) – wtedy ten kafelek już nie istnieje i nie ma czego podpinać */
+  const box = $('#listen');
+  if (!box) return;
+  LISTEN = {a, it, saved};
   box.className = 'listen';
   box.innerHTML = '<button class="btn" id="lsPlay"></button><div class="lsrow"><span class="mini" id="lsInfo"></span>'
     + '<button class="lsoff" id="lsOff"></button></div>';
-  $('#lsPlay').addEventListener('click', () => { if (pl.playingId() === a.id) pl.toggle(); else pl.play(a, it); });
-  $('#lsOff').addEventListener('click', async () => {
+  box.querySelector('#lsPlay').addEventListener('click', () => { if (pl.playingId() === a.id) pl.toggle(); else pl.play(a, it); });
+  box.querySelector('#lsOff').addEventListener('click', async () => {
     const b = $('#lsOff');
     if (LISTEN.saved) { await pl.dropOffline(it.url); LISTEN.saved = false; toast('Usunięto nagranie z telefonu'); }
     else {
@@ -983,10 +987,13 @@ async function viewExport() {
     + `(z artykułów, własne i pomylone pytania z quizów) jako plik do wczytania w Anki: <b>Plik → Importuj</b>. `
     + `Trafią do talii „Dawka Wiedzy”, ze znacznikiem dziedziny. Odstępy powtórek zaczynają się w Anki od nowa.</p>`
     + `<button class="btn soft" id="anki">⬇️ Pobierz plik dla Anki</button></section>`
-    + (privList().length ? `<section class="card noprint"><h2 class="ch">🔒 Prywatne artykuły</h2><p class="mini" style="margin:0 0 8px">`
-      + `${privList().length} ${plural(privList().length, 'artykuł', 'artykuły', 'artykułów')} o treści, której nie wolno udostępniać dalej – `
-      + 'są wyłącznie w Twojej chmurze, nie ma ich w repozytorium. Tu zapiszesz je do pliku, żeby mieć własną kopię.</p>'
-      + '<button class="btn soft" id="priv">⬇️ Zapisz prywatne artykuły</button></section>' : '')
+    + (cloud?.currentUser() ? `<section class="card noprint"><h2 class="ch">🔒 Prywatne artykuły</h2><p class="mini" style="margin:0 0 8px">`
+      + (privList().length ? `Masz ich ${privList().length} – to treści, których nie wolno udostępniać dalej, więc są wyłącznie `
+        + 'w Twojej chmurze, nigdy w repozytorium. ' : 'Tu wczytasz artykuły, których nie wolno udostępniać dalej – ich treść trafi '
+        + 'wyłącznie do Twojej chmury, nigdy do repozytorium. ')
+      + 'Plik dostajesz ode mnie; wczytanie <b>dokłada</b> artykuły do tych, które już masz.</p>'
+      + `<div class="two"><label class="btn soft">⬆️ Wczytaj prywatne artykuły<input type="file" id="privIn" accept=".json,application/json" hidden></label>`
+      + (privList().length ? '<button class="btn soft" id="priv">⬇️ Zapisz do pliku</button>' : '') + '</div></section>' : '')
     + (ids.length ? html : '<section class="card empty"><div class="big">📝</div><p>Jeszcze nie ma notatek ani zakreśleń.</p></section>');
   $('#pdf').addEventListener('click', () => print());
   $('#anki').addEventListener('click', async () => {
@@ -1001,6 +1008,23 @@ async function viewExport() {
     b.disabled = false; b.textContent = '⬇️ Pobierz plik dla Anki';
   });
   $('#md').addEventListener('click', () => download(`dawka-wiedzy-notatki-${today()}.md`, md.join('\n'), 'text/markdown'));
+  $('#privIn')?.addEventListener('change', async e => {
+    const f = e.target.files[0]; if (!f) return;
+    const lab = e.target.closest('label'), txt = lab.firstChild;
+    txt.textContent = '⏳ Wysyłam do chmury…';
+    try {
+      const j = JSON.parse(await f.text());
+      const arts = j.articles || (Array.isArray(j) ? j : [j]);
+      const {put} = await import('./private.js');
+      const r = await put(arts, j.packs || []);
+      setPrivate(await import('./private.js')); /* spis trzeba złożyć na nowo – doszły nowe artykuły */
+      toast(`Wczytano ${r.dodane} ${plural(r.dodane, 'artykuł', 'artykuły', 'artykułów')} ✓ Razem: ${r.razem}`);
+      await viewExport();
+      return;
+    } catch (err) { toast('Nie udało się wczytać: ' + err.message); }
+    txt.textContent = '⬆️ Wczytaj prywatne artykuły';
+    e.target.value = '';
+  });
   $('#priv')?.addEventListener('click', async () => {
     const b = $('#priv'); b.disabled = true; b.textContent = '⏳ Pobieram z chmury…';
     try {
@@ -1009,7 +1033,7 @@ async function viewExport() {
       download(`dawka-wiedzy-prywatne-${today()}.json`, JSON.stringify({app: 'dawka-wiedzy-priv', v: 1, articles: arts}), 'application/json');
       toast(`Zapisano ${arts.length} ${plural(arts.length, 'artykuł', 'artykuły', 'artykułów')} ✓`);
     } catch (e) { toast('Nie udało się: ' + e.message); }
-    b.disabled = false; b.textContent = '⬇️ Zapisz prywatne artykuły';
+    b.disabled = false; b.textContent = '⬇️ Zapisz do pliku';
   });
   $('#bk').addEventListener('click', () => download(`dawka-wiedzy-kopia-${today()}.json`, JSON.stringify({app: 'dawka-wiedzy', v: 1, data: d}), 'application/json'));
   $('#rs').addEventListener('change', async e => {

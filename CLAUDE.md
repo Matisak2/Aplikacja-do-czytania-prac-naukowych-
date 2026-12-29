@@ -57,9 +57,14 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
   wyszukiwarka, Działy, pakiety; w listach jest plakietka 🔒, a bez zalogowania artykuł mówi „zaloguj się”, a nie „sprawdź internet”.
   ⚠️ Lektor 🎧 prywatnych artykułów jeszcze nie nagrywa (`tts.mjs` czyta pliki z repozytorium, a nagranie w Storage byłoby dostępne
   dla każdego, kto ma link – potrzeba osobnych reguł Storage). Własną kopię prywatnych artykułów zapisuje ⚙️ → 📄 „Zapisz prywatne artykuły”.
-  Wysyłka: `node scripts/arts.mjs` z lokalnego folderu `private/` (w `.gitignore`); `MODE=list` pokazuje zawartość chmury,
-  `MODE=remove ID=<id>` usuwa jeden artykuł. Skrypt **nigdy nie kasuje sam** – w świeżym kontenerze automatu `private/` bywa pusty,
-  więc „sprzątanie” wyczyściłoby całą bibliotekę; spisy są dopisywane do tych, które już są w chmurze.
+  **Jak prywatny artykuł trafia do chmury.** Klucz Firebase jest sekretem GitHub Actions, a prywatne treści z definicji nie przechodzą
+  przez repozytorium – więc automat nie ma jak ich wysłać sam. Droga jest taka: Claude przygotowuje plik
+  `{app:'dawka-wiedzy-priv', v:1, articles:[…], packs:[…]}`, daje go Matiemu w rozmowie, a Mati wczytuje go w aplikacji
+  (⚙️ → 📄 Notatki i kopia → 🔒 **Wczytaj prywatne artykuły**). Plik idzie stamtąd prosto do jego Firestore (`private.js put()`),
+  **dokładając** artykuły do tych, które już ma – nic nie jest kasowane. `js/artindex.js` liczy spisy tak samo w przeglądarce
+  i w Node, więc obie drogi dają identyczny wynik. Zapas: `node scripts/arts.mjs` z lokalnego folderu `private/` (w `.gitignore`),
+  gdyby kiedyś robił to automat z kluczem – `MODE=list` pokazuje zawartość chmury, `MODE=remove ID=<id>` usuwa jeden artykuł.
+  Skrypt **nigdy nie kasuje sam**: w świeżym kontenerze `private/` bywa pusty, więc „sprzątanie” wyczyściłoby całą bibliotekę.
 - **Firebase**: projekt `aplikacja-do-czytania-prac` (osobny od Budżetu i Kalendarza), SDK z gstatic, wersja zamrożona 10.14.1.
   Reguły Firestore: `firebase/firestore.rules` (wklejone w konsoli) – każdy czyta i zapisuje tylko swój dokument.
 - `sw.js`: offline. Pliki aplikacji (`SHELL`) zawsze komplet jednej wersji. `search.json` i `study.json` (duże, zmieniają się raz
@@ -160,6 +165,9 @@ tylko napisz Matiemu krótko, ile ma do nadrobienia, i że automat wróci po wy�
      Nie pisz artykułu z samego abstraktu – bez pełnego tekstu odpuść pracę i powiedz o tym Matiemu w podsumowaniu.
    W obu drogach `license.changes` opisuje zmiany, a `source` (autorzy, czasopismo, rok, DOI/PMID) musi być kompletne.
    Wybieraj **publiczną drogę, gdy licencja na to pozwala** – wtedy artykuł działa bez logowania, ma lektora i jest w kopii w Git.
+   Prywatne artykuły z tygodnia zbierz w **jeden plik** `{app:'dawka-wiedzy-priv', v:1, articles:[…], packs:[…]}`, sprawdź robotem
+   (`private/` + `node tests/articles.mjs`) i daj go Matiemu w podsumowaniu, pisząc wprost, że ma go wczytać w ⚙️ → 📄 →
+   🔒 „Wczytaj prywatne artykuły”. Napisz też, które artykuły są publiczne, a które prywatne i dlaczego.
 3. **Proporcje**: domyślnie 60% podstaw / 40% nowości (ustawienie `basics`). Dziedziny wg wag z ustawień (chirurgia i POZ = „więcej”),
    ginekologia i położnictwo tak, **psychiatria – nie**. Nastawienie na LEK i na to, co potrzebne każdemu lekarzowi.
    **Rotacja**: każda dziedzina z wagą ≥ 1 (Normalnie/Więcej) co najmniej raz na 4 tygodnie – sprawdź w `articles/index.json`, których dziedzin

@@ -12,7 +12,7 @@
 import {readdirSync, readFileSync, existsSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {db, ownerUid} from './common.mjs';
-import {entry, words, studyOf, shards} from '../tools/article-index.mjs';
+import {entry, words, studyOf, shards} from '../js/artindex.js';
 
 const SHARD = 700_000;  /* bajtów na dokument pomocniczy – limit Firestore to 1 MB */
 const BIG = 900_000;    /* pojedynczy artykuł większy niż to nie zmieści się w dokumencie */

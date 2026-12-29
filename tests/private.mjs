@@ -1,7 +1,7 @@
 /* 🤖 Robot: 🔒 prywatne artykuły. Spis publiczny i prywatny składają się w jedną całość, treść idzie z właściwego miejsca
    (plik z repozytorium albo chmura właściciela), a po wylogowaniu prywatne znikają z aplikacji.
    Bez internetu i bez Firebase – udajemy tu i serwer, i chmurę.   node tests/private.mjs */
-import {shards} from '../tools/article-index.mjs';
+import {shards, build, badArticle, entry} from '../js/artindex.js';
 
 const bad = [];
 const ok = (w, c) => { if (!c) bad.push(w); };
@@ -86,5 +86,35 @@ A.setPrivate(null);
   eq('pusty spis to jedna pusta część', shards({}, 5000), [{}]);
 }
 
+/* 9. składanie spisów przed wysłaniem do chmury – nowe artykuły dokładają się do tych, które już tam są */
+{
+  const a1 = {id: '2027-02-01-a', date: '2027-02-01', kind: 'podstawy', domain: 'chirurgia', minutes: 10, title: 'Pierwszy',
+    titleOrig: 'First', why: 'Bo tak.', quiz: [{q: 'p?'}], keyPoints: ['k'], practice: ['pr'], safety: ['s'],
+    blocks: [{t: 'p', pl: 'Szew śródskórny i plastyka V-Y.', en: 'Subcuticular suture.'}]};
+  const a2 = {...a1, id: '2027-02-03-b', date: '2027-02-03', title: 'Drugi', blocks: [{t: 'p', pl: 'Ropień okołoodbytniczy.'}]};
+  const b1 = build([a1]);
+  eq('spis z jednego artykułu', b1.index.map(x => x.id), ['2027-02-01-a']);
+  ok('wpis spisu ma plakietkę prywatnego', b1.index[0].priv === true);
+  ok('słowa do wyszukiwarki są po polsku i bez ogonków', / srodskorny /.test(b1.search['2027-02-01-a']));
+  ok('angielski oryginał nie wchodzi do wyszukiwarki', !/subcuticular/.test(b1.search['2027-02-01-a']));
+  const b2 = build([a2], b1);
+  eq('drugi artykuł dokłada się do pierwszego (nowszy na górze)', b2.index.map(x => x.id), ['2027-02-03-b', '2027-02-01-a']);
+  eq('quizy obu artykułów zostają', Object.keys(b2.study).sort(), ['2027-02-01-a', '2027-02-03-b']);
+  const b3 = build([{...a1, title: 'Pierwszy poprawiony'}], b2);
+  eq('poprawka nie duplikuje wpisu', b3.index.length, 2);
+  eq('poprawiony tytuł wchodzi do spisu', b3.index.find(x => x.id === '2027-02-01-a').title, 'Pierwszy poprawiony');
+  ok('wpis spisu nie niesie treści artykułu', !('blocks' in entry(a1)) && !('quiz' in entry(a1)));
+}
+/* 10. zanim cokolwiek pójdzie do chmury: plik musi naprawdę wyglądać na prywatny artykuł */
+{
+  const dobry = {id: '2027-02-01-a', date: '2027-02-01', title: 'T', domain: 'chirurgia', priv: true, blocks: [{t: 'p', pl: 'x'}]};
+  eq('poprawny artykuł przechodzi', badArticle(dobry), '');
+  ok('bez priv odrzucony', /priv/.test(badArticle({...dobry, priv: undefined})));
+  ok('złe id odrzucone', /id/.test(badArticle({...dobry, id: 'bzdura'})));
+  ok('bez treści odrzucony', /treści/.test(badArticle({...dobry, blocks: []})));
+  ok('nie-obiekt odrzucony', badArticle(null) !== '' && badArticle('tekst') !== '');
+}
+
 if (bad.length) { console.log('❌ Prywatne artykuły:\n- ' + bad.join('\n- ')); process.exit(1); }
-console.log('✅ Prywatne artykuły: spis, treść, quizy, wyszukiwarka, pakiety, plan dnia, wylogowanie, podział na dokumenty.');
+console.log('✅ Prywatne artykuły: spis, treść, quizy, wyszukiwarka, pakiety, plan dnia, wylogowanie, podział na dokumenty,\n'
+  + '   składanie spisów przed wysyłką i sprawdzanie wczytywanego pliku.');
