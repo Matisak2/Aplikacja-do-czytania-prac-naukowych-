@@ -21,7 +21,9 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
   ❌ błędne odpowiedzi z quizów wracają jako `quiz#<artykuł>#<nr pytania>`), `merge.js` (łączenie dwóch kopii danych – chmura i plik kopii),
   `#/eksport` (notatki/zakreślenia do PDF i pliku .md, kopia zapasowa .json do zapisania i wczytania), wyszukiwarka w archiwum szuka też
   w całych tekstach (`articles/search.json`, budowany razem z indeksem; tak samo `articles/study.json` – quizy i podsumowania),
-  `glossary.js` (📖 słowniczek skrótów – `GLOSS` (572 hasła), w artykule podkreślone kropkami, ekran `#/slowniczek`;
+  `glossary.js` (📖 słowniczek – `GLOSS` (631 haseł: skróty i polskie terminy chirurgiczne), w artykule podkreślone kropkami,
+  ekran `#/slowniczek`; hasła pisane **małą literą** są rozpoznawane także z wielkiej na początku zdania (`glossKey`),
+  skróty dopasowywane dokładnie, bo „AF” to co innego niż „af”;
   **jeden skrót = jedno wyjaśnienie** – robot w `tests/articles.mjs` tego pilnuje. Skróty naprawdę wieloznaczne są w `AMBIG`
   (`AA`, `AAS`, `ACC`, `AF`, `ASA`, `GAS`, `GBS`, `ICA`, `NCS`, `PAS`): ich hasło w `GLOSS` wymienia **wszystkie** znaczenia,
   bo artykuł, który skrótu sam nie definiuje, bierze opis stamtąd – i nie wolno pokazać w nim nieprawdy),
@@ -67,8 +69,17 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
   Skrypt **nigdy nie kasuje sam**: w świeżym kontenerze `private/` bywa pusty, więc „sprzątanie” wyczyściłoby całą bibliotekę.
 - **Firebase**: projekt `aplikacja-do-czytania-prac` (osobny od Budżetu i Kalendarza), SDK z gstatic, wersja zamrożona 10.14.1.
   Reguły Firestore: `firebase/firestore.rules` (wklejone w konsoli) – każdy czyta i zapisuje tylko swój dokument.
-- `sw.js`: offline. Pliki aplikacji (`SHELL`) zawsze komplet jednej wersji. `search.json` i `study.json` (duże, zmieniają się raz
-  w tygodniu) idą **najpierw z pamięci**, a świeża kopia dociąga się w tle – inaczej każda sesja pobierała kilkaset kilobajtów. **Przy każdej zmianie pliku z `SHELL` podbij `CACHE`** (`dawka-vN`) –
+- 🤖 **Roboty pilnujące zasad** (etap po przeglądzie): `tests/rules.mjs` sprawdza zasady z tego pliku, których format artykułu
+  nie obejmuje (dzienny czas, najwyżej 1 praca z wydawnictwa masowego w tygodniu i zawsze z punktem o czasopiśmie,
+  rotacja dziedzin, brak psychiatrii, 🎯 „Pod LEK” z umiarem, co najmniej 2 winiety kliniczne w quizie, 🇵🇱, dłuższe lektury).
+  Zasady dopisane 29.12.2026 obowiązują artykuły **od 2027-01-04** (`NOWE_OD` w pliku) – starszych nie przepisujemy wstecz.
+  `tests/links.mjs` sprawdza DOI/PMID/PMCID, a raz w tygodniu (`links.yml`) naprawdę puka pod każdy adres;
+  404/410 to błąd w artykule, brak połączenia to tylko uwaga.
+- `sw.js`: offline. Pliki aplikacji (`SHELL`) zawsze komplet jednej wersji. 🛟 **B7**: `search.json` i `study.json` to już tylko spisy kawałków (`search-<n>-<odcisk>.json`, po 25 artykułów).
+  Odcisk zawartości w nazwie znaczy, że raz pobrany kawałek nigdy się nie zmienia – service worker trzyma go na stałe,
+  a co tydzień dociąga się tylko ten jeden, w którym przybyły artykuły (zamiast całego ~1 MB).
+  Same spisy (kilkadziesiąt bajtów) idą najpierw z pamięci i odświeżają się w tle. `tools/build-index.mjs` sam kasuje
+  kawałki spoza nowego spisu. Starszy, płaski plik aplikacja nadal przeczyta – kopia w telefonie działa dalej. **Przy każdej zmianie pliku z `SHELL` podbij `CACHE`** (`dawka-vN`) –
   robot `tests/cache.mjs` to sprawdza. Artykuły (`articles/*.json`): najpierw sieć, bez internetu ostatnia kopia.
 - Artykuły to pliki w repozytorium: `articles/<data>-<slug>.json` + `articles/index.json` (budowany: `node tools/build-index.mjs`).
   Repo jest publiczne – dlatego **tylko prace z licencją pozwalającą na tłumaczenie i udostępnianie** (niżej). Prywatne dane (postępy, notatki)

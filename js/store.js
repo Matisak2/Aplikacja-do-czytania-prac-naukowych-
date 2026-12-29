@@ -24,6 +24,7 @@ export const DEFAULTS = {
     goalWeek: 5,          /* articles a week */
     goalMonth: 20,        /* articles a month */
     theme: 'light', font: 'serif', size: 2, showEn: true,
+    seenNews: 0,          /* 📣 pomysł 46: ostatnia obejrzana wersja „Co nowego” (0 = jeszcze nic nie widział) */
     hlLast: 'y',          /* the last highlighter colour */
     hlNames: {},          /* own names of the 8 highlighter colours (empty = default) */
     pause: '',            /* ⏸️ catching up: the day the break started ('' = off) – no new article of the day, the oldest unread first */

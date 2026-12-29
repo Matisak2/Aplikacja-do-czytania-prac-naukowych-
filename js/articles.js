@@ -53,22 +53,29 @@ export async function article(id) {
   return cache.get(id);
 }
 /* 🎯 quizzes and summaries of all articles (articles/study.json + 🔒 prywatne) – for the LEK mode and the quick review */
+/* 🛟 B7: duże pliki pomocnicze leżą w kawałkach, a spis mówi, które pobrać. Nazwa kawałka zawiera odcisk
+   zawartości, więc raz pobrany nigdy się nie zmienia – co tydzień dociąga się tylko ten z nowymi artykułami.
+   Starszy, płaski plik (bez `parts`) czytamy tak jak dawniej: kopia w pamięci telefonu dalej działa. */
+async function bigFile(nazwa) {
+  const r = await fetch(`articles/${nazwa}.json`, {cache: 'no-cache'});
+  if (!r.ok) throw new Error(nazwa + ' ' + r.status);
+  const spis = await r.json();
+  if (!Array.isArray(spis?.parts)) return spis;
+  const cz = await Promise.all(spis.parts.map(async f => {
+    const x = await fetch('articles/' + f);
+    if (!x.ok) throw new Error(f + ' ' + x.status);
+    return x.json();
+  }));
+  return Object.assign({}, ...cz);
+}
 export async function study() {
-  if (!STUDY) {
-    const r = await fetch('articles/study.json', {cache: 'no-cache'});
-    if (!r.ok) throw new Error('study ' + r.status);
-    STUDY = {...(await r.json()), ...(SRC ? await SRC.study().catch(() => ({})) : {})};
-  }
+  if (!STUDY) STUDY = {...(await bigFile('study')), ...(SRC ? await SRC.study().catch(() => ({})) : {})};
   return STUDY;
 }
 /* 🔎 słowa z całych tekstów do wyszukiwarki w archiwum (articles/search.json + 🔒 prywatne).
    Błędu nie zapamiętujemy – inaczej szukanie w treściach milczałoby do końca sesji (B18). */
 export async function searchIndex() {
-  if (!SEARCH) {
-    const r = await fetch('articles/search.json');
-    if (!r.ok) throw new Error('search ' + r.status);
-    SEARCH = {...(await r.json()), ...(SRC ? await SRC.search().catch(() => ({})) : {})};
-  }
+  if (!SEARCH) SEARCH = {...(await bigFile('search')), ...(SRC ? await SRC.search().catch(() => ({})) : {})};
   return SEARCH;
 }
 /* 📚 Dodatkowe: pakiety tematyczne (articles/packs.json + 🔒 prywatne) – artykuły poza planem dnia, czytane w dowolnej chwili */

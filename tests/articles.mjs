@@ -1,6 +1,6 @@
 /* 🤖 Robot: every article file has everything the app needs (format: CLAUDE.md → „Format artykułu”) and the index matches the files.
    node tests/articles.mjs   – exit code 1 and a list of problems when something is wrong. */
-import {readdirSync, readFileSync} from 'node:fs';
+import {readdirSync, readFileSync, existsSync} from 'node:fs';
 import {DOMAINS, KINDS} from '../js/domains.js';
 import {GLOSS, AMBIG} from '../js/glossary.js';
 
@@ -17,7 +17,9 @@ const words = a => a.blocks.reduce((s, b) => s + (b.t === 'more' ? wc(b.title) +
 const wordsFull = a => a.blocks.reduce((s, b) => s + (b.t === 'more' ? (b.blocks || []).reduce((x, y) => x + bw(y), 0) : bw(b)), 0);
 
 const skip = ['index.json', 'search.json', 'study.json', 'packs.json', 'audio.json'];
-const pick = d => { try { return readdirSync(d).filter(f => !skip.includes(f) && f.endsWith('.json')); } catch (e) { return []; } };
+/* 🛟 B7: kawałki wyszukiwarki i quizów (search-0-ab12cd34.json) to pliki budowane, nie artykuły */
+const kawalek = /^(search|study)-\d+-[0-9a-f]{8}\.json$/;
+const pick = d => { try { return readdirSync(d).filter(f => !skip.includes(f) && !kawalek.test(f) && f.endsWith('.json')); } catch (e) { return []; } };
 /* 🔒 artykuły z folderu private/ przechodzą dokładnie te same testy formatu – różni je tylko licencja (patrz niżej) */
 const files = [...pick(dir).map(f => ({f, d: dir, priv: false})), ...pick(pdir).map(f => ({f, d: pdir, priv: true}))];
 const ids = new Set();
@@ -169,8 +171,15 @@ try {
   for (const a of all.filter(x => x.long && !x.extra)) { const d = new Date(a.date + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() - (d.getUTCDay() + 6) % 7);
     const k = d.toISOString().slice(0, 10); weeks[k] = (weeks[k] || 0) + 1; }
   for (const [k, n] of Object.entries(weeks)) if (n > 2) err('index.json', `tydzień od ${k}: ${n} długie artykuły (maks. 2)`);
-  /* 🎯 study.json (quizzes + summaries) – built together with the index */
-  const st = JSON.parse(readFileSync(new URL('study.json', dir), 'utf8'));
+  /* 🎯 study.json (quizy i podsumowania) – budowany razem ze spisem, od B7 w kawałkach z odciskiem w nazwie */
+  const czytaj = n => { const m = JSON.parse(readFileSync(new URL(n + '.json', dir), 'utf8'));
+    if (!Array.isArray(m?.parts)) return m;
+    for (const f of m.parts) if (!existsSync(new URL(f, dir))) err(n + '.json', `brak kawałka ${f} – uruchom node tools/build-index.mjs`);
+    return Object.assign({}, ...m.parts.filter(f => existsSync(new URL(f, dir)))
+      .map(f => JSON.parse(readFileSync(new URL(f, dir), 'utf8')))); };
+  const st = czytaj('study'), sr = czytaj('search');
+  for (const id of want) if (!(id in sr)) err('search.json', `${id} nie ma w wyszukiwarce – uruchom node tools/build-index.mjs`);
+  for (const id of Object.keys(sr)) if (!want.has(id)) err('search.json', `${id} nie ma pliku – uruchom node tools/build-index.mjs`);
   for (const id of want) {
     const a = JSON.parse(readFileSync(new URL(id + '.json', dir), 'utf8'));
     if (JSON.stringify(st[id]?.quiz) !== JSON.stringify(a.quiz) || JSON.stringify(st[id]?.keyPoints) !== JSON.stringify(a.keyPoints || []))

@@ -7,6 +7,7 @@ import {quizCard, order, L} from './quiz.js';
 import {streak, goals, counters, BADGES, earned, weekStats, lastWeeks, fieldScores, fieldTrend, known, knownCount, timeline,
   KNOWN_IV, KNOWN_PCT} from './progress.js';
 import {LEK, PYTAN, coverage} from './lekmap.js';
+import {NEWS, LATEST, freshFor} from './news.js';
 import {GLOSS, annotate, glossKey} from './glossary.js';
 import {applyMarks, clearMarks, recolor, selectedIn, COLORS, colorName} from './marks.js';
 import {todayKeys, parse, STEPS, next as revNext} from './review.js';
@@ -124,11 +125,30 @@ async function viewHome() {
       + `<h2 class="atitle">${esc(a.title)}</h2><p class="otitle">${esc(a.titleOrig)}</p><div id="listen"></div>`
       + `<div class="why" data-k="why"><b class="lbl">Dlaczego warto</b>${rich(a.why || '')}</div>`
       + `<a class="btn${done ? ' done' : ''}" href="#/a/${encodeURIComponent(a.id)}">${lbl}</a></section>`;
+  } else if (weekday(day) === 0 && d.settings.sundayQuiz) { main = ''; }
+  else if (!p.next && !all.some(a => a.date > day)) {
+    /* 🆘 pomysł 47: nie ma artykułu na dziś ani nic nie czeka na kolejne dni – automat się nie odezwał.
+       Zamiast „wszystko przeczytane” dajemy co robić: powtórki, Tryb LEK i losowy starszy artykuł do odświeżenia. */
+    const due = todayKeys(d).keys.length;
+    const stare = all.filter(a => store.isRead(a.id) && a.date <= addDays(day, -30));
+    const los = stare.length ? stare[Math.floor(Math.random() * stare.length)] : null;
+    main = '<section class="card today" style="--h:200"><div class="eyebrow">🆘 Brak nowego artykułu</div>'
+      + '<h2 class="atitle">Automat nie dostarczył artykułu na dziś</h2>'
+      + '<p>Nowe prace przygotowuje robot raz w tygodniu (czwartek nad ranem). Jeśli zabrakło ich na kilka dni, '
+      + 'napisz o tym w rozmowie z Claude – a tymczasem seria dni jest do uratowania:</p>'
+      + `<a class="btn" href="#/powtorki">🔁 Powtórki${due ? ` (${due})` : ''}</a>`
+      + '<div class="two"><a class="btn soft" href="#/lek">🎯 Tryb LEK</a><a class="btn soft" href="#/szybko">⚡ Szybka powtórka</a></div>'
+      + (los ? `<p class="mini" style="margin:10px 0 0">Albo odśwież coś starszego: <a href="#/a/${encodeURIComponent(los.id)}">`
+        + `${esc(los.title)}</a>.</p>` : '') + '</section>';
   } else {
-    if (weekday(day) === 0 && d.settings.sundayQuiz) main = '';
-    else main = `<section class="card empty"><div class="big">🌿</div><p><b>Na dziś wszystko przeczytane.</b></p>`
+    main = `<section class="card empty"><div class="big">🌿</div><p><b>Na dziś wszystko przeczytane.</b></p>`
       + `<p>${p.next ? `Kolejny artykuł: ${esc(plDate(p.next.date))}.` : 'Nowe artykuły przygotuje cotygodniowy automat (etap 4).'}</p></section>`;
   }
+  /* 📣 pomysł 46: aplikacja aktualizuje się sama w tle – bez tego nowe rzeczy pojawiałyby się bez słowa */
+  const nowe = freshFor(d.settings.seenNews || 0);
+  const news = nowe.length ? '<section class="card newscard"><h2 class="ch">📣 Co nowego w aplikacji</h2>'
+    + nowe.map(x => `<div class="eyebrow">${esc(x.title)}</div><ul>${x.items.map(i => `<li>${i}</li>`).join('')}</ul>`).join('')
+    + '<button class="btn soft" id="newsOk">Dzięki, wiem</button></section>' : '';
   const back = p.backlog.length ? `<div class="h2">${p.pause ? 'Kolejne do nadrobienia' : 'Zaległe'}</div><section class="card">${p.backlog.map(rowOf).join('')}`
     + (p.more ? `<p class="mini">…i ${p.more} ${p.pause ? plural(p.more, 'kolejny', 'kolejne', 'kolejnych') : plural(p.more, 'starszy', 'starsze', 'starszych')}`
       + ` – wszystkie w zakładce <a href="#/dzialy">🗃️ Działy</a>, bez presji.</p>` : '') + '</section>' : '';
@@ -168,9 +188,11 @@ async function viewHome() {
   app.innerHTML = `<section class="hello"><h1>${greeting()}</h1><p>Twoja dawka wiedzy na dziś 💊</p>`
     + `<div class="pills"><span class="pill fire${st.n ? '' : ' off'}">🔥 ${st.n} ${plural(st.n, 'dzień', 'dni', 'dni')} z rzędu</span>`
     + `<span class="pill">🎯 ${gl.week.done}/${gl.week.goal} w tygodniu</span></div></section>`
-    + `${login}${pause}${sunday}${main}${rev}${back}<div id="qbox"></div>${week}`
+    + `${news}${login}${pause}${sunday}${main}${rev}${back}<div id="qbox"></div>${week}`
     + '<div class="qlinks"><a class="btn soft" href="#/lek">🎯 Tryb LEK</a><a class="btn soft" href="#/szybko">⚡ Szybka powtórka</a></div>';
   wirePause(viewHome);
+  /* 📣 „Co nowego” znika po potwierdzeniu i nie wraca aż do następnej aktualizacji */
+  $('#newsOk')?.addEventListener('click', () => { store.setSetting('seenNews', LATEST); viewHome(); });
   /* 🎧 przycisk „Posłuchaj” wprost z ekranu Dziś – pełny artykuł (fiszki, rozdziały), bo plan dnia ma tylko wpis ze spisu */
   if (p.main) article(p.main.id).then(full => { if (view === '/') listenCard(full); }).catch(() => {});
   /* 🎧 „Posłuchaj zaległych” – pojawia się, gdy nagranie ma co najmniej dwa nieprzeczytane artykuły z planu */
@@ -1716,6 +1738,8 @@ addEventListener('hashchange', () => {
   route();
 });
 applyLook();
+/* 📣 pomysł 46: świeża instalacja nie dostaje listy zmian, których i tak nie zna – zaczyna od bieżącej wersji */
+if (!store.settings().seenNews && !Object.keys(store.data().read).length) store.setSetting('seenNews', LATEST);
 route();
 /* 🛟 B4: pozycja czytania zapisuje się najwyżej raz na 10 s – przy zgaszeniu ekranu albo zamknięciu aplikacji dopisujemy resztę */
 addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') store.flushPos(); });

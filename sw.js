@@ -6,13 +6,15 @@
    Wyjątek – search.json i study.json (duże, a zmieniają się raz w tygodniu): najpierw pamięć, świeża kopia dociąga się w tle
    (stale-while-revalidate), żeby szukanie i Tryb LEK ruszały od razu i nie pobierały kilkuset kilobajtów w każdej sesji.
    Fonts and the Firebase SDK (versioned URLs): cache first. Firestore/Auth traffic is never touched. */
-const CACHE = 'dawka-v25';
+const CACHE = 'dawka-v26';
 const SHELL = ['./', './index.html', './style.css', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png',
   './apple-touch-icon.png', './js/app.js', './js/util.js', './js/domains.js', './js/store.js', './js/articles.js', './js/quiz.js', './js/cloud.js', './js/progress.js', './js/review.js', './js/push.js',
-  './js/glossary.js', './js/marks.js', './js/merge.js', './js/player.js', './js/parts.js', './js/private.js', './js/artindex.js', './js/lekmap.js'];
+  './js/glossary.js', './js/marks.js', './js/merge.js', './js/player.js', './js/parts.js', './js/private.js', './js/artindex.js', './js/lekmap.js', './js/news.js'];
 const SHELL_URLS = new Set(SHELL.map(u => new URL(u, self.location.href).pathname));
 const DATA = 'dawka-articles';
-const BIGDATA = /\/articles\/(search|study)\.json$/; /* duże pliki pomocnicze – z pamięci, odświeżane w tle */
+const BIGDATA = /\/articles\/(search|study)\.json$/; /* spisy kawałków – z pamięci, odświeżane w tle */
+/* 🛟 B7: kawałek ma odcisk zawartości w nazwie, więc jego treść nigdy się nie zmienia – raz pobrany zostaje na zawsze */
+const BIGPART = /\/articles\/(search|study)-\d+-[0-9a-f]{8}\.json$/;
 
 self.addEventListener('install', e => {
   e.waitUntil((async () => {
@@ -78,6 +80,8 @@ self.addEventListener('fetch', e => {
     e.respondWith(shellFirst(req, './index.html'));
   } else if (url.origin === location.origin && BIGDATA.test(url.pathname)) {
     e.respondWith(staleWhileRevalidate(req, DATA));
+  } else if (url.origin === location.origin && BIGPART.test(url.pathname)) {
+    e.respondWith(cacheFirst(req, DATA));
   } else if (url.origin === location.origin && /\/articles\/img\//.test(url.pathname)) {
     /* 🖼️ ryciny i zdjęcia: raz pobrane nigdy się nie zmieniają (nowa wersja = nowa nazwa pliku) – z pamięci, bez pytania sieci */
     e.respondWith(cacheFirst(req, DATA));

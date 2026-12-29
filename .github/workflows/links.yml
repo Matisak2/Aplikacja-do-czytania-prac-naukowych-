@@ -1,0 +1,23 @@
+# 🔗 Raz w tygodniu (poniedziałek 5:41 UTC) robot naprawdę puka pod każdy odnośnik do źródła: DOI, PMC i pliki
+# dokumentów urzędowych. Wydawcy zmieniają adresy i wycofują prace – bez tego artykuł po roku potrafi prowadzić donikąd,
+# a przy pracy naukowej możliwość sprawdzenia u źródła to połowa wartości.
+# Odnośnik, który zwraca 404 albo 410, wywraca ten robot (to błąd w artykule). Brak połączenia, 403 czy awaria serwera
+# wydawcy to tylko uwaga w dzienniku – inaczej cudza awaria psułaby nam co tydzień wynik.
+name: Robot – odnośniki do źródeł
+on:
+  schedule:
+    - cron: '41 5 * * 1'
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Sprawdzenie odnośników w sieci
+        run: ONLINE=1 node tests/links.mjs

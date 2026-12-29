@@ -32,6 +32,10 @@ jobs:
         run: node tests/private.mjs
       - name: Lektor (jednostki, dawki, progi, SSML)
         run: node tests/speech.mjs
+      - name: Zasady z CLAUDE.md (czas, wydawnictwa, rotacja, winiety)
+        run: node tests/rules.mjs
+      - name: Odnośniki do źródeł (kształt DOI, PMID, PMCID)
+        run: node tests/links.mjs
       - name: Nowy numer wersji przy zmianie plików (sw.js CACHE)
         run: node tests/cache.mjs "${{ github.event.before || github.event.pull_request.base.sha }}"
       - name: Wszystkie ekrany jak na telefonie

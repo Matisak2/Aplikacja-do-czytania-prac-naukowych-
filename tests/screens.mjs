@@ -138,6 +138,12 @@ for (const theme of ['light', 'dark', 'oled']) { /* 🌑 czarny motyw sprawdzamy
   /* other articles may mention both words too – it is enough that the right one is found */
   const adr = 'main .row[href="#/a/2026-11-28-niedoczynnosc-kory-nadnerczy"]';
   if (await page.locator(adr).count() !== 1) problems.push(`[${theme}] wyszukiwanie bez polskich znaków nie działa`);
+  /* 🛟 B7: szukanie w całych tekstach – słowo „obowiązują” jest tylko w treści jednego artykułu,
+     więc znajdzie je wyłącznie wyszukiwarka pełnotekstowa (czyli kawałki articles/search-*.json) */
+  await page.fill('#q', 'obowiazuja'); await page.waitForTimeout(700);
+  if (await page.locator('main .row[href="#/a/2026-12-19-wses-ostre-zapalenie-uchylkow"]').count() !== 1)
+    problems.push(`[${theme}] szukanie w całych tekstach nie działa (kawałki search-*.json)`);
+  await page.fill('#q', ''); await page.waitForTimeout(400);
   await check(page, 'szukaj', theme);
   await page.fill('#q', 'alvarado'); await page.waitForTimeout(700);
   if (!await page.locator('main .row').count()) problems.push(`[${theme}] wyszukiwanie w treści artykułów nie działa`);
@@ -226,6 +232,19 @@ for (const theme of ['light', 'dark', 'oled']) { /* 🌑 czarny motyw sprawdzamy
   await page.waitForTimeout(400);
   if (!/wczytana i połączona/.test(await page.locator('#toast').textContent()))
     problems.push(`[${theme}] kopia zapasowa: wczytanie pliku nic nie powiedziało`);
+
+  /* 📣 „Co nowego” pokazuje się po aktualizacji i znika po potwierdzeniu (pomysł 46) */
+  await page.evaluate(() => {
+    const d = JSON.parse(localStorage.getItem('dw_v1')); d.settings.seenNews = 1;
+    localStorage.setItem('dw_v1', JSON.stringify(d));
+  });
+  await page.goto(url + '#/'); await page.reload(); await page.waitForSelector('.today, .empty');
+  if (!await page.locator('.newscard').count()) problems.push(`[${theme}] „Co nowego” nie pokazało się po aktualizacji`);
+  await check(page, 'co-nowego', theme);
+  await page.click('#newsOk'); await page.waitForTimeout(300);
+  if (await page.locator('.newscard').count()) problems.push(`[${theme}] „Co nowego” nie znika po potwierdzeniu`);
+  await page.reload(); await page.waitForSelector('.today, .empty');
+  if (await page.locator('.newscard').count()) problems.push(`[${theme}] „Co nowego” wraca po odświeżeniu`);
 
   await page.goto(url + '#/ustawienia'); await page.waitForSelector('[data-pause="0"]'); await page.click('[data-pause="0"]');
   /* 🌙 „Auto” follows the phone's dark mode */

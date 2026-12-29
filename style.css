@@ -355,6 +355,11 @@ body[data-theme=dark] .qrow .ic{background:hsl(var(--h) 30% 20%)}
 .wx{flex:none;width:30px;height:30px;border-radius:50%;background:var(--surface);border:1px solid var(--line);color:var(--muted);font-weight:900}
 .chip.wish{background:var(--acc-soft);border-color:var(--acc-line);color:var(--acc-ink)}
 .chip.stale{background:#fef3c7;border-color:#fde68a;color:#92400e}
+/* 📣 „Co nowego” po aktualizacji (pomysł 46) */
+.newscard{background:linear-gradient(160deg,var(--acc-soft),var(--surface) 70%);border-color:var(--acc-line)}
+.newscard ul{margin:.3em 0 .8em;padding-left:1.15em}
+.newscard li{margin:.3em 0;font-size:14px;line-height:1.45}
+.newscard .eyebrow{margin-top:.5em}
 /* 🧰 narzędzia artykułu: na dyżur, same tabele, wszystkie oryginały (pomysły 9, 26, 27) */
 .tools{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
 .tools button{flex:1 1 auto;font-family:var(--ui);font-size:13px;font-weight:800;border-radius:12px;padding:8px 10px;
