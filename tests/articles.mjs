@@ -5,6 +5,7 @@ import {DOMAINS, KINDS} from '../js/domains.js';
 import {GLOSS, AMBIG} from '../js/glossary.js';
 
 const dir = new URL('../articles/', import.meta.url);
+const pdir = new URL('../private/', import.meta.url); /* 🔒 prywatne artykuły – poza repozytorium, sprawdzane tak samo */
 const bad = [];
 const err = (f, m) => bad.push(`${f}: ${m}`);
 const str = x => typeof x === 'string' && x.trim().length > 0;
@@ -15,13 +16,19 @@ const bw = b => wc(b.t === 'table' ? b.rows.flat().join(' ') : [].concat(b.pl).j
 const words = a => a.blocks.reduce((s, b) => s + (b.t === 'more' ? wc(b.title) + wc(b.sum) : bw(b)), 0);
 const wordsFull = a => a.blocks.reduce((s, b) => s + (b.t === 'more' ? (b.blocks || []).reduce((x, y) => x + bw(y), 0) : bw(b)), 0);
 
-const files = readdirSync(dir).filter(f => !['index.json', 'search.json', 'study.json', 'packs.json', 'audio.json'].includes(f) && f.endsWith('.json'));
+const skip = ['index.json', 'search.json', 'study.json', 'packs.json', 'audio.json'];
+const pick = d => { try { return readdirSync(d).filter(f => !skip.includes(f) && f.endsWith('.json')); } catch (e) { return []; } };
+/* 🔒 artykuły z folderu private/ przechodzą dokładnie te same testy formatu – różni je tylko licencja (patrz niżej) */
+const files = [...pick(dir).map(f => ({f, d: dir, priv: false})), ...pick(pdir).map(f => ({f, d: pdir, priv: true}))];
 const ids = new Set();
 const all = [];
-for (const f of files) {
+for (const {f, d, priv} of files) {
   let a;
-  try { a = JSON.parse(readFileSync(new URL(f, dir), 'utf8')); } catch (e) { err(f, 'to nie jest poprawny JSON – ' + e.message); continue; }
+  try { a = JSON.parse(readFileSync(new URL(f, d), 'utf8')); } catch (e) { err(f, 'to nie jest poprawny JSON – ' + e.message); continue; }
+  a.__priv = priv;
   all.push(a);
+  if (priv && a.priv !== true) err(f, 'prywatny artykuł musi mieć "priv": true – dopiero wtedy aplikacja szuka treści w chmurze');
+  if (!priv && a.priv !== undefined) err(f, 'pole "priv" tylko w prywatnych artykułach (folder private/)');
   if (a.id + '.json' !== f) err(f, `id „${a.id}” nie zgadza się z nazwą pliku`);
   if (!/^\d{4}-\d\d-\d\d$/.test(a.date || '') || !a.id?.startsWith(a.date)) err(f, 'data (YYYY-MM-DD) musi być początkiem id');
   if (ids.has(a.id)) err(f, 'powtórzone id'); ids.add(a.id);
@@ -35,8 +42,11 @@ for (const f of files) {
   const official = /^Dokument urzędowy/.test(a.license?.name || '');
   if (!str(s.citation) || !str(s.journal) || !s.year || !(s.doi || s.pmid || (official && /^https:\/\//.test(s.url || ''))))
     err(f, 'source: citation, journal, year i doi lub pmid (dokument urzędowy: url)');
-  if (!(official ? /^https:\/\//.test(a.license?.url || '') : LICENSES.test(a.license?.name || '') && /^https:\/\/creativecommons\.org\//.test(a.license?.url || ''))
-    || !str(a.license?.changes)) err(f, `licencja „${a.license?.name}” niedozwolona lub niepełna (bez ND; potrzebne url i opis zmian)`);
+  /* 🔒 prywatny artykuł to tłumaczenie wyłącznie na użytek właściciela, nieudostępniane dalej – licencja nie musi na to pozwalać.
+     Źródło i opis zmian muszą być tak samo, żeby zawsze było wiadomo, skąd tekst pochodzi i co w nim zmieniono. */
+  const okLic = priv ? str(a.license?.name) : official ? /^https:\/\//.test(a.license?.url || '')
+    : LICENSES.test(a.license?.name || '') && /^https:\/\/creativecommons\.org\//.test(a.license?.url || '');
+  if (!okLic || !str(a.license?.changes)) err(f, `licencja „${a.license?.name}” niedozwolona lub niepełna (bez ND; potrzebne url i opis zmian)`);
   if (!Array.isArray(a.blocks) || a.blocks.length < 3) err(f, 'za mało bloków tekstu');
   const check = (b, at) => {
     if (['h', 'h3', 'p'].includes(b.t)) { if (!str(b.pl)) err(f, at + ': brak pl'); if (b.en !== undefined && !str(b.en)) err(f, at + ': puste en'); }
@@ -82,7 +92,14 @@ for (const f of files) {
 
 /* 📚 packs.json: every extra article sits in a pack, every pack item has a file */
 try {
-  const P = JSON.parse(readFileSync(new URL('packs.json', dir), 'utf8')).packs;
+  const pub = JSON.parse(readFileSync(new URL('packs.json', dir), 'utf8')).packs;
+  /* 🔒 pakiety z prywatnych artykułów mają własny private/packs.json – inaczej ich identyfikatory trafiłyby do publicznego repozytorium */
+  let priv = [];
+  try { priv = JSON.parse(readFileSync(new URL('packs.json', pdir), 'utf8')).packs || []; } catch (e) { priv = []; }
+  const P = [...pub, ...priv];
+  const privId = new Set(all.filter(a => a.__priv).map(a => a.id));
+  for (const p of pub) for (const g of p.groups || []) for (const id of g.items || [])
+    if (privId.has(id)) err('packs.json', `${p.id}: ${id} jest prywatny – przenieś go do private/packs.json`);
   const inPacks = new Set();
   for (const p of P) {
     for (const k of ['id', 'icon', 'title', 'intro']) if (!str(p[k])) err('packs.json', `pakiet bez pola ${k}`);
@@ -111,7 +128,8 @@ try {
 /* index.json = the files (node tools/build-index.mjs) */
 try {
   const idx = JSON.parse(readFileSync(new URL('index.json', dir), 'utf8')).articles;
-  const want = new Set(all.map(a => a.id)), have = new Set(idx.map(a => a.id));
+  /* w index.json są tylko publiczne artykuły – spis prywatnych robi `node scripts/arts.mjs` i leży w chmurze właściciela */
+  const want = new Set(all.filter(a => !a.__priv).map(a => a.id)), have = new Set(idx.map(a => a.id));
   for (const id of want) if (!have.has(id)) err('index.json', `brak ${id} – uruchom node tools/build-index.mjs`);
   for (const id of have) if (!want.has(id)) err('index.json', `${id} nie ma pliku`);
   for (const e of idx) { const a = all.find(x => x.id === e.id);

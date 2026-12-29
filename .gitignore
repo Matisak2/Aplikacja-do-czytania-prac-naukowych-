@@ -1,1 +1,5 @@
 node_modules/
+# 🔒 Prywatne artykuły: tłumaczenia prac, których licencja nie pozwala udostępniać dalej – wyłącznie na użytek
+# właściciela. Ich miejsce to jego chmura (Firestore users/<uid>/arts, wysyła `node scripts/arts.mjs`),
+# nigdy to publiczne repozytorium. Ten wpis jest zabezpieczeniem, żeby nie trafiły tu przez przypadek.
+private/

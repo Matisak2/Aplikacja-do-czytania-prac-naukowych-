@@ -25,12 +25,18 @@ for (const u of uid ? [await F.collection('users').doc(uid).get()] : []) {
   const parts = {};
   got.forEach((p, i) => { if (p.exists) parts[names[i]] = p.data(); });
   const S = join(u.data(), parts);
+  /* 🔒 prywatne artykuły nie leżą w repozytorium, tylko w users/<uid>/arts – bez nich powiadomienia pomijałyby artykuł dnia */
+  let idx = index;
+  try {
+    const pi = await u.ref.collection('arts').doc('_index').get();
+    if (pi.exists && pi.data().json) idx = [...index, ...JSON.parse(pi.data().json)];
+  } catch (e) { console.log('⚠️ Nie udało się odczytać spisu prywatnych artykułów:', e.message); }
   users++;
   const logRef = u.ref.collection('srv').doc('pushlog'), log = (await logRef.get()).data() || {};
-  const todo = mode === 'test' ? ['test'] : slots({S, day, now, log, index});
+  const todo = mode === 'test' ? ['test'] : slots({S, day, now, log, index: idx});
   for (const slot of todo) {
     const msg = slot === 'test' ? {title: '🔔 Próba powiadomień', body: 'Działa! Rano przyjdzie artykuł dnia, wieczorem – przypomnienie. 💊',
-      url: './', tag: 'test'} : message(slot, {S, day, index});
+      url: './', tag: 'test'} : message(slot, {S, day, index: idx});
     /* „sent” is written first: a crash half-way never sends the same message twice */
     const byl = log[slot];
     if (slot !== 'test') await logRef.set({[slot]: day}, {merge: true});

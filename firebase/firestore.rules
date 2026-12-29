@@ -2,6 +2,8 @@ rules_version = '2';
 // Dawka Wiedzy: each logged-in user reads and writes only his own document users/<uid> and what is under it
 // (push = this phone's notification address, srv = what the automat already sent). pub/vapid = the public notification key.
 // srv/vapid (the private key) stays closed – only the automat (admin) reads it.
+// arts = 🔒 private articles (js/private.js): translations only for the owner. The wildcard below already covers them,
+// so this file needs no change – nobody but the owner can read users/<uid>/arts.
 service cloud.firestore {
   match /databases/{database}/documents {
     match /users/{uid} {

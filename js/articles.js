@@ -1,35 +1,83 @@
 // Articles live in articles/: index.json (the list with dates) + one JSON file per article (format: CLAUDE.md → „Format artykułu”).
+// 🔒 Prywatne artykuły nie leżą w repozytorium, tylko w chmurze właściciela – dostarcza je js/private.js, który app.js
+// podłącza przez setPrivate() dopiero po zalogowaniu. Bez tego moduł zachowuje się jak dawniej, co jest ważne,
+// bo korzystają z niego także skrypty automatów w Node (nie wiedzą nic o Firebase).
 import {addDays} from './util.js';
 
-let IDX = null;
+let PUB = null;     /* articles/index.json */
+let PRIV = null;    /* 🔒 spis z chmury (null = jeszcze nieczytany) */
+let ALL = null;     /* złożony spis – przeliczany, gdy któraś z części się zmieni */
+let SRC = null;     /* js/private.js albo null, gdy nikt nie jest zalogowany */
 const cache = new Map();
+const byDate = l => l.slice().sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
+
+let STUDY = null, PACKS = null, SEARCH = null;
+/* 🔒 app.js podaje tu moduł prywatnych artykułów po zalogowaniu, a po wylogowaniu null – wtedy te treści znikają z aplikacji */
+export function setPrivate(mod) {
+  SRC = mod || null; PRIV = null; ALL = null; STUDY = null; PACKS = null; SEARCH = null;
+  for (const [id, a] of cache) if (a.priv) cache.delete(id);
+}
+/* czy artykuł o tym id jest prywatny (dopiero po wczytaniu spisu) */
+export const isPrivate = id => !!(ALL || []).find(a => a.id === id)?.priv;
+/* prywatny artykuł, a nikt nie jest zalogowany – aplikacja ma wtedy co napisać zamiast „błąd sieci” */
+export const needsLogin = id => isPrivate(id) && !SRC;
+/* lista prywatnych artykułów, które widzi aplikacja (⚙️ Ustawienia i eksport kopii) */
+export const privList = () => (PRIV || []).slice();
 
 export async function list() {
-  if (!IDX) {
+  if (!PUB) {
     const r = await fetch('articles/index.json', {cache: 'no-cache'});
     if (!r.ok) throw new Error('index ' + r.status);
-    IDX = ((await r.json()).articles || []).slice().sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
+    PUB = (await r.json()).articles || [];
+    ALL = null;
   }
-  return IDX;
+  if (SRC && !PRIV) {
+    try { PRIV = (await SRC.index()).map(a => ({...a, priv: true})); }
+    catch (e) { PRIV = []; } /* brak internetu – prywatne doczytają się przy następnym podejściu */
+    ALL = null;
+  }
+  return ALL ||= byDate([...PUB, ...(PRIV || [])]);
 }
 export async function article(id) {
   if (!cache.has(id)) {
-    const r = await fetch(`articles/${encodeURIComponent(id)}.json`);
-    if (!r.ok) throw new Error(id + ' ' + r.status);
-    cache.set(id, await r.json());
+    await list().catch(() => {}); /* spis mówi, skąd wziąć treść; bez niego zostaje zwykła ścieżka publiczna */
+    if (isPrivate(id)) {
+      if (!SRC) throw new Error('🔒 zaloguj się');
+      cache.set(id, {...(await SRC.article(id)), priv: true});
+    } else {
+      const r = await fetch(`articles/${encodeURIComponent(id)}.json`);
+      if (!r.ok) throw new Error(id + ' ' + r.status);
+      cache.set(id, await r.json());
+    }
   }
   return cache.get(id);
 }
-/* 🎯 quizzes and summaries of all articles (articles/study.json) – for the LEK mode and the quick review */
-let STUDY = null;
+/* 🎯 quizzes and summaries of all articles (articles/study.json + 🔒 prywatne) – for the LEK mode and the quick review */
 export async function study() {
-  if (!STUDY) { const r = await fetch('articles/study.json', {cache: 'no-cache'}); if (!r.ok) throw new Error('study ' + r.status); STUDY = await r.json(); }
+  if (!STUDY) {
+    const r = await fetch('articles/study.json', {cache: 'no-cache'});
+    if (!r.ok) throw new Error('study ' + r.status);
+    STUDY = {...(await r.json()), ...(SRC ? await SRC.study().catch(() => ({})) : {})};
+  }
   return STUDY;
 }
-/* 📚 Dodatkowe: pakiety tematyczne (articles/packs.json) – artykuły poza planem dnia, czytane w dowolnej chwili */
-let PACKS = null;
+/* 🔎 słowa z całych tekstów do wyszukiwarki w archiwum (articles/search.json + 🔒 prywatne).
+   Błędu nie zapamiętujemy – inaczej szukanie w treściach milczałoby do końca sesji (B18). */
+export async function searchIndex() {
+  if (!SEARCH) {
+    const r = await fetch('articles/search.json');
+    if (!r.ok) throw new Error('search ' + r.status);
+    SEARCH = {...(await r.json()), ...(SRC ? await SRC.search().catch(() => ({})) : {})};
+  }
+  return SEARCH;
+}
+/* 📚 Dodatkowe: pakiety tematyczne (articles/packs.json + 🔒 prywatne) – artykuły poza planem dnia, czytane w dowolnej chwili */
 export async function packs() {
-  if (!PACKS) { const r = await fetch('articles/packs.json', {cache: 'no-cache'}); if (!r.ok) throw new Error('packs ' + r.status); PACKS = (await r.json()).packs || []; }
+  if (!PACKS) {
+    const r = await fetch('articles/packs.json', {cache: 'no-cache'});
+    if (!r.ok) throw new Error('packs ' + r.status);
+    PACKS = [...((await r.json()).packs || []), ...(SRC ? await SRC.packs().catch(() => []) : [])];
+  }
   return PACKS;
 }
 /* keep the next articles on the phone (the service worker stores what was fetched) – for reading without internet */

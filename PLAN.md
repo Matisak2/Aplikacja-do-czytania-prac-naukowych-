@@ -67,3 +67,23 @@ Kolejny etap zaczynamy dopiero na wyraźną komendę Matiego. Po każdym etapie:
 - [x] 🎯 Tryb LEK, 🎯 wyniki w dziedzinach, 📑 spis treści, ⚡ szybka powtórka, 🌙 motyw „Auto”.
 - [x] 🎧 Czytanie na głos (lektor): nagrania WaveNet w Firebase Storage, odtwarzacz w tle, ekran blokady, podświetlanie akapitu.
 - [ ] Na później (do decyzji): zwinięcie siatki odznak.
+
+## Etap 6A: 🔒 Prywatne artykuły (zgoda Matiego, 29.12) ✅
+Repozytorium jest publiczne, więc pełne tłumaczenie pracy z klauzulą „ND” byłoby jej rozpowszechnianiem.
+Rozwiązanie: kod zostaje publiczny, a treści, których nie wolno udostępniać, idą do prywatnej części chmury Matiego –
+tam jest to naprawdę użytek osobisty, więc tłumaczenie może być pełne i wierne, z przyciskiem **EN** przy każdym akapicie.
+- [x] `js/private.js` – czytanie z Firestore `users/<uid>/arts` (spis, pakiety, quizy, wyszukiwarka, treść artykułu).
+- [x] `js/articles.js` – jeden spis z publicznych i prywatnych; treść z właściwego miejsca; po wylogowaniu prywatne znikają.
+- [x] `scripts/arts.mjs` – wysyłka z lokalnego folderu `private/` (poza repozytorium); nigdy nie kasuje sam.
+- [x] Aplikacja: plakietka 🔒, „zaloguj się” zamiast „sprawdź internet”, licznik w ⚙️, zapis własnej kopii do pliku.
+- [x] Powiadomienia (`notify.mjs`) widzą prywatny artykuł dnia.
+- [x] Roboty: `tests/private.mjs` (nowy) i `tests/articles.mjs` sprawdzający folder `private/` tak samo jak publiczny.
+- [x] Zasady w `CLAUDE.md`: dwie drogi licencyjne – publiczna (tylko CC) i prywatna (pełne tłumaczenie na użytek własny).
+- [ ] Lektor 🎧 prywatnych artykułów – wymaga osobnych reguł Firebase Storage (nagranie z samym linkiem jest dostępne dla każdego, kto go ma).
+- [ ] Mati: zalogować się w aplikacji na telefonie, żeby prywatne artykuły były widoczne.
+
+## Etap 6B: ✂️ Zmiana tematyki na chirurgiczną + zdjęcia (do zaczęcia na komendę)
+- [ ] `CLAUDE.md`: 4 dni chirurgii (pn, wt, śr, pt) + 2 dni interny/POZ pod LEK (czw, sb), niedziela bez zmian.
+- [ ] Zdjęcia kliniczne i ryciny w artykułach (`articles/img/<id>/`, WebP do ok. 150 KB, ładowane przy przewinięciu, podpis i źródło).
+- [ ] 📦 Pakiet „Szycie ran i plastyki”, potem 📦 „Ropnie i mała chirurgia skóry”.
+- [ ] Decyzja: osobna dziedzina `chirurgia-tech` („Chirurgia: technika i mała chirurgia”) czy jedna „Chirurgia”.

@@ -47,6 +47,19 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
   `parts/notes` = `{notes, noteTs}`; `split`/`join`/`sizes`, testy w `tests/logic.mjs`. Zapis wysyła **tylko zmienione dokumenty**,
   a zwykły `setDoc` głównego sam usuwa duże mapy ze starszej kopii – to cała migracja. Nieudany zapis **widać w aplikacji**
   (`onProblem` → pasek na ekranie Dziś i komunikat w ⚙️ razem z rozmiarem największego dokumentu), nigdy tylko w konsoli.
+  `private.js` (🔒 **prywatne artykuły**: prace, których licencja nie pozwala udostępniać dalej – klauzula „ND” – albo zamknięte,
+  przetłumaczone **w całości wyłącznie na użytek Matiego**. Repozytorium jest publiczne, więc ich treści **nigdy** w nim nie ma;
+  leżą w Firestore `users/<uid>/arts`: `_index` (spis + liczba części), `_packs` (pakiety 📚), `_study<n>` (quizy i podsumowania),
+  `_search<n>` (słowa do wyszukiwarki), `<id>` (`{json, h}` – cały artykuł jako tekst, bo Firestore nie przyjmuje tablicy w tablicy,
+  a tak wyglądają wiersze tabel). Duże spisy idą w częściach po ok. 700 KB, żeby żaden dokument nie zbliżył się do limitu 1 MB.
+  `js/articles.js` składa spis publiczny i prywatny w jedną całość (`setPrivate`, podpinane po zalogowaniu, odpinane po wylogowaniu –
+  wtedy prywatne treści znikają też z pamięci). Dla Matiego wszystko działa tak samo: plan dnia, seria, quizy, Tryb LEK, fiszki,
+  wyszukiwarka, Działy, pakiety; w listach jest plakietka 🔒, a bez zalogowania artykuł mówi „zaloguj się”, a nie „sprawdź internet”.
+  ⚠️ Lektor 🎧 prywatnych artykułów jeszcze nie nagrywa (`tts.mjs` czyta pliki z repozytorium, a nagranie w Storage byłoby dostępne
+  dla każdego, kto ma link – potrzeba osobnych reguł Storage). Własną kopię prywatnych artykułów zapisuje ⚙️ → 📄 „Zapisz prywatne artykuły”.
+  Wysyłka: `node scripts/arts.mjs` z lokalnego folderu `private/` (w `.gitignore`); `MODE=list` pokazuje zawartość chmury,
+  `MODE=remove ID=<id>` usuwa jeden artykuł. Skrypt **nigdy nie kasuje sam** – w świeżym kontenerze automatu `private/` bywa pusty,
+  więc „sprzątanie” wyczyściłoby całą bibliotekę; spisy są dopisywane do tych, które już są w chmurze.
 - **Firebase**: projekt `aplikacja-do-czytania-prac` (osobny od Budżetu i Kalendarza), SDK z gstatic, wersja zamrożona 10.14.1.
   Reguły Firestore: `firebase/firestore.rules` (wklejone w konsoli) – każdy czyta i zapisuje tylko swój dokument.
 - `sw.js`: offline. Pliki aplikacji (`SHELL`) zawsze komplet jednej wersji. `search.json` i `study.json` (duże, zmieniają się raz
@@ -108,6 +121,10 @@ Opcjonalnie `poland` (lista zdań: 🇵🇱 **„Jak to wygląda w Polsce”** �
 dodawaj, gdy praca dotyczy czegoś, co w Polsce wygląda inaczej), `stale` (`{at, why}` – ⚠️ „coś się zmieniło od publikacji”,
 patrz kwartalny przegląd niżej; tekst pracy zostaje bez zmian) i `wish` (temat życzenia z `plan/zyczenia.json`, 3–80 znaków –
 wtedy aplikacja sama skreśla je z kolejki, a artykuł dostaje plakietkę 💡 „Na Twoje życzenie”).
+Opcjonalnie `priv: true` – 🔒 **artykuł prywatny**: plik leży w `private/` (nigdy w `articles/`), licencja może być dowolna
+(w `license.name` napisz wprost, czyja to praca i że tłumaczenie jest tylko na użytek własny; `license.changes` i `source` jak zawsze),
+a treść idzie do chmury przez `node scripts/arts.mjs`. Pakiety takich artykułów opisuje `private/packs.json` – ich identyfikatory
+nie mogą trafić do publicznego `articles/packs.json` (robot tego pilnuje).
 Opcjonalnie `extra` (id pakietu z `articles/packs.json` – artykuł dodatkowy, data = dzień dodania; robot sprawdza, że jest w pakiecie). Opcjonalnie `gloss` (`{"SKRÓT": "wyjaśnienie"}`) – **tylko** skróty spoza `js/glossary.js` albo doprecyzowanie skrótu z `AMBIG`
 w kontekście tego artykułu. Skrótu, który jest już w `GLOSS` (a nie ma go w `AMBIG`), nie wolno opisać inaczej – robot to odrzuci.
 Nowe skróty najlepiej dopisywać od razu do `GLOSS`: wtedy są rozpoznawane także w innych artykułach i widać je w 📖 Słowniczku.
@@ -134,8 +151,15 @@ tylko napisz Matiemu krótko, ile ma do nadrobienia, i że automat wróci po wy�
    JAMA Network Open, CMAJ, Am Fam Physician – jeśli licencja pozwala, czasopisma towarzystw naukowych, Cochrane z licencją CC, BMC/PLOS
    do badań). Wydawnictwa masowe (MDPI, Frontiers, Cureus, Hindawi) **tylko gdy w danym temacie nie ma nic lepszego** – wtedy w „Czytaj
    krytycznie” punkt o czasopiśmie i jego ograniczeniach; najwyżej 1 taka praca w tygodniu. Prace jednego autora w słabszych czasopismach – też z ramką.
-2. **Licencja**: pełne tłumaczenie tylko dla CC BY, CC BY-SA, CC BY-NC, CC BY-NC-SA 4.0 lub CC0; wersja 3.0 tych licencji – tylko za zgodą Matiego (sprawdź `get_copyright_status`;
-   brak potwierdzonej licencji = nie publikuj). **Bez „ND”** (zakaz utworów zależnych). W `license.changes` opisz zmiany.
+2. **Licencja** – dwie drogi, wybierane po sprawdzeniu `get_copyright_status`:
+   - **Publicznie** (folder `articles/`, w repozytorium): pełne tłumaczenie tylko dla CC BY, CC BY-SA, CC BY-NC, CC BY-NC-SA 4.0 lub CC0;
+     wersja 3.0 tych licencji – tylko za zgodą Matiego. **Bez „ND”.** Brak potwierdzonej licencji = tu nie publikuj.
+   - 🔒 **Prywatnie** (folder `private/`, `priv: true`, treść tylko w chmurze Matiego): pracę z „ND” albo zamkniętą, jeśli dasz radę
+     przeczytać pełny tekst, tłumacz **w całości i wiernie** – to użytek osobisty jednej osoby, nic nie jest udostępniane dalej.
+     Nie wolno z artykułem prywatnym zrobić nic, co wystawia go publicznie (repozytorium, `articles/packs.json`, publiczne spisy).
+     Nie pisz artykułu z samego abstraktu – bez pełnego tekstu odpuść pracę i powiedz o tym Matiemu w podsumowaniu.
+   W obu drogach `license.changes` opisuje zmiany, a `source` (autorzy, czasopismo, rok, DOI/PMID) musi być kompletne.
+   Wybieraj **publiczną drogę, gdy licencja na to pozwala** – wtedy artykuł działa bez logowania, ma lektora i jest w kopii w Git.
 3. **Proporcje**: domyślnie 60% podstaw / 40% nowości (ustawienie `basics`). Dziedziny wg wag z ustawień (chirurgia i POZ = „więcej”),
    ginekologia i położnictwo tak, **psychiatria – nie**. Nastawienie na LEK i na to, co potrzebne każdemu lekarzowi.
    **Rotacja**: każda dziedzina z wagą ≥ 1 (Normalnie/Więcej) co najmniej raz na 4 tygodnie – sprawdź w `articles/index.json`, których dziedzin
@@ -162,7 +186,10 @@ tylko napisz Matiemu krótko, ile ma do nadrobienia, i że automat wróci po wy�
 ## Testowanie
 - `node tests/logic.mjs` – seria dni, dzień ochronny, cele, odznaki, fiszki i ich limity, plan dnia, okna powiadomień, łączenie notatek,
   wyniki w dziedzinach (przykłady policzone ręcznie).
-- `node tests/articles.mjs` – format, licencje, czas czytania, zgodność indeksu, maks. 2 długie artykuły w tygodniu.
+- `node tests/articles.mjs` – format, licencje, czas czytania, zgodność indeksu, maks. 2 długie artykuły w tygodniu;
+  sprawdza tak samo artykuły z `private/` (tam licencja może być dowolna, ale `priv: true` jest obowiązkowe).
+- `node tests/private.mjs` – 🔒 prywatne artykuły: składanie spisu, skąd idzie treść, quizy i wyszukiwarka, plan dnia,
+  znikanie po wylogowaniu, podział dużych spisów na dokumenty (udawany serwer i udawana chmura – bez internetu i bez Firebase).
 - `node tests/screens.mjs` – wszystkie ekrany w niewidocznej przeglądarce jak na telefonie (jasny i ciemny motyw): błędy JS, nic poza ekranem,
   przycisk EN, „przeczytane”, zapis ustawień. Zrzuty: `SHOTS=<katalog> node tests/screens.mjs`.
 - `node tests/cache.mjs <commit przed zmianą>` – podbity `CACHE` w `sw.js` przy zmianie plików aplikacji.

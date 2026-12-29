@@ -2,7 +2,7 @@
 import {$, $$, esc, rich, today, hourNow, plDate, monday, weekday, addDays, DAYS_SHORT, plural} from './util.js';
 import {DOMAINS, domain, kind} from './domains.js';
 import * as store from './store.js';
-import {list, article, plan, warm, weekMarks, study, packs} from './articles.js';
+import {list, article, plan, warm, weekMarks, study, packs, searchIndex, setPrivate, needsLogin, privList} from './articles.js';
 import {quizCard, order, L} from './quiz.js';
 import {streak, goals, counters, BADGES, earned, weekStats, lastWeeks, fieldScores, fieldTrend} from './progress.js';
 import {GLOSS, annotate} from './glossary.js';
@@ -60,12 +60,13 @@ const chips = (a, extra = '') => {
     + (a.lek ? '<span class="chip lek">🎯 Pod LEK</span>' : '')
     + (a.long ? '<span class="chip long">⏳ Dłuższa lektura</span>' : '') + (a.extra ? '<span class="chip">📚 Dodatkowe</span>' : '')
     + (a.wish ? '<span class="chip wish">💡 Na Twoje życzenie</span>' : '') /* automat wpisał w artykule życzenie, które realizuje */
-    + (a.stale ? '<span class="chip stale">⚠️ Coś się zmieniło</span>' : '') + extra + '</div>';
+    + (a.stale ? '<span class="chip stale">⚠️ Coś się zmieniło</span>' : '')
+    + (a.priv ? '<span class="chip">🔒 Prywatny – tylko w Twojej chmurze</span>' : '') + extra + '</div>';
 };
 const rowOf = a => {
   const r = store.isRead(a.id), d = domain(a.domain);
   return `<a class="row" href="#/a/${encodeURIComponent(a.id)}"><span class="ic" style="--h:${d.hue}">${d.icon}</span><span class="tx"><b>${esc(a.title)}</b>`
-    + `<small>${esc(kind(a.kind).name)} · ${esc(d.name)} · ${a.minutes} min · ${a.extra ? '📚 dodatkowe' : esc(plDate(a.date, {day: 'numeric', month: 'short'}))}</small></span>`
+    + `<small>${a.priv ? '🔒 ' : ''}${esc(kind(a.kind).name)} · ${esc(d.name)} · ${a.minutes} min · ${a.extra ? '📚 dodatkowe' : esc(plDate(a.date, {day: 'numeric', month: 'short'}))}</small></span>`
     + `<span class="st${r ? ' ok' : ''}">${store.isFav(a.id) ? '⭐ ' : ''}${store.noteOf(a.id) ? '📝 ' : ''}${r ? '✓' : '›'}</span></a>`;
 };
 
@@ -367,7 +368,13 @@ async function viewArticle(id) {
   app.innerHTML = '<p class="mini">Ładowanie artykułu…</p>';
   let a;
   try { a = await article(id); } catch (e) {
-    app.innerHTML = `<section class="card empty"><div class="big">📡</div><p>Nie udało się wczytać artykułu. Sprawdź internet i spróbuj ponownie.</p></section>`;
+    /* 🔒 treść prywatnego artykułu leży w chmurze właściciela, nie w repozytorium. Gdy nikt nie jest zalogowany, aplikacja nie wie nawet,
+       że taki artykuł istnieje (i o to chodzi) – więc samo „nie ma pliku” przy wylogowanym koncie też znaczy „zaloguj się”. */
+    const lock = needsLogin(id) || (!cloud?.currentUser() && /\b404\b/.test(e.message || ''));
+    app.innerHTML = `<section class="card empty"><div class="big">${lock ? '🔒' : '📡'}</div><p>`
+      + (lock ? 'Tego artykułu nie ma na tym telefonie. Jeśli to artykuł prywatny, jego treść jest tylko w Twojej chmurze – zaloguj się.'
+        : 'Nie udało się wczytać artykułu. Sprawdź internet i spróbuj ponownie.')
+      + '</p>' + (lock ? '<a class="btn" href="#/ustawienia">⚙️ Zaloguj się</a>' : '') + '</section>';
     return;
   }
   const d = domain(a.domain), done = store.isRead(a.id);
@@ -584,7 +591,7 @@ async function viewArchive() {
   /* B18: gdy search.json się nie pobierze, NIE zapamiętujemy pustki – inaczej szukanie w treściach milczałoby do końca sesji */
   let searchFail = false;
   if (q.length >= 3 && !SEARCH) {
-    try { const r = await fetch('articles/search.json'); if (!r.ok) throw new Error(r.status); SEARCH = await r.json(); }
+    try { SEARCH = await searchIndex(); } /* publiczne + 🔒 prywatne w jednym spisie słów */
     catch (e) { SEARCH = null; searchFail = true; }
   }
   const meta = a => norm([a.title, a.titleOrig, a.why, domain(a.domain).name, store.noteOf(a.id), ...store.hlOf(a.id).map(h => h.t)].join(' '));
@@ -976,6 +983,10 @@ async function viewExport() {
     + `(z artykułów, własne i pomylone pytania z quizów) jako plik do wczytania w Anki: <b>Plik → Importuj</b>. `
     + `Trafią do talii „Dawka Wiedzy”, ze znacznikiem dziedziny. Odstępy powtórek zaczynają się w Anki od nowa.</p>`
     + `<button class="btn soft" id="anki">⬇️ Pobierz plik dla Anki</button></section>`
+    + (privList().length ? `<section class="card noprint"><h2 class="ch">🔒 Prywatne artykuły</h2><p class="mini" style="margin:0 0 8px">`
+      + `${privList().length} ${plural(privList().length, 'artykuł', 'artykuły', 'artykułów')} o treści, której nie wolno udostępniać dalej – `
+      + 'są wyłącznie w Twojej chmurze, nie ma ich w repozytorium. Tu zapiszesz je do pliku, żeby mieć własną kopię.</p>'
+      + '<button class="btn soft" id="priv">⬇️ Zapisz prywatne artykuły</button></section>' : '')
     + (ids.length ? html : '<section class="card empty"><div class="big">📝</div><p>Jeszcze nie ma notatek ani zakreśleń.</p></section>');
   $('#pdf').addEventListener('click', () => print());
   $('#anki').addEventListener('click', async () => {
@@ -990,6 +1001,16 @@ async function viewExport() {
     b.disabled = false; b.textContent = '⬇️ Pobierz plik dla Anki';
   });
   $('#md').addEventListener('click', () => download(`dawka-wiedzy-notatki-${today()}.md`, md.join('\n'), 'text/markdown'));
+  $('#priv')?.addEventListener('click', async () => {
+    const b = $('#priv'); b.disabled = true; b.textContent = '⏳ Pobieram z chmury…';
+    try {
+      const arts = [];
+      for (const m of privList()) { const a = await article(m.id).catch(() => null); if (a) arts.push(a); }
+      download(`dawka-wiedzy-prywatne-${today()}.json`, JSON.stringify({app: 'dawka-wiedzy-priv', v: 1, articles: arts}), 'application/json');
+      toast(`Zapisano ${arts.length} ${plural(arts.length, 'artykuł', 'artykuły', 'artykułów')} ✓`);
+    } catch (e) { toast('Nie udało się: ' + e.message); }
+    b.disabled = false; b.textContent = '⬇️ Zapisz prywatne artykuły';
+  });
   $('#bk').addEventListener('click', () => download(`dawka-wiedzy-kopia-${today()}.json`, JSON.stringify({app: 'dawka-wiedzy', v: 1, data: d}), 'application/json'));
   $('#rs').addEventListener('change', async e => {
     const f = e.target.files[0]; if (!f) return;
@@ -1213,7 +1234,9 @@ function accountCard() {
         + ' – dane są bezpieczne na telefonie. Sprawdź internet; aplikacja spróbuje ponownie przy następnej zmianie.</span>'
         : '<span class="mini">✓ Postępy, notatki, quizy i ustawienia zapisują się w chmurze – na każdym telefonie te same.</span>')
       + (sz ? `<br><span class="mini">📏 Największy dokument: ${Math.round(sz.max / 1024)} KB z 1024 KB (${pct}%)`
-        + `${pct >= 70 ? ' – zrobiło się dużo, powiedz mi o tym' : ''}.</span>` : '') + '</p>'
+        + `${pct >= 70 ? ' – zrobiło się dużo, powiedz mi o tym' : ''}.</span>` : '')
+      + (privList().length ? `<br><span class="mini">🔒 Prywatnych artykułów: ${privList().length} – ich treść jest tylko tutaj, `
+        + 'w Twojej chmurze, nigdy w repozytorium.</span>' : '') + '</p>'
       + '<div id="bkBox"></div>'
       + `<button class="btn soft" id="logout">Wyloguj</button></section>`;
   }
@@ -1390,7 +1413,11 @@ const redraw = () => {
 checkBadges();
 import('./cloud.js').then(m => {
   cloud = m;
-  m.onUser(redraw);
+  m.onUser(async u => {
+    /* 🔒 prywatne artykuły czyta tylko właściciel – moduł dociągamy dopiero po zalogowaniu, a po wylogowaniu odpinamy */
+    try { setPrivate(u ? await import('./private.js') : null); } catch (e) { setPrivate(null); }
+    redraw();
+  });
   m.onProblem(() => redraw());
   store.onChange((S, origin) => { if (origin === 'cloud') redraw(); });
 }).catch(e => console.warn('Chmura niedostępna', e));
