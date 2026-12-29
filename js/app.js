@@ -36,7 +36,7 @@ function toast(msg) {
 
 /* bottom sheet with any content; returns the element */
 function sheet(html) {
-  const sh = $('#sheet'); sh.innerHTML = html; sh.hidden = false;
+  const sh = $('#sheet'); sh.innerHTML = html; sh.hidden = false; $('#toast').hidden = true; // dymek nie zasłania przycisków okienka
   $$('[data-close]', sh).forEach(b => b.addEventListener('click', () => { sh.hidden = true; }));
   return sh;
 }
