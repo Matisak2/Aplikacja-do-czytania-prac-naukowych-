@@ -110,6 +110,15 @@ export function ssmlChunks(a) {
     else if (b.t === 'p') P(k, b.pl);
     else if (b.t === 'ul' || b.t === 'ol') L(k, b.pl || []);
     else if (b.t === 'table') parts.push([k, `${say(b.cap || 'Tabela')}.<break time="300ms"/>Szczegóły w tabeli na ekranie.<break time="600ms"/>`]);
+    /* 🖼️ rycina: na głos idzie jej opis (`alt`) i podpis – bez tego słuchacz nie wie, że coś mu umyka */
+    else if (b.t === 'figure') parts.push([k, `Rycina. ${say(b.cap || b.alt || '')}.<break time="300ms"/>`
+      + `Obraz do obejrzenia na ekranie.<break time="600ms"/>`]);
+    /* 🪜 krok po kroku: czytamy wszystkie kroki po kolei, bo to najbardziej „do słuchania” część artykułu */
+    else if (b.t === 'steps') {
+      H(k, b.title || 'Krok po kroku');
+      (b.items || []).forEach((x, j) => parts.push([j ? null : null,
+        `${say(x.s || '')}.<break time="250ms"/>${x.d ? say(x.d) + '.<break time="450ms"/>' : ''}`]));
+    }
     else if (b.t === 'more') {
       /* 📖 rozdział poza dziennym czasem: na głos idzie omówienie („W skrócie”) – to samo, co aplikacja pokazuje domyślnie
          i co liczy pole `minutes`. Pełny rozdział zostaje do czytania pod przyciskiem. */

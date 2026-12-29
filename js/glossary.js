@@ -400,11 +400,83 @@ export const GLOSS = {
   'VRSA': 'S. aureus oporny na wankomycynę.', 'WHI': 'Women’s Health Initiative – duże badanie u kobiet po menopauzie.',
   'WMD': 'Ważona różnica średnich (ang. weighted mean difference) w metaanalizie.', 'WSIS': 'World Surgical Infection Society.',
   'XDR-TB': 'Gruźlica o rozszerzonej lekooporności.', 'ZŻG': 'Zakrzepica żył głębokich.',
+
+  /* 📖 pomysł 8: polskie terminy, nie tylko skróty – pisane małą literą, więc aplikacja rozpoznaje je także
+     z wielkiej na początku zdania. Zestaw pod tematykę chirurgiczną: rany, szwy, płaty, przeszczepy, ropnie i skóra. */
+  'rana cięta': 'Rana o gładkich, równych brzegach, zadana ostrym narzędziem – goi się najlepiej, zwykle nadaje się do zszycia.',
+  'rana tłuczona': 'Rana od tępego urazu: brzegi zmiażdżone i obite, tkanki wokół niedokrwione – przed zszyciem zwykle trzeba wyciąć brzegi.',
+  'rana szarpana': 'Rana o nieregularnych, poszarpanych brzegach, często z ubytkiem tkanek.',
+  'rana kłuta': 'Wąski kanał sięgający w głąb – niebezpieczna nie na powierzchni, tylko tym, co uszkodziła po drodze.',
+  'oczyszczanie chirurgiczne': 'Usunięcie z rany tkanek martwych, zanieczyszczeń i ciał obcych (ang. _debridement_) – warunek gojenia.',
+  'wycięcie brzegów rany': 'Odświeżenie brzegów skalpelem do zdrowej, krwawiącej tkanki, żeby zszywać ukrwione krawędzie.',
+  'szew pojedynczy węzełkowy': 'Najprostszy szew: każdy wkłucie osobno zawiązane. Rozejście jednego nie rozpuszcza całego zamknięcia.',
+  'szew materacowy pionowy': 'Szew „daleko–daleko, blisko–blisko” – dobrze odwraca brzegi na zewnątrz i znosi napięcie.',
+  'szew materacowy poziomy': 'Szew obejmujący szerszy pas brzegu – znosi napięcie, ale mocniej uciska skórę i łatwiej o niedokrwienie brzegu.',
+  'szew śródskórny': 'Szew prowadzony w skórze właściwej, bez przekłuwania naskórka – zostawia najładniejszą bliznę.',
+  'szew ciągły': 'Jedna nić prowadzona przez całą ranę – szybki, ale przerwanie w jednym miejscu rozluźnia całość.',
+  'nić wchłanialna': 'Nić, którą organizm sam rozkłada (np. poliglaktyna, polidioksanon) – nie trzeba jej usuwać.',
+  'nić niewchłanialna': 'Nić, która zostaje do czasu usunięcia szwów (np. polipropylen, nylon).',
+  'ziarninowanie': 'Wypełnianie ubytku żywoczerwoną, dobrze ukrwioną tkanką ziarninową – etap gojenia ran otwartych.',
+  'naskórkowanie': 'Narastanie naskórka od brzegów rany i z przydatków skóry, zamykające powierzchnię.',
+  'gojenie przez rychłozrost': 'Gojenie zszytej rany o przylegających brzegach (łac. _per primam_) – najszybsze, z najwęższą blizną.',
+  'gojenie przez ziarninowanie': 'Gojenie rany otwartej, która wypełnia się ziarniną i zamyka od brzegów (łac. _per secundam_) – wolniejsze, blizna szersza.',
+  'blizna przerostowa': 'Blizna wypukła, czerwona, ale nieprzekraczająca granic pierwotnej rany; z czasem zwykle blednie i spłaszcza się.',
+  'bliznowiec': 'Keloid – blizna rosnąca poza obręb pierwotnej rany, nawrotowa, nie cofa się sama.',
+  'przykurcz bliznowaty': 'Blizna kurcząca się przez staw lub otwór ciała i ograniczająca ruch – stąd unikanie blizn prostopadłych do zgięć.',
+  'linie napięcia skóry': 'Linie najmniejszego napięcia (ang. _relaxed skin tension lines_, RSTL) – cięcie wzdłuż nich daje węższą bliznę.',
+  'podminowanie': 'Odpreparowanie skóry od podłoża wokół rany, żeby brzegi dały się zbliżyć bez napięcia (ang. _undermining_).',
+  'płat skórny': 'Fragment skóry przeniesiony razem z własnym ukrwieniem – tym różni się od przeszczepu, który ukrwienie musi dopiero dostać.',
+  'płat przesunięty': 'Płat przesuwany wprost do ubytku wzdłuż własnej osi, bez obracania (ang. _advancement flap_).',
+  'płat rotacyjny': 'Płat obracany wokół punktu obrotu po łuku – ubytek zamyka się kosztem napięcia rozłożonego na długim brzegu.',
+  'płat transpozycyjny': 'Płat przenoszony ponad mostkiem zdrowej skóry do sąsiedniego ubytku.',
+  'plastyka V-Y': 'Cięcie w kształcie V, przesunięcie trójkąta skóry i zszycie w kształt Y – wydłuża tkankę w osi przesunięcia.',
+  'plastyka Z': 'Wymiana dwóch trójkątnych płatów; wydłuża bliznę i zmienia jej kierunek – sposób na przykurcz bliznowaty.',
+  'szypuła': 'Podstawa płata z naczyniami, przez którą płat jest odżywiany – jej zagięcie lub ucisk oznacza martwicę płata.',
+  'przeszczep skóry pośredniej grubości': 'Naskórek z częścią skóry właściwej (ang. _split-thickness skin graft_, STSG) – przyjmuje się łatwiej, ale bardziej się obkurcza.',
+  'przeszczep skóry pełnej grubości': 'Naskórek z całą skórą właściwą (ang. _full-thickness skin graft_, FTSG) – ładniejszy i mniej się obkurcza, ale wymaga lepszego łoża.',
+  'miejsce dawcze': 'Okolica, z której pobrano przeszczep lub płat; goi się jak osobna rana i też wymaga opatrunku.',
+  'łoże biorcze': 'Podłoże, na które kładzie się przeszczep – musi być ukrwione i czyste; na odsłoniętej kości czy ścięgnie bez okostnej przeszczep się nie przyjmie.',
+  'siatkowanie przeszczepu': 'Nacięcie przeszczepu w siatkę: powiększa powierzchnię i pozwala odpływać wysiękowi, ale zostawia widoczny wzór.',
+  'przyjęcie przeszczepu': 'Wgojenie przeszczepu dzięki wrastaniu naczyń z łoża (ang. _graft take_). Psują je krwiak, ruch, zakażenie i niedokrwione łoże.',
+  'ropień': 'Ograniczony zbiornik ropy otoczony torebką – leczy go nacięcie i drenaż, nie sam antybiotyk.',
+  'krwiak': 'Zbiornik krwi w tkankach – pod przeszczepem lub płatem jest główną przyczyną ich martwicy.',
+  'nacięcie i drenaż': 'Podstawowe leczenie ropnia: otwarcie, opróżnienie i zapewnienie odpływu treści (ang. _incision and drainage_). Sam antybiotyk ropnia nie wyleczy.',
+  'czyrak': 'Ropne zapalenie mieszka włosowego i otaczającej tkanki z martwiczym czopem, najczęściej gronkowcowe.',
+  'czyrak gromadny': 'Kilka zlewających się czyraków z wieloma ujściami, zwykle na karku i plecach (łac. _carbunculus_); częściej z gorączką i u chorych na cukrzycę.',
+  'zanokcica': 'Zapalenie wału paznokciowego – ostre zwykle gronkowcowe, przewlekłe częściej drożdżakowe.',
+  'zastrzał': 'Ropne zapalenie opuszki palca w zamkniętych przedziałach tkanki podskórnej – boli bardzo i grozi martwicą oraz zajęciem kości.',
+  'zatoka włosowa': 'Torbiel i kanał z włosami w szparze międzypośladkowej (łac. _sinus pilonidalis_), skłonne do ropni i nawrotów.',
+  'ropowica': 'Rozlane, nieograniczone ropne zapalenie tkanek szerzące się wzdłuż powięzi – w przeciwieństwie do ropnia nie da się go po prostu opróżnić.',
+  'róża': 'Ostre zapalenie skóry i naczyń chłonnych z wyraźnie odgraniczonym, żywoczerwonym brzegiem, zwykle paciorkowcowe.',
+  'zapalenie tkanki łącznej': 'Zakażenie skóry i tkanki podskórnej bez ostrej granicy (ang. _cellulitis_), zwykle paciorkowcowe lub gronkowcowe.',
+  'martwicze zapalenie powięzi': 'Szybko szerzące się zakażenie powięzi z martwicą; ból nieproporcjonalnie silny do obrazu skóry. Leczenie to pilna operacja, nie obserwacja.',
+  'zgorzel Fourniera': 'Martwicze zakażenie krocza, moszny i okolicy odbytu – postać martwiczego zapalenia powięzi, stan bezpośredniego zagrożenia życia.',
+  'ropień okołoodbytniczy': 'Ropień wychodzący z zakażonego gruczołu odbytowego; u części chorych kończy się przetoką okołoodbytniczą.',
+  'przetoka okołoodbytnicza': 'Kanał łączący kanał odbytu ze skórą krocza, zwykle po przebytym ropniu okołoodbytniczym.',
+  'trądzik odwrócony': 'Przewlekła choroba mieszków włosowych z guzkami, ropniami i przetokami w pachach, pachwinach i pod piersiami (łac. _hidradenitis suppurativa_).',
+  'kaszak': 'Torbiel naskórkowa – zamknięty wór wysłany naskórkiem, z masami rogowymi; po zakażeniu wygląda jak ropień, ale wymaga wycięcia z torebką.',
+  'odleżyna': 'Uszkodzenie skóry i tkanek od stałego ucisku nad wyniosłością kostną, u chorych unieruchomionych.',
+  'owrzodzenie żylne goleni': 'Owrzodzenie nad kostką przyśrodkową z przewlekłej niewydolności żylnej; podstawą leczenia jest kompresjoterapia.',
+  'stopa cukrzycowa': 'Owrzodzenie i zakażenie stopy u chorego na cukrzycę, na tle neuropatii i niedokrwienia – ból bywa nieobecny mimo głębokiej rany.',
+  'opatrunek podciśnieniowy': 'Opatrunek z kontrolowanym podciśnieniem (ang. _negative pressure wound therapy_, NPWT) – odprowadza wysięk i pobudza ziarninowanie.',
+  'znieczulenie nasiękowe': 'Ostrzyknięcie okolicy rany środkiem miejscowym – wstrzykiwanie od strony rany i powoli boli mniej.',
+  'blokada nerwów palca': 'Znieczulenie palca z dwóch wkłuć po bokach jego podstawy (blok Obersta) – znieczula cały palec bez obrzęku w polu zabiegu.',
+  'profilaktyka przeciwtężcowa': 'Ocena szczepień i podanie szczepionki, a przy ranie ryzykownej także antytoksyny – przy każdej ranie zanieczyszczonej.',
 };
 
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 let cache = null;
-const rx = terms => new RegExp(`(?<![\\p{L}\\p{N}_-])(${terms.sort((a, b) => b.length - a.length).map(esc).join('|')})(?![\\p{L}\\p{N}_-])`, 'gu');
+/* 📖 pomysł 8: hasła pisane małymi literami (polskie terminy, nie skróty) rozpoznajemy też z wielkiej litery –
+   na początku zdania „płat przesunięty” wygląda inaczej, a to wciąż to samo hasło. Skróty zostają dopasowywane
+   dokładnie, bo „AF” to co innego niż „af”. */
+const duza = t => t[0].toUpperCase() + t.slice(1);
+const maleLitery = t => /^\p{Ll}/u.test(t);
+export const glossKey = (term, dict) => term in dict ? term
+  : /^\p{Lu}/u.test(term) && (term[0].toLowerCase() + term.slice(1)) in dict ? term[0].toLowerCase() + term.slice(1) : term;
+const rx = terms => {
+  const all = [...new Set(terms.flatMap(t => maleLitery(t) ? [t, duza(t)] : [t]))];
+  return new RegExp(`(?<![\\p{L}\\p{N}_-])(${all.sort((a, b) => b.length - a.length).map(esc).join('|')})(?![\\p{L}\\p{N}_-])`, 'gu');
+};
 
 /* wrap known terms in <button class="gl"> inside root: once per paragraph/list item/cell; skips links, buttons, EN boxes */
 export function annotate(root, extra = {}) {

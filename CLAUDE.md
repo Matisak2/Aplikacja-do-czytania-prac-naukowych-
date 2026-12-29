@@ -111,7 +111,12 @@ egzaminacyjnej), a nie „ogólnie z medycyny”. Służy filtrowi 🎯 Pod LEK 
 celuj w mniej więcej połowę artykułów. `title` (PL), `titleOrig`, `why` (2–3 zdania „dlaczego warto”),
 `scope` `{full, text}` (pełny tekst czy skrót i co pominięto), `readerNotes` (lista: „Czytaj krytycznie” – nieścisłości, ograniczenia, różnice z wytycznymi,
 jednostki), `source` `{authors, journal, year, doi, pmid, pmcid, citation}`, `license` `{name, url, changes}`,
-`blocks` – tekst akapit po akapicie: `{t:'h'|'h3'|'p', pl, en}`, `{t:'ul'|'ol', pl:[…], en:[…]}`, `{t:'table', cap, head:[…], rows:[[…]], note}`;
+`blocks` – tekst akapit po akapicie: `{t:'h'|'h3'|'p', pl, en}`, `{t:'ul'|'ol', pl:[…], en:[…]}`, `{t:'table', cap, head:[…], rows:[[…]], note}`,
+🖼️ `{t:'figure', src|svg, alt, cap, credit}` (rycina albo zdjęcie kliniczne: `src` = plik `img/<id artykułu>/<plik>.webp` w `articles/`,
+`svg` = schemat narysowany od zera; `alt` **obowiązkowy** – czyta go czytnik ekranu i lektor; `credit` = czyja rycina i na jakiej licencji.
+Zdjęcie z pracy wolno wziąć **tylko** wtedy, gdy licencja na to pozwala, i **bez przeróbek** przy „ND”; w razie wątpliwości rysujemy własny schemat.
+Dotknięcie ⤢ pokazuje rycinę na pełnym ekranie),
+🪜 `{t:'steps', title, items:[{s, d}]}` („krok po kroku” do odhaczania przy zabiegu – co najmniej 2 kroki; odhaczenia żyją tylko w danej sesji);
 w tekście wolno `**pogrubienie**` i `_kursywa_`. `keyPoints`, `practice` („co to zmienia w praktyce”), `safety`,
 `quiz` (5 pytań w stylu LEK-u: `{q, options:[4], correct:0–3, explain}`), `cards` (6–8 fiszek `{front, back}`).
 **Quiz bez podpowiedzi**: wszystkie 4 odpowiedzi wiarygodne (typowe pomyłki, sąsiednie progi, leki z tej samej grupy – nie „nigdy” / „zawsze” /
@@ -122,8 +127,13 @@ Rozdziały poza dziennym czasem: blok `{t:'more', title, sum, min, blocks:[…]}
 (wszystkie liczby i wnioski rozdziału, akapity rozdziela `\n\n`), `blocks` – pełne tłumaczenie rozdziału (rozwijane przyciskiem); wtedy też `minutesFull`
 (cała praca), a `minutes` = główny tekst + omówienia.
 Wyjątek: **dokument urzędowy** (np. PSO – Komunikat GIS; bez ochrony prawa autorskiego, art. 4 pr. aut.): `license.name` zaczyna się od „Dokument urzędowy”, `license.url` i `source.url` = link do PDF (zamiast DOI/PMID); komentarze spoza dokumentu oznaczone „💬 Komentarz”.
-Opcjonalnie `poland` (lista zdań: 🇵🇱 **„Jak to wygląda w Polsce”** – NFZ, refundacja, dostępność leku, różnice w organizacji;
-dodawaj, gdy praca dotyczy czegoś, co w Polsce wygląda inaczej), `stale` (`{at, why}` – ⚠️ „coś się zmieniło od publikacji”,
+🇵🇱 `poland` (lista zdań: **„Jak to wygląda w Polsce”** – NFZ, refundacja, dostępność leku, różnice w organizacji).
+**Dopisuj ją zawsze, gdy praca dotyczy czegoś, co w Polsce wygląda inaczej** – a dotyczy prawie zawsze (dostępność leku, refundacja,
+kto wykonuje zabieg, czy badanie jest w koszyku). Pusta rubryka to nie jest „brak różnic”, tylko nieodrobiona praca.
+💊 `drugs` (lista nazw leków – aplikacja robi z nich odnośniki do Rejestru Produktów Leczniczych, czyli do oficjalnej ChPL;
+dodawaj przy pracach z konkretnymi dawkami).
+🎚️ `level` (`podstawowy` | `sredni` | `zaawansowany`) – do filtra w Archiwum i do dobierania kolejnych prac.
+🔗 `related` (lista id artykułów, które mocno się zazębiają – aplikacja pokaże „Przeczytaj też”; tylko istniejące id, nigdy własne), `stale` (`{at, why}` – ⚠️ „coś się zmieniło od publikacji”,
 patrz kwartalny przegląd niżej; tekst pracy zostaje bez zmian) i `wish` (temat życzenia z `plan/zyczenia.json`, 3–80 znaków –
 wtedy aplikacja sama skreśla je z kolejki, a artykuł dostaje plakietkę 💡 „Na Twoje życzenie”).
 Opcjonalnie `priv: true` – 🔒 **artykuł prywatny**: plik leży w `private/` (nigdy w `articles/`), licencja może być dowolna
@@ -184,6 +194,12 @@ tylko napisz Matiemu krótko, ile ma do nadrobienia, i że automat wróci po wy�
    (polski zapis: przecinek dziesiętny). Cudzysłowy polskie „…”. Pomijamy bibliografię i numery odnośników. Ryciny opisujemy słownie.
 7. **Dodatki**: „Dlaczego warto”, „Czytaj krytycznie” (nieścisłości, różnice z aktualnymi wytycznymi ESC/ESH/KDIGO/PTD itd., jednostki w Polsce),
    wnioski, praktyka, bezpieczeństwo, 5 pytań (zasady „Quiz bez podpowiedzi” wyżej), 6–8 fiszek.
+   🩺 **Winiety kliniczne**: co najmniej 2 z 5 pytań zaczynają się od chorego, nie od definicji – „Mężczyzna 34 lata zgłasza się z…”,
+   z wiekiem, objawami i wynikami, a pytanie brzmi „co robisz dalej”. Tak wyglądają pytania na LEK-u i tylko tak sprawdzasz,
+   czy wiedza jest używalna. Pozostałe mogą pytać o liczby, progi i dawki.
+   🖼️ **Rycina**: w pracach o technice (szycie, płaty, przeszczepy, nacięcie ropnia) dołóż blok `figure` – albo zdjęcie z pracy,
+   jeśli licencja pozwala, albo własny schemat SVG. Bez obrazu sam opis techniki jest mało wart.
+   🪜 **Krok po kroku**: przy opisie zabiegu dołóż blok `steps` – lista do odhaczania przy łóżku chorego.
 8. **Kontrola jakości** (po każdym artykule, przed commitem): jeszcze raz przejdź oryginał akapit po akapicie i porównaj z tłumaczeniem
    wszystkie liczby, dawki, jednostki, progi, przedziały ufności, nazwy badań i leków, autorów (z `get_article_metadata`), DOI/PMID/PMCID,
    oraz czy żadne zdanie nie zginęło (także w blokach `more`). Odpowiedzi w quizie i fiszkach muszą wynikać z tekstu. Błędy popraw,

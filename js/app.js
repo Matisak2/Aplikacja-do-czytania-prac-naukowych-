@@ -5,7 +5,7 @@ import * as store from './store.js';
 import {list, article, plan, warm, weekMarks, study, packs, searchIndex, setPrivate, needsLogin, privList} from './articles.js';
 import {quizCard, order, L} from './quiz.js';
 import {streak, goals, counters, BADGES, earned, weekStats, lastWeeks, fieldScores, fieldTrend} from './progress.js';
-import {GLOSS, annotate} from './glossary.js';
+import {GLOSS, annotate, glossKey} from './glossary.js';
 import {applyMarks, clearMarks, recolor, selectedIn, COLORS, colorName} from './marks.js';
 import {todayKeys, parse, STEPS, next as revNext} from './review.js';
 import * as pl from './player.js';
@@ -43,7 +43,8 @@ function sheet(html) {
 /* 🛟 B9c: gdy skrót siedzi w środku zakreślenia, dotknięcie zawsze otwierało słowniczek i menu zakreślenia było nie do wywołania.
    Teraz słowniczek dostaje dodatkowy przycisk, który prowadzi do tego menu. */
 function glossSheet(term, dict, onHl = null) {
-  sheet(`<h3>📖 ${esc(term)}</h3><p class="glx">${esc(dict[term] || GLOSS[term] || '')}</p>`
+  const k = glossKey(term, {...GLOSS, ...dict}); /* „Płat przesunięty” na początku zdania to to samo hasło co „płat przesunięty” */
+  sheet(`<h3>📖 ${esc(term)}</h3><p class="glx">${esc(dict[k] || GLOSS[k] || '')}</p>`
     + '<p class="mini"><a href="#/slowniczek">Cały słowniczek ›</a></p>'
     + (onHl ? '<button class="btn soft" id="glHl">🖍️ To zakreślenie…</button>' : '')
     + '<button class="btn soft" data-close>Zamknij</button>');
@@ -66,8 +67,11 @@ const chips = (a, extra = '') => {
     + (a.long ? '<span class="chip long">⏳ Dłuższa lektura</span>' : '') + (a.extra ? '<span class="chip">📚 Dodatkowe</span>' : '')
     + (a.wish ? '<span class="chip wish">💡 Na Twoje życzenie</span>' : '') /* automat wpisał w artykule życzenie, które realizuje */
     + (a.stale ? '<span class="chip stale">⚠️ Coś się zmieniło</span>' : '')
-    + (a.priv ? '<span class="chip">🔒 Prywatny – tylko w Twojej chmurze</span>' : '') + extra + '</div>';
+    + (a.priv ? '<span class="chip">🔒 Prywatny – tylko w Twojej chmurze</span>' : '')
+    + (LEVELS[a.level] ? `<span class="chip lvl">${LEVELS[a.level]}</span>` : '') + extra + '</div>';
 };
+/* 🎚️ pomysł 6: poziom trudności – automat dobiera kolejne prace także po nim, nie tylko po Twoich ocenach */
+const LEVELS = {podstawowy: '🟢 Podstawowy', sredni: '🟡 Średni', zaawansowany: '🔴 Zaawansowany'};
 const rowOf = a => {
   const r = store.isRead(a.id), d = domain(a.domain);
   return `<a class="row" href="#/a/${encodeURIComponent(a.id)}"><span class="ic" style="--h:${d.hue}">${d.icon}</span><span class="tx"><b>${esc(a.title)}</b>`
@@ -196,6 +200,18 @@ function tableFull(tw) {
   $('[data-tf]', ov).addEventListener('click', closeTable);
 }
 function closeTable() { const ov = $('#tfull'); if (ov) ov.hidden = true; document.body.classList.remove('noscroll'); }
+/* 🖼️ rycina na pełnym ekranie – przy zdjęciu klinicznym szczegół bywa ważniejszy niż cały obraz */
+function figFull(fig) {
+  let ov = $('#tfull');
+  if (!ov) { ov = document.createElement('div'); ov.id = 'tfull'; ov.className = 'tfull'; ov.hidden = true; document.body.append(ov); }
+  const cap = fig.querySelector('figcaption')?.textContent || 'Rycina';
+  ov.innerHTML = `<div class="tfbar"><b>${esc(cap)}</b><button data-tf="x" aria-label="Zamknij rycinę">✕</button></div><div class="tfbody figfull"></div>`;
+  const copy = fig.querySelector('img, .figsvg').cloneNode(true);
+  if (copy.tagName === 'IMG') copy.loading = 'eager';
+  $('.tfbody', ov).append(copy);
+  ov.hidden = false; document.body.classList.add('noscroll');
+  $('[data-tf]', ov).addEventListener('click', closeTable);
+}
 
 /* 🎯 tryb skupienia: na ekranie zostaje sam tekst i pasek „następny rozdział” */
 function focusMode(on) {
@@ -236,6 +252,23 @@ function blockHtml(b, i) {
       return `<section class="more" id="s${i}"><h2 data-k="${i}">${rich(b.title)}</h2><div class="msum"><b class="lbl">W skrócie</b>${sum}</div>`
         + `<button class="mbtn" data-more="${i}" aria-expanded="false">📖 Cały rozdział po polsku${b.min ? ` · ${b.min} min` : ''}</button>`
         + `<div class="mfull" id="mf${i}" hidden>${inner}<button class="mbtn" data-less="${i}">▲ Zwiń rozdział</button></div></section>`;
+    }
+    /* 🖼️ pomysł 1: rycina albo zdjęcie kliniczne. `src` = plik w articles/img/<id>/ (WebP, ładowany dopiero przy przewinięciu),
+       `svg` = schemat narysowany od zera (działa offline i w ciemnym motywie). `alt` jest obowiązkowy – czyta go czytnik ekranu
+       i lektor. `credit` mówi, czyja to rycina i na jakiej licencji; przy zdjęciu z pracy „ND” nie wolno go przerabiać. */
+    case 'figure': {
+      const body = b.svg ? `<div class="figsvg">${b.svg}</div>`
+        : `<img src="${esc(b.src)}" alt="${esc(b.alt || '')}" loading="lazy" decoding="async"${b.w ? ` width="${+b.w}"` : ''}${b.h ? ` height="${+b.h}"` : ''}>`;
+      return `<figure class="fig" data-k="${i}"><button class="figx" data-fig="${i}" aria-label="Powiększ rycinę">⤢</button>${body}`
+        + `<figcaption>${b.cap ? rich(b.cap) : esc(b.alt || '')}${b.credit ? `<small>${rich(b.credit)}</small>` : ''}</figcaption></figure>`;
+    }
+    /* 🪜 pomysł 2: „krok po kroku” – do odhaczania przy zabiegu. Odhaczenia żyją tylko w tej sesji (sessionStorage),
+       nie idą do chmury: to notatka na teraz, a nie postęp nauki. */
+    case 'steps': {
+      const items = (b.items || []).map((x, j) => `<li><label><input type="checkbox" data-step="${i}_${j}">`
+        + `<span><b>${rich(x.s || '')}</b>${x.d ? `<small>${rich(x.d)}</small>` : ''}</span></label></li>`).join('');
+      return `<section class="steps" data-k="${i}"><b class="lbl">🪜 ${b.title ? rich(b.title) : 'Krok po kroku'}</b><ol>${items}</ol>`
+        + '<p class="mini">Odhaczenia znikają po zamknięciu aplikacji – to lista na teraz, nie postęp nauki.</p></section>';
     }
     case 'table': {
       const head = b.head ? `<thead><tr>${b.head.map(h => `<th>${rich(h)}</th>`).join('')}</tr></thead>` : '';
@@ -405,8 +438,15 @@ async function viewArticle(id) {
     + `<p>${rich(a.stale.why || '')}</p><p class="mini">Sprawdzone ${esc(plDate(a.stale.at || a.date, {day: 'numeric', month: 'long', year: 'numeric'}))}.`
     + ' Tekst pracy zostaje bez zmian – poprawka jest tylko tutaj.</p></section>' : '';
   /* 🇵🇱 stała rubryka „Jak to wygląda w Polsce” – NFZ, refundacja, dostępność leku (pomysł 34) */
-  const poland = (a.poland || []).length
-    ? `<section class="note pl hlzone"><b class="h">🇵🇱 Jak to wygląda w Polsce</b><ul>${a.poland.map(x => `<li>${rich(x)}</li>`).join('')}</ul></section>` : '';
+  /* 💊 pomysł 11: nazwy leków z pola `drugs` prowadzą do Rejestru Produktów Leczniczych (ChPL) – jednym dotknięciem
+     z artykułu do oficjalnej charakterystyki, zamiast przepisywania nazwy do wyszukiwarki. */
+  const rpl = n => `https://rejestrymedyczne.ezdrowie.gov.pl/rpl/search/public?nazwaProduktu=${encodeURIComponent(n)}`;
+  const leki = (a.drugs || []).length
+    ? `<p class="drugs">${a.drugs.map(n => `<a href="${esc(rpl(n))}" target="_blank" rel="noopener">💊 ${esc(n)}</a>`).join('')}`
+      + '<small>Rejestr Produktów Leczniczych – oficjalna ChPL</small></p>' : '';
+  const poland = (a.poland || []).length || leki
+    ? `<section class="note pl hlzone"><b class="h">🇵🇱 Jak to wygląda w Polsce</b>`
+      + ((a.poland || []).length ? `<ul>${a.poland.map(x => `<li>${rich(x)}</li>`).join('')}</ul>` : '') + leki + '</section>' : '';
   const hasMore = a.blocks.some(b => b.t === 'more');
   const orig = src.pmcid ? `https://pmc.ncbi.nlm.nih.gov/articles/${src.pmcid}/` : src.doi ? `https://doi.org/${src.doi}` : '';
   const origBtn = orig ? `<a class="btn soft orig" href="${esc(orig)}" target="_blank" rel="noopener">🔗 Oryginał po angielsku${src.pmcid ? ' (PMC)' : ''}</a>`
@@ -422,6 +462,10 @@ async function viewArticle(id) {
       + `${rich(b.t === 'more' ? b.title : b.pl)}${b.t === 'more' ? ' <small>· w skrócie</small>' : ''}</button></li>`).join('')}</ol>`
     + `<p class="tocx"><button data-to="sumCard">📌 Podsumowanie</button>${store.settings().quiz ? '<button data-to="quiz">🧩 Quiz</button>' : ''}`
     + '<button data-to="noteCard">📝 Notatki</button></p></details>' : '';
+  /* 🔗 pomysł 4: „Przeczytaj też” – artykuły, które mocno się zazębiają (ropień okołoodbytniczy ↔ Fournier ↔ zakażenia martwicze) */
+  const spis = await list().catch(() => []);
+  const bliskie = (a.related || []).map(id => spis.find(x => x.id === id)).filter(x => x && x.date <= today());
+  const rel = bliskie.length ? `<section class="card"><h2 class="ch">🔗 Przeczytaj też</h2>${bliskie.map(rowOf).join('')}</section>` : '';
   if (gone()) return;
   app.innerHTML = `<section class="card art-head" style="--h:${d.hue}">`
     + `<button class="favb" id="favBtn" aria-pressed="${fav}" aria-label="Ulubione">${fav ? '★' : '☆'}</button>`
@@ -439,6 +483,7 @@ async function viewArticle(id) {
     + `placeholder="Co chcesz zapamiętać? Co sprawdzić na oddziale?">${esc(store.noteOf(a.id))}</textarea>`
     + `<p class="mini" id="noteSt">Zapisuje się samo. 🖍️ Zaznacz zdanie w tekście, żeby je zakreślić jednym z 8 kolorów, dodać tutaj albo zrobić z niego fiszkę.</p>`
     + `<div id="hlList"></div><div id="myCards">${myCardsHtml(a.id)}</div></section>`
+    + rel
     + origBtn + `<section class="cite"><p><b>Źródło:</b> ${esc(src.citation || '')}</p><p><b>Licencja:</b> `
     + `<a href="${esc(a.license?.url || '#')}" target="_blank" rel="noopener">${esc(a.license?.name || '')}</a>. ${rich(a.license?.changes || '')}</p>`
     + `<p>Tłumaczenie przygotowała AI (Claude). Przy dawkach leków i decyzjach klinicznych sprawdzaj ChPL i aktualne wytyczne.</p></section>`;
@@ -486,8 +531,20 @@ async function viewArticle(id) {
   /* 🛟 B9b: ramki 🇵🇱 „Jak to wygląda w Polsce” i ⚠️ „Coś się zmieniło” też dostają podkreślone skróty – wcześniej jako jedyne nie */
   for (const el of [$('.art-head .why', app), $('.note.warn', app), $('.note.pl', app), $('.note.stale', app), prose, $('.sum', app)])
     if (el) annotate(el, a.gloss || {});
+  /* 🪜 odhaczone kroki trzymamy na czas sesji – przerysowanie artykułu (np. po quizie) nie kasuje listy przy zabiegu */
+  const stepKey = 'dw-steps-' + a.id;
+  let stepsOn = JSON.parse(sessionStorage.getItem(stepKey) || '[]');
+  $$('[data-step]', app).forEach(c => {
+    c.checked = stepsOn.includes(c.dataset.step);
+    c.addEventListener('change', () => {
+      stepsOn = stepsOn.filter(k => k !== c.dataset.step);
+      if (c.checked) stepsOn.push(c.dataset.step);
+      try { sessionStorage.setItem(stepKey, JSON.stringify(stepsOn)); } catch (err) { /* tryb prywatny – lista żyje do przerysowania */ }
+    });
+  });
   const onTap = e => {
     const tw = e.target.closest('[data-tw]'); if (tw) { e.preventDefault(); tableFull($('.tw', tw.closest('.twbox'))); return; }
+    const fg = e.target.closest('[data-fig]'); if (fg) { e.preventDefault(); figFull(fg.closest('.fig')); return; }
     const m = e.target.closest('mark.hl');
     const g = e.target.closest('.gl');
     if (g) { e.preventDefault(); glossSheet(g.dataset.g, dict, m ? () => markSheet(a, m.dataset.hl) : null); return; }
@@ -607,9 +664,12 @@ async function viewArchive() {
   const all = (await list()).filter(a => a.date <= today());
   const F = [['all', 'Wszystkie'], ['unread', 'Nieprzeczytane'], ['lek', '🎯 Pod LEK'], ['fav', '⭐ Ulubione'], ['notes', '📝 Z notatkami'], ['hl', '🖍️ Z zakreśleniami'],
     ['podstawy', '🧱 Podstawy'], ['nowosci', '✨ Nowości'],
+    /* 🎚️ pomysł 6: filtr po poziomie – pokazuje się dopiero wtedy, gdy są artykuły z tym poziomem */
+    ...Object.entries(LEVELS).filter(([k]) => all.some(a => a.level === k)).map(([k, l]) => ['lvl:' + k, l]),
     ...DOMAINS.filter(d => all.some(a => a.domain === d.id)).map(d => [d.id, d.icon + ' ' + d.name])];
   const pick = a => filt === 'all' ? true : filt === 'unread' ? !store.isRead(a.id) : filt === 'lek' ? !!a.lek : filt === 'fav' ? store.isFav(a.id)
-    : filt === 'notes' ? !!store.noteOf(a.id) : filt === 'hl' ? store.hlOf(a.id).length > 0 : filt === a.kind || filt === a.domain;
+    : filt === 'notes' ? !!store.noteOf(a.id) : filt === 'hl' ? store.hlOf(a.id).length > 0
+      : filt.startsWith('lvl:') ? a.level === filt.slice(4) : filt === a.kind || filt === a.domain;
   const q = norm(query.trim()), words = q.split(/\s+/).filter(Boolean);
   /* B18: gdy search.json się nie pobierze, NIE zapamiętujemy pustki – inaczej szukanie w treściach milczałoby do końca sesji */
   let searchFail = false;

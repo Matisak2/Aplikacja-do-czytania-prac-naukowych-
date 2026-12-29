@@ -5,9 +5,9 @@
 
 /* wpis spisu: tylko to, czego potrzebują listy; cała treść zostaje w pliku artykułu */
 export const entry = a => {
-  const {id, date, kind, domain, minutes, long, lek, title, titleOrig, why, extra, stale, wish} = a;
-  return {id, date, kind, domain, minutes, long: !!long, lek: !!lek, title, titleOrig, why, ...(extra ? {extra} : {}),
-    ...(stale ? {stale: true} : {}), ...(wish ? {wish} : {})};
+  const {id, date, kind, domain, minutes, long, lek, level, title, titleOrig, why, extra, stale, wish} = a;
+  return {id, date, kind, domain, minutes, long: !!long, lek: !!lek, title, titleOrig, why, ...(level ? {level} : {}),
+    ...(extra ? {extra} : {}), ...(stale ? {stale: true} : {}), ...(wish ? {wish} : {})};
 };
 /* 🔎 bez wielkich liter i bez polskich znaków (ł → l, ą → a …) – tak samo szuka aplikacja */
 export const norm = t => String(t || '').toLowerCase().replace(/ł/g, 'l').normalize('NFD').replace(/\p{M}/gu, '');

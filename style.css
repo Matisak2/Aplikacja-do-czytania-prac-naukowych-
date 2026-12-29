@@ -355,11 +355,38 @@ body[data-theme=dark] .qrow .ic{background:hsl(var(--h) 30% 20%)}
 .wx{flex:none;width:30px;height:30px;border-radius:50%;background:var(--surface);border:1px solid var(--line);color:var(--muted);font-weight:900}
 .chip.wish{background:var(--acc-soft);border-color:var(--acc-line);color:var(--acc-ink)}
 .chip.stale{background:#fef3c7;border-color:#fde68a;color:#92400e}
+/* 🎚️ poziom trudności artykułu (pomysł 6) */
+.chip.lvl{background:var(--surface-2);border-color:var(--line);color:var(--muted)}
 body[data-theme=dark] .chip.stale{background:#3a2f14;border-color:#5a4a1e;color:#fde68a}
 /* ⚠️ artykuł, przy którym coś się zmieniło, i 🇵🇱 rubryka o Polsce */
 .note.stale{background:#fffbeb;border-color:#fde68a}
 body[data-theme=dark] .note.stale{background:#2a2211;border-color:#4a3c18}
 .note.pl{background:var(--surface-2);border-color:var(--line)}
+/* 💊 leki z rubryki 🇵🇱 prowadzą do Rejestru Produktów Leczniczych (oficjalna ChPL) */
+.drugs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0 0}
+.drugs a{font-family:var(--ui);font-size:12.5px;font-weight:800;text-decoration:none;color:var(--acc-ink);background:var(--acc-soft);
+  border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+.drugs small{flex-basis:100%;color:var(--muted);font-size:11.5px}
+/* 🖼️ ryciny i zdjęcia kliniczne */
+.prose .fig{margin:1em 0;padding:0;position:relative}
+.prose .fig img,.prose .figsvg{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:var(--surface-2)}
+.prose .figsvg svg{display:block;width:100%;height:auto}
+.prose figcaption{font-family:var(--ui);font-size:calc(var(--rs) * .82);line-height:1.45;color:var(--muted);margin-top:.45em}
+.prose figcaption small{display:block;font-size:calc(var(--rs) * .72);margin-top:.2em;opacity:.85}
+.figx{position:absolute;top:8px;right:8px;z-index:1;width:34px;height:34px;border-radius:10px;font-size:15px;
+  background:color-mix(in srgb,var(--surface) 86%,transparent);border:1px solid var(--line);color:var(--fg)}
+.tfbody.figfull{display:grid;place-items:center;padding:0}
+.tfbody.figfull img,.tfbody.figfull svg{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+/* 🪜 „krok po kroku” – do odhaczania przy zabiegu */
+.prose .steps{margin:1em 0;padding:12px 14px;border-radius:16px;background:var(--surface-2);border:1px solid var(--line)}
+.prose .steps ol{margin:.4em 0 .2em;padding-left:1.2em}
+.prose .steps li{margin:.35em 0}
+.prose .steps label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.prose .steps input{flex:0 0 auto;width:20px;height:20px;margin-top:2px;accent-color:var(--acc)}
+.prose .steps b{font-weight:800}
+.prose .steps small{display:block;color:var(--muted);font-size:calc(var(--rs) * .84);margin-top:.1em}
+.prose .steps input:checked + span{opacity:.55;text-decoration:line-through}
+.prose .steps .mini{font-family:var(--ui);font-size:calc(var(--rs) * .74);color:var(--muted);margin:.5em 0 0}
 /* 🪗 zwijane sekcje (długie listy: dziedziny, kolory, odznaki) */
 .fold{border-top:1px solid var(--line);margin-top:6px}
 .fold.plain{border-top:0;margin-top:0}

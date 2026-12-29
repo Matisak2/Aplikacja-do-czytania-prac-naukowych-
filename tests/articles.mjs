@@ -57,6 +57,18 @@ for (const {f, d, priv} of files) {
       if (!Array.isArray(b.rows) || !b.rows.length) err(f, at + ': brak wierszy');
       const n = b.head?.length;
       if (n && b.rows.some(r => r.length !== n)) err(f, at + ': wiersze mają inną liczbę kolumn niż nagłówek');
+    } else if (b.t === 'figure') {
+      /* 🖼️ rycina: albo plik (articles/img/<id>/…), albo narysowany schemat; `alt` obowiązkowy – czyta go czytnik ekranu i lektor */
+      if (!str(b.src) && !str(b.svg)) err(f, at + ': rycina potrzebuje src (plik) albo svg (schemat)');
+      if (b.src && b.svg) err(f, at + ': rycina ma mieć src albo svg, nie oba naraz');
+      if (b.src && !/^img\/[\w.-]+\/[\w.-]+\.(webp|png|jpg|svg)$/.test(b.src))
+        err(f, at + ': src ma wyglądać tak: img/<id artykułu>/<plik>.webp');
+      if (!str(b.alt) || b.alt.trim().length < 10) err(f, at + ': brak opisu alt (co widać na rycinie), co najmniej 10 znaków');
+      if (b.credit !== undefined && !str(b.credit)) err(f, at + ': puste credit (czyja rycina i na jakiej licencji)');
+    } else if (b.t === 'steps') {
+      if (!Array.isArray(b.items) || b.items.length < 2) err(f, at + ': „krok po kroku” potrzebuje co najmniej 2 kroków');
+      (b.items || []).forEach((x, j) => { if (!str(x?.s)) err(f, `${at} › krok ${j + 1}: brak treści kroku (s)`);
+        if (x?.d !== undefined && !str(x.d)) err(f, `${at} › krok ${j + 1}: puste objaśnienie (d)`); });
     } else if (b.t === 'more' && !at.includes('›')) {
       if (!str(b.title) || !str(b.sum)) err(f, at + ': rozdział „more” potrzebuje title i sum (omówienie)');
       if (!Array.isArray(b.blocks) || !b.blocks.length) err(f, at + ': rozdział „more” bez pełnego tekstu (blocks)');
@@ -109,6 +121,13 @@ try {
   }
   for (const a of all) {
     if (a.extra && !P.some(p => p.id === a.extra)) err(a.id, `extra „${a.extra}” – nie ma takiego pakietu w packs.json`);
+    if (a.extra && !inPacks.has(a.id)) err(a.id, 'artykuł dodatkowy nie jest w żadnej grupie packs.json');
+  }
+} catch (e) { err('packs.json', 'brak lub błędny – ' + e.message); }
+
+/* Pola nieobowiązkowe sprawdzamy osobno, nie w bloku pakietów: zepsuty packs.json nie może po cichu
+   wyłączyć sprawdzania artykułów (robot ma mówić o wszystkim, co znalazł, a nie o pierwszej przeszkodzie). */
+for (const a of all) {
   /* 🇵🇱 „Jak to wygląda w Polsce”, ⚠️ „coś się zmieniło od publikacji” i 💡 artykuł na życzenie – wszystkie pola są nieobowiązkowe,
      ale gdy już są, muszą mieć właściwy kształt (aplikacja rysuje z nich osobne ramki). */
   if (a.poland !== undefined && (!Array.isArray(a.poland) || !a.poland.length || a.poland.some(x => typeof x !== 'string' || !x.trim())))
@@ -120,10 +139,20 @@ try {
   }
   if (a.wish !== undefined && (typeof a.wish !== 'string' || a.wish.trim().length < 3 || a.wish.length > 80))
     err(a.id, 'wish – temat życzenia, 3–80 znaków');
-
-    if (a.extra && !inPacks.has(a.id)) err(a.id, 'artykuł dodatkowy nie jest w żadnej grupie packs.json');
+  /* 🎚️ poziom trudności, 🔗 powiązane artykuły, 💊 leki do ChPL – wszystkie nieobowiązkowe, ale o ustalonym kształcie */
+  if (a.level !== undefined && !['podstawowy', 'sredni', 'zaawansowany'].includes(a.level))
+    err(a.id, 'level – podstawowy / sredni / zaawansowany');
+  if (a.related !== undefined) {
+    if (!Array.isArray(a.related) || !a.related.length) err(a.id, 'related – lista id powiązanych artykułów');
+    else for (const id of a.related) {
+      if (!ids.has(id)) err(a.id, `related: nie ma artykułu ${id}`);
+      if (id === a.id) err(a.id, 'related: artykuł nie może wskazywać sam na siebie');
+    }
   }
-} catch (e) { err('packs.json', 'brak lub błędny – ' + e.message); }
+  if (a.drugs !== undefined && (!Array.isArray(a.drugs) || !a.drugs.length || !a.drugs.every(x => str(x) && x.length <= 60)))
+    err(a.id, 'drugs – lista nazw leków (do 60 znaków), prowadzą do Rejestru Produktów Leczniczych');
+
+}
 
 /* index.json = the files (node tools/build-index.mjs) */
 try {

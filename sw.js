@@ -6,7 +6,7 @@
    Wyjątek – search.json i study.json (duże, a zmieniają się raz w tygodniu): najpierw pamięć, świeża kopia dociąga się w tle
    (stale-while-revalidate), żeby szukanie i Tryb LEK ruszały od razu i nie pobierały kilkuset kilobajtów w każdej sesji.
    Fonts and the Firebase SDK (versioned URLs): cache first. Firestore/Auth traffic is never touched. */
-const CACHE = 'dawka-v23';
+const CACHE = 'dawka-v24';
 const SHELL = ['./', './index.html', './style.css', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png',
   './apple-touch-icon.png', './js/app.js', './js/util.js', './js/domains.js', './js/store.js', './js/articles.js', './js/quiz.js', './js/cloud.js', './js/progress.js', './js/review.js', './js/push.js',
   './js/glossary.js', './js/marks.js', './js/merge.js', './js/player.js', './js/parts.js', './js/private.js', './js/artindex.js'];
@@ -59,8 +59,8 @@ async function staleWhileRevalidate(req, name) {
   return (await fresh) || Response.error();
 }
 
-async function cacheFirst(req) {
-  const c = await caches.open(CACHE);
+async function cacheFirst(req, name = CACHE) {
+  const c = await caches.open(name);
   const hit = await c.match(req);
   if (hit) return hit;
   const res = await fetch(req);
@@ -78,6 +78,9 @@ self.addEventListener('fetch', e => {
     e.respondWith(shellFirst(req, './index.html'));
   } else if (url.origin === location.origin && BIGDATA.test(url.pathname)) {
     e.respondWith(staleWhileRevalidate(req, DATA));
+  } else if (url.origin === location.origin && /\/articles\/img\//.test(url.pathname)) {
+    /* 🖼️ ryciny i zdjęcia: raz pobrane nigdy się nie zmieniają (nowa wersja = nowa nazwa pliku) – z pamięci, bez pytania sieci */
+    e.respondWith(cacheFirst(req, DATA));
   } else if (url.origin === location.origin && url.pathname.includes('/articles/')) {
     e.respondWith(networkFirst(req, DATA));
   } else if (url.origin === location.origin) {
