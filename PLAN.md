@@ -87,8 +87,40 @@ tam jest to naprawdę użytek osobisty, więc tłumaczenie może być pełne i w
 - [ ] Lektor 🎧 prywatnych artykułów – wymaga osobnych reguł Firebase Storage (nagranie z samym linkiem jest dostępne dla każdego, kto go ma).
 - [ ] Mati: zalogować się w aplikacji na telefonie, żeby prywatne artykuły były widoczne.
 
+## Etap 6C: 🛟 Poprawki i pomysły z przeglądu (komenda Matiego, 29.12) ✅
+Raport z przeglądu wskazał 9 błędów (B1–B9) i 47 pomysłów. Mati wybrał błędy B1–B9 oraz pomysły
+1–12, 17, 19, 20, 25–27, 39 i 40–47. Wszystko gotowe i opublikowane na `main`.
+
+**Błędy.** B1 chmura nie składa całości, dopóki nie odezwą się wszystkie dokumenty części (fiszki i notatki
+nie znikają już na moment przy pierwszym logowaniu). B2 każde ustawienie ma datę zmiany – wygrywa nowsza,
+więc zmiana bez internetu nie przepada, a przywrócenie starej kopii nie cofa ustawień. B3 zapas offline z ~2,5 MB
+na start do ok. 400 KB. B4 pozycja czytania zapisuje się najwyżej raz na 10 s, w osobnym dokumencie.
+B5 cofnięcie „przeczytane” zabiera fiszki artykułu. B6 każde przejście ma swój numer – stary ekran nie nadpisuje
+nowszego (przy okazji naprawiony realny błąd karty lektora). B7 → pomysł 42. B8 alarm planu nie budzi o 23:50.
+B9a–B9g siedem drobiazgów.
+
+**Format artykułu i treść.** 🖼️ ryciny i zdjęcia kliniczne (blok `figure`, ⤢ pełny ekran, obrazy w pamięci na stałe),
+🪜 „krok po kroku” do odhaczania przy zabiegu, 🩺 winiety kliniczne w quizie (zasada + robot), 🔗 „Przeczytaj też”,
+🎚️ poziom trudności (plakietka + filtr), 📖 słowniczek mówi też po polsku (59 terminów chirurgicznych, rozpoznawane
+także z wielkiej litery), 💊 leki prowadzą do Rejestru Produktów Leczniczych, 🇵🇱 rubryka o realiach w Polsce wraca
+do życia (dotąd 0 z 70 prac).
+
+**Nauka.** 🗺️ mapa pokrycia LEK (10 działów egzaminu, 200 pytań wg rozporządzenia; mówi wprost, że bioetyki,
+orzecznictwa i zdrowia publicznego – 25 pytań – aplikacja nie obejmuje), 📚 pakiet jako całość (własny quiz,
+„ukończony”), 🩺 ściąga na dyżur, 🟢 „umiem” ≠ „przeczytane”, 📉 kiedy wracają fiszki, 📅 oś tygodni,
+⏱️ realny czas czytania, 🇬🇧 wszystkie oryginały jednym przyciskiem, 📊 same tabele.
+
+**Niezawodność.** 📶 B7: `search.json` i `study.json` w kawałkach z odciskiem w nazwie – tygodniowo dociąga się
+jeden kawałek zamiast ~1,3 MB. 🎧 `tests/speech.mjs` (120 sprawdzeń; znalazł, że „RR 128/80 mm Hg” lektor czytał
+jako „ryzyko względne”). 🔗 `tests/links.mjs` + cotygodniowy robot pukający pod każdy DOI i PMC.
+🤖 `tests/rules.mjs` pilnujący zasad z `CLAUDE.md` (znalazł pracę z MDPI bez wymaganego punktu o czasopiśmie).
+🖥️ robot przeglądarkowy sprawdza wreszcie kopię zapasową i dwa nowe ekrany. 📣 „Co nowego” po aktualizacji.
+🆘 tryb awaryjny, gdy automat nie dostarczył artykułów.
+
+**Zostało z raportu (nie było w komendzie):** pomysły 13–16, 18, 21–24, 28–38 oraz 🎧 lektor prywatnych artykułów.
+
 ## Etap 6B: ✂️ Zmiana tematyki na chirurgiczną + zdjęcia (do zaczęcia na komendę)
 - [ ] `CLAUDE.md`: 4 dni chirurgii (pn, wt, śr, pt) + 2 dni interny/POZ pod LEK (czw, sb), niedziela bez zmian.
-- [ ] Zdjęcia kliniczne i ryciny w artykułach (`articles/img/<id>/`, WebP do ok. 150 KB, ładowane przy przewinięciu, podpis i źródło).
+- [x] Zdjęcia kliniczne i ryciny w artykułach – mechanizm gotowy (blok `figure`, `articles/img/<id>/`, podpis i źródło); zostaje dobranie zdjęć do konkretnych prac.
 - [ ] 📦 Pakiet „Szycie ran i plastyki”, potem 📦 „Ropnie i mała chirurgia skóry”.
 - [ ] Decyzja: osobna dziedzina `chirurgia-tech` („Chirurgia: technika i mała chirurgia”) czy jedna „Chirurgia”.
