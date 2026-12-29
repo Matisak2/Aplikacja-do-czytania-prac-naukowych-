@@ -40,9 +40,14 @@ function sheet(html) {
   $$('[data-close]', sh).forEach(b => b.addEventListener('click', () => { sh.hidden = true; }));
   return sh;
 }
-function glossSheet(term, dict) {
+/* 🛟 B9c: gdy skrót siedzi w środku zakreślenia, dotknięcie zawsze otwierało słowniczek i menu zakreślenia było nie do wywołania.
+   Teraz słowniczek dostaje dodatkowy przycisk, który prowadzi do tego menu. */
+function glossSheet(term, dict, onHl = null) {
   sheet(`<h3>📖 ${esc(term)}</h3><p class="glx">${esc(dict[term] || GLOSS[term] || '')}</p>`
-    + '<p class="mini"><a href="#/slowniczek">Cały słowniczek ›</a></p><button class="btn soft" data-close>Zamknij</button>');
+    + '<p class="mini"><a href="#/slowniczek">Cały słowniczek ›</a></p>'
+    + (onHl ? '<button class="btn soft" id="glHl">🖍️ To zakreślenie…</button>' : '')
+    + '<button class="btn soft" data-close>Zamknij</button>');
+  if (onHl) $('#glHl')?.addEventListener('click', () => { $('#sheet').hidden = true; onHl(); });
 }
 
 function header({title = 'Dawka Wiedzy', sub = '', back = false, aa = false} = {}) {
@@ -91,11 +96,14 @@ function greeting() {
 
 /* ---------- Dziś ---------- */
 async function viewHome() {
+  const gone = painter(); /* 🛟 B6: nie rysuj, jeśli w międzyczasie weszliśmy gdzie indziej */
   header({sub: plDate(today())}); tab('home');
   const all = await list(), day = today(), d = store.data();
   const p = plan(all, d.read, day, !!d.settings.pause);
+  /* 📶 zapas offline: artykuł dnia, zaległe i ±3 dni planu. 🛟 B3: bez artykułów dodatkowych 📚 (są poza planem dnia)
+     i w węższym oknie – wcześniej leciało tu ok. 2,5 MB przy każdym uruchomieniu aplikacji, w tym 23 artykuły z pakietów. */
   warm([...new Set([p.main, ...p.backlog].filter(Boolean).map(a => a.id)
-    .concat(all.filter(a => a.date >= addDays(day, -7) && a.date <= addDays(day, 7)).map(a => a.id)))]); /* 📶 a week back and ahead offline */
+    .concat(all.filter(a => !a.extra && a.date >= addDays(day, -3) && a.date <= addDays(day, 3)).map(a => a.id)))]);
   const wk = weekMarks(d, monday(day));
   const readWeek = wk.filter(x => x.on).length, revWeek = wk.filter(x => x.rev).length;
   let main = '';
@@ -149,6 +157,7 @@ async function viewHome() {
       : 'Nie można odczytać chmury'}</b> – wszystko jest bezpieczne na tym telefonie, ale kopia w chmurze się nie odświeża.</span> ›</a>`
     : cloud?.isReady() && !cloud.currentUser()
     ? '<a class="card cloudtip" href="#/ustawienia">☁️ <span><b>Zaloguj się</b>, żeby postępy, notatki i quizy były bezpieczne w chmurze.</span> ›</a>' : '';
+  if (gone()) return;
   app.innerHTML = `<section class="hello"><h1>${greeting()}</h1><p>Twoja dawka wiedzy na dziś 💊</p>`
     + `<div class="pills"><span class="pill fire${st.n ? '' : ' off'}">🔥 ${st.n} ${plural(st.n, 'dzień', 'dni', 'dni')} z rzędu</span>`
     + `<span class="pill">🎯 ${gl.week.done}/${gl.week.goal} w tygodniu</span></div></section>`
@@ -363,14 +372,17 @@ function wireSelection(a, prose) {
 
 let stopScroll = null;
 async function viewArticle(id) {
+  const gone = painter(); /* 🛟 B6: nie rysuj, jeśli w międzyczasie weszliśmy gdzie indziej */
   header({title: 'Artykuł', back: true, aa: true}); tab('');
   document.body.classList.add('reading');
+  if (gone()) return;
   app.innerHTML = '<p class="mini">Ładowanie artykułu…</p>';
   let a;
   try { a = await article(id); } catch (e) {
     /* 🔒 treść prywatnego artykułu leży w chmurze właściciela, nie w repozytorium. Gdy nikt nie jest zalogowany, aplikacja nie wie nawet,
        że taki artykuł istnieje (i o to chodzi) – więc samo „nie ma pliku” przy wylogowanym koncie też znaczy „zaloguj się”. */
     const lock = needsLogin(id) || (!cloud?.currentUser() && /\b404\b/.test(e.message || ''));
+    if (gone()) return;
     app.innerHTML = `<section class="card empty"><div class="big">${lock ? '🔒' : '📡'}</div><p>`
       + (lock ? 'Tego artykułu nie ma na tym telefonie. Jeśli to artykuł prywatny, jego treść jest tylko w Twojej chmurze – zaloguj się.'
         : 'Nie udało się wczytać artykułu. Sprawdź internet i spróbuj ponownie.')
@@ -410,6 +422,7 @@ async function viewArticle(id) {
       + `${rich(b.t === 'more' ? b.title : b.pl)}${b.t === 'more' ? ' <small>· w skrócie</small>' : ''}</button></li>`).join('')}</ol>`
     + `<p class="tocx"><button data-to="sumCard">📌 Podsumowanie</button>${store.settings().quiz ? '<button data-to="quiz">🧩 Quiz</button>' : ''}`
     + '<button data-to="noteCard">📝 Notatki</button></p></details>' : '';
+  if (gone()) return;
   app.innerHTML = `<section class="card art-head" style="--h:${d.hue}">`
     + `<button class="favb" id="favBtn" aria-pressed="${fav}" aria-label="Ulubione">${fav ? '★' : '☆'}</button>`
     + `<button class="focb" id="focBtn" aria-label="Tryb skupienia – sam tekst">🎯</button>${chips(a)}<h1 class="atitle" data-k="top">${esc(a.title)}</h1><p class="otitle">${esc(a.titleOrig)}</p><div id="listen"></div>`
@@ -470,11 +483,15 @@ async function viewArticle(id) {
   const prose = $('#prose');
   applyMarks(app, store.hlOf(a.id)); refreshHl(a);
   const dict = {...GLOSS, ...(a.gloss || {})};
-  for (const el of [$('.art-head .why', app), $('.note.warn', app), prose, $('.sum', app)]) if (el) annotate(el, a.gloss || {});
+  /* 🛟 B9b: ramki 🇵🇱 „Jak to wygląda w Polsce” i ⚠️ „Coś się zmieniło” też dostają podkreślone skróty – wcześniej jako jedyne nie */
+  for (const el of [$('.art-head .why', app), $('.note.warn', app), $('.note.pl', app), $('.note.stale', app), prose, $('.sum', app)])
+    if (el) annotate(el, a.gloss || {});
   const onTap = e => {
     const tw = e.target.closest('[data-tw]'); if (tw) { e.preventDefault(); tableFull($('.tw', tw.closest('.twbox'))); return; }
-    const g = e.target.closest('.gl'); if (g) { e.preventDefault(); glossSheet(g.dataset.g, dict); return; }
-    const m = e.target.closest('mark.hl'); if (m && !selectedIn(app)) markSheet(a, m.dataset.hl);
+    const m = e.target.closest('mark.hl');
+    const g = e.target.closest('.gl');
+    if (g) { e.preventDefault(); glossSheet(g.dataset.g, dict, m ? () => markSheet(a, m.dataset.hl) : null); return; }
+    if (m && !selectedIn(app)) markSheet(a, m.dataset.hl);
   };
   app.addEventListener('click', onTap);
   const stopSel = wireSelection(a, app), stopTap = () => app.removeEventListener('click', onTap);
@@ -502,7 +519,8 @@ async function viewArticle(id) {
     setTimeout(() => toast('✓ Koniec artykułu – zaliczony sam. Przycisk na dole cofa.'), 2800);
   };
   addEventListener('scroll', onScroll, {passive: true});
-  stopScroll = () => { removeEventListener('scroll', onScroll); bar.hidden = true; fill.style.width = '0'; stopSel(); stopTap(); LISTEN = null; pl.refresh(); };
+  stopScroll = () => { removeEventListener('scroll', onScroll); store.flushPos(); /* 🛟 B4 */
+    bar.hidden = true; fill.style.width = '0'; stopSel(); stopTap(); LISTEN = null; pl.refresh(); };
 }
 
 /* ---------- 🎧 Lektor ---------- */
@@ -584,6 +602,7 @@ let filt = 'all', query = '', searchT = 0, SEARCH = null;
 /* search ignores case and Polish letters (ł → l, ą → a …) */
 const norm = t => String(t || '').toLowerCase().replace(/ł/g, 'l').normalize('NFD').replace(/\p{M}/gu, '');
 async function viewArchive() {
+  const gone = painter(); /* 🛟 B6: nie rysuj, jeśli w międzyczasie weszliśmy gdzie indziej */
   header({title: 'Archiwum'}); tab('archive');
   const all = (await list()).filter(a => a.date <= today());
   const F = [['all', 'Wszystkie'], ['unread', 'Nieprzeczytane'], ['lek', '🎯 Pod LEK'], ['fav', '⭐ Ulubione'], ['notes', '📝 Z notatkami'], ['hl', '🖍️ Z zakreśleniami'],
@@ -602,6 +621,7 @@ async function viewArchive() {
   const inText = a => q.length >= 3 && words.every(w => (SEARCH?.[a.id] || '').includes(w));
   const hit = a => !q || words.every(w => meta(a).includes(w)) || inText(a);
   const shown = all.filter(a => pick(a) && hit(a));
+  if (gone()) return;
   app.innerHTML = `<div class="search"><span>🔎</span><input type="search" id="q" placeholder="Szukaj w tekstach, notatkach, zakreśleniach…" `
     + `value="${esc(query)}" aria-label="Szukaj w archiwum"></div><a class="card cloudtip" href="#/slowniczek">📖 <span><b>Słowniczek</b> – skróty i terminy z artykułów</span> ›</a><div class="seg" role="toolbar">${F.map(([k, l]) => `<button data-f="${k}" aria-pressed="${filt === k}">${esc(l)}</button>`).join('')}</div>`
     + (shown.length ? `<section class="card">${shown.map(rowOf).join('')}</section>`
@@ -620,11 +640,14 @@ async function viewArchive() {
 
 /* ---------- 📚 Dodatkowe: pakiety tematyczne (articles/packs.json), poza planem dnia ---------- */
 async function viewExtras() {
+  const gone = painter(); /* 🛟 B6: nie rysuj, jeśli w międzyczasie weszliśmy gdzie indziej */
   header({title: 'Dodatkowe'}); tab('extra');
   /* jak w Archiwum i Działach: artykuł z przyszłą datą jeszcze się nie pojawia */
   const P = await packs(), idx = Object.fromEntries((await list()).filter(a => a.date <= today()).map(a => [a.id, a]));
   const ids = p => p.groups.flatMap(g => g.items).filter(id => idx[id]);
-  warm(P.flatMap(ids));
+  /* 🛟 B3: wcześniej szło tu ok. 3 MB przy każdym wejściu (wszystkie artykuły ze wszystkich pakietów). Teraz zapas offline
+     obejmuje najbliższy nieprzeczytany artykuł z każdego pakietu – resztę aplikacja pobierze, gdy ją otworzysz. */
+  warm(P.map(p => ids(p).find(id => !store.isRead(id))).filter(Boolean).slice(0, 5));
   const one = p => {
     const all = ids(p), done = all.filter(id => store.isRead(id)).length;
     return `<div class="h2">${esc(p.icon)} ${esc(p.title)}</div><section class="card"><p>${rich(p.intro)}</p>`
@@ -632,12 +655,14 @@ async function viewExtras() {
       + p.groups.map(g => `<section class="card"><div class="eyebrow">${esc(g.title)}</div>`
         + g.items.filter(id => idx[id]).map(id => rowOf(idx[id])).join('') + '</section>').join('');
   };
+  if (gone()) return;
   app.innerHTML = '<section class="hello"><h1>📚 Dodatkowe</h1><p>Pakiety tematyczne – czytasz, kiedy chcesz. Nie zmieniają planu dnia, '
     + 'ale liczą się do serii dni, a pytania trafiają do quizów, Trybu LEK i powtórek.</p></section>'
     + (P.length ? P.map(one).join('') : '<section class="card empty"><div class="big">📚</div><p>Na razie pusto.</p></section>');
 }
 
-const bar = (done, goal) => `<span class="gbar"><i style="width:${Math.min(100, done / goal * 100)}%"></i></span>`;
+/* 🛟 B9a: przy pustym celu (pakiet, w którym wszystkie artykuły mają jeszcze przyszłą datę) wychodziło width:NaN% */
+const bar = (done, goal) => `<span class="gbar"><i style="width:${goal > 0 ? Math.min(100, done / goal * 100) : 0}%"></i></span>`;
 /* ⏸️ the break buttons (Dziś, Ustawienia) */
 function wirePause(again) {
   $$('[data-pause]', app).forEach(b => b.addEventListener('click', () => {
@@ -648,6 +673,7 @@ function wirePause(again) {
 
 /* ---------- 🗃️ Działy: every article by field – date added, quiz result, progress ---------- */
 async function viewFields() {
+  const gone = painter(); /* 🛟 B6: nie rysuj, jeśli w międzyczasie weszliśmy gdzie indziej */
   header({title: 'Działy'}); tab('fields');
   const all = (await list()).filter(a => a.date <= today()), d = store.data(), fs = fieldScores(d, all);
   const read = all.filter(a => d.read[a.id]).length;
@@ -667,6 +693,7 @@ async function viewFields() {
       + `${esc(kind(a.kind).name)}${a.extra ? ' · 📚 dodatkowe' : ''}</small><small class="fx${ok ? ' ok' : ''}">${st}${fx ? ' · ' + fx : ''}</small></span></a>`;
   };
   const groups = DOMAINS.map(x => ({...x, arts: all.filter(a => a.domain === x.id)})).filter(x => x.arts.length);
+  if (gone()) return;
   app.innerHTML = '<section class="hello"><h1>🗃️ Działy</h1><p>Wszystkie artykuły według dziedzin – z datą dodania, wynikami quizów i postępem. '
     + 'Nic tu nie znika.</p></section>'
     + `<div class="stats"><div class="stat"><b>${read}/${all.length}</b><small>przeczytane</small></div>`
@@ -692,6 +719,7 @@ async function viewFields() {
 /* Które pytania wracają najczęściej (licznik pomyłek i łatwość fiszki) i jak idą dziedziny
    w ostatnich 30 dniach w porównaniu z wcześniejszymi. Liczone wyłącznie z dat, które naprawdę są w danych. */
 async function viewQuestions() {
+  const gone = painter(); /* 🛟 B6: nie rysuj, jeśli w międzyczasie weszliśmy gdzie indziej */
   header({title: '📊 Statystyka pytań', back: true}); tab('');
   const [all, st] = await Promise.all([list(), study().catch(() => ({}))]);
   const d = store.data(), idx = Object.fromEntries(all.map(a => [a.id, a]));
@@ -704,6 +732,7 @@ async function viewQuestions() {
     .sort((a, b) => (b[1].diff ?? -999) - (a[1].diff ?? -999));
   const strzalka = x => x.diff == null ? '<span class="tn">–</span>'
     : x.diff > 2 ? `<span class="tn up">▲ +${x.diff} pkt</span>` : x.diff < -2 ? `<span class="tn dn">▼ ${x.diff} pkt</span>` : '<span class="tn">bez zmian</span>';
+  if (gone()) return;
   app.innerHTML = `<section class="card"><h2 class="ch">❌ Pytania, które wracają</h2>`
     + (miss.length ? `<p class="mini" style="margin:0 0 8px">Pytania z quizów, w których się pomyliłeś – najpierw te mylone najczęściej. `
       + 'Dotknij, żeby otworzyć artykuł, z którego pochodzą.</p>'
@@ -728,6 +757,7 @@ async function viewQuestions() {
 }
 
 async function viewProgress() {
+  const gone = painter(); /* 🛟 B6: nie rysuj, jeśli w międzyczasie weszliśmy gdzie indziej */
   header({title: 'Postępy'}); tab('progress');
   const all = await list(), d = store.data(), day = today();
   const read = all.filter(a => d.read[a.id]);
@@ -743,6 +773,7 @@ async function viewProgress() {
   const bdg = b => `<div class="badge${got.has(b.id) ? ' on' : ''}" title="${esc(b.desc)}"><span>${b.icon}</span><b>${esc(b.name)}</b>`
     + `<small>${esc(b.desc)}</small></div>`;
   const fsl = Object.entries(fieldScores(d, all)).sort((a, b) => a[1].pct - b[1].pct);
+  if (gone()) return;
   app.innerHTML = `<section class="card streak"><div class="flame">🔥</div><div><b>${st.n}</b> ${plural(st.n, 'dzień', 'dni', 'dni')} z rzędu`
     + `<small>${st.todayDone ? 'Dzisiaj zaliczone ✓' : st.n ? 'Przeczytaj dziś, żeby nie przerwać serii' : 'Zacznij serię od artykułu dnia'}`
     + ` · najdłuższa: ${c.best}<br>🛡️ Dzień ochronny w tym tygodniu: ${st.shieldUsed ? 'wykorzystany' : 'dostępny'}</small></div></section>`
@@ -782,9 +813,11 @@ async function viewProgress() {
 
 /* ---------- Powtórki (fiszki) ---------- */
 async function viewReview() {
+  const gone = painter(); /* 🛟 B6: nie rysuj, jeśli w międzyczasie weszliśmy gdzie indziej */
   header({title: '🔁 Powtórki', back: true}); tab('');
   const keys = todayKeys(store.data()).keys;
   if (!keys.length) {
+    if (gone()) return;
     app.innerHTML = `<section class="card empty"><div class="big">✅</div><p><b>Na dziś wszystko powtórzone.</b></p>`
       + '<p>Fiszki z przeczytanych artykułów, Twoje fiszki i pytania z błędnymi odpowiedziami z quizów wracają w odstępach '
       + 'dobranych do każdej z osobna: łatwa oddala się coraz bardziej, trudna wraca często.</p>'
@@ -793,12 +826,25 @@ async function viewReview() {
   }
   const arts = {}, mine = store.data().mine, idx = Object.fromEntries((await list()).map(m => [m.id, m]));
   const P = k => k.startsWith('quiz#') ? {k, ...parse(k.slice(5)), miss: true} : {k, ...parse(k)};
-  for (const k of keys) { if (k.startsWith('mine#')) continue; const {id} = P(k); if (!arts[id]) arts[id] = await article(id).catch(() => null); }
+  /* 🛟 B9d: wszystkie naraz zamiast jeden po drugim – bez internetu każdy artykuł czekał po 6 s, czyli do 3 minut na nic */
+  const potrzebne = [...new Set(keys.filter(k => !k.startsWith('mine#')).map(k => P(k).id))];
+  const pobrane = await Promise.all(potrzebne.map(id => article(id).catch(() => null)));
+  potrzebne.forEach((id, i) => { arts[id] = pobrane[i]; });
   const cards = keys.map(k => k.startsWith('mine#') ? (mine[k] ? {k, own: mine[k]} : null) : P(k))
     .filter(x => x && (x.own || (x.miss ? arts[x.id]?.quiz?.[x.i] : arts[x.id]?.cards?.[x.i])));
+  /* 🛟 B9e: gdy nie udało się wczytać żadnego artykułu, to nie jest „wszystko powtórzone”, tylko brak internetu */
+  if (!cards.length && potrzebne.length && pobrane.every(x => !x)) {
+    if (gone()) return;
+    app.innerHTML = '<section class="card empty"><div class="big">📡</div><p><b>Nie udało się wczytać fiszek.</b></p>'
+      + `<p>Masz na dziś ${keys.length} ${plural(keys.length, 'fiszkę', 'fiszki', 'fiszek')}, ale treści artykułów nie ma `
+      + 'na tym telefonie. Sprawdź internet i spróbuj ponownie – powtórki nigdzie nie uciekną.</p>'
+      + '<a class="btn soft" href="#/">Wróć do Dziś</a></section>';
+    return;
+  }
   let n = 0, ok = 0, hard = 0;
   const show = () => {
     if (n >= cards.length) {
+      if (gone()) return;
       app.innerHTML = `<section class="card empty"><div class="big">🎉</div><p><b>Gotowe! ${cards.length} ${plural(cards.length, 'fiszka', 'fiszki', 'fiszek')}.</b></p>`
         + `<p>Pamiętałeś ${ok} z ${cards.length}${hard ? ` (w tym ${hard} z trudem – ${plural(hard, 'ta wróci', 'te wrócą', 'te wrócą')} szybciej)` : ''}.`
         + ` Te, których nie pamiętałeś, wrócą jutro.</p><a class="btn" href="#/">Wróć do Dziś</a></section>`;
@@ -809,6 +855,7 @@ async function viewReview() {
     const c = x.own || (q ? {front: q.q, back: `**${L[ord.indexOf(q.correct)]}. ${q.options[q.correct]}**\n\n${q.explain}`} : a.cards[x.i]);
     const dm = domain(a.domain), kc = store.data().cards[x.k] || {};
     const dni = g => { const n = revNext(kc, g).iv; return n === 1 ? 'jutro' : `za ${n} ${plural(n, 'dzień', 'dni', 'dni')}`; };
+    if (gone()) return;
     app.innerHTML = `<div class="revtop"><span>${n + 1} / ${cards.length}</span><span class="gbar"><i style="width:${n / cards.length * 100}%"></i></span></div>`
       + `<section class="card flash" style="--h:${dm.hue}"><span class="chip dom" style="--h:${dm.hue}">${dm.icon} ${esc(dm.name)}</span>`
       + (x.own ? ' <span class="chip">🃏 Twoja fiszka</span>' : q ? ' <span class="chip bad">❌ Pytanie z quizu</span>' : '')
@@ -831,9 +878,11 @@ async function viewReview() {
 
 /* ---------- Quiz z tygodnia (niedziela) ---------- */
 async function viewWeekQuiz() {
+  const gone = painter(); /* 🛟 B6: nie rysuj, jeśli w międzyczasie weszliśmy gdzie indziej */
   header({title: '📆 Quiz z tygodnia', back: true}); tab('');
   const all = await list(), d = store.data(), day = today(), w = weekQs(all, d, day);
   if (!w.arts.length) {
+    if (gone()) return;
     app.innerHTML = `<section class="card empty"><div class="big">📆</div><p>W tym tygodniu nie ma jeszcze przeczytanych artykułów.</p>`
       + `<a class="btn soft" href="#/">Wróć do Dziś</a></section>`;
     return;
@@ -847,6 +896,7 @@ async function viewWeekQuiz() {
     Q.push(...o.slice(0, w.arts.length > 4 ? 2 : 3).map(i => qs[i]));
   }
   { const o = order(Q.length), mixed = o.map(i => Q[i]); Q.length = 0; Q.push(...mixed); }
+  if (gone()) return;
   app.innerHTML = '<section class="card quiz" id="wq"></section>';
   quizCard($('#wq'), {id: 'week-' + w.mon, quiz: Q.slice(0, 12)}, () => checkBadges(),
     {title: '📆 Quiz z tygodnia', prev: d.weekQuiz[w.mon] || null, save: (sc, t) => store.saveWeekQuiz(w.mon, sc, t)});
@@ -857,6 +907,7 @@ const DAYS_LONG = ['niedziela', 'poniedziałek', 'wtorek', 'środa', 'czwartek',
 const delta = (a, b) => a === b ? '<small class="dl">= bez zmian</small>'
   : `<small class="dl ${a > b ? 'up' : 'down'}">${a > b ? '▲' : '▼'} ${Math.abs(a - b)}</small>`;
 async function viewWeek(mon) {
+  const gone = painter(); /* 🛟 B6: nie rysuj, jeśli w międzyczasie weszliśmy gdzie indziej */
   header({title: '📊 Podsumowanie tygodnia', back: true}); tab('');
   const all = await list(), d = store.data(), day = today(), cur = monday(day);
   mon = /^\d{4}-\d{2}-\d{2}$/.test(mon || '') ? monday(mon) : cur;
@@ -880,6 +931,7 @@ async function viewWeek(mon) {
   const msg = !w.read ? 'Ten tydzień był spokojny – nic straconego. Zacznij od jednego krótkiego artykułu 🌱'
     : w.read >= goal ? `Cel tygodnia osiągnięty (${w.read}/${goal}) – świetna robota! 🎉`
       : `Przeczytane ${w.read} z ${goal}. ${mon === cur ? 'Jeszcze możesz dobić do celu 💪' : 'Następny tydzień będzie lepszy 💪'}`;
+  if (gone()) return;
   app.innerHTML = `<div class="wnav"><a class="hb" href="#/tydzien/${addDays(mon, -7)}" aria-label="Poprzedni tydzień">‹</a>`
     + `<b>${esc(range)}</b>${mon < cur ? `<a class="hb" href="#/tydzien/${addDays(mon, 7)}" aria-label="Następny tydzień">›</a>` : '<span></span>'}</div>`
     + `<section class="card"><p style="margin:0">${msg}</p></section>`
@@ -904,12 +956,14 @@ async function viewWeek(mon) {
 /* ---------- 🖍️ Wszystkie zakreślenia ---------- */
 let hlF = 'all';
 async function viewHighlights() {
+  const gone = painter(); /* 🛟 B6: nie rysuj, jeśli w międzyczasie weszliśmy gdzie indziej */
   header({title: '🖍️ Zakreślenia', back: true}); tab('');
   const idx = Object.fromEntries((await list()).map(m => [m.id, m])), H = store.data().hl;
   const items = Object.entries(H).flatMap(([id, l]) => store.hlNorm(l).map(h => ({...h, id}))).filter(h => idx[h.id]);
   const used = COLORS.filter(x => items.some(h => h.c === x.c));
   const shown = items.filter(h => hlF === 'all' || h.c === hlF);
   const byArt = [...new Set(shown.map(h => h.id))].sort((x, y) => idx[y].date.localeCompare(idx[x].date));
+  if (gone()) return;
   app.innerHTML = `<div class="seg" role="toolbar"><button data-f="all" aria-pressed="${hlF === 'all'}">Wszystkie · ${items.length}</button>`
     + used.map(x => `<button data-f="${x.c}" aria-pressed="${hlF === x.c}"><i class="sw8" data-c="${x.c}"></i>${esc(hlName(x.c))} · `
       + `${items.filter(h => h.c === x.c).length}</button>`).join('') + '</div>'
@@ -938,8 +992,10 @@ async function ankiFile() {
   const st = await study().catch(() => ({}));
   const keys = Object.keys(d.cards || {});
   const ids = [...new Set(keys.filter(k => !k.startsWith('mine#')).map(k => parse(k.startsWith('quiz#') ? k.slice(5) : k).id))];
-  const arts = {};
-  for (const id of ids) if (byId[id]) arts[id] = await article(id).catch(() => null);
+  const arts = {}; /* 🛟 B9d: równolegle, nie jeden po drugim */
+  const chce = ids.filter(id => byId[id]);
+  const maja = await Promise.all(chce.map(id => article(id).catch(() => null)));
+  chce.forEach((id, i) => { arts[id] = maja[i]; });
   const rows = [], tagOf = id => ['dawka-wiedzy', (domain(byId[id]?.domain || '').name || '').toLowerCase().replace(/\s+/g, '-')].filter(Boolean);
   let pom = 0, moje = 0, zwy = 0;
   for (const k of keys) {
@@ -958,6 +1014,7 @@ async function ankiFile() {
 }
 
 async function viewExport() {
+  const gone = painter(); /* 🛟 B6: nie rysuj, jeśli w międzyczasie weszliśmy gdzie indziej */
   header({title: '📄 Notatki i kopia', back: true}); tab('');
   const all = await list(), d = store.data();
   const ids = all.map(a => a.id).filter(id => store.noteOf(id) || store.hlOf(id).length || store.myCardsOf(id).length);
@@ -976,6 +1033,7 @@ async function viewExport() {
       + (my.length ? `<h3>🃏 Moje fiszki</h3><ul>${my.map(c => `<li><b>${esc(c.front)}</b> – ${esc(c.back)}</li>`).join('')}</ul>` : '')
       + '</section>';
   }).join('');
+  if (gone()) return;
   app.innerHTML = `<section class="card noprint"><h2 class="ch">📄 Notatki do pliku</h2><p class="mini" style="margin:0 0 8px">Wszystkie notatki, zakreślenia `
     + `i Twoje fiszki z ${ids.length} ${plural(ids.length, 'artykułu', 'artykułów', 'artykułów')} – do nauki przed LEK-iem.</p>`
     + `<div class="two"><button class="btn soft" id="pdf">🖨️ PDF / druk</button><button class="btn soft" id="md">⬇️ Plik tekstowy</button></div></section>`
@@ -1050,6 +1108,7 @@ async function viewExport() {
 /* ---------- 🎯 Tryb LEK: random questions from all articles ---------- */
 const lekOpt = {dom: 'all', n: 20, src: 'all'};
 async function viewLek(dom) {
+  const gone = painter(); /* 🛟 B6: nie rysuj, jeśli w międzyczasie weszliśmy gdzie indziej */
   header({title: '🎯 Tryb LEK', back: true}); tab('');
   if (dom) lekOpt.dom = DOMAINS.some(x => x.id === dom) ? dom : 'all';
   const all = (await list()).filter(a => a.date <= today()), st = await study(), d = store.data();
@@ -1059,6 +1118,7 @@ async function viewLek(dom) {
   const draw = () => {
     const P = pool(lekOpt), n = Math.min(lekOpt.n, P.length);
     const b = (k, v, l) => `<button data-lk="${k}" data-lv="${esc(String(v))}" aria-pressed="${lekOpt[k] === v}">${l}</button>`;
+    if (gone()) return;
     app.innerHTML = `<section class="card set lek"><p class="mini" style="margin:0 0 8px">Losowe pytania z artykułów – jak na egzaminie: odpowiedzi `
       + `w losowej kolejności, wyjaśnienie po każdej. Błędne wracają w powtórkach.</p><p class="lbl2">Dziedzina</p>`
       + `<div class="seg wrap">${b('dom', 'all', 'Wszystkie')}${doms.map(x => b('dom', x.id, x.icon + ' ' + esc(x.name))).join('')}</div>`
@@ -1076,6 +1136,7 @@ async function viewLek(dom) {
     }));
     $('#lekGo')?.addEventListener('click', () => {
       const Q = order(P.length).slice(0, n).map(i => P[i]), dm = lekOpt.dom;
+      if (gone()) return;
       app.innerHTML = '<section class="card quiz" id="lq"></section>';
       quizCard($('#lq'), {id: 'lek', quiz: Q}, () => checkBadges(), {title: '🎯 Tryb LEK', prev: null,
         save: (sc, t) => store.saveLek(dm, sc, t), onAnswer: (q, ok) => store.lekAnswer(q.dom, ok)});
@@ -1088,11 +1149,13 @@ async function viewLek(dom) {
 /* ---------- ⚡ Szybka powtórka: only the summaries, one under another ---------- */
 let qrDom = 'all', qrRead = true;
 async function viewQuick() {
+  const gone = painter(); /* 🛟 B6: nie rysuj, jeśli w międzyczasie weszliśmy gdzie indziej */
   header({title: '⚡ Szybka powtórka', back: true}); tab('');
   const all = (await list()).filter(a => a.date <= today()), st = await study();
   const doms = DOMAINS.filter(x => all.some(a => a.domain === x.id));
   const shown = all.filter(a => (qrDom === 'all' || a.domain === qrDom) && (!qrRead || store.isRead(a.id)));
   const ul = (t, l) => l?.length ? `<h3>${t}</h3><ul>${l.map(x => `<li>${rich(x)}</li>`).join('')}</ul>` : '';
+  if (gone()) return;
   app.innerHTML = '<p class="mini" style="margin:0 0 8px">Same podsumowania – wnioski, praktyka i bezpieczeństwo – jedno pod drugim. Np. przed dyżurem.</p>'
     + `<div class="seg" role="toolbar"><button data-r="1" aria-pressed="${qrRead}">✓ Przeczytane</button>`
     + `<button data-r="0" aria-pressed="${!qrRead}">Wszystkie</button></div><div class="seg" role="toolbar">`
@@ -1111,6 +1174,7 @@ async function viewQuick() {
 let gq = '';
 /* 🎧 Lektor: what is recorded, what is on the phone; below – the voice samples (scripts/tts-probki.mjs → audio/probki/glosy.json) */
 async function viewVoices() {
+  const gone = painter(); /* 🛟 B6: nie rysuj, jeśli w międzyczasie weszliśmy gdzie indziej */
   header({title: '🎧 Lektor', back: true}); tab('');
   const [man, all, saved] = await Promise.all([pl.manifest(), list().catch(() => []), pl.savedList()]);
   const items = man.items || {}, n = all.filter(a => items[a.id]).length;
@@ -1133,6 +1197,7 @@ async function viewVoices() {
         + `${man.voice === v.name ? ' · ✓ wybrany' : ''}</span><audio controls preload="none" src="audio/probki/${encodeURIComponent(v.file)}"></audio></div>`).join('')
       + '</details>';
   }
+  if (gone()) return;
   app.innerHTML = html;
   $$('[data-drop]', app).forEach(b => b.addEventListener('click', async () => { await pl.dropOffline(b.dataset.drop); toast('Usunięto z telefonu'); viewVoices(); }));
 }
@@ -1388,7 +1453,13 @@ function openLook() {
 }
 
 /* ---------- router ---------- */
+/* 🛟 B6: każde przejście ma swój numer. Ekran, który czekał na dane, sprawdza przed narysowaniem, czy wciąż jest aktualny –
+   wcześniej wolniejszy ekran potrafił narysować się po nowszym i zostawał na wierzchu. */
+let gen = 0;                                                   /* numer bieżącego przejścia – podbija go tylko route() */
+const painter = () => { const my = gen; return () => my !== gen; };
 async function route() {
+  gen++;
+  const gone = painter();
   app.classList.remove('in'); void app.offsetWidth; app.classList.add('in');
   if (stopScroll) { stopScroll(); stopScroll = null; }
   document.body.classList.remove('reading');
@@ -1417,16 +1488,24 @@ async function route() {
       else await viewHome(); }
   } catch (e) {
     console.error(e);
+    if (gone()) return;
     app.innerHTML = `<section class="card empty"><div class="big">📡</div><p>Coś poszło nie tak przy wczytywaniu. Sprawdź internet i odśwież.</p></section>`;
   }
 }
 /* „‹” goes back inside the app; opened straight on an article (e.g. from a notification) it goes to „Dziś” */
-let moves = 0;
-$('#back').addEventListener('click', () => { if (moves > 0) history.back(); else location.hash = '#/'; });
+/* 🛟 B9f: licznik maleje przy cofaniu – wcześniej rósł bez końca, więc po kilku skokach „‹” potrafiło wyjść z aplikacji */
+let moves = 0, wracamy = false;
+$('#back').addEventListener('click', () => { if (moves > 0) { wracamy = true; history.back(); } else location.hash = '#/'; });
 $('#aa').addEventListener('click', openLook);
-addEventListener('hashchange', () => { moves++; route(); });
+addEventListener('hashchange', () => {
+  if (wracamy) { moves = Math.max(0, moves - 1); wracamy = false; } else moves++;
+  route();
+});
 applyLook();
 route();
+/* 🛟 B4: pozycja czytania zapisuje się najwyżej raz na 10 s – przy zgaszeniu ekranu albo zamknięciu aplikacji dopisujemy resztę */
+addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') store.flushPos(); });
+addEventListener('pagehide', () => store.flushPos());
 
 /* the cloud: loaded after the first screen; when the login or the data from the cloud changes, redraw (never while reading or typing) */
 const redraw = () => {

@@ -4,11 +4,13 @@
 //   users/<uid>/parts/cards  – {cards}          powtórki fiszek
 //   users/<uid>/parts/hl     – {hl}             zakreślenia
 //   users/<uid>/parts/notes  – {notes, noteTs}  notatki i daty ich zmian
+//   users/<uid>/parts/pos    – {pos, revLog}    gdzie skończyłem czytać i ile fiszek dziennie (rośnie z każdym dniem,
+//                                               a zmienia się najczęściej – w głównym dokumencie podbijało każdy zapis)
 // Dzięki temu zwykła zmiana (przeczytany artykuł) wysyła kilkanaście kilobajtów zamiast całości.
 // Czysty moduł bez zależności – korzysta z niego aplikacja (js/cloud.js) i automat powiadomień (scripts/notify.mjs).
 
 /* nazwa dokumentu → klucze danych, które w nim siedzą */
-export const PARTS = {cards: ['cards'], hl: ['hl'], notes: ['notes', 'noteTs']};
+export const PARTS = {cards: ['cards'], hl: ['hl'], notes: ['notes', 'noteTs'], pos: ['pos', 'revLog']};
 /* wszystkie klucze trzymane poza dokumentem głównym */
 export const BIG = Object.values(PARTS).flat();
 

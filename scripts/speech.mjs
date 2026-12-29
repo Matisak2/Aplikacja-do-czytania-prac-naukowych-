@@ -50,7 +50,15 @@ export function speak(t) {
     [/(\d{4}) r\.(?=\s*$|\s+[A-ZĄĆĘŁŃÓŚŹŻ„])/g, '$1 roku.'], [/(\d{4}) r\./g, '$1 roku'],
     [/\bryc\./g, 'rycina'], [/\btab\./g, 'tabela'],
     [/\bzob\./g, 'zobacz'], [/\bwg\b/g, 'według'], [/\bdr\b\.?/g, 'doktor'], [/\bprof\./g, 'profesor'],
-    [/\bOR(?=\s*[\d=])/g, 'iloraz szans'], [/\bRR(?=\s*[\d=])/g, 'ryzyko względne'], [/\bHR(?=\s*[\d=])/g, 'hazard względny'],
+    [/\bOR(?=\s*[\d=])/g, 'iloraz szans'],
+    /* ⚠️ Po polsku „RR” to najczęściej ciśnienie tętnicze (Riva-Rocci), a nie ryzyko względne – lektor czytał
+       „RR 140/90 mm Hg” jako „ryzyko względne 140/90”, czyli mówił nieprawdę. Rozstrzygamy po tym, co stoi dalej:
+       140/90 albo mm Hg to ciśnienie, ułamek (0,8) albo „=” to ryzyko względne, a gdy nie wiadomo – zostają same litery.
+       Tak samo „HR”: 90/min to częstość akcji serca, 0,7 to hazard względny. */
+    [/\bRR(?=\s*\d+\s?\/\s?\d)/g, 'ciśnienie tętnicze'], [/\bRR(?=\s*\d+(?:,\d+)?\s*mm\s?Hg)/g, 'ciśnienie tętnicze'],
+    [/\bRR(?=\s*=?\s*\d+,\d)/g, 'ryzyko względne'], [/\bRR(?=\s*=\s*\d)/g, 'ryzyko względne'],
+    [/\bHR(?=\s*\d+\s?\/\s?min)/g, 'częstość akcji serca'],
+    [/\bHR(?=\s*=?\s*\d+,\d)/g, 'hazard względny'], [/\bHR(?=\s*=\s*\d)/g, 'hazard względny'],
     [/(\d)\s?% CI\b/g, '$1-procentowy przedział ufności'], [/\bCI\b/g, 'przedział ufności'], [/\bn = /g, 'n równe '], [/\s=\s/g, ' równe ']];
   for (const [a, b] of W) s = s.replace(a, b);
   /* lata: „w latach 2015–2020” samo „do” brzmi jak urwane – dokładamy „od” */
@@ -66,9 +74,13 @@ export function speak(t) {
     const w = dec ? f[3] : GEN.test(whole.slice(Math.max(0, offset - 24), offset))
       ? f[2] : plural(parseInt(v.replace(/,/g, ''), 10), f[0], f[1], f[2]);
     const pp = (per || '').split('/').filter(Boolean).map(x => perOf[x]).join(' ');
-    return `${n} ${w}${pp ? ' ' + pp : ''}`;
+    /* jednostki z kropką w nazwie („tys.”, „godz.”, „j.”) zjadały kropkę kończącą zdanie – znikała pauza
+       i dwa zdania zlewały się w jedno. Oddajemy ją, gdy dalej naprawdę kończy się zdanie. */
+    const dalej = whole.slice(offset + m.length);
+    const kropka = u.endsWith('.') && (dalej === '' || /^\s+[A-ZĄĆĘŁŃÓŚŹŻ„]/.test(dalej)) ? '.' : '';
+    return `${n} ${w}${pp ? ' ' + pp : ''}${kropka}`;
   });
-  s = s.replace(/(\d)\/(μl|µl|mm³|kg|l)\b/g, (m, d, u) => `${d} ${perOf[u]}`).replace(/(\p{L})\/(\p{L})/gu, '$1 lub $2');
+  s = s.replace(/(\d)\/(μl|µl|mm³|kg|l|min|h|d)\b/g, (m, d, u) => `${d} ${perOf[u]}`).replace(/(\p{L})\/(\p{L})/gu, '$1 lub $2');
   s = s.replace(/\s+[–—]\s+/g, ', ').replace(/\s{2,}/g, ' ').trim();
   return s;
 }

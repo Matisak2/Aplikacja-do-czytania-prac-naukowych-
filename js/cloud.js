@@ -29,6 +29,10 @@ let ready = false, user = null, stopSub = null, pushT = 0;
 let stopSnap = [];           /* one listener per document */
 let sentJson = {};           /* document name → what was last sent, so nothing is sent twice */
 let remote = {main: null, parts: {}};
+/* 🛟 B1: które dokumenty części już się odezwały (także jako „nie ma mnie”). Bez tego pierwsze powiadomienie
+   o dokumencie głównym składało „całość” bez fiszek, zakreśleń i notatek i na moment czyściło je w aplikacji –
+   a zapis w tej chwili wysyłał do chmury pustkę. */
+let seen = new Set();
 const listeners = new Set();
 /* 🚨 a save or read that failed – the app shows it, see onProblem */
 let problem = '';
@@ -106,6 +110,7 @@ function push() {
 /* what came down from the cloud → one object → into the store (only when it really differs) */
 function applyRemote() {
   if (!remote.main) return;
+  if (Object.keys(PARTS).some(n => !seen.has(n))) return; /* 🛟 B1: czekamy na wszystkie części */
   const {updated, ...main} = remote.main;
   const x = join(main, remote.parts);
   if (JSON.stringify(clean(store.normalize(x))) === JSON.stringify(clean(store.data()))) return;
@@ -130,14 +135,15 @@ async function start() {
       remote.main = s.data(); applyRemote();
     }, e => { console.warn('cloud listen', e.code || e); setProblem('read'); }),
     ...names.map(n => onSnapshot(partRef(n), s => {
-      if (!s.exists() || s.metadata.hasPendingWrites) return;
-      remote.parts[n] = s.data(); applyRemote();
-    }, e => { console.warn('cloud listen', e.code || e); setProblem('read'); })),
+      seen.add(n); /* odezwał się – nawet jeśli dokumentu jeszcze nie ma (nowe konto bez fiszek) */
+      if (s.exists() && !s.metadata.hasPendingWrites) remote.parts[n] = s.data();
+      applyRemote();
+    }, e => { seen.add(n); console.warn('cloud listen', e.code || e); setProblem('read'); })),
   ];
 }
 function stop() {
   stopSnap.forEach(f => f?.()); stopSub?.();
-  stopSnap = []; stopSub = null; sentJson = {}; remote = {main: null, parts: {}};
+  stopSnap = []; stopSub = null; sentJson = {}; remote = {main: null, parts: {}}; seen = new Set();
   setProblem('');
 }
 

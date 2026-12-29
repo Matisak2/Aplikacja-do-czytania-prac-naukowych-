@@ -12,7 +12,8 @@ export function warsaw(d = new Date()) {
   return {day: `${p.year}-${p.month}-${p.day}`, now: (+p.hour % 24) * 60 + +p.minute};
 }
 
-/* which messages are due: ['m'] morning (article of the day), ['e'] evening reminder. GitHub starts scheduled runs hours late
+/* which messages are due: ['m'] morning (article of the day), ['e'] evening reminder, ['r'] 🔁 only the flash cards
+   (pomysł 17: dzień zaliczony, ale powtórki czekają), ['p'] ⚠️ plan alarm. GitHub starts scheduled runs hours late
    (as in Budżet M&W), so the windows are wide: morning from the set time until 13:00 (at least 4 h), evening until 23:30 (at least 2 h).
    ⏸️ During a break for catching up there is no evening reminder (the run of days is safe anyway).
    Nothing is sent when today is already done (the morning one too – a late „artykuł dnia” after reading it would only annoy). */
@@ -20,12 +21,21 @@ export function slots({S, day, now, log = {}, index = []}) {
   const s = S.settings || {}, out = [];
   /* ⚠️ alarm planu: na któryś z najbliższych 3 dni brakuje artykułu (cotygodniowy automat ma 4 dni zapasu, więc to znaczy,
      że coś poszło nie tak). Raz dziennie, w oknie porannym, nigdy w czasie przerwy na nadrabianie. */
-  if (!s.pause && now >= minutesOf(s.pushAt || '06:30') && log.p !== day && missingDays(S, day, index).length) out.push('p');
-  const reading = (s.days || [0, 1, 2, 3, 4, 5, 6]).includes(weekday(day)) || (weekday(day) === 0 && s.sundayQuiz);
   const at = minutesOf(s.pushAt || '06:30'), ev = minutesOf(s.remindAt || '20:30'), done = activeDays(S).has(day);
-  if (!reading || done) return out;
-  if (now >= at && now < Math.max(at + 240, 13 * 60) && log.m !== day) out.push('m');
-  if (s.remindOn !== false && !s.pause && now >= ev && now < Math.max(ev + 120, 23 * 60 + 30) && log.e !== day) out.push('e');
+  const ranoWin = now >= at && now < Math.max(at + 240, 13 * 60);
+  const wieczorWin = now >= ev && now < Math.max(ev + 120, 23 * 60 + 30);
+  /* 🛟 B8: alarm planu ma teraz takie samo okno jak poranne powiadomienie. Wcześniej miał tylko dolną granicę,
+     więc spóźniony start GitHuba mógł obudzić telefon o 23:50. */
+  if (!s.pause && ranoWin && log.p !== day && missingDays(S, day, index).length) out.push('p');
+  const reading = (s.days || [0, 1, 2, 3, 4, 5, 6]).includes(weekday(day)) || (weekday(day) === 0 && s.sundayQuiz);
+  const przypomina = s.remindOn !== false && !s.pause && wieczorWin;
+  if (!reading || done) {
+    /* 🔁 pomysł 17: artykuł przeczytany, ale fiszki wciąż czekają – wcześniej wieczorne przypomnienie milkło zupełnie */
+    if (reading && done && przypomina && log.r !== day && todayKeys(S, day).keys.length) out.push('r');
+    return out;
+  }
+  if (ranoWin && log.m !== day) out.push('m');
+  if (przypomina && log.e !== day) out.push('e');
   return out;
 }
 
@@ -47,7 +57,12 @@ export function missingDays(S, day, index = [], ile = 3) {
 export function message(slot, {S, day, index}) {
   const p = plan(index, S.read || {}, day, !!S.settings?.pause), due = todayKeys(S, day).keys.length;
   const cards = due ? ` + ${due} ${plural(due, 'fiszka', 'fiszki', 'fiszek')} do powtórki` : '';
+  const revMin = Math.max(1, Math.round(due / 2)); /* ok. 2 fiszki na minutę */
   const sunday = weekday(day) === 0 && S.settings?.sundayQuiz;
+  /* 🔁 pomysł 17: samo przypomnienie o powtórkach, gdy artykuł jest już przeczytany */
+  if (slot === 'r') return due ? {title: '🔁 Zostały jeszcze powtórki',
+    body: `${due} ${plural(due, 'fiszka', 'fiszki', 'fiszek')} na dziś – ok. ${revMin} min. Artykuł masz już za sobą. 👏`,
+    url: './#/powtorki', tag: 'review'} : null;
   if (slot === 'm') {
     if (sunday) return {title: '📆 Niedzielny quiz z tygodnia', body: `Sprawdź, ile zostało w głowie z tego tygodnia${cards}.`, url: './#/quiz-tygodnia', tag: 'morning'};
     if (!p.main) return due ? {title: '🔁 Powtórki na dziś', body: `${due} ${plural(due, 'fiszka', 'fiszki', 'fiszek')} czeka – ok. ${Math.max(1, Math.round(due / 2))} min.`,
@@ -55,8 +70,10 @@ export function message(slot, {S, day, index}) {
     const a = p.main;
     if (p.pause) return {title: '⏸️ Nadrabianie – bez pośpiechu', body: `${a.title} · ${a.minutes} min · do nadrobienia: ${p.left}${cards}`,
       url: `./#/a/${encodeURIComponent(a.id)}`, tag: 'morning'};
+    /* 💡 pomysł 20: ile to razem zajmie – artykuł plus powtórki, żeby było wiadomo, na co się piszesz */
+    const razem = due ? ` · razem ok. ${a.minutes + revMin} min` : '';
     return {title: p.dated ? (a.long ? '⏳ Dłuższa lektura na dziś' : '☀️ Artykuł dnia') : '📌 Na dziś proponuję',
-      body: `${a.title} · ${a.minutes} min${cards}`, url: `./#/a/${encodeURIComponent(a.id)}`, tag: 'morning'};
+      body: `${a.title} · ${a.minutes} min${cards}${razem}`, url: `./#/a/${encodeURIComponent(a.id)}`, tag: 'morning'};
   }
   if (slot === 'p') {
     const brak = missingDays(S, day, index);

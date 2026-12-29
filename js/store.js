@@ -30,6 +30,8 @@ export const DEFAULTS = {
     pauses: [],           /* finished breaks [[from, to], …] – those days never break the run of days */
   },
   read: {},   /* id → {at: 'YYYY-MM-DD', ts} */
+  setTs: {},  /* 🛟 B2: pole ustawień → kiedy zmieniono je ostatnio (ms). Przy łączeniu telefonu z chmurą albo przy wczytaniu
+                 starej kopii wygrywa nowsza zmiana – wcześniej ustawienia z drugiej kopii zawsze nadpisywały te z telefonu. */
   pos: {},    /* id → scroll position 0..1 */
   notes: {},  /* id → text */
   noteTs: {}, /* id → when the note was last changed (ms) – the newer copy wins when phone and cloud are joined (also an emptied note) */
@@ -70,25 +72,44 @@ export function replaceData(x) { S = normalize(x); save('cloud'); }
 export function importData(x) { S = normalize(x); save(); }
 let t = 0;
 const saveSoon = () => { clearTimeout(t); t = setTimeout(save, 400); };
+/* 🛟 B4: pozycja czytania zmienia się przy każdym przewinięciu, a każdy zapis to przepisanie całej bazy do pamięci telefonu
+   i wysłanie dokumentu do chmury. Przy 30-minutowej lekturze robiło to ok. 100 zapisów – stąd grzanie się telefonu i transfer.
+   Teraz najwyżej raz na 10 s, a przy wyjściu z artykułu i zgaszeniu ekranu dopisujemy resztę (flushPos). */
+const POS_MS = 10000;
+let posT = 0, posAt = 0;
+export function flushPos() { if (!posT) return; clearTimeout(posT); posT = 0; posAt = Date.now(); save(); }
 
 export const data = () => S;
 export const settings = () => S.settings;
 export const onChange = f => { subs.add(f); return () => subs.delete(f); };
-export function setSetting(k, v) { S.settings[k] = v; save(); }
+const stamp = k => { S.setTs = {...S.setTs, [k]: Date.now()}; };
+export function setSetting(k, v) { S.settings[k] = v; stamp(k); save(); }
 /* ⏸️ break for catching up: on = from today; off = the period is kept (the run of days stays safe for those days) */
 export function setPause(on) {
   const s = S.settings, d = today();
   if (on && !s.pause) s.pause = d;
   if (!on && s.pause) { s.pauses = [...(s.pauses || []), [s.pause, d]].slice(-20); s.pause = ''; }
-  save();
+  stamp('pause'); stamp('pauses'); save();
 }
-export function setWeight(id, w) { S.settings.weights = {...S.settings.weights, [id]: w}; save(); }
+export function setWeight(id, w) { S.settings.weights = {...S.settings.weights, [id]: w}; stamp('weights'); save(); }
 export function markRead(id, on = true, nCards = 0) {
-  if (on) { S.read[id] = {at: today(), ts: Date.now()}; addArticle(S.cards, id, nCards); } else delete S.read[id];
+  if (on) { S.read[id] = {at: today(), ts: Date.now()}; addArticle(S.cards, id, nCards); }
+  else {
+    delete S.read[id];
+    /* 🛟 B5: cofnięcie „przeczytane” zabiera też fiszki tego artykułu – wcześniej wracały w powtórkach z artykułu,
+       którego się nie czytało. Błędne odpowiedzi z quizu (quiz#…) i własne fiszki (mine#…) zostają. */
+    for (const k of Object.keys(S.cards)) if (k.startsWith(id + '#')) delete S.cards[k];
+  }
   save();
 }
 export const isRead = id => !!S.read[id];
-export function setPos(id, f) { S.pos[id] = Math.round(f * 1000) / 1000; saveSoon(); }
+export function setPos(id, f) {
+  S.pos[id] = Math.round(f * 1000) / 1000;
+  const now = Date.now();
+  clearTimeout(posT);
+  if (now - posAt >= POS_MS) { posT = 0; posAt = now; save(); }
+  else posT = setTimeout(() => { posT = 0; posAt = Date.now(); save(); }, POS_MS - (now - posAt));
+}
 export const posOf = id => S.pos[id] || 0;
 export const noteOf = id => S.notes[id] || '';
 export function setNote(id, txt) { if (txt.trim()) S.notes[id] = txt; else delete S.notes[id]; S.noteTs[id] = Date.now(); saveSoon(); }
@@ -124,7 +145,7 @@ export const hlOf = id => hlNorm(S.hl[id]);
 export function addHl(id, txt, c = 'y') {
   const l = hlOf(id), o = l.find(x => x.t === txt);
   if (o) o.c = c; else l.push({t: txt, c, at: today()});
-  S.hl[id] = l; S.settings.hlLast = c; save();
+  S.hl[id] = l; S.settings.hlLast = c; stamp('hlLast'); save();
 }
 export function removeHl(id, txt) { const l = hlOf(id).filter(x => x.t !== txt); if (l.length) S.hl[id] = l; else delete S.hl[id]; save(); }
 export function appendNote(id, txt) {

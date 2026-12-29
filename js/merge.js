@@ -4,7 +4,15 @@ import * as store from './store.js';
 /* the phone copy + the cloud copy → one: union of what was read / favourite, the better quiz result, the longer note, the further position */
 export function merge(a, b) {
   const A = store.normalize(a), B = store.normalize(b), m = store.normalize(B);
-  m.settings = b?.settings ? B.settings : A.settings;
+  /* ⚙️ 🛟 B2: dla każdego pola ustawień wygrywa nowsza zmiana (setTs – tak jak noteTs przy notatkach). Bez dat
+     (starsze kopie i kopie zapasowe sprzed tej zmiany) zostaje wartość z B, czyli dokładnie jak działało to wcześniej.
+     Dzięki temu zmiana w ⚙️ bez internetu nie znika po zalogowaniu, a przywrócenie starej kopii nie cofa ustawień. */
+  m.settings = {}; m.setTs = {};
+  for (const k of new Set([...Object.keys(A.settings), ...Object.keys(B.settings)])) {
+    const ta = A.setTs?.[k] || 0, tb = B.setTs?.[k] || 0;
+    m.settings[k] = ta > tb ? A.settings[k] : (k in B.settings ? B.settings[k] : A.settings[k]);
+    if (ta || tb) m.setTs[k] = Math.max(ta, tb);
+  }
   m.read = {...A.read, ...B.read};
   m.fav = {...A.fav, ...B.fav};
   /* notes: the newer change wins (also a note emptied on purpose); without dates (older copies) – the longer text */

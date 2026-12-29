@@ -4,7 +4,8 @@ Codziennie jeden artykuł naukowy z medycyny – przetłumaczony na polski, z po
 Aplikacja na telefon (PWA) bez frameworków; artykuły w `articles/`.
 
 - Opis architektury, formatu artykułów i zasad doboru: `CLAUDE.md`; plan etapów: `PLAN.md`.
-- Testy: `node tests/articles.mjs`, `node tests/screens.mjs`, `node tests/cache.mjs <commit>`.
+- Testy: `npm test` albo po kolei `node tests/logic.mjs`, `node tests/articles.mjs`, `node tests/private.mjs`,
+  `node tests/speech.mjs`, `node tests/screens.mjs`, `node tests/cache.mjs <commit>`.
 - Nowy artykuł: plik `articles/<data>-<slug>.json`, potem `node tools/build-index.mjs`.
 
 Artykuły pochodzą z PubMed Central i są udostępniane na licencjach Creative Commons podanych przy każdym z nich (autorzy, źródło i zakres zmian

@@ -133,6 +133,26 @@ eq('niedziela = quiz', message('m', {S: U(), day: '2026-11-29', index: idx}).url
 eq('wieczór z serią', message('e', {S: U({read: {y: {at: '2026-11-29'}}}), day: '2026-11-30', index: idx}).title, '🔥 Seria 1 dzień – nie przerywaj!');
 const UP = U({settings: {...U().settings, pause: '2026-11-28'}});
 eq('⏸️ przerwa: bez wieczornego przypomnienia', slots({S: UP, day: '2026-11-30', now: minutesOf('20:45'), log: {m: '2026-11-30'}}), []);
+
+/* 🛟 B8: alarm planu („na któryś z najbliższych dni nie ma artykułu”) ma takie samo okno jak poranne powiadomienie –
+   wcześniej spóźniony start GitHuba mógł go wysłać w środku nocy. Spis z samym wczorajszym artykułem = brakuje jutra. */
+const pusty = [{id: '2026-11-29-x', date: '2026-11-29', title: 'Stare', minutes: 10}];
+eq('alarm planu rano', slots({S: U(), day: '2026-11-30', now: minutesOf('07:00'), index: pusty, log: {m: '2026-11-30'}}), ['p']);
+eq('alarm planu nie o 23:40', slots({S: U(), day: '2026-11-30', now: minutesOf('23:40'), index: pusty, log: {m: '2026-11-30', e: '2026-11-30'}}), []);
+eq('alarm planu raz dziennie', slots({S: U(), day: '2026-11-30', now: minutesOf('07:00'), index: pusty,
+  log: {m: '2026-11-30', p: '2026-11-30'}}), []);
+
+/* 🔁 pomysł 17: artykuł przeczytany, ale fiszki wciąż czekają – wcześniej wieczorne przypomnienie milkło zupełnie.
+   Fiszka z terminem na wczoraj czeka dziś. */
+const zFiszka = extra => U({read: {x: {at: '2026-11-30'}}, cards: {'a#0': {iv: 1, ef: 2.5, due: '2026-11-29', last: '2026-11-28'}}, ...extra});
+eq('wieczór: przeczytane, ale powtórki czekają', slots({S: zFiszka(), day: '2026-11-30', now: minutesOf('20:45'), log: {m: '2026-11-30'}}), ['r']);
+eq('powtórki raz dziennie', slots({S: zFiszka(), day: '2026-11-30', now: minutesOf('20:45'), log: {m: '2026-11-30', r: '2026-11-30'}}), []);
+eq('bez fiszek nic nie wysyłamy', slots({S: U({read: {x: {at: '2026-11-30'}}}), day: '2026-11-30', now: minutesOf('20:45'), log: {m: '2026-11-30'}}), []);
+eq('treść przypomnienia o powtórkach', message('r', {S: zFiszka(), day: '2026-11-30', index: idx}).url, './#/powtorki');
+
+/* 💡 pomysł 20: poranne powiadomienie mówi, ile to wszystko razem zajmie */
+eq('rano z fiszkami: razem ile minut', message('m', {S: U({cards: {'a#0': {iv: 1, ef: 2.5, due: '2026-11-29', last: '2026-11-28'}}}),
+  day: '2026-11-30', index: idx}).body, 'Hiperkaliemia · 25 min + 1 fiszka do powtórki · razem ok. 26 min');
 eq('⏸️ przerwa: rano najstarszy zaległy', message('m', {S: UP, day: '2026-11-30', index: [...idx, {id: 'o', date: '2026-11-20', title: 'Stary', minutes: 9}]}),
   {title: '⏸️ Nadrabianie – bez pośpiechu', body: 'Stary · 9 min · do nadrobienia: 2', url: './#/a/o', tag: 'morning'});
 
@@ -246,6 +266,31 @@ eq('lektor: „r.” przed nowym zdaniem', speak('Badanie z 2018 r. Kolejne prac
   eq('po roku: żaden dokument nie przekracza 400 KB', z.max < 400 * 1024, true);
   if (process.env.SIZES) console.log(`   (rok używania: całość ${przed} KB → główny ${kb(z.main)} KB, fiszki ${kb(z.parts.cards)} KB, `
     + `zakreślenia ${kb(z.parts.hl)} KB, notatki ${kb(z.parts.notes)} KB)`); }
+
+/* ⚙️ 🛟 B2: łączenie ustawień – wygrywa nowsza zmiana, a bez dat (stare kopie) zostaje wartość z drugiej kopii */
+{
+  const {merge} = await import('../js/merge.js');
+  const tel = {settings: {theme: 'dark', goalWeek: 7}, setTs: {theme: 2000}};
+  const chm = {settings: {theme: 'light', goalWeek: 3}, setTs: {theme: 1000, goalWeek: 5000}};
+  const m = merge(tel, chm);
+  eq('nowszy motyw z telefonu zostaje', m.settings.theme, 'dark');
+  eq('nowszy cel z chmury zostaje', m.settings.goalWeek, 3);
+  eq('daty zmian idą dalej', [m.setTs.theme, m.setTs.goalWeek], [2000, 5000]);
+  const stare = merge({settings: {theme: 'dark'}}, {settings: {theme: 'light'}});
+  eq('bez dat – jak dawniej, wartość z drugiej kopii', stare.settings.theme, 'light');
+  const kopia = merge({settings: {theme: 'dark'}, setTs: {theme: 9000}}, {settings: {theme: 'light'}, setTs: {theme: 100}});
+  eq('przywrócenie starej kopii nie cofa ustawień', kopia.settings.theme, 'dark');
+}
+/* 🛟 B1: dopóki nie odezwą się wszystkie dokumenty części, nie wolno składać całości – inaczej na moment znikają
+   fiszki, zakreślenia i notatki (a zapis w tej chwili wysyłałby do chmury pustkę). Tu sprawdzamy sam warunek. */
+{
+  const {PARTS} = await import('../js/parts.js');
+  const nazwy = Object.keys(PARTS);
+  const komplet = w => !nazwy.some(n => !w.has(n));
+  eq('same fiszki to za mało', komplet(new Set(['cards'])), false);
+  eq('komplet części', komplet(new Set(nazwy)), true);
+  eq('pozycje czytania poza dokumentem głównym', BIG.includes('pos') && BIG.includes('revLog'), true);
+}
 
 if (bad) { console.log(`❌ ${bad} błędów w logice`); process.exit(1); }
 console.log('✅ Logika: seria dni, dzień ochronny, przerwa, cele, odznaki, fiszki, plan dnia.');
