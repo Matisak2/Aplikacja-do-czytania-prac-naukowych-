@@ -169,9 +169,16 @@ jako „ryzyko względne”). 🔗 `tests/links.mjs` + cotygodniowy robot pukaj�
       nie ma ich w ogóle. Z tych 40 prawdziwe zdjęcia i obrazy radiologiczne są w 5 pracach – wszystkie już
       wykorzystane. Reszta to schematy blokowe, wykresy leśne i diagramy PRISMA, bo czytamy głównie wytyczne
       i metaanalizy; przedruk angielskiego schematu niewiele daje, lepiej rysować po polsku.
-- [ ] Do ewentualnego przerysowania po polsku (angielskie schematy o realnej wartości): przestrzeń
-      Virchowa-Robina (`2026-12-02-wodoroweglan-sodu-ostra-kwasica`), cykl wzrostu włosa
-      (`2026-12-23-wlosy-1-…`), poziomy węzłów chłonnych szyi (`2026-12-22-guzki-tarczycy-…`).
+- [x] 🖍️ **Trzy angielskie schematy przerysowane po polsku** (30.12, na prośbę Matiego): przestrzeń
+      Virchowa-Robina (`2026-12-02-wodoroweglan-sodu-ostra-kwasica`), cykl wzrostu włosa z czynnikami
+      przesuwającymi równowagę anagen–telogen (`2026-12-23-wlosy-1-…`) i poziomy węzłów chłonnych szyi
+      I–VI (`2026-12-22-guzki-tarczycy-…`). Wszystkie w `currentColor`, więc działają w każdym motywie,
+      i zastąpiły dawne akapity „opis słowny”.
+      ⚠️ Rycina 3 oryginału ETA jest „modified from reference 15”, czyli przeróbką cudzej – dlatego
+      narysowana od zera, nie przedrukowana.
+      🐛 Przy okazji: mój szablon SVG podwajał początek `viewBox` (`"0 0 0 0 400 318"`), przez co
+      przeglądarka ignorowała wymiary i rysunki były przycięte. Wykryte dopiero po obejrzeniu zrzutów –
+      robot tego nie łapie, bo SVG jest formalnie poprawnym tekstem.
 - [ ] Ryciny cudze, odrzucone świadomie: `PMC6006983` Fig. 1 (wskaźnik zrostów otrzewnowych – „reproduced
       with permission”), `PMC6484575` Fig. 1 (laser w torbieli włosowej – „reprinted with permission”).
 - 📌 Kandydat na pierwszy artykuł małej chirurgii (sprawdzona licencja **CC BY 4.0**):
