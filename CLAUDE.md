@@ -14,7 +14,8 @@ Właściciel: Mati – **lekarz stażysta**, przygotowuje się do LEK-u, chce by
 ## Architektura
 - Bez build stepu i frameworków. `index.html`, `style.css`, moduły ES w `js/`:
   `app.js` (ekrany i nawigacja `#/`, `#/a/<id>`, `#/archiwum`, `#/postepy`, `#/ustawienia`), `articles.js` (wczytywanie artykułów, plan dnia),
-  `store.js` (ustawienia i postępy – na razie `localStorage` `dw_v1`; później Firestore `users/<uid>`), `domains.js` (dziedziny i rodzaje),
+  `store.js` (ustawienia i postępy – na razie `localStorage` `dw_v1`; później Firestore `users/<uid>`), `domains.js` (dziedziny i rodzaje; ✂️ Chirurgia to duża chirurgia, 🪡 Mała chirurgia i technika
+  to szycie, plastyki, przeszczepy i ropnie – osobno, żeby 🗺️ Mapa LEK i wyniki w dziedzinach nie zlewały się w jedno),
   `util.js` (daty w Polsce, odmiana, escapowanie), `quiz.js` (quiz po artykule i quiz tygodnia), `progress.js` (seria dni, dzień ochronny, cele, odznaki),
   `review.js` (fiszki, **algorytm SM-2**: każda ma własny odstęp `iv` i łatwość `ef` 1,3–2,8, trzy oceny
   (nie pamiętam / z trudem / pamiętam), odstęp do roku; stare fiszki z samym `box` ruszają z dawnych 1, 3, 7, 14, 30, 60 dni; własne fiszki Matiego mają klucz `mine#<ts>`, treść w `store.mine`;
@@ -189,11 +190,21 @@ tylko napisz Matiemu krótko, ile ma do nadrobienia, i że automat wróci po wy�
    Prywatne artykuły z tygodnia zbierz w **jeden plik** `{app:'dawka-wiedzy-priv', v:1, articles:[…], packs:[…]}`, sprawdź robotem
    (`private/` + `node tests/articles.mjs`) i daj go Matiemu w podsumowaniu, pisząc wprost, że ma go wczytać w ⚙️ → 📄 →
    🔒 „Wczytaj prywatne artykuły”. Napisz też, które artykuły są publiczne, a które prywatne i dlaczego.
-3. **Proporcje**: domyślnie 60% podstaw / 40% nowości (ustawienie `basics`). Dziedziny wg wag z ustawień (chirurgia i POZ = „więcej”),
-   ginekologia i położnictwo tak, **psychiatria – nie**. Nastawienie na LEK i na to, co potrzebne każdemu lekarzowi.
-   **Rotacja**: każda dziedzina z wagą ≥ 1 (Normalnie/Więcej) co najmniej raz na 4 tygodnie – sprawdź w `articles/index.json`, których dziedzin
-   najdłużej nie było (zwłaszcza pediatria, ginekologia i położnictwo, choroby zakaźne, diabetologia, geriatria) i daj im pierwszeństwo.
-   Dziedzina z wagą 0 (Mniej) – najwyżej raz na 4 tygodnie. Nie dwa artykuły z tej samej dziedziny dzień po dniu (poza „Więcej”).
+3. **Proporcje i plan tygodnia**: domyślnie 60% podstaw / 40% nowości (ustawienie `basics`), dziedziny wg wag z ustawień.
+   🔪 **Tematyka (decyzja Matiego z 29.12.2026, staż chirurgiczny): 4 dni chirurgii + 2 dni interny/POZ pod LEK.**
+   - **poniedziałek, wtorek, czwartek, sobota** → `chirurgia` (duża: ostry brzuch, uraz, onkologia) albo `malachirurgia`
+     (🪡 **Mała chirurgia i technika**: szycie ran, plastyki miejscowe V-Y i Z, przeszczepy skóry pośredniej i pełnej
+     grubości, ropnie i inne stany skóry, zabiegi przy łóżku chorego). **Co najmniej 2 z tych 4** niech będą
+     z `malachirurgia` – tego Mati używa na dyżurze i o to prosił.
+   - **środa i piątek** → interna i POZ pod LEK: weź dwie dziedziny (waga ≥ 1), których **najdłużej nie było**,
+     z pierwszeństwem dla pediatrii, ginekologii i położnictwa, chorób zakaźnych, diabetologii i geriatrii.
+   ⚠️ Przy 2 dniach interny w tygodniu 13 pozostałych dziedzin wraca średnio raz na 6–7 tygodni. Dlatego rotacja
+   „co najmniej raz na 4 tygodnie” dotyczy teraz tylko chirurgii i małej chirurgii, a dla reszty obowiązuje kolejka
+   „kto najdawniej”. Szerokość materiału pod LEK nadrabiają 📚 pakiety w zakładce Dodatkowe – tam dokładaj
+   dziedziny, które w planie dnia wypadają rzadko.
+   **psychiatria – nie** (wyraźne życzenie właściciela); ginekologia i położnictwo tak. Dziedzina z wagą 0 (Mniej)
+   – najwyżej raz na 4 tygodnie. Nie dwa artykuły z tej samej dziedziny dzień po dniu (poza „Więcej”, czyli
+   chirurgią, małą chirurgią i POZ).
 4. **Długość**: zgodnie z ustawieniem `minutes` (10/20/30; ok. 150 słów PL na minutę). **Zawsze tłumacz całą pracę** (bez bibliografii) – nic nie
    pomijamy (życzenie Matiego). Gdy całość przekracza dzienny czas: najważniejsze rozdziały (LEK, praktyka, dawki, wnioski) w tekście głównym,
    pozostałe jako bloki `more` (omówienie + pełny rozdział pod przyciskiem); `scope.full = true`, w `scope.text` napisz, co jest w omówieniach.
@@ -210,6 +221,8 @@ tylko napisz Matiemu krótko, ile ma do nadrobienia, i że automat wróci po wy�
    czy wiedza jest używalna. Pozostałe mogą pytać o liczby, progi i dawki.
    🖼️ **Rycina**: w pracach o technice (szycie, płaty, przeszczepy, nacięcie ropnia) dołóż blok `figure` – albo zdjęcie z pracy,
    jeśli licencja pozwala, albo własny schemat SVG. Bez obrazu sam opis techniki jest mało wart.
+   W artykule z dziedziny `malachirurgia` rycina i `steps` są **obowiązkowe** – inaczej nie da się tego powtórzyć przy chorym.
+   Schemat rysuj w `currentColor` (wtedy działa w każdym motywie), podpisy po polsku, a w `credit` napisz, że to schemat własny.
    🪜 **Krok po kroku**: przy opisie zabiegu dołóż blok `steps` – lista do odhaczania przy łóżku chorego.
 8. **Kontrola jakości** (po każdym artykule, przed commitem): jeszcze raz przejdź oryginał akapit po akapicie i porównaj z tłumaczeniem
    wszystkie liczby, dawki, jednostki, progi, przedziały ufności, nazwy badań i leków, autorów (z `get_article_metadata`), DOI/PMID/PMCID,

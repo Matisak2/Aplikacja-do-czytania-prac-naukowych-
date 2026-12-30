@@ -62,16 +62,45 @@ for (const [t, l] of Object.entries(masoweWTyg)) if (l.length > 1) {
 }
 
 /* ---------- 3. rotacja dziedzin ---------- */
-/* CLAUDE.md: każda dziedzina z wagą ≥ 1 co najmniej raz na 4 tygodnie; dziedzina z wagą 0 najwyżej raz na 4 tygodnie. */
+/* CLAUDE.md od 29.12.2026: chirurgia i mała chirurgia co najmniej raz na 4 tygodnie (są 4 dni w tygodniu),
+   reszta dziedzin z wagą ≥ 1 – kolejka „kto najdawniej”, czyli co najmniej raz na 7 tygodni (2 dni w tygodniu
+   na 13 dziedzin). Dziedzina z wagą 0 nadal najwyżej raz na 4 tygodnie. */
+const CHIR = ['chirurgia', 'malachirurgia'];
 if (nowe.length >= 20) {
-  const ostatnie28 = all.filter(a => a.date >= dzien(Date.now() - 28 * 86400000) && !a.extra);
-  const ile = {};
-  for (const a of ostatnie28) ile[a.domain] = (ile[a.domain] || 0) + 1;
+  const okno = (dni, fil) => all.filter(a => a.date >= dzien(Date.now() - dni * 86400000) && !a.extra && fil(a));
+  const policz = lista => lista.reduce((m, a) => ({...m, [a.domain]: (m[a.domain] || 0) + 1}), {});
+  const ile28 = policz(okno(28, () => true));
+  const ile49 = policz(okno(49, () => true));
   for (const d of DOMAINS) {
-    const w = wagi[d.id] ?? 1, n = ile[d.id] || 0;
-    if (w >= 1 && !n) uwagi.push(`rotacja: ${d.name} (waga ${w}) nie było w ostatnich 4 tygodniach`);
-    if (w === 0 && n > 1) uwagi.push(`rotacja: ${d.name} (waga 0 – „mniej”) aż ${n} razy w 4 tygodnie`);
+    const w = wagi[d.id] ?? 1;
+    const chir = CHIR.includes(d.id);
+    const n = chir ? (ile28[d.id] || 0) : (ile49[d.id] || 0);
+    if (w >= 1 && !n) uwagi.push(`rotacja: ${d.name} (waga ${w}) nie było od ${chir ? 4 : 7} tygodni`);
+    if (w === 0 && (ile28[d.id] || 0) > 1) uwagi.push(`rotacja: ${d.name} (waga 0 – „mniej”) aż ${ile28[d.id]} razy w 4 tygodnie`);
   }
+}
+
+/* ---------- 3b. 4 dni chirurgii + 2 dni interny w tygodniu (decyzja Matiego, obowiązuje od CHIR_OD) ---------- */
+/* Tygodnie liczymy od poniedziałku; sprawdzamy tylko pełne tygodnie z co najmniej 5 artykułami planu dnia. */
+const CHIR_OD = '2027-01-04';
+const tygodnie = {};
+for (const a of nowe.filter(x => x.date >= CHIR_OD)) {
+  const d = new Date(a.date + 'T00:00:00Z');
+  d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7));
+  (tygodnie[dzien(d.getTime())] ||= []).push(a);
+}
+for (const [pon, lista] of Object.entries(tygodnie)) {
+  if (lista.length < 5 || lista.some(a => a.date > dzisiaj)) continue;
+  const chir = lista.filter(a => CHIR.includes(a.domain)).length;
+  const mala = lista.filter(a => a.domain === 'malachirurgia').length;
+  if (chir < 4) err(`tydzień od ${pon}: tylko ${chir} dni chirurgii (CLAUDE.md: 4 z 6)`);
+  if (mala < 2) uwagi.push(`tydzień od ${pon}: tylko ${mala} art. z małej chirurgii (CLAUDE.md: co najmniej 2 z 4)`);
+}
+
+/* ---------- 3c. mała chirurgia musi mieć rycinę i „krok po kroku” ---------- */
+for (const a of nowe.filter(x => x.domain === 'malachirurgia' && x.date >= CHIR_OD)) {
+  if (!a.blocks.some(b => b.t === 'figure')) err(`${a.id}: mała chirurgia bez ryciny (CLAUDE.md, zasada 7)`);
+  if (!a.blocks.some(b => b.t === 'steps')) err(`${a.id}: mała chirurgia bez bloku „krok po kroku” (CLAUDE.md, zasada 7)`);
 }
 /* psychiatria: wyraźne życzenie właściciela – nie ma jej wcale */
 for (const a of nowe) if (a.domain === 'psychiatria') err(`${a.id}: psychiatria – właściciel sobie tego nie życzy (CLAUDE.md)`);
@@ -122,4 +151,4 @@ if (bad.length) {
   for (const b of bad) console.log('- ' + b);
   process.exit(1);
 }
-console.log('✅ Zasady: czas czytania, wydawnictwa, rotacja, psychiatria, „Pod LEK”, winiety kliniczne, 🇵🇱 i dłuższe lektury.');
+console.log('✅ Zasady: czas czytania, wydawnictwa, rotacja, 4 dni chirurgii, psychiatria, „Pod LEK”, winiety, 🇵🇱 i dłuższe lektury.');

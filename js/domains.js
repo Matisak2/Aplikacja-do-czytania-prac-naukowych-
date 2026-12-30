@@ -15,6 +15,7 @@ export const DOMAINS = [
   {id: 'geriatria', hue: 30, name: 'Geriatria', icon: '🧓'},
   {id: 'ginekologia', hue: 325, name: 'Ginekologia i położnictwo', icon: '🤰'},
   {id: 'chirurgia', hue: 185, name: 'Chirurgia', icon: '✂️', weight: 2},
+  {id: 'malachirurgia', hue: 220, name: 'Mała chirurgia i technika', icon: '🪡', weight: 2},
   {id: 'poz', hue: 160, name: 'POZ / medycyna rodzinna', icon: '🏡', weight: 2},
 ];
 export const domain = id => DOMAINS.find(d => d.id === id) || {id, name: id, icon: '📄', hue: 170};

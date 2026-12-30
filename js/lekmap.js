@@ -8,7 +8,7 @@ export const LEK = [
   {id: 'wew', q: 39, name: 'Choroby wewnętrzne', icon: '🫀',
     fields: ['kardiologia', 'diabetologia', 'endokrynologia', 'nefrologia', 'gastroenterologia', 'pulmonologia', 'zakazne', 'farmakologia', 'geriatria']},
   {id: 'ped', q: 29, name: 'Pediatria', icon: '🧸', fields: ['pediatria']},
-  {id: 'chir', q: 27, name: 'Chirurgia', icon: '✂️', fields: ['chirurgia']},
+  {id: 'chir', q: 27, name: 'Chirurgia', icon: '✂️', fields: ['chirurgia', 'malachirurgia']},
   {id: 'gin', q: 26, name: 'Położnictwo i ginekologia', icon: '🤰', fields: ['ginekologia']},
   {id: 'rodz', q: 20, name: 'Medycyna rodzinna', icon: '🏡', fields: ['poz', 'farmakologia']},
   {id: 'rat', q: 20, name: 'Medycyna ratunkowa i intensywna terapia', icon: '🚑', fields: ['ratunkowa']},

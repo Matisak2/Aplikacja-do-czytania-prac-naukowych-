@@ -119,8 +119,33 @@ jako „ryzyko względne”). 🔗 `tests/links.mjs` + cotygodniowy robot pukaj�
 
 **Zostało z raportu (nie było w komendzie):** pomysły 13–16, 18, 21–24, 28–38 oraz 🎧 lektor prywatnych artykułów.
 
-## Etap 6B: ✂️ Zmiana tematyki na chirurgiczną + zdjęcia (do zaczęcia na komendę)
-- [ ] `CLAUDE.md`: 4 dni chirurgii (pn, wt, śr, pt) + 2 dni interny/POZ pod LEK (czw, sb), niedziela bez zmian.
-- [x] Zdjęcia kliniczne i ryciny w artykułach – mechanizm gotowy (blok `figure`, `articles/img/<id>/`, podpis i źródło); zostaje dobranie zdjęć do konkretnych prac.
-- [ ] 📦 Pakiet „Szycie ran i plastyki”, potem 📦 „Ropnie i mała chirurgia skóry”.
-- [ ] Decyzja: osobna dziedzina `chirurgia-tech` („Chirurgia: technika i mała chirurgia”) czy jedna „Chirurgia”.
+## Etap 6B: ✂️ Zmiana tematyki na chirurgiczną + ryciny (komenda Matiego, 30.12.2026)
+- [x] **Decyzja o dziedzinie: osobna** `malachirurgia` – 🪡 „Mała chirurgia i technika” (hue 220, waga 2).
+      Powód: przy 4 dniach chirurgii w tygodniu jedna wspólna „Chirurgia” zabrałaby ok. 2/3 wszystkich artykułów,
+      przez co 🎯 wyniki w dziedzinach i 🗺️ Mapa LEK przestałyby cokolwiek mówić (duża chirurgia i szycie ran
+      to pod LEK zupełnie inny materiał). W Mapie LEK obie wchodzą do działu „Chirurgia” (27 pytań).
+      Gdyby Mati wolał jedną dziedzinę – to jedna linia w `js/domains.js` i pole `domain` w artykułach.
+- [x] `CLAUDE.md`, zasada 3: **4 dni chirurgii (pn, wt, czw, sb) + 2 dni interny/POZ pod LEK (śr, pt)**,
+      co najmniej 2 z 4 dni chirurgicznych z `malachirurgia`. Sobota zostaje dniem dłuższej lektury.
+- [x] ⚠️ Skutek uboczny opisany wprost w `CLAUDE.md`: przy 2 dniach interny 13 pozostałych dziedzin wraca
+      średnio raz na 6–7 tygodni. Rotacja „raz na 4 tygodnie” dotyczy teraz tylko chirurgii, reszta idzie
+      kolejką „kto najdawniej”; szerokość pod LEK nadrabiają 📚 pakiety w Dodatkowych.
+- [x] `tests/rules.mjs`: pilnuje 4 dni chirurgii w tygodniu (błąd), ≥ 2 artykułów małej chirurgii (uwaga),
+      nowego okna rotacji oraz tego, że **artykuł z `malachirurgia` ma rycinę i „krok po kroku”** (błąd).
+      Obowiązuje od `CHIR_OD` = 2027-01-04, czyli od pierwszego tygodnia po zmianie.
+- [x] 🖼️ Ryciny **dorysowane do 5 artykułów, które już są w aplikacji** (prośba Matiego z 30.12):
+      ropień okołoodbytniczy (4 umiejscowienia), głębokość NSTI (warstwy powłok), klasyfikacja Hincheya I–IV,
+      pomiar QT i wzór Bazetta, umiejscowienie szczeliny odbytu. Wszystkie w `currentColor`, więc działają
+      w jasnym, ciemnym i czarnym motywie; sprawdzone w przeglądarce przy 390 px.
+- [ ] 📦 Pakiet „Szycie ran i plastyki”, potem 📦 „Ropnie i mała chirurgia skóry” – **dopiero gdy będą artykuły**
+      (pakiet wskazuje istniejące id, robot tego pilnuje). Pierwsze artykuły małej chirurgii robi automat
+      z czwartku 31.12 na tydzień 2027-01-04…09.
+- [ ] Zdjęcia kliniczne z prac: PMC blokuje pobieranie plików przez automat (reCAPTCHA), a adresy obrazków
+      w CDN są nieprzewidywalne. Do rozważenia: poprosić Matiego o zgodę na host `www.ncbi.nlm.nih.gov`
+      albo zostać przy schematach własnych, które i tak są po polsku i ważą kilka kB.
+- 📌 Kandydat na pierwszy artykuł małej chirurgii (sprawdzona licencja **CC BY 4.0**):
+      Niederstätter IM, Schiefer JL, Fuchs PC. *Surgical Strategies to Promote Cutaneous Healing.*
+      Med Sci (Basel) 2021;9(2):45. PMID 34208722, PMC8293365, doi 10.3390/medsci9020045 – podział ran,
+      oczyszczanie chirurgiczne, dobór nici i techniki szwu, czas zamknięcia, drabina rekonstrukcyjna, STSG.
+      ⚠️ MDPI (wydawnictwo masowe) → obowiązkowy punkt o czasopiśmie w „Czytaj krytycznie” i maks. 1 taka praca
+      w tygodniu.
