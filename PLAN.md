@@ -140,9 +140,22 @@ jako „ryzyko względne”). 🔗 `tests/links.mjs` + cotygodniowy robot pukaj�
 - [ ] 📦 Pakiet „Szycie ran i plastyki”, potem 📦 „Ropnie i mała chirurgia skóry” – **dopiero gdy będą artykuły**
       (pakiet wskazuje istniejące id, robot tego pilnuje). Pierwsze artykuły małej chirurgii robi automat
       z czwartku 31.12 na tydzień 2027-01-04…09.
-- [ ] Zdjęcia kliniczne z prac: PMC blokuje pobieranie plików przez automat (reCAPTCHA), a adresy obrazków
-      w CDN są nieprzewidywalne. Do rozważenia: poprosić Matiego o zgodę na host `www.ncbi.nlm.nih.gov`
-      albo zostać przy schematach własnych, które i tak są po polsku i ważą kilka kB.
+- [x] 📷 **Prawdziwe zdjęcia kliniczne – rozwiązane** (30.12). PMC blokuje automaty i nie obchodzimy tego,
+      ale pliki rycin leżą w oficjalnym otwartym mirrorze PMC na AWS `pmc-oa-opendata.s3.amazonaws.com`
+      (host dozwolony). Przepis zapisany w `CLAUDE.md`, zasada 7: jak znaleźć katalog, jak czytać podpisy
+      z `.xml`, jak odrzucić ryciny cudze („reprinted / with permission”), konwersja do WebP i obejrzenie
+      pliku przed publikacją.
+- [x] 4 **zdjęcia endoskopowe** w `2026-12-16-krwawienie-z-gornego-odcinka-endoskopia` (CC BY 4.0, Turk J
+      Gastroenterol): przyczyny krwawienia, narzędzia i techniki hemostazy, żylaki przełyku i żołądka, GAVE.
+      Podpisy były już przetłumaczone, więc zamieniły się w podpisy rycin. Razem 177 kB.
+- [x] 🐛 Przy okazji **błąd**: aplikacja nie dodawała przedrostka `articles/` do `src` ryciny, więc każde
+      zdjęcie dawało 404 (dotąd wszystkie ryciny były w SVG, więc nikt tego nie zauważył). Naprawione,
+      a `tests/screens.mjs` sprawdza teraz, że pliki naprawdę się wczytały – sprawdzone przez zepsucie ścieżki.
+- [ ] Przejrzane 40 prac źródłowych z rycinami: reszta to schematy blokowe, wykresy leśne i diagramy PRISMA,
+      a nie zdjęcia. Zdjęcia kliniczne skóry (wrastające włosy, PFB) są w pracy na **CC BY-NC 3.0**
+      (`2026-12-23-wlosy-2-…`) – wersja 3.0 wymaga zgody Matiego, więc czekają.
+- [ ] Ryciny cudze, odrzucone świadomie: `PMC6006983` Fig. 1 (wskaźnik zrostów otrzewnowych – „reproduced
+      with permission”), `PMC6484575` Fig. 1 (laser w torbieli włosowej – „reprinted with permission”).
 - 📌 Kandydat na pierwszy artykuł małej chirurgii (sprawdzona licencja **CC BY 4.0**):
       Niederstätter IM, Schiefer JL, Fuchs PC. *Surgical Strategies to Promote Cutaneous Healing.*
       Med Sci (Basel) 2021;9(2):45. PMID 34208722, PMC8293365, doi 10.3390/medsci9020045 – podział ran,

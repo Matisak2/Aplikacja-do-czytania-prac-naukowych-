@@ -221,6 +221,18 @@ tylko napisz Matiemu krótko, ile ma do nadrobienia, i że automat wróci po wy�
    czy wiedza jest używalna. Pozostałe mogą pytać o liczby, progi i dawki.
    🖼️ **Rycina**: w pracach o technice (szycie, płaty, przeszczepy, nacięcie ropnia) dołóż blok `figure` – albo zdjęcie z pracy,
    jeśli licencja pozwala, albo własny schemat SVG. Bez obrazu sam opis techniki jest mało wart.
+   📷 **Skąd brać prawdziwe zdjęcia z pracy** (sprawdzone 30.12.2026): **nie ze stron PMC** – PMC pokazuje automatom
+   zabezpieczenie przed robotami i nie wolno go obchodzić. Pliki rycin leżą w oficjalnym, otwartym mirrorze PMC na AWS:
+   `https://pmc-oa-opendata.s3.amazonaws.com/<PMCID>.<wersja>/` (katalog ma `.xml`, `.pdf`, `.txt` i same pliki rycin).
+   Wersję znajdziesz listując `?list-type=2&prefix=<PMCID>.`. Z pliku `.xml` weź podpisy (`<fig>` → `xlink:href` + `<caption>`).
+   ⚠️ **Każdą rycinę sprawdź osobno**: jeśli podpis mówi „reprinted / reproduced / with permission / courtesy of / adapted from”,
+   to cudza rycina spoza licencji pracy – **nie wolno jej użyć**, nawet gdy sama praca jest na CC BY.
+   Obraz przerabiaj tylko technicznie (WebP, `quality=85`, bez kadrowania i dorysowywania), zapisuj do
+   `articles/img/<id artykułu>/<nazwa>.webp`, w `src` wpisz `img/<id artykułu>/<nazwa>.webp` (aplikacja sama dokłada `articles/`),
+   podaj `w` i `h`, przetłumacz podpis na polski do `cap`, a w `credit` napisz autorów, czasopismo, licencję i że obraz jest bez zmian.
+   Zanim opublikujesz – **obejrzyj każdy plik**: czy zgadza się z podpisem i czy w nagłówku z aparatu nie ma danych pacjenta.
+   Gdy rycina jest schematem albo algorytmem po angielsku, **lepiej narysuj własny po polsku** – przedruk obcojęzycznego
+   schematu niewiele Matiemu daje.
    W artykule z dziedziny `malachirurgia` rycina i `steps` są **obowiązkowe** – inaczej nie da się tego powtórzyć przy chorym.
    Schemat rysuj w `currentColor` (wtedy działa w każdym motywie), podpisy po polsku, a w `credit` napisz, że to schemat własny.
    🪜 **Krok po kroku**: przy opisie zabiegu dołóż blok `steps` – lista do odhaczania przy łóżku chorego.
@@ -239,6 +251,6 @@ tylko napisz Matiemu krótko, ile ma do nadrobienia, i że automat wróci po wy�
 - `node tests/private.mjs` – 🔒 prywatne artykuły: składanie spisu, skąd idzie treść, quizy i wyszukiwarka, plan dnia,
   znikanie po wylogowaniu, podział dużych spisów na dokumenty (udawany serwer i udawana chmura – bez internetu i bez Firebase).
 - `node tests/screens.mjs` – wszystkie ekrany w niewidocznej przeglądarce jak na telefonie (jasny i ciemny motyw): błędy JS, nic poza ekranem,
-  przycisk EN, „przeczytane”, zapis ustawień. Zrzuty: `SHOTS=<katalog> node tests/screens.mjs`.
+  przycisk EN, „przeczytane”, zapis ustawień, a także czy **zdjęcia w artykule naprawdę się wczytały** (`naturalWidth > 0`). Zrzuty: `SHOTS=<katalog> node tests/screens.mjs`.
 - `node tests/cache.mjs <commit przed zmianą>` – podbity `CACHE` w `sw.js` przy zmianie plików aplikacji.
 - Robot `.github/workflows/test.yml` uruchamia to przy każdym push.

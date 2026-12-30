@@ -283,7 +283,8 @@ function blockHtml(b, i) {
        i lektor. `credit` mówi, czyja to rycina i na jakiej licencji; przy zdjęciu z pracy „ND” nie wolno go przerabiać. */
     case 'figure': {
       const body = b.svg ? `<div class="figsvg">${b.svg}</div>`
-        : `<img src="${esc(b.src)}" alt="${esc(b.alt || '')}" loading="lazy" decoding="async"${b.w ? ` width="${+b.w}"` : ''}${b.h ? ` height="${+b.h}"` : ''}>`;
+        /* pliki rycin leżą w articles/img/<id>/… – `src` w artykule jest względem articles/, jak sam plik artykułu */
+        : `<img src="articles/${esc(b.src)}" alt="${esc(b.alt || '')}" loading="lazy" decoding="async"${b.w ? ` width="${+b.w}"` : ''}${b.h ? ` height="${+b.h}"` : ''}>`;
       return `<figure class="fig" data-k="${i}"><button class="figx" data-fig="${i}" aria-label="Powiększ rycinę">⤢</button>${body}`
         + `<figcaption>${b.cap ? rich(b.cap) : esc(b.alt || '')}${b.credit ? `<small>${rich(b.credit)}</small>` : ''}</figcaption></figure>`;
     }

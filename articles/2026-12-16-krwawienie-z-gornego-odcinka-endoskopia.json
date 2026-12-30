@@ -33,7 +33,7 @@
   "license": {
     "name": "CC BY 4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "Zmiany: tłumaczenie na język polski; tabela przetłumaczona i ułożona w wiersze (by mieściła się na telefonie); ryciny (zdjęcia endoskopowe) opisane słownie; pominięcie bibliografii i numerów odnośników; dodanie podsumowania, uwag dla czytelnika, pytań i fiszek."
+    "changes": "Zmiany: tłumaczenie na język polski; tabela przetłumaczona i ułożona w wiersze (by mieściła się na telefonie); ryciny 2–5 (zdjęcia endoskopowe) przedrukowane bez zmian w obrazie, z przetłumaczonymi podpisami, a rycina 1 (wykres odsetkowy) opisana słownie; pominięcie bibliografii i numerów odnośników; dodanie podsumowania, uwag dla czytelnika, pytań i fiszek."
   },
   "keyPoints": [
     "UGIB: 80–150/100 000 osób rocznie, śmiertelność 2–15%; choroba wrzodowa to 40–50% przypadków (w innym miejscu tekstu 30–60%).",
@@ -348,24 +348,40 @@
       "en": "Figure 1. Etiologies of upper gastrointestinal bleeding by percentage."
     },
     {
-      "t": "p",
-      "pl": "Rycina 2. Różne przyczyny UGIB (zdjęcia endoskopowe). A – sączący wrzód opuszki dwunastnicy pokryty przylegającym skrzepem. B – krwawiąca „dwunastnicza” (tak w oryginale) zmiana Dieulafoya na krzywiźnie większej trzonu żołądka. C – pęknięcie Mallory’ego-Weissa w typowym miejscu: dystalny przełyk, linia Z po prawej stronie, odpowiadającej krzywiźnie mniejszej żołądka. D – ciężkie nadżerkowe zapalenie przełyku, stopień D wg klasyfikacji z Los Angeles. E – typowa angiodysplazja dwunastnicy. F – duży podśluzówkowy guz żołądka z owrzodzeniem w środku – nowotwór podścieliskowy przewodu pokarmowego (GIST).",
-      "en": "Figure 2. Various etiologies of upper gastrointestinal bleeding. A. Blood oozing peptic ulcer located in the duodenal bulb covered with an adherent clot. B. Bleeding duodenal Dieulafoy lesion on the greater curvature of the gastric body. C. Mallory–Weiss tear at typical location, on the distal esophagus, at the Z-line on the right side, which corresponds to the lesser curvature of the stomach. D. Severe erosive esophagitis, grade D based on the Los Angeles classification. E. Typical duodenal angiodysplasia. F. Large submucosal gastric tumor with ulcerated center. This is a gastrointestinal stromal tumor."
+      "t": "figure",
+      "src": "img/2026-12-16-krwawienie-z-gornego-odcinka-endoskopia/przyczyny-krwawienia.webp",
+      "w": 792,
+      "h": 480,
+      "alt": "Sześć zdjęć endoskopowych przyczyn krwawienia z górnego odcinka przewodu pokarmowego. Kolejno: wrzód opuszki dwunastnicy z ciemnym, przylegającym skrzepem; zmiana Dieulafoya z widocznym naczyniem i strużką krwi; linijne pęknięcie błony śluzowej na granicy przełyku i żołądka; podłużne nadżerki przełyku zlewające się na całym obwodzie; czerwona, płaska zmiana naczyniowa dwunastnicy; kopulasty guz podśluzówkowy żołądka z czarnym owrzodzeniem w środku.",
+      "cap": "Rycina 2. Różne przyczyny UGIB (zdjęcia endoskopowe). A – sączący wrzód opuszki dwunastnicy pokryty przylegającym skrzepem. B – krwawiąca „dwunastnicza” (tak w oryginale) zmiana Dieulafoya na krzywiźnie większej trzonu żołądka. C – pęknięcie Mallory’ego-Weissa w typowym miejscu: dystalny przełyk, linia Z po prawej stronie, odpowiadającej krzywiźnie mniejszej żołądka. D – ciężkie nadżerkowe zapalenie przełyku, stopień D wg klasyfikacji z Los Angeles. E – typowa angiodysplazja dwunastnicy. F – duży podśluzówkowy guz żołądka z owrzodzeniem w środku – nowotwór podścieliskowy przewodu pokarmowego (GIST). Panele kolejno od lewej do prawej, wierszami.",
+      "credit": "Zdjęcia: Wasserman RD i wsp., _Turkish Journal of Gastroenterology_ 2024;35(8):599–608. Licencja CC BY 4.0 – obraz bez zmian, przerobiony tylko na format WebP."
     },
     {
-      "t": "p",
-      "pl": "Rycina 3. Narzędzia do leczenia endoskopowego. A – igła do wstrzyknięć (żółta strzałka). B – roztwór adrenaliny z solą fizjologiczną 1 : 20 000 wstrzykiwany we krwawiący wrzód. C – elektrokoagulacja dwubiegunowa sondą „gold probe” (wstawka); sonda ma też igłę, co ułatwia terapię dwumetodową. D – strzałki pokazują końcówkę sondy mocno dociśniętą do widocznego naczynia – ten manewr jest niezbędny do właściwej koagulacji i hemostazy. E – klips hemostatyczny. F – duża krwawiąca zmiana w żołądku u chorego po chirurgicznym wyłuszczeniu mięśniaka gładkokomórkowego. G – technika „zamka błyskawicznego” (ang. _zipper-clipping_) dająca hemostazę. H – klips na widocznym naczyniu z przylegającym skrzepem.",
-      "en": "Figure 3. Common accessories employed for endoscopic therapy. (A) Injection needle (yellow arrow). (B) Epinephrine-saline mix 1 : 20 000 injected into the bleeding ulcer. (C) Bipolar electrocoagulation using the gold-probe (also see insert). The gold probe also has a needle, facilitating a dual endoscopic therapy. (D) The arrows show the gold probe tip, tightly applied against the visible vessel. This maneuver is essential to induce adequate cauterization and hemostasis. (E) Hemoclip. (F) Large bleeding lesion in the stomach in a patient who underwent surgical enucleation of a leiomyoma. (G) Technique of “zipper-clipping” resulting in adequate hemostasis. (H) Hemoclip placed on a visible vessel with an adherent clot."
+      "t": "figure",
+      "src": "img/2026-12-16-krwawienie-z-gornego-odcinka-endoskopia/narzedzia-hemostazy.webp",
+      "w": 792,
+      "h": 451,
+      "alt": "Osiem zdjęć endoskopowych narzędzi i technik hemostazy. Kolejno: igła do wstrzyknięć wskazana żółtą strzałką; wstrzykiwanie adrenaliny w krwawiący wrzód; sonda dwubiegunowa „gold probe” przy wrzodzie, ze zdjęciem samej sondy we wstawce; końcówka sondy dociśnięta do widocznego naczynia, wskazana trzema żółtymi strzałkami; klips hemostatyczny na rozłożonej serwecie; duża krwawiąca zmiana w żołądku; rząd kilku klipsów założonych obok siebie techniką „zamka błyskawicznego”; pojedynczy klips na widocznym naczyniu.",
+      "cap": "Rycina 3. Narzędzia do leczenia endoskopowego. A – igła do wstrzyknięć (żółta strzałka). B – roztwór adrenaliny z solą fizjologiczną 1 : 20 000 wstrzykiwany we krwawiący wrzód. C – elektrokoagulacja dwubiegunowa sondą „gold probe” (wstawka); sonda ma też igłę, co ułatwia terapię dwumetodową. D – strzałki pokazują końcówkę sondy mocno dociśniętą do widocznego naczynia – ten manewr jest niezbędny do właściwej koagulacji i hemostazy. E – klips hemostatyczny. F – duża krwawiąca zmiana w żołądku u chorego po chirurgicznym wyłuszczeniu mięśniaka gładkokomórkowego. G – technika „zamka błyskawicznego” (ang. _zipper-clipping_) dająca hemostazę. H – klips na widocznym naczyniu z przylegającym skrzepem. Panele kolejno od lewej do prawej, wierszami.",
+      "credit": "Zdjęcia: Wasserman RD i wsp., _Turkish Journal of Gastroenterology_ 2024;35(8):599–608. Licencja CC BY 4.0 – obraz bez zmian, przerobiony tylko na format WebP."
     },
     {
-      "t": "p",
-      "pl": "Rycina 4. Żylaki przełyku i żołądka. A – krwawiące żylaki dystalnego przełyku; krew wypływa z miejsca „objawu brodawki” (ang. _nipple sign_). B – żylaki przełyku 4. stopnia wg klasyfikacji Paqueta. C – żylaki po opaskowaniu z dobrym odbarczeniem proksymalnym. D – żylaki żołądka od połączenia żołądkowo-przełykowego do dna, typ GOV II wg klasyfikacji Sarina. E – krwawiący żylak żołądka. F – skuteczna hemostaza krwawiącego żylaka żołądka po wstrzyknięciu kleju (Histoacryl).",
-      "en": "Figure 4. Esophagogastric varices. (A). Bleeding distal esophageal varices. Notice the blood emanating from the “nipple sign.” (B) Grade 4 esophageal varices based on the Paquet classification. (C) The esophageal varices were banded with excellent proximal decompression. (D) Gastric varices extending from the gastroesophageal junction to the fundus, which corresponds to type Gastroesophageal varix (GOV) II based on the Sarin classification. (E) Bleeding gastric varix. (F) Successful hemostasis of bleeding gastric varix using glue (Histoacryl) injection."
+      "t": "figure",
+      "src": "img/2026-12-16-krwawienie-z-gornego-odcinka-endoskopia/zylaki-przelyku-i-zoladka.webp",
+      "w": 792,
+      "h": 447,
+      "alt": "Sześć zdjęć endoskopowych żylaków przełyku i żołądka. Kolejno: krwawiące żylaki dystalnego przełyku z wypływającą krwią; szerokie, zlewające się żylaki zwężające światło przełyku; żylaki po założeniu gumowych opasek; żylaki dna żołądka oglądane w retrofleksji; krwawiący żylak żołądka; ten sam żylak po wstrzyknięciu kleju tkankowego, bez krwawienia.",
+      "cap": "Rycina 4. Żylaki przełyku i żołądka. A – krwawiące żylaki dystalnego przełyku; krew wypływa z miejsca „objawu brodawki” (ang. _nipple sign_). B – żylaki przełyku 4. stopnia wg klasyfikacji Paqueta. C – żylaki po opaskowaniu z dobrym odbarczeniem proksymalnym. D – żylaki żołądka od połączenia żołądkowo-przełykowego do dna, typ GOV II wg klasyfikacji Sarina. E – krwawiący żylak żołądka. F – skuteczna hemostaza krwawiącego żylaka żołądka po wstrzyknięciu kleju (Histoacryl). Panele kolejno od lewej do prawej, wierszami.",
+      "credit": "Zdjęcia: Wasserman RD i wsp., _Turkish Journal of Gastroenterology_ 2024;35(8):599–608. Licencja CC BY 4.0 – obraz bez zmian, przerobiony tylko na format WebP."
     },
     {
-      "t": "p",
-      "pl": "Rycina 5. Ektazja naczyń okolicy przedodźwiernikowej (GAVE). A – typ „plastra miodu” z aktywnym krwawieniem. B – typ, który autorzy nazywają „typem dużych fałdów” (zwykle w części przedodźwiernikowej nie ma fałdów). C – typowy obraz guzkowej postaci GAVE.",
-      "en": "Figure 5. Gastric antral vascular ectasia (GAVE). (A) Honeycomb type with active bleeding. (B) We call this the large fold type. Usually, there are no folds in the antrum. (C) Typical appearance of nodular type GAVE."
+      "t": "figure",
+      "src": "img/2026-12-16-krwawienie-z-gornego-odcinka-endoskopia/gave.webp",
+      "w": 792,
+      "h": 226,
+      "alt": "Trzy zdjęcia endoskopowe ektazji naczyń okolicy przedodźwiernikowej żołądka. Kolejno: drobne czerwone plamki układające się jak plaster miodu, z aktywnym krwawieniem; wyraźne fałdy w części przedodźwiernikowej z czerwonymi pasmami naczyń; guzkowa, zaczerwieniona błona śluzowa.",
+      "cap": "Rycina 5. Ektazja naczyń okolicy przedodźwiernikowej (GAVE). A – typ „plastra miodu” z aktywnym krwawieniem. B – typ, który autorzy nazywają „typem dużych fałdów” (zwykle w części przedodźwiernikowej nie ma fałdów). C – typowy obraz guzkowej postaci GAVE. Panele kolejno od lewej do prawej, wierszami.",
+      "credit": "Zdjęcia: Wasserman RD i wsp., _Turkish Journal of Gastroenterology_ 2024;35(8):599–608. Licencja CC BY 4.0 – obraz bez zmian, przerobiony tylko na format WebP."
     }
   ]
 }

@@ -193,6 +193,16 @@ for (const theme of ['light', 'dark', 'oled']) { /* 🌑 czarny motyw sprawdzamy
   await page.goto(url + '#/');
   await page.waitForSelector('.today, .empty');
   await check(page, 'dzis-po', theme);
+  /* 🖼️ zdjęcia w artykule: `src` jest względem articles/, więc łatwo o literówkę w ścieżce.
+     Sprawdzamy, że każdy plik naprawdę się wczytał (naturalWidth > 0), a nie tylko że tag jest w HTML. */
+  await page.goto(url + '#/a/2026-12-16-krwawienie-z-gornego-odcinka-endoskopia');
+  await page.waitForSelector('.fig img');
+  for (const f of await page.$$('.fig')) { await f.scrollIntoViewIfNeeded(); await page.waitForTimeout(300); }
+  const zdjecia = await page.evaluate(() => [...document.querySelectorAll('.fig img')]
+    .map(i => ({ok: i.complete && i.naturalWidth > 0, src: i.getAttribute('src')})));
+  if (!zdjecia.length) problems.push(`[${theme}] artykuł ze zdjęciami nie pokazał żadnej ryciny`);
+  for (const z of zdjecia) if (!z.ok) problems.push(`[${theme}] zdjęcie się nie wczytało: ${z.src}`);
+
   for (const [hash, name] of [['#/archiwum', 'archiwum'], ['#/dzialy', 'dzialy'], ['#/dodatkowe', 'dodatkowe'], ['#/postepy', 'postepy'], ['#/tydzien', 'tydzien'], ['#/slowniczek', 'slowniczek'], ['#/lektor', 'lektor'], ['#/zakreslenia', 'zakreslenia'], ['#/eksport', 'eksport'],
     ['#/ustawienia', 'ustawienia'], ['#/pytania', 'pytania'], ['#/mapa', 'mapa-lek']]) {
     await page.goto(url + hash); await page.waitForSelector('main .card'); await check(page, name, theme);
