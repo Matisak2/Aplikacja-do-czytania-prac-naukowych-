@@ -158,8 +158,20 @@ jako „ryzyko względne”). 🔗 `tests/links.mjs` + cotygodniowy robot pukaj�
       ✅ **Zgoda Matiego na licencję CC BY-NC 3.0 w tym artykule – 30.12.2026** (dotyczy tej jednej pracy;
       przy innej pracy na 3.0 nadal trzeba zapytać). Kadry obejmują tylko żuchwę i szyję, bez oczu –
       pacjenci nierozpoznawalni; w plikach nie ma żadnych metadanych aparatu.
-- [ ] Przejrzane 40 prac źródłowych z rycinami: reszta to schematy blokowe, wykresy leśne i diagramy PRISMA,
-      a nie zdjęcia – bo czytamy głównie wytyczne i metaanalizy.
+- [x] 🧠 **6 obrazów radiologicznych** w `2026-12-29-trombektomia-mechaniczna-udar-niedokrwienny`
+      (CC BY-NC 4.0, BMJ Medicine): angiografie mTICI 0–3, niedrożność M1 z aspiracją skrzepliny,
+      ASPECTS w TK, perfuzja TK z niezgodnością, pc-ASPECTS w MR dyfuzyjnym, wskaźnik most–śródmózgowie.
+      Sprawdzone: w obrazach nie ma danych pacjenta, tylko napisy programu (RAPID, CBF, Tmax).
+- [x] 🫁 **Zdjęcie urządzenia** do treningu mięśni wdechowych w `2027-01-02-prehabilitacja-przed-operacja`,
+      a rycinę ćwiczeń oddechowych (w oryginale z angielskimi napisami w obrazie) **narysowałem po polsku** –
+      wcześniej jej treść była ścięta do jednego zdania.
+- [x] Przejrzane **wszystkie 65 prac z PMCID**: 40 ma pliki rycin, 15 pozostałych (wytyczne WSES i kilka innych)
+      nie ma ich w ogóle. Z tych 40 prawdziwe zdjęcia i obrazy radiologiczne są w 5 pracach – wszystkie już
+      wykorzystane. Reszta to schematy blokowe, wykresy leśne i diagramy PRISMA, bo czytamy głównie wytyczne
+      i metaanalizy; przedruk angielskiego schematu niewiele daje, lepiej rysować po polsku.
+- [ ] Do ewentualnego przerysowania po polsku (angielskie schematy o realnej wartości): przestrzeń
+      Virchowa-Robina (`2026-12-02-wodoroweglan-sodu-ostra-kwasica`), cykl wzrostu włosa
+      (`2026-12-23-wlosy-1-…`), poziomy węzłów chłonnych szyi (`2026-12-22-guzki-tarczycy-…`).
 - [ ] Ryciny cudze, odrzucone świadomie: `PMC6006983` Fig. 1 (wskaźnik zrostów otrzewnowych – „reproduced
       with permission”), `PMC6484575` Fig. 1 (laser w torbieli włosowej – „reprinted with permission”).
 - 📌 Kandydat na pierwszy artykuł małej chirurgii (sprawdzona licencja **CC BY 4.0**):
