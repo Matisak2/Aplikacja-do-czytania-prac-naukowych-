@@ -151,9 +151,15 @@ jako „ryzyko względne”). 🔗 `tests/links.mjs` + cotygodniowy robot pukaj�
 - [x] 🐛 Przy okazji **błąd**: aplikacja nie dodawała przedrostka `articles/` do `src` ryciny, więc każde
       zdjęcie dawało 404 (dotąd wszystkie ryciny były w SVG, więc nikt tego nie zauważył). Naprawione,
       a `tests/screens.mjs` sprawdza teraz, że pliki naprawdę się wczytały – sprawdzone przez zepsucie ścieżki.
+- [x] 📸 **7 zdjęć klinicznych i dermoskopowych** w `2026-12-23-wlosy-2-golenie-depilacja-wrastajace-wlosy`:
+      wnikanie ostrych końców włosów, penetracja pozamieszkowa i przezmieszkowa, uwięziony włos,
+      końce włosów po goleniu na sucho, grudki i krostki na szyi oraz bliznowce, tępe końce po kremie
+      do depilacji. Dawny akapit opisujący ryciny słowami zastąpiony notą o rycinie 8.
+      ✅ **Zgoda Matiego na licencję CC BY-NC 3.0 w tym artykule – 30.12.2026** (dotyczy tej jednej pracy;
+      przy innej pracy na 3.0 nadal trzeba zapytać). Kadry obejmują tylko żuchwę i szyję, bez oczu –
+      pacjenci nierozpoznawalni; w plikach nie ma żadnych metadanych aparatu.
 - [ ] Przejrzane 40 prac źródłowych z rycinami: reszta to schematy blokowe, wykresy leśne i diagramy PRISMA,
-      a nie zdjęcia. Zdjęcia kliniczne skóry (wrastające włosy, PFB) są w pracy na **CC BY-NC 3.0**
-      (`2026-12-23-wlosy-2-…`) – wersja 3.0 wymaga zgody Matiego, więc czekają.
+      a nie zdjęcia – bo czytamy głównie wytyczne i metaanalizy.
 - [ ] Ryciny cudze, odrzucone świadomie: `PMC6006983` Fig. 1 (wskaźnik zrostów otrzewnowych – „reproduced
       with permission”), `PMC6484575` Fig. 1 (laser w torbieli włosowej – „reprinted with permission”).
 - 📌 Kandydat na pierwszy artykuł małej chirurgii (sprawdzona licencja **CC BY 4.0**):
