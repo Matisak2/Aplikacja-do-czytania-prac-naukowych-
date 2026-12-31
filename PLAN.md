@@ -187,3 +187,20 @@ jako „ryzyko względne”). 🔗 `tests/links.mjs` + cotygodniowy robot pukaj�
       oczyszczanie chirurgiczne, dobór nici i techniki szwu, czas zamknięcia, drabina rekonstrukcyjna, STSG.
       ⚠️ MDPI (wydawnictwo masowe) → obowiązkowy punkt o czasopiśmie w „Czytaj krytycznie” i maks. 1 taka praca
       w tygodniu.
+
+## 📅 Tydzień 2027-01-04 – 2027-01-09 (automat, 31.12.2026)
+- [x] Sześć artykułów: pon. 🪡 ropne zapalenie apokrynowe (wytyczne australijskie), wt. ✂️ przepuklina
+      uwięźnięta (WSES 2017), śr. 👶 zapalenie oskrzelików (wytyczne włoskie), czw. 🪡 keloidy,
+      pt. 🫘 ostra hiperkaliemia, sob. ✂️ wrzód trawienny perforowany i krwawiący (WSES 2020, dłuższa lektura).
+      Plan 4 + 2 zachowany (2 × mała chirurgia), żadna dziedzina dzień po dniu.
+- [x] Siedem własnych schematów po polsku (filary i mapa ropnego zapalenia apokrynowego, blizna przerostowa
+      a keloid, drabina leczenia keloidów, ewolucja EKG w hiperkaliemii, klasy Forresta) oraz sześć bloków
+      🪜 „krok po kroku”.
+- [x] Słowniczek: **+30 haseł** (IHS4, HiSCR, HiSQoL, DLQI, ABSS, RDAI, HFCWC, AGREE II, TEP, TAPP, PULP,
+      ATLS, ESBL, VRE, UBT, BRASH, QRS i in.), `ACS` dopisany do `AMBIG` (trzy znaczenia). `CACHE` → `dawka-v29`.
+- [ ] 💡 `plan/zyczenia.json` **nie istnieje** – w tym tygodniu nie było żadnego życzenia do zrealizowania.
+- [ ] 🔄 Przegląd kwartalny wypada **2027-01-07** – czyli w następnym uruchomieniu automatu.
+- 📌 Kandydat na przyszłą dłuższą lekturę (licencja **CC BY-NC 4.0**, sprawdzona): konsensus o oparzeniach
+      II stopnia, *Burns & Trauma* 2024, PMC10858447 – 21 408 słów, za duże na jeden tydzień razem z resztą.
+- ⚠️ Nowsze prace *World Journal of Emergency Surgery* (2025–2026) są już na **CC BY-NC-ND** (PMC13602663,
+      PMC13685332) – do publicznego folderu się nie nadają. Roczniki 2017 i 2020 są na CC BY 4.0.

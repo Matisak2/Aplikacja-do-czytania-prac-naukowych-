@@ -1,0 +1,612 @@
+{
+ "id": "2027-01-07-keloidy-leczenie",
+ "date": "2027-01-07",
+ "kind": "podstawy",
+ "domain": "malachirurgia",
+ "level": "podstawowy",
+ "lek": true,
+ "minutes": 16,
+ "title": "Keloidy – jak je leczyć zachowawczo i operacyjnie",
+ "titleOrig": "Management of keloid scars: noninvasive and invasive treatments",
+ "why": "Keloid to zmiana, którą zobaczysz na każdym dyżurze chirurgicznym i w każdej poradni – a najgorsze, co można zrobić, to po prostu ją wyciąć, bo wtedy wraca u 45–100% chorych. Ten przegląd daje kompletną drabinę leczenia z dawkami: od płata silikonowego i ucisku, przez triamcynolon 10–40 mg/ml, po wycięcie z radioterapią w ciągu 24–48 godzin. Jest też różnica blizna przerosła a keloid, czyli klasyczne pytanie z LEK-u.",
+ "scope": {
+  "full": true,
+  "text": "Pełne tłumaczenie całej pracy wraz z obiema tabelami. Dodano dwa własne schematy po polsku (różnica między blizną przerosłą a keloidem oraz drabina leczenia) i dwie listy „krok po kroku\" złożone z treści pracy. Pominięto bibliografię."
+ },
+ "readerNotes": [
+  "To praca jednego autora w Archives of Plastic Surgery – czasopiśmie Koreańskiego Towarzystwa Chirurgów Plastycznych. Nie jest to przegląd systematyczny ani wytyczne: autor zebrał piśmiennictwo narracyjnie, bez protokołu wyszukiwania, oceny jakości badań ani metaanalizy. Przytoczone odsetki pochodzą z różnych, nieporównywalnych badań.",
+  "Praca pochodzi z 2021 roku. Od tego czasu ukazały się nowsze zalecenia (między innymi zaktualizowany konsensus międzynarodowego panelu), a w Polsce leczenie keloidów nadal nie ma wytycznych krajowych.",
+  "Przedziały skuteczności są tak szerokie, że w praktyce niewiele mówią: odpowiedź na glikokortykosteroid 50–100%, nawroty 9–50%, nawroty po operacji z glikokortykosteroidem „od 1% do 100%\". To odzwierciedla jakość dostępnych badań, nie rzeczywistą zmienność.",
+  "Przy radioterapii podano jednocześnie „15–20 Gy w pięciu lub sześciu sesjach\" oraz dawki zależne od okolicy w 2–4 frakcjach. Te dwa zdania są ze sobą sprzeczne – oryginał tego nie wyjaśnia.",
+  "Wiele „terapii badanych\" (takrolimus, tamoksyfen, inhibitory konwertazy angiotensyny) opiera się na pojedynczych opisach przypadków albo na badaniach in vitro. Nie są to metody do stosowania u chorego poza badaniem klinicznym.",
+  "Autor pisze, że terapia uciskowa jest „standardowym leczeniem pierwszego wyboru blizn po oparzeniach\", a zaraz potem, że metaanaliza wykazała przewagę jej kosztów i chorobowości nad korzyściami. Oba zdania zostawiono zgodnie z oryginałem.",
+  "W tabeli 1 wyciąg z cebuli figuruje jako leczenie nieinwazyjne, choć w tekście nie podano ani dawkowania, ani skuteczności klinicznej – opisano wyłącznie mechanizm działania kwercetyny."
+ ],
+ "source": {
+  "authors": "Kim SW",
+  "journal": "Archives of Plastic Surgery",
+  "year": 2021,
+  "doi": "10.5999/aps.2020.01914",
+  "pmid": "33765731",
+  "pmcid": "PMC8007468",
+  "citation": "Kim SW. Management of keloid scars: noninvasive and invasive treatments. Arch Plast Surg. 2021;48(2):149-157. doi:10.5999/aps.2020.01914"
+ },
+ "license": {
+  "name": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "changes": "Tłumaczenie na język polski całego tekstu wraz z tabelami 1 i 2. Dodano dwa własne schematy po polsku, dwie listy „krok po kroku\", komentarz „Czytaj krytycznie\", rubrykę o realiach w Polsce, quiz i fiszki. Pominięto bibliografię. Dawki, stężenia, odsetki i okresy leczenia bez zmian."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Streszczenie pracy"
+  },
+  {
+   "t": "p",
+   "pl": "Blizny bywają różne – od dojrzałych blizn linijnych po nieprawidłowe blizny nadmierne, takie jak blizny przerosłe i keloidy. Keloidy to jednostki chorobowe o charakterze włóknisto-rozrostowym, odzwierciedlające nieprawidłowy proces gojenia rany. Mogą powodować ból, świąd, sztywność i cierpienie psychiczne, a wszystko to wpływa na jakość życia. Proponowano różne sposoby zapobiegania keloidom i ich leczenia: nieinwazyjne, jak płaty silikonowe i terapia uciskowa, oraz inwazyjne, jak doogniskowe wstrzyknięcia glikokortykosteroidów, operacja i radioterapia. Do nowych metod należą chemioterapia, immunoterapia i leczenie przeciwzapalne. Niestety keloidy nadal stanowią poważne wyzwanie z powodu braku skutecznych metod leczenia. Dlatego lekarz powinien znać różne możliwości terapeutyczne i dobierać najwłaściwszy plan leczenia dla danego chorego."
+  },
+  {
+   "t": "h",
+   "pl": "Wprowadzenie"
+  },
+  {
+   "t": "p",
+   "pl": "Ocenia się, że **około 100 milionów ludzi na świecie** ma blizny po operacjach lub urazach, z czego **15% blizn to blizny nadmierne**."
+  },
+  {
+   "t": "p",
+   "pl": "Według klasyfikacji zaproponowanej przez Manciniego i Peacocka bliznowacenie nadmierne dzieli się na przerosłe i keloidowe. Oba rodzaje blizn wznoszą się ponad poziom skóry. Zasięg blizny przerosłej najczęściej ogranicza się jednak do obszaru pierwotnej rany i blizna ta czasem samoistnie się cofa; natomiast **keloid wychodzi poza granice pierwotnej rany i nadal nacieka sąsiednią zdrową skórę, pozostając uniesionym**. Keloidy to jednostki chorobowe o charakterze włóknisto-rozrostowym, odzwierciedlające nieprawidłowy proces gojenia rany. Ich przyczyna jest nieznana, ale biorą w niej udział zarówno czynniki genetyczne, jak i środowiskowe."
+  },
+  {
+   "t": "figure",
+   "svg": "<svg viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\"\n stroke=\"currentColor\" stroke-width=\"2\" font-family=\"Nunito, sans-serif\" font-size=\"11\">\n<text x=\"105\" y=\"16\" text-anchor=\"middle\" font-size=\"13\" stroke=\"none\" fill=\"currentColor\">Blizna przerosła</text>\n<text x=\"315\" y=\"16\" text-anchor=\"middle\" font-size=\"13\" stroke=\"none\" fill=\"currentColor\">Keloid (bliznowiec)</text>\n<text x=\"210\" y=\"40\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\">widok z góry</text>\n<rect x=\"25\" y=\"50\" width=\"160\" height=\"70\" rx=\"6\" stroke-dasharray=\"4 3\" opacity=\"0.55\"/>\n<text x=\"105\" y=\"135\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">granica pierwotnej rany</text>\n<path d=\"M60 60 h70 a8 8 0 0 1 0 50 h-70 a8 8 0 0 1 0 -50 z\" fill=\"currentColor\" fill-opacity=\"0.18\"/>\n<text x=\"95\" y=\"90\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">blizna mieści się</text>\n<text x=\"95\" y=\"103\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">w obrysie rany</text>\n<rect x=\"235\" y=\"50\" width=\"160\" height=\"70\" rx=\"6\" stroke-dasharray=\"4 3\" opacity=\"0.55\"/>\n<text x=\"315\" y=\"135\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">granica pierwotnej rany</text>\n<path d=\"M250 72 q18 -22 48 -10 q34 -14 58 6 q26 18 12 38 q10 24 -22 28 q-30 12 -58 -2 q-32 6 -42 -18\n q-12 -22 4 -42 z\" fill=\"currentColor\" fill-opacity=\"0.18\"/>\n<text x=\"318\" y=\"92\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">nacieka skórę</text>\n<text x=\"318\" y=\"105\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">poza obrysem rany</text>\n<text x=\"210\" y=\"168\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\">przekrój</text>\n<line x1=\"25\" y1=\"215\" x2=\"185\" y2=\"215\"/>\n<path d=\"M70 215 q35 -28 70 0 z\" fill=\"currentColor\" fill-opacity=\"0.18\"/>\n<text x=\"105\" y=\"238\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">uniesiona, może cofnąć się sama</text>\n<line x1=\"235\" y1=\"215\" x2=\"395\" y2=\"215\"/>\n<path d=\"M262 215 q6 -40 50 -34 q46 -4 48 34 z\" fill=\"currentColor\" fill-opacity=\"0.18\"/>\n<text x=\"315\" y=\"238\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">rozrasta się, nie cofa się sama</text>\n</svg>",
+   "alt": "Porównanie blizny przerosłej i keloidu. Widok z góry: blizna przerosła mieści się w obrysie pierwotnej rany, keloid wychodzi poza jej granice i nacieka zdrową skórę. Przekrój: obie są uniesione ponad poziom skóry, ale blizna przerosła może cofnąć się samoistnie, a keloid rozrasta się dalej.",
+   "cap": "Blizna przerosła a keloid – różnica, która decyduje o rozpoznaniu.",
+   "credit": "Schemat własny, narysowany od zera na podstawie opisu w pracy (klasyfikacja Manciniego i Peacocka)."
+  },
+  {
+   "t": "p",
+   "pl": "Częstość występowania keloidów waha się od **0,09% w Wielkiej Brytanii do 16% w Kongu**, z jednakową częstością u obu płci. Choć keloidy mogą wystąpić w każdym wieku, ich zapadalność jest wysoka w drugiej i trzeciej dekadzie życia, a urazy u młodych dorosłych zdają się dawać cięższe keloidy niż urazy u osób starszych. Osoby o skórze barwnej częściej wytwarzają keloidy; podwyższone ryzyko mają Latynosi, Afroamerykanie i Azjaci – **w populacji afroamerykańskiej częstość keloidów wynosi 10%**. Inne znane czynniki ryzyka to grupa krwi A, zespół hiperimmunoglobulinemii E z dużym ryzykiem alergii oraz szczyty hormonalne, takie jak okres dojrzewania i ciąża. Keloidy najczęściej powstają w okolicach ciała pozostających pod napięciem, takich jak podbrzusze oraz okolica naramienna, mostkowa i nadłonowa. Inne częste umiejscowienia to barki, płatki uszu i wszystkie okolice pozbawione mieszków włosowych i gruczołów."
+  },
+  {
+   "t": "p",
+   "pl": "Keloidy to nie tylko upośledzenie fizyczne i estetyczne, ale też następstwa psychiczne i społeczne, które mogą dodatkowo pogarszać jakość życia chorych. Mogą powodować znaczny ból, uporczywy świąd, sztywność i przykurcz bliznowaty. Ponadto mogą wywoływać skutki psychiczne, w tym obniżenie samooceny, zaburzenie codziennego życia, lęk i depresję."
+  },
+  {
+   "t": "p",
+   "pl": "Proponowano różne sposoby zapobiegania keloidom i ich leczenia. Choć mogą istnieć różnice w patogenezie keloidów między grupami etnicznymi, międzynarodowy panel doradczy, chiński konsensus ekspertów i konsensus japońskiego warsztatu blizn przedstawiły podobne możliwości leczenia. Obejmują one leczenie nieinwazyjne – płaty silikonowe, fizjoterapię i terapię uciskową – oraz inwazyjne: doogniskowe wstrzyknięcia glikokortykosteroidów, radioterapię, krioterapię i leczenie operacyjne."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 1. Przegląd możliwości leczenia keloidów.",
+   "head": [
+    "Leczenie nieinwazyjne",
+    "Leczenie inwazyjne",
+    "Terapie badane"
+   ],
+   "rows": [
+    [
+     "Terapia uciskowa (odzież uciskowa)",
+     "Wstrzyknięcia doogniskowe (glikokortykosteroid, 5-fluorouracyl, bleomycyna, mitomycyna C)",
+     "Transformujący czynnik wzrostu β"
+    ],
+    [
+     "Płaty silikonowe",
+     "Leczenie operacyjne",
+     "Toksyna botulinowa A"
+    ],
+    [
+     "Wyciąg z cebuli",
+     "Krioterapia",
+     "Inhibitory konwertazy angiotensyny"
+    ],
+    [
+     "",
+     "Radioterapia",
+     "Blokery kanału wapniowego"
+    ],
+    [
+     "",
+     "",
+     "Takrolimus"
+    ],
+    [
+     "",
+     "",
+     "Imikwimod"
+    ],
+    [
+     "",
+     "",
+     "Interferon"
+    ]
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Leczenie nieinwazyjne"
+  },
+  {
+   "t": "h3",
+   "pl": "Terapia uciskowa"
+  },
+  {
+   "t": "p",
+   "pl": "Przez ostatnie 45 lat terapia uciskowa była nie tylko jedną z możliwości leczenia keloidów, ale też standardowym leczeniem pierwszego wyboru blizn po oparzeniach. Nie zbadano jednak ani jej mechanizmu działania, ani dowodów na skuteczność."
+  },
+  {
+   "t": "p",
+   "pl": "Terapię uciskową można rozpocząć po zamknięciu rany, gdy chory toleruje ucisk. Wymaga ona specjalnie dopasowanej odzieży, którą należy nosić **co najmniej 23 godziny na dobę**. Zalecany ucisk to **24–30 mmHg**, a leczenie powinno trwać **6–24 miesiące**."
+  },
+  {
+   "t": "p",
+   "pl": "Terapia uciskowa łagodzi świąd i ból, ale jej wadami są koszt i słaba współpraca chorego z powodu znacznego dyskomfortu, jaki sprawia odzież. Co więcej, metaanaliza podała, że możliwa chorobowość i koszty terapii uciskowej zdają się przeważać nad jej korzyściami. Dzieci z keloidami można leczyć uciskiem, ponieważ działania niepożądane są minimalne w porównaniu z innymi terapiami inwazyjnymi."
+  },
+  {
+   "t": "h3",
+   "pl": "Płaty silikonowe"
+  },
+  {
+   "t": "p",
+   "pl": "Materiały silikonowe zaleca się jako „złoty standard\" leczenia keloidów. Uważa się, że ich działanie wiąże się z okluzją i nawilżeniem. Badania podawały **poprawę keloidów nawet o 90%** po zastosowaniu opatrunków silikonowych. Choć materiały silikonowe zmniejszają częstość keloidów po zabiegach chirurgicznych, nie opisano całkowitego ustąpienia zmian. Co więcej, ich stosowaniu brakuje podstaw naukowych i dobrze zaprojektowanych badań."
+  },
+  {
+   "t": "p",
+   "pl": "Materiały silikonowe produkuje się jako płaty i żele o równorzędnej skuteczności. Zaleca się noszenie płatów silikonowych **12–24 godziny na dobę przez 3–6 miesięcy**, a żele silikonowe należy nakładać **dwa razy dziennie**."
+  },
+  {
+   "t": "p",
+   "pl": "Nie opisano poważnych działań niepożądanych, ale możliwym działaniem niepożądanym jest zapalenie mieszków włosowych. Inną wadą jest to, że większość dostępnych produktów jest droga."
+  },
+  {
+   "t": "h3",
+   "pl": "Wyciąg z cebuli"
+  },
+  {
+   "t": "p",
+   "pl": "Głównym składnikiem wyciągu z cebuli jest kwercetyna – flawonoid znany z właściwości przeciwzapalnych, przeciwbakteryjnych i hamujących kolagen. Kwercetyna hamuje rozplem fibroblastów i wytwarzanie kolagenu, a przez to ogranicza nadmierne bliznowacenie. Ma też działanie przeciwhistaminowe, co ma znaczenie w keloidach, ponieważ histamina zwiększa wytwarzanie kolagenu przez fibroblasty i z tego powodu wiąże się ją z powstawaniem keloidów. Dokładny mechanizm, przez który wyciąg z cebuli zmniejsza bliznowacenie, pozostaje jednak do wyjaśnienia."
+  },
+  {
+   "t": "h",
+   "pl": "Wstrzyknięcia doogniskowe"
+  },
+  {
+   "t": "h3",
+   "pl": "Glikokortykosteroidy"
+  },
+  {
+   "t": "p",
+   "pl": "**Obecne wytyczne międzynarodowe zalecają doogniskowe wstrzyknięcia glikokortykosteroidów jako leczenie pierwszego wyboru w zapobieganiu keloidom i ich leczeniu.** Można je stosować samodzielnie albo łącznie z innymi metodami."
+  },
+  {
+   "t": "p",
+   "pl": "Glikokortykosteroidy działają przez zmniejszenie rozplemu fibroblastów, ograniczenie syntezy kolagenu, zmianę składników macierzy zewnątrzkomórkowej (takich jak glikozaminoglikany) oraz hamowanie zapalenia. Uważa się, że zmniejszona synteza kolagenu wynika z hipoaktywności fibroblastów, mniejszej ich gęstości i zmiany ich dojrzewania. Wstrzyknięcia doogniskowe poprawiają podatność blizny, zmniejszają jej objętość i wysokość oraz prowadzą do szybkiej poprawy klinicznej objawów towarzyszących, takich jak świąd i ból."
+  },
+  {
+   "t": "p",
+   "pl": "**Acetonid triamcynolonu stosuje się klinicznie w stężeniach od 10 do 40 mg/ml, w 2–3 wstrzyknięciach miesięcznie przez 6 miesięcy lub dłużej**, zależnie od umiejscowienia, wielkości i objętości keloidu oraz cech danego chorego. Choć wstrzyknięcia bolą, **odsetek odpowiedzi wynosi od 50% do 100%, a odsetek nawrotów od 9% do 50%**. Wyniki można poprawić, łącząc wstrzyknięcia z innymi metodami, takimi jak operacja, 5-fluorouracyl i krioterapia. Gdy wstrzyknięcia stosowano jako leczenie uzupełniające po operacji, odsetki nawrotów wahały się od 1% do 100%, ale w większości badań wynosiły mniej niż 50%."
+  },
+  {
+   "t": "p",
+   "pl": "Działania niepożądane wstrzyknięć doogniskowych to ból, zanik skóry, odbarwienie, przebarwienie i teleangiektazje."
+  },
+  {
+   "t": "steps",
+   "title": "Wstrzyknięcie triamcynolonu doogniskowo – krok po kroku",
+   "items": [
+    {
+     "s": "Potwierdź rozpoznanie",
+     "d": "Keloid wychodzi poza obrys pierwotnej rany i nie cofa się sam; blizna przerosła mieści się w obrysie i może się cofnąć. Od tego zależy całe postępowanie."
+    },
+    {
+     "s": "Zbierz wywiad o czynnikach ryzyka",
+     "d": "Wiek (szczyt w 2. i 3. dekadzie życia), skóra barwna, grupa krwi A, zespół hiper-IgE, ciąża i okres dojrzewania, wcześniejsze keloidy w rodzinie."
+    },
+    {
+     "s": "Zmierz i sfotografuj zmianę",
+     "d": "Wymiary, wysokość i dolegliwości (ból, świąd, sztywność) zanotowane przed leczeniem pozwalają ocenić odpowiedź po kolejnych wstrzyknięciach."
+    },
+    {
+     "s": "Dobierz stężenie",
+     "d": "Triamcynolon 10–40 mg/ml, zależnie od umiejscowienia, wielkości i objętości keloidu oraz cech chorego. Przy twardych, starych zmianach bliżej górnej granicy."
+    },
+    {
+     "s": "Odkaź skórę i wstrzyknij śródzmianowo",
+     "d": "Lek ma trafić w sam keloid, nie w skórę zdrową wokół ani pod niego – podanie poza zmianę grozi zanikiem skóry i odbarwieniem."
+    },
+    {
+     "s": "Uprzedź chorego o bólu i działaniach niepożądanych",
+     "d": "Wstrzyknięcia bolą. Możliwe: zanik skóry, odbarwienie, przebarwienie i teleangiektazje."
+    },
+    {
+     "s": "Zaplanuj serię i leczenie towarzyszące",
+     "d": "2–3 wstrzyknięcia w miesiącu przez 6 miesięcy lub dłużej; równolegle płat silikonowy i ucisk. Odsetek odpowiedzi 50–100%, nawrotów 9–50%."
+    },
+    {
+     "s": "Oceń po 6 miesiącach",
+     "d": "Brak odpowiedzi to wskazanie do dołożenia 5-fluorouracylu (9:1), bleomycyny albo werapamilu, a po 12 miesiącach – do rozważenia wycięcia z radioterapią."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "5-fluorouracyl"
+  },
+  {
+   "t": "p",
+   "pl": "Ponieważ keloidy wykazują komórkowy stan hipermetaboliczny, za rozsądną formę leczenia uznano leki przeciwnowotworowe. 5-fluorouracyl stosuje się w keloidach od ponad 25 lat, ale jego użycie pozostaje sporne."
+  },
+  {
+   "t": "p",
+   "pl": "5-fluorouracyl to fluorowany analog pirymidyny i klasyczny lek chemioterapeutyczny. Działa cytotoksycznie, hamując rozplem komórek w tkance bliznowatej; wykazano, że hamuje rozplem fibroblastów i nasila ich apoptozę bez wywoływania martwicy tkanki. Hamuje też indukowaną przez transformujący czynnik wzrostu β (TGF-β) ekspresję kolagenu typu I."
+  },
+  {
+   "t": "p",
+   "pl": "5-fluorouracyl doogniskowo stosowano samodzielnie, łącznie z glikokortykosteroidami albo jako leczenie uzupełniające po operacji. Był skuteczny **u 45–96% chorych** i dawał lepsze wyniki w połączeniu z glikokortykosteroidem. **Zalecany stosunek to 9:1 (0,9 ml 5-fluorouracylu o stężeniu 50 mg/ml do 0,1 ml triamcynolonu o stężeniu 40 mg/ml), raz w miesiącu**, jeśli wstrzyknięcia samego glikokortykosteroidu zawiodły albo w przypadkach szczególnie ciężkich."
+  },
+  {
+   "t": "p",
+   "pl": "Działania niepożądane 5-fluorouracylu to ból, uczucie pieczenia, powstawanie plamicy, przejściowe przebarwienia, rumień skóry i owrzodzenie. Leczenie doogniskowe jest jednak bezpieczne i nie opisano powikłań ogólnoustrojowych, takich jak niedokrwistość, leukopenia czy małopłytkowość."
+  },
+  {
+   "t": "h3",
+   "pl": "Bleomycyna"
+  },
+  {
+   "t": "p",
+   "pl": "Bleomycyna to cytotoksyczny lek przeciwnowotworowy o działaniu przeciwbakteryjnym i przeciwwirusowym. Wywołuje apoptozę i zmniejsza syntezę kolagenu pobudzaną przez TGF-β1."
+  },
+  {
+   "t": "p",
+   "pl": "Wstrzyknięcia doogniskowe bleomycyny zaczyna się od **0,1 ml (1,5 j.m./ml) i można je zwiększać do dawki maksymalnej 6 ml, w dwóch do sześciu sesjach miesięcznie** w keloidach nieodpowiadających na doogniskowe wstrzyknięcia glikokortykosteroidów."
+  },
+  {
+   "t": "p",
+   "pl": "Działania niepożądane to ból, powierzchowne owrzodzenie i strupienie w miejscach wkłucia, przejściowe przebarwienia i zanik skóry właściwej. Przy niskodawkowych wstrzyknięciach podskórnych bleomycyny nie opisano toksyczności ogólnoustrojowej – płucnej, nerkowej, skórnej, wątrobowej ani szpikowej."
+  },
+  {
+   "t": "h3",
+   "pl": "Mitomycyna C"
+  },
+  {
+   "t": "p",
+   "pl": "Mitomycyna C jest pochodną _Streptomyces caespitosus_ o działaniu przeciwnowotworowym i antyproliferacyjnym. Hamuje syntezę DNA, RNA i białka. Hamuje też rozplem fibroblastów i zapobiega podziałom komórkowym, zmniejszając przez to bliznowacenie zarówno _in vitro_, jak i _in vivo_. Rośnie zainteresowanie jej stosowaniem w leczeniu keloidów."
+  },
+  {
+   "t": "h",
+   "pl": "Leczenie operacyjne i inne metody inwazyjne"
+  },
+  {
+   "t": "h3",
+   "pl": "Operacja"
+  },
+  {
+   "t": "p",
+   "pl": "Chirurgiczne wycięcie keloidu jest popularnym rozwiązaniem i zaleca się je jako leczenie pierwszego wyboru, **jeśli obecny jest upośledzający przykurcz bliznowaty**. Należy jednak stosować je ostrożnie, ponieważ często tworzy jeszcze większe zmiany, a **odsetki nawrotów są wysokie (45–100%)**. Aby uniknąć nawrotu, trzeba zastosować leczenie uzupełniające: radioterapię, interferon, bleomycynę, krioterapię albo glikokortykosteroidy. Na przykład **połączenie glikokortykosteroidu z operacją obniżyło odsetek nawrotów poniżej 50%, a operacji z uzupełniającą radioterapią – do 0–8,6%**."
+  },
+  {
+   "t": "p",
+   "pl": "Zasadą jest zamykanie rany przy minimalnym napięciu i minimalnej liczbie szwów, wzdłuż linii zmniejszonego napięcia skóry, z pozostawieniem wywiniętych brzegów rany. W przypadkach przykurczu bliznowatego spowodowanego nadmiernym napięciem wskazana może być plastyka Z, plastyka W albo różne płaty miejscowe."
+  },
+  {
+   "t": "steps",
+   "title": "Wycięcie keloidu – czego pilnować, żeby nie wrócił",
+   "items": [
+    {
+     "s": "Ustal wskazanie",
+     "d": "Wycięcie jest leczeniem pierwszego wyboru tylko przy upośledzającym przykurczu bliznowatym. Poza tym – dopiero po niepowodzeniu leczenia zachowawczego."
+    },
+    {
+     "s": "Uprzedź o ryzyku nawrotu",
+     "d": "Samo wycięcie daje 45–100% nawrotów, a zmiana po nawrocie bywa większa niż przed operacją. Bez leczenia uzupełniającego nie warto operować."
+    },
+    {
+     "s": "Zaplanuj leczenie uzupełniające jeszcze przed operacją",
+     "d": "Radioterapia, interferon, bleomycyna, krioterapia albo glikokortykosteroid. Glikokortykosteroid obniża nawroty poniżej 50%, radioterapia do 0–8,6%."
+    },
+    {
+     "s": "Rozważ toksynę botulinową A",
+     "d": "Podana 4–7 dni przed operacją zmniejsza napięcie brzegów rany przez zahamowanie skurczu mięśni."
+    },
+    {
+     "s": "Zamknij ranę bez napięcia",
+     "d": "Jak najmniej szwów, cięcie wzdłuż linii zmniejszonego napięcia skóry (RSTL), brzegi rany wywinięte na zewnątrz."
+    },
+    {
+     "s": "Przy przykurczu użyj plastyki",
+     "d": "Plastyka Z, plastyka W albo płaty miejscowe – przy przykurczu z nadmiernego napięcia samo wycięcie i zszycie nie wystarczy."
+    },
+    {
+     "s": "Napromienianie w ciągu 24–48 godzin",
+     "d": "Dawka zależna od okolicy: przednia ściana klatki piersiowej, okolica łopatki i nadłonowa – 20 Gy w 4 frakcjach; płatek ucha – 10 Gy w 2 frakcjach; inne okolice – 15 Gy w 3 frakcjach."
+    },
+    {
+     "s": "Sprawdź przeciwwskazania do radioterapii",
+     "d": "Ciąża, dzieci poniżej 12. roku życia oraz okolice promieniowrażliwe, na przykład tarczyca."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Krioterapia"
+  },
+  {
+   "t": "p",
+   "pl": "Krioterapia prowadzi do uszkodzenia komórek i martwicy tkanki keloidu. Można ją podawać kontaktowo, w natrysku albo we wstrzyknięciu doogniskowym. Krioterapia doogniskowa skupia obszar zimna wewnątrz zmiany, przez co minimalnie wpływa na skórę zewnętrzną; jest prosta, można ją stosować we wszystkich rodzajach blizn i jest skuteczniejsza niż leczenie kontaktowe lub natryskowe."
+  },
+  {
+   "t": "p",
+   "pl": "Krioterapię stosuje się raz w miesiącu w wielu sesjach, a **odsetek powodzeń po dwóch sesjach wynosił od 30% do 75%**. Krioterapia w połączeniu z doogniskowym wstrzyknięciem glikokortykosteroidu była najpopularniejszym tradycyjnym leczeniem keloidów. Najczęstszym działaniem niepożądanym krioterapii jest odbarwienie, następnie pęcherze, ból miejscowy i przebarwienie."
+  },
+  {
+   "t": "h3",
+   "pl": "Radioterapia"
+  },
+  {
+   "t": "p",
+   "pl": "Radioterapia jest najskuteczniejsza jako uzupełnienie operacji. Połączenie radioterapii z operacją okazało się najskuteczniejszym leczeniem w ciężkich keloidach i **zmniejszyło nawroty o 55% w obserwacji 30 miesięcy**. Dokładny mechanizm działania radioterapii jest nieznany – może ona hamować rozplem fibroblastów, zapobiegać ich ponownemu zasiedleniu albo hamować angiogenezę."
+  },
+  {
+   "t": "p",
+   "pl": "Najlepsze wyniki uzyskuje się przy **15–20 Gy w pięciu lub sześciu sesjach we wczesnym okresie pooperacyjnym (24–48 godzin po operacji)**. Aby zmniejszyć nawroty i jednocześnie ograniczyć powikłania, radioterapię stosuje się w dawce zależnej od okolicy: **keloidy przedniej ściany klatki piersiowej, okolicy łopatki lub nadłonowej – 20 Gy w czterech frakcjach przez 4 dni; keloidy płatka ucha – 10 Gy w dwóch frakcjach przez 2 dni; keloidy w innych umiejscowieniach – 15 Gy w trzech frakcjach przez 3 dni.**"
+  },
+  {
+   "t": "p",
+   "pl": "Działania niepożądane radioterapii to ostre odczyny skórne – złuszczanie, wypadanie włosów, przebarwienia i rumień we wczesnym okresie (7–10 dni) – natomiast do powikłań podostrych i późnych, pojawiających się kilka tygodni później, należą bliznowacenie, trwałe przebarwienia, zanik, odbarwienie, teleangiektazje, włóknienie podskórne i martwica."
+  },
+  {
+   "t": "p",
+   "pl": "**Radioterapia nie jest zalecana u kobiet w ciąży, u dzieci (poniżej 12. roku życia) ani w keloidach o umiejscowieniu promieniowrażliwym (takim jak tarczyca).** Zgłaszano obawy o ryzyko rozwoju nowotworu. Ogólnie dowody wskazują, że rozwój nowotworu na keloidzie po radioterapii jest rzadki."
+  },
+  {
+   "t": "h",
+   "pl": "Terapie badane"
+  },
+  {
+   "t": "h3",
+   "pl": "Transformujący czynnik wzrostu β"
+  },
+  {
+   "t": "p",
+   "pl": "Rodzina TGF-β obejmuje kilka izoform (TGF-β1, -β2 i -β3), silnie powiązanych z procesem bliznowacenia. Na przykład gojenie płodowe bez bliznowacenia wiązało się z wyższym stosunkiem TGF-β3 do TGF-β1 i TGF-β2. Również rany w jamie ustnej, które goiły się szybciej i bez blizn, miały wyższy stosunek TGF-β3 do TGF-β1. Można więc uznać, że TGF-β3 ma właściwości przeciwwłóknieniowe, a TGF-β1 i TGF-β2 przyczyniają się do bliznowacenia. Niedawne badanie z podwójnie ślepą próbą i kontrolą placebo nad rekombinowanym ludzkim TGF-β3 (awotermina) dało istotne zmniejszenie bliznowacenia. Awotermina okazała się bezpieczna, z niewielkim wpływem ogólnoustrojowym; jej działaniami niepożądanymi były rumień i obrzęk."
+  },
+  {
+   "t": "h3",
+   "pl": "Toksyna botulinowa A"
+  },
+  {
+   "t": "p",
+   "pl": "Toksyna botulinowa A zmniejsza napięcie brzegów rany, zapobiegając skurczowi mięśni w czasie gojenia, a przez to ogranicza bliznowacenie – napięcie jest bowiem jedną z przyczyn keloidów. **Toksynę botulinową A podaje się 4–7 dni przed operacją**, aby zmniejszyć napięcie. Doogniskowe wstrzyknięcia toksyny botulinowej dały poprawę keloidów w prospektywnym badaniu bez grupy kontrolnej i zmniejszały objętość keloidu skuteczniej niż doogniskowe wstrzyknięcia glikokortykosteroidów. Opisywano jednak sprzeczne wyniki co do jej działania leczniczego. Do potwierdzenia skuteczności potrzeba większych badań z randomizacją i grupą kontrolną."
+  },
+  {
+   "t": "h3",
+   "pl": "Inhibitory konwertazy angiotensyny"
+  },
+  {
+   "t": "p",
+   "pl": "Wykazano, że układ renina-angiotensyna wpływa na wytwarzanie kolagenu i gojenie ran. Choć zagadnienie jest nadal badane, miejscowe stosowanie kremu z kaptoprylem (5%) i doustne podawanie enalaprylu poprawiały keloidy bez działań niepożądanych. Mogą to więc być dobre możliwości leczenia keloidów."
+  },
+  {
+   "t": "h3",
+   "pl": "Blokery kanału wapniowego"
+  },
+  {
+   "t": "p",
+   "pl": "Werapamil to bloker kanału wapniowego stosowany jako lek przeciwnadciśnieniowy. Zakłada się, że mechanizm działania blokerów kanału wapniowego na keloidy polega na zmniejszeniu stężenia wapnia wewnątrzkomórkowego, co prowadzi do zwiększonej syntezy kolagenazy i ostatecznie do zmniejszenia tkanki bliznowatej. Nakładanie kremu z werapamilem na keloidy zapobiega nawrotowi po wstrzyknięciach doogniskowych, a doogniskowe wstrzyknięcie werapamilu po operacji również zwiększało odsetek wyleczeń. Inne badania nie wykazały jednak dowodów na skuteczność werapamilu. Te mieszane wyniki wskazują, że potrzebne są dalsze badania."
+  },
+  {
+   "t": "h3",
+   "pl": "Takrolimus (FK-506)"
+  },
+  {
+   "t": "p",
+   "pl": "Takrolimus to inhibitor kalcyneuryny i lek immunosupresyjny. Zastosowany na fibroblasty keloidu _in vitro_ zmniejszał ich rozplem, migrację i wytwarzanie kolagenu. Klinicznie stosuje się go miejscowo w chorobach dermatologicznych, takich jak atopowe zapalenie skóry. Jeden chory stosujący takrolimus z powodu atopowego zapalenia skóry zgłosił, że lek zmniejszył też bliznowacenie keloidowe. Potrzebne są jednak dalsze badania nad jego skutecznością."
+  },
+  {
+   "t": "h3",
+   "pl": "Imikwimod"
+  },
+  {
+   "t": "p",
+   "pl": "Imikwimod to modulator odpowiedzi immunologicznej. Jako agonista receptorów Toll-podobnych zwiększa wytwarzanie cytokin prozapalnych: czynnika martwicy nowotworów α, interferonu α oraz interleukin 1, 6, 8 i 12. Ponadto pobudza ekspresję genów apoptotycznych w tkance keloidu."
+  },
+  {
+   "t": "p",
+   "pl": "Krem z imikwimodem w stężeniu 5% został dopuszczony do leczenia brodawek, raka podstawnokomórkowego i rogowacenia słonecznego. Metaanaliza wykazała, że szacowany **odsetek nawrotów keloidu u chorych, którzy otrzymali leczenie uzupełniające kremem z imikwimodem po operacji keloidu, wynosił 24,7%**. Choć wiele badań klinicznych wskazuje na działanie imikwimodu w zapobieganiu nawrotom po operacji, jego skuteczność nadal budzi wątpliwości. Opisywane działania niepożądane to ból, przebarwienia i miejscowe odczyny skórne: podrażnienie, rumień, nadżerki i strupienie."
+  },
+  {
+   "t": "h3",
+   "pl": "Interferon"
+  },
+  {
+   "t": "p",
+   "pl": "Interferony to cytokiny o działaniu antyproliferacyjnym, przeciwwłóknieniowym i przeciwwirusowym. Wykazano też, że nasilają rozpad kolagenu. Choć ich działanie na keloidy jest obiecujące, leczenie interferonem jest drogie i pozostaje sporne. Co więcej, wstrzyknięcia interferonu bolą i mogą wymagać znieczulenia regionalnego. Działania niepożądane to uogólnione objawy grypopodobne (występujące **u 73,7% badanych**) oraz ból i zapalenie w miejscu wkłucia."
+  },
+  {
+   "t": "h3",
+   "pl": "Tamoksyfen"
+  },
+  {
+   "t": "p",
+   "pl": "Tamoksyfen to syntetyczny niesteroidowy lek antyestrogenowy stosowany w leczeniu raka piersi. Ma też działanie przeciwwłóknieniowe, ze skutecznością w leczeniu włóknienia zaotrzewnowego i guzów desmoidalnych. Wykazano, że hamuje rozplem hodowanych fibroblastów keloidu i zmniejsza syntezę kolagenu przez te fibroblasty, obniżając wytwarzanie TGF-β1. Potrzebne są jednak dalsze badania, by określić jego możliwy wpływ na keloidy."
+  },
+  {
+   "t": "h",
+   "pl": "Algorytm postępowania w keloidach"
+  },
+  {
+   "t": "p",
+   "pl": "Międzynarodowa, wielodyscyplinarna grupa złożona z **24 ekspertów** – dermatologów, chirurgów plastycznych, chirurgów ogólnych, specjalistów chorób wewnętrznych, rehabilitacji i leczenia oparzeń, badaczy zagadnień psychospołecznych i behawioralnych, epidemiologów oraz kosmetologów – opracowała niedawno zestaw praktycznych wytycznych zapobiegania bliznom linijnym, przerosłym i keloidowym oraz ich leczenia."
+  },
+  {
+   "t": "p",
+   "pl": "W keloidach zalecanym leczeniem podstawowym był płat silikonowy z terapią uciskową i nawilżaniem. Jeśli keloid nadal rośnie, zaleca się w skojarzeniu płat silikonowy i terapię uciskową oraz doogniskowe wstrzyknięcia glikokortykosteroidów (można też rozważyć 5-fluorouracyl, bleomycynę albo werapamil). Jeśli nie ma odpowiedzi, można rozważyć wycięcie chirurgiczne (wraz z przeszczepem skóry albo płatem) w połączeniu z irydem, inną radioterapią miejscową albo krioterapią doogniskową."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 2. Praktyczne wytyczne postępowania w bliznach – keloid.",
+   "head": [
+    "Okres leczenia",
+    "Postępowanie"
+   ],
+   "rows": [
+    [
+     "Początek – keloid zaczynający się",
+     "Unikanie ekspozycji na słońce. Płat silikonowy z terapią uciskową. Nawilżanie."
+    ],
+    [
+     "4 tygodnie – 6 miesięcy – keloid rosnący",
+     "W skojarzeniu: płat silikonowy oraz wstrzyknięcia doogniskowe glikokortykosteroidów (można też rozważyć 5-fluorouracyl, bleomycynę albo werapamil)."
+    ],
+    [
+     "Po 12 miesiącach – brak odpowiedzi",
+     "Rozważ wycięcie chirurgiczne (z przeszczepem skóry albo płatem) w skojarzeniu z irydem, inną radioterapią miejscową albo krioterapią doogniskową."
+    ]
+   ]
+  },
+  {
+   "t": "figure",
+   "svg": "<svg viewBox=\"0 0 420 300\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\"\n stroke=\"currentColor\" stroke-width=\"2\" font-family=\"Nunito, sans-serif\" font-size=\"11\">\n<text x=\"210\" y=\"16\" text-anchor=\"middle\" font-size=\"13\" stroke=\"none\" fill=\"currentColor\">Drabina leczenia keloidu</text>\n<rect x=\"20\" y=\"30\" width=\"380\" height=\"58\" rx=\"10\"/>\n<text x=\"34\" y=\"50\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">Od początku – keloid zaczynający się</text>\n<text x=\"34\" y=\"66\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">unikanie słońca, płat silikonowy + ucisk, nawilżanie</text>\n<text x=\"34\" y=\"80\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">ucisk 24–30 mmHg, co najmniej 23 h na dobę, 6–24 miesiące</text>\n<path d=\"M210 88 v14\" marker-end=\"url(#a)\"/>\n<rect x=\"20\" y=\"104\" width=\"380\" height=\"58\" rx=\"10\"/>\n<text x=\"34\" y=\"124\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">4 tygodnie – 6 miesięcy – keloid rosnący</text>\n<text x=\"34\" y=\"140\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">płat silikonowy + wstrzyknięcia doogniskowe glikokortykosteroidu</text>\n<text x=\"34\" y=\"154\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">triamcynolon 10–40 mg/ml, 2–3 razy w miesiącu przez 6 miesięcy</text>\n<path d=\"M210 162 v14\" marker-end=\"url(#a)\"/>\n<rect x=\"20\" y=\"178\" width=\"380\" height=\"44\" rx=\"10\"/>\n<text x=\"34\" y=\"198\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">Brak odpowiedzi – dołóż lek drugiego rzutu</text>\n<text x=\"34\" y=\"214\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">5-fluorouracyl (9:1 z triamcynolonem), bleomycyna, werapamil</text>\n<path d=\"M210 222 v14\" marker-end=\"url(#a)\"/>\n<rect x=\"20\" y=\"238\" width=\"380\" height=\"52\" rx=\"10\"/>\n<text x=\"34\" y=\"258\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">Po 12 miesiącach bez poprawy – leczenie zabiegowe</text>\n<text x=\"34\" y=\"274\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">wycięcie (z przeszczepem lub płatem) + radioterapia 15–20 Gy</text>\n<text x=\"34\" y=\"287\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">w 24–48 h po operacji albo krioterapia doogniskowa</text>\n<defs><marker id=\"a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\"\n orient=\"auto\"><path d=\"M0 0 L10 5 L0 10 z\" fill=\"currentColor\" stroke=\"none\"/></marker></defs>\n</svg>",
+   "alt": "Drabina leczenia keloidu w czterech stopniach. Od początku: unikanie słońca, płat silikonowy z uciskiem 24–30 mmHg noszonym co najmniej 23 godziny na dobę przez 6 do 24 miesięcy i nawilżanie. Od 4 tygodni do 6 miesięcy przy keloidzie rosnącym: płat silikonowy i wstrzyknięcia doogniskowe triamcynolonu 10–40 mg/ml, 2–3 razy w miesiącu przez 6 miesięcy. Przy braku odpowiedzi lek drugiego rzutu: 5-fluorouracyl w stosunku 9 do 1 z triamcynolonem, bleomycyna albo werapamil. Po 12 miesiącach bez poprawy leczenie zabiegowe: wycięcie z przeszczepem lub płatem w skojarzeniu z radioterapią 15–20 Gy w ciągu 24–48 godzin po operacji albo z krioterapią doogniskową.",
+   "cap": "Kolejność leczenia keloidu według wytycznych międzynarodowego panelu ekspertów.",
+   "credit": "Schemat własny, narysowany od zera na podstawie tabeli 2 i tekstu pracy."
+  }
+ ],
+ "keyPoints": [
+  "Keloid wychodzi poza obrys pierwotnej rany i nie cofa się sam; blizna przerosła mieści się w obrysie rany i czasem ustępuje samoistnie. To jedyna pewna różnica kliniczna.",
+  "Leczeniem pierwszego wyboru są doogniskowe wstrzyknięcia glikokortykosteroidu: triamcynolon 10–40 mg/ml, 2–3 razy w miesiącu przez co najmniej 6 miesięcy. Odpowiedź 50–100%, nawroty 9–50%.",
+  "Płaty silikonowe nosi się 12–24 godziny na dobę przez 3–6 miesięcy; żele nakłada dwa razy dziennie. Terapia uciskowa: 24–30 mmHg, co najmniej 23 godziny na dobę, 6–24 miesiące.",
+  "Samo wycięcie keloidu daje 45–100% nawrotów. Z glikokortykosteroidem nawroty spadają poniżej 50%, a z uzupełniającą radioterapią do 0–8,6%.",
+  "Radioterapia pooperacyjna: 24–48 godzin po operacji, dawka zależna od okolicy – 20 Gy w 4 frakcjach (klatka piersiowa, łopatka, okolica nadłonowa), 10 Gy w 2 frakcjach (płatek ucha), 15 Gy w 3 frakcjach (pozostałe).",
+  "Drugi rzut leczenia doogniskowego: 5-fluorouracyl (najlepiej 9:1 z triamcynolonem, raz w miesiącu), bleomycyna od 0,1 ml 1,5 j.m./ml do 6 ml, krioterapia doogniskowa.",
+  "Czynniki ryzyka: skóra barwna (10% w populacji afroamerykańskiej), 2. i 3. dekada życia, grupa krwi A, zespół hiper-IgE, ciąża i okres dojrzewania, okolice pod napięciem (podbrzusze, mostek, okolica naramienna i nadłonowa, barki, płatki uszu).",
+  "Radioterapia jest przeciwwskazana u kobiet w ciąży, u dzieci poniżej 12. roku życia i w okolicach promieniowrażliwych, jak tarczyca."
+ ],
+ "practice": [
+  "Zanim zaproponujesz choremu wycięcie keloidu, powiedz mu wprost o nawrotach 45–100% i o tym, że zmiana może wrócić większa. Bez zaplanowanego leczenia uzupełniającego nie kwalifikuj do operacji.",
+  "Wstrzykując triamcynolon, celuj w sam keloid – podanie w skórę zdrową wokół zmiany powoduje zanik skóry i odbarwienie, które bywają trwałe.",
+  "U dziecka z keloidem zacznij od terapii uciskowej: działania niepożądane są minimalne w porównaniu z metodami inwazyjnymi, a radioterapia poniżej 12. roku życia jest przeciwwskazana.",
+  "Przy keloidzie płatka ucha po kolczyku pamiętaj o najniższej dawce radioterapii – 10 Gy w 2 frakcjach.",
+  "Przy zamykaniu każdej rany u chorego z keloidami w wywiadzie prowadź cięcie wzdłuż linii zmniejszonego napięcia skóry, zakładaj jak najmniej szwów i wywijaj brzegi rany.",
+  "Gdy glikokortykosteroid zawiedzie po 6 miesiącach, nie powtarzaj go w nieskończoność – dołóż 5-fluorouracyl w stosunku 9:1 albo bleomycynę."
+ ],
+ "safety": [
+  "Nie napromieniaj kobiety w ciąży, dziecka poniżej 12. roku życia ani keloidu w okolicy promieniowrażliwej, na przykład nad tarczycą.",
+  "Wstrzyknięcie glikokortykosteroidu poza keloid grozi zanikiem skóry, odbarwieniem, przebarwieniem i teleangiektazjami.",
+  "Przy niskodawkowej bleomycynie podskórnej nie opisano toksyczności płucnej, ale ból, owrzodzenie powierzchowne i strupienie w miejscu wkłucia są częste.",
+  "Wycięcie keloidu bez leczenia uzupełniającego często tworzy zmianę większą niż pierwotna – to nie jest zabieg obojętny.",
+  "Terapia uciskowa bywa źle tolerowana, a metaanaliza wykazała, że jej koszty i chorobowość mogą przeważać nad korzyściami – nie narzucaj jej dorosłemu, który jej nie znosi."
+ ],
+ "poland": [
+  "Płaty i żele silikonowe są w Polsce dostępne bez recepty, ale nie są refundowane – miesięczny koszt leczenia spada w całości na chorego, co jest główną przyczyną przerywania terapii.",
+  "Triamcynolon w postaci do wstrzyknięć jest w Polsce dostępny i tani, ale podanie doogniskowe w keloid jest stosowaniem poza wskazaniami rejestracyjnymi (off-label) – wymaga to poinformowania chorego.",
+  "Odzież uciskowa szyta na miarę jest w Polsce finansowana głównie w ramach leczenia oparzeń; przy pojedynczym keloidzie chory zwykle kupuje ją sam.",
+  "Radioterapia pooperacyjna keloidu wymaga współpracy z zakładem radioterapii i rozpoczęcia w ciągu 24–48 godzin po zabiegu – w polskich realiach wymaga to umówienia napromieniania jeszcze przed operacją.",
+  "Krioterapia doogniskowa (igłowa) jest w Polsce rzadko dostępna; w większości ośrodków stosuje się krioterapię kontaktową lub natryskową, mniej skuteczną według tej pracy.",
+  "5-fluorouracyl i bleomycyna są w Polsce lekami szpitalnymi z zakresu onkologii – ich doogniskowe użycie w keloidzie odbywa się poza wskazaniami i zwykle w ośrodkach chirurgii plastycznej."
+ ],
+ "drugs": [
+  "Triamcynolon",
+  "Fluorouracyl",
+  "Bleomycyna",
+  "Mitomycyna",
+  "Werapamil",
+  "Takrolimus",
+  "Imikwimod",
+  "Kaptopryl",
+  "Enalapryl",
+  "Tamoksyfen",
+  "Toksyna botulinowa typu A"
+ ],
+ "quiz": [
+  {
+   "q": "Kobieta 24 lata zgłasza się z twardą, swędzącą, uniesioną zmianą na mostku, która powstała po zabiegu usunięcia znamienia pół roku temu. Zmiana wyraźnie wykracza poza linię dawnego cięcia i nadal się powiększa. Co to jest i od czego zaczynasz leczenie?",
+   "options": [
+    "Blizna przerosła; wystarczy obserwacja, bo takie zmiany często cofają się same",
+    "Keloid; zaczynasz od płata silikonowego z uciskiem, a przy dalszym wzroście dokładasz triamcynolon doogniskowo",
+    "Keloid; kwalifikujesz do wycięcia chirurgicznego jako leczenia pierwszego wyboru",
+    "Blizna przerosła; zaczynasz od krioterapii natryskowej raz w miesiącu"
+   ],
+   "correct": 1,
+   "explain": "Wyjście poza obrys pierwotnej rany i dalszy wzrost rozpoznają keloid, nie bliznę przerosłą. Leczeniem podstawowym jest płat silikonowy z uciskiem i nawilżaniem, a przy dalszym wzroście dokłada się doogniskowe wstrzyknięcia glikokortykosteroidu. Samo wycięcie daje 45–100% nawrotów."
+  },
+  {
+   "q": "W jakim stężeniu i w jakim schemacie podaje się acetonid triamcynolonu doogniskowo w keloidzie?",
+   "options": [
+    "10–40 mg/ml, 2–3 wstrzyknięcia miesięcznie przez co najmniej 6 miesięcy",
+    "4–8 mg/ml, jedno wstrzyknięcie tygodniowo przez 4 tygodnie",
+    "40–80 mg/ml, jedno wstrzyknięcie co 3 miesiące przez rok",
+    "10–40 mg/ml, jedno wstrzyknięcie jednorazowo po wycięciu zmiany"
+   ],
+   "correct": 0,
+   "explain": "Triamcynolon stosuje się w stężeniach od 10 do 40 mg/ml, w 2–3 wstrzyknięciach miesięcznie przez 6 miesięcy lub dłużej, zależnie od umiejscowienia, wielkości i objętości keloidu. Odpowiedź wynosi 50–100%, a nawroty 9–50%."
+  },
+  {
+   "q": "Jaki jest odsetek nawrotów po samym wycięciu keloidu, bez leczenia uzupełniającego?",
+   "options": [
+    "Od 5% do 20%",
+    "Od 45% do 100%",
+    "Od 20% do 35%",
+    "Od 1% do 10%"
+   ],
+   "correct": 1,
+   "explain": "Samo wycięcie keloidu daje nawroty u 45–100% chorych, a zmiana często odrasta większa niż pierwotna. Dołożenie glikokortykosteroidu obniża nawroty poniżej 50%, a uzupełniająca radioterapia do 0–8,6%."
+  },
+  {
+   "q": "Mężczyzna 31 lat po wycięciu dużego keloidu okolicy nadłonowej. Chcesz zabezpieczyć go przed nawrotem radioterapią. Kiedy ją rozpocząć i w jakiej dawce w tej okolicy?",
+   "options": [
+    "Po zdjęciu szwów, 20 Gy w 4 frakcjach przez 4 dni",
+    "W ciągu 24–48 godzin po operacji, 10 Gy w 2 frakcjach przez 2 dni",
+    "Po 2 tygodniach od operacji, 15 Gy w 3 frakcjach przez 3 dni",
+    "W ciągu 24–48 godzin po operacji, 20 Gy w 4 frakcjach przez 4 dni"
+   ],
+   "correct": 3,
+   "explain": "Radioterapię uzupełniającą rozpoczyna się we wczesnym okresie pooperacyjnym, czyli 24–48 godzin po zabiegu. Dawka zależy od okolicy: dla przedniej ściany klatki piersiowej, okolicy łopatki i nadłonowej to 20 Gy w 4 frakcjach przez 4 dni. Płatek ucha dostaje 10 Gy w 2 frakcjach, a pozostałe okolice 15 Gy w 3 frakcjach."
+  },
+  {
+   "q": "U kogo radioterapia keloidu jest przeciwwskazana?",
+   "options": [
+    "U chorych ze skórą barwną i grupą krwi A",
+    "U chorych po wcześniejszych wstrzyknięciach glikokortykosteroidu",
+    "U kobiet w ciąży, dzieci poniżej 12. roku życia i przy keloidach w okolicach promieniowrażliwych",
+    "U chorych z keloidami w okolicach pozbawionych mieszków włosowych"
+   ],
+   "correct": 2,
+   "explain": "Radioterapii nie zaleca się u kobiet w ciąży, u dzieci poniżej 12. roku życia oraz przy keloidach w okolicach promieniowrażliwych, takich jak tarczyca. Skóra barwna i grupa krwi A to czynniki ryzyka powstania keloidu, a nie przeciwwskazania do napromieniania."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Blizna przerosła a keloid",
+   "back": "Obie wznoszą się ponad poziom skóry. Blizna przerosła: ograniczona do obszaru pierwotnej rany, czasem cofa się samoistnie. Keloid: wychodzi poza granice rany, nacieka zdrową skórę, nie cofa się sam (klasyfikacja Manciniego i Peacocka)."
+  },
+  {
+   "front": "Leczenie pierwszego wyboru keloidu",
+   "back": "Doogniskowe wstrzyknięcia glikokortykosteroidu: triamcynolon 10–40 mg/ml, 2–3 razy w miesiącu przez co najmniej 6 miesięcy. Odpowiedź 50–100%, nawroty 9–50%. Objawy niepożądane: ból, zanik skóry, odbarwienie, przebarwienie, teleangiektazje."
+  },
+  {
+   "front": "Płat silikonowy i terapia uciskowa – schemat",
+   "back": "Silikon: płaty 12–24 h na dobę przez 3–6 miesięcy, żele dwa razy dziennie; poprawa nawet do 90%. Ucisk: 24–30 mmHg, co najmniej 23 h na dobę, przez 6–24 miesiące."
+  },
+  {
+   "front": "Nawroty po wycięciu keloidu",
+   "back": "Samo wycięcie: 45–100%. Z glikokortykosteroidem: poniżej 50%. Z uzupełniającą radioterapią: 0–8,6%. Z imikwimodem po operacji: 24,7%. Wycięcie jest leczeniem pierwszego wyboru tylko przy upośledzającym przykurczu bliznowatym."
+  },
+  {
+   "front": "Radioterapia keloidu – dawki według okolicy",
+   "back": "Rozpoczęcie 24–48 h po operacji. Przednia ściana klatki piersiowej, łopatka, okolica nadłonowa: 20 Gy w 4 frakcjach. Płatek ucha: 10 Gy w 2 frakcjach. Pozostałe okolice: 15 Gy w 3 frakcjach. Przeciwwskazania: ciąża, dzieci poniżej 12 lat, okolice promieniowrażliwe (tarczyca)."
+  },
+  {
+   "front": "5-fluorouracyl w keloidzie",
+   "back": "Analog pirymidyny; hamuje rozplem fibroblastów i nasila ich apoptozę bez martwicy tkanki. Skuteczny u 45–96%. Zalecany stosunek 9:1 – 0,9 ml 5-FU 50 mg/ml do 0,1 ml triamcynolonu 40 mg/ml, raz w miesiącu, gdy sam glikokortykosteroid zawiódł."
+  },
+  {
+   "front": "Czynniki ryzyka keloidu",
+   "back": "Skóra barwna (10% w populacji afroamerykańskiej), 2. i 3. dekada życia, grupa krwi A, zespół hiper-IgE, ciąża i okres dojrzewania. Umiejscowienie: okolice pod napięciem – podbrzusze, mostek, okolica naramienna i nadłonowa, barki, płatki uszu."
+  },
+  {
+   "front": "Jak zamykać ranę u chorego ze skłonnością do keloidów",
+   "back": "Minimalne napięcie, jak najmniej szwów, cięcie wzdłuż linii zmniejszonego napięcia skóry, wywinięte brzegi rany. Przy przykurczu – plastyka Z, plastyka W albo płaty miejscowe. Toksyna botulinowa A 4–7 dni przed operacją zmniejsza napięcie brzegów."
+  }
+ ]
+}

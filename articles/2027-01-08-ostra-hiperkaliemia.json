@@ -1,0 +1,457 @@
+{
+ "id": "2027-01-08-ostra-hiperkaliemia",
+ "date": "2027-01-08",
+ "kind": "podstawy",
+ "domain": "nefrologia",
+ "level": "podstawowy",
+ "lek": true,
+ "minutes": 18,
+ "title": "Ostra hiperkaliemia u dorosłych – postępowanie na SOR",
+ "titleOrig": "Acute hyperkalemia in adults",
+ "why": "Hiperkaliemia nie daje żadnego swoistego objawu, a zabija przez zaburzenia rytmu – i to jedno z najczęstszych pytań na LEK-u, i jedna z sytuacji, w której na dyżurze trzeba działać z pamięci. Ten przegląd daje komplet dawek i czasów działania: wapń w 3 minuty, insulina 10 jednostek z 50 g glukozy, salbutamol 10–20 mg. Jest też rzecz, o której się zapomina: czułość EKG wynosi tylko 34–43%, więc prawidłowy zapis niczego nie wyklucza.",
+ "scope": {
+  "full": true,
+  "text": "Pełne tłumaczenie całej pracy. Dodano własny schemat zmian w EKG po polsku i listę „krok po kroku\" złożoną z treści pracy. Pominięto bibliografię oraz oświadczenia o finansowaniu i konflikcie interesów."
+ },
+ "readerNotes": [
+  "To przegląd narracyjny jednego autora w Turkish Journal of Emergency Medicine – czasopiśmie Tureckiego Towarzystwa Medycyny Ratunkowej. Nie jest to przegląd systematyczny ani wytyczne: nie podano protokołu wyszukiwania ani oceny jakości cytowanych badań.",
+  "Tekst oryginału miejscami jest niestaranny językowo (na przykład „antagonizując pobudliwość osierdzia\" tam, gdzie chodzi o mięsień sercowy, oraz „leki oszczędzające potas\" w zdaniu o insulinie i beta-2-mimetykach, które potas przesuwają, a nie oszczędzają). W tłumaczeniu oddano sens, a nie dosłowne sformułowanie.",
+  "Progi liczbowe w Polsce bywają inne. Polskie podręczniki i wytyczne Europejskiej Rady Resuscytacji zwykle podają hiperkaliemię łagodną jako 5,5–5,9 mmol/l, umiarkowaną 6,0–6,4 mmol/l i ciężką co najmniej 6,5 mmol/l – praca dzieli ją inaczej (5,0–5,5; 5,5–6,0; powyżej 6,0).",
+  "Autor pisze, że dawkowanie insuliny według masy ciała „nie wydaje się zalecane\", choć przytoczone przez niego badanie Wheelera wykazało istotne zmniejszenie częstości hipoglikemii przy takim dawkowaniu. Ten wniosek nie wynika z przedstawionych danych.",
+  "W pracy nie podano, jaką postać insuliny i jakie stężenie glukozy stosować w praktyce (na przykład 10 j. insuliny krótkodziałającej w 250 ml 20-procentowej glukozy). Schemat trzeba uzupełnić z lokalnego protokołu.",
+  "Zalecenie podania wapnia wszystkim chorym z potasem powyżej 6,5 mmol/l przy braku dostępnego EKG jest przytoczone za KDIGO, ale autor sam nazywa je „wydającym się rozsądnym\" – nie jest to zalecenie o mocnych dowodach.",
+  "Praca pochodzi z 2023 roku; od tego czasu ukazały się aktualizacje wytycznych Europejskiej Rady Resuscytacji dotyczące zaburzeń elektrolitowych. Przy postępowaniu u konkretnego chorego warto sprawdzić najnowszą wersję."
+ ],
+ "source": {
+  "authors": "Emektar E",
+  "journal": "Turkish Journal of Emergency Medicine",
+  "year": 2023,
+  "doi": "10.4103/tjem.tjem_288_22",
+  "pmid": "37169032",
+  "pmcid": "PMC10166290",
+  "citation": "Emektar E. Acute hyperkalemia in adults. Turk J Emerg Med. 2023;23(2):75-81. doi:10.4103/tjem.tjem_288_22"
+ },
+ "license": {
+  "name": "CC BY-NC-SA 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "changes": "Tłumaczenie na język polski całego tekstu. Dodano własny schemat zmian w EKG, listę „krok po kroku\", komentarz „Czytaj krytycznie\", rubrykę o realiach w Polsce, quiz i fiszki. Pominięto bibliografię. Dawki, stężenia i czasy działania bez zmian."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Streszczenie pracy"
+  },
+  {
+   "t": "p",
+   "pl": "Hiperkaliemia to częsty, zagrażający życiu stan u chorych z przewlekłą chorobą nerek na szpitalnym oddziale ratunkowym (SOR). Ponieważ nie daje żadnego swoistego objawu, jest trudna do rozpoznania klinicznego. Wywołuje szerokie i dramatyczne obrazy chorobowe, w tym zaburzenia rytmu serca i nagły zgon. Hiperkaliemię rozpoznaje się zwykle na podstawie pomiaru w surowicy. Leczenie obejmuje działania stabilizujące błony komórek mięśnia sercowego, przesunięcie potasu z przestrzeni zewnątrzkomórkowej do wnętrza komórek oraz zwiększenie wydalania potasu."
+  },
+  {
+   "t": "h",
+   "pl": "Wprowadzenie"
+  },
+  {
+   "t": "p",
+   "pl": "Hiperkaliemia jest rozpowszechnionym i zagrażającym życiu stanem u chorych z przewlekłą niewydolnością nerek zgłaszających się na SOR. **Wykrywa się ją u 1–10% chorych hospitalizowanych.** Ponieważ nie ma żadnego swoistego objawu, jest zaburzeniem elektrolitowym trudnym do rozpoznania klinicznego. Wywołuje szerokie i dramatyczne obrazy chorobowe, w tym zaburzenia rytmu serca i nagły zgon. Leczenie wymaga kilku jednoczesnych działań."
+  },
+  {
+   "t": "h",
+   "pl": "Definicja, podział i ocena kliniczna"
+  },
+  {
+   "t": "p",
+   "pl": "Potas, podstawowy kation komórki, ma znaczenie dla pobudzania komórek mięśniowych, nerwowych i mięśnia sercowego, oprócz wielu innych czynności w ustroju. Zaburzenia gospodarki potasowej są najczęstszymi zaburzeniami elektrolitowymi spotykanymi na SOR i wymagają szybkiego wyrównania. Podstawą śmiertelności są powikłania sercowe wynikające z upośledzonej depolaryzacji błony komórkowej."
+  },
+  {
+   "t": "p",
+   "pl": "**Za hiperkaliemię uznaje się stężenie potasu w osoczu powyżej 5,0 mmol/l.** Najczęstszą przyczyną jest wzmożone uwalnianie potasu z przestrzeni wewnątrzkomórkowej do zewnątrzkomórkowej. Do swoistych grup ryzyka należą: przewlekła niewydolność nerek, ostra niewydolność nerek, cukrzyca, niewydolność serca, ciężkie uszkodzenie tkanek, stosowanie niesteroidowych leków przeciwzapalnych, diuretyków oszczędzających potas oraz leków hamujących układ renina-angiotensyna-aldosteron."
+  },
+  {
+   "t": "p",
+   "pl": "Najczęstszymi objawami klinicznymi są osłabienie mięśni, zaburzenia przewodzenia w sercu i zaburzenia rytmu. Objawy zależą od stopnia hiperkaliemii i tempa jej narastania. **Hiperkaliemię dzieli się na łagodną (5,0–5,5 mmol/l), umiarkowaną (5,5–6,0 mmol/l) i ciężką (powyżej 6,0 mmol/l).** Choć pewne objawy pojawiają się zwykle przy stężeniach powyżej 6,5 mmol/l, objawy kliniczne nie w każdym przypadku wiążą się ze stężeniem potasu w osoczu. Choć próg leczenia pilnego bywa różny, **większość wytycznych zaleca natychmiastowe leczenie przy stężeniu potasu w surowicy co najmniej 6,5 mmol/l – ze zmianami w zapisie EKG lub bez nich.**"
+  },
+  {
+   "t": "p",
+   "pl": "Najcięższym działaniem niepożądanym hiperkaliemii jest toksyczność sercowa. W elektrokardiogramie stwierdza się szpiczasty załamek T, poszerzenie zespołu QRS i opóźnienie przewodzenia przedsionkowo-komorowego. Osłabienie mięśni w przebiegu hiperkaliemii może postępować do porażenia wiotkiego. Jeśli zajęte zostaną mięśnie oddechowe, może dojść do hipowentylacji i zatrzymania oddechu. Hiperkaliemia może też wywoływać zaburzenia metaboliczne, nerwowo-mięśniowe i żołądkowo-jelitowe. Do objawów nerwowo-mięśniowych należą parestezje, osłabienie lub porażenie. Odruchy głębokie mogą, ale nie muszą być zniesione. Czucie, czynność przepony i nerwy czaszkowe są jednak zwykle prawidłowe. Objawy żołądkowo-jelitowe to najczęściej biegunka, nudności i wymioty. Wśród zaburzeń metabolicznych występuje hiperchloremiczna kwasica metaboliczna."
+  },
+  {
+   "t": "p",
+   "pl": "Po stwierdzeniu hiperkaliemii należy **najpierw wykluczyć pseudohiperkaliemię**. Jeśli uzna się hiperkaliemię za „prawdziwą\", trzeba natychmiast wykonać elektrokardiogram i ocenić wpływ hiperkaliemii na serce."
+  },
+  {
+   "t": "h",
+   "pl": "Badania laboratoryjne"
+  },
+  {
+   "t": "p",
+   "pl": "Leczenie hiperkaliemii wymaga uzyskania wiarygodnego pomiaru potasu w surowicy w odpowiednim czasie. Potas można oznaczyć w laboratorium oddziału ratunkowego albo przy łóżku chorego kilkoma metodami. Najczęściej stosowane techniki dające wynik w krótkim czasie to gazometria oraz oznaczenie potasu z krwi pełnej w badaniu przyłóżkowym. Takie metody mogą być skuteczne w segregacji chorych w stanach zagrażających życiu."
+  },
+  {
+   "t": "p",
+   "pl": "Hiperkaliemię wykrywa się przypadkowo w oznaczeniu elektrolitów albo w gazometrii krwi żylnej lub tętniczej. **Ani gazometria, ani badanie przyłóżkowe nie rozpoznają jednak hemolizy, która może dawać pseudohiperkaliemię.** Pseudohiperkaliemię należy brać pod uwagę przy braku czynników ryzyka hiperkaliemii oraz przy braku klinicznych i elektrokardiograficznych cech hiperkaliemii. Wywołuje ją zwykle zaciskanie pięści w oczekiwaniu na pobranie krwi albo nadmiernie długo założona staza, hemoliza wskutek mechanicznego rozciągnięcia w czasie nakłucia żyły, niektóre choroby hematologiczne (jak nadpłytkowość i leukocytoza) albo transport próbki."
+  },
+  {
+   "t": "p",
+   "pl": "Na SOR trzeba zwracać uwagę na zakładanie stazy. We wcześniejszym badaniu stwierdzono, że założenie stazy powodowało **istotny wzrost stężenia potasu w surowicy o 0,05–0,5 mmol/l**. Czas utrzymywania stazy ma zasadnicze znaczenie dla wywołania hemolizy i powinien być jak najkrótszy."
+  },
+  {
+   "t": "p",
+   "pl": "Wykazano, że przyłóżkowe oznaczenie potasu daje wystarczająco pewne wyniki, ze średnimi mieszczącymi się w granicach **0,1–0,5 mmol/l** w porównaniu z pomiarami w laboratorium centralnym. Gazometrię i badanie przyłóżkowe należy rozważyć u chorych z klinicznym podejrzeniem hiperkaliemii na podstawie objawów lub EKG oraz u chorych skrajnie zagrożonych (na przykład dializowanych). Inne szybkie badania są przydatne przy podejmowaniu decyzji klinicznych na SOR – gazometrię i oznaczenie elektrolitów można wykonać jednocześnie u chorych niestabilnych i w stanie przedzatrzymaniowym. Takie wartości są przydatne w ciężkich przypadkach wstrząsu septycznego, ciężkiego urazu i rabdomiolizy albo nagłego załamania krążenia. U chorych, u których hiperkaliemia jest pierwszym stwierdzonym nieprawidłowym wynikiem, trzeba ją jednak potwierdzić pomiarem w laboratorium centralnym albo badaniem przyłóżkowym w połączeniu z inną metodą. Do oceny zajęcia serca zaleca się EKG."
+  },
+  {
+   "t": "h",
+   "pl": "Zmiany w EKG w hiperkaliemii"
+  },
+  {
+   "t": "p",
+   "pl": "Hiperkaliemia wpływa na czynność serca i wywołuje poważne, śmiertelne zaburzenia rytmu wskutek zaburzenia depolaryzacji błony komórkowej. U chorych z zajęciem serca i zmianami w EKG zaleca się leczenie chroniące mięsień sercowy. **Konferencja uzgodnieniowa KDIGO zaleciła 12-odprowadzeniowe EKG i monitorowanie czynności serca przy stężeniu potasu powyżej 6,0 mmol/l.**"
+  },
+  {
+   "t": "p",
+   "pl": "Należy zawsze pamiętać, że ciężka hiperkaliemia nie musi wiązać się ze zmianami w EKG, a w pewnych okolicznościach może dawać zmiany „nietypowe\". Dlatego **wszyscy chorzy z hiperkaliemią powinni być monitorowani, nawet jeśli wyjściowe EKG nie wykazuje typowych zmian.**"
+  },
+  {
+   "t": "p",
+   "pl": "Typowe zmiany w EKG opisywane w podręcznikach i wytycznych to: wydłużenie odstępu PR, szpiczasty załamek T, skrócenie odstępu QT, spłaszczenie załamka P, poszerzenie zespołu QRS i migotanie komór. Klasyczne zmiany nie muszą jednak występować po kolei – **Dodge stwierdził, że z prawidłowego EKG można przejść wprost do migotania komór.** Na zapis EKG w hiperkaliemii wpływa kilka czynników: insulina, wapń, pH surowicy oraz stężenia katecholamin, sodu i osmolalność. Trzeba też zauważyć, że zmiany stężenia potasu mogą nie dawać zmian w EKG i że EKG bywa kiepskim narzędziem do wykrywania hiperkaliemii, ponieważ **jego czułość wynosi jedynie 34–43%**."
+  },
+  {
+   "t": "figure",
+   "svg": "<svg viewBox=\"0 0 440 250\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\"\n stroke=\"currentColor\" stroke-width=\"1.8\" font-family=\"Nunito, sans-serif\" font-size=\"11\">\n<text x=\"220\" y=\"15\" text-anchor=\"middle\" font-size=\"13\" stroke=\"none\" fill=\"currentColor\">Zapis EKG w hiperkaliemii – typowa kolejność zmian</text>\n<text x=\"14\" y=\"42\" stroke=\"none\" fill=\"currentColor\" font-size=\"11\">prawidłowy</text>\n<path d=\"M90 50 h14 q4 -7 10 0 h10 l5 0 l4 12 l7 -26 l6 14 h8 q7 -9 14 0 h18\"/>\n<text x=\"196\" y=\"52\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">P – QRS – T</text>\n<text x=\"14\" y=\"85\" stroke=\"none\" fill=\"currentColor\" font-size=\"11\">wczesna</text>\n<path d=\"M90 93 h14 q4 -6 10 0 h10 l4 10 l7 -22 l6 12 h8 l6 -26 l6 26 h18\"/>\n<text x=\"196\" y=\"95\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">wysoki, szpiczasty załamek T, skrócony odstęp QT</text>\n<text x=\"14\" y=\"128\" stroke=\"none\" fill=\"currentColor\" font-size=\"11\">umiarkowana</text>\n<path d=\"M90 136 h18 q4 -4 10 0 h20 l5 9 l8 -20 l6 11 h8 l6 -24 l6 24 h14\"/>\n<text x=\"196\" y=\"138\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">wydłużony odstęp PR, spłaszczony załamek P</text>\n<text x=\"14\" y=\"171\" stroke=\"none\" fill=\"currentColor\" font-size=\"11\">ciężka</text>\n<path d=\"M90 179 h30 l10 12 l12 -24 l12 20 l8 -8 h10 l8 -22 l8 22 h14\"/>\n<text x=\"196\" y=\"181\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">zanik załamka P, szerokie QRS zlewające się z T</text>\n<text x=\"14\" y=\"214\" stroke=\"none\" fill=\"currentColor\" font-size=\"11\">krytyczna</text>\n<path d=\"M90 222 q10 -22 20 0 q10 22 20 0 q10 -22 20 0 q10 22 20 0 q10 -22 20 0 q10 22 20 0\"/>\n<text x=\"258\" y=\"224\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">sinusoida, migotanie komór, zatrzymanie krążenia</text>\n<text x=\"14\" y=\"244\" stroke=\"none\" fill=\"currentColor\" font-size=\"9.5\">Uwaga: kolejność bywa pominięta – z prawidłowego EKG można przejść wprost do migotania komór (Dodge). Czułość EKG wynosi tylko 34–43%.</text>\n</svg>",
+   "alt": "Pięć zapisów EKG jeden pod drugim, pokazujących typową kolejność zmian w hiperkaliemii. Zapis prawidłowy z załamkiem P, zespołem QRS i załamkiem T. Zmiany wczesne: wysoki, szpiczasty załamek T i skrócony odstęp QT. Zmiany umiarkowane: wydłużony odstęp PR i spłaszczony załamek P. Zmiany ciężkie: zanik załamka P i szerokie zespoły QRS zlewające się z załamkiem T. Zmiany krytyczne: zapis sinusoidalny przechodzący w migotanie komór i zatrzymanie krążenia. Pod schematem uwaga, że kolejność bywa pominięta i z prawidłowego zapisu można przejść wprost do migotania komór, a czułość EKG wynosi tylko 34–43 procent.",
+   "cap": "Kolejność zmian w EKG w hiperkaliemii – i dlaczego nie wolno na niej polegać.",
+   "credit": "Schemat własny, narysowany od zera na podstawie opisu zmian elektrokardiograficznych w pracy."
+  },
+  {
+   "t": "p",
+   "pl": "Jednym z głównych czynników wpływających na zmiany w EKG jest tempo narastania potasu – zmiany są rozleglejsze, gdy stężenie potasu rośnie szybko, a przy powolnych zmianach mogą się nie pojawić. Do zmian w EKG związanych z hiperkaliemią należą też bradykardia zatokowa, bloki lewej lub prawej odnogi pęczka Hisa oraz bloki przedsionkowo-komorowe drugiego i trzeciego stopnia. Wykazano, że z niekorzystnymi następstwami wiążą się poszerzenie zespołu QRS, **bradykardia poniżej 50 uderzeń na minutę** oraz rytm węzłowy w zapisie."
+  },
+  {
+   "t": "p",
+   "pl": "Innym stanem, który można pomylić z bradykardią w przebiegu izolowanej hiperkaliemii, jest **zespół BRASH**. To zespół, w którym synergistyczne działanie leków blokujących węzeł przedsionkowo-komorowy i niewydolności nerek wywołuje ciężką bradykardię i hiperkaliemię. BRASH to skrót od: bradykardia, niewydolność nerek (_renal insufficiency_), blokada węzła przedsionkowo-komorowego (_AV nodal blockade_), wstrząs (_shock_) i hiperkaliemia. To obraz spotykany w codziennej praktyce lekarza medycyny ratunkowej, ale chorzy są zwykle leczeni bez rozpoznania tego zespołu. Obraz kliniczny BRASH wynika z błędnego koła między przyjmowanymi lekami, hiperkaliemią i niewydolnością nerek. **Zwłaszcza u starszych chorych z przewlekłą chorobą nerek trzeba starannie sprawdzać przyjmowane leki.** EKG jest konieczne, by odróżnić ten zespół od innych przyczyn bradykardii, na przykład izolowanej hiperkaliemii, ale nie wystarcza, ponieważ zwykle nie ma w nim typowych zmian hiperkaliemicznych."
+  },
+  {
+   "t": "h",
+   "pl": "Leczenie hiperkaliemii"
+  },
+  {
+   "t": "p",
+   "pl": "Leczenie pilne obejmuje trzy główne strategie:"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "zapewnienie stabilizacji błon komórkowych i przeciwdziałanie wpływowi na serce (wapń);",
+    "przesunięcie potasu do wnętrza komórek (glukoza z insuliną, wodorowęglan sodu albo beta-2-mimetyki);",
+    "zapewnienie wydalenia potasu z ustroju (diuretyki, żywice doustne albo dializa)."
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "W różnych protokołach sformułowano rozmaite zalecenia, a obrazy kliniczne mogą się różnić zarówno pod względem preferowanego leczenia, jak i odsetka powikłań."
+  },
+  {
+   "t": "steps",
+   "title": "Ostra hiperkaliemia na SOR – krok po kroku",
+   "items": [
+    {
+     "s": "Wyklucz pseudohiperkaliemię",
+     "d": "Brak czynników ryzyka i brak zmian w EKG przy wysokim potasie przemawiają za błędem przedlaboratoryjnym: zaciskanie pięści przy pobraniu, długo założona staza (wzrost o 0,05–0,5 mmol/l), hemoliza, nadpłytkowość, leukocytoza, transport próbki."
+    },
+    {
+     "s": "Wykonaj EKG i podłącz monitor",
+     "d": "KDIGO zaleca 12-odprowadzeniowe EKG i monitorowanie przy potasie powyżej 6,0 mmol/l. Monitoruj KAŻDEGO chorego z hiperkaliemią, nawet gdy wyjściowe EKG jest prawidłowe."
+    },
+    {
+     "s": "Przy zmianach w EKG natychmiast podaj wapń",
+     "d": "Glukonian wapnia 10% – 30 ml, albo chlorek wapnia 10% – 10 ml (ta sama dawka wapnia, 6,8 mmol). Działa w ciągu 3 minut; jeśli po 5–10 minutach nie ma poprawy, powtórz. Działa tylko 0,5–1 godziny i NIE obniża potasu."
+    },
+    {
+     "s": "Gdy EKG niedostępne, a potas powyżej 6,5 mmol/l – też podaj wapń",
+     "d": "KDIGO zaleca wapń u wszystkich chorych z potasem powyżej 6,5 mmol/l, gdy EKG albo monitorowanie nie jest od razu możliwe."
+    },
+    {
+     "s": "Przesuń potas do komórek: insulina z glukozą",
+     "d": "Insulina krótkodziałająca 10 j. w szybkim wstrzyknięciu dożylnym plus 50 g glukozy. Początek działania poniżej 15 minut (zwykle 5–10), szczyt 25–30 minut, spadek potasu o 0,6–1,2 mmol/l po godzinie."
+    },
+    {
+     "s": "Rozważ beta-2-mimetyk w nebulizacji",
+     "d": "Salbutamol 10–20 mg wziewnie: spadek o 0,6 mmol/l w 30 minut po 10 mg i o 1,0 mmol/l po godzinie po 20 mg; działanie utrzymuje się około 2 godzin."
+    },
+    {
+     "s": "Wodorowęglan sodu tylko przy kwasicy metabolicznej",
+     "d": "Przy prawidłowym pH nie obniża potasu w istotnym stopniu."
+    },
+    {
+     "s": "Usuń potas z ustroju",
+     "d": "Diuretyk pętlowy (zwłaszcza przy przewodnieniu), lek wiążący potas (patiromer, polistyrenosulfonian sodu, cyklokrzemian sodowo-cyrkonowy) albo dializa przy hiperkaliemii opornej lub z ostrym uszkodzeniem nerek."
+    },
+    {
+     "s": "Skontroluj potas po godzinie i pilnuj glikemii",
+     "d": "Leki przesuwające potas nie usuwają go z ustroju – nawrót jest spodziewany, a szczyt może przyjść po 2–3 godzinach. Hipoglikemia po insulinie występuje u 8,7–75% chorych."
+    },
+    {
+     "s": "U chorego z bradykardią sprawdź leki",
+     "d": "Zespół BRASH: bradykardia, niewydolność nerek, blokada węzła przedsionkowo-komorowego, wstrząs i hiperkaliemia. Typowych zmian hiperkaliemicznych w EKG zwykle tu nie ma."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Stabilizacja błon komórkowych"
+  },
+  {
+   "t": "p",
+   "pl": "Dożylne sole wapnia należy podać bezpośrednio u chorych, u których zmiany w EKG mogą się wiązać z hiperkaliemią. Dożylny wapń chroni serce przed zaburzeniami rytmu, przeciwdziałając pobudliwości. **Działa w ciągu 3 minut**, z widoczną w tym czasie poprawą zapisu EKG (na przykład zwężeniem zespołu QRS). **Dawkę należy powtórzyć, jeśli nie jest skuteczna w ciągu 5–10 minut. Czas działania jest krótki, bo 0,5–1 godziny**, dlatego niekontrolowana hiperkaliemia może wymagać powtarzania dawek. Ponieważ dożylny wapń **nie obniża stężenia potasu**, od razu potrzebne są inne działania."
+  },
+  {
+   "t": "p",
+   "pl": "W tym zagadnieniu toczą się trzy spory: czy podawać wapń u chorych z prawidłowym EKG, której soli wapnia użyć oraz czy podawać wapń przy zatruciu digoksyną."
+  },
+  {
+   "t": "h3",
+   "pl": "Czy podawać wapń przy prawidłowym EKG?"
+  },
+  {
+   "t": "p",
+   "pl": "Obecnie nie ma zgody co do stosowania dożylnych soli wapnia u chorych z hiperkaliemią i prawidłowym zapisem EKG. Część badaczy twierdziła, że dożylnego wapnia nie należy podawać przy braku zmian w EKG, niezależnie od stężenia potasu. Logika tego stanowiska jest taka, że EKG może być lepszym wskaźnikiem pilnego zagrożenia niż samo stężenie potasu w surowicy. Inne badania podkreślały natomiast małą czułość EKG w rozpoznawaniu ciężkości hiperkaliemii, a problem pogłębia zmienność interpretacji zapisu. Ponieważ EKG uznaje się za najlepsze narzędzie oceny toksyczności sercowej, skuteczność dożylnie podanego wapnia ocenia się po poprawie zapisu. Dożylna sól wapnia nie jest jednak całkowicie wolna od ryzyka. Leczenie dożylnym wapniem należy prowadzić u chorych ze zmianami w EKG wywołanymi hiperkaliemią. **Ponadto KDIGO zaleca podanie wapnia wszystkim chorym ze stężeniem potasu powyżej 6,5 mmol/l, jeśli stężenie jest znane, a EKG albo monitorowanie nie jest od razu możliwe** – i to zalecenie wydaje się w praktyce ratunkowej całkiem rozsądne."
+  },
+  {
+   "t": "h3",
+   "pl": "Której soli wapnia użyć?"
+  },
+  {
+   "t": "p",
+   "pl": "Niektórzy eksperci wolą glukonian wapnia od chlorku wapnia ze względu na mniejszą toksyczność tkankową, inni wolą chlorek wapnia z powodu teoretycznie większej biodostępności. Trzeba wiedzieć, że **zawartość wapnia w chlorku wapnia jest około trzy razy większa niż w glukonianie: 2,3 mmol wapnia w 10 ml 10-procentowego glukonianu wapnia i 6,8 mmol wapnia w 10 ml 10-procentowego chlorku wapnia. Aby podać tę samą dawkę wapnia, należy więc podać 30 ml 10-procentowego glukonianu zamiast 10 ml 10-procentowego chlorku.**"
+  },
+  {
+   "t": "p",
+   "pl": "**Europejska Rada Resuscytacji zaleca podanie 10 ml 10-procentowego chlorku wapnia w ciągu 2–5 minut u chorych z hiperkaliemią ze zmianami w EKG.** Podsumowując, dożylny wapń jest zalecany zarówno w zapobieganiu zaburzeniom rytmu, jak i w ich leczeniu u chorych z hiperkaliemią. Podanie wapnia daje czas na zadziałanie innych interwencji obniżających potas. Oba leki można bezpiecznie podać, jeśli dostęp dożylny jest wystarczający. Stosowanie 10-procentowego glukonianu wapnia wymaga kolejnych dawek po 10 ml, natomiast pojedyncza dawka chlorku wapnia jest bardziej skuteczna. Z tego powodu w leczeniu pierwszego rzutu sugeruje się równoważną dawkę chlorku albo glukonianu wapnia (**6,8 mmol**)."
+  },
+  {
+   "t": "h3",
+   "pl": "Czy podawać wapń przy zatruciu digoksyną?"
+  },
+  {
+   "t": "p",
+   "pl": "Historycznie zalecano ostrożność przy dożylnym podawaniu wapnia u chorych z podejrzewanym albo rozpoznanym zatruciem digoksyną. Ponieważ hiperkalcemia miałaby nasilać toksyczność digoksyny, sugerowano u takich chorych wolniejsze podawanie, **przez około 30 minut**. Opisano dotąd pięć przypadków zakończonych zgonem, ale w tych doniesieniach brakuje dowodów na związek przyczynowo-skutkowy. Z drugiej strony są doniesienia wskazujące na brak działań niepożądanych u chorych, którym podano dożylnie wapń przy nierozpoznanym zatruciu digoksyną. Nowe dane z ostatnich badań nie wykazały pogorszenia wyników. Levine i wsp. wykazali, że spośród **159 chorych z zatruciem digoksyną, z których 23 otrzymało wapń**, nie wystąpiły zagrażające życiu zaburzenia rytmu w ciągu 60 minut po podaniu wapnia, a śmiertelność była taka sama u tych, którzy wapń otrzymali, i u tych, którzy go nie dostali. Najnowsze dowody wskazują, że dożylne podanie wapnia wydaje się dopuszczalne u chorych ze znanym albo podejrzewanym zatruciem digoksyną."
+  },
+  {
+   "t": "h",
+   "pl": "Przesunięcie potasu do wnętrza komórek"
+  },
+  {
+   "t": "h3",
+   "pl": "Połączenie glukozy z insuliną"
+  },
+  {
+   "t": "p",
+   "pl": "Połączenie glukozy z insuliną jest wśród tych środków najskuteczniejsze, najczęściej wybierane i najbardziej wiarygodne. Szybko działająca insulina dożylna jest najczęściej stosowanym lekiem przesuwającym potas, przez pobudzenie pompy sodowo-potasowej. **Dawkuje się ją zwykle po 10 jednostek w szybkim wstrzyknięciu dożylnym. Insulina obniża stężenie potasu o 0,6–1,2 mmol/l po godzinie, z początkiem działania poniżej 15 minut (zwykle 5–10 minut) i szczytem działania po 25–30 minutach.** Jednocześnie podaje się glukozę, by zapobiec hipoglikemii."
+  },
+  {
+   "t": "p",
+   "pl": "Jednym z najważniejszych powikłań tego leczenia jest właśnie hipoglikemia, a wiadomo, że wiąże się ona zarówno z większą śmiertelnością, jak i dłuższym pobytem w szpitalu. **W badaniach retrospektywnych jej częstość waha się od 8,7% do 75%.** Jako czynniki ryzyka hipoglikemii określono też: upośledzoną czynność nerek, brak cukrzycy w wywiadzie, niższe stężenie glukozy przed leczeniem, mniejszą masę ciała i płeć żeńską. Choć hipoglikemii można zapobiegać roztworami glukozy podawanymi z insuliną, nadal pojawiają się różne propozycje co do idealnych proporcji insuliny do glukozy, dawek i czasu podania."
+  },
+  {
+   "t": "h3",
+   "pl": "Porównanie mniejszej i większej dawki glukozy"
+  },
+  {
+   "t": "p",
+   "pl": "Jednym z nowszych badań porównujących mniejszą i większą dawkę glukozy była praca Fariny i Andersona, w której porównano wpływ **25 g glukozy dożylnie i 50 g glukozy dożylnie, dołożonych do 10 jednostek insuliny dożylnie**, na częstość hipoglikemii. Chorych dobrano parami pod względem obecności ostrej niewydolności nerek, przewlekłej niewydolności nerek i cukrzycy, a hipoglikemię i hiperglikemię oceniano przez 4 godziny po podaniu insuliny. **Nie stwierdzono istotnej statystycznie różnicy w występowaniu hipoglikemii po 60 minutach** po podaniu 10 jednostek insuliny z 50 g glukozy w porównaniu z 25 g. Podanie 50 g glukozy częściej wywoływało hiperglikemię po 60 minutach niż 25 g, ale było to przejściowe i po 240 minutach odsetki hiperglikemii nie różniły się między grupami. Co więcej, pewne grupy chorych – bez cukrzycy albo ze stężeniem glukozy przed leczeniem poniżej 110 mg/dl – odniosły z 50 g glukozy większą korzyść. **W świetle tych wyników empiryczne podanie 50 g glukozy wydaje się korzystniejsze u chorych z hiperkaliemią obciążonych czynnikami ryzyka hipoglikemii.**"
+  },
+  {
+   "t": "h3",
+   "pl": "Mniejsza i większa dawka insuliny"
+  },
+  {
+   "t": "p",
+   "pl": "Inną strategią ograniczenia hipoglikemii jest podawanie mniejszych dawek insuliny. Pierce i wsp. nie stwierdzili działania ochronnego, gdy zamiast 10 jednostek podawano **5 jednostek insuliny z 25 g glukozy**. Z drugiej strony Wheeler wykazał istotne statystycznie zmniejszenie częstości hipoglikemii, gdy zamiast standardowych 10 jednostek stosowano **dawkowanie według masy ciała (0,1 j./kg, maksymalnie 10 j.) z 50 g glukozy**. Na podstawie tych wyników nie wydaje się jednak zalecane stosowanie insuliny według masy ciała ani w małej dawce w celu zmniejszenia ryzyka hipoglikemii."
+  },
+  {
+   "t": "h3",
+   "pl": "Beta-2-mimetyki"
+  },
+  {
+   "t": "p",
+   "pl": "Podawanie beta-2-mimetyków zaproponowano jako alternatywę albo uzupełnienie insuliny z glukozą. **Salbutamol w nebulizacji stosuje się w hiperkaliemii w dawkach od 10 mg do 20 mg. Wykazano, że obniża stężenie potasu o 0,6 mmol/l w ciągu 30 minut po dawce wziewnej 10 mg i o 1,0 mmol/l po godzinie od podania 20 mg, a działanie to utrzymuje się około 2 godzin.**"
+  },
+  {
+   "t": "h3",
+   "pl": "Wodorowęglan sodu"
+  },
+  {
+   "t": "p",
+   "pl": "Wodorowęglan nie powoduje istotnego obniżenia stężenia potasu, gdy pH jest prawidłowe. Może być jednak korzystny u chorego z kwasicą metaboliczną."
+  },
+  {
+   "t": "h",
+   "pl": "Usuwanie potasu z ustroju"
+  },
+  {
+   "t": "p",
+   "pl": "Jedynymi środkami usuwającymi potas z ustroju są leki wiążące potas, diuretyki pętlowe i dializa. Diuretyki pętlowe podaje się zwykle w leczeniu ostrej hiperkaliemii, **nie ma jednak obecnie badań analizujących ich skuteczność w usuwaniu potasu w tej sytuacji**. Są prawdopodobnie korzystne u chorych z hiperkaliemią i przewodnieniem, na przykład w zastoinowej niewydolności serca, a u pozostałych – prawdopodobnie po wypełnieniu łożyska naczyniowego."
+  },
+  {
+   "t": "p",
+   "pl": "Dane o stosowaniu leków wiążących potas w ostrej hiperkaliemii na SOR są ograniczone. Leki takie jak patiromer i polistyrenosulfonian sodu mogą być skuteczne, ale dyskusja o ich skuteczności i początku działania wygląda różnie. **Odnotowano, że polistyrenosulfonian sodu wywoływał poważne działania niepożądane ze strony przewodu pokarmowego, w tym martwicę jelita.** Choć patiromer działa wolniej, niedawne badanie na małej serii chorych z hiperkaliemią wykazało, że **istotnie obniżał stężenie potasu po około 2 godzinach**, bez różnicy w działaniach niepożądanych. Cyklokrzemian sodowo-cyrkonowy to nowy, bardziej wybiórczy lek wiążący potas. W badaniu II fazy z randomizacją, grupami równoległymi, kontrolą placebo i podwójnie ślepą próbą oceniano skuteczność insuliny z glukozą oraz tego leku w hiperkaliemii na SOR. Choć autorzy podkreślali, że był dobrze tolerowany i może być korzystny, **spadek potasu po 4 godzinach był podobny w grupie placebo i w grupie leczonej** – nadal więc brakuje wystarczających badań nad nowymi lekami wiążącymi potas w warunkach SOR."
+  },
+  {
+   "t": "p",
+   "pl": "Dializa usuwa potas z przestrzeni zewnątrzkomórkowej krwi. Można ją rozważyć u chorych z hiperkaliemią oporną na leczenie albo z hiperkaliemią i ostrą niewydolnością nerek."
+  },
+  {
+   "t": "p",
+   "pl": "W ostrej hiperkaliemii stężenie potasu mierzy się często. Ponieważ początek działania insuliny z glukozą i beta-2-mimetyków wynosi od 0,5 do 1 godziny, potas można oznaczyć ponownie **po godzinie od leczenia**. Leki te w rzeczywistości nie obniżają potasu, lecz przesuwają go do komórek, więc **nawrót hiperkaliemii jest spodziewany** i ponowna ocena jest konieczna. Jeśli w tym czasie potas nie zostanie usunięty z ustroju, **w ciągu 2–3 godzin może dojść do wzrostu do jeszcze wyższych wartości**. Ponadto u chorych otrzymujących insulinę z glukozą trzeba kontrolować glikemię ze względu na ryzyko hipoglikemii. Częstość pomiarów potasu i ciśnienia tętniczego oraz konieczność ciągłego monitorowania czynności serca zależą od ciężkości hiperkaliemii i jej objawów, prawdopodobieństwa nawrotu, ogólnego stanu chorego i odpowiedzi na leczenie."
+  },
+  {
+   "t": "h",
+   "pl": "Wnioski"
+  },
+  {
+   "t": "p",
+   "pl": "Ostra hiperkaliemia jest na SOR problemem rozpowszechnionym i potencjalnie śmiertelnym. **U wszystkich chorych ze stężeniem potasu powyżej 6 mmol/l należy wykonać EKG i monitorować parametry życiowe.** Chorych z grupy ryzyka trzeba szybko rozpoznać, wykonać szybkie badania i potwierdzić wynik badaniem biochemicznym, wykluczając pseudohiperkaliemię. **Sole wapnia należy podać natychmiast u wszystkich chorych z hiperkaliemią i zmianami w EKG.** Ponadto należy podjąć działania przesuwające potas do wnętrza komórek (beta-2-mimetyki albo insulina z glukozą) oraz usuwające potas z ustroju. Po leczeniu trzeba kontrolować glikemię pod kątem hipoglikemii, a stężenie potasu w surowicy często oceniać ponownie, by śledzić odpowiedź na leczenie i nawrotowy wzrost stężenia potasu."
+  }
+ ],
+ "keyPoints": [
+  "Hiperkaliemia to potas w osoczu powyżej 5,0 mmol/l. Podział w tej pracy: łagodna 5,0–5,5, umiarkowana 5,5–6,0, ciężka powyżej 6,0 mmol/l. Większość wytycznych nakazuje natychmiastowe leczenie od 6,5 mmol/l, ze zmianami w EKG lub bez.",
+  "Czułość EKG w wykrywaniu hiperkaliemii wynosi tylko 34–43%. Prawidłowy zapis nie wyklucza ciężkiej hiperkaliemii, a z prawidłowego EKG można przejść wprost do migotania komór.",
+  "KDIGO: 12-odprowadzeniowe EKG i monitorowanie przy potasie powyżej 6,0 mmol/l; wapń u wszystkich przy potasie powyżej 6,5 mmol/l, gdy EKG nie jest od razu możliwe.",
+  "Wapń: 10 ml 10% chlorku wapnia = 6,8 mmol, 10 ml 10% glukonianu = 2,3 mmol. Ta sama dawka to 30 ml glukonianu albo 10 ml chlorku. Działa w 3 minuty, utrzymuje się 0,5–1 godziny i NIE obniża potasu.",
+  "Insulina 10 jednostek dożylnie z glukozą: początek poniżej 15 minut, szczyt 25–30 minut, spadek potasu o 0,6–1,2 mmol/l po godzinie. Hipoglikemia występuje u 8,7–75% chorych.",
+  "Empiryczne 50 g glukozy jest korzystniejsze niż 25 g u chorych z ryzykiem hipoglikemii – przejściowa hiperglikemia po 60 minutach wyrównuje się do 240 minut.",
+  "Salbutamol w nebulizacji 10–20 mg: spadek o 0,6 mmol/l w 30 minut po 10 mg, o 1,0 mmol/l po godzinie po 20 mg, działanie około 2 godzin.",
+  "Pseudohiperkaliemia: zaciskanie pięści, długa staza (wzrost o 0,05–0,5 mmol/l), hemoliza, nadpłytkowość, leukocytoza. Ani gazometria, ani badanie przyłóżkowe nie wykrywają hemolizy.",
+  "Zespół BRASH: bradykardia, niewydolność nerek, blokada węzła przedsionkowo-komorowego, wstrząs i hiperkaliemia – typowych zmian hiperkaliemicznych w EKG zwykle nie ma."
+ ],
+ "practice": [
+  "Przy każdej bradykardii u starszego chorego z przewlekłą chorobą nerek sprawdź listę leków – beta-adrenolityk albo bloker kanału wapniowego plus inhibitor konwertazy to gotowy przepis na zespół BRASH.",
+  "Nie czekaj na wynik z laboratorium centralnego: gazometria albo badanie przyłóżkowe dają potas od ręki i pozwalają zacząć leczenie, a wynik potwierdzisz później.",
+  "Pilnuj czasu założenia stazy – sama staza podnosi potas o 0,05–0,5 mmol/l i bywa jedyną przyczyną „hiperkaliemii\".",
+  "Po podaniu insuliny z glukozą zaplanuj kontrolę potasu po godzinie i glikemii – potas wróci, bo nie został usunięty z ustroju, a szczyt nawrotu przypada na 2–3 godziny.",
+  "Jeśli masz tylko glukonian wapnia, pamiętaj, że potrzebujesz trzech ampułek po 10 ml, żeby dać tyle samo wapnia, co z jednej ampułki chlorku.",
+  "Przy zatruciu digoksyną nie bój się wapnia na tyle, by go nie podać – nowsze dane (159 chorych, 23 z wapniem) nie wykazały zagrażających życiu arytmii ani wzrostu śmiertelności.",
+  "Zawsze monitoruj chorego z hiperkaliemią, nawet gdy wyjściowe EKG jest prawidłowe."
+ ],
+ "safety": [
+  "Dożylny wapń nie obniża stężenia potasu – podanie samego wapnia bez leczenia przesuwającego i usuwającego potas to zostawienie chorego bez leczenia po 30–60 minutach.",
+  "Hipoglikemia po insulinie wiąże się z większą śmiertelnością i dłuższym pobytem w szpitalu. Szczególnie narażeni są chorzy bez cukrzycy, z niską glikemią przed leczeniem, z małą masą ciała i z upośledzoną czynnością nerek.",
+  "Polistyrenosulfonian sodu może wywołać poważne powikłania żołądkowo-jelitowe, w tym martwicę jelita.",
+  "Wodorowęglan sodu przy prawidłowym pH nie obniża potasu w istotnym stopniu – nie zastępuje insuliny z glukozą.",
+  "Osłabienie mięśni w hiperkaliemii może postąpić do porażenia wiotkiego; zajęcie mięśni oddechowych grozi hipowentylacją i zatrzymaniem oddechu.",
+  "Chlorek wapnia jest bardziej toksyczny tkankowo niż glukonian – przy wątpliwym dostępie dożylnym grozi martwicą po wynaczynieniu."
+ ],
+ "poland": [
+  "W Polsce na SOR dostępne są zarówno 10-procentowy glukonian wapnia, jak i chlorek wapnia; w praktyce częściej stosuje się glukonian, więc trzeba pamiętać o potrójnej objętości.",
+  "Gazometria z oznaczeniem potasu jest w polskich szpitalnych oddziałach ratunkowych dostępna od ręki i jest najszybszą drogą do rozpoznania.",
+  "Patiromer i cyklokrzemian sodowo-cyrkonowy są w Polsce zarejestrowane, ale stosuje się je w przewlekłej hiperkaliemii; w ostrym stanie na SOR praktycznie nie są używane.",
+  "Polistyrenosulfonian wapnia (Resonium) jest w Polsce dostępny i bywa nadal stosowany, mimo opisywanych powikłań jelitowych.",
+  "Pilna hemodializa wymaga w Polsce kontaktu ze stacją dializ i zwykle przeniesienia chorego – przy hiperkaliemii opornej trzeba ją organizować równolegle z leczeniem farmakologicznym, nie po nim.",
+  "Zespół BRASH nie jest w Polsce rozpoznaniem kodowanym osobno i bywa opisywany po prostu jako „bradykardia polekowa z hiperkaliemią\" – rozpoznanie wymaga świadomego powiązania leków, nerek i potasu."
+ ],
+ "drugs": [
+  "Glukonian wapnia",
+  "Chlorek wapnia",
+  "Insulina ludzka",
+  "Glukoza",
+  "Salbutamol",
+  "Wodorowęglan sodu",
+  "Furosemid",
+  "Patiromer",
+  "Cyklokrzemian sodowo-cyrkonowy",
+  "Digoksyna"
+ ],
+ "quiz": [
+  {
+   "q": "Mężczyzna 71 lat, dializowany, przywieziony na SOR z osłabieniem i parestezjami. Tętno 44/min, ciśnienie 90/55 mmHg. W EKG szerokie zespoły QRS i brak załamków P. Gazometria: potas 7,4 mmol/l. Co podajesz w pierwszej kolejności?",
+   "options": [
+    "Insulinę 10 jednostek dożylnie z 50 g glukozy",
+    "Salbutamol 20 mg w nebulizacji",
+    "Chlorek wapnia 10% – 10 ml dożylnie w ciągu 2–5 minut",
+    "Wodorowęglan sodu 8,4% dożylnie"
+   ],
+   "correct": 2,
+   "explain": "Przy zmianach w EKG związanych z hiperkaliemią wapń podaje się natychmiast i jako pierwszy – stabilizuje błony i działa w ciągu 3 minut. Europejska Rada Resuscytacji zaleca 10 ml 10-procentowego chlorku wapnia w ciągu 2–5 minut. Insulina z glukozą i salbutamol są kolejnym krokiem, bo działają dopiero po kilkunastu minutach."
+  },
+  {
+   "q": "Ile wapnia zawiera 10 ml 10-procentowego glukonianu wapnia, a ile 10 ml 10-procentowego chlorku wapnia?",
+   "options": [
+    "2,3 mmol w glukonianie i 6,8 mmol w chlorku",
+    "6,8 mmol w glukonianie i 2,3 mmol w chlorku",
+    "4,5 mmol w glukonianie i 4,5 mmol w chlorku",
+    "1,1 mmol w glukonianie i 3,4 mmol w chlorku"
+   ],
+   "correct": 0,
+   "explain": "Chlorek wapnia zawiera około trzy razy więcej wapnia niż glukonian: 6,8 mmol wobec 2,3 mmol w 10 ml roztworu 10-procentowego. Aby podać tę samą dawkę wapnia, potrzeba 30 ml glukonianu albo 10 ml chlorku."
+  },
+  {
+   "q": "O ile insulina podana dożylnie w dawce 10 jednostek obniża stężenie potasu i w jakim czasie?",
+   "options": [
+    "O 2,0–2,5 mmol/l po 4 godzinach, z początkiem działania po godzinie",
+    "O 0,6–1,2 mmol/l po godzinie, z początkiem działania poniżej 15 minut",
+    "O 0,1–0,3 mmol/l po 30 minutach, z początkiem działania po 20 minutach",
+    "O 1,5–2,0 mmol/l po 2 godzinach, z początkiem działania po 30 minutach"
+   ],
+   "correct": 1,
+   "explain": "Insulina obniża stężenie potasu o 0,6–1,2 mmol/l po godzinie; początek działania następuje poniżej 15 minut (zwykle po 5–10), a szczyt po 25–30 minutach. Potas trzeba oznaczyć ponownie po godzinie, bo lek tylko przesuwa go do komórek."
+  },
+  {
+   "q": "Kobieta 58 lat z cukrzycą zgłasza się z osłabieniem. Potas z laboratorium 6,9 mmol/l. EKG całkowicie prawidłowe, chora stabilna, bez bradykardii. Co robisz?",
+   "options": [
+    "Odstępujesz od leczenia i powtarzasz oznaczenie potasu za 4 godziny, bo EKG jest prawidłowe",
+    "Podajesz tylko diuretyk pętlowy i kierujesz na oddział nefrologiczny",
+    "Monitorujesz chorą i leczysz: wapń jest uzasadniony, bo potas przekracza 6,5 mmol/l",
+    "Zlecasz pilną hemodializę jako jedyne skuteczne postępowanie"
+   ],
+   "correct": 2,
+   "explain": "Czułość EKG wynosi tylko 34–43%, więc prawidłowy zapis nie wyklucza zagrożenia. KDIGO zaleca podanie wapnia przy potasie powyżej 6,5 mmol/l, a każdy chory z hiperkaliemią powinien być monitorowany, nawet przy prawidłowym wyjściowym EKG. Dializa jest zarezerwowana dla hiperkaliemii opornej albo z ostrym uszkodzeniem nerek."
+  },
+  {
+   "q": "Co oznacza skrót BRASH w kontekście bradykardii z hiperkaliemią?",
+   "options": [
+    "Bradykardia, niewydolność nerek, blokada węzła przedsionkowo-komorowego, wstrząs, hiperkaliemia",
+    "Bradykardia, zaburzenia rytmu, wstrząs, niewydolność serca, hipotensja",
+    "Bradykardia, kwasica oddechowa, wstrząs, niewydolność serca, hipoksja",
+    "Bradykardia, niewydolność nerek, kwasica, wstrząs, hipokalcemia"
+   ],
+   "correct": 0,
+   "explain": "BRASH to bradykardia, niewydolność nerek (renal insufficiency), blokada węzła przedsionkowo-komorowego (AV nodal blockade), wstrząs (shock) i hiperkaliemia. Powstaje z błędnego koła między lekami blokującymi węzeł, hiperkaliemią i niewydolnością nerek; typowych zmian hiperkaliemicznych w EKG zwykle tu nie ma."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Hiperkaliemia – definicja i podział (wg tej pracy)",
+   "back": "Potas w osoczu powyżej 5,0 mmol/l. Łagodna 5,0–5,5; umiarkowana 5,5–6,0; ciężka powyżej 6,0 mmol/l. Większość wytycznych zaleca natychmiastowe leczenie od 6,5 mmol/l, niezależnie od EKG."
+  },
+  {
+   "front": "Trzy strategie leczenia hiperkaliemii",
+   "back": "1) Stabilizacja błon – wapń. 2) Przesunięcie potasu do komórek – glukoza z insuliną, beta-2-mimetyk, wodorowęglan (tylko przy kwasicy). 3) Usunięcie z ustroju – diuretyk pętlowy, lek wiążący potas, dializa."
+  },
+  {
+   "front": "Wapń w hiperkaliemii – dawki i czas działania",
+   "back": "10 ml 10% chlorku wapnia = 6,8 mmol; 10 ml 10% glukonianu = 2,3 mmol (ta sama dawka to 30 ml glukonianu). Działa w 3 minuty, powtórz po 5–10 minutach przy braku efektu, utrzymuje się tylko 0,5–1 godziny. NIE obniża stężenia potasu."
+  },
+  {
+   "front": "Insulina z glukozą w hiperkaliemii",
+   "back": "10 jednostek insuliny krótkodziałającej dożylnie plus 50 g glukozy. Początek poniżej 15 minut (zwykle 5–10), szczyt 25–30 minut, spadek potasu 0,6–1,2 mmol/l po godzinie. Hipoglikemia u 8,7–75% chorych – kontroluj glikemię."
+  },
+  {
+   "front": "Salbutamol w hiperkaliemii",
+   "back": "Nebulizacja 10–20 mg. Po 10 mg spadek potasu o 0,6 mmol/l w 30 minut; po 20 mg o 1,0 mmol/l po godzinie. Działanie utrzymuje się około 2 godzin."
+  },
+  {
+   "front": "Czułość EKG w hiperkaliemii",
+   "back": "Tylko 34–43%. Ciężka hiperkaliemia może przebiegać z prawidłowym zapisem, a z prawidłowego EKG można przejść wprost do migotania komór. Zmiany są rozleglejsze przy szybkim narastaniu potasu. KDIGO: EKG i monitorowanie od 6,0 mmol/l."
+  },
+  {
+   "front": "Pseudohiperkaliemia – kiedy podejrzewać",
+   "back": "Brak czynników ryzyka i brak zmian w EKG przy wysokim potasie. Przyczyny: zaciskanie pięści, długo założona staza (wzrost o 0,05–0,5 mmol/l), hemoliza przy nakłuciu, nadpłytkowość, leukocytoza, transport próbki. Gazometria i badanie przyłóżkowe NIE wykrywają hemolizy."
+  },
+  {
+   "front": "Zespół BRASH",
+   "back": "Bradykardia, niewydolność nerek, blokada węzła przedsionkowo-komorowego, wstrząs, hiperkaliemia. Błędne koło: leki blokujące węzeł + niewydolność nerek. Typowych zmian hiperkaliemicznych w EKG zwykle nie ma – rozpoznanie wymaga przejrzenia listy leków."
+  },
+  {
+   "front": "Dlaczego potas trzeba oznaczyć ponownie po godzinie",
+   "back": "Insulina z glukozą i beta-2-mimetyki tylko przesuwają potas do komórek, nie usuwają go z ustroju. Nawrót jest spodziewany, a bez usunięcia potasu w ciągu 2–3 godzin stężenie może wzrosnąć do jeszcze wyższych wartości."
+  }
+ ]
+}

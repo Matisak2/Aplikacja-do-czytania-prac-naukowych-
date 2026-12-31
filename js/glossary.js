@@ -4,7 +4,7 @@
 
 /* 🔀 skróty o kilku znaczeniach: wyjaśnienie w GLOSS wymienia wszystkie, a artykuł może doprecyzować swoje w polu `gloss`.
    Tylko dla nich robot dopuszcza, by artykuły opisywały ten sam skrót inaczej. */
-export const AMBIG = ['AA', 'AAS', 'ACC', 'AF', 'ASA', 'GAS', 'GBS', 'ICA', 'NCS', 'PAS'];
+export const AMBIG = ['AA', 'AAS', 'ACC', 'ACS', 'AF', 'ASA', 'GAS', 'GBS', 'ICA', 'NCS', 'PAS'];
 
 export const GLOSS = {
   /* badania i obrazowanie */
@@ -462,6 +462,43 @@ export const GLOSS = {
   'znieczulenie nasiękowe': 'Ostrzyknięcie okolicy rany środkiem miejscowym – wstrzykiwanie od strony rany i powoli boli mniej.',
   'blokada nerwów palca': 'Znieczulenie palca z dwóch wkłuć po bokach jego podstawy (blok Obersta) – znieczula cały palec bez obrzęku w polu zabiegu.',
   'profilaktyka przeciwtężcowa': 'Ocena szczepień i podanie szczepionki, a przy ranie ryzykownej także antytoksyny – przy każdej ranie zanieczyszczonej.',
+
+  /* ropne zapalenie apokrynowe – skale i leczenie */
+  'IHS4': 'Międzynarodowa skala ciężkości ropnego zapalenia apokrynowego (ang. International Hidradenitis Suppurativa Severity Score System): guzki ×1, ropnie ×2, przetoki ×4; 3 lub mniej = łagodne, 4–10 = umiarkowane, 11 i więcej = ciężkie. IHS4-55 to zmniejszenie punktacji o 55%.',
+  'HiSCR': 'Kliniczna odpowiedź w ropnym zapaleniu apokrynowym (ang. Hidradenitis Suppurativa Clinical Response) – zmniejszenie liczby ropni i guzków zapalnych o co najmniej 50% bez przyrostu ropni i przetok. HiSCR-75 i HiSCR-90 to progi 75% i 90%.',
+  'HiSQoL': 'Kwestionariusz jakości życia swoisty dla ropnego zapalenia apokrynowego (ang. Hidradenitis Suppurativa Quality of Life).',
+  'HASI-R': 'Zmieniony wskaźnik ciężkości ropnego zapalenia apokrynowego (ang. Hidradenitis Suppurativa Area and Severity Index – Revised).',
+  'DLQI': 'Wskaźnik wpływu choroby skóry na jakość życia (ang. Dermatology Life Quality Index) – 10 pytań, 0–30 punktów.',
+  'IBD': 'Nieswoiste zapalenia jelit (ang. inflammatory bowel disease) – choroba Leśniowskiego-Crohna i wrzodziejące zapalenie jelita grubego.',
+  'RSTL': 'Linie napięcia spoczynkowego skóry (ang. relaxed skin tension lines) – cięcie wzdłuż nich daje najwęższą bliznę.',
+  'TGF-β': 'Transformujący czynnik wzrostu beta – cytokina pobudzająca fibroblasty do produkcji kolagenu; kluczowa w powstawaniu bliznowców.',
+  /* pediatria: zapalenie oskrzelików */
+  'ABSS': 'Skala ciężkości zapalenia oskrzelików (ang. Acute Bronchiolitis Severity Score) – ocenia częstość oddechów, świsty, wciąganie i saturację.',
+  'RDAI': 'Skala oceny niewydolności oddechowej u dzieci (ang. Respiratory Distress Assessment Instrument) – świsty i wciąganie międzyżebrzy.',
+  'CPAP': 'Stałe dodatnie ciśnienie w drogach oddechowych (ang. continuous positive airway pressure) – wspomaganie oddechu bez intubacji.',
+  'HFNC': 'Wysokoprzepływowa tlenoterapia donosowa (ang. high-flow nasal cannula).',
+  'HFCWC': 'Oscylacje ściany klatki piersiowej o wysokiej częstotliwości (ang. high-frequency chest wall compression) – kamizelka fizjoterapeutyczna.',
+  'PICU': 'Oddział intensywnej terapii dziecięcej (ang. paediatric intensive care unit).',
+  'AGREE II': 'Narzędzie oceny jakości wytycznych (ang. Appraisal of Guidelines for Research and Evaluation II) – 6 domen, m.in. rzetelność opracowania i możliwość zastosowania.',
+  'AMSTAR-2': 'Narzędzie oceny jakości przeglądów systematycznych (ang. A MeaSurement Tool to Assess systematic Reviews).',
+  'AIFA': 'Włoska Agencja Leków (wł. Agenzia Italiana del Farmaco) – odpowiednik polskiego URPL.',
+  'ABG': 'Gazometria krwi tętniczej (ang. arterial blood gas).',
+  /* chirurgia doraźna: przepuklina i wrzód trawienny */
+  'TEP': 'Całkowicie zewnątrzotrzewnowa plastyka przepukliny pachwinowej (ang. totally extraperitoneal) – technika laparoskopowa bez wchodzenia do jamy otrzewnej.',
+  'TAPP': 'Przezotrzewnowa przedotrzewnowa plastyka przepukliny pachwinowej (ang. transabdominal preperitoneal) – technika laparoskopowa przez jamę otrzewnej.',
+  'SIRS': 'Zespół uogólnionej odpowiedzi zapalnej (ang. systemic inflammatory response syndrome) – gorączka lub hipotermia, tachykardia, przyspieszony oddech i nieprawidłowa liczba leukocytów.',
+  'CPK': 'Kinaza kreatynowa – enzym mięśniowy; wzrost świadczy o martwicy mięśni (także ściany jelita).',
+  'ACS': 'Skrót wieloznaczny: 1) ostry zespół wieńcowy (ang. acute coronary syndrome); 2) zespół ciasnoty wewnątrzbrzusznej (ang. abdominal compartment syndrome); 3) Amerykańskie Kolegium Chirurgów (ang. American College of Surgeons). O znaczeniu rozstrzyga kontekst artykułu.',
+  'ACS-NSQIP': 'Krajowy program poprawy jakości w chirurgii Amerykańskiego Kolegium Chirurgów (ang. National Surgical Quality Improvement Program) – duża baza wyników operacji.',
+  'PULP': 'Skala rokownicza w perforowanym wrzodzie trawiennym (ang. Peptic Ulcer Perforation score) – wiek, choroby współistniejące, wstrząs, opóźnienie operacji, kreatynina.',
+  'ATLS': 'Zaawansowane zabiegi ratunkowe w urazach (ang. Advanced Trauma Life Support) – schemat postępowania Amerykańskiego Kolegium Chirurgów.',
+  'ABCDE': 'Schemat oceny chorego: drogi oddechowe, oddychanie, krążenie, zaburzenia świadomości i leki, ekspozycja (ang. airway, breathing, circulation, disability, exposure).',
+  'ESBL': 'Beta-laktamazy o rozszerzonym spektrum (ang. extended-spectrum beta-lactamases) – enzymy bakteryjne rozkładające cefalosporyny.',
+  'VRE': 'Enterokoki oporne na wankomycynę (ang. vancomycin-resistant enterococci).',
+  'UBT': 'Test oddechowy z mocznikiem (ang. urea breath test) – nieinwazyjne badanie w kierunku _Helicobacter pylori_.',
+  /* hiperkaliemia */
+  'BRASH': 'Zespół BRASH: bradykardia, niewydolność nerek, blokada węzła przedsionkowo-komorowego, wstrząs i hiperkaliemia (ang. bradycardia, renal failure, AV blockade, shock, hyperkalemia) – błędne koło, w którym hiperkaliemia nasila działanie leków zwalniających rytm.',
+  'QRS': 'Zespół QRS w EKG – odpowiada depolaryzacji komór; poszerzenie powyżej 120 ms w hiperkaliemii zapowiada zatrzymanie krążenia.',
 };
 
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');

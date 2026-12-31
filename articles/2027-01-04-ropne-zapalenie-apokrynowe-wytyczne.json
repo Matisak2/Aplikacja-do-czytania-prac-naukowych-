@@ -1,0 +1,872 @@
+{
+ "id": "2027-01-04-ropne-zapalenie-apokrynowe-wytyczne",
+ "date": "2027-01-04",
+ "kind": "nowosci",
+ "domain": "malachirurgia",
+ "level": "sredni",
+ "lek": false,
+ "minutes": 25,
+ "title": "Ropne zapalenie apokrynowych gruczołów potowych – wytyczne australijskie 2025",
+ "titleOrig": "Australasian hidradenitis suppurativa management guidelines",
+ "why": "HS to choroba, którą na dyżurze widuje się jako „kolejny ropień pachy\" – i właśnie dlatego bywa latami leczona samymi nacięciami. Te wytyczne mówią wprost, że kolejna monoterapia antybiotykiem albo sama chirurgia to droga donikąd, i pokazują, jak rozpoznać chorobę, ocenić ją zmodyfikowaną skalą Hurleya i IHS4 oraz kiedy nacinać, kiedy odsklepiać, a kiedy posłać chorego po leczenie biologiczne.",
+ "scope": {
+  "full": true,
+  "text": "Pełne tłumaczenie całej pracy wraz z trzema tabelami zaleceń; pominięto tylko bibliografię, podziękowania, deklaracje konfliktu interesów i materiały uzupełniające (Data S1, rycina S1 z diagramem PRISMA). Żadnej ryciny oryginału nie przedrukowano: dwie ryciny narysowano od zera po polsku, a treść pozostałych dwóch (algorytm leczenia zachowawczego i algorytm postępowania w ciąży) jest w całości opisana w tekście."
+ },
+ "readerNotes": [
+  "To konsensus ekspercki metodą Delphi, nie badanie z randomizacją. Siła zaleceń w tabeli 3 jest w większości pozycji „C\" przy poziomie dowodów III–IV, czyli opiera się na opinii i seriach przypadków – autorzy sami piszą, że baza dowodowa w HS jest słaba.",
+  "Wytyczne powstały dla Australii i Nowej Zelandii. Kody procedur (31245, 30099) i zasady refundacji dotyczą tamtejszego systemu PBS, nie NFZ. Dawki leków podano za oryginałem – w Polsce wiążąca jest charakterystyka produktu leczniczego i opis programu lekowego.",
+  "W oryginale są literówki w nazwach genów: zapisano „PTSPIP1, MFEV\", a chodzi o PSTPIP1 i MEFV (geny zespołów autozapalnych). W tłumaczeniu podano nazwy poprawne.",
+  "Tytuły tabel i podpisy rycin w oryginale zawierają kilka literówek (między innymi „MANGAEMENT\", „HIDRADENTIIS\", „crtieria\", „Hurley Sage\" zamiast „Hurley Stage\"). Nie wpływają na treść zaleceń.",
+  "Tabela 1 w oryginale ma zlepione kolumny przy zmodyfikowanej skali Hurleya – wartości trzeba odczytywać kolumnami. W tłumaczeniu rozpisano je zdaniem, żeby nie zgubić przypisania liczb do stopni.",
+  "Pierwszy autor jest redaktorem naczelnym czasopisma, w którym pracę opublikowano, i został wyłączony z decyzji redakcyjnych – autorzy to deklarują. Lista konfliktów interesów z firmami produkującymi omawiane leki biologiczne jest długa.",
+  "Liczba osób do przebadania przy lęku wynosi 2169 – to pokazuje, że „badać przesiewowo wszystkich\" nie zawsze ma sens, i autorzy sami zgłaszają tu wątpliwość."
+ ],
+ "source": {
+  "authors": "Frew JW, Smith A, Fernandez Penas P, Ellis E, Foley P, Rubel D, McMeniman E, Marshman G, Saunders H, Veysey E, Nicolopolous J, Spelman L, Gebauer K",
+  "journal": "Australasian Journal of Dermatology",
+  "year": 2025,
+  "doi": "10.1111/ajd.14388",
+  "pmid": "39578415",
+  "pmcid": "PMC11898165",
+  "citation": "Frew JW, Smith A, Fernandez Penas P i wsp. Australasian hidradenitis suppurativa management guidelines. Australas J Dermatol. 2025;66(2):75–89. doi:10.1111/ajd.14388"
+ },
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Tłumaczenie na język polski całego tekstu wraz z tabelami 1–3; dodano śródtytuły, dwie własne ryciny po polsku, dwie listy „krok po kroku\", komentarz „Czytaj krytycznie\", rubrykę o realiach w Polsce, quiz i fiszki. Pominięto bibliografię, deklaracje autorów i materiały uzupełniające. Liczby, dawki i poziomy dowodów bez zmian."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Streszczenie pracy"
+  },
+  {
+   "t": "p",
+   "pl": "Ropne zapalenie apokrynowych gruczołów potowych to uciążliwa zapalna choroba skóry o istotnym wpływie na jakość życia. Niniejsze wytyczne postępowania opracowano, by ukierunkować właściwe postępowanie kliniczne w warunkach australijskich. Podstawą wytycznych konsensusu był przegląd systematyczny. W opracowanie wytycznych i algorytmów leczenia zaangażowano 13 ekspertów klinicznych pracujących zmodyfikowaną metodą Delphi. Ogólne strategie postępowania obejmują właściwą ocenę ciężkości choroby i chorób współistniejących, leczenie wielomodalne z użyciem metod ogólnych i miejscowych oraz oparte na dowodach wchodzenie na wyższe szczeble drabiny terapeutycznej w razie niedostatecznej odpowiedzi. Odradza się kolejnych monoterapii antybiotykami lub leczenia jednym lekiem, a mocno podkreśla się agresywne leczenie postaci umiarkowanej i ciężkiej, aby wykorzystać okno możliwości. Omówiono także szczególne kwestie przy chorobach współistniejących oraz w ciąży i podczas karmienia piersią. Ogólnie rzecz biorąc, złożony charakter HS wymaga złożonej i wielomodalnej odpowiedzi terapeutycznej – leczenia zachowawczego, zabiegowego i chirurgicznego – aby uzyskać najlepsze wyniki u chorych."
+  },
+  {
+   "t": "h",
+   "pl": "Dlaczego akurat ta praca"
+  },
+  {
+   "t": "p",
+   "pl": "Ropne zapalenie apokrynowych gruczołów potowych (HS, _hidradenitis suppurativa_) to przewlekła zapalna choroba skóry z bolesnymi, ropiejącymi guzkami, ropniami i tunelami, umiejscowionymi głównie w okolicach zgięciowych, o ogromnym wpływie na jakość życia. Dotychczasowe wytyczne skupiały się na antybiotykach ogólnych i na monoterapii chirurgicznej, a leczenie biologiczne rezerwowały wyłącznie dla ciężkiej, opornej postaci choroby. Od 2018 roku w badaniach III fazy z randomizacją potwierdzono skuteczność szeregu nowych leków, co dało szeroki wybór możliwości. Uznano również, że wczesne wdrożenie leczenia biologicznego w postaci umiarkowanej może zapobiec przejściu w ciężką, kalectwo powodującą chorobę. Leczenie wielomodalne, łączące postępowanie zachowawcze z chirurgicznym, zapewnia lepszą kontrolę choroby i wymusiło przebudowę zaleceń. Dlatego przeprowadzono zaktualizowany proces konsensusu metodą Delphi, by opracować aktualne, praktyczne wytyczne postępowania w HS w Australii i Nowej Zelandii."
+  },
+  {
+   "t": "p",
+   "pl": "Patogenezę napędzają rozregulowana odporność wrodzona, autozapalenie i zmiany losu komórek macierzystych nabłonka w jednostce włosowo-łojowej. Czynniki genetyczne odpowiadają za **nawet 70%** przyczyny HS. Należą do nich polimorfizmy związane z losem komórek macierzystych nabłonka (SOX9) i z rozregulowaniem odporności wrodzonej (KLF5, INAVA), a rzadko jednogenowe powiązania z kompleksem γ-sekretazy i towarzyszącymi zespołami autozapalnymi (PSTPIP1, MEFV). HS silnie wiąże się z rozregulowaniem hormonalnym w takich stanach, jak zespół policystycznych jajników (PCOS), insulinooporność, a także z innymi chorobami zapalnymi, jak nieswoiste zapalenia jelit (IBD) i spondyloartropatia."
+  },
+  {
+   "t": "h",
+   "pl": "Jak powstały te wytyczne"
+  },
+  {
+   "t": "p",
+   "pl": "Do udziału w pracach nad konsensusem zaproszono **13 ekspertów klinicznych** z doświadczeniem klinicznym i badawczym w HS; wszyscy zaproszeni zgodzili się wziąć udział. Przygotowaniem było wykonanie zarejestrowanego prospektywnie przeglądu systematycznego piśmiennictwa dotyczącego rozpoznawania, oceny, leczenia i badań przesiewowych w kierunku chorób współistniejących u chorych na HS (rejestracja INPLASY202430041). Wyniki tego przeglądu przedstawiono ekspertom jako zestaw stwierdzeń, nad którymi pracowano zmodyfikowaną metodą Delphi. Odpowiedzi obejmowały „zgadzam się\", „nie zgadzam się\" oraz komentarze w polu tekstowym z propozycjami zmian. Konsensus zdefiniowano jako zgodę (albo niezgodę) **co najmniej 70%** klinicystów. Wszystkie propozycje z pól tekstowych poddano analizie tematycznej i uwzględniono w zmianach do kolejnych rund. Rundy prowadzono do osiągnięcia konsensusu we wszystkich punktach. Analizę statystyczną przeprowadzono współczynnikiem κ Fleissa, a stabilność konsensusu zdefiniowano jako **mniej niż 15%** różnicy w stopniu zgodności między rundami."
+  },
+  {
+   "t": "p",
+   "pl": "Do rund konsensusu użyto **99 stwierdzeń**. Wszystkie dane z piśmiennictwa oceniono pod względem poziomu dowodów według kryteriów GRADE. Do osiągnięcia konsensusu we wszystkich punktach potrzebne były **trzy rundy**. W pierwszej rundzie Delphi odpowiedziało 100% ekspertów, w drugiej 11 z 13 (84,6%), w trzeciej 10 z 13 (77%). Zgodność rosła od rundy 1. do 3.: konsensus osiągnęło 94,8% stwierdzeń (92 z 99) w rundzie 1., 96,9% (96 z 99) w rundzie 2. i 100% (99 z 99) w rundzie 3. Stabilność konsensusu uzyskano we wszystkich trzech rundach, a rzetelność międzysędziowska rosła od umiarkowanie słabej (κ Fleissa = 0,339), przez umiarkowaną (κ = 0,511), do znacznej (κ = 0,741) z każdą kolejną rundą. Ostateczne wytyczne konsensusu zatwierdzili wszyscy uczestnicy."
+  },
+  {
+   "t": "h",
+   "pl": "Rozpoznanie i ocena kliniczna"
+  },
+  {
+   "t": "p",
+   "pl": "**HS rozpoznaje się na podstawie zmodyfikowanych kryteriów z Dessau. Ocenę kliniczną prowadzi się za pomocą zmodyfikowanej skali Hurleya albo IHS4.**"
+  },
+  {
+   "t": "p",
+   "pl": "Rozpoznanie HS opiera się na zmodyfikowanych kryteriach z Dessau. Definiuje się je jako obecność typowych wykwitów (guzki, ropnie, tunele, pseudozaskórniki) w typowych okolicach (pachy, pachwiny, okolica podsutkowa, pośladki), przy zajęciu **2 odrębnych okolic w ciągu 6 miesięcy**."
+  },
+  {
+   "t": "figure",
+   "svg": "<svg viewBox=\"0 0 400 300\" role=\"img\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"\n stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"inherit\" xmlns=\"http://www.w3.org/2000/svg\">\n <circle cx=\"120\" cy=\"34\" r=\"18\"/>\n <path d=\"M120 52 V70 M78 86 L120 70 L162 86\"/>\n <path d=\"M78 86 L70 150 M162 86 L170 150\"/>\n <path d=\"M86 92 V190 H154 V92\"/>\n <path d=\"M96 190 L92 270 M144 190 L148 270\"/>\n <circle cx=\"88\" cy=\"96\" r=\"5\" stroke-dasharray=\"0\"/>\n <circle cx=\"152\" cy=\"96\" r=\"5\"/>\n <circle cx=\"104\" cy=\"150\" r=\"5\"/>\n <circle cx=\"136\" cy=\"150\" r=\"5\"/>\n <circle cx=\"100\" cy=\"196\" r=\"5\"/>\n <circle cx=\"140\" cy=\"196\" r=\"5\"/>\n <text x=\"196\" y=\"100\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">pachy</text>\n <text x=\"196\" y=\"154\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">pod piersiami</text>\n <text x=\"196\" y=\"200\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">pachwiny, pośladki,</text>\n <text x=\"196\" y=\"214\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\">krocze, okolica odbytu</text>\n <path d=\"M160 98 H192 M142 152 H192 M146 198 H192\"/>\n <text x=\"20\" y=\"250\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\" stroke=\"none\">Wykwity typowe:</text>\n <text x=\"20\" y=\"266\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" opacity=\"0.85\">guzki zapalne, ropnie, tunele</text>\n <text x=\"20\" y=\"280\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" opacity=\"0.85\">(przetoki), pseudozaskórniki,</text>\n <text x=\"20\" y=\"294\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" opacity=\"0.85\">blizny – w 2 okolicach w ciągu 6 mies.</text>\n</svg>",
+   "alt": "Schemat sylwetki z zaznaczonymi typowymi okolicami zajętymi w HS: pachy, okolica podsutkowa, pachwiny, pośladki, krocze i okolica odbytu. Obok wypisane typowe wykwity: guzki zapalne, ropnie, tunele, pseudozaskórniki i blizny, przy zajęciu dwóch okolic w ciągu sześciu miesięcy.",
+   "cap": "Zmodyfikowane kryteria z Dessau w jednym obrazku: typowe wykwity w typowych okolicach, dwie okolice w ciągu pół roku.",
+   "credit": "Schemat własny, narysowany na podstawie opisu kryteriów w omawianej pracy."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 1. Podsumowanie zaleceń dotyczących rozpoznania, oceny klinicznej i oceny wyniku leczenia w ropnym zapaleniu apokrynowych gruczołów potowych.",
+   "head": [
+    "Narzędzie",
+    "Opis",
+    "Zalecenie"
+   ],
+   "rows": [
+    [
+     "Zmodyfikowane kryteria z Dessau",
+     "Typowa morfologia (guzki, ropnie, przetoki, blizny); charakterystyczne umiejscowienie zmian (okolice wyprzeniowe, pachy, fałdy podsutkowe, pachwiny, pośladki, okolica okołoodbytnicza i krocze); nawrotowy, przewlekły przebieg",
+     "Zalecane"
+    ],
+    [
+     "Skala Hurleya",
+     "Stopień I – ropnie (pojedyncze lub mnogie), bez tuneli i bliznowacenia; stopień II – nawracające ropnie z tunelami i bliznami, zmiany pojedyncze lub mnogie, oddzielone od siebie; stopień III – zajęcie rozlane lub niemal rozlane albo mnogie połączone ze sobą przetoki i ropnie w obrębie całej okolicy",
+     "Już nie jest zalecana"
+    ],
+    [
+     "Liczba AN",
+     "Ropnie + guzki",
+     "Już nie jest zalecana"
+    ],
+    [
+     "Zmodyfikowana skala Hurleya",
+     "Stopnie 1A, 1B, 1C: odpowiednio 0–2 okolice ciała, ponad 2 okolice i ponad 2 okolice; mniej niż 5, co najmniej 5 i ponad 5 ropni/guzków; w żadnym z nich nie ma tuneli. Stopnie 2A, 2B, 2C i 3: poniżej 1% powierzchni ciała w 2A–2C i powyżej 1% w stopniu 3; brak czynnego zapalenia w 2A, zapalenie w mniej niż 2 okolicach w 2B, zapalenie w ponad 2 okolicach w 2C; we wszystkich obecne tunele; zmiany utrwalone albo wędrujące",
+     "Zalecana"
+    ],
+    [
+     "IHS4",
+     "(liczba guzków × 1) + (liczba ropni × 2) + (liczba tuneli × 4)",
+     "Zalecany"
+    ],
+    [
+     "HiSCR-50",
+     "Zmniejszenie liczby AN o 50% bez wzrostu liczby ropni ani sączących tuneli",
+     "Niezalecany"
+    ],
+    [
+     "HiSCR-75",
+     "Zmniejszenie liczby AN o 75% bez wzrostu liczby ropni ani sączących tuneli",
+     "Zalecany"
+    ],
+    [
+     "HiSCR-90",
+     "Zmniejszenie liczby AN o 90% bez wzrostu liczby ropni ani sączących tuneli",
+     "Zalecany"
+    ],
+    [
+     "IHS4-55",
+     "Zmniejszenie wyniku IHS4 o 55%",
+     "Zalecany"
+    ],
+    [
+     "Zmiana liczby AN",
+     "Bezwzględna lub procentowa zmiana liczby ropni i guzków względem wartości wyjściowej",
+     "Niezalecana"
+    ],
+    [
+     "Zmiana liczby dT",
+     "Bezwzględna lub procentowa zmiana liczby sączących tuneli",
+     "Niezalecana"
+    ],
+    [
+     "Skala Sartoriusa",
+     "Zajęta okolica (3 punkty); guzek (2 punkty), tunel (4 punkty), blizna (1 punkt); największa odległość między zmianami (0–8 punktów); obecność zdrowej skóry w każdej okolicy (0–6 punktów)",
+     "Niezalecana"
+    ],
+    [
+     "Zmiana stopnia Hurleya (ogólna lub w okolicy)",
+     "Nie jest wskaźnikiem dynamicznym",
+     "Niezalecana"
+    ],
+    [
+     "HASI-R",
+     "Ocena nasilenia rumienia, nacieczenia, tuneli i zajętej powierzchni",
+     "Niezalecany"
+    ]
+   ],
+   "note": "AN – ropnie i guzki (ang. _abscess and nodule_); dT – sączące tunele (ang. _draining tunnels_); HiSCR – kliniczna odpowiedź w HS; IHS4 – Międzynarodowy System Oceny Ciężkości HS; HASI-R – zmieniony wskaźnik ciężkości HS."
+  },
+  {
+   "t": "p",
+   "pl": "Nie ma obecnie histologicznych ani serologicznych biomarkerów rozpoznawczych, które odróżniałyby HS od innych chorób. Zaproponowano wiele potencjalnych markerów, ale żadnego nie zwalidowano w sposób pozwalający na powszechne zastosowanie kliniczne. Rozpoznając HS, trzeba brać pod uwagę inne stany o podobnym obrazie, w tym gruźlicę skóry, ziarniniaka pachwinowego (_donovanosis_) i zapalenie mieszków włosowych."
+  },
+  {
+   "t": "p",
+   "pl": "Ciężkość i aktywność HS ocenia się różnymi miarami. Zalecane oceny ciężkości to zmodyfikowana skala Hurleya i Międzynarodowy System Oceny Ciężkości HS (IHS4). Miary stosowane dawniej, jak pierwotna skala Hurleya i skala Sartoriusa, nie są już zalecane do rutynowego użytku klinicznego. Zmodyfikowany stopień Hurleya daje dokładniejszy obraz ciężkości choroby i uwzględnia obecność lub brak tuneli wyścielonych nabłonkiem, które mają znaczenie zarówno molekularne, jak i kliniczne dla odpowiedzi na leczenie."
+  },
+  {
+   "t": "p",
+   "pl": "Miary wyniku do oceny odpowiedzi klinicznej obejmują kliniczną odpowiedź w HS (HiSCR) na poziomie 50, 75 i 90 oraz IHS4-55. Preferowane są HiSCR-75 i HiSCR-90, ponieważ odsetek odpowiedzi na placebo jest przy nich względnie niższy – przy HiSCR-50 jest on z natury wysoki. Zmiany stopnia Hurleya nie są zwalidowane jako zmienne wynikowe odpowiedzi i nie są zalecane. Proponowane ramy czasowe oceny odpowiedzi klinicznej opierają się na opinii ekspertów. Pierwszorzędowe punkty końcowe w badaniach klinicznych wyznacza się w **12. tygodniu**, ale wytyczne zalecają leczenie przez **nawet 24 tygodnie**, zanim odstawi się lek z powodu braku odpowiedzi."
+  },
+  {
+   "t": "p",
+   "pl": "Wyniki dotyczące jakości życia są bardzo ważne, biorąc pod uwagę ogromne obciążenie chorobą w HS. Zwalidowane narzędzia to DLQI i kwestionariusz HiSQoL."
+  },
+  {
+   "t": "h",
+   "pl": "Ogólna strategia leczenia"
+  },
+  {
+   "t": "p",
+   "pl": "**Nadrzędne cele postępowania powinny obejmować leczenie skojarzone – zachowawcze i chirurgiczne – wraz z odpowiednim leczeniem zapalnych chorób współistniejących i leczeniem bólu.**"
+  },
+  {
+   "t": "figure",
+   "svg": "<svg viewBox=\"0 0 400 250\" role=\"img\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"\n stroke-linecap=\"round\" stroke-linejoin=\"round\" font-family=\"inherit\" xmlns=\"http://www.w3.org/2000/svg\">\n <rect x=\"60\" y=\"8\" width=\"280\" height=\"30\" rx=\"8\"/>\n <text x=\"200\" y=\"28\" font-size=\"12\" font-weight=\"600\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\">Opanowanie choroby</text>\n <path d=\"M90 38 V60 M170 38 V60 M230 38 V60 M310 38 V60\"/>\n <rect x=\"22\" y=\"60\" width=\"136\" height=\"54\" rx=\"8\"/>\n <rect x=\"172\" y=\"60\" width=\"116\" height=\"54\" rx=\"8\"/>\n <rect x=\"22\" y=\"128\" width=\"136\" height=\"54\" rx=\"8\"/>\n <rect x=\"172\" y=\"128\" width=\"116\" height=\"54\" rx=\"8\"/>\n <text x=\"30\" y=\"78\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\" stroke=\"none\">Postępowanie ogólne</text>\n <text x=\"30\" y=\"93\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" opacity=\"0.8\">rzucenie palenia,</text>\n <text x=\"30\" y=\"106\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" opacity=\"0.8\">redukcja masy ciała</text>\n <text x=\"180\" y=\"78\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\" stroke=\"none\">Leczenie zachowawcze</text>\n <text x=\"180\" y=\"93\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" opacity=\"0.8\">antyseptyki, antybiotyki,</text>\n <text x=\"180\" y=\"106\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" opacity=\"0.8\">hormony, leki biologiczne</text>\n <text x=\"30\" y=\"146\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\" stroke=\"none\">Leczenie operacyjne</text>\n <text x=\"30\" y=\"161\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" opacity=\"0.8\">nacięcie, deroofing,</text>\n <text x=\"30\" y=\"174\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" opacity=\"0.8\">wycięcie tuneli</text>\n <text x=\"180\" y=\"146\" font-size=\"11\" font-weight=\"600\" fill=\"currentColor\" stroke=\"none\">Leczenie wspomagające</text>\n <text x=\"180\" y=\"161\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" opacity=\"0.8\">ból, PCOS, insulinooporność,</text>\n <text x=\"180\" y=\"174\" font-size=\"10\" fill=\"currentColor\" stroke=\"none\" opacity=\"0.8\">wsparcie psychologiczne</text>\n <text x=\"200\" y=\"208\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\" opacity=\"0.85\">Wszystkie cztery filary naraz –</text>\n <text x=\"200\" y=\"223\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\" opacity=\"0.85\">kolejna monoterapia antybiotykiem</text>\n <text x=\"200\" y=\"238\" font-size=\"11\" fill=\"currentColor\" stroke=\"none\" text-anchor=\"middle\" opacity=\"0.85\">to droga donikąd.</text>\n</svg>",
+   "alt": "Schemat czterech filarów leczenia HS: postępowanie ogólne (rzucenie palenia, redukcja masy ciała), leczenie zachowawcze (antyseptyki, antybiotyki, hormony, leki biologiczne), leczenie operacyjne (nacięcie, deroofing, wycięcie tuneli) i leczenie wspomagające (ból, PCOS, insulinooporność, wsparcie psychologiczne). Wszystkie cztery razem prowadzą do opanowania choroby.",
+   "cap": "Cztery filary leczenia HS. Aby opanować chorobę, potrzebne jest działanie we wszystkich czterech obszarach naraz.",
+   "credit": "Schemat własny po polsku, narysowany na podstawie ryciny 1 i tekstu omawianej pracy (Australas J Dermatol 2025, CC BY 4.0)."
+  },
+  {
+   "t": "p",
+   "pl": "Cztery główne filary, na których opiera się ogólna strategia leczenia HS, to postępowanie ogólne, leczenie zachowawcze, leczenie operacyjne i leczenie wspomagające. Postępowanie ogólne obejmuje rzucenie palenia i redukcję masy ciała. Do tych spraw trzeba podchodzić z pewną wrażliwością, zważywszy na to, że historycznie obwiniano chorych za aktywność ich choroby. Dowody wskazują jednak, że redukcja masy ciała i rzucenie palenia mogą zwiększyć skuteczność leczenia ogólnego, a przy tym przynoszą ogólną korzyść zdrowotną. Ze względu na silne podłoże genetyczne HS właściwe może być poradnictwo genetyczne i w sprawach płodności, choć obecnie nie ma zalecanych badań genetycznych w HS. Potrzebne bywa wsparcie psychologiczne, bo choroba niesie znaczną chorobowość, a depresja i lęk są częste."
+  },
+  {
+   "t": "p",
+   "pl": "Leczenie zachowawcze sięga od antyseptyków miejscowych, przez przerywaną antybiotykoterapię i interwencje hormonalne, po ogólne leczenie immunomodulujące. Inne metody, jak retynoidy i klasyczne leki immunosupresyjne, wyszły z łask z powodu braku dowodów i skuteczności – choć u wybranych chorych mogą dać pewną korzyść w chorobach współistniejących (na przykład retynoidy przy zaskórnikach albo trądziku skupionym). Leczenie wspomagające, które ma zoptymalizować podstawowe leczenie zachowawcze, obejmuje zajęcie się współistniejącymi chorobami: zespołem policystycznych jajników, insulinoopornością i otyłością. Wykazano w wielu badaniach z randomizacją, że leczenie operacyjne skojarzone z zachowawczym jest bezpieczne i skuteczne; daje ono korzyść, bo trafia w utrwalone tunele i zmiany, które z mniejszym prawdopodobieństwem odpowiedzą na samo leczenie zachowawcze. Zasadniczym elementem całości postępowania jest opanowanie bólu. W HS zaleca się zintegrowane, wielomodalne podejście terapeutyczne, które odpowiada na wiele przyczyn zapalenia ogólnoustrojowego naraz."
+  },
+  {
+   "t": "steps",
+   "title": "Pierwsza wizyta chorego z podejrzeniem HS – krok po kroku",
+   "items": [
+    {
+     "s": "Potwierdź rozpoznanie zmodyfikowanymi kryteriami z Dessau",
+     "d": "Typowe wykwity (guzki, ropnie, tunele, pseudozaskórniki) w typowych okolicach (pachy, pachwiny, okolica podsutkowa, pośladki), 2 odrębne okolice w ciągu 6 miesięcy. Nie ma badania laboratoryjnego, które by to rozstrzygnęło."
+    },
+    {
+     "s": "Wyklucz choroby o podobnym obrazie",
+     "d": "Gruźlica skóry, ziarniniak pachwinowy, zapalenie mieszków włosowych."
+    },
+    {
+     "s": "Określ ciężkość zmodyfikowaną skalą Hurleya i policz IHS4",
+     "d": "IHS4 = guzki × 1 + ropnie × 2 + tunele × 4. Zwróć szczególną uwagę na tunele – ich obecność od razu przesuwa chorego do grupy umiarkowanej lub ciężkiej."
+    },
+    {
+     "s": "Oceń choroby współistniejące",
+     "d": "Zespół metaboliczny, PCOS, insulinooporność, otyłość, depresja i lęk; przy objawach sugerujących – IBD i spondyloartropatia. Objawowe choroby współistniejące trzeba leczyć, bo napędzają zapalenie."
+    },
+    {
+     "s": "Zaplanuj leczenie we wszystkich czterech filarach naraz",
+     "d": "Postępowanie ogólne, leczenie zachowawcze, operacyjne i wspomagające. Kolejne monoterapie antybiotykiem są wyraźnie odradzane."
+    },
+    {
+     "s": "Umów się z chorym, co robić przy zaostrzeniu, zanim ono nastąpi",
+     "d": "Zaostrzenia zdarzają się nawet przy skutecznym leczeniu ogólnym – plan trzeba omówić wcześniej."
+    },
+    {
+     "s": "Wyznacz termin oceny odpowiedzi",
+     "d": "Do 24 tygodni leczenia, zanim odstawisz lek z powodu braku odpowiedzi; w badaniach klinicznych pierwszorzędowy punkt końcowy wypada w 12. tygodniu."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Badania przesiewowe w kierunku chorób współistniejących"
+  },
+  {
+   "t": "p",
+   "pl": "**Z HS silnie wiąże się szereg chorób współistniejących. Przydatność rutynowych badań przesiewowych nie została jeszcze właściwie zwalidowana. Obowiązkowe jest odpowiednie leczenie tych chorób współistniejących, które przyczyniają się do aktywności choroby, a badania przesiewowe przy obecności objawów sugerujących powinien kierować lekarz.**"
+  },
+  {
+   "t": "p",
+   "pl": "HS wiąże się z wieloma zapalnymi chorobami współistniejącymi. Wytyczne międzynarodowe zalecają badania przesiewowe w kierunku części z nich, choć przydatności tych badań formalnie nie oceniono. Istnieją pewne wątpliwości co do sensu badań przesiewowych w kierunku rzadkich chorób współistniejących (jak zapalne choroby oczu) w HS, czego przykładem jest bardzo wysoka liczba osób, które trzeba zbadać, by wykryć jeden dodatkowy przypadek choroby."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 2. Choroby współistniejące zalecane do badań przesiewowych w HS.",
+   "head": [
+    "Choroba współistniejąca",
+    "Częstość w HS",
+    "Liczba osób do przebadania",
+    "Poziom dowodów",
+    "Siła zalecenia"
+   ],
+   "rows": [
+    [
+     "Trądzik pospolity lub skupiony",
+     "4,5%",
+     "nie dotyczy",
+     "II",
+     "B"
+    ],
+    [
+     "Ropne rozwarstwiające zapalenie skóry głowy",
+     "9,2%",
+     "nie dotyczy",
+     "II",
+     "B"
+    ],
+    [
+     "Torbiel włosowa (zatoka włosowa)",
+     "32,6%",
+     "nie dotyczy",
+     "II",
+     "B"
+    ],
+    [
+     "Piodermia zgorzelinowa",
+     "0,18%",
+     "nie dotyczy",
+     "II",
+     "B"
+    ],
+    [
+     "Depresja",
+     "26,5%",
+     "108",
+     "II",
+     "B"
+    ],
+    [
+     "Lęk",
+     "18,1%",
+     "2169",
+     "II",
+     "B"
+    ],
+    [
+     "Zespół policystycznych jajników",
+     "9%",
+     "nie dotyczy",
+     "II",
+     "B"
+    ],
+    [
+     "Otyłość",
+     "41,3%",
+     "nie dotyczy",
+     "II",
+     "B"
+    ],
+    [
+     "Dyslipidemia",
+     "48,9%",
+     "12",
+     "II",
+     "B"
+    ],
+    [
+     "Cukrzyca",
+     "10,6%",
+     "49",
+     "II",
+     "B"
+    ],
+    [
+     "Zespół metaboliczny",
+     "40%",
+     "nie dotyczy",
+     "II",
+     "B"
+    ],
+    [
+     "Nadciśnienie tętnicze",
+     "24,4%",
+     "11",
+     "II",
+     "B"
+    ],
+    [
+     "Choroba sercowo-naczyniowa",
+     "2,8%",
+     "18",
+     "II",
+     "B"
+    ],
+    [
+     "Nieswoiste zapalenie jelit",
+     "1,8%",
+     "nie dotyczy",
+     "II",
+     "B"
+    ],
+    [
+     "Spondyloartropatia zapalna",
+     "0,9%",
+     "nie dotyczy",
+     "II",
+     "B"
+    ]
+   ],
+   "note": "Liczba osób do przebadania (ang. _number needed to screen_) mówi, ilu chorych trzeba zbadać, by wykryć jeden dodatkowy przypadek. Puste pole w oryginale oznaczono jako „nie dotyczy\"."
+  },
+  {
+   "t": "p",
+   "pl": "Choroby takie jak nieswoiste zapalenie jelit najlepiej ocenić gastroskopią i kolonoskopią, ponieważ podwyższona kalprotektyna w kale i przeciwciała ASCA mogą występować w samym HS, zwłaszcza w postaci ciężkiej. Zapalne choroby stawów wiązano z HS szczególnie przy dodatnim HLA-B27. Silny związek HS z chorobami sercowo-naczyniowymi i metabolicznymi, niezależny od BMI i palenia, znajduje odbicie w zaleceniu badań przesiewowych w kierunku zespołu metabolicznego – natomiast sens badań przesiewowych w kierunku szeregu innych stanów psychicznych i uzależnień nie zyskał powszechnej akceptacji ekspertów."
+  },
+  {
+   "t": "h",
+   "pl": "Postać łagodna i umiarkowana"
+  },
+  {
+   "t": "p",
+   "pl": "**Postać łagodną i umiarkowaną definiuje się jako stopień Hurleya 1 oraz 2a/2b. Możliwości leczenia obejmują antybiotyki miejscowe i doustne, doustną tabletkę antykoncepcyjną lub spironolakton, a dodatkowo depilację laserową, miejscową interwencję chirurgiczną oraz doogniskowe podanie toksyny botulinowej lub glikokortykosteroidu.**"
+  },
+  {
+   "t": "p",
+   "pl": "Postępowanie początkowe powinno obejmować ocenę ciężkości choroby, ocenę i poszukiwanie chorób współistniejących oraz podejście wielomodalne. Wybór pierwszego leku zależy od płci, przyjmowanych już leków, uczuleń i nietolerancji oraz od preferencji chorego i lekarza. Można stosować antyseptyki miejscowe, ale poziom dowodów jest niski. Dowody z badań z randomizacją wskazują, że w postaci łagodnej i umiarkowanej leczenie miejscowe przeciwbakteryjne i doustna tetracyklina są względnie równoważne. W wybranych przypadkach skuteczne bywa leczenie skojarzone ryfampicyną z klindamycyną (albo sama klindamycyna) lub różne schematy antybiotykowe – w tym amoksycylina z kwasem klawulanowym, kotrimoksazol, tetracykliny, pristynamycyna, lewofloksacyna – zgodnie z wytycznymi francuskimi. W przypadku pojedynczych, nawrotowo zapalnych zmian szansę na długotrwałą remisję choroby daje zwykłe wycięcie z zamknięciem pierwotnym."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 3. Podsumowanie dowodów dla metod leczenia HS.",
+   "head": [
+    "Leczenie",
+    "Zalecenie",
+    "Siła zalecenia",
+    "Poziom dowodów"
+   ],
+   "rows": [
+    [
+     "Antyseptyki miejscowe",
+     "Postać łagodna",
+     "C",
+     "III"
+    ],
+    [
+     "Antybiotyki miejscowe",
+     "Postać łagodna",
+     "C",
+     "I"
+    ],
+    [
+     "Rezorcyna miejscowo",
+     "Leczenie wspomagające",
+     "C",
+     "III"
+    ],
+    [
+     "Glikokortykosteroidy doogniskowo",
+     "Krótkotrwałe opanowanie zaostrzenia",
+     "B",
+     "I"
+    ],
+    [
+     "Toksyna botulinowa doogniskowo",
+     "Postać łagodna, krótkotrwałe opanowanie zaostrzenia",
+     "C",
+     "III"
+    ],
+    [
+     "Tetracykliny",
+     "Postać łagodna, krótkotrwałe opanowanie zaostrzenia",
+     "A",
+     "I"
+    ],
+    [
+     "Erytromycyna",
+     "Postać łagodna, krótkotrwałe opanowanie zaostrzenia; dopuszczalna w ciąży",
+     "C",
+     "II"
+    ],
+    [
+     "Amoksycylina z kwasem klawulanowym",
+     "Krótkotrwałe opanowanie zaostrzenia",
+     "C",
+     "IV"
+    ],
+    [
+     "Linezolid",
+     "Krótkotrwałe opanowanie zaostrzenia",
+     "C",
+     "IV"
+    ],
+    [
+     "Ryfampicyna + klindamycyna",
+     "Postać łagodna, krótkotrwałe opanowanie zaostrzenia",
+     "C",
+     "I"
+    ],
+    [
+     "Ryfampicyna + moksyfloksacyna + metronidazol",
+     "Postać łagodna, krótkotrwałe opanowanie zaostrzenia",
+     "C",
+     "III"
+    ],
+    [
+     "Klindamycyna w monoterapii",
+     "Postać łagodna, krótkotrwałe opanowanie zaostrzenia",
+     "C",
+     "I"
+    ],
+    [
+     "Ertapenem",
+     "Dożylnie przez 6 tygodni jako leczenie pomostowe przed operacją",
+     "C",
+     "III"
+    ],
+    [
+     "Hormonalna antykoncepcja",
+     "Zaostrzenia okołomiesiączkowe, PCOS",
+     "C",
+     "III"
+    ],
+    [
+     "Spironolakton",
+     "Zaostrzenia okołomiesiączkowe, PCOS",
+     "C",
+     "III"
+    ],
+    [
+     "Finasteryd",
+     "Kobiety po menopauzie",
+     "C",
+     "III"
+    ],
+    [
+     "Metformina",
+     "Wspomagająco: redukcja masy ciała, insulinooporność, cukrzyca",
+     "C",
+     "III"
+    ],
+    [
+     "Semaglutyd i inni agoniści receptora GLP-1",
+     "Wspomagająco: redukcja masy ciała, insulinooporność, cukrzyca",
+     "C",
+     "III"
+    ],
+    [
+     "Izotretynoina",
+     "Współistniejący trądzik skupiony, zaskórniki, ropne rozwarstwiające zapalenie skóry głowy",
+     "B",
+     "III"
+    ],
+    [
+     "Acytretyna",
+     "Postać łagodna i umiarkowana, współistniejący trądzik",
+     "C",
+     "III"
+    ],
+    [
+     "Etanercept",
+     "Niezalecany",
+     "Niezalecany",
+     "Niezalecany"
+    ],
+    [
+     "Certolizumab",
+     "200 mg lub 400 mg co 4 tygodnie (możliwość w ciąży)",
+     "C",
+     "III"
+    ],
+    [
+     "Golimumab",
+     "200 mg co 4 tygodnie",
+     "C",
+     "III"
+    ],
+    [
+     "Adalimumab",
+     "Lek pierwszego wyboru (40 mg lub 80 mg co tydzień)",
+     "A",
+     "I"
+    ],
+    [
+     "Infliksymab",
+     "Do 10 mg/kg co 4 tygodnie",
+     "B",
+     "II"
+    ],
+    [
+     "Sekukinumab",
+     "Lek pierwszego wyboru (300 mg co 4 tygodnie lub co 2 tygodnie)",
+     "A",
+     "I"
+    ],
+    [
+     "Iksekizumab",
+     "80 mg co 4 do 8 tygodni",
+     "C",
+     "III"
+    ],
+    [
+     "Bimekizumab",
+     "Lek pierwszego wyboru, 320 mg co 8 tygodni lub co 4 tygodnie",
+     "A",
+     "I"
+    ],
+    [
+     "Ustekinumab",
+     "90 mg co 12 tygodni",
+     "C",
+     "III"
+    ],
+    [
+     "Rysankizumab",
+     "360 mg co 8 tygodni (możliwa korzyść w podgrupie chorych)",
+     "B",
+     "I"
+    ],
+    [
+     "Guselkumab",
+     "200 mg co 4 tygodnie (możliwa korzyść w podgrupie chorych)",
+     "B",
+     "I"
+    ],
+    [
+     "Upadacytynib",
+     "30 mg na dobę",
+     "A",
+     "I"
+    ]
+   ],
+   "note": "Siła zalecenia od A (najmocniejsza) do C; poziom dowodów od I (najwyższy) do IV. Dawki podano tak, jak w oryginale – w Polsce obowiązują charakterystyki produktów leczniczych i warunki programów lekowych."
+  },
+  {
+   "t": "p",
+   "pl": "Doustna tabletka antykoncepcyjna i spironolakton skutecznie zmniejszają i zapobiegają zaostrzeniom okołomiesiączkowym, przy czym spironolakton bywa przydatny także wtedy, gdy zaostrzeń okołomiesiączkowych nie ma. Metody zapobiegawcze, jak depilacja laserowa, mają anegdotyczne powodzenie, a miejscowy _deroofing_ (odsklepienie, czyli zdjęcie „dachu\" zmiany) może być alternatywą dla zwykłego wycięcia, o dobrej skuteczności miejscowej. Toksyny botulinowej i glikokortykosteroidów podawanych doogniskowo nie zwalidowano w badaniach z grupą kontrolną placebo, ale mogą być przydatnym uzupełnieniem podstawowego leczenia doustnego. Inne opisane przydatne metody wspomagające to 15-procentowa rezorcyna miejscowo i krioinsuflacja."
+  },
+  {
+   "t": "p",
+   "pl": "Ostre zaostrzenia w postaci łagodnej i umiarkowanej można leczyć antybiotykami (jak doustne tetracykliny, amoksycylina z kwasem klawulanowym czy linezolid) wraz z nacięciem i drenażem oraz doogniskowym podaniem glikokortykosteroidu w przypadku ostro bolesnych, zapalnych zmian. We wcześniejszych pracach próbowano znaleźć doustne leki immunomodulujące do postaci łagodnej i umiarkowanej, na przykład apremilast, nie zaobserwowano jednak istotnych zmian klinicznych ani molekularnych w badaniach z grupą kontrolną placebo. Gdy tylko postać łagodna i umiarkowana zaczyna postępować – zajmując większą powierzchnię ciała albo tworząc tunele wyścielone nabłonkiem – należy bez zwłoki przejść do leczenia jak w postaci umiarkowanej i ciężkiej."
+  },
+  {
+   "t": "h",
+   "pl": "Postać umiarkowana i ciężka"
+  },
+  {
+   "t": "p",
+   "pl": "**Postać umiarkowaną i ciężką definiuje się jako stopień Hurleya 2B lub wyższy ALBO obecność tuneli. Leczenie powinno obejmować ogólne leczenie biologiczne, obok leczenia zapalnych chorób współistniejących, w tym PCOS i insulinooporności.**"
+  },
+  {
+   "t": "p",
+   "pl": "Przy chorobie w stopniu Hurleya 2b/2c lub 3 – albo przy jakiejkolwiek postaci z obecnością tuneli – zasadnicze jest zaostrzenie leczenia do poziomu postaci umiarkowanej i ciężkiej. Dobrze udokumentowano, że obecność tuneli wyścielonych nabłonkiem wpływa na charakterystykę zapalną choroby, wiąże się z podwyższonym nasileniem zapalenia ogólnoustrojowego i ze słabszą odpowiedzią kliniczną na leki biologiczne, w tym na adalimumab i sekukinumab."
+  },
+  {
+   "t": "p",
+   "pl": "Wykazano bezpieczeństwo i skuteczność trzech leków biologicznych w postaci umiarkowanej i ciężkiej HS: są to **adalimumab, sekukinumab i bimekizumab**. Dlatego te trzy leki wymieniono jako leki pierwszego wyboru w leczeniu postaci umiarkowanej i ciężkiej. Wybór konkretnego leku pozostaje w gestii lekarza i zależy od chorób współistniejących: na przykład nieswoiste zapalenie jelit jest względnym przeciwwskazaniem do hamowania IL-17, a współistniejąca łuszczyca albo osiowa spondyloartropatia może być wskazaniem do użycia inhibitorów IL-17."
+  },
+  {
+   "t": "p",
+   "pl": "W razie pierwotnego braku odpowiedzi klinicznej po 24 tygodniach leczenia możliwości obejmują zwiększenie dawki (**adalimumab 80 mg co tydzień, sekukinumab 300 mg co 2 tygodnie, bimekizumab 320 mg co 4 tygodnie**) oraz dołożenie metod wspomagających, takich jak doogniskowe glikokortykosteroidy, _deroofing_ uporczywie sączących tuneli i optymalizacja leczenia istniejących chorób współistniejących (PCOS, insulinooporność i inne)."
+  },
+  {
+   "t": "p",
+   "pl": "Leki drugiego wyboru to takie, które ukończyły badania kliniczne II fazy (albo duże, powtórzone badania z grupą kontrolną) wykazujące skuteczność, ale nie zostały jeszcze potwierdzone w badaniach III fazy. Są to infliksymab, inhibitory kinaz janusowych (upadacytynib), anakinra oraz inhibitory IL-23, jak rysankizumab i guselkumab. W przypadku inhibitorów IL-23 leki te nie osiągnęły pierwszorzędowego punktu końcowego skuteczności w porównaniu z odpowiedzią na placebo, jednak badania translacyjne wskazują, że mogą być skuteczne w podgrupie chorych z niskim BMI i wysokim stężeniem testosteronu w surowicy. Inne antagonisty IL-23, jak tyldrakizumab, opisano w seriach przypadków, ale nie potwierdzono w większych badaniach z grupą kontrolną placebo. Leki trzeciego wyboru to pozostałe leki opisane w seriach przypadków lub badaniach bez grupy kontrolnej: dożylny ertapenem (jako pomost do szerokiego wycięcia chirurgicznego albo do szerokiej, laserowej ablacji okolicy), leczenie skojarzone dwoma lekami biologicznymi, klasyczne leki immunosupresyjne, jak takrolimus, cyklosporyna i metotreksat, oraz radioterapia. Wszystkie te leki trzeciego wyboru opisano w badaniach kohortowych o niskim poziomie dowodów."
+  },
+  {
+   "t": "p",
+   "pl": "Stosowanie leków biopodobnych w leczeniu HS nie budzi sprzeciwu. Istnieją dowody niskiej jakości sugerujące większą wtórną utratę skuteczności w kohortach leczonych lekami biopodobnymi, ze zwiększonym ryzykiem utraty skuteczności przy zamianie leku biopodobnego na oryginalny i odwrotnie. Na tej podstawie zamiana leków nie jest zalecana."
+  },
+  {
+   "t": "h",
+   "pl": "Postępowanie w zaostrzeniu"
+  },
+  {
+   "t": "p",
+   "pl": "**Zaostrzenia są spodziewanym powikłaniem HS. Zasadnicze znaczenie ma zaplanowanie postępowania w zaostrzeniu z wyprzedzeniem. Zalecane możliwości to nacięcie i drenaż, _deroofing_, doogniskowe glikokortykosteroidy, antybiotyki doustne albo doustny prednizolon.**"
+  },
+  {
+   "t": "p",
+   "pl": "Zaostrzenia w HS zdarzają się często nawet przy skutecznym leczeniu ogólnym. Definicja zaostrzenia bywa różna u różnych chorych i lekarzy. Ścisła definicja z badań klinicznych to wzrost liczby ropni i guzków o **25% powyżej wartości wyjściowej**, jednak dla wielu chorych już jedna nowa zmiana będzie subiektywnie zaostrzeniem. Dlatego zasadnicze jest omówienie postępowania w zaostrzeniu, zanim ono nastąpi."
+  },
+  {
+   "t": "p",
+   "pl": "Baza dowodowa dla leczenia zaostrzeń jest skromna ze względu na ich przemijający charakter. Opisywane podejścia to skojarzenia antybiotyków doustnych, doustny prednizolon, glikokortykosteroidy doogniskowo oraz drobne zabiegi chirurgiczne, jak nacięcie i drenaż albo _deroofing_. Celem leczenia zaostrzenia jest zmniejszenie bólu, obrzęku i cierpienia związanego z ostrym zdarzeniem. Powtarzające się zaostrzenia o rosnącej częstości często sugerują utratę odpowiedzi klinicznej na leczenie podstawowe i powinny skłonić do rozważenia zmiany leczenia podstawowego."
+  },
+  {
+   "t": "steps",
+   "title": "Bolesny, zapalny guzek w pasze – postępowanie w zaostrzeniu",
+   "items": [
+    {
+     "s": "Oceń, czy to rzeczywiście zaostrzenie HS, czy utrata odpowiedzi na leczenie",
+     "d": "Powtarzające się zaostrzenia o rosnącej częstości to sygnał, że leczenie podstawowe przestaje działać."
+    },
+    {
+     "s": "Zmniejsz ból – to jest cel leczenia zaostrzenia",
+     "d": "Celem jest zmniejszenie bólu, obrzęku i cierpienia związanego z ostrym zdarzeniem, a nie wyleczenie choroby."
+    },
+    {
+     "s": "Przy ostro bolesnej, zapalnej zmianie rozważ nacięcie i drenaż",
+     "d": "Nacięcie i drenaż jest jedną z zalecanych możliwości w zaostrzeniu; samo w sobie nie leczy choroby."
+    },
+    {
+     "s": "Przy sączącym tunelu rozważ deroofing zamiast kolejnego nacięcia",
+     "d": "Odsklepienie zmiany ma dobrą skuteczność miejscową i bywa alternatywą dla zwykłego wycięcia."
+    },
+    {
+     "s": "Dołóż glikokortykosteroid doogniskowo",
+     "d": "Doogniskowe glikokortykosteroidy mają siłę zalecenia B i poziom dowodów I w krótkotrwałym opanowaniu zaostrzenia, choć nie zwalidowano ich w badaniach z grupą kontrolną placebo."
+    },
+    {
+     "s": "Rozważ antybiotyk doustny albo doustny prednizolon",
+     "d": "Doustne tetracykliny, amoksycylina z kwasem klawulanowym albo linezolid; prednizolon doustny jest jedną z zalecanych możliwości."
+    },
+    {
+     "s": "Wróć do leczenia podstawowego",
+     "d": "Jeśli zaostrzenia się powtarzają, zmień leczenie podstawowe, zamiast w kółko nacinać."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Utrata odpowiedzi na leczenie"
+  },
+  {
+   "t": "p",
+   "pl": "**48% osób z HS traci odpowiedź na leczenie biologiczne w ciągu 12 miesięcy. Możliwości postępowania obejmują oznaczenie przeciwciał przeciwlekowych, zwiększenie dawki, leczenie wspomagające albo zmianę leku.**"
+  },
+  {
+   "t": "p",
+   "pl": "U osób, u których doszło do wtórnej utraty odpowiedzi klinicznej przy wcześniej skutecznym leczeniu, należy przeprowadzić ocenę kliniczną w poszukiwaniu odwracalnej przyczyny, która mogła doprowadzić do przejściowej utraty odpowiedzi. Może to być niedawne zakażenie wirusowe, szybki przyrost masy ciała, rozpoczęcie albo odstawienie leków czy przejściowy stres psychiczny. Jeżeli nie uda się ustalić odwracalnej przyczyny, a utrata odpowiedzi nie ustępuje samoistnie, należy rozpoznać utratę odpowiedzi klinicznej."
+  },
+  {
+   "t": "p",
+   "pl": "W postaci łagodnej i umiarkowanej – gdy utrata odpowiedzi utrzymuje chorobę w stopniu Hurleya 1 lub 2A – rozważa się doogniskowe glikokortykosteroidy albo miejscową interwencję chirurgiczną. Przy stopniu Hurleya 2B lub wyższym należy przejść do leczenia ogólnego. U chorych już wcześniej zakwalifikowanych jako umiarkowani lub ciężcy utrata odpowiedzi na lek biologiczny pierwszego wyboru powinna uruchomić ocenę w kierunku przeciwciał przeciwlekowych oraz poszukiwanie nowych chorób współistniejących, które mogą napędzać aktywność choroby (insulinooporność, cukrzyca). Metody wspomagające, jak doogniskowe glikokortykosteroidy i celowana interwencja chirurgiczna, mogą uratować dotychczasowe leczenie, może być jednak konieczne zwiększenie dawki – przy braku przeciwciał przeciwlekowych i najlepiej przy niskim stężeniu leku w surowicy. Niepowodzenie tych metod może wymusić przejście na inny lek albo przejście do leków drugiego lub trzeciego wyboru."
+  },
+  {
+   "t": "h",
+   "pl": "HS w ciąży i w okresie karmienia piersią"
+  },
+  {
+   "t": "p",
+   "pl": "**Przed poczęciem HS należy opanować w możliwie największym stopniu. Decyzja o kontynuacji leczenia przeciwciałami monoklonalnymi w I i II trymestrze opiera się na ocenie korzyści i ryzyka. Certolizumab pegol nie przechodzi przez łożysko i bywa przydatny w III trymestrze. Spodziewane zaostrzenia po porodzie wymagają agresywnego leczenia.**"
+  },
+  {
+   "t": "p",
+   "pl": "HS pozostaje pod silnym wpływem hormonalnym, dlatego leczenie w ciąży i w okresie poporodowym bywa trudne. Przebieg naturalny jest zmienny: u części kobiet dochodzi do samoistnej remisji w pierwszych 24 tygodniach ciąży, u innych do znacznych zaostrzeń. III trymestr i okres poporodowy mają zwykle stałą skłonność do zaostrzeń, ze względu na duże zmiany hormonalne w tym czasie. Baza dowodowa dla leczenia w ciąży jest raczej skromna i opiera się głównie na badaniach kohortowych i opinii ekspertów. Zaleca się optymalizację aktywności choroby przed poczęciem. W postaci łagodnej i umiarkowanej chore należy przestawić na leki bezpieczne przy staraniach o ciążę i w jej trakcie, czyli odstawić tabletkę antykoncepcyjną oraz inne leki, jak metformina i spironolakton. Antybiotyki kategorii A w ciąży, jak erytromycyna i cefalosporyny, można bezpiecznie kontynuować, jeśli są potrzebne."
+  },
+  {
+   "t": "p",
+   "pl": "W postaci umiarkowanej i ciężkiej stosowanie przeciwciał monoklonalnych w I i II trymestrze trzeba rozważać indywidualnie. Decyzję o kontynuacji leczenia przeciwciałem monoklonalnym w ciąży w HS należy podjąć jako decyzję o korzyściach i ryzyku, wspólnie przez lekarza i chorą. Ponieważ przeciwciała nie są czynnie transportowane przez łożysko aż do III trymestru, w odpowiedniej sytuacji leczenie biologiczne można kontynuować. Przesłanką do kontynuacji leczenia w ciąży jest to, że nadmierny ładunek zapalny stanowi większe zagrożenie dla przetrwania ciąży niż obecność leku."
+  },
+  {
+   "t": "p",
+   "pl": "Doustny prednizolon w ciąży jest możliwy, ale również do rozważenia indywidualnie. Należy pamiętać o wspólnych czynnikach ryzyka cukrzycy ciążowej i HS, a każdą cukrzycę ciążową leczyć agresywnie. Certolizumab pegol to pegylowany inhibitor TNF-α, który nie przechodzi przez łożysko dzięki większej masie cząsteczkowej i brakowi fragmentu Fc. Uznaje się go za bezpieczny w ciąży i stanowi dodatkową możliwość leczenia HS w III trymestrze. Choć część przekrojowych danych epidemiologicznych sugeruje, że wyniki porodów w HS są gorsze, ze zwiększonym ryzykiem dla płodu i matki, zdaniem ekspertów właściwe leczenie HS może to ryzyko złagodzić. HS nie jest przeciwwskazaniem do porodu drogami natury ani do karmienia piersią, a matki należy zachęcać do porodu naturalnego i karmienia piersią zgodnie z ich preferencją. Zaraz po porodzie trzeba wdrożyć agresywne leczenie, by zapobiec zaostrzeniom poporodowym. Leczenie biologiczne nie przenika do mleka w ilościach biologicznie czynnych po 3. dobie po porodzie, a białka ulegają denaturacji w jelicie niemowlęcia."
+  },
+  {
+   "t": "h",
+   "pl": "Ograniczenia wytycznych oraz to, czego wciąż brakuje"
+  },
+  {
+   "t": "p",
+   "pl": "Wytyczne mają wbudowane ograniczenia wynikające z tego, że powstały dla australijskiego systemu ochrony zdrowia. Mimo że skala Hurleya nie jest już zalecana, nadal jest wymagana we wniosku do australijskiego systemu refundacji (PBS) o adalimumab i sekukinumab, pomimo jej ograniczonej przydatności klinicznej. Żaden inny lek biologiczny nie jest obecnie refundowany w tym systemie we wskazaniu HS. Istnieją kody procedur chirurgicznych w HS, na przykład szerokie wycięcie (31245) i wycięcie przetoki (30099), nie ma jednak osobnego kodu dla _deroofingu_. Dlatego u większości chorych na HS w Australii ograniczenia finansowe faktycznie zawężają możliwości leczenia."
+  },
+  {
+   "t": "p",
+   "pl": "Obecna baza dowodowa dla leczenia HS jest stosunkowo słaba – tylko niewielka liczba leków ukończyła badania III fazy z grupą kontrolną placebo. Wobec względnie niskiej skuteczności w badaniach pomocne dla praktyków byłoby zbadanie niejednorodności choroby albo znalezienie biomarkerów wskazujących prawdopodobieństwo odpowiedzi klinicznej. Dodatkowo w badaniach wczesnej fazy zastosowano już wiele nowszych mechanizmów działania, jak antagonisty limfocytów B, co powinno dać dalszy wgląd w patogenezę choroby i może odsłonić nowe, swoiste dla HS metody leczenia i mechanizmy. Bardzo potrzebne są także dodatkowe dowody na temat optymalnego momentu operacji w HS oraz tego, czy długotrwałe leczenie może zapobiec postępowi choroby."
+  }
+ ],
+ "keyPoints": [
+  "HS rozpoznaje się klinicznie, zmodyfikowanymi kryteriami z Dessau: typowe wykwity w typowych okolicach, 2 odrębne okolice w ciągu 6 miesięcy. Nie ma badania laboratoryjnego, które by to potwierdziło.",
+  "Klasyczna skala Hurleya i liczba AN nie są już zalecane. Zalecane są zmodyfikowana skala Hurleya i IHS4 (guzki × 1 + ropnie × 2 + tunele × 4).",
+  "Obecność tuneli wyścielonych nabłonkiem przesuwa chorego do postaci umiarkowanej lub ciężkiej i zapowiada słabszą odpowiedź na leki biologiczne.",
+  "Kolejne monoterapie antybiotykiem i sama chirurgia są wyraźnie odradzane – leczenie ma iść czterema torami naraz: ogólnym, zachowawczym, operacyjnym i wspomagającym.",
+  "Leki pierwszego wyboru w postaci umiarkowanej i ciężkiej to adalimumab, sekukinumab i bimekizumab; przed odstawieniem z powodu braku odpowiedzi daje się leczeniu do 24 tygodni.",
+  "48% chorych traci odpowiedź na lek biologiczny w ciągu 12 miesięcy – wtedy szuka się przeciwciał przeciwlekowych, nowych chorób współistniejących albo zwiększa dawkę.",
+  "Zaostrzenie leczy się objawowo: nacięcie i drenaż, deroofing, glikokortykosteroid doogniskowo, antybiotyk doustny albo prednizolon – a plan ustala się z chorym, zanim zaostrzenie nastąpi."
+ ],
+ "practice": [
+  "Gdy widzisz „nawracający ropień pachy\", policz okolice i policz tunele – dwie okolice w pół roku wystarczą do rozpoznania HS i zmieniają całe postępowanie.",
+  "Nacięcie i drenaż w HS jest zabiegiem przeciwbólowym, nie leczniczym. Jeśli nacinasz tę samą zmianę po raz kolejny, problemem jest leczenie podstawowe, a nie technika nacięcia.",
+  "Przy sączącym tunelu rozważ deroofing zamiast kolejnego nacięcia – ma dobrą skuteczność miejscową i bywa alternatywą dla wycięcia.",
+  "U chorego z HS zbadaj ciśnienie, lipidy i glukozę: nadciśnienie, dyslipidemia i cukrzyca mają tu niskie liczby osób do przebadania (11, 12 i 49), więc badanie przesiewowe naprawdę coś wykrywa.",
+  "U kobiety z zaostrzeniami okołomiesiączkowymi albo PCOS pomyśl o tabletce antykoncepcyjnej lub spironolaktonie, zanim sięgniesz po kolejny antybiotyk.",
+  "Ciężarnej z HS nie zostawiaj bez leczenia: certolizumab pegol nie przechodzi przez łożysko, a zaraz po porodzie trzeba leczyć agresywnie, bo zaostrzenie jest spodziewane."
+ ],
+ "safety": [
+  "Pojedyncze nacięcie i drenaż nie leczy HS i nie zapobiega nawrotowi – bez leczenia ogólnego chory wraca.",
+  "Nieswoiste zapalenie jelit jest względnym przeciwwskazaniem do hamowania IL-17 (sekukinumab, bimekizumab, iksekizumab).",
+  "Nie zamieniaj leku biologicznego oryginalnego na biopodobny i odwrotnie – opisano zwiększone ryzyko utraty skuteczności przy takiej zamianie.",
+  "Podwyższona kalprotektyna w kale i przeciwciała ASCA mogą występować w samym HS, zwłaszcza ciężkim – nie rozpoznawaj na tej podstawie IBD, tylko skieruj na endoskopię.",
+  "Retynoidy (izotretynoina, acytretyna) są bezwzględnie przeciwwskazane w ciąży; w HS mają zresztą wąskie wskazanie – współistniejący trądzik skupiony lub zaskórniki.",
+  "Spironolakton, metformina i tabletka antykoncepcyjna są odstawiane przy staraniach o ciążę."
+ ],
+ "poland": [
+  "W Polsce HS jest leczone w programie lekowym B.159 „Leczenie pacjentów z ropnym zapaleniem apokrynowych gruczołów potowych\" – dostęp do leku biologicznego wymaga kwalifikacji do programu w ośrodku dermatologicznym, a nie wypisania recepty w poradni chirurgicznej.",
+  "Kody procedur i zasady refundacji wymienione w pracy (31245, 30099, system PBS) dotyczą Australii. W Polsce rozliczenie idzie przez procedury NFZ, a osobnego kodu dla deroofingu tak samo nie ma.",
+  "Kwalifikacja do programu lekowego w Polsce opiera się na klasycznej skali Hurleya i wskaźniku IHS4 – mimo że omawiane wytyczne klasycznej skali Hurleya już nie zalecają. Dokładnie ten sam zgrzyt autorzy opisują w Australii.",
+  "Adalimumab i sekukinumab są w Polsce dostępne, bimekizumab w HS wszedł do programu znacznie później niż w Australii – sprawdzaj aktualne obwieszczenie refundacyjne Ministra Zdrowia.",
+  "Rezorcyny 15% i krioinsuflacji w polskich warunkach praktycznie nie ma; rezorcynę trzeba robić jako lek recepturowy.",
+  "Chory z HS w Polsce najczęściej trafia najpierw do chirurga na nacięcie, a nie do dermatologa – skierowanie do poradni dermatologicznej jest tu równie ważnym elementem leczenia jak sam zabieg."
+ ],
+ "drugs": [
+  "Adalimumab",
+  "Sekukinumab",
+  "Bimekizumab",
+  "Klindamycyna",
+  "Ryfampicyna",
+  "Doksycyklina",
+  "Spironolakton",
+  "Metformina",
+  "Izotretynoina",
+  "Prednizolon",
+  "Certolizumab pegol",
+  "Upadacytynib"
+ ],
+ "gloss": {},
+ "quiz": [
+  {
+   "q": "Mężczyzna 27 lat zgłasza się z trzecim w tym roku bolesnym guzkiem w prawej pasze. W wywiadzie dwa nacięcia ropni pachwiny w ciągu ostatnich 5 miesięcy. W badaniu: w obu pachach pojedyncze guzki zapalne, w prawej pachwinie blizna i sączący otwór. Co jest najważniejsze w tym momencie?",
+   "options": [
+    "Posiew treści z sączącego otworu i antybiotyk celowany po wyniku",
+    "Rozpoznanie HS na podstawie dwóch okolic zajętych w ciągu pół roku i ocena ciężkości",
+    "Kolejne nacięcie i drenaż guzka pachy z pozostawieniem sączka",
+    "Oznaczenie kalprotektyny w kale i przeciwciał ASCA przed dalszymi decyzjami"
+   ],
+   "correct": 1,
+   "explain": "Typowe wykwity w dwóch odrębnych typowych okolicach w ciągu 6 miesięcy spełniają zmodyfikowane kryteria z Dessau – to rozpoznanie kliniczne. Obecność sączącego otworu (tunelu) od razu przesuwa chorego do postaci umiarkowanej lub ciężkiej. Posiew i badania krwi tego nie rozstrzygną, a kolejne nacięcie leczy ból, nie chorobę."
+  },
+  {
+   "q": "Jak oblicza się wskaźnik IHS4?",
+   "options": [
+    "Guzki × 2 + ropnie × 1 + tunele × 3",
+    "Guzki × 1 + ropnie × 3 + tunele × 5",
+    "Guzki × 1 + ropnie × 2 + tunele × 4",
+    "Guzki × 2 + ropnie × 2 + tunele × 2"
+   ],
+   "correct": 2,
+   "explain": "IHS4 = (liczba guzków × 1) + (liczba ropni × 2) + (liczba tuneli × 4). Tunele ważą najwięcej, bo ich obecność ma znaczenie i molekularne, i kliniczne dla odpowiedzi na leczenie."
+  },
+  {
+   "q": "Które narzędzie oceny nie jest już zalecane w rutynowej praktyce według tych wytycznych?",
+   "options": [
+    "Klasyczna skala Hurleya i liczba ropni oraz guzków",
+    "Zmodyfikowana skala Hurleya i wskaźnik IHS4",
+    "Zmniejszenie liczby AN o 75% oraz o 90%",
+    "Zmniejszenie wyniku IHS4 o 55% w ocenie odpowiedzi"
+   ],
+   "correct": 0,
+   "explain": "Klasyczna skala Hurleya, liczba AN i skala Sartoriusa nie są już zalecane. Zalecane są zmodyfikowana skala Hurleya i IHS4, a do oceny odpowiedzi HiSCR-75, HiSCR-90 i IHS4-55. HiSCR-50 odrzucono z powodu wysokiej odpowiedzi na placebo."
+  },
+  {
+   "q": "Kobieta 31 lat ze stopniem Hurleya 2B leczona adalimumabem 40 mg co tydzień od 26 tygodni nie uzyskała poprawy: liczba tuneli i ropni bez zmian. Co wytyczne wskazują jako kolejny krok?",
+   "options": [
+    "Natychmiastowe szerokie wycięcie zajętych okolic bez zmiany leczenia ogólnego",
+    "Odstawienie leczenia biologicznego i powrót do doustnej tetracykliny",
+    "Dodanie metotreksatu do adalimumabu jako leczenia skojarzonego pierwszego wyboru",
+    "Zwiększenie dawki do 80 mg co tydzień i dołożenie leczenia wspomagającego"
+   ],
+   "correct": 3,
+   "explain": "Przy pierwotnym braku odpowiedzi po 24 tygodniach możliwości to zwiększenie dawki (adalimumab 80 mg co tydzień) oraz dołożenie metod wspomagających: glikokortykosteroidu doogniskowo, deroofingu sączących tuneli i optymalizacji chorób współistniejących. Metotreksat jest lekiem trzeciego wyboru o niskim poziomie dowodów."
+  },
+  {
+   "q": "Ciężarna w 30. tygodniu z ciężkim HS wymaga leczenia biologicznego. Który lek wytyczne wskazują jako szczególnie przydatny w III trymestrze?",
+   "options": [
+    "Certolizumab pegol, bo nie przechodzi przez łożysko",
+    "Adalimumab w zwiększonej dawce 80 mg co tydzień",
+    "Sekukinumab 300 mg co 2 tygodnie z osłoną prednizolonu",
+    "Infliksymab dożylnie w dawce do 10 mg/kg co 4 tygodnie"
+   ],
+   "correct": 0,
+   "explain": "Certolizumab pegol to pegylowany inhibitor TNF-α bez fragmentu Fc i o większej masie cząsteczkowej, dzięki czemu nie przechodzi przez łożysko. Przeciwciała są czynnie transportowane przez łożysko dopiero w III trymestrze, więc to właśnie wtedy ma on przewagę."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Zmodyfikowane kryteria z Dessau – rozpoznanie HS",
+   "back": "Typowe wykwity (guzki, ropnie, tunele, pseudozaskórniki) w typowych okolicach (pachy, pachwiny, okolica podsutkowa, pośladki), 2 odrębne okolice w ciągu 6 miesięcy. Rozpoznanie kliniczne – nie ma biomarkera."
+  },
+  {
+   "front": "Wzór na IHS4",
+   "back": "(guzki × 1) + (ropnie × 2) + (tunele × 4). IHS4-55, czyli spadek wyniku o 55%, jest zalecaną miarą odpowiedzi na leczenie."
+  },
+  {
+   "front": "Które skale w HS nie są już zalecane?",
+   "back": "Klasyczna skala Hurleya, liczba AN (ropnie + guzki), skala Sartoriusa, HASI-R oraz HiSCR-50. Zalecane: zmodyfikowana skala Hurleya, IHS4, HiSCR-75, HiSCR-90, IHS4-55."
+  },
+  {
+   "front": "Co oznacza obecność tuneli wyścielonych nabłonkiem?",
+   "back": "Postać umiarkowana lub ciężka niezależnie od reszty obrazu (Hurley 2B lub wyżej). Tunele wiążą się z większym zapaleniem ogólnoustrojowym i słabszą odpowiedzią na adalimumab i sekukinumab."
+  },
+  {
+   "front": "Leki biologiczne pierwszego wyboru w umiarkowanym i ciężkim HS",
+   "back": "Adalimumab (40 lub 80 mg co tydzień), sekukinumab (300 mg co 4 lub co 2 tygodnie), bimekizumab (320 mg co 8 lub co 4 tygodnie). Wszystkie: siła A, poziom dowodów I."
+  },
+  {
+   "front": "Ile czekać na odpowiedź, zanim odstawisz lek w HS?",
+   "back": "Do 24 tygodni. W badaniach klinicznych pierwszorzędowy punkt końcowy wypada w 12. tygodniu, ale wytyczne zalecają dłuższą próbę przed uznaniem braku odpowiedzi."
+  },
+  {
+   "front": "Jak często dochodzi do utraty odpowiedzi na lek biologiczny w HS?",
+   "back": "48% chorych w ciągu 12 miesięcy. Postępowanie: szukaj odwracalnej przyczyny, oznacz przeciwciała przeciwlekowe, zwiększ dawkę, dołóż leczenie wspomagające albo zmień lek."
+  },
+  {
+   "front": "Postępowanie w zaostrzeniu HS",
+   "back": "Nacięcie i drenaż, deroofing, glikokortykosteroid doogniskowo, antybiotyk doustny (tetracyklina, amoksycylina z klawulanianem, linezolid) albo doustny prednizolon. Definicja z badań: wzrost liczby AN o 25% powyżej wyjściowej."
+  }
+ ]
+}

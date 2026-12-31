@@ -1,0 +1,681 @@
+{
+ "id": "2027-01-05-przepuklina-uwiezniona-wytyczne-wses",
+ "date": "2027-01-05",
+ "kind": "podstawy",
+ "domain": "chirurgia",
+ "level": "sredni",
+ "lek": true,
+ "minutes": 21,
+ "minutesFull": 41,
+ "title": "Przepuklina uwięźnięta i zadzierzgnięta – wytyczne WSES",
+ "titleOrig": "2017 update of the WSES guidelines for emergency repair of complicated abdominal wall hernias",
+ "why": "Uwięźnięta przepuklina to jeden z najczęstszych ostrych dyżurów chirurgicznych, a dwa pytania wracają przy każdym chorym: kiedy brać na salę i czy wolno założyć siatkę. Te wytyczne odpowiadają na oba, porządkując decyzję według klasyfikacji ran CDC – od pola czystego po brudne. Przy okazji dostajesz komplet liczb, które zapowiadają martwe jelito: mleczan, D-dimer, CPK i obraz tomografii.",
+ "scope": {
+  "full": true,
+  "text": "Pełne tłumaczenie całej pracy wraz z obiema tabelami. Szczegółowe omówienia badań, na których oparto poszczególne zalecenia, przeniesiono do rozdziałów rozwijanych – w tekście głównym zostały same zalecenia z ich stopniami, a w omówieniu każdego rozdziału są wszystkie liczby i wnioski. Pominięto bibliografię i aneks z historią zmian."
+ },
+ "readerNotes": [
+  "To wytyczne z 2017 roku, oparte na konferencji z 2013 roku i piśmiennictwie do grudnia 2016. Od tego czasu ukazały się wytyczne HerniaSurge (2018) dla przepuklin pachwinowych i kolejne prace o siatkach w polu skażonym – przy decyzji w konkretnym przypadku warto sprawdzić nowsze źródło.",
+  "Dowody są wewnętrznie sprzeczne i sami autorzy tego nie ukrywają. Przy ranie klasy II zalecenie ma stopień 1A, choć metaanaliza z 2014 roku odmówiła zalecenia siatki przy resekcji jelita, a Xourafas i wsp. uznali siatkę za jedyny istotny czynnik ryzyka zakażenia. Zalecenie opiera się głównie na dużych bazach NSQIP.",
+  "Większość przytoczonych prac to badania retrospektywne i małe serie. Badania z randomizacją są nieliczne (Abdel-Baki: 42 chorych; laparoskopia przez worek: 41 analizowanych z 95 przydzielonych).",
+  "W oryginale przy opisie badania laparoskopii przez worek przepuklinowy podano, że „95 chorych przydzielono losowo do dwóch grup\", po czym wymieniono 21 i 20 chorych. Liczby się nie sumują – to niespójność oryginału.",
+  "Przy badaniu Venary i wsp. podano „_p_ > 0,0001\" tam, gdzie z kontekstu wynika „< 0,0001\". To literówka w oryginale; zostawiono ją w tłumaczeniu bez poprawiania.",
+  "Niektóre przedziały ufności w badaniu De Simone i wsp. obejmują 1 (na przykład 0,33–5,25 przy przewlekłej immunosupresji), a mimo to podano niskie wartości p. Dane należy traktować ostrożnie.",
+  "Odsetki w badaniu Abd Ellatifa i wsp. podano raz dla 115, raz dla 163 chorych, a podgrupy 48 i 155 sumują się do 203, nie do 163. To również niespójność oryginału."
+ ],
+ "source": {
+  "authors": "Birindelli A, Sartelli M, Di Saverio S, Coccolini F, Ansaloni L, van Ramshorst GH, Campanelli G, Khokha V, Moore EE, Peitzman A, Velmahos G, Moore FA, Leppaniemi A, Burlew CC, Biffl WL i wsp.",
+  "journal": "World Journal of Emergency Surgery",
+  "year": 2017,
+  "doi": "10.1186/s13017-017-0149-y",
+  "pmid": "28804507",
+  "pmcid": "PMC5545868",
+  "citation": "Birindelli A, Sartelli M, Di Saverio S i wsp. 2017 update of the WSES guidelines for emergency repair of complicated abdominal wall hernias. World J Emerg Surg. 2017;12:37. doi:10.1186/s13017-017-0149-y"
+ },
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Tłumaczenie na język polski całego tekstu wraz z tabelami 1 i 2. Omówienia dowodów przeniesiono do rozdziałów rozwijanych; dodano śródtytuły, komentarz „Czytaj krytycznie\", rubrykę o realiach w Polsce, quiz i fiszki. Pominięto bibliografię i aneks. Liczby, wartości p, ilorazy szans i stopnie zaleceń bez zmian."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Streszczenie pracy"
+  },
+  {
+   "t": "p",
+   "pl": "Doraźna operacja powikłanej przepukliny powłok brzusznych może wiązać się z gorszym wynikiem leczenia i znaczną częstością powikłań pooperacyjnych. Nie ma zgody co do postępowania w powikłanych przepuklinach brzusznych. Główny spór dotyczy stosowania siatki przy resekcji jelita i rodzaju siatki, jaką należy wtedy użyć. Najczęstszym powikłaniem jest zakażenie rany, które stanowi ogromne obciążenie, zwłaszcza gdy wszczepiono siatkę. Ważnym zagadnieniem wpływającym na ostateczny wynik jest odsetek nawrotów. W lipcu 2013 roku w Bergamo odbyła się konferencja uzgodnieniowa Światowego Towarzystwa Chirurgii Stanów Nagłych (WSES), której celem było określenie zaleceń dotyczących doraźnej naprawy przepuklin powłok brzusznych u dorosłych. Niniejszy dokument stanowi podsumowanie tej konferencji, zatwierdzone przez panel ekspertów WSES. W 2016 roku wytyczne poddano rewizji i uaktualniono zgodnie z najnowszym dostępnym piśmiennictwem."
+  },
+  {
+   "t": "h",
+   "pl": "Wprowadzenie"
+  },
+  {
+   "t": "p",
+   "pl": "Duża liczba przepuklin brzusznych wymaga operacji w trybie nagłym. Zabiegi te mogą jednak wiązać się ze złym rokowaniem i znaczną częstością powikłań pooperacyjnych. Przepukliny brzuszne można podzielić na pachwinowe (udowe albo pachwinowe właściwe) i brzuszne (pępkowe, nadbrzuszne, Spiegla, lędźwiowe i pooperacyjne)."
+  },
+  {
+   "t": "p",
+   "pl": "**Przepuklina uwięźnięta** to taka, w której zawartość stała się nieodprowadzalna z powodu wąskich wrót w powłokach brzusznych albo zrostów między zawartością a workiem przepuklinowym. Uwięźniętą przepuklinę może dodatkowo powikłać niedrożność jelit. **Przepuklina zadzierzgnięta** powstaje wtedy, gdy ukrwienie zawartości przepukliny (na przykład sieci albo jelita) zostaje upośledzone. Przepukliny zadzierzgnięte pozostają istotnym wyzwaniem, ponieważ bywają trudne do rozpoznania w badaniu przedmiotowym i wymagają pilnej operacji. Wczesna operacja zadzierzgniętej przepukliny z niedrożnością ma zasadnicze znaczenie, bo opóźnione rozpoznanie może skutkować koniecznością resekcji jelita, przedłużonym powrotem do zdrowia i większą częstością powikłań. Przepukliny zadzierzgnięte mogą prowadzić do translokacji bakteryjnej i martwicy ściany jelita (a w efekcie do perforacji). Stan ten znacznie zwiększa ryzyko doraźnej operacji przepukliny i może prowadzić do częstszego skażenia miejsca operowanego oraz do nawrotu."
+  },
+  {
+   "t": "p",
+   "pl": "Ciekawym zagadnieniem jest zastosowanie laparoskopii w doraźnej operacji przepukliny, jej rola w stanach ostrych nie jest jednak jeszcze dobrze ustalona."
+  },
+  {
+   "t": "p",
+   "pl": "Bakterie z natury zasiedlają każdą ranę operacyjną, ale nie każde takie skażenie kończy się zakażeniem. U większości chorych do zakażenia nie dochodzi, bo wrodzone mechanizmy obronne gospodarza potrafią usunąć drobnoustroje z miejsca operowanego. Istnieją jednak dowody, że wszczepienie obcego materiału, takiego jak siatka syntetyczna, może obniżać próg zakażenia. Choć na gojenie rany operacyjnej i zakażenie pooperacyjne wpływa wiele czynników, najistotniejszym czynnikiem ryzyka jest ładunek bakteryjny. W zależności od prawdopodobieństwa i stopnia skażenia rany w czasie operacji klasyfikacja ran amerykańskiego CDC dzieli rany na cztery klasy."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 1. Klasyfikacja ran operacyjnych według CDC.",
+   "head": [
+    "Klasa",
+    "Opis"
+   ],
+   "rows": [
+    [
+     "I – czysta",
+     "Niezakażona rana operacyjna, w której nie stwierdza się zapalenia i nie wchodzi się do dróg oddechowych, przewodu pokarmowego, dróg rodnych ani niezakażonych dróg moczowych. Rany czyste zamyka się pierwotnie, a w razie potrzeby drenuje drenażem zamkniętym. Do tej kategorii zalicza się też rany po nacięciu operacyjnym po urazie niepenetrującym (tępym), jeśli spełniają te kryteria."
+    ],
+    [
+     "II – czysto-skażona",
+     "Rana operacyjna, w której wchodzi się do dróg oddechowych, przewodu pokarmowego, dróg rodnych lub moczowych w kontrolowanych warunkach i bez nietypowego skażenia. Zalicza się tu w szczególności operacje dróg żółciowych, wyrostka robaczkowego, pochwy i części ustnej gardła, pod warunkiem że nie stwierdza się zakażenia ani poważnego błędu technicznego."
+    ],
+    [
+     "III – skażona",
+     "Otwarte, świeże rany przypadkowe. Zalicza się tu również operacje z poważnym naruszeniem techniki jałowej (na przykład otwarty masaż serca) albo z masywnym wylaniem treści z przewodu pokarmowego, a także cięcia, w których stwierdza się ostre, nieropne zapalenie."
+    ],
+    [
+     "IV – brudna lub zakażona",
+     "Stare rany urazowe z pozostawioną tkanką martwiczą oraz rany, w których jest już zakażenie kliniczne albo perforacja narządu jamistego. Z tej definicji wynika, że drobnoustroje wywołujące zakażenie pooperacyjne były w polu operacyjnym jeszcze przed operacją."
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Wybór techniki naprawy opiera się na skażeniu pola operacyjnego, wielkości przepukliny i doświadczeniu chirurga. W zabiegach czysto-skażonych, skażonych i brudnych wielobakteryjna flora tlenowa i beztlenowa blisko przypomina prawidłową endogenną mikroflorę przewodu pokarmowego i to te drobnoustroje obserwuje się najczęściej. Patogeny skażające w chirurgii przewodu pokarmowego to pałeczki Gram-ujemne (na przykład _Escherichia coli_) oraz drobnoustroje Gram-dodatnie, jak enterokoki, a także beztlenowce. W wielu badaniach wykazano, że schemat tej klasyfikacji pozwala przewidzieć względne prawdopodobieństwo zakażenia danej rany."
+  },
+  {
+   "t": "p",
+   "pl": "Kilka badań pokazuje wyraźne korzyści ze stosowania siatki w zabiegach planowych, gdzie zakażenie jest rzadkie. Siatka jest łatwa w użyciu, ma małą częstość powikłań i istotnie zmniejsza odsetek nawrotów przepukliny. Niewiele badań dotyczyło jednak wyników stosowania siatki w trybie nagłym, gdzie pole operacyjne bywa skażone z powodu zajęcia jelita. Stosowanie siatki biologicznej ma wiele zalet, w tym słabszą odpowiedź immunologiczną oraz mniejszą częstość powstawania przetok, zwłóknienia i nadżerek. Brakuje jednak dowodów wysokiej jakości na przewagę siatki biologicznej, a jest to wciąż bardzo drogi wyrób. Należy też wziąć pod uwagę rolę znieczulenia miejscowego w leczeniu powikłanej przepukliny pachwinowej i udowej, ze względu na jego liczne zalety, zwłaszcza u chorych z wieloma chorobami współistniejącymi."
+  },
+  {
+   "t": "p",
+   "pl": "Konferencja uzgodnieniowa WSES odbyła się w Bergamo w lipcu 2013 roku, podczas 2. Kongresu Światowego Towarzystwa Chirurgii Stanów Nagłych, a jej celem było określenie zaleceń dotyczących doraźnej naprawy przepuklin powłok brzusznych u dorosłych. W 2017 roku wytyczne poddano rewizji i uaktualniono zgodnie z najnowszym dostępnym piśmiennictwem."
+  },
+  {
+   "t": "h",
+   "pl": "Jak powstały te wytyczne"
+  },
+  {
+   "t": "p",
+   "pl": "Bibliotekarz przeprowadził komputerowe wyszukiwanie w różnych bazach danych (MEDLINE, Scopus, Embase), włączając cytowania z okresu od stycznia 2000 do grudnia 2016 roku. Podstawowa strategia wyszukiwania obejmowała hasła: przepuklina, pachwina, pachwinowa, udowa, kruralna, pępkowa, nadbrzuszna, Spiegla, brzuszna, pooperacyjna, uwięźnięta, zadzierzgnięta, ostra, nagła, naprawa, szew, siatka, bezpośrednia, syntetyczna, polipropylen, wszczep, biologiczna, zakażenie miejsca operowanego, zakażenie rany, resekcja jelita, powikłanie, chorobowość, nawrót, czas, laparoskopia – łączone operatorami AND i OR. Nie nałożono ograniczeń wyszukiwania. Przyjęte daty pozwoliły objąć badania kliniczne, konferencje uzgodnieniowe, badania porównawcze, kongresy, wytyczne, publikacje rządowe, badania wieloośrodkowe, przeglądy systematyczne, metaanalizy, duże serie przypadków, prace oryginalne i badania z randomizacją. Przeanalizowano również przeglądy narracyjne, by znaleźć kolejne możliwe prace. Zalecenia oceniono według skali GRADE."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 2. Skala GRADE (według Guyatta i wsp. oraz Brozka i wsp.).",
+   "head": [
+    "Stopień zalecenia",
+    "Jasność bilansu ryzyka i korzyści",
+    "Jakość dowodów",
+    "Konsekwencje"
+   ],
+   "rows": [
+    [
+     "1A – silne zalecenie, dowody wysokiej jakości",
+     "Korzyści wyraźnie przeważają nad ryzykiem i obciążeniami albo odwrotnie",
+     "Badania z randomizacją bez istotnych ograniczeń albo przytłaczające dowody z badań obserwacyjnych",
+     "Silne zalecenie, dotyczy większości chorych w większości sytuacji, bez zastrzeżeń"
+    ],
+    [
+     "1B – silne zalecenie, dowody umiarkowanej jakości",
+     "Korzyści wyraźnie przeważają nad ryzykiem i obciążeniami albo odwrotnie",
+     "Badania z randomizacją z istotnymi ograniczeniami (niespójne wyniki, błędy metodologiczne, analizy pośrednie lub nieprecyzyjne wnioski) albo wyjątkowo mocne dowody z badań obserwacyjnych",
+     "Silne zalecenie, dotyczy większości chorych w większości sytuacji, bez zastrzeżeń"
+    ],
+    [
+     "1C – silne zalecenie, dowody niskiej lub bardzo niskiej jakości",
+     "Korzyści wyraźnie przeważają nad ryzykiem i obciążeniami albo odwrotnie",
+     "Badania obserwacyjne albo serie przypadków",
+     "Silne zalecenie, ale może się zmienić, gdy pojawią się dowody wyższej jakości"
+    ],
+    [
+     "2A – słabe zalecenie, dowody wysokiej jakości",
+     "Korzyści blisko zrównoważone z ryzykiem i obciążeniami",
+     "Badania z randomizacją bez istotnych ograniczeń albo przytłaczające dowody z badań obserwacyjnych",
+     "Słabe zalecenie, najlepsze postępowanie może się różnić zależnie od chorego, okoliczności leczenia i wartości społecznych"
+    ],
+    [
+     "2B – słabe zalecenie, dowody umiarkowanej jakości",
+     "Korzyści blisko zrównoważone z ryzykiem i obciążeniami",
+     "Badania z randomizacją z istotnymi ograniczeniami albo wyjątkowo mocne dowody z badań obserwacyjnych",
+     "Słabe zalecenie, najlepsze postępowanie może się różnić zależnie od chorego, okoliczności leczenia i wartości społecznych"
+    ],
+    [
+     "2C – słabe zalecenie, dowody niskiej lub bardzo niskiej jakości",
+     "Niepewność oszacowania korzyści, ryzyka i obciążeń; mogą być blisko zrównoważone",
+     "Badania obserwacyjne albo serie przypadków",
+     "Bardzo słabe zalecenie; inne sposoby leczenia mogą być równie uzasadnione i warte rozważenia"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Stwierdzenia wytycznych przypisano do poszczególnych klas ran według klasyfikacji CDC. W 2016 roku wytyczne poddała rewizji i uaktualniła grupa robocza WSES do spraw doraźnej naprawy powikłanych przepuklin powłok brzusznych, zgodnie z najnowszym dostępnym piśmiennictwem."
+  },
+  {
+   "t": "h",
+   "pl": "Zalecenia"
+  },
+  {
+   "t": "h3",
+   "pl": "Moment operacji"
+  },
+  {
+   "t": "p",
+   "pl": "**Chory powinien być operowany doraźnie natychmiast, gdy podejrzewa się zadzierzgnięcie jelita (zalecenie stopnia 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Zespół ogólnoustrojowej reakcji zapalnej (SIRS), obraz tomografii komputerowej ze wzmocnieniem kontrastowym oraz stężenia mleczanu, kinazy kreatynowej (CPK) i D-dimeru zapowiadają zadzierzgnięcie jelita (zalecenie stopnia 1C).**"
+  },
+  {
+   "t": "more",
+   "title": "Dowody: jak rozpoznać zadzierzgnięcie i dlaczego liczy się czas",
+   "sum": "Opóźnienie operacji o ponad 24 godziny zwiększa śmiertelność (Martínez-Serrano i wsp., 244 chorych porównanych z 402 historycznymi); czas od początku objawów do operacji był najważniejszym czynnikiem rokowniczym u 93 chorych z zadzierzgniętą przepukliną pachwinową i udową (Koizumi i wsp., p < 0,005). U Dericiego i wsp. w analizie jednoczynnikowej na chorobowość wpływały objawy dłuższe niż 8 godzin, choroby współistniejące, wysoka punktacja ASA, znieczulenie ogólne, zadzierzgnięcie i martwica, ale w analizie wieloczynnikowej jedynym czynnikiem wpływającym na śmiertelność była martwica.\n\nResekcji jelita wymagało 15,4% chorych z uwięźniętą przepukliną pachwinową (28 ze 182); niezależne czynniki ryzyka to brak ubezpieczenia (iloraz szans 5), jawne zapalenie otrzewnej (11,52) i przepuklina udowa (8,31). Cztery klasyczne objawy zadzierzgnięcia – stały ból, gorączka, tachykardia i leukocytoza – nie odróżniają niedrożności z zadzierzgnięciem od zwykłej (Sarr i wsp.), a ich obecność świadczy o zaawansowanym zadzierzgnięciu. SIRS z obroną mięśniową niezależnie zapowiada zadzierzgnięcie (Tsumura i wsp.).\n\nZ badań dodatkowych: mleczan we krwi tętniczej co najmniej 2,0 mmol/l zapowiada martwe jelito (p < 0,01, jedyny istotny parametr spośród badanych u 40 chorych); D-dimer ma małą swoistość, ale podwyższony przy przyjęciu silnie koreluje z niedokrwieniem; CPK jest względnie wiarygodnym wskaźnikiem wczesnego zadzierzgnięcia. W tomografii komputerowej najsilniejszym niezależnym czynnikiem zapowiadającym zadzierzgnięcie jest osłabione wzmocnienie ściany jelita – czułość 56%, swoistość 94%. Wysokie wartości krwinek białych i fibrynogenu zapowiadają chorobowość i koszty (p < 0,001).",
+   "min": 5,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Zachorowalność i śmiertelność po operacjach doraźnych przepuklin brzusznych pozostają wysokie. Wczesne rozpoznanie niedrożności z zadzierzgnięciem bywa trudne, a opóźnienie rozpoznania może prowadzić do powikłań septycznych. Przy podejrzeniu zadzierzgnięcia jelita korzyści przeważają jednak nad ryzykiem operacji i chory powinien być operowany natychmiast."
+    },
+    {
+     "t": "p",
+     "pl": "Martínez-Serrano i wsp. przeanalizowali prospektywnie chorobowość i śmiertelność po doraźnej operacji przepukliny. Badana populacja obejmowała 244 chorych z powikłaną przepukliną powłok brzusznych wymagającą operacji, leczonych według ujednoliconych protokołów ze szczegółowo opisanym postępowaniem przed operacją, w jej trakcie i po niej. Wyniki porównano retrospektywnie z 402 chorymi operowanymi podobnie przed wprowadzeniem tych protokołów. Śmiertelność była wyższa u chorych, u których pierwszym objawem związanym z przepukliną było ostre powikłanie i u których leczenie opóźniono o **ponad 24 godziny**. Autorzy uznali więc, że najlepszym sposobem obniżenia śmiertelności jest wczesne wykrycie powikłanej przepukliny brzusznej."
+    },
+    {
+     "t": "p",
+     "pl": "Podobne wyniki uzyskali Koizumi i wsp. w pracy z 2014 roku, analizując retrospektywnie przebieg i wyniki u 93 chorych z zadzierzgniętą przepukliną pachwinową i udową. Najważniejszym czynnikiem rokowniczym okazał się czas, jaki upłynął od początku objawów do operacji (_p_ < 0,005)."
+    },
+    {
+     "t": "p",
+     "pl": "W 2007 roku Derici i wsp. opublikowali badanie retrospektywne z analizą jedno- i wieloczynnikową czynników wpływających na chorobowość i śmiertelność w uwięźniętych przepuklinach powłok brzusznych. W analizie jednoczynnikowej na chorobowość istotnie wpływały: objawy trwające **dłużej niż 8 godzin**, obecność chorób współistniejących, wysoka punktacja ASA, znieczulenie ogólne, zadzierzgnięcie i martwica. Na śmiertelność w analizie jednoczynnikowej istotnie wpływały: podeszły wiek, choroby współistniejące, wysoka punktacja ASA, zadzierzgnięcie, martwica oraz zaopatrzenie przepukliny z użyciem wszczepu. W analizie wieloczynnikowej jedynym czynnikiem istotnie wpływającym na śmiertelność okazała się jednak **martwica**."
+    },
+    {
+     "t": "p",
+     "pl": "W badaniu retrospektywnym oceniono czynniki ryzyka resekcji jelita i wyniki leczenia u chorych z uwięźniętą przepukliną pachwinową. Przeanalizowano 182 dorosłych chorych operowanych doraźnie w ciągu 10 lat, od stycznia 1999 do czerwca 2009 roku. Resekcja jelita była konieczna u **15,4%** (28 ze 182). Model regresji logistycznej wskazał trzy niezależne czynniki ryzyka resekcji jelita: brak ubezpieczenia zdrowotnego (iloraz szans 5, _p_ = 0,005), jawne zapalenie otrzewnej (iloraz szans 11,52, _p_ = 0,019) oraz przepuklina udowa (iloraz szans 8,31, _p_ < 0,001)."
+    },
+    {
+     "t": "p",
+     "pl": "Wielu autorów podaje, że wczesne wykrycie przejścia przepukliny uwięźniętej w zadzierzgniętą jest trudne zarówno klinicznie, jak i laboratoryjnie. Za częste wskaźniki niedrożności z zadzierzgnięciem uważa się objawy zespołu ogólnoustrojowej reakcji zapalnej (SIRS) – gorączkę, tachykardię i leukocytozę – oraz wzmożone napięcie powłok. Sarr i wsp. wykazali jednak, że zestaw czterech klasycznych objawów zadzierzgnięcia (stały ból brzucha, gorączka, tachykardia i leukocytoza) nie odróżnia niedrożności z zadzierzgnięciem od zwykłej. Shatlla i wsp. donosili o małej częstości tych klasycznych objawów i stwierdzili, że ich obecność wskazuje na zaawansowane zadzierzgnięcie, a więc ma ograniczoną wartość dla wczesnego rozpoznania. W 2004 roku Tsumura i wsp. opublikowali badanie retrospektywne nad SIRS jako czynnikiem zapowiadającym niedrożność jelita cienkiego z zadzierzgnięciem; w analizie wieloczynnikowej obecność SIRS wraz z obroną mięśniową niezależnie zapowiadała zadzierzgnięcie."
+    },
+    {
+     "t": "p",
+     "pl": "Spośród możliwych badań dodatkowych kinaza kreatynowa (CPK) wydaje się względnie wiarygodnym wskaźnikiem wczesnego zadzierzgnięcia jelita. Icoz i wsp. opublikowali badanie prospektywne nad przydatnością pomiaru D-dimeru w surowicy jako możliwego wskaźnika rozpoznawczego zadzierzgniętej przepukliny jelitowej. Autorzy uznali, że oznaczenie D-dimeru należy wykonywać u chorych zgłaszających się ze stanami nagłymi dotyczącymi jelit, by lepiej oceniać i przewidywać zdarzenia niedokrwienne. Mimo małej swoistości podwyższone stężenie D-dimeru przy przyjęciu silnie korelowało z niedokrwieniem jelita."
+    },
+    {
+     "t": "p",
+     "pl": "W 2012 roku opublikowano badanie retrospektywne sprawdzające, czy różne parametry laboratoryjne pozwalają przewidzieć żywotność jelita przy zadzierzgnięciu u chorych z niedrożnością. Włączono 40 chorych z rozpoznanym zadzierzgnięciem jelita, operowanych w ciągu 72 godzin od początku objawów. Jedynym parametrem laboratoryjnym istotnie związanym z brakiem żywotności jelita było stężenie mleczanu (_p_ < 0,01, test U Manna-Whitneya). Pozostałe dane laboratoryjne nie wykazały istotnych statystycznie związków. Autorzy uznali, że stężenie mleczanu we krwi tętniczej **co najmniej 2,0 mmol/l** jest przydatnym wskaźnikiem zadzierzgnięcia z martwym jelitem."
+    },
+    {
+     "t": "p",
+     "pl": "Metody wczesnego rozpoznawania zadzierzgnięcia jelita znacznie się rozwinęły wraz z udoskonaleniem technik radiologicznych, takich jak tomografia komputerowa. Jancelewicz i wsp. opublikowali analizę retrospektywną, w której najistotniejszym niezależnym czynnikiem zapowiadającym zadzierzgnięcie jelita było **osłabione wzmocnienie ściany jelita w TK – czułość 56%, swoistość 94%**. Podwyższona liczba krwinek białych i obrona mięśniowa w badaniu przedmiotowym miały jedynie umiarkowaną wartość zapowiadającą. Trzeba jednak zauważyć, że u chorych z niedrożnością jelita cienkiego jedyną zmienną niezależnie zapowiadającą zadzierzgnięcie była podwyższona liczba krwinek białych."
+    },
+    {
+     "t": "p",
+     "pl": "W 2014 roku Kahramanca i wsp. przeanalizowali retrospektywnie rolę liczby krwinek białych i fibrynogenu jako czynników zapowiadających uwięźnięcie przepukliny brzusznej. Porównując 100 chorych z przepukliną uwięźniętą ze 100 chorymi z przepukliną niepowikłaną, wykazali, że wysokie wartości krwinek białych i fibrynogenu istotnie zapowiadały chorobowość i obciążenie kosztami (_p_ < 0,001)."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Dostęp laparoskopowy"
+  },
+  {
+   "t": "p",
+   "pl": "**Laparoskopia diagnostyczna może być przydatnym narzędziem do oceny żywotności jelita po samoistnym odprowadzeniu zadzierzgniętej przepukliny pachwinowej (zalecenie stopnia 2B).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Naprawę przepuklin uwięźniętych – zarówno brzusznych, jak i pachwinowych – można wykonać z dostępu laparoskopowego, gdy nie ma zadzierzgnięcia ani podejrzenia konieczności resekcji jelita; w takich przypadkach lepszy jest otwarty dostęp przedotrzewnowy (zalecenie stopnia 2C).**"
+  },
+  {
+   "t": "more",
+   "title": "Dowody: laparoskopia i hernioskopia w trybie doraźnym",
+   "sum": "Niewiele prac dotyczy laparoskopii w trybie doraźnym. Serie retrospektywne (Landau i Kyzer 2004, prace z 2008 i 2009 roku) wykazały wykonalność i bezpieczeństwo naprawy laparoskopowej uwięźniętych przepuklin brzusznych i pooperacyjnych; ważnym czynnikiem dobrego wyniku była zakładka siatki 5 cm w nieskażonej jamie brzusznej. W dużych nieodprowadzalnych przepuklinach mosznowych opisano technikę łączącą naprawę przezotrzewnową z małym cięciem w pachwinie do wycięcia zrośniętej sieci.\n\nPrzegląd systematyczny z 2009 roku objął 7 prac i 328 przypadków leczonych techniką TEP albo TAPP; laparoskopia pozwala też wyciąć jelito i zaopatrzyć utajoną przepuklinę po stronie przeciwnej, obecną w 11,2–50% przypadków. W analizie 188 chorych ze zadzierzgniętą przepukliną pachwinową (57 laparoskopowo, 131 otwarcie) grupa laparoskopowa miała istotnie mniej zakażeń rany (p < 0,018) bez wzrostu nawrotów (p < 0,815).\n\nHernioskopia – technika mieszana laparoskopowo-otwarta – służy ocenie żywotności uwięźniętej pętli i pozwala uniknąć niepotrzebnej laparotomii. W badaniu z randomizacją z 2009 roku (grupa A: 21 chorych z laparoskopią przez worek, grupa B: 20 bez) mediana pobytu wyniosła 28 wobec 34 godzin, w grupie B wystąpiły cztery poważne powikłania, dwie niepotrzebne laparotomie i dwa zgony, a w grupie A żadne.",
+   "min": 3,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Niewiele prac skupiło się na dostępie laparoskopowym w doraźnej operacji przepukliny."
+    },
+    {
+     "t": "p",
+     "pl": "W 2004 roku Landau i Kyzer opublikowali badanie retrospektywne nad laparoskopią w zaopatrywaniu uwięźniętych przepuklin pooperacyjnych i brzusznych. Autorzy twierdzili, że naprawa laparoskopowa jest wykonalna i może być bezpiecznie stosowana u chorych z uwięźniętą przepukliną pooperacyjną i brzuszną."
+    },
+    {
+     "t": "p",
+     "pl": "W 2007 roku opublikowano serię chorych z dużymi nieodprowadzalnymi przepuklinami pachwinowymi (sieciowymi), leczonych laparoskopowo bez konwersji. Autorzy opisali technikę ułatwiającą całkowite usunięcie zawartości worka: wykonywano laparoskopową naprawę przezotrzewnową dużych nieodprowadzalnych przepuklin mosznowych z usunięciem jak największej ilości sieci, a następnie z małego cięcia w pachwinie wycinano zrośniętą sieć z dalszej części worka."
+    },
+    {
+     "t": "p",
+     "pl": "Inne badanie retrospektywne z 2008 roku dotyczyło roli laparoskopii w leczeniu uwięźniętych (nieodprowadzalnych) przepuklin brzusznych. Autorzy uznali, że laparoskopowa naprawa przepuklin powłok brzusznych może być wykonywana bezpiecznie, z niską częstością powikłań, nawet przy uwięźnięciu. Ważnym czynnikiem zapowiadającym dobry wynik było ostrożne odprowadzenie jelita z uwolnieniem zrostów oraz naprawa siatką w nieskażonej jamie brzusznej (bez przypadkowego otwarcia jelita) z **zakładką siatki 5 cm**."
+    },
+    {
+     "t": "p",
+     "pl": "W 2009 roku opublikowano badanie retrospektywne nad technikami laparoskopowymi w leczeniu przepuklin pooperacyjnych w trybie doraźnym. Wyniki tej serii również wykazały wykonalność operacji laparoskopowej w uwięźniętych przepuklinach pooperacyjnych leczonych doraźnie."
+    },
+    {
+     "t": "p",
+     "pl": "Dodatkowo w przeglądzie systematycznym z 2009 roku zidentyfikowano prace o laparoskopowym leczeniu, odprowadzaniu i naprawie uwięźniętych lub zadzierzgniętych przepuklin pachwinowych z lat 1989–2008. Objął on 7 prac opisujących 328 przypadków leczonych techniką całkowicie zewnątrzotrzewnową (TEP) albo przezbrzuszną przedotrzewnową (TAPP). Laparoskopia pozwala też w razie potrzeby wyciąć jelito albo zaopatrzyć utajoną przepuklinę po stronie przeciwnej, obecną w **11,2–50%** przypadków. Autorzy uznali naprawę laparoskopową za zabieg wykonalny o akceptowalnych wynikach, zaznaczając, że jej skuteczność wymaga dalszych badań, najlepiej większych, wieloośrodkowych badań z randomizacją."
+    },
+    {
+     "t": "p",
+     "pl": "Czteroletnia analiza retrospektywna 188 chorych operowanych doraźnie z powodu zadzierzgniętej przepukliny pachwinowej (57 laparoskopowo i 131 metodą otwartą, z odpowiednio jedną i dziesięcioma resekcjami jelita, _p_ = 0,117) wykazała istotnie niższą częstość zakażenia rany (_p_ < 0,018) w grupie laparoskopowej, bez wyższego odsetka nawrotów (_p_ < 0,815)."
+    },
+    {
+     "t": "p",
+     "pl": "Hernioskopia to mieszana technika laparoskopowo-otwarta dla uwięźniętych przepuklin pachwinowych. Sprawdza się zwłaszcza w ocenie żywotności uwięźniętej pętli, pozwalając uniknąć niepotrzebnej laparotomii. W prospektywnym badaniu z randomizacją z 2009 roku oceniano wpływ laparoskopii przez worek przepuklinowy na chorobowość i śmiertelność w przypadkach samoistnego odprowadzenia zadzierzgniętej zawartości przed oceną jej żywotności. Dziewięćdziesięciu pięciu chorych przydzielono losowo do dwóch grup: grupy A (21 chorych z laparoskopią przez worek) i grupy B (20 chorych bez laparoskopii). Mediana pobytu w szpitalu wyniosła 28 godzin w grupie A i 34 godziny w grupie B. Czterech chorych z grupy B miało poważne powikłania, a w grupie A nie było ich wcale. W grupie B doszło do dwóch niepotrzebnych laparotomii i dwóch zgonów. Autorzy uznali, że laparoskopia przez worek przepuklinowy wydaje się dokładną i bezpieczną metodą zapobiegania niepotrzebnej laparotomii, a u chorych dużego ryzyka przyczynia się do zmniejszenia chorobowości."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Pole operacyjne czyste – rana klasy I CDC"
+  },
+  {
+   "t": "p",
+   "pl": "**Stosowanie siatki w czystym polu operacyjnym (rana klasy I CDC) wiąże się z mniejszym odsetkiem nawrotów niż naprawa tkankowa, bez wzrostu częstości zakażenia rany. U chorych z uwięźnięciem jelita bez cech zadzierzgnięcia i bez jednoczasowej resekcji jelita (czyste pole operacyjne) zaleca się naprawę z użyciem siatki syntetycznej (zalecenie stopnia 1A).**"
+  },
+  {
+   "t": "more",
+   "title": "Dowody: siatka w polu czystym",
+   "sum": "Brak niedokrwienia ściany jelita oznacza małe ryzyko translokacji bakteryjnej i małe ryzyko zakażenia siatki syntetycznej. W prospektywnym badaniu z randomizacją Abdel-Baki i wsp. (42 chore ostre przepukliny okołopępkowe, po 21 na grupę) częstość zakażenia rany nie różniła się istotnie, ale po średnio 16 ± 5,5 miesiąca były cztery nawroty w grupie naprawy tkankowej (19%) i żaden w grupie z siatką (p < 0,05).\n\nW sześcioletnim badaniu prospektywnym Abd Ellatifa i wsp. (115 chorych) zakażenie rany i nawrót wystąpiły u 4,3% przy średniej obserwacji 42 miesięcy. U Venary i wsp. (166 chorych: 64 z siatką, 102 bez) naprawa siatką nie zwiększyła powikłań (p = 0,89) ani zakażeń miejsca operowanego (p = 0,95). W badaniu prospektywnym 202 chorych z ostro uwięźniętą przepukliną pachwinową częstość zakażenia rany, zakażenia siatki i nawrotu była skrajnie mała.",
+   "min": 2,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "U chorych z uwięźnięciem jelita bez cech zadzierzgnięcia i bez jednoczasowej resekcji jelita pole operacyjne uznaje się za czyste, a ryzyko zakażenia siatki syntetycznej jest małe. Brak niedokrwienia ściany jelita sprawia, że chorzy są mniej narażeni na translokację bakteryjną. Wykazano korzyści ze stosowania siatki w polu czystym: małą częstość powikłań odległych i zmniejszenie liczby nawrotów."
+    },
+    {
+     "t": "p",
+     "pl": "Opublikowano wiele małych badań retrospektywnych porównujących siatkę ze szwem w leczeniu ostrych nieodprowadzalnych przepuklin. W prospektywnym badaniu z randomizacją Abdel-Baki i wsp. porównali naprawę siatką (grupa 1, 21 chorych) z naprawą tkankową (grupa 2, 21 chorych) w 42 przypadkach ostrej przepukliny okołopępkowej. Różnica częstości zakażenia rany między grupami nie była istotna statystycznie. W obserwacji (średnio 16 ± 5,5 miesiąca) stwierdzono **cztery nawroty w grupie 2 (4 z 21, 19%) i żadnego w grupie 1** (_p_ < 0,05)."
+    },
+    {
+     "t": "p",
+     "pl": "Sześcioletnie badanie prospektywne Abd Ellatifa i wsp. objęło 115 chorych operowanych z powodu ostro uwięźniętej przepukliny powłok brzusznych. Wyniki wykazały małą częstość zakażenia rany (4,3%) i nawrotu (4,3%) przy średniej obserwacji 42 miesięcy. Autorzy uznali, że hernioplastyka z siatką jest zasadnicza dla zapobiegania nawrotowi i bezpieczna w zaopatrywaniu ostro uwięźniętych przepuklin."
+    },
+    {
+     "t": "p",
+     "pl": "Badanie retrospektywne Venary i wsp. porównało 30-dniowe wyniki po doraźnej operacji przepukliny (pachwinowej, udowej i pępkowej) z siatką i bez niej. Objęło 166 chorych: 64 leczonych z siatką i 102 bez. Wśród 64 chorych z siatką czterech miało jednoczasową resekcję jelita; wśród 102 chorych z naprawą pierwotną – 21. Naprawa siatką nie wiązała się z istotnym wzrostem powikłań (_p_ = 0,89) ani z zakażeniem miejsca operowanego (_p_ = 0,95), ogólną chorobowością (iloraz szans 1,5; przedział ufności 95%; _p_ = 0,458) ani poważnymi powikłaniami (iloraz szans 1,2; przedział ufności 95%; _p_ = 0,77)."
+    },
+    {
+     "t": "p",
+     "pl": "Nowsze badanie prospektywne objęło 202 chorych z ostro uwięźniętą przepukliną pachwinową. Wyniki wykazały skrajnie małą częstość zakażenia rany, zakażenia siatki i nawrotu. Autorzy uznali stosowanie siatki w przepuklinach uwięźniętych za bezpieczne."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Pole operacyjne czysto-skażone – rana klasy II CDC"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z powikłaną przepukliną z zadzierzgnięciem jelita lub z jednoczasową koniecznością resekcji jelita, bez masywnego wylania treści jelitowej (pole czysto-skażone, rana klasy II CDC), można wykonać doraźną naprawę z użyciem siatki syntetycznej – bez wzrostu 30-dniowej chorobowości związanej z raną – a wiąże się to z istotnie mniejszym ryzykiem nawrotu, niezależnie od wielkości ubytku przepuklinowego (zalecenie stopnia 1A).**"
+  },
+  {
+   "t": "more",
+   "title": "Dowody: siatka przy zadzierzgnięciu i resekcji jelita",
+   "sum": "Dowody są niejednorodne. Przeciw siatce: Xourafas i wsp. (2010) stwierdzili, że przy naprawie przepukliny brzusznej z jednoczasową resekcją jelita siatka syntetyczna była jedynym istotnym czynnikiem ryzyka zakażenia; w jednej serii 60 chorych resekcja jelita wiązała się z 38% zakażeń rany. Metaanaliza 9 prac z 2014 roku, mimo niższych zakażeń (iloraz szans 0,46) i nawrotów (0,2) w grupie z siatką, nie pozwoliła zalecić siatki przy resekcji jelita.\n\nZa siatką: duże badanie NSQIP (Choi i wsp., 6721 przypadków czysto-skażonych, 3879 z siatką) nie wykazało różnicy w głębokim zakażeniu miejsca operowanego ani powrocie na blok w ciągu 30 dni. Haskins i wsp. (1357 chorych, rana klasy II, baza ACS NSQIP) również nie znaleźli różnicy. U Abd Ellatifa i wsp. (163 chorych, w tym 48 z resekcją jelita) nie było różnic w chorobowości, zakażeniu rany ani nawrocie. U Nieuwenhuizena i wsp. zakażenie rany było nawet częstsze po szwie pierwotnym (35%) niż po siatce (22%). Serie Vixa, Biroliniego i Geislera podają 10,6%, 20% i 7% powikłań rany; w badaniu Kassema i El-Haddada (60 chorych, 12 resekcji jelita) zakażenie rany wystąpiło u 11,6%, a nawrót u 3%.\n\nW przepuklinach pachwinowych Ueda i wsp. (27 chorych) i Bessa i wsp. (234 chorych, w tym 34 z resekcją martwego jelita, p = 0,7) zgodnie uznali, że martwa zawartość nie jest przeciwwskazaniem do naprawy wszczepem. U Venary i wsp. resekcja jelita była czynnikiem ryzyka powikłań ogólnych i poważnych, ale nie zakażenia miejsca operowanego (p = 0,42).",
+   "min": 6,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Stosowanie wszczepów syntetycznych w polu czysto-skażonym jest rzadko opisywane; większość prac na ten temat dotyczy operacji planowych."
+    },
+    {
+     "t": "p",
+     "pl": "W 2000 roku Mandalà i wsp. opublikowali serię chorych z przepuklinami pooperacyjnymi leczonych wszczepami niewchłanialnymi w połączeniu z operacją trzewną. Mała częstość powikłań ropnych – bez konieczności usunięcia wszczepu i bez nawrotów w krótkim okresie – pokazała, że naprawa siatką niewchłanialną w polu potencjalnie skażonym jest bezpieczna."
+    },
+    {
+     "t": "p",
+     "pl": "Badania retrospektywne Vixa i wsp., Biroliniego i wsp. oraz Geislera i wsp. podają częstość powikłań związanych z raną na poziomie odpowiednio **10,6%, 20% i 7%** po zastosowaniu siatki w zabiegach czysto-skażonych i skażonych. Badanie retrospektywne Campanellego i wsp. objęło 10 napraw z wszczepem w polu potencjalnie skażonym i nie wykazało żadnych poważnych ani drobnych powikłań po 21 miesiącach obserwacji."
+    },
+    {
+     "t": "p",
+     "pl": "Z drugiej strony w 2010 roku Xourafas i wsp. zbadali retrospektywnie wpływ użycia siatki w naprawie przepuklin brzusznych z jednoczasową resekcją jelita z powodu nowotworu albo niedrożności. Stwierdzili istotnie większą częstość zakażenia pooperacyjnego u chorych z wszczepem niż bez. W analizie regresji wieloczynnikowej użycie siatki syntetycznej było jedynym istotnym czynnikiem ryzyka, niezależnie od innych zmiennych, takich jak drenaż, wielkość ubytku czy rodzaj resekcji jelita."
+    },
+    {
+     "t": "p",
+     "pl": "Duże badanie z amerykańskiego programu NSQIP (Choi i wsp.) porównało wyniki po naprawie przepukliny brzusznej w okresie 5 lat, od 1 stycznia 2005 do 4 kwietnia 2010 roku, obejmując **6721 przypadków czysto-skażonych**, z czego 3879 z siatką i 2842 bez. Nie wykazano istotnej różnicy w częstości głębokiego zakażenia miejsca operowanego ani powrotu na blok operacyjny w ciągu 30 dni między grupami."
+    },
+    {
+     "t": "p",
+     "pl": "Jedną z nielicznych prac o doraźnej naprawie przepukliny jest mała analiza retrospektywna Nieuwenhuizena i wsp. obejmująca 23 chorych operowanych doraźnie z resekcją jelita; co zaskakujące, wykazała ona większą częstość zakażenia rany w grupie szwu pierwotnego (5 z 14, 35%) niż w grupie z siatką (2 z 9, 22%). Inna analiza retrospektywna doraźnych napraw uwięźniętych przepuklin pooperacyjnych z wszczepem i jednoczasową resekcją jelita w polu potencjalnie skażonym, obejmująca 60 chorych, wykazała natomiast, że resekcja jelita wiązała się z dużą częstością zakażenia rany (38%)."
+    },
+    {
+     "t": "p",
+     "pl": "Sześcioletnie badanie prospektywne Abd Ellatifa i wsp. objęło 163 chorych, u których ostro uwięźniętą przepuklinę powłok zaopatrzono siatką; u 48 konieczna była resekcja jelita z zespoleniem, u 155 nie. Nie stwierdzono istotnej różnicy w chorobowości pooperacyjnej, zakażeniu rany ani częstości nawrotu między grupami. Autorzy uznali więc, że naprawa siatką jest zasadnicza dla zapobiegania nawrotowi i bezpieczna w ostro uwięźniętych przepuklinach, także przy resekcji jelita."
+    },
+    {
+     "t": "p",
+     "pl": "W 2013 roku opublikowano badanie prospektywne podsumowujące 7 lat doświadczeń z naprawą wszczepem w ostro uwięźniętych lub zadzierzgniętych przepuklinach brzusznych. Resekcję z zespoleniem martwego jelita cienkiego wykonano u 18 chorych (23%) i nie uznano jej za przeciwwskazanie do naprawy wszczepem."
+    },
+    {
+     "t": "p",
+     "pl": "Haskins i wsp. ocenili wyniki doraźnych napraw przepuklin brzusznych u 1357 chorych z raną klasy II CDC z bazy ACS NSQIP i nie znaleźli istotności statystycznej w chorobowości związanej z raną ani w dodatkowej 30-dniowej chorobowości i śmiertelności między naprawą z siatką a bez niej. Autorzy uznali, że doraźną naprawę przepukliny brzusznej z siatką można bezpiecznie wykonać w ranie klasy II CDC."
+    },
+    {
+     "t": "p",
+     "pl": "Badanie z randomizacją Kassema i El-Haddada porównało siatkę polipropylenową położoną nakładkowo (_onlay_) i podpartą siecią lub otrzewną z wszczepieniem wkładkowym (_inlay_) siatki złożonej na bazie polipropylenu u 60 chorych z powikłanymi przepuklinami brzusznymi o szerokim ubytku, w tym z 12 resekcjami jelita. Po operacji u siedmiu chorych doszło do zakażenia rany (11,6%), a u dwóch do nawrotu (3%) – odpowiednio po 3 i 8 miesiącach."
+    },
+    {
+     "t": "p",
+     "pl": "Niektórzy autorzy twierdzą, że naprawę przepuklin brzusznych wszczepem można bezpiecznie wykonać wraz z jednoczasową operacją jelita grubego: ich zdaniem takie łączone zabiegi mają akceptowalną częstość powikłań infekcyjnych i nawrotu, a dowodów na unikanie siatki syntetycznej w polu czysto-skażonym jest za mało, o ile stosuje się właściwą technikę."
+    },
+    {
+     "t": "p",
+     "pl": "Również wyniki badania retrospektywnego Uedy i wsp., obejmującego 27 chorych operowanych z powodu zadzierzgniętej przepukliny pachwinowej z resekcją jelita cienkiego (10 z siatką i 17 bez), nie wykazały istotnych statystycznie różnic w chorobowości między grupami. Autorzy uznali, że zadzierzgniętej przepukliny pachwinowej nie można uważać za przeciwwskazanie do naprawy siatką nawet przy resekcji jelita."
+    },
+    {
+     "t": "p",
+     "pl": "Nowsze badanie prospektywne Bessy i wsp. objęło 234 chorych z ostrą lub zadzierzgniętą przepukliną pachwinową, z czego u 34 wykonano resekcję z zespoleniem martwego jelita. Wyniki nie wykazały istotnej różnicy (_p_ = 0,7) w częstości zakażenia rany ani siatki między przepuklinami z żywą a martwą zawartością. Autorzy uznali, że obecność martwego jelita nie może być uważana za przeciwwskazanie do naprawy wszczepem."
+    },
+    {
+     "t": "p",
+     "pl": "W badaniu retrospektywnym Venary i wsp., w podgrupie 25 chorych operowanych doraźnie z jednoczasową resekcją jelita (czterech z siatką i 21 z naprawą pierwotną), resekcja jelita okazała się czynnikiem ryzyka ogólnych powikłań pooperacyjnych (_p_ > 0,0001) i poważnych powikłań (_p_ = 0,003), ale nie zakażenia miejsca operowanego (_p_ = 0,42). Autorzy uznali naprawę siatką za bezpieczną, ponieważ po analizie wieloczynnikowej założenie siatki nie było istotnym czynnikiem zapowiadającym powikłanie pooperacyjne (_p_ = 0,458)."
+    },
+    {
+     "t": "p",
+     "pl": "W 2014 roku opublikowano przegląd systematyczny z metaanalizą 9 prac nad optymalną techniką leczenia zadzierzgniętej przepukliny pachwinowej (siatka a brak siatki). Częstość zakażenia rany okazała się niższa w grupie z siatką niż w grupie kontrolnej (iloraz szans 0,46; przedział ufności 95%; _p_ = 0,07), a częstość nawrotu również niższa w grupie z siatką (iloraz szans 0,2; przedział ufności 95%; _p_ = 0,02). Mimo to autorzy uznali, że praca nie pozwala obecnie zalecić siatki w przypadku resekcji jelita, choć częstość zakażenia miejsca operowanego była podobna przy naprawie z siatką i bez niej, gdy porównywano przypadki z resekcją jelita i bez niej (iloraz szans 1,50; _p_ = 0,73)."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Pole operacyjne skażone i brudne – rany klasy III i IV CDC"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych stabilnych z przepukliną zadzierzgniętą z martwicą jelita lub masywnym wylaniem treści jelitowej podczas resekcji (pole skażone, rana klasy III CDC) albo z zapaleniem otrzewnej z powodu perforacji jelita (pole brudne, rana klasy IV CDC) zaleca się naprawę pierwotną, gdy ubytek jest mały (poniżej 3 cm). Gdy szew bezpośredni nie jest wykonalny, do naprawy można użyć siatki biologicznej (zalecenie stopnia 2C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Wybór między siatką biologiczną z wiązaniami poprzecznymi a bez nich należy rozważyć w zależności od wielkości ubytku i stopnia skażenia (zalecenie stopnia 2C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Jeśli siatka biologiczna nie jest dostępna, realną alternatywą jest naprawa siatką poliglaktynową albo prowadzenie rany otwartej z odroczoną naprawą (zalecenie stopnia 2C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych niestabilnych (z ciężką sepsą lub wstrząsem septycznym) zaleca się prowadzenie otwarte, by zapobiec zespołowi ciasnoty wewnątrzbrzusznej; ciśnienie wewnątrzbrzuszne można mierzyć śródoperacyjnie (zalecenie stopnia 2C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Po ustabilizowaniu chorego chirurg powinien dążyć do wczesnego, ostatecznego zamknięcia powłok. Pierwotne zamknięcie powięzi jest możliwe tylko wtedy, gdy ryzyko nadmiernego napięcia albo nawrotu nadciśnienia wewnątrzbrzusznego jest minimalne (zalecenie stopnia 2C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Gdy wczesne ostateczne zamknięcie powięzi nie jest możliwe, można stopniowo próbować zamykania przy każdej rewizji rany operacyjnej. Siatki biologiczne z wiązaniami poprzecznymi można rozważyć jako odroczone rozwiązanie w odtwarzaniu powłok brzusznych (zalecenie stopnia 2C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Gdy nie da się osiągnąć ostatecznego zamknięcia powięzi, realnym rozwiązaniem jest zamknięcie samej skóry, a powstałe wytrzewienie można zaopatrzyć później, odroczonym zamknięciem powłok z naprawą siatką syntetyczną (zalecenie stopnia 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Technika rozdzielenia komponentów może być przydatnym i tanim rozwiązaniem w naprawie dużych przepuklin powłok brzusznych w linii pośrodkowej (zalecenie stopnia 1B).**"
+  },
+  {
+   "t": "more",
+   "title": "Dowody: pole skażone i brudne, siatki biologiczne i otwarty brzuch",
+   "sum": "Po naprawie siatką polipropylenową w ranie klasy III opisywano 21% zakażeń (Kelly i Behrman), a u Carbonella i wsp. 30-dniowa częstość zakażenia miejsca operowanego wyniosła 7,1% w polu czysto-skażonym i 19,0% w skażonym. Siatki wchłanialne skazują chorego na nawrót, bo ulegają całkowitemu rozpuszczeniu. Siatki biologiczne dzieli się według pochodzenia, rodzaju macierzy kolagenowej, procesu odkomórkowienia i obecności wiązań poprzecznych; te z wiązaniami przebudowują się częściowo i lepiej znoszą obciążenia mechaniczne.\n\nWyniki siatek biologicznych są niejednoznaczne. Han i wsp. (63 chorych, ludzka odkomórkowiona macierz skórna): 1,6% zakażeń i 15,9% nawrotów po 43 miesiącach; czynniki nawrotu to BMI, wielkość ubytku i liczba użytych siatek. Przegląd Lee i wsp. (32 prace): w polach skażonych i brudnych częstość zakażenia rany podobna, ale przepuklina nawracała u 27,2% po siatkach biologicznych wobec 3,2% po syntetycznych niewchłanialnych. De Simone i wsp. (71 chorych): wczesne zakażenie rany u 29,57%, nawrót u 26,76% po średnio 27,2 miesiąca; czynniki ryzyka to ASA co najmniej 3, palenie, cukrzyca, przewlekła immunosupresja, wcześniejsza naprawa i brudne pole. Haskins i wsp. (1092 chorych, rany III i IV) nie znaleźli różnicy między naprawą z siatką a bez niej. Przeglądy popierają siatki biologiczne, ale opierają się na seriach i opisach przypadków, a różnica ceny wobec siatek syntetycznych jest ogromna.\n\nNadciśnienie wewnątrzbrzuszne już na poziomie 15 mmHg zmniejsza mikrokrążenie jelitowe i prowadzi do „ostrego uszkodzenia jelita\", translokacji bakteryjnej i niewydolności wielonarządowej. Zapobiega się temu otwartym brzuchem; terapia podciśnieniowa otrzewnej może modulować zapalenie ogólnoustrojowe. Po stabilizacji dąży się do wczesnego zamknięcia; zamknięcie wspomagane podciśnieniem z pociąganiem powięzi siatką (VACM, 50 wobec 54 chorych) dało wyższy odsetek zamknięć powięzi. W serii Ordoneza i wsp. (217 chorych z ciężkim zapaleniem otrzewnej) ostateczne zamknięcie powięzi uzyskano u 51%, a 68% pozostałych zaopatrzono zamknięciem samej skóry. Po technice rozdzielenia komponentów (Ramirez i wsp., 1990) opisywano nawroty do 38,7%; przy wyjątkowo dużych ubytkach możliwy jest mikronaczyniowy płat z powięzi szerokiej uda.",
+   "min": 11,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "W zapaleniu otrzewnej o etiologii bakteryjnej chory musi być operowany w polu skażonym – pole operacyjne jest zakażone, a ryzyko zakażenia miejsca operowanego bardzo duże. Po doraźnych naprawach przepukliny siatką polipropylenową w ranie klasy III CDC opisywano dużą częstość zakażeń. Badanie retrospektywne Kelly’ego i Behrmana podało **21% zakażeń** w serii doraźnych i planowych napraw przepuklin pooperacyjnych. Carbonell i wsp. zbadali otwarte naprawy przepuklin brzusznych siatką polipropylenową umieszczoną zamostkowo (w pozycji zaotrzewnowo-pozamięśniowej) w polu czysto-skażonym i skażonym: 30-dniowa częstość zakażenia miejsca operowanego wyniosła odpowiednio **7,1% i 19,0%**."
+    },
+    {
+     "t": "p",
+     "pl": "Część autorów badała wszczepy wchłanialne. Użycie wszczepu wchłanialnego naraża jednak chorego na nieunikniony nawrót przepukliny. Siatki te po wszczepieniu wywołują odczyn zapalny, który w reakcji hydrolitycznej całkowicie trawi i usuwa wszczepiony materiał. Duże ryzyko nawrotu tłumaczy się właśnie całkowitym rozpuszczeniem podparcia."
+    },
+    {
+     "t": "p",
+     "pl": "Wszczepy biologiczne stosuje się najczęściej w polach zakażonych przy dużych, złożonych naprawach powłok brzusznych. Siatka biologiczna, która po wszczepieniu ulega unaczynieniu i przebudowie w tkankę własną, może być w tych złożonych sytuacjach mniej obciążającą alternatywą dla siatek syntetycznych, z dobrymi wynikami również u chorych z upośledzoną odpornością. Wszczepiając siatkę biologiczną, chirurg dostarcza rusztowanie z macierzy zewnątrzkomórkowej na bazie kolagenu, na którym fibroblasty gospodarza mogą pobudzić angiogenezę i odkładać nowy kolagen. Niesyntetyczny materiał sprawia, że siatka biologiczna jest mniej podatna na zakażenie. Siatki biologiczne dzieli się według gatunku pochodzenia (alogeniczne albo ksenogeniczne), rodzaju użytej macierzy kolagenowej (skóra właściwa, osierdzie albo błona podśluzowa jelita), procesu odkomórkowienia, obecności lub braku wiązań poprzecznych, wymagań co do temperatury przechowywania oraz konieczności nawodnienia. Ze względu na obecność wiązań poprzecznych wszczepy biologiczne dzielą się na dwie podgrupy: **częściowo przebudowujące się (z wiązaniami poprzecznymi) i całkowicie przebudowujące się (bez tych wiązań)**. Dzięki dodatkowym wiązaniom te częściowo przebudowujące się lepiej i dłużej znoszą obciążenia mechaniczne."
+    },
+    {
+     "t": "p",
+     "pl": "Wiele badań retrospektywnych opisywało obiecującą rolę siatki biologicznej w polach skażonych, ale większość z nich nie dotyczyła doraźnych napraw przepuklin uwięźniętych. Choć siatka biologiczna jest w tych sytuacjach bezpieczna, jej trwałość w długim okresie wciąż nie została wykazana. Duże wieloośrodkowe badanie retrospektywne porównało szew, siatkę syntetyczną i macierz biologiczną w naprawie przepuklin brzusznych w polu skażonym: w analizie wieloczynnikowej macierz biologiczna wiązała się z nieistotnym zmniejszeniem liczby zakażeń miejsca operowanego i nawrotów, a siatka syntetyczna z mniejszą liczbą nawrotów niż szew i nieistotnym wzrostem zakażeń."
+    },
+    {
+     "t": "p",
+     "pl": "Badanie prospektywne Cateny i wsp. z 2007 roku dotyczyło naprawy powikłanych przepuklin pooperacyjnych wszczepami ze świńskiego kolagenu skórnego; hernioplastyka tymi wszczepami okazała się bezpiecznym i skutecznym rozwiązaniem w trudnych przypadkach skażonych. Coccolini i wsp. opublikowali wyniki pierwszych 193 chorych z Włoskiego Rejestru Wszczepów Biologicznych; to prospektywne badanie wieloośrodkowe wskazuje na przydatność, wszechstronność i łatwość stosowania wszczepów biologicznych w wielu różnych sytuacjach, w tym w polach skażonych. Przegląd piśmiennictwa Coccoliniego i wsp. objął stosowanie siatek biologicznych do rekonstrukcji powłok brzusznych w trybie doraźnym i planowym u chorych po przeszczepieniu i podał częstość powikłań **9,4%**."
+    },
+    {
+     "t": "p",
+     "pl": "W 2014 roku Han i wsp. opublikowali badanie retrospektywne obejmujące 63 chorych operowanych doraźnie z powodu ostro uwięźniętych przepuklin powłok brzusznych, u których użyto ludzkiej odkomórkowionej macierzy skórnej: częstość zakażenia była bardzo mała (**1,6%**), a nawrotów **15,9%** w obserwacji 43 miesięcy. Resekcja jelita, wykonana u 33 chorych, nie wpłynęła istotnie na uwypuklenie i odsetek nawrotów (_p_ = 0,262). Co ciekawe, analiza wieloczynnikowa wykazała trzy czynniki istotnie związane z uwypukleniem i nawrotem: BMI (_p_ = 0,008), wielkość ubytku (_p_ = 0,016) i liczbę użytych siatek biologicznych (_p_ = 0,027)."
+    },
+    {
+     "t": "p",
+     "pl": "Przegląd systematyczny Lee i wsp. objął 32 prace o materiałach syntetycznych i biologicznych do wzmocnienia powłok brzusznych w polach skażonych. W polach skażonych lub brudnych częstość zakażenia rany była podobna, ale zbiorcza częstość przepukliny wyniosła **27,2% (przedział ufności 95%: 9,5–44,9) przy siatkach biologicznych i 3,2% (0,0–11,0) przy siatkach syntetycznych niewchłanialnych**. Pozostałe wyniki były porównywalne."
+    },
+    {
+     "t": "p",
+     "pl": "Nowsze wieloośrodkowe prospektywne badanie obserwacyjne De Simone i wsp. objęło 71 chorych operowanych doraźnie z powodu przepukliny brzusznej z użyciem siatki biologicznej. Pole operacyjne było skażone u 27 chorych (38%), potencjalnie skażone u 19 (26,7%) i brudne u 25 (35,2%). Wczesne pooperacyjne zakażenie rany (3.–7. doba) wystąpiło u 21 chorych (29,57%). Z powikłaniami rany wiązały się: wysoka punktacja ASA (co najmniej 3) – iloraz szans 2,82 (1,85–6,43), _p_ = 0,03; palenie – 4,1 (1,73–6,35), _p_ = 0,02; cukrzyca – 3,23 (1,92–4,38), _p_ = 0,04; przewlekła immunosupresja – 2,41 (0,33–5,25), _p_ = 0,003; wcześniejsza naprawa przepukliny – 1,99 (1,5–2,9), _p_ = 0,002; brudne pole operacyjne – 1,87 (0,35–4,4), _p_ = 0,04; umieszczenie wszczepu biologicznego podpowięziowo zewnątrzotrzewnowo – 0,45 (0,27–1,13), _p_ = 0,009; oraz brak zamknięcia powięzi przedniej – 0,33 (0,2–2,3), _p_ = 0,04. Po średnio 27,2 miesiąca obserwacji nawrót przepukliny wystąpił u 19 chorych (26,76%)."
+    },
+    {
+     "t": "p",
+     "pl": "Haskins i wsp. ocenili wyniki doraźnej naprawy przepukliny brzusznej u 1092 chorych z bazy ACS NSQIP i nie znaleźli istotności statystycznej w chorobowości związanej z raną ani w dodatkowej 30-dniowej chorobowości i śmiertelności między naprawą z siatką a bez niej. Uznali, że doraźną naprawę przepukliny brzusznej z siatką można bezpiecznie wykonać także w ranach klasy III i IV CDC."
+    },
+    {
+     "t": "p",
+     "pl": "Stosowanie materiałów biologicznych doprowadziło do nowatorskich sposobów leczenia ubytków powłok brzusznych w polach skażonych, choć nadal brakuje dowodów wysokiej jakości o ich wartości, a różnica ceny między siatką syntetyczną a biologiczną pozostaje ogromna. Wszystkie przeglądy piśmiennictwa znalezione w bazie MEDLINE popierały stosowanie siatki biologicznej w polach skażonych, ale piśmiennictwo w nich zawarte to serie i opisy przypadków o niskim poziomie dowodów. Mimo braku spójnej całości dowodów opublikowane prace sugerują, że wszczepy z wiązaniami poprzecznymi mają najmniejszą częstość niepowodzenia w polach skażonych i jawnie zakażonych. Aby lepiej pokierować chirurgami, należy przeprowadzić prospektywne badania z randomizacją nad wynikami krótko- i długoterminowymi siatek biologicznych."
+    },
+    {
+     "t": "p",
+     "pl": "Badanie prospektywne Beltrána i wsp. objęło 81 kolejnych, niewyselekcjonowanych chorych z powikłaną przepukliną i niedrożnością jelit. Autorzy wykorzystali ciśnienie wewnątrzbrzuszne, mierzone metodą wewnątrzpęcherzową, do oceny ciężkości klinicznej zadzierzgniętych przepuklin i przewidywania zadzierzgnięcia jelita. Chorzy z zadzierzgnięciem jelita i zapaleniem otrzewnej są w stanie krytycznym, zwykle we wstrząsie i obciążeni dużym ryzykiem powikłań septycznych; u nich ciśnienie wewnątrzbrzuszne w czasie operacji może być wysokie. Takie nadciśnienie może leżeć u podstaw wzrostu ciśnień w płucach, spadku rzutu serca, hipoperfuzji trzewnej i skąpomoczu, prowadząc do zespołu ciasnoty wewnątrzbrzusznej. Podwyższone ciśnienie w zaciskającym się przedziale brzusznym, wraz z niezmienioną lub – co bardziej prawdopodobne – zmniejszoną przez chorobę podatnością powłok, znacznie zmniejsza też perfuzję trzewi, prowadząc do ostrego uszkodzenia jelita. To „ostre uszkodzenie jelita\" skutkuje uwolnieniem mediatorów prozapalnych do otrzewnej i do krążenia ogólnego, co prowadzi do pobudzenia neutrofilów, zwiększonej przepuszczalności ściany jelita, przesiąkania płynu do ściany jelita i krezki, translokacji bakterii jelitowych i wchłaniania endotoksyny bakteryjnej. Nawet stosunkowo łagodne nadciśnienie wewnątrzbrzuszne (na przykład **15 mmHg**) opisywano jako zmniejszające mikrokrążenie jelitowe, zwiększające przepuszczalność ściany jelita i wywołujące nieodwracalne zmiany histopatologiczne w jelicie, translokację bakteryjną i zespół niewydolności wielonarządowej."
+    },
+    {
+     "t": "p",
+     "pl": "Zapobiegawcze postępowanie chroniące przed zespołem ciasnoty wewnątrzbrzusznej polega na powstrzymaniu się od zamknięcia powłok, gdy zbliżenie powięzi staje się trudne z powodu nadmiernego napięcia – czyli na „otwartym brzuchu\". Terapia podciśnieniowa jamy otrzewnej może w tej sytuacji łagodzić działanie biomediatorów wywołujących niewydolność odległych narządów i jest dodatkową możliwą korzyścią otwartego brzucha. Nawet wtedy, gdy powłoki da się zamknąć po laparotomii, w której stwierdzono rozlane skażenie spełniające kryteria WSES ciężkiej, powikłanej sepsy wewnątrzbrzusznej, pozostaje sporne, czy powłoki zamykać, czy zostawić otwarte. Jedna operacja i brak długiego pobytu na intensywnej terapii są tańsze i z punktu widzenia chorego korzystniejsze. Rozwija się jednak biologiczne uzasadnienie – z wczesnymi danymi klinicznymi – że otwarty brzuch po ciężkiej, powikłanej sepsie wewnątrzbrzusznej może być korzystniejszy, bo umożliwia terapię podciśnieniową otrzewnej, która może modulować przebieg zapalenia ogólnoustrojowego z postępującą niewydolnością narządów; sygnał przeżycia wymaga potwierdzenia w większych badaniach."
+    },
+    {
+     "t": "p",
+     "pl": "Po ustabilizowaniu chorego głównym celem jest wczesne i ostateczne zamknięcie powłok, by zmniejszyć liczbę powikłań. U wielu chorych pierwotne zamknięcie powięzi jest możliwe w ciągu kilku dni od pierwszej operacji. U innych wczesne ostateczne zamknięcie powięzi nie jest możliwe – wtedy chirurg musi sięgnąć po zamykanie stopniowe, przy każdej rewizji rany. W 2012 roku opublikowano analizę retrospektywną oceniającą zamknięcie wspomagane podciśnieniem z pociąganiem powięzi za pomocą siatki (VACM) jako czasowe zamknięcie powłok. Porównano 50 chorych leczonych tą metodą z 54 technikami bez pociągania (grupa kontrolna). VACM dało wyższy odsetek zamknięć powięzi i niższy odsetek planowanych przepuklin niż metody bez pociągania powięzi."
+    },
+    {
+     "t": "p",
+     "pl": "Czasem zamknięcie powłok udaje się tylko częściowo, co kończy się dużymi, uciążliwymi przepuklinami powłok brzusznych wymagającymi w przyszłości złożonej operacji. Siatki mostkujące ubytek często kończą się uwypukleniem albo nawrotem. Włoska Grupa Robocza ds. Wszczepów Biologicznych zaproponowała algorytm decyzyjny stosowania siatek biologicznych do odtwarzania ubytków powłok brzusznych."
+    },
+    {
+     "t": "p",
+     "pl": "Chirurgia kontroli uszkodzeń (_damage control surgery_) jest szeroko stosowana u chorych po urazach, a jej zastosowanie szybko rośnie w chirurgii stanów nagłych. Można ją zastosować u chorych z niedrożnością z zadzierzgnięciem i zapaleniem otrzewnej spowodowanym perforacją jelita z wylaniem treści w przebiegu powikłanej przepukliny powłok. Chorzy ci są często w stanie krytycznym z powodu powikłań septycznych. Ordonez i wsp. opisali serię 217 chorych nieurazowych z ciężkim zapaleniem otrzewnej leczonych chirurgią kontroli uszkodzeń. Ostateczne zamknięcie powięzi uzyskano u **51%** chorych. Niepowodzenie ostatecznego zamknięcia powięzi wystąpiło u 106 chorych, z czego 72 (68%) zaopatrzono zamknięciem samej skóry. Zamknięcie samej skóry może być rozwiązaniem u chorych, u których nie udało się ostatecznie zamknąć powięzi, i zmniejsza ryzyko powikłań otwartego brzucha oraz zespołu ciasnoty wewnątrzbrzusznej. Takich chorych można odroczyć do opóźnionego ostatecznego zamknięcia powłok z naprawą siatką syntetyczną."
+    },
+    {
+     "t": "p",
+     "pl": "Technikę rozdzielenia komponentów do odtwarzania ubytków powłok brzusznych bez materiału wszczepialnego opisali w 1990 roku Ramirez i wsp. Opiera się ona na powiększeniu powierzchni powłok przez przesunięcie warstw mięśniowych bez uszkodzenia unerwienia i ukrwienia mięśni. W większości serii wprowadzano modyfikacje pierwotnej techniki, w tym użycie materiału wszczepialnego. W prospektywnym badaniu z randomizacją porównującym rozdzielenie komponentów z mostkowaniem ubytku materiałem wszczepialnym technika rozdzielenia komponentów okazała się lepsza, choć po 24 miesiącach obserwacji odsetek nawrotów był podobny. Ostatnio donoszono jednak o dużych odsetkach nawrotu po rozdzieleniu komponentów – **do 38,7%**."
+    },
+    {
+     "t": "p",
+     "pl": "Mikronaczyniowy płat z powięzi szerokiej uda (napinacza powięzi szerokiej) jest wykonalnym rozwiązaniem przy odtwarzaniu wyjątkowo dużych ubytków powłok brzusznych i można go łączyć z innymi metodami rekonstrukcji. Płaty unaczynione dają pokrycie zdrową tkanką własną bez wszczepiania obcego materiału w miejscu zamknięcia. Ważna jest tu bliska współpraca chirurga plastycznego z chirurgiem ogólnym."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Profilaktyka przeciwdrobnoustrojowa"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z uwięźnięciem jelita bez cech niedokrwienia i bez resekcji jelita (rana klasy I CDC) zaleca się krótkotrwałą profilaktykę (zalecenie stopnia 2C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z zadzierzgnięciem jelita lub jednoczasową resekcją jelita (rany klasy II i III CDC) zaleca się 48-godzinną profilaktykę przeciwdrobnoustrojową (zalecenie stopnia 2C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z zapaleniem otrzewnej (rana klasy IV CDC) zaleca się leczenie przeciwdrobnoustrojowe (zalecenie stopnia 2C).**"
+  },
+  {
+   "t": "p",
+   "pl": "W jałowej naprawie przepukliny źródłem zakażenia jest zwykle _Staphylococcus aureus_ ze środowiska zewnętrznego albo z flory skóry chorego. U chorych z zadzierzgnięciem jelita pole operacyjne może zostać skażone przez translokację bakteryjną z kosmków niedokrwionych pętli jelitowych oraz przez towarzyszącą resekcję jelita. U chorych z zapaleniem otrzewnej zawsze zaleca się zarówno leczenie przeciwdrobnoustrojowe, jak i operację."
+  },
+  {
+   "t": "h3",
+   "pl": "Znieczulenie"
+  },
+  {
+   "t": "p",
+   "pl": "**Można stosować znieczulenie miejscowe: zapewnia ono skuteczne znieczulenie przy mniejszej liczbie powikłań pooperacyjnych w doraźnej operacji przepukliny pachwinowej, o ile nie ma zgorzeli jelita (zalecenie stopnia 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "Znieczulenie miejscowe jest jedną z najczęściej stosowanych metod w operacji przepukliny pachwinowej, ale jego rola w trybie doraźnym pozostaje sporna. Pięcioletnie doświadczenie retrospektywne Chena i wsp. wykazało, że znieczulenie miejscowe zapewnia skuteczne znieczulenie i bezpieczeństwo chorego w doraźnej operacji przepukliny pachwinowej, z mniejszą liczbą powikłań kardiologicznych (_p_ = 0,044) i oddechowych (_p_ = 0,027), krótszym pobytem na intensywnej terapii (_p_ = 0,035) i w szpitalu (_p_ = 0,001), a także niższym kosztem (_p_ = 0,000) i szybszym powrotem do zdrowia (_p_ = 0,000) niż znieczulenie ogólne. Przy podejrzeniu zgorzeli jelita i konieczności resekcji – a zawsze przy zapaleniu otrzewnej – należy jednak wybrać znieczulenie ogólne."
+  },
+  {
+   "t": "h",
+   "pl": "Wnioski"
+  },
+  {
+   "t": "p",
+   "pl": "Doraźna naprawa powikłanych przepuklin brzusznych pozostaje jednym z najczęstszych i najtrudniejszych stanów nagłych w chirurgii i wiąże się ze znacznym obciążeniem systemów ochrony zdrowia na całym świecie. Niniejsze całościowe wytyczne opracował panel ekspertów w drodze dyskusji internetowej i konsensusu. Dokument zawiera oparte na dowodach zalecenia dotyczące momentu operacji, dostępu laparoskopowego, naprawy chirurgicznej według klasyfikacji ran CDC oraz profilaktyki przeciwdrobnoustrojowej. Jednym z nowatorskich elementów tych wytycznych jest rozwarstwienie zaleceń według klasyfikacji ran CDC, powszechnie stosowanej i ujednoliconej. Dodatkowo rewizja z 2017 roku obejmuje nowe zagadnienie: rolę znieczulenia miejscowego."
+  }
+ ],
+ "keyPoints": [
+  "Przy podejrzeniu zadzierzgnięcia jelita operuj natychmiast (1C). Opóźnienie powyżej 24 godzin zwiększa śmiertelność, a jedynym niezależnym czynnikiem śmiertelności w analizie wieloczynnikowej była martwica.",
+  "Zadzierzgnięcie zapowiadają: SIRS, osłabione wzmocnienie ściany jelita w TK (czułość 56%, swoistość 94%), mleczan tętniczy co najmniej 2,0 mmol/l, podwyższony D-dimer i CPK.",
+  "Cztery klasyczne objawy – stały ból, gorączka, tachykardia, leukocytoza – NIE odróżniają niedrożności z zadzierzgnięciem od zwykłej; gdy już są, zadzierzgnięcie jest zaawansowane.",
+  "Rana klasy I CDC (uwięźnięcie bez niedokrwienia, bez resekcji): siatka syntetyczna, zalecenie 1A – mniej nawrotów bez wzrostu zakażeń.",
+  "Rana klasy II CDC (zadzierzgnięcie lub resekcja jelita bez masywnego wylania treści): siatka syntetyczna dopuszczalna, zalecenie 1A, niezależnie od wielkości ubytku.",
+  "Rany klasy III i IV CDC: u chorego stabilnego naprawa pierwotna przy ubytku poniżej 3 cm, a gdy szew niewykonalny – siatka biologiczna (2C). U chorego niestabilnego otwarty brzuch (2C).",
+  "Profilaktyka: krótkotrwała przy ranie klasy I, 48 godzin przy klasach II i III, a przy klasie IV już nie profilaktyka, tylko leczenie przeciwdrobnoustrojowe.",
+  "Znieczulenie miejscowe jest dobrym wyborem w doraźnej operacji przepukliny pachwinowej bez zgorzeli jelita (1C) – mniej powikłań krążeniowych i oddechowych niż znieczulenie ogólne."
+ ],
+ "practice": [
+  "U chorego z bolesną, nieodprowadzalną przepukliną nie czekaj na „pełny zestaw objawów\" – gdy pojawi się gorączka z leukocytozą, zadzierzgnięcie jest już zaawansowane.",
+  "Gazometria tętnicza z mleczanem jest tu badaniem decyzyjnym, nie dodatkowym: mleczan co najmniej 2,0 mmol/l zapowiada martwe jelito.",
+  "Przepuklina udowa to osobna kategoria ryzyka: iloraz szans resekcji jelita 8,31. U kobiety z „guzem w pachwinie\" pomyśl o niej od razu.",
+  "Przy uwięźnięciu bez niedokrwienia nie bój się siatki – to zalecenie najwyższej mocy (1A), a naprawa tkankowa kosztuje nawrotami.",
+  "Przy samoistnym odprowadzeniu zadzierzgniętej przepukliny w czasie znieczulenia nie kończ operacji w ciemno – laparoskopia przez worek pozwala ocenić pętlę i uniknąć laparotomii.",
+  "U chorego 85-letniego z ASA 4 i przepukliną pachwinową bez zgorzeli rozważ znieczulenie miejscowe: mniej powikłań kardiologicznych i oddechowych, krótszy pobyt."
+ ],
+ "safety": [
+  "Przy zapaleniu otrzewnej z perforacji jelita siatka syntetyczna jest niewłaściwa – zalecane jest zamknięcie pierwotne przy małym ubytku albo siatka biologiczna.",
+  "U chorego niestabilnego septycznie nie zamykaj powłok na siłę: nadciśnienie wewnątrzbrzuszne już od 15 mmHg uszkadza jelito i prowadzi do niewydolności wielonarządowej.",
+  "Siatki wchłanialne (poliglaktynowe) skazują chorego na nawrót przepukliny – to rozwiązanie tymczasowe, nie docelowe.",
+  "Przy podejrzeniu zgorzeli jelita i konieczności resekcji oraz zawsze przy zapaleniu otrzewnej wybierz znieczulenie ogólne, nie miejscowe.",
+  "Po siatkach biologicznych w polu skażonym przepuklina nawraca u 27,2% chorych wobec 3,2% po siatkach syntetycznych niewchłanialnych – „biologiczna\" nie znaczy „lepsza\"."
+ ],
+ "poland": [
+  "Operacja doraźna przepukliny uwięźniętej jest w Polsce rozliczana w ramach hospitalizacji w trybie nagłym; siatki syntetyczne są powszechnie dostępne na każdym oddziale chirurgii ogólnej.",
+  "Siatki biologiczne w Polsce są rzadkością poza ośrodkami referencyjnymi i bardzo drogie – autorzy wprost piszą o ogromnej różnicy ceny. W praktyce przy polu brudnym częściej zostaje szew pierwotny albo prowadzenie rany otwartej.",
+  "Oznaczenie mleczanu z gazometrii tętniczej jest w polskich szpitalnych oddziałach ratunkowych dostępne od ręki i powinno być wykonane u każdego chorego z podejrzeniem zadzierzgnięcia.",
+  "Tomografia z kontrastem jest w Polsce dostępna w trybie dyżurowym w większości szpitali z oddziałem chirurgii – nie powinna jednak opóźniać operacji, gdy obraz kliniczny jest jednoznaczny.",
+  "Terapia podciśnieniowa rany i otwarty brzuch są w Polsce finansowane w ramach leczenia szpitalnego, ale dostępność zestawów bywa ograniczona do większych ośrodków.",
+  "Operacja przepukliny pachwinowej w znieczuleniu miejscowym jest w Polsce rzadko wykonywana w trybie doraźnym, choć wytyczne ją popierają u chorych obciążonych."
+ ],
+ "drugs": [
+  "Cefazolina",
+  "Metronidazol",
+  "Amoksycylina z kwasem klawulanowym",
+  "Lidokaina"
+ ],
+ "related": [
+  "2026-12-16-krwawienie-z-gornego-odcinka-endoskopia"
+ ],
+ "quiz": [
+  {
+   "q": "Kobieta 78 lat trafia na SOR z 10-godzinnym bólem w prawej pachwinie i wymiotami. Guzek jest twardy, bolesny, nieodprowadzalny. Tętno 104/min, temperatura 37,1°C, leukocyty 11,2 tys./µl, mleczan tętniczy 2,4 mmol/l. Co robisz dalej?",
+   "options": [
+    "Zlecasz tomografię z kontrastem i obserwację przez kolejne 6 godzin",
+    "Próbujesz odprowadzić przepuklinę po podaniu opioidu i wypisujesz do planowej operacji",
+    "Kwalifikujesz do operacji natychmiast, bo mleczan zapowiada martwe jelito",
+    "Zlecasz D-dimer i CPK, a decyzję podejmujesz po otrzymaniu wyników"
+   ],
+   "correct": 2,
+   "explain": "Mleczan tętniczy co najmniej 2,0 mmol/l był w cytowanym badaniu jedynym parametrem laboratoryjnym istotnie związanym z brakiem żywotności jelita. Przy podejrzeniu zadzierzgnięcia wytyczne zalecają natychmiastową operację (1C). Przepuklina udowa u starszej kobiety to dodatkowo iloraz szans resekcji jelita 8,31."
+  },
+  {
+   "q": "Jakie jest zalecenie WSES dotyczące siatki syntetycznej przy uwięźnięciu jelita bez cech zadzierzgnięcia i bez resekcji jelita (rana klasy I CDC)?",
+   "options": [
+    "Zaleca się naprawę siatką syntetyczną, zalecenie stopnia 1A",
+    "Zaleca się naprawę tkankową, bo siatka zwiększa ryzyko zakażenia",
+    "Zaleca się siatkę biologiczną ze względu na mniejszą podatność na zakażenie",
+    "Zaleca się siatkę poliglaktynową z planowaną naprawą odroczoną"
+   ],
+   "correct": 0,
+   "explain": "W polu czystym siatka syntetyczna daje mniej nawrotów niż naprawa tkankowa, bez wzrostu częstości zakażenia rany – to zalecenie stopnia 1A, czyli najmocniejsze przy dowodach wysokiej jakości. Siatka biologiczna jest zarezerwowana dla pól skażonych i brudnych."
+  },
+  {
+   "q": "Który obraz w tomografii komputerowej najsilniej zapowiada zadzierzgnięcie jelita?",
+   "options": [
+    "Poziomy płynu w pętlach jelita cienkiego o szerokości ponad 3 cm",
+    "Płyn wolny w jamie otrzewnej w ilości powyżej 100 ml",
+    "Pogrubienie krezki z zatarciem jej tkanki tłuszczowej",
+    "Osłabione wzmocnienie ściany jelita po kontraście"
+   ],
+   "correct": 3,
+   "explain": "W analizie Jancelewicza i wsp. osłabione wzmocnienie ściany jelita było najistotniejszym niezależnym czynnikiem zapowiadającym zadzierzgnięcie – czułość 56%, swoistość 94%. Niska czułość oznacza, że prawidłowe wzmocnienie nie wyklucza zadzierzgnięcia."
+  },
+  {
+   "q": "Mężczyzna 64 lata operowany z powodu zadzierzgniętej przepukliny pępkowej. Śródoperacyjnie martwica odcinka jelita cienkiego, wykonano resekcję z zespoleniem, bez wylania treści jelitowej. Ubytek powięzi 5 cm. Jak zaopatrzyć powłoki według tych wytycznych?",
+   "options": [
+    "Zamknąć samą skórę i zaplanować odroczoną naprawę siatką za kilka miesięcy",
+    "Użyć siatki biologicznej z wiązaniami poprzecznymi ze względu na resekcję jelita",
+    "Zamknąć szwem pierwotnym, bo przy resekcji jelita siatka jest przeciwwskazana",
+    "Użyć siatki syntetycznej – to rana klasy II CDC, zalecenie stopnia 1A"
+   ],
+   "correct": 3,
+   "explain": "Zadzierzgnięcie z resekcją jelita bez masywnego wylania treści to rana klasy II CDC. Wytyczne dopuszczają tu siatkę syntetyczną ze stopniem 1A, bez wzrostu 30-dniowej chorobowości związanej z raną i z istotnie mniejszym ryzykiem nawrotu, niezależnie od wielkości ubytku."
+  },
+  {
+   "q": "Jak długo ma trwać profilaktyka przeciwdrobnoustrojowa u chorego z zadzierzgnięciem jelita i jednoczasową resekcją (rany klasy II i III CDC)?",
+   "options": [
+    "Pojedyncza dawka przed cięciem skóry, bez dawek kolejnych",
+    "Czterdzieści osiem godzin profilaktyki przeciwdrobnoustrojowej",
+    "Siedem dni leczenia przeciwdrobnoustrojowego jak w zapaleniu otrzewnej",
+    "Do czasu usunięcia drenu z okolicy zespolenia jelitowego"
+   ],
+   "correct": 1,
+   "explain": "Przy ranach klasy II i III zaleca się 48-godzinną profilaktykę (2C). Krótkotrwała profilaktyka wystarcza przy ranie klasy I, a przy klasie IV, czyli zapaleniu otrzewnej, mowa już nie o profilaktyce, lecz o leczeniu przeciwdrobnoustrojowym."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Przepuklina uwięźnięta a zadzierzgnięta",
+   "back": "Uwięźnięta: zawartość nieodprowadzalna z powodu wąskich wrót albo zrostów, ukrwienie zachowane. Zadzierzgnięta: ukrwienie zawartości upośledzone – wymaga pilnej operacji."
+  },
+  {
+   "front": "Co zapowiada zadzierzgnięcie jelita?",
+   "back": "SIRS, osłabione wzmocnienie ściany jelita w TK (czułość 56%, swoistość 94%), mleczan tętniczy ≥ 2,0 mmol/l, podwyższony D-dimer i CPK. Cztery klasyczne objawy nie odróżniają zadzierzgnięcia od zwykłej niedrożności."
+  },
+  {
+   "front": "Klasyfikacja ran CDC – cztery klasy",
+   "back": "I czysta (nie wchodzi się do przewodu pokarmowego ani dróg moczowych), II czysto-skażona (kontrolowane wejście bez nietypowego skażenia), III skażona (świeże rany przypadkowe, masywne wylanie treści), IV brudna (zakażenie kliniczne albo perforacja)."
+  },
+  {
+   "front": "Siatka w doraźnej operacji przepukliny – rana klasy I i II",
+   "back": "Obie klasy: siatka syntetyczna, zalecenie 1A. W klasie I mniej nawrotów bez wzrostu zakażeń; w klasie II brak wzrostu 30-dniowej chorobowości i mniejsze ryzyko nawrotu niezależnie od wielkości ubytku."
+  },
+  {
+   "front": "Siatka w ranie klasy III i IV CDC",
+   "back": "Chory stabilny: naprawa pierwotna przy ubytku < 3 cm; gdy szew niewykonalny – siatka biologiczna (2C). Brak siatki biologicznej: siatka poliglaktynowa albo rana otwarta z odroczoną naprawą. Chory niestabilny: otwarty brzuch."
+  },
+  {
+   "front": "Profilaktyka przeciwdrobnoustrojowa w operacji przepukliny",
+   "back": "Klasa I – krótkotrwała profilaktyka. Klasy II i III – 48 godzin. Klasa IV (zapalenie otrzewnej) – leczenie przeciwdrobnoustrojowe, nie profilaktyka. Wszystkie zalecenia stopnia 2C."
+  },
+  {
+   "front": "Nawroty po siatce biologicznej a syntetycznej w polu skażonym",
+   "back": "Przegląd Lee i wsp.: przepuklina nawracała u 27,2% po siatkach biologicznych wobec 3,2% po syntetycznych niewchłanialnych, przy podobnej częstości zakażenia rany."
+  },
+  {
+   "front": "Znieczulenie miejscowe w doraźnej operacji przepukliny pachwinowej",
+   "back": "Zalecane (1C), o ile nie ma zgorzeli jelita: mniej powikłań kardiologicznych (p = 0,044) i oddechowych (p = 0,027), krótszy pobyt. Przy zgorzeli, resekcji i zapaleniu otrzewnej – znieczulenie ogólne."
+  }
+ ]
+}

@@ -1,0 +1,1188 @@
+{
+ "id": "2027-01-09-wrzod-trawienny-perforacja-krwawienie-wses",
+ "date": "2027-01-09",
+ "kind": "podstawy",
+ "domain": "chirurgia",
+ "level": "zaawansowany",
+ "lek": true,
+ "long": true,
+ "minutes": 37,
+ "minutesFull": 70,
+ "title": "Wrzód trawienny perforowany i krwawiący – wytyczne WSES",
+ "titleOrig": "Perforated and bleeding peptic ulcer: WSES guidelines",
+ "why": "To dwa z najczęstszych ostrych dyżurów chirurgicznych w jednym dokumencie, od przyjęcia na SOR po eradykację _Helicobacter pylori_ przed wypisem. Dostajesz tu wszystkie progi decyzyjne: kiedy brać na salę (każda godzina zwłoki to 2,4% mniejsza szansa przeżycia), kiedy laparoskopia, a kiedy operacja otwarta, od jakiego hemoglobiny przetaczać (7 g/dl, nie 9), kiedy powtarzać endoskopię, a kiedy od razu operować (wrzód ≥ 2 cm albo hipotensja). To dłuższa lektura na sobotę, bo warto przeczytać ją w całości raz, a potem wracać do zaleceń.",
+ "scope": {
+  "full": true,
+  "text": "Pełne tłumaczenie całej pracy. W tekście głównym znajdują się wszystkie zalecenia wraz z ich stopniami w skali GRADE oraz tabela schematów antybiotykoterapii; szczegółowe omówienia badań, na których oparto poszczególne zalecenia, przeniesiono do rozdziałów rozwijanych – w omówieniu każdego z nich są wszystkie liczby i wnioski. Pominięto bibliografię oraz listę pytań badawczych w schemacie P.I.C.O., których treść pokrywa się z tytułami rozdziałów."
+ },
+ "readerNotes": [
+  "To wytyczne z 2020 roku oparte na piśmiennictwie do czerwca 2018 i na kongresie z 2018 roku. Od tego czasu ukazały się nowsze wytyczne dotyczące krwawienia z górnego odcinka przewodu pokarmowego (między innymi ESGE) oraz nowe zalecenia eradykacji Helicobacter pylori (Maastricht VI, 2022), które odchodzą od standardowej terapii trójlekowej na rzecz terapii poczwórnej z bizmutem.",
+  "Sami autorzy piszą wprost, że wytyczne „nie stanowią standardu postępowania\" i nie mają wymuszać konkretnej metody. Większość zaleceń opiera się na dowodach niskiej lub bardzo niskiej jakości (stopnie 1C, 1D, 2C, 2D) – silne zalecenie przy dowodach bardzo niskiej jakości oznacza przede wszystkim zgodną opinię ekspertów.",
+  "W oryginale są wewnętrzne niespójności w stopniach GRADE. Dwa zalecenia dotyczące resuscytacji w krwawieniu oznaczono jako „słabe zalecenie\" i „sugerujemy ocenę\", a przypisano im stopień 1C, który z definicji oznacza zalecenie silne. Zostawiono to zgodnie z oryginałem.",
+  "Tekst oryginału ma liczne literówki (między innymi „hemodinamically\", „utlizing\", „s considered\", „dividend\", „voroconazole\", „clarythromicin\", „perforated peptic\" bez dopełnienia). Nie wpływają one na treść zaleceń, ale świadczą o pośpiesznej redakcji.",
+  "Przy perforacji podano dwie różne liczby dotyczące tego samego duńskiego badania Bucka i wsp. – raz w rozdziale o leczeniu zachowawczym, raz w rozdziale o operacji. To ta sama praca cytowana dwukrotnie, nie dwa niezależne dowody.",
+  "Dawki antybiotyków w tabeli pochodzą z osobnych wytycznych WSES o zakażeniach wewnątrzbrzusznych i nie były w tej pracy niezależnie oceniane. Trzeba je dostosować do czynności nerek – tabela podaje je dla chorych z prawidłową czynnością nerek.",
+  "W Polsce część wymienionych leków jest trudno dostępna albo niezarejestrowana w tym wskazaniu (dorypenem, tygecyklina w zakażeniach wewnątrzbrzusznych, Ankaferd Blood Stopper). Schemat trzeba dobrać według lokalnej mapy oporności i receptariusza szpitalnego.",
+  "Klasyfikacja Forresta jest w pracy używana, ale nigdzie nie przedstawiona w całości – wymieniono tylko klasy 1a, 1b, 2a i 2b. Pełna zmodyfikowana klasyfikacja obejmuje jeszcze klasy 2c (płaska czarna plama) i 3 (czyste dno wrzodu), o mniejszym ryzyku nawrotu."
+ ],
+ "source": {
+  "authors": "Tarasconi A, Coccolini F, Biffl WL, Tomasoni M, Ansaloni L, Picetti E, Molfino S, Shelat V, Cimbanassi S, Weber DG, Abu-Zidan FM, Campanile FC, Di Saverio S, Baiocchi GL, Casella C, Kelly MD, Kirkpatrick AW, Leppaniemi A, Moore EE, Peitzman A, Fraga GP, Ceresoli M, Maier RV, Wani I, Pattonieri V, Perrone G, Velmahos G, Sugrue M, Sartelli M, Kluger Y, Catena F",
+  "journal": "World Journal of Emergency Surgery",
+  "year": 2020,
+  "doi": "10.1186/s13017-019-0283-9",
+  "pmid": "31921329",
+  "pmcid": "PMC6947898",
+  "citation": "Tarasconi A, Coccolini F, Biffl WL i wsp. Perforated and bleeding peptic ulcer: WSES guidelines. World J Emerg Surg. 2020;15:3. doi:10.1186/s13017-019-0283-9"
+ },
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Tłumaczenie na język polski całego tekstu. Schematy antybiotykoterapii podane w oryginale jako wypunktowania zebrano w tabelę; omówienia dowodów przeniesiono do rozdziałów rozwijanych. Dodano własny schemat klas Forresta po polsku, komentarz „Czytaj krytycznie\", rubrykę o realiach w Polsce, quiz i fiszki. Pominięto bibliografię i listę pytań P.I.C.O. Dawki, progi, odsetki, wartości p i stopnie zaleceń bez zmian."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Streszczenie pracy"
+  },
+  {
+   "t": "p",
+   "pl": "**Tło.** Choroba wrzodowa jest częsta: częstość występowania w ciągu życia w populacji ogólnej wynosi 5–10%, a zapadalność 0,1–0,3% rocznie. Mimo gwałtownego spadku zapadalności oraz odsetków przyjęć do szpitala i zgonów w ciągu ostatnich 30 lat powikłania nadal występują u 10–20% chorych. Choroba wrzodowa pozostaje istotnym problemem ochrony zdrowia, pochłaniającym znaczne środki finansowe. Leczenie może angażować różne specjalności: chirurgów, gastroenterologów i radiologów. Skuteczne postępowanie u chorych z powikłaną chorobą wrzodową wymaga szybkiego rozpoznania, resuscytacji w razie potrzeby, właściwej antybiotykoterapii oraz leczenia chirurgicznego lub radiologicznego podjętego w porę."
+  },
+  {
+   "t": "p",
+   "pl": "**Metody.** Niniejsze wytyczne opracowano zgodnie z metodologią GRADE. Zarząd Światowego Towarzystwa Chirurgii Stanów Nagłych (WSES) powołał panel ekspertów i zlecił mu przeprowadzenie przeglądu systematycznego dostępnego piśmiennictwa oraz sformułowanie opartych na dowodach stwierdzeń o bezpośrednim zastosowaniu praktycznym. Wszystkie stwierdzenia przedstawiono i omówiono podczas 5. Kongresu WSES, a dla każdego osiągnięto konsensus panelu ekspertów."
+  },
+  {
+   "t": "p",
+   "pl": "**Wnioski.** Populacją rozważaną w tych wytycznych są dorośli chorzy z podejrzeniem powikłanej choroby wrzodowej. Pracę podzielono na dwa główne zagadnienia – wrzód krwawiący i wrzód perforowany – i ujęto w sześć tematów obejmujących cały proces leczenia, od rozpoznania przy przyjęciu na oddział ratunkowy po antybiotykoterapię po wypisie."
+  },
+  {
+   "t": "h",
+   "pl": "Wprowadzenie"
+  },
+  {
+   "t": "p",
+   "pl": "Choroba wrzodowa jest częsta: **częstość występowania w ciągu życia w populacji ogólnej wynosi 5–10%, a zapadalność 0,1–0,3% rocznie**. Owrzodzenie trawienne powstaje wskutek kwaśno-peptycznego uszkodzenia błony śluzowej żołądka i dwunastnicy, co prowadzi do nadżerki wystawiającej leżące poniżej tkanki na trawiące działanie wydzieliny żołądkowo-dwunastniczej. Patologię tę tradycyjnie wiązano z nadmiernym wydzielaniem kwasu, czynnikami żywieniowymi i stresem. Epidemiologię choroby zmieniły jednak rosnąca częstość zakażenia _Helicobacter pylori_, szerokie stosowanie niesteroidowych leków przeciwzapalnych oraz wzrost nadużywania alkoholu i palenia tytoniu."
+  },
+  {
+   "t": "p",
+   "pl": "Mimo gwałtownego spadku zapadalności oraz odsetków hospitalizacji i zgonów w ciągu ostatnich 30 lat **powikłania nadal występują u 10–20% chorych**. Należą do nich perforacja i krwawienie, natomiast postęp w leczeniu zachowawczym sprawił, że zwężenie z przewlekłego włóknienia stało się rzadkością."
+  },
+  {
+   "t": "p",
+   "pl": "Niedawny przegląd epidemiologii powikłanej choroby wrzodowej wykazał, że **krwotok jest zdecydowanie najczęstszym powikłaniem: roczna zapadalność w populacji ogólnej wynosi 0,02–0,06%, a ważona liczebnością prób średnia śmiertelność 30-dniowa 8,6%. Podawana roczna zapadalność na perforację wynosi 0,004–0,014%, a ważona średnia śmiertelność 30-dniowa 23,5%.** Choć perforacja jest rzadsza – stosunek perforacji do krwawień wynosi około **1:6** – jest najczęstszym wskazaniem do operacji doraźnej i **powoduje około 40% wszystkich zgonów związanych z chorobą wrzodową**."
+  },
+  {
+   "t": "h",
+   "pl": "O tych wytycznych: cel, adresaci i ograniczenia"
+  },
+  {
+   "t": "p",
+   "pl": "Wytyczne mają przedstawiać aktualny stan wiedzy o rozpoznawaniu i możliwościach leczenia powikłanej choroby wrzodowej. Mają podnosić wiedzę i świadomość lekarzy na całym świecie w tym konkretnym temacie, dostarczając aktualnego narzędzia pomocnego w podejmowaniu decyzji. Są oparte na dowodach, a stopień zalecenia podsumowuje dowody obecne w piśmiennictwie. Populację stanowią dorośli chorzy z podejrzeniem powikłanej choroby wrzodowej."
+  },
+  {
+   "t": "p",
+   "pl": "**Wytyczne te nie stanowią standardu postępowania.** Są sugerowanymi planami opieki, opartymi na najlepszych dostępnych dowodach i konsensusie ekspertów, ale nie wykluczają innych podejść mieszczących się w standardzie praktyki. Nie należy ich na przykład używać, by wymuszać przestrzeganie danej metody postępowania – metodę należy ostatecznie określić, uwzględniając warunki danej placówki (obsadę, doświadczenie, sprzęt) oraz cechy konkretnego chorego. Odpowiedzialność za wyniki leczenia spoczywa na tych, którzy bezpośrednio je prowadzą, a nie na grupie uzgodnieniowej."
+  },
+  {
+   "t": "h",
+   "pl": "Metody"
+  },
+  {
+   "t": "p",
+   "pl": "Niniejsze wytyczne uzgodnieniowe są uaktualnieniem stanowiska WSES z 2013 roku. Zarząd WSES powołał panel ekspertów i zlecił mu opracowanie pytań w sześciu głównych obszarach obejmujących całą tę patologię: rozpoznanie, resuscytacja, leczenie zachowawcze, leczenie operacyjne, angiografia z embolizacją oraz leczenie przeciwdrobnoustrojowe. Następnie poproszono czołowych specjalistów o dokładne wyszukiwanie w bazach **MEDLINE, SCOPUS i EMBASE prac z lat 1985 – czerwiec 2018** oraz o przegląd systematyczny dostępnego piśmiennictwa, tak by dać oparte na dowodach odpowiedzi o bezpośrednim zastosowaniu praktycznym i podsumować je w stwierdzeniach. Wszystkie stwierdzenia przedstawiono i omówiono podczas **5. Kongresu WSES w Bertinoro we Włoszech 28 czerwca 2018 roku**, osiągając dla każdego konsensus panelu. Wytyczne opracowano zgodnie z metodologią GRADE."
+  },
+  {
+   "t": "h",
+   "pl": "Wrzód perforowany"
+  },
+  {
+   "t": "h3",
+   "pl": "Rozpoznanie"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z podejrzeniem perforacji żołądkowo-dwunastniczej zalecamy rutynowe badania laboratoryjne i gazometrię krwi tętniczej (silne zalecenie oparte na dowodach bardzo niskiej jakości, 1D).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z ostrym brzuchem z podejrzenia perforowanego wrzodu trawiennego zalecamy tomografię komputerową (silne zalecenie oparte na dowodach niskiej jakości, 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z ostrym brzuchem z podejrzenia perforowanego wrzodu zalecamy wykonanie zdjęcia przeglądowego klatki piersiowej i jamy brzusznej jako wstępnej, rutynowej oceny diagnostycznej, jeśli tomografia nie jest szybko dostępna (silne zalecenie oparte na dowodach niskiej jakości, 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z ostrym brzuchem z podejrzenia perforowanego wrzodu, gdy w badaniach obrazowych nie widać wolnego powietrza, a podejrzenie perforacji się utrzymuje, sugerujemy wykonanie badania obrazowego z dodatkiem rozpuszczalnego w wodzie środka cieniującego – doustnie albo przez zgłębnik nosowo-żołądkowy (słabe zalecenie oparte na dowodach bardzo niskiej jakości, 2D).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z perforowanym wrzodem trawiennym sugerujemy stosowanie systemów punktowych (w tym skali Boeya, PULP i ASA) do stratyfikacji ryzyka i przewidywania wyników leczenia (słabe zalecenie oparte na dowodach niskiej jakości, 2C).**"
+  },
+  {
+   "t": "more",
+   "title": "Dowody: rozpoznanie perforacji i skale ryzyka",
+   "sum": "Obraz kliniczny to zwykle nagły ból brzucha, ale zapalenie otrzewnej bywa obecne tylko u dwóch trzecich chorych, a badania laboratoryjne są nieswoiste (leukocytoza, kwasica metaboliczna, podwyższona amylaza). Wolne powietrze na zdjęciu przeglądowym widać w 30–85% perforacji – zdjęcie w pozycji stojącej i w ułożeniu na lewym boku mają podobną dokładność, przy czym to drugie jest lepiej tolerowane. Ujemne zdjęcie nie wyklucza perforacji.\n\nTomografia komputerowa przejmuje główną rolę dzięki większej czułości i zdolności do określenia miejsca i wielkości perforacji. Podejrzane zmiany to: niewyjaśniony płyn w otrzewnej, odma otrzewnowa, pogrubienie ściany jelita, zatarcie tłuszczu krezki i środek cieniujący poza światłem przewodu pokarmowego. Nawet u 12% chorych z perforacją tomografia bywa jednak prawidłowa – wtedy pomaga badanie z rozpuszczalnym w wodzie środkiem cieniującym albo tomografia z potrójnym kontrastem. Ultrasonografia przyłóżkowa wykonana przez wyszkolonego badającego może wykryć powietrze pod powięzią, ale jej rola wymaga określenia.\n\nZe skal najczęściej używana jest skala Boeya, potem ASA i PULP. Dokładność skali Boeya była bardzo zmienna między badaniami, a skala PULP jest trudna do zastosowania i nie była walidowana poza ośrodkiem macierzystym. Nowa skala PULP i skala ASA przewidywały śmiertelność równie dobrze i lepiej niż skala Boeya, ale najsilniejszym pojedynczym czynnikiem zapowiadającym zgon pozostaje hipoalbuminemia.",
+   "min": 3,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Obraz kliniczny perforacji żołądkowo-dwunastniczej to zwykle nagły początek bólu brzucha. Dla perforowanego wrzodu trawiennego typowe jest miejscowe lub uogólnione zapalenie otrzewnej, ale bywa ono obecne **tylko u dwóch trzecich chorych**. Wyniki badania przedmiotowego mogą więc być niejednoznaczne, a zapalenie otrzewnej minimalne lub nieobecne, zwłaszcza u chorych z przeciekiem ograniczonym lub zamkniętym. Badania laboratoryjne są nieswoiste, choć z perforacją zwykle wiążą się leukocytoza, kwasica metaboliczna i podwyższona aktywność amylazy w surowicy."
+    },
+    {
+     "t": "p",
+     "pl": "Pierwszym badaniem obrazowym jest zdjęcie przeglądowe jamy brzusznej i klatki piersiowej, mające wykryć wolne powietrze w jamie brzusznej. Zdjęcie w pozycji stojącej i w ułożeniu na lewym boku mają podobną dokładność diagnostyczną, przy czym to drugie jest lepiej tolerowane przez chorych z zapaleniem otrzewnej. Obecność tego objawu radiologicznego jest bardzo zmienna w różnych badaniach i **waha się między 30 a 85% perforacji**. Ta duża zmienność oraz fakt, że ujemne zdjęcie nie wyklucza perforacji, skłoniły wielu autorów do stwierdzenia, że przy wyraźnych objawach zapalenia otrzewnej pierwszym badaniem radiologicznym powinna być tomografia komputerowa. W szpitalu bez szybkiego dostępu do tomografii zdjęcie przeglądowe nadal ma jednak rolę diagnostyczną, a wolne powietrze na zdjęciu razem z jednoznacznym wywiadem i objawami otrzewnowymi wystarcza, by uzasadnić otwarcie jamy brzusznej."
+    },
+    {
+     "t": "p",
+     "pl": "Uzupełnieniem zdjęcia przeglądowego może być podanie przez zgłębnik nosowo-żołądkowy rozpuszczalnego w wodzie środka cieniującego, który pozwala wykryć perforację żołądkowo-dwunastniczą. Ultrasonografia przyłóżkowa wykonana przez wyszkolonego badającego również może wykryć wolne powietrze w jamie otrzewnej (powietrze pod powięzią), ale jej rola w diagnostyce podejrzewanej perforacji wymaga jeszcze określenia."
+    },
+    {
+     "t": "p",
+     "pl": "Podejrzane zmiany w tomografii komputerowej to: niewyjaśniony płyn w jamie otrzewnej, odma otrzewnowa, pogrubienie ściany jelita, zatarcie tkanki tłuszczowej krezki oraz obecność rozpuszczalnego w wodzie środka cieniującego poza światłem przewodu pokarmowego. Tomografia przejmuje główną rolę w rozpoznawaniu perforacji dzięki większej czułości w wykrywaniu wolnego powietrza oraz zdolności do określenia miejsca i wielkości perforacji i wykluczenia innych możliwych przyczyn. **Nawet u 12% chorych z perforacją tomografia może być jednak prawidłowa**; wtedy podanie rozpuszczalnego w wodzie środka cieniującego doustnie albo przez zgłębnik i wykonanie tomografii z potrójnym kontrastem może poprawić czułość i swoistość badania."
+    },
+    {
+     "t": "p",
+     "pl": "Opracowano i zwalidowano liczne systemy punktowe przewidujące śmiertelność i chorobowość u chorych z perforowanym wrzodem trawiennym. Najczęściej używana jest **skala Boeya**, następnie skala ASA i **skala PULP**. Dokładność skali Boeya była bardzo zmienna w różnych badaniach, w których ją sprawdzano. Z kolei skala PULP jest trudna do zastosowania i nie została dotąd zwalidowana poza ośrodkiem, w którym powstała. Nowa skala PULP i skala ASA przewidywały śmiertelność równie dobrze, a lepiej niż skala Boeya, ale **najsilniejszym pojedynczym czynnikiem zapowiadającym zgon pozostaje hipoalbuminemia**."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Resuscytacja"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecamy szybką ocenę i wczesne rozpoznanie chorego z sepsą towarzyszącą perforowanemu wrzodowi, aby zapobiec dalszej niewydolności narządów i zmniejszyć śmiertelność (silne zalecenie oparte na dowodach umiarkowanej jakości, 1B).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Sugerujemy stosowanie systemów punktowych (SOFA, qSOFA) do oceny ciężkości choroby (słabe zalecenie oparte na dowodach niskiej jakości, 2C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U niestabilnych chorych z perforowanym wrzodem zalecamy szybką resuscytację w celu zmniejszenia śmiertelności (silne zalecenie oparte na dowodach niskiej jakości, 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U niestabilnych chorych z perforowanym wrzodem zalecamy przywrócenie parametrów fizjologicznych: średniego ciśnienia tętniczego co najmniej 65 mmHg, diurezy co najmniej 0,5 ml/kg mc./h i normalizacji stężenia mleczanu (silne zalecenie oparte na dowodach niskiej jakości, 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecamy stosowanie różnych rodzajów monitorowania hemodynamicznego (inwazyjnego lub nie), aby zoptymalizować płynoterapię i leczenie lekami obkurczającymi naczynia oraz zindywidualizować strategię resuscytacji (silne zalecenie oparte na dowodach niskiej jakości, 1C).**"
+  },
+  {
+   "t": "more",
+   "title": "Dowody: resuscytacja w perforacji",
+   "sum": "Perforowany wrzód z zapaleniem otrzewnej i sepsą jest stanem nagłym. Priorytetem jest rozpoznanie sepsy, zanim dojdzie do dysfunkcji narządów. Oceniać trzeba objawy podmiotowe (zaburzenia świadomości, duszność), przedmiotowe (tachykardia, przyspieszony oddech, zmniejszona amplituda ciśnienia, skąpomocz) i laboratoryjne (hiperlaktatemia, hipoksemia, podwyższona kreatynina, zaburzenia krzepnięcia); wyniki te mogą być zmienione przez choroby współistniejące i leki.\n\nNiestabilny chory wymaga resuscytacji najlepiej w ciągu 1 godziny, równocześnie z konsultacją chirurgiczną, posiewami i podaniem antybiotyku. Najpierw szybka ocena ABC, potem cele resuscytacji takie jak w sepsie: średnie ciśnienie tętnicze co najmniej 65 mmHg, diureza co najmniej 0,5 ml/kg mc./h i normalizacja mleczanu. Autorzy odsyłają do wytycznych kampanii „Przeżyć sepsę\".",
+   "min": 2,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Perforowany wrzód trawienny z towarzyszącym zapaleniem otrzewnej i sepsą lub wstrząsem septycznym jest stanem nagłym wymagającym szybkiej oceny i leczenia. Zasadnicze znaczenie ma wskazanie parametrów oceniających ciężkość choroby, czyli rozstrzygających, czy chory jest stabilny, czy niestabilny. Priorytetem jest rozpoznanie sepsy w porę, zanim dojdzie do dysfunkcji narządów."
+    },
+    {
+     "t": "p",
+     "pl": "W czasie oceny każdego chorego z sepsą na oddziale ratunkowym trzeba wziąć pod uwagę kilka elementów: objawy podmiotowe (zaburzenia świadomości, duszność), objawy przedmiotowe (tachykardia, przyspieszony oddech, zmniejszona amplituda ciśnienia tętniczego, zmniejszona diureza) oraz wyniki badań laboratoryjnych (hiperlaktatemia, hipoksemia tętnicza, podwyższone stężenie kreatyniny, zaburzenia krzepnięcia). Trzeba pamiętać, że wyniki te mogą być zmienione przez chorobę współistniejącą albo przyjmowane leki – dlatego wywiad należy zbierać starannie. Do oceny ciężkości choroby dostępne są systemy punktowe SOFA i qSOFA, z ich znanymi ograniczeniami."
+    },
+    {
+     "t": "p",
+     "pl": "Niestabilni chorzy z perforowanym wrzodem trawiennym i sepsą wymagają właściwej i szybkiej resuscytacji – **najlepiej w ciągu 1 godziny** – aby zmniejszyć śmiertelność. Musi się ona odbywać równocześnie z konsultacją chirurgiczną, pobraniem posiewów (krwi i innych) oraz podaniem antybiotyku. Jak w każdym stanie nagłym, najpierw przeprowadza się szybką ocenę ABC (drożność dróg oddechowych, oddychanie, krążenie). Następnie trzeba rozważyć właściwe cele resuscytacji – te same, których używa się w sepsie i wstrząsie septycznym. Najważniejsze z nich to:"
+    },
+    {
+     "t": "ul",
+     "pl": [
+      "średnie ciśnienie tętnicze co najmniej 65 mmHg;",
+      "diureza co najmniej 0,5 ml/kg mc./h;",
+      "normalizacja stężenia mleczanu."
+     ]
+    },
+    {
+     "t": "p",
+     "pl": "Dostępnych jest kilka form monitorowania hemodynamicznego (inwazyjnego i nieinwazyjnego), które pozwalają zoptymalizować resuscytację oraz podawanie płynów i leków obkurczających naczynia. W pełniejszym podejściu do sepsy i wstrząsu septycznego autorzy odsyłają do ostatnich wytycznych kampanii „Przeżyć sepsę\" (_Surviving Sepsis Campaign_)."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie zachowawcze i endoskopowe"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z perforowanym wrzodem trawiennym sugerujemy, by nie stosować rutynowo leczenia zachowawczego; można je rozważyć w skrajnie wybranych przypadkach, gdy perforacja uległa zamknięciu, co potwierdzono badaniem z rozpuszczalnym w wodzie środkiem cieniującym (słabe zalecenie oparte na dowodach niskiej jakości, 2C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z perforowanym wrzodem trawiennym sugerujemy unikanie leczenia endoskopowego, takiego jak klipsowanie, zamykanie klejem fibrynowym czy stentowanie (słabe zalecenie oparte na dowodach niskiej jakości, 2C).**"
+  },
+  {
+   "t": "more",
+   "title": "Dowody: leczenie zachowawcze i endoskopowe perforacji",
+   "sum": "Uzasadnieniem leczenia zachowawczego jest to, że małe perforacje zamyka przylegająca sieć. W badaniu z randomizacją Crofta i wsp. (83 chorych) 11 chorych (28%) leczonych zachowawczo nie uzyskało poprawy po 12 godzinach i wymagało operacji; śmiertelność była podobna (po 5%), a pobyt w szpitalu o 35% dłuższy w grupie zachowawczej. Chorzy powyżej 70. roku życia odpowiadali gorzej (p < 0,05). U Songne i wsp. (82 chorych) poprawę uzyskano u 54%, a niezależnymi czynnikami niepowodzenia były: wielkość odmy otrzewnowej, rytm serca powyżej 94/min i wzdęcie brzucha.\n\nRozstrzyga badanie z rozpuszczalnym w wodzie środkiem cieniującym: swobodny wyciek oznacza operację. Warunki leczenia zachowawczego to sześć „R\": brak przecieku w badaniu obrazowym, powtarzane badanie przedmiotowe, powtarzane badania krwi, wsparcie oddechowe i nerkowe, zasoby do monitorowania i gotowość do operacji. Samo leczenie to: nic doustnie, nawadnianie dożylne, zgłębnik nosowo-żołądkowy, inhibitor pompy protonowej, antybiotyki dożylne i endoskopia kontrolna po 4–6 tygodniach. Każda godzina opóźnienia operacji obniża szansę przeżycia o 2,4% (Buck i wsp., 2688 chorych), a u chorych powyżej 70. roku życia niepowodzenie leczenia zachowawczego grozi paradoksalnie wyższą śmiertelnością.\n\nKlipsy endoskopowe bywają nieskuteczne z powodu włóknistej, niepodatnej tkanki. Opisano serię ośmiu chorych leczonych powlekanymi stentami samorozprężalnymi oraz endoskopowe uchwycenie sieci pętlą jako uzupełnienie plikacji dwunastnicy. Żadna z tych metod nie jest uznanym standardem i wszystkie wymagają walidacji.",
+   "min": 4,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Leczenie zachowawcze perforowanego wrzodu trawiennego jest kuszące, bo pozwala uniknąć operacji i jej następstw: powikłań gojenia rany, zrostów pooperacyjnych i tak dalej. Jego uzasadnieniem jest to, że przy małych perforacjach wrzód zostaje zamknięty przez przylegającą sieć, może się wygoić, a zapalenie otrzewnej nie wymaga operacji."
+    },
+    {
+     "t": "p",
+     "pl": "W 1989 roku Croft i wsp. przeprowadzili prospektywne badanie z randomizacją porównujące operację doraźną z leczeniem zachowawczym u chorych z klinicznym rozpoznaniem perforowanego wrzodu trawiennego: **do badania włączono 83 chorych** w ciągu 13 miesięcy, przydzielając ich losowo do jednej z dwóch grup. W grupie leczonej zachowawczo **11 chorych (28%) nie uzyskało poprawy klinicznej po 12 godzinach i wymagało operacji**. Ogólna śmiertelność w obu grupach była podobna (po dwa zgony, 5%) i nie różniła się istotnie częstość powikłań (40% w grupie operowanej i 50% w grupie leczonej zachowawczo). Pobyt w szpitalu był o **35% dłuższy** w grupie leczonej zachowawczo, a chorzy powyżej 70. roku życia odpowiadali na leczenie zachowawcze rzadziej niż młodsi (_p_ < 0,05)."
+    },
+    {
+     "t": "p",
+     "pl": "Songne i wsp. w 2004 roku przeprowadzili badanie prospektywne u 82 kolejnych chorych z rozpoznaniem perforowanego wrzodu trawiennego; początkowo leczono ich zachowawczo i **poprawę kliniczną uzyskano u 54% chorych**. W analizie wieloczynnikowej czynnikami niezależnie związanymi z niepowodzeniem leczenia zachowawczego były: wielkość odmy otrzewnowej, **częstość rytmu serca powyżej 94 uderzeń na minutę** oraz wzdęcie brzucha (rozdęte pętle jelitowe)."
+    },
+    {
+     "t": "p",
+     "pl": "Podsumowując, najważniejszymi czynnikami rozstrzygającymi o wykonalności leczenia zachowawczego są: prawidłowe parametry życiowe u stabilnego chorego oraz to, czy sam wrzód został zamknięty, co potwierdza badanie z rozpuszczalnym w wodzie środkiem cieniującym. **Jeśli środek cieniujący swobodnie wycieka, potrzebna jest operacja.** Leczenie zachowawcze można natomiast rozważyć, gdy nie ma wynaczynienia środka cieniującego, a chory nie ma objawów zapalenia otrzewnej ani sepsy."
+    },
+    {
+     "t": "p",
+     "pl": "Niezbędne warunki wstępne i składowe leczenia zachowawczego perforowanego wrzodu można zebrać jako sześć „R\" (z angielskiego):"
+    },
+    {
+     "t": "ul",
+     "pl": [
+      "**R**adiologicznie niewykryty przeciek;",
+      "Powtarzane (**r**epeated) badanie przedmiotowe;",
+      "Powtarzane badania krwi;",
+      "Wsparcie oddechowe (**r**espiratory) i nerkowe (**r**enal);",
+      "Zasoby (**r**esources) do monitorowania;",
+      "Gotowość (**r**eadiness) do operacji."
+     ]
+    },
+    {
+     "t": "p",
+     "pl": "Leczenie zachowawcze obejmuje: nic doustnie, nawadnianie dożylne, odbarczenie przez zgłębnik nosowo-żołądkowy, leczenie hamujące wydzielanie i inhibitory pompy protonowej, antybiotyki dożylne oraz kontrolną endoskopię po 4–6 tygodniach. **Śmiertelność rośnie z każdą godziną opóźnienia operacji**, dlatego chorych do leczenia zachowawczego trzeba dobierać bardzo starannie. Surapaneni i wsp. wykazali zerową śmiertelność u chorych operowanych w ciągu 24 godzin od początku objawów w porównaniu z operacją po ponad 48 godzinach. Buck i wsp. w grupie **2688 duńskich chorych** wykazali, że **każda godzina opóźnienia od przyjęcia do operacji wiązała się ze skorygowanym spadkiem prawdopodobieństwa przeżycia o 2,4%** w porównaniu z godziną poprzednią. U osób starszych niepowodzenie leczenia zachowawczego może paradoksalnie wiązać się z wyższą śmiertelnością, dlatego **u chorych powyżej 70. roku życia zaleca się ostrożność**."
+    },
+    {
+     "t": "p",
+     "pl": "Opisano zamykanie ostrych perforacji jatrogennych klipsami endoskopowymi, ale w perforowanym wrzodzie klipsy mogą być nieskuteczne z powodu tkanki włóknistej, która utraciła podatność. Opisywano też skojarzone podejścia laparoskopowo-endoskopowe. Bergstrom i wsp. przedstawili serię ośmiu chorych z perforowanym wrzodem dwunastnicy leczonych powlekanymi, samorozprężalnymi stentami metalowymi; wyniki wskazują, że u bardzo wybranych chorych albo w przypadkach, w których zamknięcie chirurgiczne będzie trudne, można w czasie laparoskopii wykonać gastroskopię z założeniem stentu, a następnie laparoskopowo założyć dren. U chorych z ciężkimi chorobami współistniejącymi albo z opóźnionym rozpoznaniem alternatywą dla standardowego leczenia może być gastroskopia ze stentem, a potem drenaż pod kontrolą radiologiczną. Opisano też skuteczne endoskopowe uchwycenie sieci pętlą i pociągnięcie jej jako uzupełnienie plikacji dwunastnicy. Endoskopia pozwala ponadto pobrać wycinek i wykluczyć zwężenie odźwiernika przy dużych perforacjach. Mimo tych serii przypadków żadna z wymienionych metod nie jest uznana za standardowe postępowanie i wszystkie wymagają dalszej walidacji."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie operacyjne"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z perforowanym wrzodem trawiennym z istotną odmą otrzewnową, wynaczynieniem środka cieniującego poza światło przewodu pokarmowego albo z objawami zapalenia otrzewnej zalecamy leczenie operacyjne (silne zalecenie oparte na dowodach niskiej jakości, 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecamy wykonanie operacji możliwie jak najszybciej, zwłaszcza u chorych zgłaszających się późno i u chorych powyżej 70. roku życia (silne zalecenie oparte na dowodach umiarkowanej jakości, 1B).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U stabilnych chorych z perforowanym wrzodem sugerujemy podejście laparoskopowe. Podejście otwarte jest zalecane przy braku odpowiednich umiejętności i sprzętu laparoskopowego (słabe zalecenie oparte na dowodach umiarkowanej jakości, 2B).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U niestabilnych chorych z perforowanym wrzodem zalecamy operację otwartą (silne zalecenie oparte na dowodach bardzo niskiej jakości, 1D).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Na podstawie dostępnego piśmiennictwa nie można sformułować zalecenia co do zamknięcia bez szwów.**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z perforacją wrzodu mniejszą niż 2 cm sugerujemy zszycie pierwotne. Nie można sformułować zalecenia, czy użycie łaty z sieci daje dodatkowe zabezpieczenie zszycia (słabe zalecenie oparte na dowodach niskiej jakości, 2C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**W perforacji wrzodu co najmniej 2 cm sugerujemy podejście dobrane do umiejscowienia wrzodu. Przy dużych wrzodach żołądka budzących podejrzenie nowotworu złośliwego sugerujemy resekcję z jednoczesnym śródoperacyjnym badaniem histopatologicznym mrożaka, gdy tylko jest to możliwe. Przy dużych wrzodach dwunastnicy sugerujemy rozważenie resekcji albo zszycia z wyłączeniem odźwiernika lub zewnętrznym drenażem żółci bądź bez nich. Dwunastnicostomię zalecamy wyłącznie w skrajnych okolicznościach (słabe zalecenia oparte na dowodach bardzo niskiej jakości, 2D).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych we wstrząsie septycznym z perforowanego wrzodu i z objawami ciężkiego rozchwiania fizjologicznego sugerujemy strategię kontroli uszkodzeń (słabe zalecenie oparte na dowodach bardzo niskiej jakości, 2D).**"
+  },
+  {
+   "t": "more",
+   "title": "Dowody: leczenie operacyjne perforacji",
+   "sum": "Czas rozstrzyga. Duńskie badanie kohortowe z 2013 roku: w pierwszych 24 godzinach każda godzina opóźnienia operacji obniżała skorygowane prawdopodobieństwo przeżycia o 2,4%. Lunevicius i wsp. wykazali wzrost odsetka przecieków po opóźnieniu zgłoszenia powyżej 9 godzin, a badanie u 101 chorych – wzrost śmiertelności przy odstępie od perforacji do operacji powyżej 36 godzin. Przegląd systematyczny z 2010 roku (50 badań, 29 782 chorych) wskazał na śmiertelność związaną ze starszym wiekiem, chorobami współistniejącymi, niesteroidowymi lekami przeciwzapalnymi i glikokortykosteroidami; złe rokowanie wiązało się też ze wstrząsem przy przyjęciu, kwasicą metaboliczną, tachykardią, ostrą niewydolnością nerek, niską albuminą, wysoką punktacją ASA i opóźnieniem przedoperacyjnym powyżej 24 godzin.\n\nMetaanaliza Cirocchiego i wsp. (8 badań z randomizacją, 615 chorych) wykazała przewagę laparoskopii: mniejszy ból w pierwszych 24 godzinach i mniej zakażeń rany, bez różnic w śmiertelności, przecieku, ropniach i reoperacjach – wszystkie badania były jednak obarczone dużym ryzykiem błędu. Wdmuchiwanie dwutlenku węgla zwiększa opór naczyniowy, obciążenie następcze i ciśnienia w drogach oddechowych, a zmniejsza rzut serca – dlatego laparoskopia jest wykluczona u chorych niestabilnych.\n\nZamknięcie bez szwów: w badaniu u 374 chorych konwersja wyniosła 27% dla kleju fibrynowego i 15% dla zszycia laparoskopowego (głównie z powodu perforacji co najmniej 1 cm i niemożności jej zlokalizowania), a przeciek odpowiednio 16% i 6%, z reoperacjami 10% i 4%. Przeciwnie, w kohorcie 107 chorych (po wykluczeniu Boeya 2–3 i perforacji powyżej 10 mm) łata bez szwów dała krótszy czas do picia i krótszy pobyt, bez przecieków. Dowody są niskiej jakości.\n\nŁata z sieci przy perforacji poniżej 2 cm nie daje przewagi nad samym zszyciem, a wydłuża operację. Potwierdzają to serie Lina (118 chorych, 3 przecieki), Abd Ellatifa (179 chorych), Lo (73 chorych) i wieloośrodkowe badanie rumuńskie (297 chorych; p = 0,634). Łatę warto rozważyć przy dużych wrzodach o kruchych brzegach, żeby szew nie przeciął brzegów wrzodu.\n\nPrzy perforacji co najmniej 2 cm decyduje umiejscowienie. Duże wrzody żołądka budzą podejrzenie raka: rak żołądka perforuje u 1% chorych, a 10–16% wszystkich perforacji żołądka jest spowodowanych rakiem; wyborem jest resekcja z rekonstrukcją. W dwunastnicy łatwo wyciąć tylko część pierwszą; klasyczna jest antrektomia z resekcją D1–D2 lub bez, przy niezajętej brodawce. Przy dużych ubytkach opisano łatę z surowicówki jelita czczego, zespolenie Roux-en-Y, wyłączenie odźwiernika i czopy z sieci; odsetki przecieku po łacie z sieci sięgają 12%. Operacji typu Whipple’a nie zaleca się przy zapaleniu otrzewnej. Dwunastnicostomia (dren Pezzera) to ostateczność.\n\nChirurgia kontroli uszkodzeń: przy niemożności zamknięcia powięzi bez napięcia, pozostawieniu setonów albo ślepych pętli operację się skraca. Otwarty brzuch grozi przetoką jelitowo-atmosferyczną, częstszą u chorych ogólnochirurgicznych niż po urazach. Zespoleń należy unikać przy hipotensji i przy stosowaniu leków obkurczających naczynia. Autorzy proponują włączanie chorych do badania COOL.",
+   "min": 12,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Wykonalność leczenia zachowawczego trzeba zestawić z dowodami, że wydłużenie czasu do operacji istotnie pogarsza jej wynik. Badanie kohortowe z 2013 roku, oparte na duńskim rejestrze klinicznym chirurgii doraźnej, wykazało, że **w pierwszych 24 godzinach po przyjęciu każda godzina opóźnienia operacji wiązała się ze skorygowanym spadkiem prawdopodobieństwa przeżycia o 2,4%** w porównaniu z godziną poprzednią – i tak przez cały okres obserwacji."
+    },
+    {
+     "t": "p",
+     "pl": "Inne badania podkreślały znaczenie szybkiej operacji: retrospektywne badanie jednoośrodkowe Luneviciusa i wsp. wykazało wzrost odsetka przecieków z miejsca zszycia po **opóźnieniu zgłoszenia powyżej 9 godzin**, a niedawne prospektywne badanie jednoośrodkowe u 101 chorych z zapaleniem otrzewnej z perforacji wrzodu, operowanych metodą otwartą z prostym zszyciem i łatą z sieci, wykazało, że **odstęp od perforacji do operacji dłuższy niż 36 godzin** wiązał się istotnie ze wzrostem śmiertelności pooperacyjnej."
+    },
+    {
+     "t": "p",
+     "pl": "Ponadto przegląd systematyczny z 2010 roku, obejmujący pięćdziesiąt badań i 37 czynników rokowniczych u łącznie **29 782 chorych**, dostarczył silnych dowodów na związek śmiertelności ze starszym wiekiem, chorobami współistniejącymi oraz stosowaniem niesteroidowych leków przeciwzapalnych lub glikokortykosteroidów. Ze złym rokowaniem wiązały się też: wstrząs przy przyjęciu, przedoperacyjna kwasica metaboliczna, tachykardia, ostra niewydolność nerek, niskie stężenie albuminy w surowicy, wysoka punktacja ASA oraz **opóźnienie przedoperacyjne powyżej 24 godzin**. Ograniczanie opóźnienia przedoperacyjnego ma więc ogromne znaczenie."
+    },
+    {
+     "t": "h3",
+     "pl": "Laparoskopia czy operacja otwarta"
+    },
+    {
+     "t": "p",
+     "pl": "Niedawna metaanaliza Cirocchiego i wsp. porównała operację laparoskopową z otwartą u chorych z perforowanym wrzodem trawiennym: wyszukiwanie zidentyfikowało **8 badań z randomizacją i łącznie 615 chorych (307 operowanych laparoskopowo i 308 metodą otwartą)**, wszystkie jednak obarczone dużym ryzykiem błędu systematycznego. Porównanie wykazało istotną przewagę naprawy laparoskopowej: **mniejszy ból pooperacyjny w pierwszych 24 godzinach i mniej zakażeń rany**. Nie stwierdzono istotnych różnic w ogólnej śmiertelności pooperacyjnej, przecieku z miejsca zszycia, ropniach wewnątrzbrzusznych ani odsetku reoperacji. To najmocniejszy dotąd dowód w piśmiennictwie i sugeruje on, że u chorych stabilnych, przy odpowiednich umiejętnościach chirurgicznych, rozsądne jest podejście laparoskopowe."
+    },
+    {
+     "t": "p",
+     "pl": "Dobrze znane są skutki zwiększonego ciśnienia wewnątrzbrzusznego i hiperkapnii wywołanych wdmuchiwaniem dwutlenku węgla w czasie laparoskopii: wzrost systemowego oporu naczyniowego, średniego ciśnienia tętniczego, obciążenia następczego, częstości rytmu serca, ciśnień w żyle głównej, częstości oddechów, szczytowego ciśnienia w drogach oddechowych i prężności dwutlenku węgla we krwi tętniczej, a także spadek objętości wyrzutowej, powrotu żylnego, rzutu serca, podatności klatki piersiowej i pH. Wykluczają one podejście laparoskopowe u chorych niestabilnych hemodynamicznie oraz u chorych z ciężkimi chorobami układu krążenia lub oddechowego."
+    },
+    {
+     "t": "h3",
+     "pl": "Zamknięcie bez szwów"
+    },
+    {
+     "t": "p",
+     "pl": "Zamknięcie bez szwów zaproponowano po to, by skrócić czas operacji i uprościć technikę, tak by mogli ją łatwo wykonać chirurdzy z ograniczonym doświadczeniem w laparoskopii. Nie zyskało ono jednak szerokiej akceptacji z powodu dużego odsetka przecieków w porównaniu z zszyciem."
+    },
+    {
+     "t": "p",
+     "pl": "Badanie prospektywne prowadzone od stycznia 1992 do grudnia 1998 roku objęło **374 chorych** z perforowanym wrzodem trawiennym: 219 leczono otwartym zszyciem, 109 otrzymało laparoskopowe zamknięcie klejem fibrynowym, a pozostałych 46 laparoskopowe zszycie. Laparoskopowe zamknięcie klejem fibrynowym próbowano początkowo u 149 chorych, ale u 40 konieczna była konwersja do zszycia. Ogólne odsetki konwersji wyniosły odpowiednio **27% dla kleju fibrynowego i 15% dla laparoskopowego zszycia**. Głównymi powodami konwersji były duża perforacja wrzodu (co najmniej 1 cm) i niemożność zlokalizowania miejsca perforacji. Ogólne odsetki przecieku wyniosły **16% po zamknięciu klejem i 6% po laparoskopowym zszyciu**, a odsetki reoperacji z powodu klinicznie jawnego przecieku – odpowiednio **10% i 4%**."
+    },
+    {
+     "t": "p",
+     "pl": "Z drugiej strony retrospektywne badanie kohortowe prowadzone od stycznia 2008 do grudnia 2012 roku dało wyniki sprzeczne: objęło 107 chorych, z których 64 przeszło naprawę laparoskopową z nakładaną łatą z sieci bez szwów, a 43 leczono laparoskopowym zszyciem z łatą z sieci. Wykluczono chorych dużego ryzyka z punktacją Boeya 2 i 3 oraz z perforacjami większymi niż 10 mm. Czas do przyjmowania wody był istotnie krótszy u chorych z łatą bez szwów (_p_ = 0,007), podobnie jak średni pobyt w szpitalu (_p_ = 0,007). Wszyscy chorzy w obu grupach przeżyli do końca badania i u żadnego nie wystąpił przeciek po operacji. Powyższe dowody pochodzą z badań niskiej jakości i nie pozwalają sformułować zalecenia co do rutynowego stosowania tej metody."
+    },
+    {
+     "t": "h3",
+     "pl": "Perforacja mniejsza niż 2 cm – czy dokładać łatę z sieci"
+    },
+    {
+     "t": "p",
+     "pl": "Historycznie zszycie z dodatkiem łaty z sieci uznawano za „standardowy\" zabieg laparoskopowy w perforowanym wrzodzie trawiennym. Przekonanie to jest dziś przedmiotem sporu, bo liczne badania wykazały, że **dodanie łaty z sieci nie daje korzyści wobec samego zszycia, a istotnie wydłuża czas operacji**."
+    },
+    {
+     "t": "p",
+     "pl": "Potwierdza to wiele retrospektywnych badań jednoośrodkowych. Lin i wsp. przeanalizowali 118 chorych leczonych laparoskopowo prostym zamknięciem (27 chorych) albo z łatą z sieci (91 chorych) i stwierdzili trzy przecieki: jeden po prostym zamknięciu i dwa po łacie z sieci, przy czym żaden chory nie zmarł. Po dobraniu par grupy miały porównywalne odsetki przecieku. Porównanie czasu operacji w grupach perforacji 4,0 mm oraz 5,0–12 mm wykazało, że **proste zamknięcie trwało krócej niż łata z sieci przy perforacjach mniejszych niż 12 mm**."
+    },
+    {
+     "t": "p",
+     "pl": "Abd Ellatif i wsp. włączyli 179 kolejnych chorych leczonych naprawą laparoskopową: 108 techniką z łatą z sieci i 71 prostym zszyciem laparoskopowym. Czas operacji był istotnie krótszy w grupie bez łaty, a żaden chory nie wymagał konwersji do laparotomii. Nie było różnicy w wieku, płci, punktacji ASA, punktacji ryzyka Boeya ani częstości chorób współistniejących, a obie grupy były porównywalne pod względem pobytu w szpitalu, czasu do powrotu do odżywiania doustnego, powikłań pooperacyjnych i wyników leczenia."
+    },
+    {
+     "t": "p",
+     "pl": "Lo i wsp. retrospektywnie zidentyfikowali 73 chorych operowanych laparoskopowo: 26 otrzymało proste zamknięcie, a 47 proste zamknięcie z łatą z sieci. Nie było różnicy w wieku, płci, punktacji ASA, punktacji Boeya, częstości chorób współistniejących, indeksie zapalenia otrzewnej Mannheim, medianie czasu operacji ani długości pobytu. Również oni stwierdzili, że pokrycie zszytego wrzodu łatą z sieci nie dało dodatkowej korzyści wobec samego zamknięcia."
+    },
+    {
+     "t": "p",
+     "pl": "Wieloośrodkowe, nierandomizowane badanie retrospektywne dodatkowo wzmacnia te wnioski: w latach 2009–2013 **297 chorych** z perforowanym wrzodem trawiennym operowano laparoskopowo w ośmiu rumuńskich ośrodkach chirurgicznych. Pierwotne zszycie wykonano u 145 chorych (48,8%), pierwotne zszycie z łatą z sieci u 146 (49,2%), a pozostałych 6 chorych wymagało konwersji do operacji otwartej. Analiza jednoczynnikowa nie wykazała istotnego związku (_p_ = 0,634; dokładny test Fishera) między rodzajem naprawy a odsetkiem powikłań. Prospektywne, nierandomizowane badanie Atesa i wsp. porównało laparoskopowe proste zamknięcie z klasyczną otwartą naprawą z łatą z sieci; spośród 35 włączonych chorych u żadnego nie wystąpiły powikłania śródoperacyjne, przeciek pooperacyjny ani resztkowy ropień wewnątrzbrzuszny."
+    },
+    {
+     "t": "p",
+     "pl": "Z drugiej strony liczne badania retrospektywne wskazują na małe odsetki przecieku po technice z łatą z sieci, nawet przy perforacjach do 2 cm średnicy. Wielu autorów sugeruje dołożenie łaty z sieci przy dużych wrzodach o kruchych brzegach, aby zmniejszyć ryzyko przecięcia brzegów wrzodu przez szew. W świetle powyższego autorzy nie mogą zalecić rutynowego stosowania łaty z sieci ze względu na dłuższy czas operacji, konieczność zaawansowanych umiejętności laparoskopowych i podobne wyniki po samym zamknięciu – ale w wybranych przypadkach pozostaje ona realną opcją."
+    },
+    {
+     "t": "h3",
+     "pl": "Perforacja co najmniej 2 cm"
+    },
+    {
+     "t": "p",
+     "pl": "Ile leczenie małego wrzodu jest względnie proste, tyle leczenie wrzodów olbrzymich (średnica powyżej 2 cm) stawia różne wyzwania zależnie od umiejscowienia. Ponadto **duże wrzody żołądka powinny zawsze budzić podejrzenie nowotworu złośliwego**. Samoistna perforacja raka żołądka jest rzadkim powikłaniem, występującym **u 1% chorych na raka żołądka**, a opisywano, że **około 10–16% wszystkich perforacji żołądka jest spowodowanych rakiem**."
+    },
+    {
+     "t": "p",
+     "pl": "Poza tym nie ma swoistych zaleceń chirurgicznych, ponieważ to miejsce perforacji i jego wtórny wpływ na otaczające struktury anatomiczne muszą wyznaczać konieczne działania. Umiejscowienie żołądkowe jest zwykle łatwiejsze do leczenia niż dwunastnicze, a w perforowanych wrzodach żołądka większych niż 2 cm wyborem powinna być resekcja żołądka z rekonstrukcją. Z kolei w dwunastnicy tylko jej część pierwszą można łatwo wyciąć bez ryzyka uszkodzenia przewodu żółciowego wspólnego albo głowy trzustki. Klasycznym i najczęściej opisywanym zabiegiem, jeśli okolica brodawki nie jest zajęta, jest antrektomia z resekcją D1–D2 lub bez niej, z wyłączeniem przewodu pokarmowego. Trzeba też dokładnie zbadać bliskość ubytku i jego stosunek do przewodu żółciowego wspólnego i brodawki Vatera – konieczna może być nawet cholangiografia śródoperacyjna w celu sprawdzenia anatomii dróg żółciowych."
+    },
+    {
+     "t": "p",
+     "pl": "Przy dużych ubytkach dwunastnicy, gdy ubytek uznaje się za zbyt duży do zszycia pierwotnego, opisano kilka zabiegów: łatę z surowicówki jelita czczego, zespolenie dwunastniczo-czcze sposobem Roux-en-Y, wyłączenie odźwiernika oraz różne warianty czopów z sieci. **W dużych wrzodach opisywano odsetki przecieku sięgające 12%** po próbie zamknięcia łatą z sieci. Chorzy ci często zgłaszają się też we wstrząsie septycznym, gdy ilość treści wylanej do otrzewnej jest duża. Już sam ten czynnik powinien istotnie wpływać na wybór operacji, ponieważ ostateczne podejście resekcyjne przy wrzodach obejmujących okolicę brodawki (pankreatoduodenektomia sposobem Whipple’a lub podobna) zwykle nie jest zalecane u chorych z zapaleniem otrzewnej ze względu na duże obciążenie fizjologiczne i wielkie ryzyko powikłań pooperacyjnych."
+    },
+    {
+     "t": "p",
+     "pl": "W takich przypadkach najbezpieczniejsza i najwłaściwsza będzie prawdopodobnie operacja kontroli uszkodzeń: wyłączenie odźwiernika z odbarczeniem żołądka przez zgłębnik nosowo-żołądkowy albo gastrostomię oraz zewnętrzne odprowadzenie żółci drenem Kehra. **Dwunastnicostomię (na przykład na drenie Pezzera) należy stosować wyłącznie w ostateczności**: przy olbrzymich wrzodach z ciężkim zapaleniem tkanek, gdy uruchomienie dwunastnicy jest niemożliwe, a chory jest w ciężkim wstrząsie septycznym z niestabilnością hemodynamiczną."
+    },
+    {
+     "t": "h3",
+     "pl": "Chirurgia kontroli uszkodzeń"
+    },
+    {
+     "t": "p",
+     "pl": "W ciężkim zapaleniu otrzewnej u części chorych dochodzi do postępu choroby do ciężkiej sepsy i wstrząsu septycznego z narastającą dysfunkcją narządów, hipotensją, depresją mięśnia sercowego i koagulopatią – wtedy może być potrzebne podejście etapowe. Jeśli stan chorego nie pozwala na ostateczną naprawę lub zamknięcie powłok, bo warunki bezwzględnie wymagają otwartego brzucha, operację należy skrócić ze względu na nieoptymalne warunki miejscowe do gojenia i ogólną podatność na spiralę niewydolności narządów. Do takich bezwzględnych warunków należą: fizyczna niemożność zamknięcia powięzi bez napięcia, decyzja o pozostawieniu setonów w jamie brzusznej albo decyzja o pozostawieniu ślepo zamkniętych pętli jelita, by przyspieszyć zabieg."
+    },
+    {
+     "t": "p",
+     "pl": "Pozostawienie chorego z otwartym brzuchem niesie jednak istotne ryzyko, w tym najbardziej obawianą przetokę jelitowo-atmosferyczną, którą opisywano **częściej u chorych operowanych doraźnie z przyczyn ogólnochirurgicznych niż u chorych po urazach**. „Kontrola źródła zakażenia\" pozostaje uznaniowym powodem pozostawienia otwartego brzucha, przy czym „niemożność uzyskania kontroli źródła\" to pojęcie często cytowane, lecz słabo zdefiniowane w chirurgii doraźnej. Choć perforacje górnego odcinka przewodu pokarmowego są często mniej katastrofalne niż skażenia z odcinka dolnego, to gdy chory odpowie pobudzeniem immunologicznym i sepsą ogólnoustrojową, cierpi na ciężką, powikłaną sepsę wewnątrzbrzuszną."
+    },
+    {
+     "t": "p",
+     "pl": "Jeśli te warunki są spełnione, autorzy sugerują udział i ewentualne włączenie chorego do badania COOL (_Closed or Open after Laparotomy_), które ma w przyszłości lepiej pokierować lekarzami leczącymi tak trudnych chorych. Ogólnie **należy unikać zespoleń przy hipotensji lub niestabilności hemodynamicznej, zwłaszcza gdy chory wymaga leków obkurczających naczynia**. Po obfitym przepłukaniu jamy brzusznej można założyć czasowe zamknięcie powłok, jeśli istnieją bezwzględne wskazania do otwartego brzucha albo jeśli chory został przydzielony do tego leczenia w badaniu COOL. Chorego można następnie odpowiednio resuscytować na oddziale intensywnej terapii, a chirurg może wrócić na blok operacyjny do powtórnej rewizji, odtworzenia ciągłości przewodu pokarmowego i zamknięcia powłok, gdy chory będzie stabilny hemodynamicznie."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie przeciwdrobnoustrojowe"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z perforowanym wrzodem trawiennym zalecamy podanie antybiotyków o szerokim spektrum (silne zalecenie oparte na dowodach niskiej jakości, 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecamy pobranie próbek do badania mikrobiologicznego – zarówno w kierunku bakterii, jak i grzybów – u wszystkich chorych poddawanych operacji, z późniejszym dostosowaniem antybiotykoterapii (silne zalecenie oparte na dowodach niskiej jakości, 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Sugerujemy, by nie podawać leków przeciwgrzybiczych jako standardowego leczenia empirycznego u chorych z perforowanym wrzodem. Należy je podawać chorym obciążonym dużym ryzykiem zakażenia grzybiczego (upośledzenie odporności, podeszły wiek, choroby współistniejące, długi pobyt na intensywnej terapii, nieustępujące zakażenia wewnątrzbrzuszne) (słabe zalecenie oparte na dowodach niskiej jakości, 2C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z perforowanym wrzodem zalecamy jak najszybsze rozpoczęcie empirycznej antybiotykoterapii o szerokim spektrum wobec mieszanej flory Gram-ujemnej, Gram-dodatniej i beztlenowej, najlepiej po pobraniu płynu otrzewnowego (silne zalecenie oparte na dowodach niskiej jakości, 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z perforowanym wrzodem sugerujemy krótki kurs antybiotykoterapii: 3–5 dni albo do normalizacji wykładników zapalnych (słabe zalecenie oparte na dowodach niskiej jakości, 2C).**"
+  },
+  {
+   "t": "table",
+   "cap": "Schematy empirycznej antybiotykoterapii w zakażeniach wewnątrzbrzusznych według wytycznych WSES (dawki dla chorych z prawidłową czynnością nerek).",
+   "head": [
+    "Sytuacja",
+    "Schemat"
+   ],
+   "rows": [
+    [
+     "Pozaszpitalne, chory nie w stanie krytycznym",
+     "Amoksycylina z kwasem klawulanowym 1,2–2,2 g co 6 h albo ceftriakson 2 g co 24 h + metronidazol 500 mg co 6 h albo cefotaksym 2 g co 8 h + metronidazol 500 mg co 6 h."
+    ],
+    [
+     "Pozaszpitalne, uczulenie na beta-laktamy",
+     "Cyprofloksacyna 400 mg co 8 h + metronidazol 500 mg co 6 h."
+    ],
+    [
+     "Pozaszpitalne, ryzyko Enterobacteriaceae wytwarzających ESBL",
+     "Ertapenem 1 g co 24 h albo tygecyklina 100 mg w dawce początkowej, następnie 50 mg co 12 h."
+    ],
+    [
+     "Pozaszpitalne, chory w stanie krytycznym",
+     "Piperacylina z tazobaktamem 4,5 g co 6 h albo cefepim 2 g co 8 h + metronidazol 500 mg co 6 h."
+    ],
+    [
+     "Pozaszpitalne, stan krytyczny i ryzyko ESBL",
+     "Meropenem 1 g co 8 h albo dorypenem 500 mg co 8 h albo imipenem z cylastatyną 1 g co 8 h."
+    ],
+    [
+     "Szpitalne, chory nie w stanie krytycznym",
+     "Piperacylina z tazobaktamem 4,5 g co 6 h. Przy większym ryzyku drobnoustrojów wielolekoopornych (niedawna antybiotykoterapia, dom opieki lub opieka długoterminowa z cewnikiem na stałe, zakażenia pooperacyjne): meropenem 1 g co 8 h z ampicyliną 2 g co 6 h lub bez niej, albo dorypenem 500 mg co 8 h z ampicyliną lub bez, albo imipenem z cylastatyną 1 g co 8 h, albo – jako schemat oszczędzający karbapenemy – piperacylina z tazobaktamem 4,5 g co 6 h + tygecyklina 100 mg, następnie 50 mg co 12 h."
+    ],
+    [
+     "Szpitalne, chory w stanie krytycznym",
+     "Meropenem 1 g co 8 h albo dorypenem 500 mg co 8 h albo imipenem z cylastatyną 1 g co 8 h, do tego wankomycyna 25–30 mg/kg mc. w dawce nasycającej, następnie 15–20 mg/kg mc. co 8 h, albo teikoplanina 12 mg/kg mc. co 12 h trzy dawki nasycające, następnie 12 mg/kg mc. co 24 h."
+    ],
+    [
+     "Ryzyko enterokoków opornych na wankomycynę (VRE)",
+     "Linezolid 600 mg co 12 h albo daptomycyna 6 mg/kg mc. co 24 h. Dotyczy chorych po wcześniejszym zakażeniu lub kolonizacji enterokokami, z upośledzoną odpornością, po długim pobycie na intensywnej terapii albo po niedawnym leczeniu wankomycyną."
+    ],
+    [
+     "Leczenie przeciwgrzybicze, gdy jest wskazane",
+     "Flukonazol (dawka nasycająca 12 mg/kg mc. – 800 mg; dawka podtrzymująca 6 mg/kg mc. na dobę) u chorych w stanie krytycznym z pozaszpitalnym kandydozowym zapaleniem otrzewnej, bez wcześniejszego narażenia na azole i z małym ryzykiem szczepów opornych. Echinokandyny jako leczenie pierwszego rzutu zakażeń inwazyjnych i kandydemii u chorych w stanie krytycznym bez neutropenii. Amfoterycyna B (3–5 mg na dobę), gdy nie ma innego leczenia albo przy nietolerancji echinokandyn i azoli."
+    ]
+   ]
+  },
+  {
+   "t": "more",
+   "title": "Dowody: zakażenie, grzyby i czas trwania antybiotykoterapii",
+   "sum": "Perforacja niemal zawsze daje zapalenie otrzewnej, a chorobowość wynosi 17–63%, głównie przez zakażenia płucne i rany. Flora jest mieszana: Gram-dodatnia, Gram-ujemna i beztlenowa. Zakażenia grzybicze po perforacji są częste i wiążą się z dłuższym pobytem, częstszymi zakażeniami miejsca operowanego i większą śmiertelnością (Shan i wsp.). Prakash i wsp. (84 chorych) wykazali wyższą śmiertelność przy dodatnich posiewach płynu otrzewnowego (p < 0,001) i przy posiewach mieszanych bakteryjno-grzybiczych wobec samych bakteryjnych (p < 0,001).\n\nMimo to Li i wsp. (133 chorych) nie wykazali różnicy w przeżywalności między chorymi, którzy dostali leczenie przeciwgrzybicze, a tymi, którzy go nie dostali; niezależnymi czynnikami złego wyniku były tylko wstrząs przy przyjęciu i punktacja APACHE powyżej 20. Dlatego leczenie przeciwgrzybicze rezerwuje się dla chorych w stanie krytycznym lub z ciężkim upośledzeniem odporności.\n\nLeczenie empiryczne o szerokim spektrum zaczyna się jak najszybciej, najlepiej po pobraniu płynu, z późniejszą deeskalacją. Lekiem pierwszego rzutu może być beta-laktam z inhibitorem beta-laktamaz. Oporność przewidują: zakażenie w placówce ochrony zdrowia (zwłaszcza na intensywnej terapii albo przy hospitalizacji dłuższej niż tydzień), glikokortykosteroidy, przeszczepienie narządu, choroba płuc lub wątroby i wcześniejsza antybiotykoterapia. U chorych po pełnej kontroli źródła zakażenia wystarcza kurs 3–5 dni; badanie z randomizacją u 518 chorych wykazało, że stały kurs 4 ± 1 dni dawał wyniki podobne do kursu około 8-dniowego.\n\nLeki przeciwgrzybicze dzielą się na azole (grzybostatyczne), echinokandyny (grzybobójcze), polieny (grzybobójcze, umiarkowana penetracja do otrzewnej) i flucytozynę (tylko w skojarzeniu, duże ryzyko oporności). Grzybostatyki stosuje się u chorych małego ryzyka bez wcześniejszego narażenia na azole przez 7–10 dni albo do ujemnych posiewów; u chorych dużego ryzyka preferuje się echinokandyny. Przy kandydemii leczenie przedłuża się o co najmniej 14 dni po zakończeniu epizodu.",
+   "min": 6,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Perforacja wrzodu trawiennego niemal zawsze prowadzi do zapalenia otrzewnej wskutek wylania treści żołądkowo-dwunastniczej do jamy otrzewnej. Niesie to duże obciążenie chorobowością, **od 17% do 63%**, którą stanowią zwykle zakażenia płucne i zakażenia rany. Bakterie biorące udział w sepsie otrzewnowej różnią się zależnie od przyczyny zapalenia otrzewnej, w tym od miejsca perforacji; zwykle są to gatunki Gram-dodatnie, Gram-ujemne oraz beztlenowe."
+    },
+    {
+     "t": "p",
+     "pl": "U chorych z perforacją należy pobrać próbki płynu otrzewnowego, ponieważ zakażenia grzybicze po perforacji są częste i wiążą się z dłuższym pobytem w szpitalu, większym odsetkiem zakażeń miejsca operowanego i zwiększoną śmiertelnością, co wykazało prospektywne badanie Shana i wsp. Podobnie Prakash i wsp. wykazali w badaniu prospektywnym u **84 chorych** operowanych z powodu zapalenia otrzewnej z perforacji, że śmiertelność była wyższa u chorych z dodatnimi posiewami płynu otrzewnowego (_p_ < 0,001) niż u chorych z posiewami ujemnymi oraz u chorych z mieszanymi dodatnimi posiewami bakteryjnymi i grzybiczymi niż u chorych z izolowanymi posiewami bakteryjnymi (_p_ < 0,001)."
+    },
+    {
+     "t": "p",
+     "pl": "Mimo że dodatni posiew grzybiczy z płynu otrzewnowego jest istotnym czynnikiem ryzyka niekorzystnego wyniku leczenia, dołączenie leczenia przeciwgrzybiczego do antybiotykoterapii o szerokim spektrum pozostaje przedmiotem sporu. Leczenie przeciwgrzybicze jest zalecane w zakażeniach szpitalnych oraz u chorych w stanie krytycznym albo z ciężkim upośledzeniem odporności; w zakażeniach grzybiczych pozaszpitalnych sugerowano natomiast zarezerwowanie go wyłącznie dla przypadków klinicznie ciężkich."
+    },
+    {
+     "t": "p",
+     "pl": "W analizie retrospektywnej 133 chorych przyjętych na oddział ratunkowy z bólem brzucha z powodu perforacji wrzodu Li i wsp. wykazali, że **nie było istotnej statystycznie różnicy w przeżywalności między chorymi, którzy otrzymali leczenie przeciwgrzybicze, a tymi, którzy go nie otrzymali**, a w analizie wieloczynnikowej niezależnymi czynnikami ryzyka złego wyniku leczenia były wyłącznie wstrząs przy przyjęciu i punktacja APACHE powyżej 20. Zgodnie z tym leczenie przeciwgrzybicze na ogół nie przynosi korzyści chorym z zapaleniem otrzewnej z perforacji wrzodu i z _Candida_ spp. wyhodowaną z płynu otrzewnowego, a powinno być zarezerwowane dla chorych w stanie krytycznym lub z ciężkim upośledzeniem odporności."
+    },
+    {
+     "t": "h3",
+     "pl": "Dobór i czas trwania antybiotykoterapii"
+    },
+    {
+     "t": "p",
+     "pl": "Zapalenie otrzewnej z perforacji wrzodu jest z definicji wielobakteryjne. Z posiewów płynu otrzewnowego można wyhodować bakterie Gram-ujemne i Gram-dodatnie, beztlenowce oraz drożdżaki. Leczenie przeciwdrobnoustrojowe, razem z właściwą kontrolą źródła zakażenia, odgrywa kluczową rolę, zwłaszcza u chorych z upośledzoną odpornością. Empiryczne leczenie o szerokim spektrum należy rozpocząć jak najszybciej, **najlepiej po pobraniu próbki płynu otrzewnowego**, niezależnie od obecności ciężkiej sepsy czy wstrząsu septycznego. U tych chorych uzasadnione jest podejście deeskalacyjne, by uniknąć powstawania oporności i szybko leczyć ewentualną sepsę."
+    },
+    {
+     "t": "p",
+     "pl": "Zmiana schematu jest możliwa, gdy dostępne są wyniki posiewów i gdy można lepiej ocenić stan kliniczny. Jeśli wykładniki zapalne nie poprawiają się, trzeba bezwzględnie wykluczyć pozabrzuszne źródła zakażenia albo inne patogeny. Jak powszechnie się przyjmuje, w zakażeniach wewnątrzbrzusznych w leczeniu pierwszego rzutu można stosować beta-laktam z inhibitorem beta-laktamaz ze względu na jego silne działanie _in vitro_ wobec bakterii Gram-dodatnich, Gram-ujemnych i beztlenowych. Zasady empirycznego leczenia należy ustalać według najczęściej izolowanych bakterii, zawsze uwzględniając miejscową tendencję oporności na antybiotyki."
+    },
+    {
+     "t": "p",
+     "pl": "W dobie powszechnych drobnoustrojów lekoopornych zagrożenie opornością jest źródłem poważnego niepokoju. W ciągu ostatnich 20 lat dramatycznie wzrosła częstość zakażeń wewnątrzbrzusznych związanych z opieką zdrowotną wywołanych przez drobnoustroje wielolekooporne, prawdopodobnie w związku z narastającym narażeniem na antybiotyki i rosnącą liczbą chorych z czynnikami predysponującymi: większą ciężkością choroby, podeszłym wiekiem, stopniem dysfunkcji narządów, niskim stężeniem albuminy, złym stanem odżywienia, immunosupresją, obecnością nowotworu i innymi chorobami współistniejącymi."
+    },
+    {
+     "t": "p",
+     "pl": "Pierwszym krokiem w ustalaniu możliwych wzorców oporności jest określenie, czy zakażenie jest pozaszpitalne, czy związane z opieką zdrowotną (szpitalne) – spektrum drobnoustrojów w zakażeniach szpitalnych jest istotnie szersze. Przy empirycznym leczeniu należy zawsze brać pod uwagę: oporność na chinolony, częstość występowania bakterii wytwarzających beta-laktamazy o rozszerzonym spektrum (ESBL), częstość i mechanizmy oporności na karbapenemy w danym środowisku oraz miejsce ostatniej podróży chorego. Najważniejszymi czynnikami zapowiadającymi obecność patogenów opornych w zakażeniach wewnątrzbrzusznych są: nabycie zakażenia w placówce ochrony zdrowia (zwłaszcza gdy chory zakaził się na intensywnej terapii albo jest hospitalizowany dłużej niż tydzień), stosowanie glikokortykosteroidów, przeszczepienie narządu, wyjściowa choroba płuc lub wątroby oraz wcześniejsze leczenie przeciwdrobnoustrojowe."
+    },
+    {
+     "t": "p",
+     "pl": "U chorych z zakażeniami wewnątrzbrzusznymi, którzy nie są ciężko chorzy i u których kontrola źródła zakażenia jest pełna, sugeruje się **krótki, 3–5-dniowy kurs leczenia pooperacyjnego**. W 2015 roku opublikowano badanie prospektywne nad właściwym czasem trwania antybiotykoterapii: **518 chorych** z zakażeniami wewnątrzbrzusznymi i właściwą kontrolą źródła przydzielono losowo do otrzymywania antybiotyków do 2 dni po ustąpieniu gorączki, leukocytozy i niedrożności porażennej, maksymalnie przez 10 dni (grupa kontrolna), albo do stałego kursu antybiotyków przez **4 ± 1 dni kalendarzowe** (grupa badana). U chorych po właściwej kontroli źródła zakażenia wyniki po leczeniu o ustalonym czasie trwania (około 4 dni) były podobne do wyników po dłuższym kursie (około 8 dni) przedłużonym do ustąpienia nieprawidłowości fizjologicznych. W badaniu tym większość chorych nie była ciężko chora."
+    },
+    {
+     "t": "h3",
+     "pl": "Leczenie przeciwgrzybicze"
+    },
+    {
+     "t": "p",
+     "pl": "Jeśli z posiewu płynu otrzewnowego wyhodowano drożdżaki, schemat przeciwgrzybiczy należy dobrać według stanu klinicznego i immunologicznego chorego, ciężkości choroby, wcześniejszego narażenia na inne leki przeciwgrzybicze oraz rodzaju zakażenia (pozaszpitalne czy szpitalne). Problemem jest długość pobytu w szpitalu, bo przedłużony pobyt wiąże się z opornością szczepów _Candida_ na leki przeciwgrzybicze. Ponadto tworzenie biofilmu przez grzyby wiąże się zwykle z istotnymi zmianami zjadliwości i oporności, ponieważ grzyby osadzone w biofilmie są lepiej chronione przed grzybobójczym i grzybostatycznym działaniem leków."
+    },
+    {
+     "t": "p",
+     "pl": "Dostępne są cztery klasy leków przeciwgrzybiczych: **azole** (flukonazol, itrakonazol, worykonazol, pozakonazol) o działaniu grzybostatycznym wobec większości _Candida_ spp.; **echinokandyny** (kaspofungina, mykafungina, anidulafungina) o działaniu grzybobójczym; **polieny** (amfoterycyna B w postaci dezoksycholanu i liposomalnej) o działaniu grzybobójczym, ale umiarkowanej penetracji do otrzewnej; oraz **flucytozyna**, stosowana wyłącznie w skojarzeniu z innym lekiem przeciwgrzybiczym w przypadkach trudnych do leczenia, ze względu na duże ryzyko oporności."
+    },
+    {
+     "t": "p",
+     "pl": "Leki grzybostatyczne należy stosować u chorych w stanie krytycznym o małym ryzyku inwazyjnego zakażenia _Candida_, bez wcześniejszego narażenia na azole, a leczenie prowadzić **przez 7–10 dni albo do uzyskania ostatecznie ujemnych posiewów płynu**. U chorych dużego ryzyka, z wcześniejszym narażeniem na azole lub bez niego, należy preferować echinokandyny. Czas leczenia zależy od rozległości zajęcia narządów. **Jeśli wykryto kandydemię, leczenie należy przedłużyć o co najmniej 14 dni po zakończeniu epizodu.**"
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Wrzód krwawiący"
+  },
+  {
+   "t": "h3",
+   "pl": "Rozpoznanie"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z podejrzeniem krwawiącego wrzodu trawiennego zalecamy oznaczenie grupy krwi, stężenia hemoglobiny, hematokrytu i elektrolitów oraz ocenę krzepnięcia (silne zalecenie oparte na dowodach bardzo niskiej jakości, 1D).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z podejrzeniem krwawiącego wrzodu, gdy endoskopia nie jest dostępna, sugerujemy wykonanie tomografii komputerowej ze wzmocnieniem kontrastowym (słabe zalecenie oparte na dowodach bardzo niskiej jakości, 2D).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z podejrzeniem krwawiącego wrzodu zalecamy wykonanie endoskopii jak najszybciej, zwłaszcza u chorych dużego ryzyka (silne zalecenie oparte na dowodach niskiej jakości, 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Sugerujemy kierowanie decyzjami terapeutycznymi według znamion niedawnego krwawienia stwierdzonych w endoskopii, ponieważ pozwalają one przewidzieć ryzyko dalszego krwawienia (silne zalecenie oparte na dowodach niskiej jakości, 1C).**"
+  },
+  {
+   "t": "figure",
+   "svg": "<svg viewBox=\"0 0 430 250\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\"\n stroke=\"currentColor\" stroke-width=\"1.8\" font-family=\"Nunito, sans-serif\" font-size=\"11\">\n<text x=\"215\" y=\"15\" text-anchor=\"middle\" font-size=\"13\" stroke=\"none\" fill=\"currentColor\">Klasyfikacja Forresta – klasy wymienione w wytycznych</text>\n<g>\n<path d=\"M20 60 q30 24 60 0\" />\n<path d=\"M44 60 q6 -18 12 0 z\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"none\"/>\n<path d=\"M50 58 l4 -20 m-2 -2 l-3 7 m3 -7 l4 6\" stroke-linecap=\"round\"/>\n<text x=\"50\" y=\"80\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">Forrest 1a</text>\n<text x=\"50\" y=\"94\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">tryskający</text>\n<text x=\"50\" y=\"106\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">hemostaza</text>\n</g>\n<g>\n<path d=\"M125 60 q30 24 60 0\" />\n<path d=\"M149 60 q6 -14 12 0 z\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"none\"/>\n<circle cx=\"152\" cy=\"50\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/>\n<circle cx=\"158\" cy=\"45\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/>\n<text x=\"155\" y=\"80\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">Forrest 1b</text>\n<text x=\"155\" y=\"94\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">sączący</text>\n<text x=\"155\" y=\"106\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">hemostaza</text>\n</g>\n<g>\n<path d=\"M230 60 q30 24 60 0\" />\n<circle cx=\"260\" cy=\"68\" r=\"5\" fill=\"currentColor\" fill-opacity=\"0.3\"/>\n<text x=\"260\" y=\"80\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">Forrest 2a</text>\n<text x=\"260\" y=\"94\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">widoczne naczynie</text>\n<text x=\"260\" y=\"106\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">hemostaza</text>\n</g>\n<g>\n<path d=\"M335 60 q30 24 60 0\" />\n<path d=\"M352 70 q13 -12 26 0 q-13 10 -26 0 z\" fill=\"currentColor\" fill-opacity=\"0.45\" stroke=\"none\"/>\n<text x=\"365\" y=\"80\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"12\">Forrest 2b</text>\n<text x=\"365\" y=\"94\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">przylegający skrzep</text>\n<text x=\"365\" y=\"106\" text-anchor=\"middle\" stroke=\"none\" fill=\"currentColor\" font-size=\"10\">płucz, nie zrywaj</text>\n</g>\n<rect x=\"20\" y=\"126\" width=\"390\" height=\"44\" rx=\"9\"/>\n<text x=\"32\" y=\"145\" stroke=\"none\" fill=\"currentColor\" font-size=\"11\">Hemostaza podwójna: wstrzyknięcie adrenaliny + metoda mechaniczna (klips).</text>\n<text x=\"32\" y=\"161\" stroke=\"none\" fill=\"currentColor\" font-size=\"11\">Nawrót krwawienia: iloraz szans 0,19; operacja: 0,10 wobec samej adrenaliny.</text>\n<rect x=\"20\" y=\"180\" width=\"390\" height=\"60\" rx=\"9\" stroke-dasharray=\"4 3\"/>\n<text x=\"32\" y=\"199\" stroke=\"none\" fill=\"currentColor\" font-size=\"11\">Uwaga: ryzyko nawrotu nie rośnie wprost z numerem klasy.</text>\n<text x=\"32\" y=\"215\" stroke=\"none\" fill=\"currentColor\" font-size=\"11\">Forrest 1b ma MNIEJSZE ryzyko nawrotu niż 2a i 2b. Przepływ w sondzie</text>\n<text x=\"32\" y=\"231\" stroke=\"none\" fill=\"currentColor\" font-size=\"11\">dopplerowskiej przewiduje nawrót lepiej niż sama klasyfikacja Forresta.</text>\n</svg>",
+   "alt": "Cztery schematy wrzodu w przekroju, odpowiadające klasom Forresta wymienionym w wytycznych. Forrest 1a: wrzód tryskający strumieniem krwi, wskazana hemostaza. Forrest 1b: wrzód sączący kroplami, wskazana hemostaza. Forrest 2a: widoczne niekrwawiące naczynie na dnie wrzodu, wskazana hemostaza. Forrest 2b: przylegający skrzep, który należy płukać, a nie zrywać mechanicznie. Pod schematami ramka: hemostaza podwójna, czyli wstrzyknięcie adrenaliny z metodą mechaniczną, zmniejsza nawrót krwawienia z ilorazem szans 0,19 i konieczność operacji z ilorazem szans 0,10 wobec samej adrenaliny. Druga ramka z uwagą, że ryzyko nawrotu nie rośnie wprost z numerem klasy: Forrest 1b ma mniejsze ryzyko nawrotu niż 2a i 2b, a przepływ w sondzie dopplerowskiej przewiduje nawrót lepiej niż sama klasyfikacja Forresta.",
+   "cap": "Klasy Forresta wymienione w wytycznych i wynikające z nich decyzje.",
+   "credit": "Schemat własny, narysowany od zera. Obejmuje wyłącznie klasy nazwane w tekście pracy (1a, 1b, 2a, 2b) – pełna zmodyfikowana klasyfikacja Forresta ma jeszcze klasy 2c i 3, których praca nie omawia."
+  },
+  {
+   "t": "more",
+   "title": "Dowody: rozpoznanie krwawiącego wrzodu",
+   "sum": "Wrzód trawienny jest główną przyczyną krwawienia z górnego odcinka przewodu pokarmowego niezwiązanego z żylakami, a wstrząs hipowolemiczny – główną przyczyną zgonu. U wszystkich chorych należy oznaczyć grupę krwi z próbą zgodności, hemoglobinę, hematokryt, elektrolity i krzepnięcie; INR powyżej 1,5 wiąże się ze zwiększonym ryzykiem zgonu.\n\nDanych o tomografii w krwawieniu z przewodu pokarmowego jest niewiele. Gdy gastroskopia jest ujemna albo niewykonalna, tomografia może wykryć miejsce i nasilenie krwawienia; angiografia tomografii komputerowej jest badaniem pierwszego wyboru w nieokreślonym, masywnym krwotoku, zwłaszcza z jelit. Przybywa danych, że tomografia powinna być „następnym krokiem\" w czynnym krwotoku.\n\nGastroskopia musi się odbyć jak najszybciej: metaanaliza badań z randomizacją wykazała, że zmniejsza nawroty krwawienia, konieczność operacji i śmiertelność, a endoskopia w ciągu 24 godzin daje jednocześnie leczenie i informację rokowniczą. Obraz klasyfikuje się według zmodyfikowanej klasyfikacji Forresta; do przewidywania konieczności interwencji służą skale Glasgow-Blatchford, Rockalla i AIMS65.",
+   "min": 2,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Wrzód trawienny nadal jest główną przyczyną krwawienia z górnego odcinka przewodu pokarmowego niezwiązanego z żylakami, a wstrząs hipowolemiczny i jego następstwa są główną przyczyną zgonu w ostrym krwawieniu z górnego odcinka. W stanie ostrym, przy podejrzeniu krwawiącego wrzodu trawiennego, u wszystkich chorych należy wykonać badania krwi obejmujące oznaczenie grupy krwi i próbę zgodności oraz oznaczenie stężenia hemoglobiny, hematokrytu, elektrolitów i ocenę krzepnięcia. **Zaburzenie krzepnięcia z INR powyżej 1,5 wiąże się ze zwiększonym ryzykiem zgonu.**"
+    },
+    {
+     "t": "p",
+     "pl": "Danych o zastosowaniu tomografii komputerowej w ocenie krwawienia z przewodu pokarmowego jest w piśmiennictwie niewiele. Przy założeniu, że pierwszym krokiem diagnostycznym jest gastroskopia, u chorych, u których jest ona ujemna albo niewykonalna, tomografia może być cennym narzędziem do wykrycia miejsca i nasilenia krwawienia. Z kolei angiografia tomografii komputerowej jest badaniem pierwszego wyboru w nieokreślonym, masywnym krwotoku z przewodu pokarmowego (szczególnie przydatnym do lokalizacji ostrego krwotoku z jelita cienkiego i grubego). Przybywa danych sugerujących, że tomografia powinna być „następnym krokiem\" diagnostycznym w czynnym krwotoku z przewodu pokarmowego."
+    },
+    {
+     "t": "p",
+     "pl": "Gastroskopia musi się odbyć jak najszybciej. Wiele badań, w tym metaanaliza badań z randomizacją, wykazało jej rolę w zmniejszaniu nawrotów krwawienia, konieczności operacji i śmiertelności. **Wczesna endoskopia wykonana w ciągu 24 godzin** zapewnia zarówno skuteczne leczenie krwawienia, jak i informację rokowniczą opartą na znamionach endoskopowych."
+    },
+    {
+     "t": "p",
+     "pl": "Obraz w gastroskopii można sklasyfikować według zmodyfikowanej **klasyfikacji Forresta**. Rozpoznanie zmian ze znamionami wysokiego ryzyka pozwala stratyfikować ryzyko nawrotu krwawienia, konieczność interwencji i śmiertelność. Co więcej, gastroskopia jest niezbędna do wskazania chorych małego ryzyka, których można wcześnie wypisać. Do przewidywania konieczności operacji i gastroskopii sprawdzano liczne skale; najszerzej oceniane i stosowane są **skala Glasgow-Blatchford, skala Rockalla i skala AIMS65**. Stratyfikacja ryzyka powinna wskazywać chorych dużego ryzyka do wczesnej interwencji i skracać pobyt w szpitalu chorym małego ryzyka."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Resuscytacja"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecamy szybką i staranną ocenę chirurgiczno-internistyczną chorych z krwawiącym wrzodem, aby zapobiec dalszemu krwawieniu i zmniejszyć śmiertelność (silne zalecenie oparte na dowodach bardzo niskiej jakości, 1D).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecamy ocenę kilku elementów (objawów podmiotowych, przedmiotowych i wyników badań laboratoryjnych), aby ustalić stabilność chorego przy przyjęciu (silne zalecenie oparte na dowodach niskiej jakości, 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z krwawiącym wrzodem sugerujemy ocenę według skali Rockalla i skali Glasgow-Blatchford, aby ocenić ciężkość choroby i pokierować leczeniem (słabe zalecenie oparte na dowodach niskiej jakości, 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecamy kilka celów resuscytacji, podobnych do celów resuscytacji kontroli uszkodzeń u krwawiącego chorego po urazie (słabe zalecenie oparte na dowodach niskiej jakości, 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z krwawiącym wrzodem zalecamy utrzymanie stężenia hemoglobiny co najmniej powyżej 7 g/dl w fazie resuscytacji (silne zalecenie oparte na dowodach umiarkowanej jakości, 1B).**"
+  },
+  {
+   "t": "more",
+   "title": "Dowody: resuscytacja w krwawieniu",
+   "sum": "Podejście jest podobne jak u krwawiącego chorego po urazie. Przy przyjęciu ocenia się parametry z klasyfikacji utraty krwi według ATLS: częstość rytmu serca, ciśnienie tętnicze, amplitudę ciśnienia tętna, częstość oddechów, diurezę, punktację w skali Glasgow i niedobór zasad. W wywiadzie trzeba pytać o leki i choroby wpływające na krzepnięcie, o chorobę wieńcową i choroby płuc (większa wrażliwość na niedokrwistość) oraz o otępienie (ryzyko zachłyśnięcia).\n\nSkala Rockalla wskazuje chorych zagrożonych niekorzystnym przebiegiem, a skala Glasgow-Blatchford tych, którzy będą wymagać interwencji – przetoczenia albo endoskopii.\n\nCele resuscytacji są takie jak u chorego po urazie: skurczowe ciśnienie tętnicze 90–100 mmHg do czasu zatrzymania masywnego krwawienia, normalizacja mleczanu i niedoboru zasad, hemoglobina 7–9 g/dl oraz wyrównanie i zapobieganie koagulopatii. Badanie z randomizacją porównujące strategię restrykcyjną (przetoczenie przy hemoglobinie powyżej 7 g/dl) z liberalną (powyżej 9 g/dl) w ciężkim krwawieniu z przewodu pokarmowego wykazało istotnie lepszy wynik strategii restrykcyjnej.",
+   "min": 2,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Krwawiący wrzód trawienny jest stanem nagłym wymagającym szybkiej oceny chirurgiczno-internistycznej, która rozstrzygnie o stabilności obrazu klinicznego; podejście jest podobne jak u krwawiącego chorego po urazie. Autorzy odsyłają w tym zakresie do najnowszego wydania europejskich wytycznych postępowania w masywnym krwawieniu i koagulopatii po urazie. Parametry, które należy ocenić przy przyjęciu, są te same, które podaje klasyfikacja utraty krwi według ATLS Amerykańskiego Kolegium Chirurgów: **częstość rytmu serca, ciśnienie tętnicze, amplituda ciśnienia tętna, częstość oddechów, diureza, punktacja w skali Glasgow i niedobór zasad.**"
+    },
+    {
+     "t": "p",
+     "pl": "Bardzo ważne jest ponadto dokładne zebranie wywiadu, zwłaszcza o:"
+    },
+    {
+     "t": "ul",
+     "pl": [
+      "lekach i chorobach, które mogą wpływać na krzepnięcie (leki przeciwpłytkowe, przeciwkrzepliwe, niewydolność wątroby);",
+      "chorobach serca (choroba wieńcowa) i płuc, które mogą zwiększać wrażliwość chorego na niekorzystne skutki niedokrwistości;",
+      "chorobach neurologicznych (otępienie), które mogą predysponować do zachłyśnięcia treścią żołądkową."
+     ]
+    },
+    {
+     "t": "p",
+     "pl": "Do oceny chorych z krwawieniem z górnego odcinka przewodu pokarmowego dostępnych jest kilka systemów punktowych. **Skala Rockalla** służy do rozpoznania chorych zagrożonych niekorzystnym przebiegiem, natomiast **skala Glasgow-Blatchford** wskazuje chorych wymagających interwencji, takich jak przetoczenie krwi albo endoskopia."
+    },
+    {
+     "t": "p",
+     "pl": "Wczesna resuscytacja chorych z krwawieniem z górnego odcinka przewodu pokarmowego ma pierwszorzędne znaczenie dla zmniejszenia śmiertelności i musi przebiegać równocześnie z zabiegami endoskopowymi i chirurgicznymi. Natychmiast należy przeprowadzić szybką ocenę ABC. Za właściwe cele resuscytacji można uznać te same, których używa się u krwawiących chorych po urazie: **skurczowe ciśnienie tętnicze 90–100 mmHg do czasu zatrzymania masywnego krwawienia, normalizacja stężenia mleczanu i niedoboru zasad, hemoglobina 7–9 g/dl oraz wyrównanie i zapobieganie koagulopatii.**"
+    },
+    {
+     "t": "p",
+     "pl": "Co do stężenia hemoglobiny, przeprowadzono badanie z randomizacją porównujące skuteczność i bezpieczeństwo strategii restrykcyjnej (przetoczenie przy hemoglobinie powyżej 7 g/dl) ze strategią liberalną (przetoczenie przy hemoglobinie powyżej 9 g/dl) w ciężkim ostrym krwawieniu z przewodu pokarmowego. **Strategia restrykcyjna wiązała się z istotnie lepszym wynikiem leczenia niż liberalna.**"
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie zachowawcze i endoskopowe"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z krwawiącym wrzodem zalecamy leczenie zachowawcze jako postępowanie pierwszego rzutu po endoskopii (silne zalecenie oparte na dowodach niskiej jakości, 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z krwawiącym wrzodem zalecamy leczenie endoskopowe w celu uzyskania hemostazy i zmniejszenia nawrotu krwawienia, konieczności operacji i śmiertelności (silne zalecenie oparte na dowodach niskiej jakości, 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Sugerujemy stratyfikację chorych według skali Blatchforda i postępowanie zależne od ryzyka (słabe zalecenie oparte na dowodach bardzo niskiej jakości, 2D): w grupie bardzo małego ryzyka sugerujemy endoskopię ambulatoryjną (słabe zalecenie, 2C); w grupie małego ryzyka zalecamy wczesną endoskopię w szpitalu (do 24 godzin od przyjęcia, silne zalecenie, 1C); w grupie dużego ryzyka zalecamy pilną endoskopię w szpitalu (do 12 godzin od przyjęcia, silne zalecenie, 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z wrzodem tryskającym (Forrest 1a), sączącym (Forrest 1b) oraz z niekrwawiącym widocznym naczyniem (Forrest 2a) zalecana jest hemostaza endoskopowa (silne zalecenie oparte na dowodach niskiej jakości, 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z krwawiącym wrzodem sugerujemy podwójną metodę hemostazy endoskopowej (słabe zalecenie oparte na dowodach umiarkowanej jakości, 2B).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z krwawiącym wrzodem sugerujemy rozważenie hemostazy endoskopowej pod kontrolą sondy dopplerowskiej, jeśli dostępne jest odpowiednie doświadczenie (słabe zalecenie oparte na dowodach bardzo niskiej jakości, 2D).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z krwawiącym wrzodem sugerujemy podanie erytromycyny przed endoskopią (słabe zalecenie oparte na dowodach umiarkowanej jakości, 2B).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z krwawiącym wrzodem sugerujemy jak najszybsze rozpoczęcie leczenia inhibitorem pompy protonowej (słabe zalecenie oparte na dowodach umiarkowanej jakości, 2B).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z krwawiącym wrzodem, po skutecznej hemostazie endoskopowej, sugerujemy podawanie dużej dawki inhibitora pompy protonowej we wlewie ciągłym przez pierwsze 72 godziny (słabe zalecenie oparte na dowodach umiarkowanej jakości, 2B).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z krwawiącym wrzodem zalecamy inhibitor pompy protonowej przez 6–8 tygodni po leczeniu endoskopowym. Długotrwałe leczenie nie jest zalecane, chyba że chory nadal stosuje niesteroidowe leki przeciwzapalne (silne zalecenie oparte na dowodach umiarkowanej jakości, 1B).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z nawrotowym krwawieniem z wrzodu zalecamy endoskopię jako leczenie pierwszego rzutu (silne zalecenie oparte na dowodach niskiej jakości, 1C), a embolizację przezcewnikową sugerujemy jako rozwiązanie alternatywne tam, gdzie są dostępne zasoby (słabe zalecenie oparte na dowodach bardzo niskiej jakości, 2D).**"
+  },
+  {
+   "t": "more",
+   "title": "Dowody: endoskopia, stratyfikacja ryzyka i leczenie farmakologiczne",
+   "sum": "Leczenie zachowawcze opiera się na ABCDE, gdzie E to endoskopia – w czynnie krwawiącym wrzodzie jest ona częścią resuscytacji, a przetoczenie krwi jej nie zastępuje. Metaanaliza Barkuna i wsp. (41 badań z randomizacją) wykazała, że wszystkie metody endoskopowe zmniejszają nawrót krwawienia wobec samego leczenia farmakologicznego.\n\nStratyfikacja opiera się na skali Blatchforda. W badaniu Stanleya i wsp. (3012 chorych) punktacja 1 lub mniej miała czułość 98,6% i dodatnią wartość predykcyjną 96,6% dla braku interwencji i przeżycia, a punktacja 7 lub więcej najlepiej przewidywała konieczność leczenia endoskopowego (czułość 80,4%, swoistość 57,4%).\n\nHemostaza podwójna przewyższa pojedynczą: metaanaliza Marmo i wsp. (20 badań, 2472 chorych) i przegląd Cochrane Vergary i wsp. (19 badań, 2033 chorych) potwierdzają, że leczenie dodane po wstrzyknięciu adrenaliny zmniejsza dalsze krwawienie i konieczność operacji. Sieciowa metaanaliza Shi i wsp.: metoda mechaniczna po adrenalinie zmniejszała nawrót krwawienia (iloraz szans 0,19; 0,07–0,52) i operację (0,10; 0,01–0,50), a metoda termiczna tylko nawrót (0,30; 0,10–0,91). Przy przylegającym skrzepie (Forrest 2b) zaleca się płukanie, nie mechaniczne zrywanie; grupa Azji i Pacyfiku zaleca celowane płukanie przez co najmniej 5 minut.\n\nOcena sondą dopplerowską przewiduje nawrót lepiej niż klasyfikacja Forresta – Forrest 1b ma mniejsze ryzyko nawrotu niż 2a i 2b. W badaniu Jensena i wsp. (148 chorych, 125 wrzodów) hemostaza pod kontrolą dopplera istotnie zmniejszyła 30-dniowy odsetek nawrotów, NNT 7.\n\nLeczenie farmakologiczne: w badaniu u 767 chorych esomeprazol 80 mg w bolusie i 8 mg/h przez 72 godziny zmniejszył nawrót krwawienia z 10,3% do 5,9% (p = 0,03). Przegląd Cochrane (22 badania) nie rozstrzygnął jednak przewagi dużych dawek nad mniejszymi, a inny przegląd (6 badań, 2223 chorych) wykazał, że inhibitor pompy protonowej przed endoskopią zmniejsza konieczność leczenia endoskopowego, ale nie wpływa na śmiertelność, nawrót krwawienia ani konieczność operacji. Erytromycyna przed endoskopią poprawia widoczność i zmniejsza konieczność powtórnej endoskopii, ale nie wpływa na operacje ani śmiertelność. Po pierwszym epizodzie krwawienia ryzyko nawrotu wynosi 33% w ciągu 1–2 lat i 40–50% w ciągu 10 lat; inhibitor pompy protonowej podaje się przez 6–8 tygodni, a długotrwale tylko u przewlekle stosujących niesteroidowe leki przeciwzapalne i u zakażonych H. pylori.",
+   "min": 8,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Leczenie zachowawcze krwawiącego wrzodu trawiennego opiera się na zasadach ABCDE: drożność dróg oddechowych (_airway_), oddychanie – wentylacja i natlenienie (_breathing_), krążenie – resuscytacja płynowa i opanowanie krwawienia (_circulation_), leki (_drugs_) – inhibitory pompy protonowej, prokinetyki i inne, oraz endoskopia (_endoscopy_) diagnostyczna i lecznicza albo embolizacja. Metaanaliza Barkuna i wsp., obejmująca **czterdzieści jeden badań z randomizacją**, wykazała, że wszystkie metody endoskopowe zmniejszały nawrót krwawienia w porównaniu z samym leczeniem farmakologicznym. W czynnie krwawiących wrzodach endoskopia jest częścią resuscytacji."
+    },
+    {
+     "t": "p",
+     "pl": "Światowe Towarzystwo Chirurgii Stanów Nagłych zaleca określanie ryzyka chorego za pomocą skali Blatchforda, klasyfikacji Forresta i oceny klinicznej. Proponuje się trzy poziomy stratyfikacji ryzyka: **bardzo małe ryzyko** (bezpieczne leczenie ambulatoryjne, małe ryzyko zgonu), **małe ryzyko** (konieczność przyjęcia i wczesnej endoskopii) oraz **duże ryzyko** (konieczność resuscytacji i pilnej endoskopii)."
+    },
+    {
+     "t": "p",
+     "pl": "Stratyfikacja opiera się na wielu modelach przewidywania ryzyka, a skala Blatchforda jest jednym z najlepiej zwalidowanych narzędzi. W międzynarodowym, wieloośrodkowym badaniu prospektywnym obejmującym **3012 chorych** Stanley i wsp. wykazali, że **punktacja Blatchforda 1 lub mniej (grupa bardzo małego ryzyka) miała czułość 98,6%, swoistość 34,6%, dodatnią wartość predykcyjną 96,6% i ujemną wartość predykcyjną 56,0%** dla złożonego punktu końcowego: brak interwencji i przeżycie. Podali też, że **progowa punktacja Blatchforda 7 lub więcej (grupa dużego ryzyka) najlepiej przewidywała konieczność leczenia endoskopowego, z czułością 80,4%, swoistością 57,4%, dodatnią wartością predykcyjną 31,3% i ujemną wartością predykcyjną 92,4%.**"
+    },
+    {
+     "t": "p",
+     "pl": "Endoskopia zapewnia bezpieczny i wczesny wypis chorym małego ryzyka oraz leczenie chorym dużego ryzyka. O czasie endoskopii decydują lokalne protokoły i zasoby, ale **im wcześniej, tym lepiej** – autorzy zalecają wykonanie endoskopii przy pierwszej możliwej okazji, niezależnie od profilu ryzyka, a jedynym ograniczeniem powinny być zasoby i doświadczenie. Endoskopia „według zegara\" jest jedynie wskazówką: jeśli można ją wykonać wcześniej, lekarz powinien to zrobić. **Endoskopia jest częścią strategii resuscytacyjnej, a przetoczenie krwi nie powinno zastępować wczesnej hemostazy.**"
+    },
+    {
+     "t": "h3",
+     "pl": "Hemostaza endoskopowa – dwie metody zamiast jednej"
+    },
+    {
+     "t": "p",
+     "pl": "Zaleca się podwójną metodę hemostazy endoskopowej zamiast pojedynczej. Marmo i wsp. przeprowadzili metaanalizę obejmującą **20 badań z randomizacją i 2472 chorych**, porównującą leczenie podwójne z monoterapią w endoskopowym leczeniu wrzodów krwawiących dużego ryzyka, i stwierdzili, że podwójne leczenie endoskopowe przewyższało samo wstrzyknięcie adrenaliny. W przeglądzie Cochrane obejmującym **19 badań z randomizacją i 2033 chorych** Vergara i wsp. wykazali, że dodatkowe leczenie endoskopowe po wstrzyknięciu adrenaliny zmniejsza dalsze krwawienie i konieczność operacji u chorych z krwawiącym wrzodem dużego ryzyka, nie mogli jednak rozstrzygnąć, czy któraś z metod podwójnych jest równorzędna lub lepsza od innych."
+    },
+    {
+     "t": "p",
+     "pl": "Shi i wsp. przeprowadzili sieciową metaanalizę wyborów leczenia podwójnego i wykazali, że **dodanie metody mechanicznej po wstrzyknięciu adrenaliny istotnie zmniejszało prawdopodobieństwo nawrotu krwawienia (iloraz szans 0,19; 95% przedział ufności 0,07–0,52) i operacji (iloraz szans 0,10; 0,01–0,50). Adrenalina z metodą termiczną zmniejszała odsetek nawrotu krwawienia (iloraz szans 0,30; 0,10–0,91), ale nie konieczność interwencji chirurgicznej (iloraz szans 0,47; 0,16–1,20).** Wydaje się więc, że metoda mechaniczna razem ze wstrzyknięciem adrenaliny jest wystarczająca."
+    },
+    {
+     "t": "p",
+     "pl": "U chorych z przylegającym skrzepem (Forrest 2b) autorzy zalecają nieagresywne próby płukania i wypłukiwania skrzepu, a nie mechaniczne jego usuwanie. Konsensus grupy roboczej Azji i Pacyfiku zaleca energiczne, celowane płukanie przez **co najmniej 5 minut** i podwójną hemostazę u chorych z przylegającym skrzepem. Autorzy zalecają ostrożne podejście do usuwania przylegających skrzepów; przy dostępnym doświadczeniu można przyjąć podejście energiczne. Decyzję należy pozostawić endoskopiście i jego ocenie, dopóki nie pojawią się dalsze dowody, że usuwanie skrzepu poprawia wyniki. W razie krwawienia leczenie jest zdecydowanie zalecane."
+    },
+    {
+     "t": "p",
+     "pl": "Dostępne są nowsze metody: klipsy zakładane przez endoskop (OTSC), proszki hemostatyczne (hemospray), angiografia ultrasonograficzna pod kontrolą endosonografii, ablacja prądem o częstotliwości radiowej, Endoclot, endoskopowe podwiązywanie opaskami, krioterapia, Ankaferd Blood Stopper oraz endoskopowe urządzenia do szycia. Ich rolę trzeba jeszcze określić. **Sześć badań** oceniało rolę klipsów OTSC jako leczenia pierwszego albo drugiego rzutu w krwawieniu opornym."
+    },
+    {
+     "t": "p",
+     "pl": "Ocena zmiany pod kontrolą sondy dopplerowskiej jest dokładniejsza w przewidywaniu ryzyka nawrotu krwawienia niż punktacja endoskopowa. W prospektywnym badaniu kohortowym obejmującym **163 chorych** Jensen i wsp. wykazali, że tryskający wrzód (Forrest 1a), widoczne naczynie (Forrest 2a) i przylegający skrzep (Forrest 2b) mają wyższy przepływ dopplerowski niż sączący wrzód (Forrest 1b); ocena dopplerowska poprawiła stratyfikację ryzyka. Warto zauważyć, że **przewidywanie ryzyka nawrotu krwawienia jest lepsze niż klasyfikacja Forresta – zmiana Forrest 1b ma mniejsze ryzyko nawrotu niż zmiany Forrest 2a i Forrest 2b.** W pojedynczo zaślepionym badaniu z randomizacją obejmującym **148 chorych ze 125 wrzodami** Jensen i wsp. wykazali, że hemostaza endoskopowa pod kontrolą sondy dopplerowskiej istotnie zmniejszyła 30-dniowy odsetek nawrotów krwawienia w porównaniu ze standardową hemostazą prowadzoną wzrokowo, przy **liczbie koniecznej do leczenia (NNT) wynoszącej 7**."
+    },
+    {
+     "t": "h3",
+     "pl": "Leczenie farmakologiczne"
+    },
+    {
+     "t": "p",
+     "pl": "Rola hamowania wydzielania kwasu w leczeniu wrzodu trawiennego i jego powikłań jest dobrze znana, ale dawka i czas podawania inhibitorów pompy protonowej w krwawiącym wrzodzie nadal są przedmiotem sporu. Liczne badania podkreślały, że duże dawki inhibitorów pompy protonowej zmniejszają nawrót krwawienia, konieczność interwencji chirurgicznej i śmiertelność po hemostazie endoskopowej."
+    },
+    {
+     "t": "p",
+     "pl": "W badaniu z randomizacją i kontrolą placebo u **767 chorych** z krwawieniem z wrzodu leczonych endoskopowo z powodu znamion wysokiego ryzyka duże dawki inhibitorów pompy protonowej dożylnie (**80 mg esomeprazolu w bolusie, a następnie 8 mg/h we wlewie ciągłym przez 72 godziny**) istotnie zmniejszyły nawrót krwawienia (**5,9% wobec 10,3%; _p_ = 0,03**) i konieczność powtórnego leczenia endoskopowego. Podobne wyniki dała metaanaliza: duże dawki dożylne po leczeniu endoskopowym istotnie zmniejszyły nawrót krwawienia, konieczność operacji i śmiertelność w porównaniu z placebo lub brakiem leczenia."
+    },
+    {
+     "t": "p",
+     "pl": "Z drugiej strony przegląd Cochrane obejmujący **dwadzieścia dwa badania z randomizacją** nie znalazł wystarczających dowodów, by rozstrzygnąć o wyższości, niższości ani równorzędności dużych dawek wobec mniejszych. Inny przegląd systematyczny Cochrane, obejmujący **sześć badań z randomizacją i 2223 chorych**, wykazał, że leczenie inhibitorem pompy protonowej rozpoczęte przed endoskopią może zmniejszyć odsetek chorych ze znamionami niedawnego krwawienia w endoskopii wyjściowej i istotnie zmniejsza konieczność leczenia endoskopowego w jej trakcie. Badanie to nie wykazało jednak, by takie leczenie wpływało na wyniki istotne klinicznie: śmiertelność, nawrót krwawienia ani konieczność operacji. **Stosowanie inhibitorów pompy protonowej nie powinno zastępować pilnej endoskopii u chorych z czynnym krwawieniem.**"
+    },
+    {
+     "t": "p",
+     "pl": "Lek prokinetyczny podany przed endoskopią pomaga opróżnić żołądek z treści i poprawia widoczność. Opublikowano tylko **pięć badań z randomizacją** i ich analizy zbiorcze: trzy z erytromycyną i dwa z metoklopramidem. Erytromycyna podana przed endoskopią była szeroko badana i wykazano, że poprawia widoczność oraz zmniejsza konieczność powtórnej endoskopii. Nie wykazano jednak, by zmniejszała konieczność interwencji chirurgicznej ani wpływała na śmiertelność."
+    },
+    {
+     "t": "p",
+     "pl": "Po wstępnej hemostazie ryzyko nawrotu krwawienia trzeba zmniejszyć leczeniem uzupełniającym. U chorych z wrzodem trawiennym powikłanym krwawieniem **ryzyko nawrotu krwawienia w ciągu 1–2 lat wynosi 33%**, a **w ciągu kolejnych 10 lat po pierwszym epizodzie – 40–50%**. Inhibitory pompy protonowej zaleca się **przez 6–8 tygodni** po leczeniu endoskopowym, aby umożliwić wygojenie błony śluzowej. Jak długo je stosować po wygojeniu, pozostaje sporne. Prospektywne badania z randomizacją wykazały korzyść z długotrwałego hamowania wydzielania kwasu w dwóch sytuacjach: u przewlekle stosujących niesteroidowe leki przeciwzapalne oraz u chorych zakażonych _Helicobacter pylori_. **Badanie w kierunku _H. pylori_ zaleca się u wszystkich chorych z krwawiącym wrzodem trawiennym**, a u chorych zakażonych – leczenie eradykacyjne z późniejszą oceną jego skuteczności i ponownym leczeniem w razie niepowodzenia."
+    },
+    {
+     "t": "p",
+     "pl": "W nawrotowym krwawieniu z wrzodu trawiennego postępowaniem pierwszego rzutu jest endoskopia doraźna, wykonana przy pierwszej możliwej okazji. U chorych stabilnych hemodynamicznie możliwością jest embolizacja krwawiącego naczynia. Trzeba ją jednak starannie wyważyć wobec nieodłącznego ryzyka: transportu chorego, nefropatii pokontrastowej, zapalenia trzustki lub pęcherzyka żółciowego z powodu materiału embolizacyjnego oraz ryzyka związanego z dostępem naczyniowym."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Angiografia i embolizacja"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z krwawiącym wrzodem sugerujemy rozważenie angiografii w celach diagnostycznych jako badania drugiego rzutu po ujemnej endoskopii (słabe zalecenie oparte na dowodach niskiej jakości, 2C). Nie można sformułować zalecenia co do roli angiografii prowokacyjnej.**"
+  },
+  {
+   "t": "p",
+   "pl": "**U stabilnych hemodynamicznie chorych z krwawiącym wrzodem, u których hemostaza endoskopowa zawiodła dwukrotnie albo jest niemożliwa bądź niewykonalna, sugerujemy angiografię z embolizacją tam, gdzie dostępne są umiejętności techniczne i sprzęt (słabe zalecenie oparte na dowodach bardzo niskiej jakości, 2D).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Sugerujemy, by nie stosować rutynowo embolizacji u chorych niestabilnych; można ją rozważyć tylko w wybranych przypadkach i w wybranych ośrodkach (słabe zalecenie oparte na dowodach bardzo niskiej jakości, 2D).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z nawrotowym krwawieniem z wrzodu sugerujemy embolizację jako rozwiązanie wykonalne (słabe zalecenie oparte na dowodach niskiej jakości, 2C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Istnieją różne techniki i materiały do embolizacji krwawiącego wrzodu dwunastnicy. Sugerujemy podejście dobrane indywidualnie, prowadzone przez zespół wielodyscyplinarny, uwzględniające czynniki związane z chorym, patologią i warunkami ośrodka (słabe zalecenie oparte na dowodach niskiej jakości, 2C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Nie można sformułować zalecenia co do roli embolizacji zapobiegawczej.**"
+  },
+  {
+   "t": "more",
+   "title": "Dowody: angiografia, embolizacja i porównanie z operacją",
+   "sum": "Endoskopia pozostaje badaniem i leczeniem pierwszego wyboru; angiografia przed endoskopią daje nieakceptowalny odsetek badań ujemnych. Po niepowodzeniu drugiej endoskopii tradycyjnie wskazana była operacja, ale opisywano po niej śmiertelność sięgającą 40% – stąd rozwój embolizacji. Za idealnych kandydatów uznaje się chorych dużego ryzyka operacyjnego, choć nie ma danych definiujących „duże ryzyko\"; decyzja wymaga konsensusu międzydyscyplinarnego.\n\nU chorych niestabilnych nie ma danych porównujących bezpieczeństwo embolizacji i operacji. Opisano superselektywną embolizację u 51 chorych z czynnym krwotokiem (57% z górnego odcinka), w tym we wstrząsie z ciśnieniem skurczowym poniżej 90 mmHg. Warunkiem jest hybrydowa sala operacyjna albo ścisłe sąsiedztwo bloku i pracowni angiograficznej.\n\nPrzy nawrotowym krwawieniu (po 2 nieskutecznych próbach endoskopowych) trzy metaanalizy dają spójny obraz: Kyaw i wsp. (6 badań kohortowych) – operacja istotnie zmniejsza dalszy krwotok, ale wiąże się z tendencją do większej śmiertelności; Beggs i wsp. (9 badań) – podobnie. Badanie kliniczno-kontrolne wykazało tendencję do częstszych nawrotów po embolizacji, tendencję do większej śmiertelności po operacji i istotnie mniej powikłań pozabiegowych po embolizacji. Najnowsza metaanaliza znalazła niewielkie przesunięcie w stronę mniejszej śmiertelności po embolizacji.\n\nTechnicznie embolizację utrudnia bogate krążenie oboczne. Pomaga przedzabiegowa lokalizacja endoskopowa i klips założony przy wrzodzie. Angiografia zaczyna się od selektywnego cewnikowania pnia trzewnego i tętnicy krezkowej górnej, a przy braku wynaczynienia przechodzi w podejście superselektywne; najlepiej obrazować z obu stron miejsca krwawienia. Embolizacja zapobiegawcza: opisano ją „na ślepo\" przy ujemnym angiogramie i jako dodatek do hemostazy endoskopowej – Laursen i wsp. wykazali tendencję do lepszych wyników, ale badanie Lau i wsp. tego nie potwierdziło.",
+   "min": 6,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Angiografia może pomóc zarówno w rozpoznaniu, jak i w leczeniu krwotoku związanego z chorobą wrzodową. Badaniem pierwszego wyboru w nieokreślonym krwotoku z górnego odcinka przewodu pokarmowego pozostaje jednak endoskopia – ona też jest pierwszą metodą diagnostyczną u chorych z podejrzeniem krwotoku z wrzodu. **Angiografia w celach diagnostycznych jest badaniem drugiego rzutu, a wykonanie jej przed endoskopią daje nieakceptowalne odsetki badań ujemnych i nie jest uzasadnione** ze względu na inwazyjny charakter angiogramu. Angiografia jest przydatna do potwierdzenia i zlokalizowania miejsca krwotoku i umożliwia leczenie embolizacją. Niekiedy wskazana może być angiografia prowokacyjna z użyciem leków przeciwkrzepliwych; takie badanie powinien poprzedzać konsensus międzyspecjalistyczny rozstrzygany indywidualnie, bo dostępne są wyłącznie opisy przypadków, serie przypadków i opinie ekspertów."
+    },
+    {
+     "t": "p",
+     "pl": "Endoskopia jest uznanym leczeniem pierwszego rzutu krwotoku związanego z chorobą wrzodową. Przy nawrocie krwotoku właściwe jest (dowody wysokiej jakości) wykonanie drugiego badania endoskopowego z zamiarem leczniczym. Gdy i ono zawiedzie, tradycyjnie wskazana była operacja. **Opisywano, że takie operacje wiążą się ze śmiertelnością sięgającą 40%.** Z powodu tej wysokiej śmiertelności pooperacyjnej szukano innych strategii i w ciągu ostatnich dwóch dekad coraz częściej opisywano embolizację."
+    },
+    {
+     "t": "p",
+     "pl": "Za idealnych kandydatów do embolizacji uznaje się i zaleca chorych obciążonych dużym ryzykiem operacyjnym. **Nie ma jednak swoistych danych badających ani definiujących pojęcie „dużego ryzyka\".** Do pokierowania tą decyzją potrzebny jest konsensus międzydyscyplinarny (chirurgia, gastroenterologia, intensywna terapia, anestezjologia). Chorzy małego ryzyka operacyjnego prawdopodobnie odniosą korzyść z leczenia operacyjnego ze względu na prawdopodobnie mniejszą śmiertelność w tej grupie, ale nie ma badań potwierdzających to twierdzenie. Ponadto, zgodnie z fizjologią gojenia rany, embolizacja mogłaby utrudnić późniejszą operację z powodu zmniejszenia przepływu krwi w polu operacyjnym – również tego nie potwierdzają żadne swoiste dane."
+    },
+    {
+     "t": "h3",
+     "pl": "Embolizacja u chorych niestabilnych"
+    },
+    {
+     "t": "p",
+     "pl": "Nie ma swoistych danych o względnym bezpieczeństwie embolizacji w porównaniu z operacją u chorych niestabilnych hemodynamicznie, a zmienne definicje stabilności hemodynamicznej w różnych badaniach dodatkowo utrudniają sensowne zalecenia. Opisywano udane embolizacje u chorych we wstrząsie krwotocznym. Niedawna retrospektywna seria przypadków opisująca superselektywną embolizację u **51 chorych** z czynnym krwotokiem z przewodu pokarmowego (**57% z nich z górnego odcinka**) wykazała możliwość takiego podejścia u chorych we wstrząsie fizjologicznym, zdefiniowanym w tym badaniu jako **skurczowe ciśnienie tętnicze poniżej 90 mmHg**."
+    },
+    {
+     "t": "p",
+     "pl": "Zasadność embolizacji u chorych niestabilnych zależy od wielu czynników: dostępności w porę i umiejętności zespołu wykonującego embolizację, jakości wstępnej i prowadzonej dalej resuscytacji, jakości opieki intensywnej w okresie okołozabiegowym i po zabiegu oraz zmiennych związanych z chorym. Ponadto **przy podejściu angiograficznym u chorych niestabilnych bezwzględnie konieczna jest hybrydowa sala operacyjna albo ścisłe sąsiedztwo bloku operacyjnego i pracowni angiograficznej**. Skoordynowane, międzydyscyplinarne podejście prawdopodobnie przyniesie tym chorym w stanie krytycznym korzyść, choć nie ma danych potwierdzających tę hipotezę."
+    },
+    {
+     "t": "h3",
+     "pl": "Nawrotowe krwawienie: embolizacja czy operacja"
+    },
+    {
+     "t": "p",
+     "pl": "Przy nawrotowym krwawieniu (definiowanym jako nawrót po 2 endoskopowych próbach leczenia) należy rozważyć zarówno embolizację, jak i leczenie operacyjne. Opisano liczne doniesienia i serie przypadków udanej embolizacji krwotoku z wrzodu żołądka i dwunastnicy, nie ma jednak badań wysokiej jakości porównujących wyniki embolizacji z wynikami operacji. Dostępne jest jedno badanie prospektywne i wiele badań kohortowych retrospektywnych porównujących te metody po nieskutecznym opanowaniu krwawienia endoskopowo; podsumowano je w trzech metaanalizach."
+    },
+    {
+     "t": "p",
+     "pl": "Kyaw i wsp. podsumowali **6 retrospektywnych badań kohortowych**: stwierdzono, że operacja istotnie zmniejszała prawdopodobieństwo dalszego krwotoku po interwencji i wiązała się z tendencją do mniejszej konieczności dalszych interwencji. Wiązała się jednak także z **tendencją do większej śmiertelności**. Beggs i wsp. włączyli **9 badań kohortowych (8 retrospektywnych i 1 prospektywne)** i podobnie stwierdzili, że operacja wiązała się z istotnie mniejszym ryzykiem nawrotu krwawienia i jedynie z niewielką tendencją do większej śmiertelności. Po tych dwóch metaanalizach badanie kliniczno-kontrolne porównujące embolizację z operacją wykazało tendencję do większych odsetków nawrotu krwawienia po embolizacji i tendencję do większej śmiertelności po operacji, a także **istotnie mniejszy odsetek powikłań pozabiegowych w grupie embolizacji**. Najnowsza metaanaliza dała podobne wyniki, ale co ciekawe stwierdziła **niewielkie przesunięcie w stronę mniejszej śmiertelności w grupie embolizacji**."
+    },
+    {
+     "t": "h3",
+     "pl": "Technika embolizacji"
+    },
+    {
+     "t": "p",
+     "pl": "Skuteczną embolizację tętnic żołądka i dwunastnicy utrudnia bogate krążenie oboczne. W opisach przypadków, seriach i artykułach przeglądowych podnoszono kilka kwestii technicznych, ale nie ma artykułów wysokiej jakości, które mogłyby pokierować tymi rozważaniami. Przedzabiegowa endoskopowa lokalizacja miejsca krwotoku może ułatwić prowadzenie angiografii selektywnej i superselektywnej, a angiogram można dodatkowo naprowadzić, zakładając klips endoskopowy przy wrzodzie, jeśli został zidentyfikowany. Angiografia diagnostyczna rozpoczyna się zwykle od selektywnego cewnikowania pnia trzewnego i tętnicy krezkowej górnej z angiogramem. Gdy nie widać wynaczynienia, zwykle następuje podejście superselektywne. **Najlepiej uzyskać obrazy z obu stron miejsca krwawienia – do obu stron trzeba dotrzeć.**"
+    },
+    {
+     "t": "h3",
+     "pl": "Embolizacja zapobiegawcza"
+    },
+    {
+     "t": "p",
+     "pl": "Embolizację zapobiegawczą można rozważać w dwóch sytuacjach. Po pierwsze, empirycznie w czasie ujemnego angiogramu: kilku autorów sugerowało rolę embolizacji „na ślepo\" w krwotoku z górnego odcinka przewodu pokarmowego, zauważając, że wyniki u tych chorych były podobne do wyników u chorych embolizowanych po uwidocznieniu miejsca krwotoku. Wariant tego podejścia wykorzystuje informację endoskopową do wskazania obszaru do embolizacji. Podejścia te opierają się jednak na kohortach retrospektywnych i nie ma wystarczających danych wysokiej jakości, by wyciągnąć pewne wnioski."
+    },
+    {
+     "t": "p",
+     "pl": "Po drugie, jako zaplanowaną interwencję w skojarzeniu z opanowaniem krwawienia endoskopowo. Dodanie embolizacji zapobiegawczej do hemostazy endoskopowej badało kilku autorów, w tym **ostatnio dwa badania z randomizacją**: Laursen i wsp. wykazali tendencję do lepszych wyników u chorych poddanych dodatkowej embolizacji zapobiegawczej, ale drugie badanie, Lau i wsp., nie potwierdziło tej obserwacji. Podejście to poparła też retrospektywna seria Mille’a i wsp. Obecnie dostępne dowody wydają się niewystarczające, by rutynowo zalecać takie postępowanie."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie operacyjne"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z krwawiącym wrzodem sugerujemy hemostazę chirurgiczną (albo embolizację, jeśli jest natychmiast dostępna i są odpowiednie umiejętności) po niepowodzeniu powtórnej endoskopii. U chorych z hipotensją lub niestabilnością hemodynamiczną albo z wrzodem większym niż 2 cm w pierwszej endoskopii sugerujemy interwencję chirurgiczną bez powtarzania endoskopii (silne zalecenie oparte na dowodach bardzo niskiej jakości, 1D).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z krwawiącym wrzodem opornym na leczenie sugerujemy interwencję chirurgiczną metodą otwartą (słabe zalecenie oparte na dowodach bardzo niskiej jakości, 2D).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych operowanych z powodu krwawiącego wrzodu sugerujemy endoskopię śródoperacyjną, aby ułatwić zlokalizowanie miejsca krwawienia (słabe zalecenie oparte na dowodach bardzo niskiej jakości, 2D).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Sugerujemy dobór zabiegu według umiejscowienia i rozległości wrzodu oraz cech krwawiącego naczynia (słabe zalecenie oparte na dowodach niskiej jakości, 2C). Zalecane jest pobranie wycinka – natychmiastowe albo odroczone (słabe zalecenie oparte na dowodach niskiej jakości, 2C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Sugerujemy rozważenie chirurgii kontroli uszkodzeń u chorych we wstrząsie krwotocznym i z objawami ciężkiego rozchwiania fizjologicznego, aby szybko opanować krwawienie i umożliwić szybkie przyjęcie na intensywną terapię (słabe zalecenie oparte na dowodach bardzo niskiej jakości, 2D).**"
+  },
+  {
+   "t": "more",
+   "title": "Dowody: operacja w krwawiącym wrzodzie",
+   "sum": "Badanie z randomizacją z 1999 roku (92 chorych z nawrotem krwawienia) porównało powtórną endoskopię z operacją: spośród 48 chorych przydzielonych do endoskopii 35 uzyskało trwałe opanowanie krwawienia, a 13 wymagało operacji ratunkowej (11 z powodu niepowodzenia, 2 z powodu perforacji po termokoagulacji). Zgony 30-dniowe: 5 wobec 8 (p = 0,37); powikłania: 7 wobec 16 (p = 0,03). W analizie wieloczynnikowej niepowodzenie powtórnej endoskopii zapowiadały hipotensja w chwili randomizacji (p = 0,01) i wrzód co najmniej 2 cm (p = 0,03) – stąd zalecenie, by u takich chorych iść od razu na operację.\n\nWrzód oporny to wrzód krwawiący mimo powtórnej endoskopii lub embolizacji; wtedy zalecana jest operacja otwarta. Krwawiące wrzody żołądka należy wyciąć albo przynajmniej pobrać z nich wycinek ze względu na możliwość nowotworu. Wrzody dwunastnicy wymagające operacji to zwykle duże zmiany tylnej ściany krwawiące z tętnicy żołądkowo-dwunastniczej; duńskie badanie kohortowe wykazało istotnie wyższą śmiertelność 90-dniową i odsetek reoperacji przy umiejscowieniu dwunastniczym. Przez duodenotomię naczynie obszywa się, przy czym zasadnicze jest potrójne okrężne obszycie tętnicy żołądkowo-dwunastniczej ze względu na krążenie oboczne do tętnic trzustkowych poprzecznych.\n\nSchroeder i wsp., analizując bazę ACS-NSQIP, stwierdzili, że wagotomia z zabiegiem drenującym wiąże się z istotnie niższą śmiertelnością niż samo miejscowe obszycie wrzodu, i sugerują ją jako postępowanie z wyboru w opornym krwawieniu. Wskazania do chirurgii kontroli uszkodzeń są takie jak przy wrzodzie perforowanym.",
+   "min": 3,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Znane badanie z randomizacją przeprowadzone w 1999 roku porównało powtórne leczenie endoskopowe z operacją w nawrotowym krwawieniu z wrzodu trawiennego po pierwszej endoskopii. W ciągu 40 miesięcy włączono **92 chorych** z nawrotem krwawienia: 48 przydzielono losowo do natychmiastowego powtórnego leczenia endoskopowego, a 44 do operacji. Spośród 48 chorych przydzielonych do powtórnej endoskopii **35 uzyskało trwałe opanowanie krwawienia**. Trzynastu przeszło operację ratunkową: jedenastu z powodu niepowodzenia powtórnego leczenia, a dwóch z powodu perforacji po termokoagulacji. **Pięciu chorych w grupie endoskopowej zmarło w ciągu 30 dni wobec ośmiu w grupie operowanej (_p_ = 0,37). Powikłania wystąpiły u siedmiu chorych w grupie endoskopowej wobec szesnastu w grupie operowanej (_p_ = 0,03).** Czas hospitalizacji, konieczność przyjęcia na intensywną terapię, długość pobytu tamże i liczba przetoczeń krwi były w obu grupach podobne."
+    },
+    {
+     "t": "p",
+     "pl": "W analizie wieloczynnikowej niezależnymi czynnikami zapowiadającymi niepowodzenie powtórnego leczenia endoskopowego były **hipotensja w chwili randomizacji (_p_ = 0,01) i wielkość wrzodu co najmniej 2 cm (_p_ = 0,03)**. Zgodnie z tymi danymi powtórna endoskopia jest wskazana u chorych stabilnych z wrzodami mniejszymi niż 2 cm średnicy, natomiast u chorych z większym wrzodem i obfitszym krwawieniem można rozważyć operację jako leczenie pierwszego rzutu. Nie ma danych o wpływie czasu do operacji na wynik leczenia w krwawiącym wrzodzie; autorzy sugerują natychmiastową operację u chorych niestabilnych z krwawieniem opornym na endoskopię i embolizację."
+    },
+    {
+     "t": "p",
+     "pl": "Krwawiący wrzód trawienny oporny na leczenie to wrzód nadal krwawiący po powtórnej endoskopii lub embolizacji. **Operację otwartą zaleca się, gdy leczenie endoskopowe zawiodło i są dowody trwającego krwawienia**, z niestabilnością hemodynamiczną lub bez niej. Wybór właściwego zabiegu powinien opierać się na umiejscowieniu i rozległości wrzodu oraz na cechach krwawiącego naczynia. Postępowanie chirurgiczne polega na obszyciu wrzodu albo jego wycięciu. **Krwawiące wrzody żołądka należy wyciąć albo przynajmniej pobrać z nich wycinek ze względu na możliwość nowotworu.**"
+    },
+    {
+     "t": "p",
+     "pl": "Z kolei większość wrzodów dwunastnicy wymagających operacji z powodu utrzymującego się krwawienia to duże zmiany na tylnej ścianie, a krwawienie często pochodzi z tętnicy żołądkowo-dwunastniczej. Niedawne prospektywne badanie kohortowe przeprowadzone w Danii porównało wyniki krwawiących wrzodów dwunastnicy i żołądka i wykazało **istotnie wyższą śmiertelność 90-dniową i odsetek reoperacji przy umiejscowieniu dwunastniczym**, co potwierdza większą złożoność leczenia chirurgicznego tego wrzodu. Przez duodenotomię można zobaczyć krwawiące naczynie na dnie wrzodu i szybko je obszyć. **Zasadnicze znaczenie ma potrójne okrężne obszycie krwawiącej tętnicy żołądkowo-dwunastniczej ze względu na krążenie oboczne do tętnic trzustkowych poprzecznych.** Chirurg może nie wiedzieć przed operacją, skąd pochodzi krwawienie, i pomocne może być śródoperacyjne naprowadzenie endoskopowe."
+    },
+    {
+     "t": "p",
+     "pl": "U chorych z krwawieniem z wrzodu opornym na leczenie Schroeder i wsp., analizując dużą bazę danych ACS-NSQIP, stwierdzili, że **wagotomia z zabiegiem drenującym wiąże się z istotnie niższą śmiertelnością niż samo miejscowe obszycie wrzodu**. Sugerują oni, że w chirurgicznym leczeniu chorych wymagających operacji doraźnej z powodu opornego krwawienia z wrzodu wagotomia z drenażem jest preferowana wobec samych zabiegów miejscowych."
+    },
+    {
+     "t": "p",
+     "pl": "Wskazania do chirurgii kontroli uszkodzeń w krwawiącym wrzodzie trawiennym są podobne do wskazań przy wrzodzie perforowanym i podano je w wytycznych WSES dotyczących postępowania z otwartym brzuchem."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie przeciwdrobnoustrojowe i _Helicobacter pylori_"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z krwawiącym wrzodem empiryczne leczenie przeciwdrobnoustrojowe nie jest zalecane (silne zalecenie oparte na dowodach niskiej jakości, 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecamy wykonanie badania w kierunku _Helicobacter pylori_ u wszystkich chorych z krwawiącym wrzodem trawiennym (silne zalecenie oparte na dowodach niskiej jakości, 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z dodatnim wynikiem badania w kierunku _H. pylori_ zalecane jest leczenie eradykacyjne, aby zapobiec nawrotowi krwawienia (silne zalecenie oparte na dowodach niskiej jakości, 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z dodatnim wynikiem zalecana jest standardowa terapia trójlekowa (amoksycylina, klarytromycyna i inhibitor pompy protonowej) jako leczenie pierwszego rzutu, jeśli oporność na klarytromycynę jest mała (silne zalecenie oparte na dowodach umiarkowanej jakości, 1B).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Dziesięciodniowa terapia sekwencyjna czterema lekami (amoksycylina, klarytromycyna, metronidazol i inhibitor pompy protonowej) jest zalecana w wybranych przypadkach, jeśli można utrzymać współpracę chorego z zaleconym schematem i jeśli wykryto dużą oporność na klarytromycynę (silne zalecenie oparte na dowodach niskiej jakości, 1C).**"
+  },
+  {
+   "t": "p",
+   "pl": "**U chorych z dodatnim wynikiem zalecana jest 10-dniowa terapia trójlekowa z lewofloksacyną i amoksycyliną jako leczenie drugiego rzutu, jeśli leczenie pierwszego rzutu zawiodło (silne zalecenie oparte na dowodach umiarkowanej jakości, 1B).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecamy rozpoczęcie standardowej terapii trójlekowej po 72–96 godzinach dożylnego podawania inhibitora pompy protonowej i prowadzenie jej przez 14 dni (silne zalecenie oparte na dowodach niskiej jakości, 1C).**"
+  },
+  {
+   "t": "more",
+   "title": "Dowody: Helicobacter pylori i schematy eradykacji",
+   "sum": "Krwawiący wrzód odpowiada za 75% przyjęć na oddział ratunkowy z powodu choroby wrzodowej. Częstość zakażenia H. pylori wśród tych chorych wynosi 20–50% zależnie od kraju, a eradykacja istotnie zmniejsza nawroty wrzodu i krwawienia: Gisbert i wsp. wykazali 26-procentowy odsetek nawrotów krwawienia u chorych zakażonych, którzy eradykacji nie otrzymali. Właściwszą strategią niż leczenie empiryczne wszystkich jest potwierdzenie wyniku i rozpoczęcie eradykacji przed wypisem.\n\nTesty nieinwazyjne: test oddechowy z mocznikiem ma czułość 88–95% i swoistość 95–100%, test na antygen w kale – czułość 94% i swoistość 92%. Dostępne jest też badanie z wycinka endoskopowego.\n\nSchematy. Pierwszy rzut przy małej oporności na klarytromycynę: inhibitor pompy protonowej w dawce standardowej dwa razy na dobę, klarytromycyna 500 mg dwa razy na dobę i amoksycylina 1000 mg dwa razy na dobę albo metronidazol 500 mg dwa razy na dobę. Terapia sekwencyjna przy dużej oporności na klarytromycynę: inhibitor pompy protonowej z amoksycyliną 1000 mg przez pierwsze 5 dni, potem inhibitor z klarytromycyną 500 mg i metronidazolem 500 mg przez kolejne 5 dni (wszystko dwa razy na dobę). Drugi rzut po niepowodzeniu: 10-dniowa terapia trójlekowa – inhibitor pompy protonowej dwa razy na dobę, lewofloksacyna 500 mg raz na dobę albo 250 mg dwa razy na dobę i amoksycylina 1000 mg dwa razy na dobę. Światowa częstość zakażenia H. pylori wynosi około 50%, najwięcej w krajach rozwijających się, a wybór schematu powinien opierać się na miejscowej oporności.",
+   "min": 3,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "**Krwawiący wrzód trawienny odpowiada za 75% chorych przyjmowanych na oddział ratunkowy z powodu choroby wrzodowej** i ma różne przyczyny: leki wrzodotwórcze (kwas acetylosalicylowy i niesteroidowe leki przeciwzapalne), zakażenie _H. pylori_ i inne. **Częstość zakażenia _H. pylori_ wśród chorych z krwawiącym wrzodem trawiennym waha się w różnych krajach od 20 do 50%**, ale jego eradykacja wiąże się z istotnym zmniejszeniem odsetka nawrotów wrzodu i nawrotów krwawienia. W przeglądzie systematycznym Gisbert i wsp. wykazali **26-procentowy odsetek nawrotów krwawienia** wśród chorych z krwawiącymi wrzodami związanymi z zakażeniem _H. pylori_, którzy nie otrzymali leczenia eradykacyjnego."
+    },
+    {
+     "t": "p",
+     "pl": "Co do właściwego momentu rozpoczęcia eradykacji, wyniki są sprzeczne. Jako strategię najbardziej opłacalną sugerowano empiryczne leczenie eradykacyjne zaraz po powrocie do odżywiania, ale jego rzeczywista skuteczność może zależeć od miejscowej częstości zakażenia. Dlatego **potwierdzenie wyniku badania w kierunku _H. pylori_ i rozpoczęcie eradykacji u chorych zakażonych przed wypisem wydaje się strategią właściwszą niż empiryczne leczenie wszystkich chorych.**"
+    },
+    {
+     "t": "p",
+     "pl": "Z tego powodu wszyscy chorzy z krwawiącym wrzodem powinni mieć wykonane badanie w kierunku _H. pylori_. Dostępnych jest kilka testów. **Test oddechowy z mocznikiem i test na antygen w kale są akceptowalnymi badaniami nieinwazyjnymi o czułości odpowiednio 88–95% i 94% oraz swoistości odpowiednio 95–100% i 92%.** W krwawiącym wrzodzie trawiennym dostępne może być badanie w kierunku _H. pylori_ z wycinka pobranego endoskopowo."
+    },
+    {
+     "t": "p",
+     "pl": "Częstość zakażeń _H. pylori_ na świecie wynosi **około 50%**, najwięcej w krajach rozwijających się. Standardowe leczenie zakażenia _H. pylori_ zostało zatwierdzone przez zachodnie towarzystwa naukowe i organy rejestracyjne i opiera się na klarytromycynie, metronidazolu lub amoksycylinie w skojarzeniu z inhibitorem pompy protonowej. Ponieważ odpowiedź na leczenie eradykacyjne jest istotnie związana z częstością oporności pierwotnej w danej populacji, **wybór schematu powinien opierać się na znajomości częstości szczepów opornych w danej społeczności**."
+    },
+    {
+     "t": "p",
+     "pl": "Liczne wytyczne międzynarodowe i dostępne metaanalizy zalecają standardową terapię trójlekową (amoksycylina, klarytromycyna i inhibitor pompy protonowej) jako leczenie pierwszego rzutu przy małej oporności na klarytromycynę. Sugerowane dawki: **inhibitor pompy protonowej w dawce standardowej dwa razy na dobę; klarytromycyna 500 mg dwa razy na dobę; amoksycylina 1000 mg dwa razy na dobę albo metronidazol 500 mg dwa razy na dobę.**"
+    },
+    {
+     "t": "p",
+     "pl": "Terapię sekwencyjną czterolekową (amoksycylina, klarytromycyna, metronidazol i inhibitor pompy protonowej) należy rozważyć w wybranych przypadkach, jeśli można utrzymać współpracę chorego z zaleconym schematem i jeśli wykryto dużą oporność na klarytromycynę. Polega ona na **podawaniu inhibitora pompy protonowej z amoksycyliną przez pierwsze 5 dni, a następnie inhibitora pompy protonowej z klarytromycyną i metronidazolem przez kolejne 5 dni**. Zalecane dawki: inhibitor pompy protonowej w dawce standardowej dwa razy na dobę; amoksycylina 1000 mg dwa razy na dobę; klarytromycyna 500 mg dwa razy na dobę; metronidazol 500 mg dwa razy na dobę."
+    },
+    {
+     "t": "p",
+     "pl": "Jeśli którykolwiek z tych schematów zawiedzie, leczeniem drugiego rzutu jest **10-dniowa terapia trójlekowa z lewofloksacyną i amoksycyliną**. Sugerowane dawki: inhibitor pompy protonowej w dawce standardowej dwa razy na dobę; lewofloksacyna 500 mg raz na dobę albo 250 mg dwa razy na dobę; amoksycylina 1000 mg dwa razy na dobę."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Wnioski"
+  },
+  {
+   "t": "p",
+   "pl": "Choroba wrzodowa nadal jest częsta w populacji światowej, a wzór jej zapadalności zmienia się wraz z pojawianiem się nowych czynników ryzyka: rosnącej częstości zakażenia _Helicobacter pylori_, szerokiego stosowania niesteroidowych leków przeciwzapalnych oraz wzrostu nadużywania alkoholu i palenia tytoniu. Mimo ogromnej poprawy w leczeniu zapobiegawczym odsetek powikłań jest nadal wysoki i obciążony dużą chorobowością i śmiertelnością. Szybkie rozpoznanie i leczenie powikłań niezmiennie prowadzi do lepszego wyniku, zwłaszcza u chorych starszych i w złym stanie ogólnym."
+  }
+ ],
+ "keyPoints": [
+  "Krwawienie jest najczęstszym powikłaniem choroby wrzodowej (śmiertelność 30-dniowa 8,6%), ale to perforacja zabija: śmiertelność 23,5% i około 40% wszystkich zgonów związanych z wrzodem, przy stosunku perforacji do krwawień 1:6.",
+  "W perforacji każda godzina opóźnienia operacji w pierwszej dobie obniża skorygowane prawdopodobieństwo przeżycia o 2,4%. Operuj jak najszybciej, zwłaszcza przy późnym zgłoszeniu i powyżej 70. roku życia.",
+  "Wolne powietrze na zdjęciu przeglądowym widać tylko w 30–85% perforacji, a nawet u 12% chorych tomografia bywa prawidłowa. Ujemne badanie obrazowe nie wyklucza perforacji – przy utrzymującym się podejrzeniu podaj rozpuszczalny w wodzie środek cieniujący.",
+  "Perforacja poniżej 2 cm: zszycie pierwotne. Łata z sieci nie daje udowodnionej przewagi, a wydłuża operację – rozważ ją przy kruchych brzegach wrzodu. Chory stabilny: laparoskopia; niestabilny: operacja otwarta.",
+  "Perforacja co najmniej 2 cm: duży wrzód żołądka zawsze budzi podejrzenie raka (10–16% perforacji żołądka to rak) – resekcja z badaniem mrożaka. W dwunastnicy łatwo wyciąć tylko część pierwszą.",
+  "Antybiotyki w perforacji: szerokie spektrum jak najszybciej, po pobraniu płynu otrzewnowego, krótki kurs 3–5 dni. Leki przeciwgrzybicze NIE empirycznie – tylko u chorych w stanie krytycznym lub z ciężkim upośledzeniem odporności.",
+  "W krwawieniu przetaczaj restrykcyjnie: utrzymuj hemoglobinę powyżej 7 g/dl, nie 9 g/dl. Cele jak u chorego po urazie: ciśnienie skurczowe 90–100 mmHg do opanowania krwawienia.",
+  "Endoskopia: bardzo małe ryzyko (Blatchford 1 lub mniej) – ambulatoryjnie; małe ryzyko – do 24 godzin; duże ryzyko (Blatchford 7 lub więcej) – do 12 godzin. Hemostaza przy Forrest 1a, 1b i 2a; przy skrzepie (2b) płucz, nie zrywaj.",
+  "Hemostaza podwójna bije pojedynczą: adrenalina z metodą mechaniczną zmniejsza nawrót krwawienia (iloraz szans 0,19) i konieczność operacji (0,10) wobec samej adrenaliny.",
+  "Po skutecznej hemostazie: duża dawka inhibitora pompy protonowej we wlewie przez 72 godziny (80 mg esomeprazolu w bolusie, potem 8 mg/h – nawrót 5,9% wobec 10,3%), potem doustnie przez 6–8 tygodni.",
+  "Operuj bez powtarzania endoskopii, gdy chory ma hipotensję albo wrzód większy niż 2 cm w pierwszej endoskopii – to niezależne czynniki niepowodzenia powtórnego leczenia endoskopowego.",
+  "U każdego chorego z krwawiącym wrzodem zbadaj w kierunku Helicobacter pylori i eraduj przed wypisem – bez eradykacji nawrót krwawienia wynosi 26%."
+ ],
+ "practice": [
+  "Przy podejrzeniu perforacji nie czekaj na tomografię, jeśli masz wolne powietrze na zdjęciu, jasny wywiad i objawy otrzewnowe – to wystarczy, by otworzyć brzuch.",
+  "Oznacz albuminę: hipoalbuminemia jest najsilniejszym pojedynczym czynnikiem zapowiadającym zgon w perforowanym wrzodzie, mocniejszym niż skala Boeya.",
+  "U chorego kwalifikowanego do leczenia zachowawczego perforacji zrób badanie z rozpuszczalnym w wodzie środkiem cieniującym. Swobodny wyciek = operacja. Bez tego badania nie ma leczenia zachowawczego.",
+  "Nie przetaczaj krwi „bo hemoglobina 8\" – strategia restrykcyjna z progiem 7 g/dl dała w badaniu z randomizacją istotnie lepsze wyniki niż liberalna.",
+  "Przed gastroskopią u chorego z krwawieniem rozważ erytromycynę: poprawia widoczność i zmniejsza konieczność powtórnej endoskopii (choć nie wpływa na śmiertelność).",
+  "Przy wrzodzie Forrest 2b nie zrywaj skrzepu kleszczykami – płucz celowanym strumieniem przez co najmniej 5 minut i dopiero potem decyduj.",
+  "Pamiętaj, że Forrest 1b (sączący) ma MNIEJSZE ryzyko nawrotu niż Forrest 2a i 2b – numer klasy nie jest skalą ryzyka.",
+  "Przy operacji krwawiącego wrzodu dwunastnicy obszyj tętnicę żołądkowo-dwunastniczą potrójnym okrężnym szwem – samo jedno obszycie nie wystarczy przy krążeniu obocznym.",
+  "Każdy krwawiący wrzód żołądka wyciąć albo przynajmniej pobrać z niego wycinek – pod krwawieniem może być rak.",
+  "Nie zlecaj antybiotyku empirycznie w krwawiącym wrzodzie – to zalecenie wyraźnie przeciw (1C). Antybiotyk jest dla perforacji, nie dla krwawienia."
+ ],
+ "safety": [
+  "Laparoskopia jest przeciwwskazana u chorego niestabilnego hemodynamicznie oraz z ciężką chorobą układu krążenia lub oddechowego – wdmuchiwanie dwutlenku węgla zwiększa opór naczyniowy i ciśnienia w drogach oddechowych, a zmniejsza rzut serca.",
+  "U chorych powyżej 70. roku życia niepowodzenie leczenia zachowawczego perforacji grozi paradoksalnie wyższą śmiertelnością – w tej grupie zalecana jest szczególna ostrożność.",
+  "Nie wykonuj zespolenia przy hipotensji ani u chorego wymagającego leków obkurczających naczynia – wtedy wskazana jest strategia kontroli uszkodzeń.",
+  "Pankreatoduodenektomia przy wrzodzie obejmującym okolicę brodawki nie jest zalecana u chorego z zapaleniem otrzewnej ze względu na obciążenie fizjologiczne i ryzyko powikłań.",
+  "Otwarty brzuch grozi przetoką jelitowo-atmosferyczną, częstszą u chorych operowanych doraźnie niż po urazach – nie zostawiaj go bez bezwzględnego wskazania.",
+  "Inhibitor pompy protonowej nie zastępuje pilnej endoskopii u chorego z czynnym krwawieniem.",
+  "Embolizacja u chorego niestabilnego wymaga hybrydowej sali operacyjnej albo pracowni tuż przy bloku – bez tego transport chorego sam w sobie jest zagrożeniem.",
+  "Angiografia przed endoskopią daje nieakceptowalny odsetek badań ujemnych i jest badaniem inwazyjnym – nie wykonuj jej jako pierwszej."
+ ],
+ "poland": [
+  "Gastroskopia w trybie dyżurowym jest w Polsce dostępna nierównomiernie – wiele szpitali powiatowych nie ma dyżuru endoskopowego w nocy, co w praktyce przesuwa chorych dużego ryzyka do ośrodków wyższego stopnia referencyjności.",
+  "Embolizacja przezcewnikowa wymaga pracowni radiologii zabiegowej z dyżurem – w Polsce dostępna głównie w dużych ośrodkach, a hybrydowe sale operacyjne są rzadkością. Dlatego u chorych niestabilnych w praktyce zostaje operacja.",
+  "Sondy dopplerowskie do oceny wrzodu w czasie endoskopii nie są w Polsce rutynowo dostępne – decyzja opiera się na klasyfikacji Forresta i ocenie wzrokowej.",
+  "Esomeprazol i pantoprazol w postaci dożylnej są w Polsce powszechnie dostępne; wlew ciągły 8 mg/h przez 72 godziny jest standardem w oddziałach gastroenterologicznych.",
+  "Test oddechowy z mocznikiem jest w Polsce refundowany w diagnostyce zakażenia Helicobacter pylori, ale po krwawieniu zwykle wygodniej pobrać wycinek w czasie endoskopii.",
+  "Polskie zalecenia eradykacji Helicobacter pylori (za konsensusem z Maastricht) odchodzą od terapii trójlekowej z klarytromycyną na rzecz terapii poczwórnej z bizmutem, ze względu na wysoką oporność na klarytromycynę w naszym kraju – to istotna różnica wobec tej pracy.",
+  "Dorypenem nie jest w Polsce dostępny, a tygecyklina jest lekiem ściśle reglamentowanym w szpitalach – w praktyce schematy opierają się na piperacylinie z tazobaktamem i meropenemie.",
+  "Badanie histopatologiczne mrożaka w trybie doraźnym jest w Polsce dostępne tylko w części szpitali, co wpływa na decyzję o zakresie resekcji dużego wrzodu żołądka."
+ ],
+ "drugs": [
+  "Esomeprazol",
+  "Pantoprazol",
+  "Erytromycyna",
+  "Amoksycylina",
+  "Klarytromycyna",
+  "Metronidazol",
+  "Lewofloksacyna",
+  "Piperacylina z tazobaktamem",
+  "Meropenem",
+  "Ertapenem",
+  "Ceftriakson",
+  "Cyprofloksacyna",
+  "Flukonazol",
+  "Kaspofungina",
+  "Amfoterycyna B",
+  "Wankomycyna",
+  "Linezolid",
+  "Adrenalina"
+ ],
+ "related": [
+  "2027-01-05-przepuklina-uwiezniona-wytyczne-wses"
+ ],
+ "quiz": [
+  {
+   "q": "Mężczyzna 58 lat, od 6 godzin nagły, silny ból w nadbrzuszu, od pół roku bierze diklofenak z powodu bólu kolana. Brzuch deskowaty, tętno 108/min, ciśnienie 110/70 mmHg. Na zdjęciu przeglądowym widać wolne powietrze pod przeponą. Co robisz dalej?",
+   "options": [
+    "Zlecasz tomografię z kontrastem doustnym, by potwierdzić miejsce perforacji",
+    "Kwalifikujesz do operacji – wolne powietrze z jasnym wywiadem i objawami otrzewnowymi wystarczy",
+    "Zakładasz zgłębnik, podajesz inhibitor pompy protonowej i antybiotyk, obserwujesz 12 godzin",
+    "Wykonujesz gastroskopię, by zamknąć perforację klipsem endoskopowym"
+   ],
+   "correct": 1,
+   "explain": "Wytyczne wprost stwierdzają, że wolne powietrze na zdjęciu przeglądowym razem z jasnym wywiadem i objawami zapalenia otrzewnej wystarcza, by uzasadnić otwarcie jamy brzusznej. Dalsze obrazowanie tylko opóźnia operację, a każda godzina zwłoki w pierwszej dobie obniża prawdopodobieństwo przeżycia o 2,4%. Leczenia endoskopowego perforacji wytyczne odradzają."
+  },
+  {
+   "q": "Jaki próg stężenia hemoglobiny zalecają wytyczne WSES w fazie resuscytacji chorego z krwawiącym wrzodem trawiennym?",
+   "options": [
+    "Utrzymanie hemoglobiny powyżej 10 g/dl u wszystkich chorych",
+    "Utrzymanie hemoglobiny powyżej 9 g/dl, czyli strategia liberalna",
+    "Utrzymanie hemoglobiny powyżej 8 g/dl u chorych z chorobą wieńcową",
+    "Utrzymanie hemoglobiny co najmniej powyżej 7 g/dl, czyli strategia restrykcyjna"
+   ],
+   "correct": 3,
+   "explain": "Zalecenie 1B mówi o utrzymaniu hemoglobiny co najmniej powyżej 7 g/dl. W badaniu z randomizacją strategia restrykcyjna (przetoczenie przy hemoglobinie powyżej 7 g/dl) wiązała się z istotnie lepszym wynikiem niż liberalna (powyżej 9 g/dl). Celem resuscytacji jest hemoglobina 7–9 g/dl."
+  },
+  {
+   "q": "Kobieta 66 lat z krwawiącym wrzodem dwunastnicy. W pierwszej gastroskopii wrzód o średnicy 2,5 cm z tryskającym naczyniem, wykonano hemostazę. Po 8 godzinach ponowne krwiste wymioty, ciśnienie 85/50 mmHg. Co wybierasz?",
+   "options": [
+    "Interwencję chirurgiczną bez powtarzania endoskopii",
+    "Powtórną gastroskopię z hemostazą podwójną",
+    "Wlew ciągły inhibitora pompy protonowej 8 mg/h i obserwację",
+    "Angiografię prowokacyjną z lekiem przeciwkrzepliwym"
+   ],
+   "correct": 0,
+   "explain": "Hipotensja i wrzód co najmniej 2 cm w pierwszej endoskopii to dwa niezależne czynniki zapowiadające niepowodzenie powtórnego leczenia endoskopowego (p = 0,01 i p = 0,03). Wytyczne zalecają u takich chorych interwencję chirurgiczną bez powtarzania endoskopii. Embolizacji u chorego niestabilnego wytyczne nie zalecają rutynowo."
+  },
+  {
+   "q": "Jak według tych wytycznych postąpić z przylegającym skrzepem (Forrest 2b) w czasie gastroskopii?",
+   "options": [
+    "Usunąć go mechanicznie kleszczykami, aby ocenić dno wrzodu",
+    "Pozostawić bez interwencji i powtórzyć endoskopię po 48 godzinach",
+    "Płukać nieagresywnie celowanym strumieniem, a nie zrywać mechanicznie",
+    "Założyć klips na skrzep bez wcześniejszego płukania"
+   ],
+   "correct": 2,
+   "explain": "WSES zaleca nieagresywne próby płukania i wypłukiwania skrzepu zamiast mechanicznego usuwania. Konsensus grupy Azji i Pacyfiku zaleca celowane płukanie przez co najmniej 5 minut i hemostazę podwójną. W razie ujawnienia krwawienia leczenie jest zdecydowanie zalecane."
+  },
+  {
+   "q": "Jak długo zalecana jest antybiotykoterapia po operacji perforowanego wrzodu trawiennego u chorego po właściwej kontroli źródła zakażenia?",
+   "options": [
+    "Dziesięć do czternastu dni, do czasu wygojenia miejsca zszycia",
+    "Siedem dni albo do uzyskania ujemnych posiewów płynu otrzewnowego",
+    "Jednorazowa dawka okołooperacyjna bez kontynuacji",
+    "Trzy do pięciu dni albo do normalizacji wykładników zapalnych"
+   ],
+   "correct": 3,
+   "explain": "Wytyczne sugerują krótki kurs: 3–5 dni albo do normalizacji wykładników zapalnych (2C). W badaniu z randomizacją u 518 chorych stały kurs 4 ± 1 dni dawał wyniki podobne do kursu około 8-dniowego przedłużonego do ustąpienia nieprawidłowości fizjologicznych. Siedem do dziesięciu dni dotyczy leczenia przeciwgrzybiczego, nie antybiotyków."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Epidemiologia powikłań choroby wrzodowej",
+   "back": "Choroba wrzodowa: 5–10% w ciągu życia, zapadalność 0,1–0,3% rocznie, powikłania u 10–20%. Krwawienie: zapadalność 0,02–0,06%, śmiertelność 30-dniowa 8,6%. Perforacja: 0,004–0,014%, śmiertelność 23,5%, około 40% wszystkich zgonów wrzodowych. Stosunek perforacji do krwawień około 1:6."
+  },
+  {
+   "front": "Czas do operacji w perforowanym wrzodzie",
+   "back": "Każda godzina opóźnienia w pierwszych 24 godzinach po przyjęciu obniża skorygowane prawdopodobieństwo przeżycia o 2,4% (2688 chorych, Buck i wsp.). Opóźnienie powyżej 9 godzin zwiększa odsetek przecieków, a powyżej 36 godzin – śmiertelność pooperacyjną."
+  },
+  {
+   "front": "Rozpoznanie perforacji – czułość badań",
+   "back": "Zapalenie otrzewnej obecne tylko u 2/3 chorych. Wolne powietrze na zdjęciu przeglądowym: 30–85% perforacji. Tomografia prawidłowa nawet u 12% chorych z perforacją – wtedy podaj rozpuszczalny w wodzie środek cieniujący. Najsilniejszy czynnik rokowniczy zgonu: hipoalbuminemia."
+  },
+  {
+   "front": "Perforacja poniżej i powyżej 2 cm – co robić",
+   "back": "Poniżej 2 cm: zszycie pierwotne; łata z sieci bez udowodnionej przewagi, wydłuża operację, rozważ przy kruchych brzegach. Co najmniej 2 cm: żołądek – resekcja z mrożakiem (10–16% perforacji żołądka to rak); dwunastnica – resekcja albo zszycie z wyłączeniem odźwiernika i drenażem żółci. Dwunastnicostomia tylko w ostateczności."
+  },
+  {
+   "front": "Laparoskopia czy operacja otwarta w perforacji",
+   "back": "Chory stabilny: laparoskopia (2B) – mniejszy ból w pierwszych 24 h i mniej zakażeń rany, bez różnic w śmiertelności, przecieku i reoperacjach (metaanaliza 8 badań, 615 chorych). Chory niestabilny: operacja otwarta (1D) – wdmuchiwanie dwutlenku węgla pogarsza hemodynamikę."
+  },
+  {
+   "front": "Antybiotyki w perforowanym wrzodzie",
+   "back": "Szerokie spektrum jak najszybciej, po pobraniu płynu otrzewnowego (1C), kurs krótki 3–5 dni albo do normalizacji wykładników (2C). Leki przeciwgrzybicze NIE empirycznie – tylko przy upośledzeniu odporności, podeszłym wieku, chorobach współistniejących, długim pobycie na intensywnej terapii i nieustępującym zakażeniu wewnątrzbrzusznym."
+  },
+  {
+   "front": "Skala Blatchforda i czas endoskopii",
+   "back": "Punktacja 1 lub mniej: bardzo małe ryzyko, endoskopia ambulatoryjna (czułość 98,6%, dodatnia wartość predykcyjna 96,6%). Małe ryzyko: endoskopia w szpitalu do 24 godzin. Punktacja 7 lub więcej: duże ryzyko, pilna endoskopia do 12 godzin (czułość 80,4% dla konieczności leczenia endoskopowego)."
+  },
+  {
+   "front": "Klasyfikacja Forresta a ryzyko nawrotu",
+   "back": "Hemostaza wskazana przy 1a (tryskający), 1b (sączący) i 2a (widoczne naczynie). Przy 2b (przylegający skrzep) – płukanie celowane, nie zrywanie. UWAGA: Forrest 1b ma MNIEJSZE ryzyko nawrotu niż 2a i 2b. Sonda dopplerowska przewiduje nawrót lepiej niż klasyfikacja Forresta (NNT 7)."
+  },
+  {
+   "front": "Hemostaza podwójna w krwawiącym wrzodzie",
+   "back": "Adrenalina + metoda mechaniczna (klips): nawrót krwawienia iloraz szans 0,19 (0,07–0,52), operacja 0,10 (0,01–0,50) wobec samej adrenaliny. Adrenalina + metoda termiczna: nawrót 0,30 (0,10–0,91), ale bez wpływu na operację (0,47; 0,16–1,20)."
+  },
+  {
+   "front": "Inhibitor pompy protonowej w krwawieniu z wrzodu",
+   "back": "Po skutecznej hemostazie: esomeprazol 80 mg w bolusie, potem 8 mg/h we wlewie przez 72 godziny – nawrót krwawienia 5,9% wobec 10,3% (p = 0,03). Potem doustnie przez 6–8 tygodni. Długotrwale tylko przy przewlekłym stosowaniu niesteroidowych leków przeciwzapalnych. Nie zastępuje pilnej endoskopii."
+  },
+  {
+   "front": "Kiedy operować krwawiący wrzód bez powtarzania endoskopii",
+   "back": "Przy hipotensji lub niestabilności hemodynamicznej albo przy wrzodzie większym niż 2 cm w pierwszej endoskopii (1D). To dwa niezależne czynniki niepowodzenia powtórnego leczenia endoskopowego: p = 0,01 i p = 0,03 w badaniu z randomizacją u 92 chorych."
+  },
+  {
+   "front": "Helicobacter pylori po krwawiącym wrzodzie",
+   "back": "Badanie u WSZYSTKICH chorych (1C). Bez eradykacji nawrót krwawienia 26%. Test oddechowy z mocznikiem: czułość 88–95%, swoistość 95–100%; antygen w kale: 94% i 92%. Pierwszy rzut: inhibitor pompy protonowej + klarytromycyna 500 mg + amoksycylina 1000 mg, wszystko dwa razy na dobę. Drugi rzut: 10 dni z lewofloksacyną."
+  }
+ ]
+}

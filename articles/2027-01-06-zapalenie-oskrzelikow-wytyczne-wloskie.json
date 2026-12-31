@@ -1,0 +1,995 @@
+{
+ "id": "2027-01-06-zapalenie-oskrzelikow-wytyczne-wloskie",
+ "date": "2027-01-06",
+ "kind": "nowosci",
+ "domain": "pediatria",
+ "level": "podstawowy",
+ "lek": true,
+ "minutes": 31,
+ "minutesFull": 36,
+ "title": "Zapalenie oskrzelików u niemowląt – włoskie wytyczne 2022",
+ "titleOrig": "UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants",
+ "why": "Zapalenie oskrzelików to najczęstsza przyczyna hospitalizacji niemowląt, a jednocześnie choroba, w której prawie wszystko, co się kiedyś robiło, okazało się nieskuteczne. Te wytyczne mówią wprost, czego nie podawać – salbutamolu, sterydów, antybiotyku, adrenaliny, fizjoterapii – i co zostaje: odsysanie nosa, tlen przy SpO₂ poniżej 92% i karmienie. Progi, kryteria przyjęcia i wypisu są podane liczbowo, więc to gotowy materiał pod LEK i pod dyżur.",
+ "scope": {
+  "full": true,
+  "text": "Pełne tłumaczenie całej pracy wraz ze wszystkimi tabelami (AGREE II, czynniki ryzyka, ciężkość, skala ABSS, leczenie, zalecenia dla rodziców). Metodykę, szczegóły profilaktyki środowiskowej i rozważania o wdrażaniu wytycznych przeniesiono do rozdziałów rozwijanych; w omówieniu każdego z nich są wszystkie liczby i wnioski. Pominięto bibliografię, załączniki i schemat PRISMA."
+ },
+ "readerNotes": [
+  "To wytyczne krajowe (włoskie) z 2022 roku. Dotyczą dzieci w pierwszych dwunastu miesiącach życia – u starszych niemowląt i dzieci rozpoznanie i leczenie wyglądają inaczej.",
+  "Najważniejsza różnica wobec stanu z 2027 roku: nirsewimab jest tu opisany jako lek, który „wkrótce pojawi się na rynku\". W rzeczywistości wszedł do powszechnego stosowania i w wielu krajach, w tym w Polsce, zastąpił paliwizumab jako profilaktyka dla wszystkich niemowląt w pierwszym sezonie RSV. Są też już zarejestrowane szczepionki przeciw RSV dla kobiet w ciąży, o których praca mówi jedynie jako o strategii rozwijanej.",
+  "Przy karmieniu przez sondę i płynach dożylnych podano „jakość dowodów: X\". To oznaczenie z metodologii AAP dla sytuacji, w których badania z randomizacją byłyby nieetyczne, a korzyść jest oczywista. W oryginale nie zostało ono wyjaśnione.",
+  "Zalecenia bywają w tekście sprzeczne wewnętrznie. Głębokie odsysanie jest „niezalecane\", a zaraz potem przytoczono nowsze badania pokazujące, że niemowlęta je dobrze tolerują – z tym samym poziomem dowodów. Podobnie przy adrenalinie i fizjoterapii (HFCWC) przytoczono pozytywne badania mimo negatywnego zalecenia.",
+  "Próg wysycenia tlenem 92% jest arbitralny: wytyczne na świecie podają od 90% do 95%. Polskie postępowanie częściej opiera się na progu 92%, ale warto wiedzieć, że AAP dopuszcza 90%.",
+  "Tabela 4 podaje w kolumnie „ciężkie\" częstość oddechów „poniżej 60/min\" i „poniżej 50/min\" tam, gdzie z kontekstu wynika „powyżej\". To błąd oryginału – w kolumnie opisującej znaczne przyspieszenie oddechu nie może być mowy o wartościach niższych.",
+  "Praca pochodzi z Italian Journal of Pediatrics (wydawnictwo BMC). Jest to dokument uzgodnieniowy towarzystw naukowych, nie przegląd systematyczny – część zaleceń opiera się na opinii ekspertów mimo przypisanych liter A i B."
+ ],
+ "source": {
+  "authors": "Manti S, Staiano A, Orfeo L, Midulla F, Marseglia GL, Ghizzi C, Zampogna S, Carnielli VP, Favilli S, Ruggieri M, Perri D, Di Mauro G, Gattinara GC, Riccò M, Colacino A, Pedrotti D, Dall’Aglio PP, Chiappini E, Villani A, Corsello G, Baraldi E",
+  "journal": "Italian Journal of Pediatrics",
+  "year": 2023,
+  "doi": "10.1186/s13052-022-01392-6",
+  "pmid": "36765418",
+  "pmcid": "PMC9912214",
+  "citation": "Manti S, Staiano A, Orfeo L i wsp. UPDATE - 2022 Italian guidelines on the management of bronchiolitis in infants. Ital J Pediatr. 2023;49(1):19. doi:10.1186/s13052-022-01392-6"
+ },
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "changes": "Tłumaczenie na język polski całego tekstu wraz ze wszystkimi tabelami. Metodykę, szczegóły profilaktyki środowiskowej i część o wdrażaniu przeniesiono do rozdziałów rozwijanych; dodano komentarz „Czytaj krytycznie\", rubrykę o realiach w Polsce, quiz i fiszki. Pominięto bibliografię i załączniki. Liczby, progi, dawki i poziomy dowodów bez zmian."
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "pl": "Streszczenie pracy"
+  },
+  {
+   "t": "p",
+   "pl": "Zapalenie oskrzelików to ostra choroba układu oddechowego, która jest najczęstszą przyczyną hospitalizacji małych dzieci. Niniejszy dokument ma na celu uaktualnienie dokumentu uzgodnieniowego opublikowanego w 2014 roku i wskazanie obecnie najlepszej praktyki w postępowaniu u niemowląt z zapaleniem oskrzelików. Dokument dotyczy opieki zarówno szpitalnej, jak i podstawowej. Rozpoznanie opiera się na wywiadzie i badaniu przedmiotowym. Podstawą postępowania jest w znacznej mierze leczenie podtrzymujące, czyli gospodarka płynami i wsparcie oddechowe. Dowody wskazują na brak korzyści ze stosowania salbutamolu, glikokortykosteroidów i antybiotyków, przy możliwym ryzyku szkody. Wobec braku skutecznego leczenia zmniejszenie chorobowości musi opierać się na działaniach zapobiegawczych. Głównym celem jest odejście od interwencji nieopartych na dowodach, a wśród klinicystów należy prowadzić działania edukacyjne promujące opiekę o wysokiej wartości. Niemowlęta z wcześniej istniejącymi czynnikami ryzyka (wcześniactwo, dysplazja oskrzelowo-płucna, wrodzone wady serca, niedobór odporności, choroby nerwowo-mięśniowe, mukowiscydoza, zespół Downa) są obciążone istotnym ryzykiem ciężkiego zapalenia oskrzelików i wymagają uważnej oceny."
+  },
+  {
+   "t": "h",
+   "pl": "Wprowadzenie"
+  },
+  {
+   "t": "p",
+   "pl": "Wirusowe zapalenie oskrzelików jest najczęstszym zakażeniem dolnych dróg oddechowych oraz główną przyczyną hospitalizacji i zgonów u niemowląt poniżej dwunastego miesiąca życia. Klinicznie niemowlęta z zapaleniem oskrzelików mogą mieć szeroki wachlarz nieswoistych objawów przedmiotowych i podmiotowych – od łagodnej do ciężkiej niewydolności oddechowej, potencjalnie kończącej się ostrą niewydolnością oddechową."
+  },
+  {
+   "t": "p",
+   "pl": "Najczęstszym czynnikiem sprawczym jest syncytialny wirus oddechowy (RSV); ocenia się, że RSV zakaża **ponad 60% wszystkich dzieci w pierwszym roku życia** i niemal wszystkie dzieci do 2. roku życia. Opisywano także rynowirusy (RV), wirusy paragrypy, metapneumowirusy (MPV), wirusy grypy i adenowirusy – pojedynczo albo jako zakażenia mieszane."
+  },
+  {
+   "t": "p",
+   "pl": "Szacowany globalny wpływ zakażeń wywołanych przez RSV u dzieci poniżej 5. roku życia to rocznie około **33 miliony** zachorowań (zakres: 21,6–50,3 miliona), **3,2 miliona** hospitalizacji (zakres: 2,7–3,8 miliona) i **120 000** zgonów (zakres: 94 000–149 000). W ostatnich latach na całym świecie obserwuje się rosnące natężenie opieki nad dziećmi z zapaleniem oskrzelików, w tym częstsze przyjęcia na intensywną terapię."
+  },
+  {
+   "t": "p",
+   "pl": "Z powodu pandemii choroby koronawirusowej 2019 (COVID-19) opisywano drastyczne zmiany krzywej epidemicznej RSV. Nakazane przez państwa działania z zakresu zdrowia publicznego – zwłaszcza lockdowny i zamknięcie szkół, dystans społeczny, mycie rąk i maseczki – doprowadziły najpierw do drastycznego spadku liczby przypadków zapalenia oskrzelików na świecie, a potem, po ich zniesieniu, do nawrotu RSV, zaburzając dotychczasową, historyczną sezonowość i dając szczyty w nietypowych porach roku, co znacząco obciążyło systemy ochrony zdrowia."
+  },
+  {
+   "t": "p",
+   "pl": "Mimo licznych wytycznych praktyki klinicznej podejście do rozpoznawania, monitorowania i leczenia wirusowego zapalenia oskrzelików jest ogromnie zróżnicowane. Dlatego konieczne jest ujednolicenie kryteriów diagnostycznych i terapeutycznych. Na świecie rozpoznanie zapalenia oskrzelików opiera się na wywiadzie i badaniu przedmiotowym. Ponieważ nie ma swoistego leczenia przyczynowego, terapia obejmuje ogólne postępowanie podtrzymujące, które opanowuje objawy płucne i ogólnoustrojowe. Co więcej, wobec braku szczepionki przeciw RSV kluczowe w zapobieganiu i ograniczaniu rozprzestrzeniania się zapalenia oskrzelików są działania środowiskowe. Immunoprofilaktyka farmakologiczna okazała się korzystna w populacjach o zwiększonym ryzyku powikłań związanych z zakażeniem RSV, takich jak wcześniaki, i jest obecnie zarejestrowana oraz dostępna tylko dla tych konkretnych niemowląt."
+  },
+  {
+   "t": "p",
+   "pl": "Niniejszy międzytowarzystwowy dokument uzgodnieniowy ma na celu uaktualnienie wytycznych praktyki klinicznej „Międzytowarzystwowy dokument uzgodnieniowy w sprawie leczenia i zapobiegania zapaleniu oskrzelików u noworodków i niemowląt\", opublikowanych w 2014 roku. Wytyczne dotyczą dzieci w pierwszych dwunastu miesiącach życia. Grupa robocza prowadząca wyszukiwanie piśmiennictwa korzystała z baz PubMed, EMBASE i Global Health (do kwietnia 2022 roku). Każde kluczowe stwierdzenie powiązano z poziomem dowodów i zalecenia oraz z relacją korzyści do szkód."
+  },
+  {
+   "t": "more",
+   "title": "Jak powstały te wytyczne (metodyka)",
+   "sum": "W kwietniu 2021 roku krajowy komitet – pediatrzy ogólni, lekarze oddziałów pediatrycznych, pulmonolodzy, lekarze medycyny ratunkowej, neonatolodzy, pediatrzy chorób zakaźnych i pediatrzy podstawowej opieki – dokonał przeglądu wytycznych z 2014 roku. Przeszukano PubMed, EMBASE i Global Health oraz prace z okresu październik 2014 – kwiecień 2022, a także literaturę szarą i repozytoria wytycznych (Web of Science, Google Scholar, BMJ Best Practice, NICE, WHO).\n\nPewność dowodów i siłę zaleceń oceniono metodologią GRADE. Wiarygodność badań oceniano kryteriami Grillego (dokumenty uzgodnieniowe), listą AGREE II (wytyczne), AMSTAR-2 (przeglądy systematyczne) i skalą Newcastle-Ottawa (badania obserwacyjne). W ocenie AGREE II 14 wytycznych najwyższe wyniki uzyskały NICE (2015) i AAP (2014), najniższe JSPID (2017) i MSPBS (2016) – poprzedni włoski dokument ISCD (2014) miał tylko 40% w domenie rzetelności opracowania i 14% w możliwości zastosowania.\n\nPytania zbudowano w schemacie P.I.C.O., obejmując populację niemowląt i noworodków, interwencje od skal klinicznych i wymazu z nosogardła po tlenoterapię, HFNC, CPAP, leczenie wziewne i profilaktykę, oraz wyniki od ciężkości choroby po długość pobytu. Włączano wytyczne, przeglądy, badania obserwacyjne, badania kliniczne i metaanalizy; wykluczano opisy i serie przypadków oraz wytyczne wycofane. Dwóch niezależnych recenzentów prowadziło ekstrakcję danych, a dokument przeszedł recenzję ekspertów komitetu. Temat podzielono na siedem zagadnień.",
+   "min": 4,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "W kwietniu 2021 roku krajowa grupa robocza powołała nowy komitet, który miał dokonać przeglądu wytycznych z 2014 roku. W komitecie znaleźli się pediatrzy ogólni i pediatrzy podspecjalizacji – lekarze oddziałów pediatrycznych, pulmonolodzy, lekarze medycyny ratunkowej, neonatolodzy, pediatrzy chorób zakaźnych oraz pediatrzy podstawowej opieki zdrowotnej. Włoska grupa robocza wyszła zarówno od krytycznej oceny piśmiennictwa, jak i od dowodów z poprzedniego międzytowarzystwowego dokumentu uzgodnieniowego."
+    },
+    {
+     "t": "p",
+     "pl": "Wyszukiwanie i przegląd dowodów objęły elektroniczne bazy danych, w tym PubMed, EMBASE i Global Health, oraz prace opublikowane między październikiem 2014 a kwietniem 2022 roku. Ręcznie przeszukano także literaturę szarą oraz bazy i repozytoria wytycznych (Web of Science, Google Scholar, BMJ Best Practice, National Institute for Health and Care Excellence oraz Światowa Organizacja Zdrowia), używając wariantów haseł „zapalenie oskrzelików\", „ostre\", „wirusowe\", „noworodek\", „niemowlę\", „dzieci\", „dziecko\", „RSV\" i „syncytialny wirus oddechowy\". Dodatkowo przeszukano wybrane piśmiennictwo włączonych prac, by znaleźć inne istotne dokumenty. Piśmiennictwo regularnie uaktualniano w trakcie pisania wytycznych."
+    },
+    {
+     "t": "p",
+     "pl": "Panel stosował uporządkowany proces obejmujący ujednoliconą metodologię oceny pewności dowodów i siły zalecenia według metodologii GRADE. Do oceny wiarygodności analizowanych badań przyjęto: kryteria Grillego dla dokumentów uzgodnieniowych i stanowisk, listę kontrolną AGREE II dla wytycznych, AMSTAR-2 dla przeglądów systematycznych oraz listy kontrolne skali Newcastle-Ottawa dla badań obserwacyjnych (kohortowych, kliniczno-kontrolnych i przekrojowych)."
+    },
+    {
+     "t": "table",
+     "cap": "Tabela 1. Wyniki oceny AGREE II dla włączonych wytycznych (odsetek punktów w każdej domenie).",
+     "head": [
+      "Wytyczne (rok)",
+      "Zakres i cel",
+      "Udział interesariuszy",
+      "Rzetelność opracowania",
+      "Jasność prezentacji",
+      "Możliwość zastosowania",
+      "Niezależność redakcyjna"
+     ],
+     "rows": [
+      [
+       "ISCD (2014)",
+       "64%",
+       "52%",
+       "40%",
+       "54%",
+       "14%",
+       "42%"
+      ],
+      [
+       "AAP (2014)",
+       "90%",
+       "80%",
+       "91%",
+       "91%",
+       "42%",
+       "100%"
+      ],
+      [
+       "JSPID (2017)",
+       "20%",
+       "16%",
+       "34%",
+       "45%",
+       "0%",
+       "0%"
+      ],
+      [
+       "ABG (2019)",
+       "87%",
+       "66%",
+       "78%",
+       "87%",
+       "64%",
+       "35%"
+      ],
+      [
+       "MSPBS (2016)",
+       "29%",
+       "15%",
+       "0%",
+       "74%",
+       "3%",
+       "1%"
+      ],
+      [
+       "SAP (2015)",
+       "71%",
+       "21%",
+       "17%",
+       "85%",
+       "44%",
+       "0%"
+      ],
+      [
+       "NICE (2015)",
+       "91%",
+       "80%",
+       "90%",
+       "93%",
+       "95%",
+       "91%"
+      ],
+      [
+       "IMSS (2015)",
+       "86%",
+       "66%",
+       "57%",
+       "92%",
+       "20%",
+       "66%"
+      ],
+      [
+       "FMSD (2015)",
+       "33%",
+       "26%",
+       "45%",
+       "54%",
+       "8%",
+       "3%"
+      ],
+      [
+       "DGSP (2015)",
+       "91%",
+       "43%",
+       "35%",
+       "83%",
+       "44%",
+       "36%"
+      ],
+      [
+       "SGSSS (2014)",
+       "99%",
+       "97%",
+       "75%",
+       "68%",
+       "32%",
+       "50%"
+      ],
+      [
+       "JAID/JSC (2016)",
+       "52%",
+       "54%",
+       "8%",
+       "36%",
+       "1%",
+       "24%"
+      ],
+      [
+       "GOUH (2014)",
+       "85%",
+       "33%",
+       "30%",
+       "85%",
+       "21%",
+       "38%"
+      ],
+      [
+       "CPS (2014)",
+       "80%",
+       "33%",
+       "22%",
+       "63%",
+       "26%",
+       "0%"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "pl": "Pytania kliniczne sformułowano w schemacie populacja – interwencja – porównanie – wynik (P.I.C.O.). **Populacja**: noworodki, niemowlęta, dziecko, dzieci, zapalenie oskrzelików, ostre zapalenie oskrzelików, wirusowe zapalenie oskrzelików, wirusy oddechowe, RSV. **Interwencja**: skala kliniczna, wymaz z nosogardła, odwrotna transkrypcja z reakcją łańcuchową polimerazy (RT-PCR), wykrywanie antygenu, badania laboratoryjne, zdjęcie przeglądowe klatki piersiowej, ultrasonografia płuc, karmienie przez sondę, roztwór soli w nebulizacji, hipertoniczny roztwór soli w nebulizacji, nawadnianie dożylne, powierzchowne odsysanie nosa, głębokie odsysanie nosa, wysycenie tlenem w powietrzu atmosferycznym, pulsoksymetria, tlenoterapia, wsparcie oddechowe (wysokoprzepływowa kaniula donosowa, stałe dodatnie ciśnienie w drogach oddechowych), profilaktyka środowiskowa, fizjoterapia klatki piersiowej, leczenie wziewne (leki rozszerzające oskrzela, adrenalina, glikokortykosteroidy, furosemid, bromek ipratropium, hel), leczenie ogólnoustrojowe (glikokortykosteroidy, antybiotyki, rybawiryna, montelukast, DNaza, siarczan magnezu, metyloksantyny), profilaktyka farmakologiczna. **Porównanie**: standardowa opieka albo leczenie jak zwykle, albo inna interwencja, albo brak leczenia. **Wynik**: przebieg choroby, czas trwania ostrej fazy, ciężkość choroby, punktacja objawów, zdarzenia niepożądane, powikłania, świadczenia ratownictwa medycznego, częstość zgłoszeń do oddziału ratunkowego, częstość przyjęć do szpitala, przeniesienie na oddział intensywnej terapii, konieczność wsparcia oddechowego, długość pobytu w szpitalu."
+    },
+    {
+     "t": "p",
+     "pl": "**Kryteria włączenia**: populacja pediatryczna; wytyczne praktyki klinicznej albo dokument z zaleceniami dotyczącymi postępowania w zapaleniu oskrzelików, opracowany przez gremia światowe lub krajowe; najbardziej aktualne wersje wytycznych (jeśli było ich kilka); przegląd; badanie obserwacyjne; badania kliniczne, metaanalizy albo przeglądy systematyczne niebędące częścią wytycznych. **Kryteria wykluczenia**: opis przypadku, seria przypadków oraz wytyczne wycofane lub zastąpione."
+    },
+    {
+     "t": "p",
+     "pl": "Dwóch niezależnych recenzentów przeprowadziło ekstrakcję danych, korzystając ze standardowych szablonów do zapisywania zaleceń za i przeciw w każdym obszarze oraz odnotowując, czy prace podawały dowody niejednoznaczne. Wersja robocza dokumentu przeszła szeroką recenzję ekspertów komitetu. Temat podzielono na siedem głównych zagadnień: rozpoznanie, pediatryczna podstawowa opieka zdrowotna, wskazania do hospitalizacji, wskazania do przeniesienia na intensywną terapię, leczenie (zalecane na podstawie dowodów, o niejednoznacznych dowodach, niezalecane na podstawie dowodów), wskazania do wypisu i zapobieganie. Każde kluczowe stwierdzenie powiązano z poziomem dowodów i zalecenia oraz z relacją korzyści do szkód."
+    }
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Jak rozpoznaje się zapalenie oskrzelików?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie: rozpoznanie zapalenia oskrzelików opiera się na wywiadzie i badaniu przedmiotowym (jakość dowodów: B; siła zalecenia: silne).**"
+  },
+  {
+   "t": "p",
+   "pl": "Zbierając wywiad, należy ustalić: narażenie na osoby z wirusowym zakażeniem górnych dróg oddechowych w sezonie epidemicznym oraz choroby podstawowe, które mogą wiązać się ze zwiększonym ryzykiem ciężkiego przebiegu lub zgonu – narażenie na dym tytoniowy w życiu płodowym, wcześniactwo, wady wrodzone, nieprawidłowości genetyczne, istotną hemodynamicznie wrodzoną wadę serca, przewlekłą chorobę płuc (dysplazję oskrzelowo-płucną) oraz stan upośledzenia odporności."
+  },
+  {
+   "t": "p",
+   "pl": "Razem z wywiadem lekarz powinien szukać szerokiego wachlarza sugestywnych, ale nieswoistych objawów: wyciek z nosa lub zakażenie górnych dróg oddechowych; pierwszy epizod niewydolności oddechowej z kaszlem; trzeszczenia i świsty; duszność; przyspieszony oddech; wzmożony wysiłek oddechowy objawiający się poruszaniem skrzydełkami nosa, pochrząkiwaniem, użyciem mięśni dodatkowych albo wciąganiem międzyżebrowym lub podżebrowym; niskie wysycenie tlenem; bezdechy; zmiany zabarwienia skóry; trudności w karmieniu; senność; gorączka."
+  },
+  {
+   "t": "p",
+   "pl": "**Szczyt ciężkości choroby przypada około 3.–5. dnia od jej początku, a poprawa następuje w ciągu 7–14 dni; u 90% niemowląt kaszel ustępuje w ciągu 2–3 tygodni.**"
+  },
+  {
+   "t": "p",
+   "pl": "Zaproponowano kilka skal klinicznych, które mają pomagać w wyborze leczenia i przydziale zasobów. Ze względu na słaby związek między zmianami punktacji a obrazem klinicznym oraz dużą zmienność ocen między lekarzami skale kliniczne powinny być jednak stosowane razem ze staranną oceną kliniczną, by poprawić i zindywidualizować proces decyzyjny."
+  },
+  {
+   "t": "h",
+   "pl": "Jaka jest rola pediatry podstawowej opieki zdrowotnej?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie: pediatrzy podstawowej opieki zdrowotnej powinni edukować rodzinę w zakresie opartego na dowodach zapobiegania, rozpoznawania i leczenia zapalenia oskrzelików (jakość dowodów: C; siła zalecenia: umiarkowane).**"
+  },
+  {
+   "t": "p",
+   "pl": "Większość dzieci z ostrym zapaleniem oskrzelików może być właściwie prowadzona ambulatoryjnie przez pediatrę podstawowej opieki oraz rodziców lub opiekunów zdolnych zapewnić pomoc i monitorowanie. Po upewnieniu się co do współpracy rodziców i obecności czynników ryzyka lekarz musi nauczyć rodziców lub opiekunów: jak oceniać ogólny stan kliniczny dziecka, jakie leczenie podtrzymujące podawać oraz kiedy zgłosić się do pediatry podstawowej opieki, a kiedy do oddziału ratunkowego."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 3. Czynniki ryzyka ciężkiego zapalenia oskrzelików.",
+   "head": [
+    "Czynnik ryzyka"
+   ],
+   "rows": [
+    [
+     "Wcześniactwo (poniżej 35. tygodnia ciąży)"
+    ],
+    [
+     "Wiek poniżej 3 miesięcy w chwili zgłoszenia"
+    ],
+    [
+     "Zmniejszone nawodnienie i karmienie (poniżej 50% zwykłej podaży płynów w ciągu ostatnich 24 godzin)"
+    ],
+    [
+     "Istotna hemodynamicznie wada serca"
+    ],
+    [
+     "Przewlekła choroba płuc"
+    ],
+    [
+     "Zaburzenia neurologiczne"
+    ],
+    [
+     "Niedobór odporności"
+    ],
+    [
+     "Czynniki środowiskowe: narażenie na dym tytoniowy lub zanieczyszczenie powietrza"
+    ],
+    [
+     "Czynniki społeczne: odległość od szpitala lub utrudniony dostęp do niego; złe warunki socjalne; rodzice niewiarygodni albo niepotrafiący rozpoznać objawów alarmowych"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Należy szybko rozpoznawać następujące objawy pogarszania się stanu: zmniejszone karmienie, przyspieszenie oddechu, pojawienie się wysiłku oddechowego sugerowanego przez poruszanie skrzydełkami nosa, użycie mięśni dodatkowych, wciągania, sinicę, bezdechy, mniejszą liczbę mokrych pieluch albo ogólnie zły wygląd."
+  },
+  {
+   "t": "p",
+   "pl": "Działania zmniejszające stosowanie leczenia nieopartego na dowodach – na przykład wspólna elektroniczna dokumentacja medyczna z kontrolą jakości leczenia – mogą pomóc uniknąć zlecania nieskutecznych leków. Tworzenie i rozpowszechnianie materiałów edukacyjnych dla rodziców (ulotek informacyjnych) o postępowaniu opartym na dowodach może informować rodziców, którzy często oczekują i domagają się leków dla chorego niemowlęcia, oraz zapobiegać „wędrowaniu po lekarzach\" w poszukiwaniu leczenia."
+  },
+  {
+   "t": "h",
+   "pl": "Czy badania laboratoryjne i obrazowe są uzasadnione?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie: ani badania laboratoryjne, ani obrazowe nie są zwykle wskazane w rutynowej diagnostyce niemowląt z zapaleniem oskrzelików (jakość dowodów: B; siła zalecenia: umiarkowane).**"
+  },
+  {
+   "t": "p",
+   "pl": "Nie należy rutynowo wykonywać morfologii krwi, oznaczeń elektrolitów, gazometrii, badania ogólnego moczu ani posiewu moczu. Współzakażenie bakteryjne rzadko towarzyszy zapaleniu oskrzelików, dlatego wytyczne odradzają morfologię i posiewy, o ile nie ma klinicznych dowodów albo silnego podejrzenia sepsy. Do oceny stanu nawodnienia uznaje się badanie kliniczne za wystarczające, więc oznaczanie elektrolitów nie znajduje uzasadnienia. Jeśli nie występują objawy ciężkiej niewydolności oddechowej, gazometrii nie trzeba obowiązkowo wykonywać. Ponieważ badanie ogólne i posiew moczu mogą narazić chorego na niepotrzebne procedury i niewłaściwe leczenie, nie należy ich wykonywać rutynowo. Podobnie nie wykazano wartości ustalania swoistej etiologii wirusowej. Badanie w kierunku RSV (wymaz z nosogardła) można rozważyć w warunkach szpitalnych w celu kohortowania, zmniejszenia zużycia antybiotyków i nadzoru epidemiologicznego. Złotym standardem diagnostycznym pozostaje tradycyjna reakcja łańcuchowa polimerazy albo RT-PCR, jest ona jednak droższa i nie zawsze dostępna w porównaniu z wykrywaniem antygenu (immunofluorescencja, test immunoenzymatyczny)."
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 4. Ciężkość zapalenia oskrzelików.",
+   "head": [
+    "",
+    "Łagodne",
+    "Umiarkowane",
+    "Ciężkie"
+   ],
+   "rows": [
+    [
+     "Częstość oddechów",
+     "Prawidłowa do nieznacznie zwiększonej",
+     "Zwiększona",
+     "Znacznie zwiększona w porównaniu z wartościami prawidłowymi dla wieku (poniżej 2 miesięcy: poniżej 60/min; 2–12 miesięcy: poniżej 50/min)"
+    ],
+    [
+     "Wysiłek oddechowy",
+     "Niewielkie wciąganie ściany klatki piersiowej",
+     "Pociąganie tchawicy, poruszanie skrzydełkami nosa, umiarkowane wciąganie ściany klatki piersiowej",
+     "Znaczne wciąganie ściany klatki piersiowej, poruszanie skrzydełkami nosa, pochrząkiwanie (stękanie wydechowe)"
+    ],
+    [
+     "Wysycenie tlenem",
+     "Bez potrzeby tlenoterapii, wysycenie tlenem powyżej 95%",
+     "Wysycenie tlenem 90–95%",
+     "Wysycenie tlenem poniżej 90%, może nie poprawiać się po tlenie"
+    ],
+    [
+     "Karmienie",
+     "Prawidłowe do nieznacznie zmniejszonego",
+     "50–75% zwykłych karmień",
+     "Poniżej 50% karmień, niezdolność do jedzenia"
+    ],
+    [
+     "Bezdechy",
+     "Brak",
+     "Możliwe krótkie epizody",
+     "Możliwe narastające epizody"
+    ]
+   ]
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 5. Skala ciężkości ostrego zapalenia oskrzelików (ABSS).",
+   "head": [
+    "Punkty",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "rows": [
+    [
+     "Świsty",
+     "Nie",
+     "Świsty na końcu wydechu",
+     "Świsty przez cały wydech",
+     "Świsty w czasie wdechu i wydechu",
+     "Ciężka hipowentylacja"
+    ],
+    [
+     "Trzeszczenia",
+     "Nie",
+     "Trzeszczenia w 1 polu",
+     "Trzeszczenia w 2 polach",
+     "Trzeszczenia w 3 polach",
+     "Trzeszczenia w 4 polach"
+    ],
+    [
+     "Wysiłek oddechowy",
+     "Brak wysiłku",
+     "Wciąganie podżebrowe lub dolnych przestrzeni międzyżebrowych",
+     "Dodatkowo wciąganie nadmostkowe albo poruszanie skrzydełkami nosa",
+     "Dodatkowo poruszanie skrzydełkami nosa i wciąganie nadmostkowe (uogólnione)",
+     "–"
+    ],
+    [
+     "Stosunek wdechu do wydechu",
+     "Prawidłowy",
+     "Symetryczny",
+     "Odwrócony",
+     "–",
+     "–"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "pl": "Zgodnie z powyższymi zaleceniami zdjęcie przeglądowe klatki piersiowej nie jest rutynowo zalecane i powinno być znacznie ograniczone, ponieważ naraża chorego na niepotrzebne i szkodliwe procedury. Ocenia się, że **niemowlęta z zapaleniem oskrzelików poddane zdjęciu klatki piersiowej 10 razy częściej otrzymują antybiotyk**."
+  },
+  {
+   "t": "p",
+   "pl": "Wykazano natomiast, że ultrasonografia płuc wykonana w szpitalu pomaga stratyfikować ryzyko i przewidywać niewydolność oddechową oraz konieczność wentylacji inwazyjnej, bez ryzyka związanego z promieniowaniem jonizującym. Wydaje się więc narzędziem wykonalnym, które może pomóc potwierdzić wrażenie kliniczne oraz przewidzieć przyjęcie do szpitala, ciężkość choroby, potrzebę wsparcia oddechowego i długość pobytu. Potrzebne są jednak badania wieloośrodkowe, by określić jej wartość w codziennej praktyce, optymalne warunki stosowania i populację docelową."
+  },
+  {
+   "t": "h",
+   "pl": "Kiedy przyjąć niemowlę do szpitala?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie: przy decyzji o przyjęciu należy brać pod uwagę umiarkowane i ciężkie zapalenie oskrzelików oraz znane czynniki ryzyka ciężkiego przebiegu (jakość dowodów: B; siła zalecenia: umiarkowane).**"
+  },
+  {
+   "t": "p",
+   "pl": "Podejmując decyzję o hospitalizacji, lekarz powinien pamiętać, że ostre zapalenie oskrzelików może być powikłane znaczną zmiennością stanu w czasie i wymaga seryjnych obserwacji, by wielokrotnie sprawdzać postęp objawów klinicznych."
+  },
+  {
+   "t": "p",
+   "pl": "Decyzja o przyjęciu powinna opierać się na: stanie klinicznym sugerującym umiarkowane lub ciężkie zapalenie oskrzelików, zdolności utrzymania właściwego nawodnienia oraz niepewności co do rozpoznania. **Za kryterium przyjęcia należy też uznać utrzymujące się wysycenie tlenem poniżej 92%**, choć różne wytyczne zalecają różne progi. Przy decyzji trzeba również uwzględnić znane czynniki ryzyka ciężkiego przebiegu (wcześniactwo, dysplazja oskrzelowo-płucna, wrodzone wady serca, niedobór odporności, choroby nerwowo-mięśniowe, mukowiscydoza i zespół Downa) oraz wiarygodność rodziców i opiekunów."
+  },
+  {
+   "t": "h",
+   "pl": "Kiedy przenieść na oddział intensywnej terapii?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie: niemowlęta z zapaleniem oskrzelików i niewydolnością oddechową wymagającą wsparcia wentylacyjnego, z wysyceniem tlenem obniżonym mimo tlenoterapii lub HFNC, z bezdechami z desaturacją oraz z ciężkim upośledzeniem stanu ogólnego muszą być przeniesione na intensywną terapię (jakość dowodów: B; siła zalecenia: umiarkowane).**"
+  },
+  {
+   "t": "p",
+   "pl": "Zaproponowano skalę ciężkości ostrego zapalenia oskrzelików (ABSS), która ma pomagać w decyzji o przyjęciu na intensywną terapię, ale wymaga ona jeszcze walidacji w praktyce klinicznej. Najczęstsze cechy niemowląt z zapaleniem oskrzelików przyjmowanych na intensywną terapię to: **mediana wieku 60 dni**, płeć męska, wcześniactwo, mała masa urodzeniowa, przyspieszony oddech, wcześniej istniejące choroby współistniejące, zapalenie oskrzelików wywołane przez RSV oraz zakażenia mieszane (RSV, rynowirusy i patogeny bakteryjne)."
+  },
+  {
+   "t": "h",
+   "pl": "Leczenie"
+  },
+  {
+   "t": "p",
+   "pl": "Ponieważ nie ma swoistego leczenia przyczynowego, terapia zapalenia oskrzelików obejmuje ogólne postępowanie podtrzymujące, które opanowuje objawy płucne i ogólnoustrojowe. **Wziewne leki rozszerzające oskrzela, adrenalina w nebulizacji, glikokortykosteroidy (ogólnoustrojowe i wziewne) oraz antybiotyki nie są zalecane.**"
+  },
+  {
+   "t": "table",
+   "cap": "Tabela 6. Leczenie zapalenia oskrzelików.",
+   "head": [
+    "Leczenie",
+    "Wskazania",
+    "Jakość dowodów i siła zalecenia"
+   ],
+   "rows": [
+    [
+     "Leczenie podtrzymujące",
+     "Zalecane",
+     "Jakość dowodów: A; siła zalecenia: silne"
+    ],
+    [
+     "Tlenoterapia",
+     "Zalecana (gdy SpO₂ poniżej 92%)",
+     "Jakość dowodów: A; siła zalecenia: silne"
+    ],
+    [
+     "Wysokoprzepływowa kaniula donosowa (HFNC)",
+     "Zalecana, gdy zawodzi standardowy tlen podawany donosowo u niemowląt z hipoksją. Nie powinna być stosowana jako leczenie pierwszego wyboru",
+     "Jakość dowodów: B; siła zalecenia: umiarkowane"
+    ],
+    [
+     "Hipertoniczny roztwór soli w nebulizacji",
+     "Niezalecany",
+     "Jakość dowodów: B; siła zalecenia: umiarkowane"
+    ],
+    [
+     "Wziewne leki rozszerzające oskrzela",
+     "Niezalecane",
+     "Jakość dowodów: B; siła zalecenia: silne"
+    ],
+    [
+     "Fizjoterapia klatki piersiowej",
+     "Niezalecana",
+     "Jakość dowodów: A; siła zalecenia: umiarkowane"
+    ],
+    [
+     "Adrenalina w nebulizacji",
+     "Niezalecana",
+     "Jakość dowodów: B; siła zalecenia: silne"
+    ],
+    [
+     "Glikokortykosteroidy w nebulizacji",
+     "Niezalecane",
+     "Jakość dowodów: A; siła zalecenia: silne"
+    ],
+    [
+     "Glikokortykosteroidy ogólnoustrojowe",
+     "Niezalecane",
+     "Jakość dowodów: A; siła zalecenia: silne"
+    ],
+    [
+     "Antybiotyki",
+     "Niezalecane (poza przypadkami silnego podejrzenia albo jawnych dowodów wtórnego zakażenia bakteryjnego)",
+     "Jakość dowodów: B; siła zalecenia: silne"
+    ],
+    [
+     "Pozostałe: leki przeciwwirusowe, montelukast, DNaza, furosemid wziewny, bromek ipratropium wziewny, siarczan magnezu, hel, surfaktant, metyloksantyny",
+     "Niezalecane",
+     "Jakość dowodów: B; siła zalecenia: silne"
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie zalecane na podstawie dowodów: powierzchowne odsysanie nosa"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie: zaleca się delikatne, powierzchowne i rozsądnie częste odsysanie nosa, zwłaszcza u młodszych dzieci, aby poprawić drożność dróg oddechowych, wysycenie tlenem mierzone pulsoksymetrem (SpO₂) i karmienie (jakość dowodów: A; siła zalecenia: silne).**"
+  },
+  {
+   "t": "p",
+   "pl": "Odsysanie nosa należy wykonać **przed** pomiarem wysycenia tlenem, aby uniknąć nadrozpoznawania hipoksemii."
+  },
+  {
+   "t": "h3",
+   "pl": "Tlenoterapia"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie: tlen należy podać, gdy wysycenie tlenem utrzymuje się poniżej 92% w powietrzu atmosferycznym (jakość dowodów: A; siła zalecenia: silne).**"
+  },
+  {
+   "t": "p",
+   "pl": "Progi wysycenia tlenem, od których wytyczne zalecają rozpoczęcie tlenoterapii, wahają się od poniżej 90% do poniżej 95%. Najczęściej zalecany próg w Europie i Australazji to poniżej 92% i taki próg przyjęto w tym dokumencie."
+  },
+  {
+   "t": "p",
+   "pl": "Wysycenie tlenem należy mierzyć prawidłowo: przed pomiarem wykonać delikatne odsysanie nosa, używać czujników pediatrycznych i unikać pomiaru, gdy dziecko porusza kończynami albo ma obkurczone naczynia obwodowe. Pomiary należy prowadzić przez cały czas tlenoterapii i zakończyć u niemowląt ze stabilną poprawą kliniczną, zdolnych do jedzenia, gdy wysycenie tlenem utrzymuje się powyżej 93%. U niemowląt z chorobami współistniejącymi predysponującymi do ciężkiej niewydolności oddechowej pomiarów nie należy przerywać nawet po odstawieniu tlenu, aż do pełnej stabilizacji."
+  },
+  {
+   "t": "p",
+   "pl": "U dzieci hospitalizowanych, które nie otrzymują tlenu, wytyczne krajowe i międzynarodowe **odradzają ciągłą pulsoksymetrię**, ponieważ jej dokładność bywa słaba i słabo koreluje z ciężkością niewydolności oddechowej. Działania edukacyjne oraz strategie audytu i informacji zwrotnej, nastawione na ograniczenie ciągłej pulsoksymetrii, poprawiły trafność decyzji lekarzy i doprowadziły do odejścia od jej stosowania."
+  },
+  {
+   "t": "p",
+   "pl": "Aby ograniczyć manipulacje przy dziecku, nawilżony tlen można podawać przez wąsy tlenowe albo maskę. Zaproponowano ogrzaną i nawilżoną tlenoterapię: wysokoprzepływowa kaniula donosowa (HFNC), wytwarzając istotne ciśnienie rozprężające, może korzystnie wpływać na drogi oddechowe. **HFNC można rozważyć, gdy zawodzi standardowy tlen podawany donosowo u niemowląt z hipoksją, i nie powinna być stosowana jako metoda leczenia pierwszego wyboru.**"
+  },
+  {
+   "t": "p",
+   "pl": "W przeglądzie systematycznym z metaanalizą autorzy podali, że HFNC jako wsparcie oddechowe u dzieci do 24. miesiąca życia z ostrym zapaleniem oskrzelików przewyższa standardową tlenoterapię pod względem unikania niepowodzenia leczenia. Opisywano szybszą poprawę punktacji RDAI (Respiratory Distress Assessment Instrument), częstości oddechów i wysycenia tlenem niż przy standardowym suchym tlenie."
+  },
+  {
+   "t": "p",
+   "pl": "Hipoksemię leczy się zwykle niskim przepływem przez wąsy tlenowe **do 2–3 l/min** albo przez maskę twarzową **do 15 l/min**. Opisywano, że początkowy wysoki przepływ około **2 l/kg/min** pokrywa zapotrzebowanie chorego oraz poprawia mechanikę oddychania i wysiłek oddechowy. Prospektywne badanie obserwacyjne i analityczne wykazało, że początkowy przepływ 15 l/min wiąże się z szybszą poprawą częstości oddechów i mniejszym odsetkiem niepowodzeń leczenia."
+  },
+  {
+   "t": "p",
+   "pl": "Tlenoterapię można zakończyć u dzieci z wysyceniem tlenem **co najmniej 93–94%** w powietrzu atmosferycznym, z minimalną niewydolnością oddechową i właściwym karmieniem. Z drugiej strony chorzy, którzy nie odpowiadają w pierwszej godzinie leczenia HFNC, zwykle wymagają przyjęcia na intensywną terapię. Jak dotąd nie można jednak sformułować ostatecznych wniosków co do wpływu HFNC na liczbę dni hospitalizacji, częstość przyjęć na intensywną terapię lub intubacji, czas pobytu na intensywnej terapii, czas tlenoterapii i przebieg kliniczny."
+  },
+  {
+   "t": "p",
+   "pl": "Oprócz HFNC coraz częściej stosuje się nosowe CPAP jako nieinwazyjne wsparcie oddechowe u niemowląt z ostrym, umiarkowanym i ciężkim zapaleniem oskrzelików. Dzięki wytwarzanemu dodatniemu ciśnieniu końcowowydechowemu (PEEP) CPAP podawany przez wąsy nosowe albo hełm zwiększa to ciśnienie, przeciwdziała oporom w drogach oddechowych i zapobiega niedodmie. Co więcej, CPAP okazał się skuteczniejszy niż HFNC jako początkowe wsparcie oddechowe u niemowląt z umiarkowanym i ciężkim zapaleniem oskrzelików hospitalizowanych na pediatrycznej intensywnej terapii. Obecne dowody wymagają jednak potwierdzenia w badaniach z randomizacją wysokiej jakości."
+  },
+  {
+   "t": "h3",
+   "pl": "Karmienie i nawodnienie"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie: w leczeniu zapalenia oskrzelików zaleca się właściwe karmienie i nawodnienie, ponieważ niewydolność oddechowa może niekorzystnie wpływać na stan nawodnienia (jakość dowodów: A; siła zalecenia: silne).**"
+  },
+  {
+   "t": "p",
+   "pl": "Należy zachęcać do karmienia piersią albo butelką u wszystkich niemowląt z zapaleniem oskrzelików, także u tych otrzymujących HFNC. Zaleca się karmienia częste i małymi porcjami, by zmniejszyć ryzyko zachłyśnięcia. **Wytyczne zalecają karmienie przez sondę nosowo-żołądkową albo płyny dożylne u chorych, którzy nie tolerują karmienia doustnego (jakość dowodów: X; siła zalecenia: silne).**"
+  },
+  {
+   "t": "p",
+   "pl": "W nawadnianiu dojelitowym można przyjąć dwie strategie: karmienie ciągłe albo bolusy. Choć karmienie ciągłe wydaje się związane z większym odsetkiem przyjęć na intensywną terapię, nie koreluje ono ze zdarzeniami zachłyśnięcia. Nie stwierdzono istotnej różnicy w długości pobytu między karmieniem ciągłym a bolusami. Karmienie dojelitowe okazało się też bezpieczne u dzieci otrzymujących HFNC. U niemowląt, które nie tolerują karmienia doustnego, zalecane są płyny dożylne. **Zaleca się płyny izotoniczne, ponieważ z użyciem płynów hipotonicznych wiąże się istotne ryzyko hiponatremii.**"
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie o niejednoznacznych dowodach: hipertoniczny roztwór soli w nebulizacji"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie: nie ma wystarczających dowodów, by rutynowo zalecać 3-procentowy hipertoniczny roztwór soli w nebulizacji w ostrym zapaleniu oskrzelików (jakość dowodów: B; siła zalecenia: umiarkowane).**"
+  },
+  {
+   "t": "p",
+   "pl": "Poprzedni krajowy dokument uzgodnieniowy zalecał stosowanie 3-procentowego hipertonicznego roztworu soli w nebulizacji. Dane są jednak sprzeczne. Kilka badań z randomizacją u chorych z umiarkowanym i ciężkim zapaleniem oskrzelików wykazało, że podanie hipertonicznego roztworu soli – samego albo jako dodatku do innych terapii – nie dawało żadnej korzyści klinicznej, a częściej wywoływało łagodne działania niepożądane. Inne badania z randomizacją i przeglądy systematyczne podawały natomiast, że 3-procentowy roztwór hipertoniczny w nebulizacji okazał się bezpieczny i skuteczniejszy w poprawie ciężkości klinicznej niż 0,9-procentowy roztwór soli. Ponieważ nowsze badania i przeglądy wykazały niejasne korzyści, autorzy uaktualnili zalecenie i stwierdzają, że obecnie nie ma wystarczających dowodów, by rutynowo zalecać to leczenie."
+  },
+  {
+   "t": "h3",
+   "pl": "Leczenie niezalecane: głębokie odsysanie dróg oddechowych"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie: głębokie odsysanie dróg oddechowych nie jest zalecane, ponieważ wiąże się z dłuższym pobytem i urazem mechanicznym u niemowląt (jakość dowodów: B; siła zalecenia: umiarkowane).** Nowsze badania wykazały jednak, że niemowlęta z zapaleniem oskrzelików tolerowały techniki odsysania nosa i nosogardła bez niepożądanych skutków krótkoterminowych (jakość dowodów: B; siła zalecenia: umiarkowane)."
+  },
+  {
+   "t": "h3",
+   "pl": "Fizjoterapia klatki piersiowej"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie: fizjoterapii klatki piersiowej nie można zalecać jako standardowego postępowania u hospitalizowanych niemowląt z zapaleniem oskrzelików (jakość dowodów: A; siła zalecenia: umiarkowane).**"
+  },
+  {
+   "t": "p",
+   "pl": "Zgodnie z poprzednimi wytycznymi przegląd Cochrane obejmujący **12 badań z randomizacją (1249 uczestników)** wykazał, że żadna z technik fizjoterapii klatki piersiowej – konwencjonalna, techniki powolnego biernego wydechu ani techniki wydechu natężonego – nie zmniejszała ciężkości zapalenia oskrzelików. Niedawno badanie z randomizacją u 91 niehospitalizowanych niemowląt (średni wiek 7,9 ± 2,6 miesiąca) z łagodnym i umiarkowanym zapaleniem oskrzelików wykazało, że wysokoczęstotliwościowy ucisk ściany klatki piersiowej (HFCWC) był skuteczny i bezpieczny w zmniejszaniu ciężkości objawów oddechowych."
+  },
+  {
+   "t": "h3",
+   "pl": "Wziewne leki rozszerzające oskrzela"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie: lekarze nie powinni podawać salbutamolu niemowlętom z rozpoznaniem zapalenia oskrzelików, ponieważ nie poprawia on wysycenia tlenem, czasu trwania objawów ani długości pobytu w szpitalu, a istnieje potencjalne ryzyko szkody (jakość dowodów: B; siła zalecenia: silne).**"
+  },
+  {
+   "t": "p",
+   "pl": "Zgodnie z tym Włoska Agencja Leków (AIFA) nie popiera stosowania salbutamolu u dzieci poniżej 2. roku życia. **Nie należy już więc rozważać pojedynczej próby terapeutycznej z salbutamolem w aerozolu.**"
+  },
+  {
+   "t": "h3",
+   "pl": "Adrenalina w nebulizacji"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie: ze względu na brak badań, krótki czas działania i możliwe działania niepożądane adrenalina w nebulizacji nie jest zalecana (jakość dowodów: B; siła zalecenia: silne).**"
+  },
+  {
+   "t": "p",
+   "pl": "W niedawnym otwartym, quasi-randomizowanym badaniu klinicznym u 34 dzieci z umiarkowanym zapaleniem oskrzelików autorzy podali jednak, że adrenalina w nebulizacji jako lek pierwszego wyboru istotnie skracała pobyt w szpitalu w porównaniu z hipertonicznym roztworem w nebulizacji. Nowsze badanie wykazało, że adrenalina w nebulizacji w połączeniu z glikokortykosteroidami ogólnoustrojowymi była istotnie skuteczniejsza niż standardowa opieka w ograniczaniu wsparcia wentylacyjnego u niemowląt z ciężkim zapaleniem oskrzelików przyjętych na intensywną terapię. Potrzebne są dalsze badania nad wczesnym zastosowaniem adrenaliny, ponieważ wytyczne międzynarodowe formułują sprzeczne zalecenia."
+  },
+  {
+   "t": "h3",
+   "pl": "Glikokortykosteroidy wziewne i ogólnoustrojowe"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie: stosowanie glikokortykosteroidów wziewnych i ogólnoustrojowych – samodzielnie albo w połączeniu z innymi terapiami (adrenaliną lub lekami rozszerzającymi oskrzela) – w leczeniu ostrego zapalenia oskrzelików nie jest zalecane (jakość dowodów: A; siła zalecenia: silne).**"
+  },
+  {
+   "t": "p",
+   "pl": "Oba sposoby leczenia nie zapobiegają przyjęciu do szpitala i nie poprawiają wyników krótko- ani długoterminowych, ani długości pobytu. Zmiany momentu podania, dawki czy czasu leczenia nie wpływają na ich działanie. Mimo to mniejszość wytycznych sugeruje stosowanie glikokortykosteroidów ogólnoustrojowych w wyjątkowych sytuacjach, takich jak ciężkie zapalenie oskrzelików na intensywnej terapii."
+  },
+  {
+   "t": "h3",
+   "pl": "Antybiotyki"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie: stosowanie antybiotyków w zapaleniu oskrzelików nie jest zalecane poza przypadkami silnego podejrzenia albo jawnych dowodów wtórnego zakażenia bakteryjnego (jakość dowodów: B; siła zalecenia: silne).**"
+  },
+  {
+   "t": "p",
+   "pl": "Nie ma danych potwierdzających korzyść z makrolidów: nie wykazały działania przeciwwirusowego, nie skracały pobytu w szpitalu ani nie zmniejszały zużycia tlenu u dzieci z zapaleniem oskrzelików. Są one też bezużyteczne wobec większości zakażeń bakteryjnych, bo te są oporne **w co najmniej 40% przypadków**. Potrzebne są dalsze badania oceniające krótko- i długoterminowe wyniki stosowania azytromycyny u dzieci z zapaleniem oskrzelików."
+  },
+  {
+   "t": "h3",
+   "pl": "Pozostałe terapie"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie: podawanie leków przeciwwirusowych (rybawiryny), montelukastu, DNazy, furosemidu wziewnego, bromku ipratropium wziewnego, siarczanu magnezu, helu, surfaktantu i metyloksantyn u dzieci z ostrym zapaleniem oskrzelików nie znajduje potwierdzenia w obecnych dowodach (jakość dowodów: B; siła zalecenia: silne).**"
+  },
+  {
+   "t": "h",
+   "pl": "Jakie kryteria wypisu są bezpieczne?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie: poza różnymi progami wysycenia tlenem wytyczne międzynarodowe są jednomyślne co do następujących kryteriów wypisu (jakość dowodów: B; siła zalecenia: silne):**"
+  },
+  {
+   "t": "ul",
+   "pl": [
+    "przedłużona niezależność od jakiegokolwiek wsparcia oddechowego i wysycenie tlenem powyżej 93% w powietrzu atmosferycznym;",
+    "stabilny stan kliniczny chorego;",
+    "właściwa doustna podaż płynów i pokarmu (powyżej 75% zwykłej objętości);",
+    "rodzina zdolna sobie poradzić, rozpoznać objawy alarmowe, monitorować dziecko i podawać leczenie w domu;",
+    "dostępność miejscowej pediatrycznej opieki zdrowotnej w razie potrzeby."
+   ]
+  },
+  {
+   "t": "h",
+   "pl": "Jak zapobiegać zapaleniu oskrzelików?"
+  },
+  {
+   "t": "p",
+   "pl": "**Zalecenie: wobec braku skutecznego leczenia zmniejszenie chorobowości z powodu RSV i innych zakażeń wirusowych wywołujących zapalenie oskrzelików musi opierać się na działaniach zapobiegawczych (jakość dowodów: B; siła zalecenia: silne).**"
+  },
+  {
+   "t": "p",
+   "pl": "**Należy stanowczo odradzać narażenie na dym tytoniowy (jakość dowodów: B; siła zalecenia: silne). Należy zachęcać do wyłącznego karmienia piersią przez co najmniej sześć miesięcy, aby zmniejszyć chorobowość z powodu zakażeń układu oddechowego (jakość dowodów: B; siła zalecenia: silne).**"
+  },
+  {
+   "t": "more",
+   "title": "Profilaktyka środowiskowa – szczegóły i zalecenia dla rodziców",
+   "sum": "Przed kontaktem z chorym i po nim oraz po kontakcie z potencjalnie skażonymi przedmiotami wszyscy powinni dezynfekować ręce; zdecydowanie zaleca się czyszczenie twardych powierzchni wodą ze środkami dezynfekcyjnymi albo podchlorynem sodu (oba zalecenia: dowody B, siła silna). Należy unikać dzielenia się naczyniami i rzeczami osobistymi oraz ograniczać odwiedziny, zwłaszcza osób z objawami zakażenia układu oddechowego.\n\nTabela 7 zbiera zalecenia dla rodziców w trzech grupach: jak chronić dziecko (karmienie piersią przez co najmniej sześć miesięcy, częste mycie i odkażanie rąk przez domowników, maseczka przy przeziębieniu i powstrzymanie się od całowania dziecka, ograniczenie odwiedzin, stanowczy zakaz narażenia na dym tytoniowy, zapytanie pediatry o przeciwciała monoklonalne), kiedy zgłosić się do pediatry (objawy niewydolności oddechowej, podaż płynów poniżej 50% zwykłej, objawy odwodnienia, senność i zły wygląd, zwłaszcza poniżej 3. miesiąca życia) oraz jakie leczenie podtrzymujące stosować (delikatne powierzchowne odsysanie nosa przed karmieniem, posiłki podzielone co 2–3 godziny).\n\nW placówkach ochrony zdrowia zaleca się czyszczenie stetoskopów środkiem na bazie alkoholu (dowody B, siła silna). Aby ograniczyć szpitalne zakażenia RSV: szybkie testy do identyfikacji chorych RSV-dodatnich w celu kohortowania, zmniejszenia zużycia antybiotyków i nadzoru epidemiologicznego; jednorazowe rękawiczki dla personelu mającego kontakt z chorym; środki barierowe przy czynnościach narażających na kontakt z wydzieliną z dróg oddechowych (karmienie, odsysanie, leczenie wziewne).",
+   "min": 3,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Przed bezpośrednim kontaktem z chorym i po nim oraz po kontakcie z potencjalnie skażonymi przedmiotami wszyscy powinni dezynfekować ręce (jakość dowodów: B; siła zalecenia: silne). Zdecydowanie zaleca się czyszczenie twardych powierzchni wodą ze środkami dezynfekcyjnymi albo podchlorynem sodu (jakość dowodów: B; siła zalecenia: silne)."
+    },
+    {
+     "t": "p",
+     "pl": "Ponieważ wirusy łatwo rozprzestrzeniają się drogą poziomą, przez kropelki śliny oraz przez kontakt ze skażonymi przedmiotami i powierzchniami, profilaktykę środowiskową trzeba prowadzić, by ograniczyć ich rozsiewanie. Zaleca się częste mycie rąk i odkażanie ich roztworami alkoholowymi przez rodziców, opiekunów i pozostałych domowników. Należy unikać dzielenia się naczyniami kuchennymi i rzeczami osobistymi. Odwiedzin i kontaktów należy unikać albo je ograniczać, zwłaszcza z osobami z objawami zakażenia układu oddechowego."
+    },
+    {
+     "t": "table",
+     "cap": "Tabela 7. Postępowanie rodziców opiekujących się niemowlęciem z zapaleniem oskrzelików.",
+     "head": [
+      "Zagadnienie",
+      "Zalecenia"
+     ],
+     "rows": [
+      [
+       "Jak rodzice mogą chronić dziecko przed zapaleniem oskrzelików",
+       "Zachęcanie do wyłącznego karmienia piersią przez co najmniej sześć miesięcy, by zmniejszyć chorobowość z powodu zakażeń układu oddechowego. Częste mycie rąk i odkażanie ich roztworami alkoholowymi przez rodziców, opiekunów i pozostałych domowników. Noszenie maseczki przy przeziębieniu, gdy podchodzi się do dziecka; przy przeziębieniu powstrzymanie się od całowania dziecka i unikanie dotykania jego twarzy. Unikanie albo ograniczanie odwiedzin i kontaktów, zwłaszcza z osobami z objawami zakażenia układu oddechowego. Stanowcze odradzanie narażenia na dym tytoniowy. Zapytanie pediatry o przeciwciała monoklonalne w zapobieganiu zakażeniom RSV, jeśli są wskazane."
+      ],
+      [
+       "Kiedy zgłosić się do pediatry podstawowej opieki zdrowotnej",
+       "Niewydolność oddechowa sugerowana przez kaszel, duszność, przyspieszony oddech, wzmożony wysiłek oddechowy objawiający się poruszaniem skrzydełkami nosa, pochrząkiwaniem, użyciem mięśni dodatkowych albo wciąganiem międzyżebrowym lub podżebrowym, bezdechy, zmiana zabarwienia skóry. Trudności w karmieniu: podaż płynów i pokarmu poniżej 50% zwykłej oraz objawy odwodnienia – suchość w jamie ustnej, mniej mokrych pieluch, płacz bez łez. Słaba reaktywność, senność i ogólnie zły wygląd, zwłaszcza u niemowląt poniżej 3. miesiąca życia."
+      ],
+      [
+       "Jakie leczenie podtrzymujące stosować",
+       "Delikatne, powierzchowne i rozsądnie częste odsysanie nosa, zwłaszcza przed karmieniem. Posiłki podzielone i częste (co 2–3 godziny)."
+      ]
+     ]
+    },
+    {
+     "t": "h3",
+     "pl": "Profilaktyka środowiskowa w placówkach ochrony zdrowia"
+    },
+    {
+     "t": "p",
+     "pl": "Aby zapobiegać przenoszeniu zakażeń szpitalnych, należy przestrzegać zasad czyszczenia stetoskopów. Skuteczny jest do tego środek dezynfekcyjny na bazie alkoholu (jakość dowodów: B; siła zalecenia: silne)."
+    },
+    {
+     "t": "p",
+     "pl": "Aby ograniczyć szpitalne zakażenia RSV, zaproponowano następujące wskazania: stosowanie szybkich testów do identyfikacji chorych RSV-dodatnich w celu kohortowania, zmniejszenia zużycia antybiotyków i nadzoru epidemiologicznego; stosowanie jednorazowych rękawiczek przez personel mający kontakt z chorym; stosowanie środków barierowych przy czynnościach, które narażają na kontakt z wydzieliną z dróg oddechowych (karmienie, odsysanie dróg oddechowych, leczenie wziewne)."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "pl": "Profilaktyka farmakologiczna"
+  },
+  {
+   "t": "p",
+   "pl": "**Włoskie Towarzystwo Neonatologiczne (SIN) zaleca profilaktykę paliwizumabem w sezonie RSV (listopad–marzec) u niemowląt urodzonych przed 29. tygodniem ciąży, które na początku sezonu epidemicznego mają mniej niż 12 miesięcy (jakość dowodów: A; siła zalecenia: silne), oraz u niemowląt urodzonych między 29. a 35. tygodniem ciąży, które mają mniej niż 6 miesięcy, jeśli występują czynniki ryzyka (jakość dowodów: B; siła zalecenia: umiarkowane).**"
+  },
+  {
+   "t": "p",
+   "pl": "Stosowanie paliwizumabu u wcześniaków urodzonych po 29. tygodniu ciąży pozostaje sporne ze względu na wysokie koszty. Paliwizumab jest zalecany także u niemowląt z rozpoznaną dysplazją oskrzelowo-płucną (w pierwszym roku życia, a w drugim roku u dzieci wymagających leczenia) oraz u niemowląt z istotną hemodynamicznie wrodzoną wadą serca, które na początku sezonu epidemicznego mają mniej niż 12 miesięcy. Dodatkowo immunoprofilaktykę można rozważyć u niemowląt z mukowiscydozą, zespołem Downa, wrodzoną przepukliną przeponową, chorobami nerwowo-mięśniowymi i niedoborem odporności (jakość dowodów: B; siła zalecenia: umiarkowane)."
+  },
+  {
+   "t": "p",
+   "pl": "Profilaktyka farmakologiczna opiera się na zapobieganiu zakażeniu RSV. Zmniejszenie globalnego obciążenia chorobami związanymi z RSV uznano za priorytet zdrowia światowego, a opracowanie strategii zapobiegania jest kluczowym priorytetem WHO. Jedyną obecnie zarejestrowaną immunoprofilaktyką RSV jest przeciwciało monoklonalne **paliwizumab**, wytwarzane techniką rekombinacji DNA i skierowane przeciw białku fuzyjnemu (F) wirusa. Dowody wykazały, że paliwizumab, dopuszczony w 1999 roku, skutecznie zmniejsza liczbę hospitalizacji i zapobiega zakażeniom dolnych dróg oddechowych u wcześniaków. Podaje się go domięśniowo raz w miesiącu w sezonie RSV, w **pięciu dawkach po 15 mg/kg**."
+  },
+  {
+   "t": "p",
+   "pl": "Na rynku wkrótce pojawią się nowe przeciwciała monoklonalne o długim czasie działania. **Nirsewimab** został niedawno dopuszczony przez Europejską Agencję Leków. Daje ochronę przez 5 miesięcy, co pozwala pokryć cały sezon RSV **pojedynczą dawką domięśniową**. W jednym z badań nirsewimab zmniejszył liczbę wymagających pomocy lekarskiej zakażeń dolnych dróg oddechowych związanych z RSV o **70%**, a hospitalizacji z powodu RSV o **78%** w porównaniu z placebo u zdrowych wcześniaków. Innym długodziałającym przeciwciałem w fazie rozwoju jest MK-1654. Kolejną rozwijaną strategią zapobiegania zakażeniu RSV jest bierne uodpornienie przez szczepienie matek oraz czynne uodpornienie niemowląt powyżej 6. miesiąca życia."
+  },
+  {
+   "t": "h",
+   "pl": "Odległe następstwa zapalenia oskrzelików"
+  },
+  {
+   "t": "p",
+   "pl": "Przybywa dowodów na jednoznaczny związek między wczesnym zakażeniem RSV a późniejszymi chorobami przebiegającymi ze świstami w dzieciństwie i okresie dojrzewania, co sugeruje możliwą rolę RSV w powstawaniu astmy. Głównymi czynnikami ryzyka późniejszych świstów są hospitalizacja z powodu zapalenia oskrzelików i ciężkość pierwszego epizodu. Nie jest jednak jasne, czy zakażenie RSV jest czynnikiem przyczynowym, wskaźnikiem podatności na choroby układu oddechowego, czy jednym i drugim. Potrzeba więcej badań, by wyjaśnić mechanizmy patofizjologiczne tego związku."
+  },
+  {
+   "t": "h",
+   "pl": "Wnioski"
+  },
+  {
+   "t": "p",
+   "pl": "Rozpoznanie zapalenia oskrzelików opiera się na wywiadzie i badaniu przedmiotowym; badania laboratoryjne i obrazowe nie są rutynowo zalecane. Większość dzieci można właściwie prowadzić ambulatoryjnie. Decyzja o przyjęciu do szpitala powinna opierać się na stanie klinicznym sugerującym umiarkowane lub ciężkie zapalenie oskrzelików, utrzymującym się wysyceniu tlenem poniżej 92%, zdolności utrzymania właściwego nawodnienia oraz niepewności co do rozpoznania."
+  },
+  {
+   "t": "p",
+   "pl": "Delikatne odsysanie nosa, tlenoterapia oraz właściwe karmienie i nawodnienie pozostają filarami postępowania. Głębokie odsysanie nosa, fizjoterapia klatki piersiowej, wziewne leki rozszerzające oskrzela, adrenalina w nebulizacji, glikokortykosteroidy wziewne i ogólnoustrojowe, antybiotyki oraz inne terapie nie są rutynowo zalecane. Gdy wskazany jest tlen, HFNC nie powinna być metodą pierwszego wyboru, lecz rozważana przy nieskuteczności standardowego tlenu donosowego u niemowląt z hipoksją. Przy niewydolności oddechowej wymagającej wsparcia wentylacyjnego (CPAP), bezdechach z desaturacją i ciężkim upośledzeniu stanu ogólnego dziecko musi trafić na intensywną terapię."
+  },
+  {
+   "t": "p",
+   "pl": "Ponieważ nie ma szczepionki przeciw RSV, kluczowa w zapobieganiu i ograniczaniu rozprzestrzeniania się choroby jest profilaktyka środowiskowa. Immunoprofilaktyka farmakologiczna (paliwizumab) okazała się korzystna w populacjach o zwiększonym ryzyku powikłań związanych z zakażeniem RSV."
+  },
+  {
+   "t": "more",
+   "title": "Dlaczego wytyczne nie przekładają się na praktykę",
+   "sum": "Choć środowisko naukowe podkreśla znaczenie unikania niepotrzebnych procedur i terapii, rada ta bywa często ignorowana; nie ma też jednoznacznej zgody co do rozpoznania, czynników ryzyka, kryteriów przyjęcia, leczenia i wypisu. Dowody wskazują, że mniej leczenia jest lepsze, ale powszechne odejście od niepotrzebnej opieki nie nastąpiło – samo wydanie wytycznych nie wystarcza, by zmienić praktykę.\n\nPotrzebne są strategie wdrażania: działania edukacyjne i cykle audytowe dla lekarzy szpitalnych, pediatrów podstawowej opieki i pielęgniarek, a także wspólne planowanie interwencji przez podstawową opiekę i oddziały ratunkowe, co zmniejszy nadmierne leczenie. W przyszłości elektroniczna dokumentacja mogłaby wyświetlać „sygnał ostrzegawczy\", gdy zlecona terapia jest niewłaściwa.\n\nRównolegle edukowanie rodziców w duchu „poczekajmy i zobaczmy\" zmniejszyłoby presję na przepisywanie leków. Trzeba uświadamiać, że niewłaściwe zlecanie leków jest nie tylko bezużyteczne, ale i potencjalnie szkodliwe: wiąże się z opornością bakterii oraz ryzykiem ciężkiego stanu chorego, niższego wysycenia tlenem, gorączki i tachykardii wywołanej salbutamolem wziewnym. Pomocny byłby też system odzwierciedlający niemal w czasie rzeczywistym natężenie krążenia RSV w społeczności, dający nadzór nad patogenem i wczesny sygnał do interwencji zdrowia publicznego.",
+   "min": 2,
+   "blocks": [
+    {
+     "t": "p",
+     "pl": "Niektóre aspekty optymalnego postępowania diagnostycznego i leczniczego w wirusowym zapaleniu oskrzelików nadal są przedmiotem dyskusji. Choć środowisko naukowe podkreśla znaczenie unikania niepotrzebnych i daremnych procedur diagnostycznych i terapii, rada ta bywa często ignorowana. Obecnie nie ma jednoznacznej zgody co do rozpoznania zapalenia oskrzelików, czynników ryzyka ciężkiego przebiegu, kryteriów przyjęcia do szpitala, leczenia i kryteriów wypisu."
+    },
+    {
+     "t": "p",
+     "pl": "Ogólnie rzecz biorąc, dowody wskazują, że mniej leczenia jest lepsze, i przemawiają raczej za terapią podtrzymującą niż interwencyjną. Mimo to powszechne odejście od niepotrzebnej opieki nie nastąpiło i pozostaje dużym wyzwaniem. Samo wydanie wytycznych dotyczących zapalenia oskrzelików nie wystarcza, by uzyskać ich przestrzeganie i istotne klinicznie zmiany w praktyce."
+    },
+    {
+     "t": "p",
+     "pl": "Potrzebne są dobrze przygotowane strategie wdrażania, które ujednolicą opiekę i poprawią jej jakość – na przykład działania edukacyjne i cykle audytowe dla lekarzy (pracujących w szpitalach oraz pediatrów podstawowej opieki) i dla pielęgniarek – aby promować przestrzeganie wytycznych i zniechęcać do błędnych postaw, w tym do stosowania procedur diagnostycznych i podejść terapeutycznych nieopartych na dowodach. Dzięki wspólnemu planowaniu interwencji pediatrzy podstawowej opieki i lekarze oddziałów ratunkowych mogą czuć większe wsparcie w przyjęciu wspólnego podejścia, co istotnie zmniejszy nadmierne leczenie i nieprzestrzeganie wytycznych."
+    },
+    {
+     "t": "p",
+     "pl": "W przyszłości, korzystając z elektronicznej dokumentacji medycznej, rozsądne może być wprowadzenie „sygnału ostrzegawczego\", gdy zlecona terapia może być niewłaściwa u chorego z rozpoznaniem zapalenia oskrzelików."
+    },
+    {
+     "t": "p",
+     "pl": "Równolegle edukowanie rodziców w duchu postawy „poczekajmy i zobaczmy\" pozwoliłoby objawom ustąpić samoistnie i zmniejszyłoby presję ze strony pacjentów, która przyczynia się do niewłaściwych zleceń. Publikowanie i rozpowszechnianie materiałów edukacyjnych mogłoby wdrożyć zalecenia typu „wybieraj mądrze\" i zmienić praktykę nieopartą na dowodach. Zwiększyłoby też świadomość, że niewłaściwe przepisywanie leków jest nie tylko bezużyteczne, ale i potencjalnie szkodliwe, bo wiąże się z opornością bakterii oraz ryzykiem ciężkiego stanu chorego, niższego wysycenia tlenem, gorączki i tachykardii wywołanej salbutamolem wziewnym."
+    },
+    {
+     "t": "p",
+     "pl": "Podobnie jak monitorowanie krążenia i aktywności RSV w populacji, pomocne mogłoby być stworzenie systemu odzwierciedlającego niemal w czasie rzeczywistym moment i natężenie krążenia RSV w społeczności. Pozwoliłoby to na nadzór nad patogenem, wczesne wykrycie sygnału o wzroście aktywności wirusa i progu interwencji zdrowia publicznego, monitorowanie bieżącego postępowania w różnych placówkach ochrony zdrowia oraz poprawę środków interwencyjnych, a więc i odpowiedzi zdrowia publicznego."
+    },
+    {
+     "t": "p",
+     "pl": "Niniejsze wytyczne krajowe będą uaktualniane w miarę pojawiania się nowych dowodów, aby informować o nich i promować właściwe postępowanie u niemowląt z wirusowym zapaleniem oskrzelików."
+    }
+   ]
+  }
+ ],
+ "keyPoints": [
+  "Rozpoznanie jest wyłącznie kliniczne – wywiad i badanie przedmiotowe. Badania laboratoryjne, zdjęcie klatki piersiowej i oznaczanie wirusa nie są rutynowo wskazane.",
+  "Tlen podaj, gdy wysycenie utrzymuje się poniżej 92% w powietrzu atmosferycznym; odstaw przy wartościach co najmniej 93–94%, minimalnej duszności i dobrym karmieniu.",
+  "Odsysanie nosa wykonaj PRZED pomiarem pulsoksymetrem – inaczej nadrozpoznasz hipoksemię.",
+  "Nie podawaj salbutamolu, adrenaliny w nebulizacji, glikokortykosteroidów (wziewnych ani ogólnych), antybiotyków ani hipertonicznej soli. Fizjoterapia klatki piersiowej też nie jest zalecana.",
+  "Kryteria przyjęcia: umiarkowane lub ciężkie zapalenie, SpO₂ trwale poniżej 92%, niemożność utrzymania nawodnienia, niepewne rozpoznanie oraz czynniki ryzyka (wcześniactwo, dysplazja oskrzelowo-płucna, wada serca, niedobór odporności, choroby nerwowo-mięśniowe, mukowiscydoza, zespół Downa).",
+  "Kryteria wypisu: SpO₂ powyżej 93% bez wsparcia, stabilność kliniczna, podaż doustna powyżej 75% zwykłej, rodzina radząca sobie z monitorowaniem.",
+  "HFNC nie jest leczeniem pierwszego wyboru – wchodzi dopiero, gdy zawiedzie standardowy tlen donosowy. Brak odpowiedzi w pierwszej godzinie HFNC zwykle oznacza intensywną terapię.",
+  "Szczyt ciężkości przypada na 3.–5. dzień choroby, poprawa następuje w ciągu 7–14 dni, a kaszel ustępuje u 90% dzieci w 2–3 tygodnie.",
+  "Przy płynach dożylnych stosuj roztwory izotoniczne – hipotoniczne grożą hiponatremią."
+ ],
+ "practice": [
+  "Gdy rodzice proszą o „coś na oskrzela\", pokaż im tabelę 7: odsysanie nosa przed karmieniem i posiłki co 2–3 godziny to całe leczenie domowe, jakie ma sens.",
+  "Nie zlecaj zdjęcia klatki piersiowej „na wszelki wypadek\" – niemowlęta po takim zdjęciu dziesięciokrotnie częściej dostają antybiotyk, którego nie potrzebują.",
+  "U dziecka hospitalizowanego, które nie dostaje tlenu, wyłącz ciągłą pulsoksymetrię – wytyczne jej odradzają, a alarmy prowadzą do niepotrzebnych interwencji.",
+  "Zamiast próby z salbutamolem („zobaczymy, czy pomoże\") odeślij się do zalecenia: pojedynczej próby terapeutycznej już się nie rozważa.",
+  "Ultrasonografia płuc jest użyteczną alternatywą dla RTG w szpitalu – pomaga przewidzieć potrzebę wsparcia oddechowego bez promieniowania.",
+  "W wywiadzie zawsze zapytaj o dym tytoniowy w domu i o karmienie piersią – to dwa zalecenia profilaktyczne o sile silnej, które możesz wdrożyć od razu."
+ ],
+ "safety": [
+  "Bezdechy z desaturacją u niemowlęcia, zwłaszcza poniżej 3. miesiąca życia, to wskazanie do intensywnej terapii, a nie do obserwacji na oddziale.",
+  "Salbutamol u niemowlęcia może wywołać tachykardię, gorączkę i obniżenie wysycenia tlenem – to nie jest lek obojętny podawany „na próbę\".",
+  "Płyny hipotoniczne u dziecka z zapaleniem oskrzelików grożą hiponatremią – stosuj izotoniczne.",
+  "Pomiar wysycenia tlenem bez wcześniejszego odessania nosa, przy ruchach kończyn albo obkurczeniu naczyń obwodowych daje fałszywie niskie wartości i prowadzi do niepotrzebnej tlenoterapii.",
+  "Makrolidy nie działają w zapaleniu oskrzelików i są bezużyteczne wobec większości zakażeń bakteryjnych, bo te są oporne w co najmniej 40% przypadków."
+ ],
+ "poland": [
+  "W Polsce od sezonu 2024/2025 działa powszechna profilaktyka RSV nirsewimabem dla niemowląt – praca opisuje ten lek jeszcze jako „wkrótce dostępny\", więc w tym punkcie polskie realia wyprzedziły wytyczne.",
+  "Paliwizumab był w Polsce refundowany w programie lekowym tylko dla wąskiej grupy wcześniaków i dzieci z istotnymi wadami serca – podobnie jak w opisanych tu zaleceniach włoskich.",
+  "Szczepienie kobiet w ciąży przeciw RSV jest w Polsce zarejestrowane, ale nie jest obowiązkowe ani bezpłatne w ramach Programu Szczepień Ochronnych.",
+  "Ultrasonografia płuc jest w polskich oddziałach pediatrycznych coraz powszechniejsza i nie wymaga oddzielnego finansowania – w praktyce łatwiej ją wykonać niż RTG.",
+  "Testy antygenowe w kierunku RSV są w Polsce szeroko dostępne w szpitalach (tańsze niż RT-PCR) i używane głównie do kohortowania dzieci na oddziale.",
+  "Salbutamol w nebulizacji wciąż bywa w Polsce podawany niemowlętom z zapaleniem oskrzelików mimo braku wskazań – to najczęstsze odstępstwo od tych wytycznych w codziennej praktyce."
+ ],
+ "drugs": [
+  "Salbutamol",
+  "Adrenalina",
+  "Deksametazon",
+  "Budezonid",
+  "Azytromycyna",
+  "Paliwizumab",
+  "Nirsewimab",
+  "Montelukast",
+  "Rybawiryna",
+  "Furosemid",
+  "Bromek ipratropium"
+ ],
+ "quiz": [
+  {
+   "q": "Niemowlę 4-miesięczne, urodzone o czasie, trzeci dzień kataru, od wczoraj kaszel i przyspieszony oddech. W badaniu: 48 oddechów/min, nieznaczne wciąganie międzyżebrowe, rozsiane trzeszczenia i świsty, SpO₂ 94% po odessaniu nosa, pije około 70% zwykłej objętości. Co robisz?",
+   "options": [
+    "Podajesz salbutamol w nebulizacji i oceniasz odpowiedź po 20 minutach",
+    "Prowadzisz ambulatoryjnie: odsysanie nosa, częste małe karmienia, edukacja rodziców i kontrola",
+    "Kierujesz do szpitala, bo świsty u niemowlęcia zawsze wymagają obserwacji",
+    "Zlecasz zdjęcie przeglądowe klatki piersiowej i morfologię z CRP"
+   ],
+   "correct": 1,
+   "explain": "To łagodne zapalenie oskrzelików: SpO₂ powyżej 92%, karmienie powyżej 50% zwykłej objętości, niewielki wysiłek oddechowy. Większość dzieci można prowadzić ambulatoryjnie. Salbutamol nie jest zalecany, a zdjęcie klatki piersiowej dziesięciokrotnie zwiększa szansę na niepotrzebny antybiotyk."
+  },
+  {
+   "q": "Od jakiego progu wysycenia tlenem wytyczne zalecają rozpoczęcie tlenoterapii u niemowlęcia z zapaleniem oskrzelików?",
+   "options": [
+    "Gdy utrzymuje się poniżej 95% w powietrzu atmosferycznym",
+    "Gdy utrzymuje się poniżej 88% w powietrzu atmosferycznym",
+    "Gdy utrzymuje się poniżej 92% w powietrzu atmosferycznym",
+    "Gdy utrzymuje się poniżej 90% w powietrzu atmosferycznym"
+   ],
+   "correct": 2,
+   "explain": "Wytyczne przyjmują próg poniżej 92%, najczęściej zalecany w Europie i Australazji, choć w różnych dokumentach spotyka się wartości od poniżej 90% do poniżej 95%. Tlen odstawia się przy wysyceniu co najmniej 93–94% z dobrym karmieniem."
+  },
+  {
+   "q": "Które leczenie ma w tych wytycznych zalecenie o sile silnej i jakości dowodów A – czyli jest zalecane, a nie odradzane?",
+   "options": [
+    "Delikatne powierzchowne odsysanie nosa",
+    "Hipertoniczny 3-procentowy roztwór soli w nebulizacji",
+    "Wysokoprzepływowa kaniula donosowa jako leczenie początkowe",
+    "Fizjoterapia klatki piersiowej u dzieci hospitalizowanych"
+   ],
+   "correct": 0,
+   "explain": "Powierzchowne odsysanie nosa ma jakość dowodów A i siłę zalecenia silną, podobnie jak tlenoterapia oraz karmienie i nawodnienie. Hipertoniczna sól ma dowody niejednoznaczne, HFNC nie jest leczeniem pierwszego wyboru, a fizjoterapia nie jest zalecana (dowody A, zalecenie umiarkowane przeciw)."
+  },
+  {
+   "q": "Niemowlę 6-tygodniowe z zapaleniem oskrzelików jest na oddziale od doby. Mimo tlenu przez wąsy nosowe SpO₂ spada do 88%, pojawiły się dwa bezdechy z desaturacją, dziecko jest wiotkie i słabo reaguje. Co robisz dalej?",
+   "options": [
+    "Zwiększasz przepływ tlenu i zlecasz glikokortykosteroid ogólnoustrojowy",
+    "Zlecasz nebulizację z adrenaliną i powtarzasz ocenę po godzinie",
+    "Przenosisz na oddział intensywnej terapii",
+    "Włączasz antybiotyk dożylnie z powodu podejrzenia nadkażenia bakteryjnego"
+   ],
+   "correct": 2,
+   "explain": "Niewydolność oddechowa wymagająca wsparcia wentylacyjnego, bezdechy z desaturacją i ciężkie upośledzenie stanu ogólnego to bezwzględne wskazania do przeniesienia na intensywną terapię. Sterydy, adrenalina i antybiotyk nie są tu zalecane."
+  },
+  {
+   "q": "Które z poniższych NIE jest kryterium bezpiecznego wypisu ze szpitala według tych wytycznych?",
+   "options": [
+    "Wysycenie tlenem powyżej 93% w powietrzu atmosferycznym przez dłuższy czas",
+    "Doustna podaż płynów i pokarmu powyżej 75% zwykłej objętości",
+    "Ujemny wynik badania antygenowego w kierunku RSV z wymazu z nosogardła",
+    "Rodzina zdolna rozpoznać objawy alarmowe i monitorować dziecko w domu"
+   ],
+   "correct": 2,
+   "explain": "Kryteria wypisu są wyłącznie kliniczne i organizacyjne: niezależność od wsparcia oddechowego przy SpO₂ powyżej 93%, stabilność, podaż doustna powyżej 75%, wydolna rodzina i dostępna opieka pediatryczna. Ustalanie etiologii wirusowej nie ma znaczenia dla decyzji o wypisie."
+  }
+ ],
+ "cards": [
+  {
+   "front": "Zapalenie oskrzelików – jak rozpoznać?",
+   "back": "Wyłącznie klinicznie: wywiad i badanie przedmiotowe (dowody B, zalecenie silne). Badania laboratoryjne, RTG klatki piersiowej i oznaczanie wirusa nie są rutynowo wskazane."
+  },
+  {
+   "front": "Przebieg zapalenia oskrzelików w czasie",
+   "back": "Szczyt ciężkości w 3.–5. dniu choroby, poprawa w ciągu 7–14 dni, kaszel ustępuje u 90% dzieci w 2–3 tygodnie."
+  },
+  {
+   "front": "Próg tlenoterapii i odstawienia tlenu",
+   "back": "Podaj tlen przy SpO₂ utrzymującym się poniżej 92% w powietrzu atmosferycznym. Odstaw przy SpO₂ co najmniej 93–94%, minimalnej duszności i właściwym karmieniu. Odsysaj nos PRZED pomiarem."
+  },
+  {
+   "front": "Czego NIE podawać w zapaleniu oskrzelików",
+   "back": "Salbutamolu, adrenaliny w nebulizacji, glikokortykosteroidów wziewnych i ogólnych, antybiotyków (poza wtórnym zakażeniem bakteryjnym), hipertonicznej soli, fizjoterapii klatki piersiowej, rybawiryny, montelukastu, DNazy, furosemidu, bromku ipratropium, magnezu, helu, surfaktantu, metyloksantyn."
+  },
+  {
+   "front": "Kryteria przyjęcia do szpitala",
+   "back": "Umiarkowane lub ciężkie zapalenie, SpO₂ trwale poniżej 92%, niemożność utrzymania nawodnienia, niepewne rozpoznanie. Plus czynniki ryzyka: wcześniactwo poniżej 35. tygodnia, wiek poniżej 3 miesięcy, dysplazja oskrzelowo-płucna, wada serca, niedobór odporności, choroby nerwowo-mięśniowe, mukowiscydoza, zespół Downa."
+  },
+  {
+   "front": "Kryteria wypisu ze szpitala",
+   "back": "SpO₂ powyżej 93% bez wsparcia oddechowego przez dłuższy czas, stabilność kliniczna, podaż doustna powyżej 75% zwykłej objętości, rodzina radząca sobie z monitorowaniem i objawami alarmowymi, dostępna miejscowa opieka pediatryczna."
+  },
+  {
+   "front": "HFNC a CPAP w zapaleniu oskrzelików",
+   "back": "HFNC dopiero przy nieskuteczności standardowego tlenu donosowego – nie jako leczenie pierwszego wyboru (dowody B). Brak odpowiedzi w pierwszej godzinie zwykle oznacza intensywną terapię. CPAP okazał się skuteczniejszy niż HFNC jako początkowe wsparcie w ciężkich przypadkach na PICU."
+  },
+  {
+   "front": "Profilaktyka RSV: paliwizumab i nirsewimab",
+   "back": "Paliwizumab: przeciwciało przeciw białku F, 15 mg/kg domięśniowo raz w miesiącu, 5 dawek w sezonie (listopad–marzec), dla wcześniaków poniżej 29. tygodnia, dysplazji oskrzelowo-płucnej i istotnych wad serca. Nirsewimab: jedna dawka chroni przez 5 miesięcy; zmniejszył zakażenia dolnych dróg oddechowych o 70%, a hospitalizacje o 78%."
+  }
+ ]
+}
